@@ -93,11 +93,23 @@ export class SamenService {
     this.emit();
   }
 
-  async syncNow(): Promise<SyncReport | null> {
-    if (!this.engine) return null;
-    this.lastReport = await this.engine.sync();
-    this.emit();
-    return this.lastReport;
+  private syncing: Promise<SyncReport | null> | null = null;
+
+  /** Sync once. Calls made while a sync is running share it instead of starting a second one. */
+  syncNow(): Promise<SyncReport | null> {
+    if (!this.engine) return Promise.resolve(null);
+    if (this.syncing) return this.syncing;
+    const engine = this.engine;
+    this.syncing = (async () => {
+      try {
+        this.lastReport = await engine.sync();
+        this.emit();
+        return this.lastReport;
+      } finally {
+        this.syncing = null;
+      }
+    })();
+    return this.syncing;
   }
 
   async profiles() {
@@ -157,5 +169,14 @@ export class SamenService {
 
   stop() {
     if (this.timer) clearInterval(this.timer);
+    this.timer = null;
+  }
+
+  /** Stop syncing, let a running sync finish, and close the database (IndexedDB completes pending writes first). */
+  async shutdown() {
+    this.stop();
+    await this.syncing?.catch(() => null);
+    this.engine = null;
+    await this.store.close();
   }
 }

@@ -147,6 +147,10 @@ describe('readiness report', () => {
     expect(listening.accuracy).toBeCloseTo(0.3);
     expect(listening.position).toBeLessThan(r.skills.find((s) => s.skill === 'writing')!.position);
     expect(r.weakest).toBe('listening');
+    // A learner with nothing measured gets no strongest/weakest claim.
+    const blank = readiness(foldProfile('nobody', []), UNITS, new Map());
+    expect(blank.weakest).toBeUndefined();
+    expect(blank.strongest).toBeUndefined();
     const firstFour = UNITS.filter((u) => u.number <= 4).reduce((n, u) => n + u.lexicon.length, 0);
     expect(r.knownWords).toBe(firstFour);
     expect(r.b1Readiness).toBeGreaterThan(5);

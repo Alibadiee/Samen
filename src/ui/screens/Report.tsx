@@ -63,9 +63,11 @@ export function Report() {
             </li>
           ))}
         </ul>
-        <p className="small">
-          Strongest: <strong>{report.strongest}</strong> · needs most work: <strong>{report.weakest}</strong>
-        </p>
+        {report.strongest && report.weakest && (
+          <p className="small">
+            Strongest: <strong>{report.strongest}</strong> · needs most work: <strong>{report.weakest}</strong>
+          </p>
+        )}
       </div>
       <div className="card">
         <h2>Mistake patterns (last 30 days)</h2>

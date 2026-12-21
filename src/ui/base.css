@@ -68,7 +68,8 @@ a { color: var(--accent-2); }
 @media (max-width: 760px) {
   .app { grid-template-columns: 1fr; }
   .nav { position: static; height: auto; flex-direction: row; flex-wrap: wrap; border-right: 0; border-bottom: 1px solid var(--line); }
-  .nav .spacer, .nav .brand { display: none; }
+  .nav .spacer, .nav .brand, .nav .who { display: none; }
+  .nav button { padding: 0.45rem 0.6rem; }
   .main { padding: 1rem; }
 }
 

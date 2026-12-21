@@ -41,8 +41,9 @@ export interface ReadinessReport {
   unitsPassed: string[];
   /** 0 to 100: how close to the B1 target (all units passed, all words known, all skills at B1.2). */
   b1Readiness: number;
-  weakest: Skill;
-  strongest: Skill;
+  /** Only set when at least two skills are measured and they differ; otherwise there is nothing honest to say. */
+  weakest: Skill | undefined;
+  strongest: Skill | undefined;
 }
 
 function midOf(level: CefrLevel): number {
@@ -95,8 +96,10 @@ export function readiness(state: ProfileState, units: readonly Unit[], cards: Re
   const skillShare = skills.reduce((n, s) => n + Math.min(1, s.position / 32), 0) / skills.length;
   const unitShare = (unitsPassed.length + tested.size) / units.length;
   const b1Readiness = Math.round(100 * (0.5 * skillShare + 0.3 * (knownWords / totalWords) + 0.2 * Math.min(1, unitShare)));
-  const byPos = [...skills].sort((x, y) => x.position - y.position || (x.skill < y.skill ? -1 : 1));
-  return { skills, knownWords, totalWords, unitsPassed, b1Readiness, weakest: byPos[0]!.skill, strongest: byPos.at(-1)!.skill };
+  const measured = skills.filter((s) => s.basis !== 'none');
+  const byPos = [...measured].sort((x, y) => x.position - y.position || (x.skill < y.skill ? -1 : 1));
+  const spread = byPos.length >= 2 && byPos[0]!.position !== byPos.at(-1)!.position;
+  return { skills, knownWords, totalWords, unitsPassed, b1Readiness, weakest: spread ? byPos[0]!.skill : undefined, strongest: spread ? byPos.at(-1)!.skill : undefined };
 }
 
 /** One line per skill for the "where am I?" screen. */

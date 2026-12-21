@@ -1,4 +1,4 @@
-import { useEffect, useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import { XP } from '../../app/learning';
 import type { Exercise } from '../../content/schema';
 import { lexemeForCard, type SessionPlan } from '../../learn/planner';
@@ -28,6 +28,17 @@ export function SessionRunner({ minutes }: { minutes: number }) {
   const [right, setRight] = useState(0);
   const [burst, setBurst] = useState<number | null>(null);
   const [finished, setFinished] = useState(false);
+  // XP earned so far, kept in a ref so leaving the screen mid-session (nav, switch learner) still banks it.
+  const pendingXp = useRef(0);
+  useEffect(() => {
+    pendingXp.current = finished ? 0 : xp;
+  }, [xp, finished]);
+  useEffect(
+    () => () => {
+      if (pendingXp.current > 0) void learning.awardXp(profileId, pendingXp.current, 'Practice session (left early)');
+    },
+    [learning, profileId],
+  );
 
   useEffect(() => {
     let alive = true;

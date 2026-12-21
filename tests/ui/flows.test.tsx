@@ -86,6 +86,23 @@ describe('tonight’s session', () => {
   });
 });
 
+describe('leaving a session early', () => {
+  it('keeps the XP earned so far', async () => {
+    const { service, learning } = await setup();
+    const p = await service.createProfile('Ali', 'tulip');
+    const view = mount(ctxFor(service, learning, p), <SessionRunner minutes={30} />);
+    for (let k = 0; k < 2; k++) {
+      fireEvent.click(await screen.findByText('Got it'));
+      const at = screen.getByText(/\d+ \/ \d+ ·/).textContent;
+      fireEvent.click(screen.getByText('Show meaning'));
+      fireEvent.click(screen.getByText('Knew it'));
+      await waitFor(() => expect(screen.getByText(/\d+ \/ \d+ ·/).textContent).not.toBe(at));
+    }
+    view.unmount();
+    await waitFor(async () => expect((await service.profileState(p)).xpTotal).toBeGreaterThan(0));
+  });
+});
+
 describe('unit test', () => {
   it('answering every item right passes the unit once, with the bonus', async () => {
     const { service, learning } = await setup();

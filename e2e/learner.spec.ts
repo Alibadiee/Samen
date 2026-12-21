@@ -78,3 +78,18 @@ test('backup: download on one computer, restore on a fresh one', async ({ page, 
   await expect(p2.getByRole('button', { name: 'Ali', exact: true })).toBeVisible();
   await fresh.close();
 });
+
+test('works offline after the first visit (installable app with an offline cache)', async ({ page, context }) => {
+  await addLearner(page, 'Ali');
+  await page.evaluate(() => navigator.serviceWorker.ready.then(() => undefined));
+  await page.reload();
+  await expect(page.getByRole('heading', { name: 'Hoi Ali!' })).toBeVisible();
+  await context.setOffline(true);
+  await page.reload();
+  await expect(page.getByRole('heading', { name: 'Hoi Ali!' })).toBeVisible();
+  await page.getByRole('button', { name: 'Start tonight’s session' }).click();
+  await expect(page.getByRole('button', { name: 'Got it' })).toBeVisible();
+  await context.setOffline(false);
+  const manifest = await page.evaluate(async () => (await fetch('/manifest.webmanifest')).json());
+  expect(manifest.short_name).toBe('Samen');
+});

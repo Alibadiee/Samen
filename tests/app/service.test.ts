@@ -59,4 +59,21 @@ describe('SamenService', () => {
     await expect(a.changeSetting(p, 'dailyGoalMinutes', 1)).rejects.toThrow();
     expect((await a.store.eventsForProfile(p)).length).toBe(1);
   });
+
+  it('overlapping sync calls share one run, and shutdown waits for it and closes the database', async () => {
+    const { a, relay } = await pairOfComputers();
+    await a.createProfile('Ali', 'tulip');
+    await a.syncNow();
+    const spy = vi.spyOn(relay, 'list');
+    await a.syncNow();
+    const one = spy.mock.calls.length;
+    spy.mockClear();
+    const [r1, r2] = await Promise.all([a.syncNow(), a.syncNow()]);
+    expect(r1).toBe(r2);
+    expect(spy.mock.calls.length).toBe(one);
+    const pending = a.syncNow();
+    await a.shutdown();
+    expect((await pending)?.status).toBe('synced');
+    await expect(a.store.allEvents()).rejects.toThrow();
+  });
 });
