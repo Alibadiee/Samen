@@ -54,6 +54,7 @@ export interface ProfileState {
   xpByDay: Record<string, number>;
   practisedDays: Set<string>;
   minutesByDay: Record<string, number>;
+  /** Keyed by "<unitId>/<lessonId>": lesson ids repeat across units. */
   lessons: Record<string, { unitId: string; bestScore: number; completions: number; lastWall: number }>;
   attemptsBySkill: Record<Skill, { count: number; scoreSum: number }>;
   errorTagCounts: Record<string, number>;
@@ -136,8 +137,10 @@ export function foldProfile(profileId: string, allEvents: SamenEvent[], upToHlc?
         state.placementHistory.push({ eventId: e.id, wall, payload: e.payload });
         break;
       case 'lessonCompleted': {
-        const prev = state.lessons[e.payload.lessonId];
-        state.lessons[e.payload.lessonId] = {
+        // Lesson ids repeat across units (les-1…), so the key includes the unit.
+        const key = `${e.payload.unitId}/${e.payload.lessonId}`;
+        const prev = state.lessons[key];
+        state.lessons[key] = {
           unitId: e.payload.unitId,
           bestScore: Math.max(prev?.bestScore ?? 0, e.payload.score),
           completions: (prev?.completions ?? 0) + 1,
