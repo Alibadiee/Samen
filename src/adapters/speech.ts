@@ -1,0 +1,519 @@
+import { normalizeAnswer, stripAccents, tokenize } from '../content/text';
+import { levenshtein } from '../learn/checker';
+
+/**
+ * Speech: text-to-speech for listening practice and speech-to-text for speaking practice.
+ * Default is the browser's own Web Speech (free, quality depends on the browser and installed voices).
+ * With a key, Azure (neural Dutch voices, recognition with optional pronunciation scores) or OpenAI can be used.
+ * Without any of these the app still works: listening items show the text after a reveal, speaking is self-rated.
+ */
+
+export type VoiceGender = 'female' | 'male';
+type Fetch = typeof fetch;
+
+export interface TtsAdapter {
+  readonly name: 'webspeech' | 'azure' | 'openai' | 'silent';
+  available(): boolean;
+  speak(text: string, opts?: { voice?: VoiceGender; rate?: number }): Promise<void>;
+  stop(): void;
+}
+
+export interface WordScore {
+  word: string;
+  /** 0 to 100. */
+  accuracy: number;
+  error: 'none' | 'mispronounced' | 'omitted' | 'inserted';
+}
+
+export interface SpeechResult {
+  text: string;
+  /** Scores 0 to 100. From Azure pronunciation assessment when the service returns it, otherwise from word matching. */
+  pronunciation: { accuracy: number; fluency: number | undefined; completeness: number; words: WordScore[]; source: 'azure' | 'wordMatch' } | undefined;
+}
+
+export interface SttAdapter {
+  readonly name: 'webspeech' | 'azure' | 'openai' | 'none';
+  available(): boolean;
+  /** Recorded audio (16 kHz mono WAV from the app's recorder). Not used by Web Speech, which listens live. */
+  transcribe?(audio: Blob, opts?: { expected?: string }): Promise<SpeechResult>;
+  /** Live recognition from the microphone (Web Speech only). */
+  listen?(opts?: { expected?: string; maxMs?: number }): Promise<SpeechResult>;
+}
+
+export class SpeechError extends Error {
+  constructor(
+    message: string,
+    readonly reason: 'auth' | 'network' | 'unsupported' | 'noSpeech' | 'limit',
+  ) {
+    super(message);
+  }
+}
+
+// ---------- word matching (fallback pronunciation score) ----------
+
+/** Align what was heard with what was expected, word by word. Close words (one letter off) count as mispronounced. */
+export function wordMatch(expected: string, heard: string): NonNullable<SpeechResult['pronunciation']> {
+  const exp = tokenize(expected).map(stripAccents);
+  const got = tokenize(heard).map(stripAccents);
+  const n = exp.length;
+  const m = got.length;
+  // LCS-style alignment with near-matches.
+  const sim = (a: string, b: string) => (a === b ? 1 : levenshtein(a, b) <= Math.max(1, Math.floor(a.length / 5)) ? 0.6 : 0);
+  const dp = Array.from({ length: n + 1 }, () => new Array<number>(m + 1).fill(0));
+  for (let i = 1; i <= n; i++) for (let j = 1; j <= m; j++) dp[i]![j] = Math.max(dp[i - 1]![j]!, dp[i]![j - 1]!, dp[i - 1]![j - 1]! + sim(exp[i - 1]!, got[j - 1]!));
+  const words: WordScore[] = [];
+  let i = n;
+  let j = m;
+  while (i > 0 || j > 0) {
+    if (i > 0 && j > 0 && sim(exp[i - 1]!, got[j - 1]!) > 0 && dp[i]![j] === dp[i - 1]![j - 1]! + sim(exp[i - 1]!, got[j - 1]!)) {
+      const s = sim(exp[i - 1]!, got[j - 1]!);
+      words.unshift({ word: exp[i - 1]!, accuracy: s === 1 ? 100 : 60, error: s === 1 ? 'none' : 'mispronounced' });
+      i--;
+      j--;
+    } else if (i > 0 && (j === 0 || dp[i - 1]![j]! >= dp[i]![j - 1]!)) {
+      words.unshift({ word: exp[i - 1]!, accuracy: 0, error: 'omitted' });
+      i--;
+    } else {
+      words.unshift({ word: got[j - 1]!, accuracy: 0, error: 'inserted' });
+      j--;
+    }
+  }
+  const expectedWords = words.filter((w) => w.error !== 'inserted');
+  const accuracy = expectedWords.length ? expectedWords.reduce((a, w) => a + w.accuracy, 0) / expectedWords.length : 0;
+  const completeness = expectedWords.length ? (100 * expectedWords.filter((w) => w.error !== 'omitted').length) / expectedWords.length : 0;
+  return { accuracy: Math.round(accuracy), fluency: undefined, completeness: Math.round(completeness), words, source: 'wordMatch' };
+}
+
+// ---------- WAV ----------
+
+/** 16-bit PCM mono WAV, the format Azure's short-audio endpoint and OpenAI both accept. */
+export function encodeWav(samples: Float32Array, sampleRate: number): Blob {
+  const buffer = new ArrayBuffer(44 + samples.length * 2);
+  const v = new DataView(buffer);
+  const str = (o: number, s: string) => [...s].forEach((c, k) => v.setUint8(o + k, c.charCodeAt(0)));
+  str(0, 'RIFF');
+  v.setUint32(4, 36 + samples.length * 2, true);
+  str(8, 'WAVE');
+  str(12, 'fmt ');
+  v.setUint32(16, 16, true);
+  v.setUint16(20, 1, true);
+  v.setUint16(22, 1, true);
+  v.setUint32(24, sampleRate, true);
+  v.setUint32(28, sampleRate * 2, true);
+  v.setUint16(32, 2, true);
+  v.setUint16(34, 16, true);
+  str(36, 'data');
+  v.setUint32(40, samples.length * 2, true);
+  for (let k = 0; k < samples.length; k++) {
+    const s = Math.max(-1, Math.min(1, samples[k]!));
+    v.setInt16(44 + k * 2, s < 0 ? s * 0x8000 : s * 0x7fff, true);
+  }
+  return new Blob([buffer], { type: 'audio/wav' });
+}
+
+/** Downsample to 16 kHz by averaging. */
+export function downsample(samples: Float32Array, from: number, to = 16000): Float32Array {
+  if (from === to) return samples;
+  const ratio = from / to;
+  const out = new Float32Array(Math.floor(samples.length / ratio));
+  for (let k = 0; k < out.length; k++) {
+    const start = Math.floor(k * ratio);
+    const end = Math.min(samples.length, Math.floor((k + 1) * ratio));
+    let sum = 0;
+    for (let x = start; x < end; x++) sum += samples[x]!;
+    out[k] = sum / Math.max(1, end - start);
+  }
+  return out;
+}
+
+// ---------- audio playback ----------
+
+export interface AudioPlayer {
+  play(blob: Blob, rate: number): Promise<void>;
+  stop(): void;
+}
+
+export function browserAudioPlayer(): AudioPlayer {
+  let current: HTMLAudioElement | undefined;
+  return {
+    play(blob, rate) {
+      this.stop();
+      const url = URL.createObjectURL(blob);
+      const a = new Audio(url);
+      a.playbackRate = rate;
+      current = a;
+      return new Promise((resolve, reject) => {
+        a.onended = () => {
+          URL.revokeObjectURL(url);
+          resolve();
+        };
+        a.onerror = () => reject(new SpeechError('Could not play the audio.', 'unsupported'));
+        a.play().catch(reject);
+      });
+    },
+    stop() {
+      current?.pause();
+      current = undefined;
+    },
+  };
+}
+
+/** Small cache so replaying a sentence doesn't call the service again. */
+class BlobCache {
+  private map = new Map<string, Blob>();
+  constructor(private readonly max = 200) {}
+  get(k: string) {
+    const b = this.map.get(k);
+    if (b) {
+      this.map.delete(k);
+      this.map.set(k, b);
+    }
+    return b;
+  }
+  set(k: string, b: Blob) {
+    this.map.set(k, b);
+    if (this.map.size > this.max) this.map.delete(this.map.keys().next().value!);
+  }
+}
+
+// ---------- Web Speech ----------
+
+export class WebSpeechTts implements TtsAdapter {
+  readonly name = 'webspeech' as const;
+  constructor(private readonly synth: SpeechSynthesis | undefined = typeof speechSynthesis === 'undefined' ? undefined : speechSynthesis) {}
+
+  private voices(): SpeechSynthesisVoice[] {
+    return (this.synth?.getVoices() ?? []).filter((v) => v.lang.toLowerCase().replace('_', '-').startsWith('nl'));
+  }
+
+  available(): boolean {
+    return this.voices().length > 0;
+  }
+
+  speak(text: string, opts: { voice?: VoiceGender; rate?: number } = {}): Promise<void> {
+    const synth = this.synth;
+    const voices = this.voices();
+    if (!synth || !voices.length) return Promise.reject(new SpeechError('No Dutch voice in this browser. Install one or add a speech key in Settings.', 'unsupported'));
+    const nl = voices.filter((v) => /nl-NL/i.test(v.lang));
+    const pool = nl.length ? nl : voices;
+    const female = /female|fenna|colette|xander|claire|ellen|anna/i;
+    const pick = opts.voice === 'male' ? pool.find((v) => !female.test(v.name)) : pool.find((v) => female.test(v.name));
+    synth.cancel();
+    const u = new SpeechSynthesisUtterance(text);
+    u.lang = 'nl-NL';
+    u.voice = pick ?? pool[0]!;
+    u.rate = opts.rate ?? 1;
+    return new Promise((resolve, reject) => {
+      u.onend = () => resolve();
+      u.onerror = (e) => (e.error === 'interrupted' || e.error === 'canceled' ? resolve() : reject(new SpeechError(`Speech failed: ${e.error}`, 'unsupported')));
+      synth.speak(u);
+    });
+  }
+
+  stop(): void {
+    this.synth?.cancel();
+  }
+}
+
+interface RecognitionLike {
+  lang: string;
+  interimResults: boolean;
+  maxAlternatives: number;
+  start(): void;
+  stop(): void;
+  onresult: ((e: { results: ArrayLike<ArrayLike<{ transcript: string; confidence: number }>> }) => void) | null;
+  onerror: ((e: { error: string }) => void) | null;
+  onend: (() => void) | null;
+}
+
+export class WebSpeechStt implements SttAdapter {
+  readonly name = 'webspeech' as const;
+  constructor(private readonly make: (() => RecognitionLike) | undefined = browserRecognition()) {}
+
+  available(): boolean {
+    return Boolean(this.make);
+  }
+
+  listen(opts: { expected?: string; maxMs?: number } = {}): Promise<SpeechResult> {
+    if (!this.make) return Promise.reject(new SpeechError('This browser has no speech recognition. Use Chrome or Edge, or add a speech key.', 'unsupported'));
+    const rec = this.make();
+    rec.lang = 'nl-NL';
+    rec.interimResults = false;
+    rec.maxAlternatives = 3;
+    return new Promise((resolve, reject) => {
+      let done = false;
+      const timer = setTimeout(() => rec.stop(), opts.maxMs ?? 15_000);
+      rec.onresult = (e) => {
+        done = true;
+        clearTimeout(timer);
+        const alts = Array.from(e.results[0] ?? []);
+        // With an expected sentence, take the alternative closest to it (recognisers often hear learners "almost right").
+        const best = opts.expected ? alts.sort((a, b) => wordMatch(opts.expected!, b.transcript).accuracy - wordMatch(opts.expected!, a.transcript).accuracy)[0] : alts[0];
+        const text = best?.transcript ?? '';
+        resolve({ text, pronunciation: opts.expected ? wordMatch(opts.expected, text) : undefined });
+      };
+      rec.onerror = (e) => {
+        clearTimeout(timer);
+        done = true;
+        reject(new SpeechError(e.error === 'no-speech' ? 'No speech heard.' : e.error === 'not-allowed' ? 'Microphone access was blocked.' : `Recognition failed: ${e.error}`, e.error === 'no-speech' ? 'noSpeech' : 'unsupported'));
+      };
+      rec.onend = () => {
+        clearTimeout(timer);
+        if (!done) reject(new SpeechError('No speech heard.', 'noSpeech'));
+      };
+      rec.start();
+    });
+  }
+}
+
+function browserRecognition(): (() => RecognitionLike) | undefined {
+  if (typeof window === 'undefined') return undefined;
+  const w = window as unknown as { SpeechRecognition?: new () => RecognitionLike; webkitSpeechRecognition?: new () => RecognitionLike };
+  const Ctor = w.SpeechRecognition ?? w.webkitSpeechRecognition;
+  return Ctor ? () => new Ctor() : undefined;
+}
+
+// ---------- Azure ----------
+
+export const AZURE_VOICES: Record<VoiceGender, string> = { female: 'nl-NL-FennaNeural', male: 'nl-NL-MaartenNeural' };
+
+function escapeXml(s: string): string {
+  return s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;').replace(/'/g, '&apos;');
+}
+
+function httpError(status: number, service: string): SpeechError {
+  if (status === 401 || status === 403) return new SpeechError(`${service} rejected the key. Check key and region in Settings.`, 'auth');
+  if (status === 429) return new SpeechError(`${service} rate limit reached.`, 'limit');
+  return new SpeechError(`${service} error ${status}.`, 'network');
+}
+
+export class AzureTts implements TtsAdapter {
+  readonly name = 'azure' as const;
+  private cache = new BlobCache();
+  constructor(
+    private readonly cfg: { key: string; region: string },
+    private readonly player: AudioPlayer,
+    private readonly fetchFn: Fetch = (...a) => fetch(...a),
+  ) {}
+
+  available(): boolean {
+    return true;
+  }
+
+  async synth(text: string, voice: VoiceGender = 'female'): Promise<Blob> {
+    const k = `${voice}|${text}`;
+    const hit = this.cache.get(k);
+    if (hit) return hit;
+    const ssml = `<speak version="1.0" xml:lang="nl-NL"><voice name="${AZURE_VOICES[voice]}">${escapeXml(text)}</voice></speak>`;
+    let res: Response;
+    try {
+      res = await this.fetchFn(`https://${this.cfg.region}.tts.speech.microsoft.com/cognitiveservices/v1`, {
+        method: 'POST',
+        headers: { 'Ocp-Apim-Subscription-Key': this.cfg.key, 'Content-Type': 'application/ssml+xml', 'X-Microsoft-OutputFormat': 'audio-24khz-48kbitrate-mono-mp3' },
+        body: ssml,
+      });
+    } catch {
+      throw new SpeechError('Could not reach Azure speech.', 'network');
+    }
+    if (!res.ok) throw httpError(res.status, 'Azure speech');
+    const blob = await res.blob();
+    this.cache.set(k, blob);
+    return blob;
+  }
+
+  async speak(text: string, opts: { voice?: VoiceGender; rate?: number } = {}): Promise<void> {
+    await this.player.play(await this.synth(text, opts.voice), opts.rate ?? 1);
+  }
+
+  stop(): void {
+    this.player.stop();
+  }
+}
+
+interface AzureSttResponse {
+  RecognitionStatus: string;
+  DisplayText?: string;
+  NBest?: {
+    Display: string;
+    AccuracyScore?: number;
+    FluencyScore?: number;
+    CompletenessScore?: number;
+    PronScore?: number;
+    PronunciationAssessment?: { AccuracyScore: number; FluencyScore: number; CompletenessScore: number };
+    Words?: { Word: string; AccuracyScore?: number; ErrorType?: string; PronunciationAssessment?: { AccuracyScore: number; ErrorType: string } }[];
+  }[];
+}
+
+/**
+ * Azure short-audio recognition (up to 60 s), nl-NL. With an expected sentence it asks for pronunciation assessment.
+ * Whether Azure scores Dutch pronunciation has not been confirmed: if the response has no scores, word matching is used.
+ */
+export class AzureStt implements SttAdapter {
+  readonly name = 'azure' as const;
+  constructor(
+    private readonly cfg: { key: string; region: string },
+    private readonly fetchFn: Fetch = (...a) => fetch(...a),
+  ) {}
+
+  available(): boolean {
+    return true;
+  }
+
+  async transcribe(audio: Blob, opts: { expected?: string } = {}): Promise<SpeechResult> {
+    const headers: Record<string, string> = { 'Ocp-Apim-Subscription-Key': this.cfg.key, 'Content-Type': 'audio/wav; codecs=audio/pcm; samplerate=16000', Accept: 'application/json' };
+    if (opts.expected) {
+      const pa = { ReferenceText: opts.expected, GradingSystem: 'HundredMark', Granularity: 'Word', Dimension: 'Comprehensive', EnableMiscue: true };
+      headers['Pronunciation-Assessment'] = btoa(unescape(encodeURIComponent(JSON.stringify(pa))));
+    }
+    let res: Response;
+    try {
+      res = await this.fetchFn(`https://${this.cfg.region}.stt.speech.microsoft.com/speech/recognition/conversation/cognitiveservices/v1?language=nl-NL&format=detailed`, { method: 'POST', headers, body: audio });
+    } catch {
+      throw new SpeechError('Could not reach Azure speech.', 'network');
+    }
+    if (!res.ok) throw httpError(res.status, 'Azure speech');
+    const json = (await res.json()) as AzureSttResponse;
+    if (json.RecognitionStatus === 'NoMatch' || json.RecognitionStatus === 'InitialSilenceTimeout') throw new SpeechError('No speech heard.', 'noSpeech');
+    if (json.RecognitionStatus !== 'Success') throw new SpeechError(`Recognition failed: ${json.RecognitionStatus}`, 'network');
+    const best = json.NBest?.[0];
+    const text = best?.Display ?? json.DisplayText ?? '';
+    if (!opts.expected) return { text, pronunciation: undefined };
+    const acc = best?.PronunciationAssessment?.AccuracyScore ?? best?.AccuracyScore;
+    if (best && acc !== undefined) {
+      const words: WordScore[] = (best.Words ?? []).map((w) => {
+        const e = (w.PronunciationAssessment?.ErrorType ?? w.ErrorType ?? 'None').toLowerCase();
+        return {
+          word: w.Word,
+          accuracy: Math.round(w.PronunciationAssessment?.AccuracyScore ?? w.AccuracyScore ?? 0),
+          error: e === 'mispronunciation' ? 'mispronounced' : e === 'omission' ? 'omitted' : e === 'insertion' ? 'inserted' : 'none',
+        };
+      });
+      return {
+        text,
+        pronunciation: {
+          accuracy: Math.round(acc),
+          fluency: best.PronunciationAssessment?.FluencyScore ?? best.FluencyScore,
+          completeness: Math.round(best.PronunciationAssessment?.CompletenessScore ?? best.CompletenessScore ?? 0),
+          words,
+          source: 'azure',
+        },
+      };
+    }
+    return { text, pronunciation: wordMatch(opts.expected, text) };
+  }
+}
+
+// ---------- OpenAI ----------
+
+export const OPENAI_MODELS = { tts: 'gpt-4o-mini-tts', stt: 'gpt-transcribe' };
+const OPENAI_VOICES: Record<VoiceGender, string> = { female: 'coral', male: 'ash' };
+
+export class OpenAiTts implements TtsAdapter {
+  readonly name = 'openai' as const;
+  private cache = new BlobCache();
+  constructor(
+    private readonly apiKey: string,
+    private readonly player: AudioPlayer,
+    private readonly fetchFn: Fetch = (...a) => fetch(...a),
+    private readonly model = OPENAI_MODELS.tts,
+  ) {}
+
+  available(): boolean {
+    return true;
+  }
+
+  async synth(text: string, voice: VoiceGender = 'female'): Promise<Blob> {
+    const k = `${voice}|${text}`;
+    const hit = this.cache.get(k);
+    if (hit) return hit;
+    let res: Response;
+    try {
+      res = await this.fetchFn('https://api.openai.com/v1/audio/speech', {
+        method: 'POST',
+        headers: { Authorization: `Bearer ${this.apiKey}`, 'Content-Type': 'application/json' },
+        body: JSON.stringify({ model: this.model, voice: OPENAI_VOICES[voice], input: text, response_format: 'mp3', instructions: 'Speak standard Netherlands Dutch, clearly, at a natural pace.' }),
+      });
+    } catch {
+      throw new SpeechError('Could not reach OpenAI.', 'network');
+    }
+    if (!res.ok) throw httpError(res.status, 'OpenAI');
+    const blob = await res.blob();
+    this.cache.set(k, blob);
+    return blob;
+  }
+
+  async speak(text: string, opts: { voice?: VoiceGender; rate?: number } = {}): Promise<void> {
+    await this.player.play(await this.synth(text, opts.voice), opts.rate ?? 1);
+  }
+
+  stop(): void {
+    this.player.stop();
+  }
+}
+
+export class OpenAiStt implements SttAdapter {
+  readonly name = 'openai' as const;
+  constructor(
+    private readonly apiKey: string,
+    private readonly fetchFn: Fetch = (...a) => fetch(...a),
+    private readonly model = OPENAI_MODELS.stt,
+  ) {}
+
+  available(): boolean {
+    return true;
+  }
+
+  private form(audio: Blob, withLanguage: boolean): FormData {
+    const f = new FormData();
+    f.append('file', audio, 'speech.wav');
+    f.append('model', this.model);
+    // Newer models take a list of languages, older ones a single language code.
+    if (withLanguage) f.append(this.model === 'gpt-transcribe' ? 'languages[]' : 'language', 'nl');
+    return f;
+  }
+
+  async transcribe(audio: Blob, opts: { expected?: string } = {}): Promise<SpeechResult> {
+    const send = (withLanguage: boolean) =>
+      this.fetchFn('https://api.openai.com/v1/audio/transcriptions', { method: 'POST', headers: { Authorization: `Bearer ${this.apiKey}` }, body: this.form(audio, withLanguage) });
+    let res: Response;
+    try {
+      res = await send(true);
+      // If the language field is refused, try once without it (the model then detects the language itself).
+      if (res.status === 400) res = await send(false);
+    } catch {
+      throw new SpeechError('Could not reach OpenAI.', 'network');
+    }
+    if (!res.ok) throw httpError(res.status, 'OpenAI');
+    const json = (await res.json()) as { text?: string };
+    const text = (json.text ?? '').trim();
+    if (!text) throw new SpeechError('No speech heard.', 'noSpeech');
+    return { text, pronunciation: opts.expected ? wordMatch(opts.expected, text) : undefined };
+  }
+}
+
+// ---------- test and offline doubles ----------
+
+export class SilentTts implements TtsAdapter {
+  readonly name = 'silent' as const;
+  readonly spoken: string[] = [];
+  available(): boolean {
+    return false;
+  }
+  speak(text: string): Promise<void> {
+    this.spoken.push(text);
+    return Promise.resolve();
+  }
+  stop(): void {}
+}
+
+export class NoStt implements SttAdapter {
+  readonly name = 'none' as const;
+  available(): boolean {
+    return false;
+  }
+}
+
+/** Speaking answers without recognition are self-rated: compare these to decide "said it right". */
+export function selfCheckText(expected: string): string {
+  return normalizeAnswer(expected);
+}
