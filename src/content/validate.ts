@@ -1,0 +1,230 @@
+import { CORE_WORDS } from './coreWords';
+import { Unit, type Exercise, type LexemeEntry } from './schema';
+import { tokenize } from './text';
+
+export interface ContentIssue {
+  unitId: string;
+  severity: 'error' | 'warning';
+  where: string;
+  message: string;
+}
+
+/** Every inflected form a lexeme entry licenses. Regular verb present forms are derived. */
+export function lexemeForms(l: LexemeEntry): string[] {
+  const forms = new Set<string>([...tokenize(l.lemma)]);
+  if (l.plural) tokenize(l.plural).forEach((t) => forms.add(t));
+  if (l.verb) {
+    const v = l.verb;
+    for (const f of [v.present3, v.pastSg, v.pastPl, v.participle]) tokenize(f).forEach((t) => forms.add(t));
+    // Stem: the present 3rd person without final t (werkt -> werk), plus the infinitive.
+    const p3 = tokenize(v.present3).at(-1) ?? '';
+    const stem = p3.endsWith('t') ? p3.slice(0, -1) : p3;
+    if (stem) {
+      forms.add(stem);
+      forms.add(`${stem}t`);
+    }
+    if (v.separablePrefix) forms.add(v.separablePrefix.toLowerCase());
+  }
+  if (l.pos === 'adj') {
+    const a = l.lemma.toLowerCase();
+    // Inflected and comparative forms are hard to derive perfectly; accept the common patterns.
+    for (const suf of ['e', 'er', 'ere', 'st', 'ste']) forms.add(a + suf);
+    const doubled = a + a.at(-1);
+    for (const suf of ['e', 'er', 'ere']) forms.add(doubled + suf);
+  }
+  if (l.pos === 'noun') {
+    const a = l.lemma.toLowerCase();
+    for (const suf of ['je', 'tje', 'pje', 'etje', 'jes', 'tjes']) forms.add(a + suf);
+  }
+  return [...forms];
+}
+
+/** All Dutch text a learner sees in a unit, with where it came from. */
+export function dutchTexts(u: Unit): { where: string; text: string; kind: 'core' | 'reading' }[] {
+  const out: { where: string; text: string; kind: 'core' | 'reading' }[] = [];
+  u.dialogue.lines.forEach((l, i) => out.push({ where: `dialogue line ${i + 1}`, text: l.nl, kind: 'core' }));
+  for (const r of u.readings) out.push({ where: `reading ${r.id}`, text: r.text, kind: 'reading' });
+  for (const e of u.exercises) out.push({ where: `exercise ${e.id}`, text: exerciseDutch(e), kind: 'core' });
+  for (const g of u.grammar) g.examples.forEach((x) => out.push({ where: `grammar ${g.id}`, text: x.nl, kind: 'core' }));
+  u.roleplay.script.forEach((s, i) => out.push({ where: `roleplay ${i + 1}`, text: `${s.partner} ${s.expected.join(' ')}`, kind: 'core' }));
+  return out;
+}
+
+function exerciseDutch(e: Exercise): string {
+  switch (e.kind) {
+    case 'gapFill':
+      return `${e.text.replace(/___/g, ' ')} ${e.gaps.map((g) => g[0]).join(' ')}`;
+    case 'wordOrder':
+    case 'conjugate':
+    case 'translate':
+    case 'dictation':
+      return e.answers[0]!;
+    case 'transform':
+      return `${e.source} ${e.answers[0]}`;
+    case 'errorSpot':
+      return e.answers[0]!;
+    case 'multipleChoice':
+      return '';
+    case 'listenChoose':
+      return e.audioText;
+    case 'dialogueComplete':
+      return `${e.lines.map((l) => l.nl).join(' ')} ${e.answers[0]}`;
+    case 'shadowing':
+      return e.text;
+    case 'minimalPair':
+      return e.pair.join(' ');
+    case 'speakAnswer':
+      return `${e.question} ${e.answers[0]}`;
+  }
+}
+
+export interface ValidateOptions {
+  /** Lowercased spelling dictionary (OpenTaal). If absent, spelling is not checked. */
+  dictionary?: Set<string>;
+  /** Lexicons of earlier units, for the vocabulary rule. */
+  earlierLexicon?: LexemeEntry[];
+  /** Max share of unknown word tokens allowed in core material and in readings. */
+  maxUnknownCore?: number;
+  maxUnknownReading?: number;
+}
+
+export function validateUnit(raw: unknown, opts: ValidateOptions = {}): { unit: Unit | null; issues: ContentIssue[] } {
+  const issues: ContentIssue[] = [];
+  const id = (raw as { id?: string })?.id ?? '?';
+  const parsed = Unit.safeParse(raw);
+  if (!parsed.success) {
+    for (const iss of parsed.error.issues.slice(0, 50)) {
+      issues.push({ unitId: id, severity: 'error', where: iss.path.join('.'), message: iss.message });
+    }
+    return { unit: null, issues };
+  }
+  const u = parsed.data;
+  const err = (where: string, message: string) => issues.push({ unitId: u.id, severity: 'error', where, message });
+  const warn = (where: string, message: string) => issues.push({ unitId: u.id, severity: 'warning', where, message });
+
+  if (u.id !== `u${String(u.number).padStart(2, '0')}`) err('id', 'id must match number');
+
+  // Ids unique inside the unit.
+  const ids = new Map<string, string>();
+  const reg = (localId: string, what: string) => {
+    if (ids.has(localId)) err(what, `duplicate id "${localId}" (also used by ${ids.get(localId)})`);
+    ids.set(localId, what);
+  };
+  u.lexicon.forEach((l) => reg(l.id, `lexeme ${l.lemma}`));
+  u.grammar.forEach((g) => reg(g.id, 'grammar'));
+  reg(u.dialogue.id, 'dialogue');
+  u.readings.forEach((r) => reg(r.id, 'reading'));
+  u.writing.forEach((w) => reg(w.id, 'writing'));
+  reg(u.roleplay.id, 'roleplay');
+  u.exercises.forEach((e) => reg(e.id, `exercise (${e.kind})`));
+  u.lessons.forEach((l) => reg(l.id, 'lesson'));
+  u.canDo.forEach((c) => reg(c.id, 'canDo'));
+
+  // Lemmas unique (case-insensitive) within the unit and not re-taught from earlier units.
+  const lemmaSeen = new Set<string>();
+  const earlierLemmas = new Set((opts.earlierLexicon ?? []).map((l) => `${l.lemma.toLowerCase()}|${l.pos}`));
+  for (const l of u.lexicon) {
+    const k = `${l.lemma.toLowerCase()}|${l.pos}`;
+    if (lemmaSeen.has(k)) err(`lexeme ${l.lemma}`, 'lemma listed twice');
+    if (earlierLemmas.has(k)) warn(`lexeme ${l.lemma}`, 'already taught in an earlier unit');
+    lemmaSeen.add(k);
+  }
+
+  // Lessons reference real items; every exercise appears in some lesson or the unit test.
+  const exerciseIds = new Set(u.exercises.map((e) => e.id));
+  const used = new Set<string>();
+  for (const lesson of u.lessons) {
+    for (const s of lesson.steps) {
+      if (!ids.has(s) || ids.get(s) === 'lesson' || ids.get(s) === 'canDo' || ids.get(s)?.startsWith('lexeme')) err(`lesson ${lesson.id}`, `step "${s}" is not a dialogue, grammar point, reading, writing task, roleplay or exercise`);
+      used.add(s);
+    }
+  }
+  for (const t of u.unitTest) {
+    if (!exerciseIds.has(t)) err('unitTest', `"${t}" is not an exercise`);
+    used.add(t);
+  }
+  for (const e of u.exercises) if (!used.has(e.id)) warn(`exercise ${e.id}`, 'not used in any lesson or the unit test');
+  for (const item of [u.dialogue.id, ...u.grammar.map((g) => g.id), ...u.readings.map((r) => r.id), ...u.writing.map((w) => w.id), u.roleplay.id]) {
+    if (!used.has(item)) err(item, 'not used in any lesson');
+  }
+  const lessonTypes = new Set(u.lessons.map((l) => l.type));
+  for (const t of ['dialogue', 'words', 'grammar', 'readListen', 'write', 'speak'] as const) if (!lessonTypes.has(t)) err('lessons', `missing a ${t} lesson`);
+
+  // Unit test covers the skills; the unit as a whole has enough of each kind.
+  const testSkills = new Set(u.exercises.filter((e) => u.unitTest.includes(e.id)).map((e) => e.skill));
+  if (testSkills.size < 4) err('unitTest', `covers only ${[...testSkills].join(', ')}; needs at least 4 skills`);
+  const bySkill = (s: string) => u.exercises.filter((e) => e.skill === s).length;
+  for (const s of ['listening', 'speaking', 'reading', 'writing', 'grammar']) if (bySkill(s) < 4) warn('exercises', `only ${bySkill(s)} ${s} exercises`);
+  const kinds = new Set(u.exercises.map((e) => e.kind));
+  if (kinds.size < 9) warn('exercises', `only ${kinds.size} exercise kinds used; aim for 10 or more`);
+
+  // Dialogue speakers exist.
+  const speakers = new Set(u.dialogue.speakers.map((s) => s.name));
+  u.dialogue.lines.forEach((l, i) => !speakers.has(l.speaker) && err(`dialogue line ${i + 1}`, `unknown speaker ${l.speaker}`));
+  for (const q of [...u.dialogue.questions, ...u.readings.flatMap((r) => r.questions)]) {
+    if (q.correct >= q.options.length) err(`question ${q.id}`, 'correct index out of range');
+  }
+  for (const w of u.writing) if (w.minWords >= w.maxWords) err(`writing ${w.id}`, 'minWords must be below maxWords');
+
+  // Nouns of the same lemma must not disagree on article between units.
+  for (const l of u.lexicon) {
+    const prev = (opts.earlierLexicon ?? []).find((p) => p.pos === 'noun' && l.pos === 'noun' && p.lemma.toLowerCase() === l.lemma.toLowerCase());
+    if (prev && prev.article !== l.article) err(`lexeme ${l.lemma}`, `article ${l.article} disagrees with earlier unit (${prev.article})`);
+    const rule = articleRule(l);
+    if (rule && rule !== l.article) warn(`lexeme ${l.lemma}`, `ending suggests "${rule}"; check the article`);
+  }
+
+  // Spelling against OpenTaal; names (capitalised in the text) and lexicon forms are allowed.
+  const known = new Set<string>(CORE_WORDS);
+  for (const l of [...(opts.earlierLexicon ?? []), ...u.lexicon]) lexemeForms(l).forEach((f) => known.add(f));
+  const names = new Set<string>([...speakers].map((s) => s.toLowerCase()));
+  const texts = dutchTexts(u);
+  for (const t of texts) for (const m of t.text.matchAll(/(?<![.!?]\s|^)\b([A-Z][a-zà-ÿ]+)/g)) names.add(m[1]!.toLowerCase());
+  if (opts.dictionary) {
+    const bad = new Map<string, string>();
+    for (const t of texts) {
+      for (const tok of tokenize(t.text)) {
+        if (names.has(tok) || known.has(tok)) continue;
+        if (!opts.dictionary.has(tok) && !tok.includes("'") && !tok.includes('-')) bad.set(tok, t.where);
+      }
+    }
+    for (const [tok, where] of bad) warn(where, `"${tok}" is not in the OpenTaal word list (typo?)`);
+  }
+
+  // Vocabulary rule: core material should use mostly words that are taught or already known.
+  const unknownShare = (kind: 'core' | 'reading') => {
+    let total = 0;
+    const unknown = new Map<string, number>();
+    for (const t of texts.filter((x) => x.kind === kind)) {
+      for (const tok of tokenize(t.text)) {
+        total++;
+        if (!known.has(tok) && !names.has(tok)) unknown.set(tok, (unknown.get(tok) ?? 0) + 1);
+      }
+    }
+    const n = [...unknown.values()].reduce((a, b) => a + b, 0);
+    return { share: total ? n / total : 0, top: [...unknown.entries()].sort((a, b) => b[1] - a[1]).slice(0, 25).map(([w]) => w) };
+  };
+  const levelSlack = { 'A1.2': 0, 'A2.1': 0.02, 'A2.2': 0.04, B1: 0.06 }[u.level];
+  const core = unknownShare('core');
+  const maxCore = (opts.maxUnknownCore ?? 0.22) + levelSlack;
+  if (core.share > maxCore) warn('vocabulary', `${Math.round(core.share * 100)}% of words in core material are not taught or assumed known (limit ${Math.round(maxCore * 100)}%). Most frequent: ${core.top.join(', ')}`);
+  const reading = unknownShare('reading');
+  const maxReading = (opts.maxUnknownReading ?? 0.3) + levelSlack;
+  if (reading.share > maxReading) warn('vocabulary', `${Math.round(reading.share * 100)}% of words in readings are not taught or glossed (limit ${Math.round(maxReading * 100)}%). Most frequent: ${reading.top.join(', ')}`);
+
+  return { unit: u, issues };
+}
+
+/** Article rules that hold without exception for these endings. */
+export function articleRule(l: LexemeEntry): 'de' | 'het' | null {
+  if (l.pos !== 'noun') return null;
+  const w = l.lemma.toLowerCase();
+  if (/(je|tje|pje|kje)$/.test(w) && w.length > 4) return 'het';
+  if (/(heid|ing|teit|tie|sie|ij|nis|schap|ster|euse|ica)$/.test(w) && !/^(het)/.test(w)) {
+    // -nis and -schap have well-known het exceptions (het getuigenis, het landschap, het gezelschap); don't assert those.
+    if (/(nis|schap)$/.test(w)) return null;
+    return 'de';
+  }
+  if (/isme$/.test(w)) return 'het';
+  return null;
+}
