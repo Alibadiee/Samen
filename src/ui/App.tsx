@@ -1,44 +1,168 @@
-import { useEffect, useState } from 'react';
+import { useCallback, useEffect, useMemo, useState } from 'react';
+import { KeyStore, type KeyValueStorage } from '../adapters/keys';
+import { OfflineLlm } from '../adapters/llm';
+import { buildAdapters, type Adapters } from '../adapters/registry';
+import { WebSpeechStt, WebSpeechTts } from '../adapters/speech';
+import { Learning } from '../app/learning';
 import type { SamenService } from '../app/service';
-import { localDay } from '../core/days';
-import { profileStreak } from '../core/fold';
-import { BackupPanel } from './screens/BackupPanel';
-import { ConflictCenter } from './screens/ConflictCenter';
+import { UNITS } from '../content/load';
+import { Notice } from './components/bits';
+import { AppContext, type AppCtx, type Route } from './context';
+import { Coop } from './screens/Coop';
+import { Home } from './screens/Home';
+import { LessonRunner } from './screens/LessonRunner';
+import { Placement } from './screens/Placement';
 import { ProfilePicker } from './screens/ProfilePicker';
-import { SyncSettings } from './screens/SyncSettings';
+import { Report } from './screens/Report';
+import { SessionRunner } from './screens/SessionRunner';
+import { Settings } from './screens/Settings';
+import { Trouble } from './screens/Trouble';
+import { UnitMap } from './screens/UnitMap';
 import { ServiceContext, useLive } from './useService';
 
-function ProfileHome({ profileId, onSwitch }: { profileId: string; onSwitch: () => void }) {
+const NAV: { route: Route; label: string }[] = [
+  { route: { name: 'home' }, label: 'Today' },
+  { route: { name: 'units' }, label: 'Course map' },
+  { route: { name: 'trouble' }, label: 'Trouble spots' },
+  { route: { name: 'coop' }, label: 'Play together' },
+  { route: { name: 'report' }, label: 'Where am I?' },
+  { route: { name: 'settings' }, label: 'Settings' },
+];
+
+/** Screens reached from the nav stay highlighted while you are inside them. */
+function navSection(r: Route): Route['name'] {
+  if (r.name === 'session' || r.name === 'placement') return 'home';
+  if (r.name === 'lesson') return 'units';
+  return r.name;
+}
+
+function memoryStorage(): KeyValueStorage {
+  const m = new Map<string, string>();
+  return { getItem: (k) => m.get(k) ?? null, setItem: (k, v) => void m.set(k, v), removeItem: (k) => void m.delete(k) };
+}
+
+function browserStorage(): KeyValueStorage {
+  try {
+    const s = globalThis.localStorage;
+    s.setItem('samen.probe', '1');
+    s.removeItem('samen.probe');
+    return s;
+  } catch {
+    // Private windows can refuse storage. Keys then last only for this tab.
+    return memoryStorage();
+  }
+}
+
+const OFFLINE: Adapters = { llm: new OfflineLlm(), tts: new WebSpeechTts(), stt: new WebSpeechStt() };
+
+function Screen({ route }: { route: Route }) {
+  switch (route.name) {
+    case 'home':
+      return <Home />;
+    case 'session':
+      return <SessionRunner minutes={route.minutes} />;
+    case 'units':
+      return <UnitMap />;
+    case 'lesson':
+      return <LessonRunner key={`${route.unitId}/${route.lessonId}`} unitId={route.unitId} lessonId={route.lessonId} />;
+    case 'placement':
+      return <Placement />;
+    case 'report':
+      return <Report />;
+    case 'coop':
+      return <Coop />;
+    case 'trouble':
+      return <Trouble />;
+    case 'settings':
+      return <Settings />;
+  }
+}
+
+function Shell({ service, profileId, onSwitch }: { service: SamenService; profileId: string; onSwitch: () => void }) {
+  const [route, setRoute] = useState<Route>({ name: 'home' });
+  const [notes, setNotes] = useState<string[]>([]);
+  const [keys] = useState(() => new KeyStore(browserStorage()));
+  const [adapters, setAdapters] = useState<Adapters>(OFFLINE);
+  const learning = useMemo(() => new Learning(service, UNITS), [service]);
   const st = useLive((s) => s.profileState(profileId), [profileId]);
-  const [today] = useState(() => localDay(Date.now(), -new Date().getTimezoneOffset()));
-  if (!st) return null;
-  const streak = profileStreak(st, today);
+
+  const notice = useCallback((text: string) => setNotes((n) => (n.includes(text) ? n : [...n, text].slice(-3))), []);
+
+  const reloadAdapters = useCallback(async () => {
+    try {
+      const built = await buildAdapters(keys.config, {
+        units: UNITS,
+        storage: browserStorage(),
+        onAiFallback: (_task, err) => notice(`Claude was not available (${err.reason}), so this was marked offline.`),
+      });
+      setAdapters(built);
+    } catch (e) {
+      setAdapters(OFFLINE);
+      notice(`AI and voice settings could not load: ${(e as Error).message}. Using offline marking and browser voices.`);
+    }
+  }, [keys, notice]);
+
+  useEffect(() => {
+    // Build once on mount; the KeysPanel calls reloadAdapters after each change.
+    const t = setTimeout(() => void reloadAdapters(), 0);
+    return () => clearTimeout(t);
+  }, [reloadAdapters]);
+
+  const go = useCallback((r: Route) => {
+    setRoute(r);
+    globalThis.scrollTo?.({ top: 0 });
+  }, []);
+
+  if (!st) return <p>Loading…</p>;
+  const ctx: AppCtx = { service, learning, adapters, keys, reloadAdapters, profileId, showPersian: st.settings.showPersianNotes, go, notice };
+  const section = navSection(route);
+
   return (
-    <main>
-      <header>
-        <h1>Hoi {st.settings.displayName}!</h1>
-        <button type="button" onClick={onSwitch}>
-          Switch learner
-        </button>
-      </header>
-      <p>
-        {st.xpTotal} XP · {streak.current}-day streak
-      </p>
-      <ConflictCenter profileId={profileId} conflicts={st.conflicts} />
-      <SyncSettings />
-      <BackupPanel />
-    </main>
+    <AppContext.Provider value={ctx}>
+      <div className="app">
+        <nav className="nav" aria-label="Main">
+          <span className="brand">Samen</span>
+          {NAV.map((n) => (
+            <button key={n.route.name} type="button" aria-current={section === n.route.name ? 'page' : undefined} onClick={() => go(n.route)}>
+              {n.label}
+            </button>
+          ))}
+          <span className="spacer" />
+          <span className="who">
+            {st.settings.displayName} · {st.xpTotal} XP
+          </span>
+          <button type="button" onClick={onSwitch}>
+            Switch learner
+          </button>
+        </nav>
+        <main className="main">
+          {notes.map((t) => (
+            <Notice key={t} text={t} onClose={() => setNotes((n) => n.filter((x) => x !== t))} />
+          ))}
+          <Screen route={route} />
+        </main>
+      </div>
+    </AppContext.Provider>
   );
 }
 
 export function App({ service }: { service: SamenService }) {
-  const [profileId, setProfileId] = useState<string | null>(null);
+  const [profileId, setProfileId] = useState<string | null | undefined>(undefined);
   useEffect(() => {
-    void service.store.getMeta('activeProfileId').then((id) => id && setProfileId(id));
+    let live = true;
+    void service.store.getMeta('activeProfileId').then(async (id) => {
+      if (!live) return;
+      // A remembered learner that no longer exists (e.g. after an import) goes back to the picker.
+      const known = id ? (await service.profiles()).some((p) => p.profileId === id) : false;
+      if (live) setProfileId(known ? id : null);
+    });
     const onVisible = () => document.visibilityState === 'visible' && void service.syncNow();
     document.addEventListener('visibilitychange', onVisible);
     void service.syncNow();
-    return () => document.removeEventListener('visibilitychange', onVisible);
+    return () => {
+      live = false;
+      document.removeEventListener('visibilitychange', onVisible);
+    };
   }, [service]);
   const pick = (id: string | null) => {
     setProfileId(id);
@@ -46,7 +170,15 @@ export function App({ service }: { service: SamenService }) {
   };
   return (
     <ServiceContext.Provider value={service}>
-      {profileId ? <ProfileHome profileId={profileId} onSwitch={() => pick(null)} /> : <ProfilePicker onPick={pick} />}
+      {profileId === undefined ? (
+        <p>Loading…</p>
+      ) : profileId ? (
+        <Shell key={profileId} service={service} profileId={profileId} onSwitch={() => pick(null)} />
+      ) : (
+        <main className="main narrow">
+          <ProfilePicker onPick={pick} />
+        </main>
+      )}
     </ServiceContext.Provider>
   );
 }

@@ -5,6 +5,7 @@ import type { ProfileState } from '../core/fold';
 import { localDay } from '../core/days';
 import { lessonKey, planSession, type SessionPlan } from '../learn/planner';
 import type { PlacementSession } from '../learn/placement';
+import type { CoopMode } from '../learn/coop';
 import { readiness, type ReadinessReport } from '../learn/readiness';
 import { cardStates, type CardState } from '../learn/srs';
 import type { SamenService } from './service';
@@ -131,6 +132,16 @@ export class Learning {
     await this.service.store.record((f) => [
       f.create(profileId, 'placementTaken', { perSkill: r.perSkill, startUnitId: r.startUnitId, testedOutUnitIds: r.testedOutUnitIds, base: state.placementHeadId ?? null }),
     ]);
+  }
+
+  /** Record a finished co-op game for this learner, with XP. */
+  async coopResult(profileId: string, r: { sessionId: string; mode: CoopMode; partnerProfileId: string; score: number; partnerScore: number }): Promise<number> {
+    const xp = XP.coop + Math.round(r.score / 10);
+    await this.service.store.record((f) => [
+      f.create(profileId, 'coopResult', { sessionId: r.sessionId, mode: r.mode, partnerProfileId: r.partnerProfileId, score: Math.max(0, r.score), partnerScore: Math.max(0, r.partnerScore) }),
+      f.create(profileId, 'xpAwarded', { amount: xp, reason: `Co-op ${r.mode}` }),
+    ]);
+    return xp;
   }
 
   async report(profileId: string): Promise<ReadinessReport> {

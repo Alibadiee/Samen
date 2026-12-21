@@ -1,0 +1,80 @@
+import { UNITS } from '../../src/content/load';
+import { checkAnswer } from '../../src/learn/checker';
+import { COOP_GAME_TTL_MS, COOP_MODES, CoopChannel, CoopNotFoundError, makeCoopSet, newCoopCode, pointsFor, scoreCoop, seededShuffle } from '../../src/learn/coop';
+import { FakeRelay } from '../../src/sync/fakeRelay';
+
+describe('co-op item sets', () => {
+  it('are the same on both laptops for a seed and differ between seeds', () => {
+    for (const mode of COOP_MODES) {
+      const a = makeCoopSet(mode, UNITS, 8, 'seed-1');
+      const b = makeCoopSet(mode, UNITS, 8, 'seed-1');
+      expect(b).toEqual(a);
+      if (mode === 'roleplay') expect(a.roleplay?.roleplay.script.length).toBeGreaterThan(3);
+      else expect(a.items).toHaveLength(10);
+    }
+    expect(makeCoopSet('wordDuel', UNITS, 8, 'x').items).not.toEqual(makeCoopSet('wordDuel', UNITS, 8, 'y').items);
+  });
+
+  it('only use units both have opened', () => {
+    const set = makeCoopSet('coopQuiz', UNITS, 3, 's', 30);
+    expect(set.items.every((i) => i.kind === 'exercise' && Number(i.unitId.slice(1)) <= 3)).toBe(true);
+    const spot = makeCoopSet('spotTheError', UNITS, 32, 's');
+    expect(spot.items.every((i) => i.kind === 'exercise' && i.exercise.kind === 'errorSpot')).toBe(true);
+  });
+
+  it('word duel answers include the article and are checkable', () => {
+    const set = makeCoopSet('wordDuel', UNITS, 5, 'w', 20);
+    for (const item of set.items) {
+      if (item.kind !== 'word') continue;
+      expect(checkAnswer(item.answers[0]!, item.answers).verdict).toBe('correct');
+      if (item.hint.startsWith('noun')) expect(item.answers[0]).toMatch(/^(de|het) /);
+    }
+  });
+
+  it('shuffle keeps all elements', () => {
+    expect(seededShuffle([1, 2, 3, 4, 5], 'a').sort()).toEqual([1, 2, 3, 4, 5]);
+  });
+});
+
+describe('scoring', () => {
+  it('rewards speed in duels and both-right in the quiz', () => {
+    expect(pointsFor('wordDuel', { itemId: 'a', correct: true, ms: 1000 })).toBe(15);
+    expect(pointsFor('wordDuel', { itemId: 'a', correct: true, ms: 20_000 })).toBe(10);
+    expect(pointsFor('wordDuel', { itemId: 'a', correct: false, ms: 500 })).toBe(0);
+    const mine = [{ itemId: 'a', correct: true, ms: 3000 }, { itemId: 'b', correct: false, ms: 3000 }];
+    const partner = [{ itemId: 'a', correct: true, ms: 3000 }, { itemId: 'b', correct: true, ms: 3000 }];
+    expect(scoreCoop('coopQuiz', mine, partner)).toEqual({ mine: 10, partner: 20, team: 35, bothRight: 1 });
+  });
+});
+
+describe('two-laptop channel', () => {
+  it('host and guest share a game through the relay and clean up', async () => {
+    const relay = new FakeRelay();
+    const host = await CoopChannel.host(relay, { mode: 'wordDuel', seed: 's', upToUnit: 6, count: 10, hostProfileId: 'p1' }, 1000, 'ABCDE');
+    const guest = await CoopChannel.join(relay, ' abcde ');
+    expect(guest.meta).toEqual(host.meta);
+    await host.publish({ profileId: 'p1', displayName: 'Ali', answers: [{ itemId: 'x', correct: true, ms: 900 }], done: false, updatedAt: 1 });
+    await guest.publish({ profileId: 'p2', displayName: 'Sara', answers: [], done: true, updatedAt: 2 });
+    const seen = await host.progress();
+    expect(Object.keys(seen).sort()).toEqual(['p1', 'p2']);
+    expect(seen.p2!.done).toBe(true);
+    await host.cleanUp();
+    await expect(CoopChannel.join(relay, 'ABCDE')).rejects.toBeInstanceOf(CoopNotFoundError);
+    await expect(CoopChannel.join(relay, 'bad!')).rejects.toBeInstanceOf(CoopNotFoundError);
+    expect(newCoopCode(() => 0)).toBe('AAAAA');
+  });
+
+  it('sweeps games idle for more than a day when a new game starts, and keeps recent ones', async () => {
+    let clock = 1_700_000_000_000;
+    const relay = new FakeRelay(() => clock);
+    const meta = { mode: 'wordDuel' as const, seed: 's', upToUnit: 3, count: 10, hostProfileId: 'p1' };
+    const old = await CoopChannel.host(relay, meta, clock, 'OLDGM');
+    await old.publish({ profileId: 'p1', displayName: 'Ali', answers: [], done: true, updatedAt: clock });
+    clock += COOP_GAME_TTL_MS + 60_000;
+    // Starting a new game a day later removes the old one (meta + progress) and keeps the new one.
+    await CoopChannel.host(relay, meta, clock, 'NEWGM');
+    await expect(CoopChannel.join(relay, 'OLDGM')).rejects.toBeInstanceOf(CoopNotFoundError);
+    expect((await CoopChannel.join(relay, 'NEWGM')).meta.code).toBe('NEWGM');
+    expect(await CoopChannel.sweep(relay, clock)).toBe(0);
+  });
+});

@@ -1,7 +1,7 @@
 import { createEmptyCard, State, type Card, type Grade } from 'ts-fsrs';
 import { UNITS } from '../../src/content/load';
 import { lessonKey, MAX_NEW_PER_DAY, MAX_REVIEW_SHARE, nextLesson, openedUnits, planSession, SECONDS, type PlanInput } from '../../src/learn/planner';
-import { LEECH_LAPSES, makeScheduler, type CardState } from '../../src/learn/srs';
+import { LEECH_LAPSES, LEECH_RECOVERED_DAYS, makeScheduler, type CardState } from '../../src/learn/srs';
 
 const DAY = 86_400_000;
 const T0 = Date.UTC(2027, 0, 4, 18);
@@ -144,7 +144,7 @@ describe('180-day simulation', () => {
           card,
           retrievability: scheduler.get_retrievability(card, new Date(now), false),
           isDue: card.due.getTime() <= now,
-          isLeech: card.lapses >= LEECH_LAPSES,
+          isLeech: card.lapses >= LEECH_LAPSES && card.stability < LEECH_RECOVERED_DAYS,
           reviews: card.reps,
           lastRating: undefined,
         });

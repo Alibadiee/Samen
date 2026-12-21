@@ -1,0 +1,144 @@
+import { useEffect, useState } from 'react';
+import type { CheckIssue } from '../../learn/checker';
+import { useApp } from '../context';
+
+export function ProgressBar({ value, label }: { value: number; label: string }) {
+  const pct = Math.round(Math.max(0, Math.min(1, value)) * 100);
+  return (
+    <div className="progress" role="progressbar" aria-label={label} aria-valuenow={pct} aria-valuemin={0} aria-valuemax={100}>
+      <div style={{ width: `${pct}%` }} />
+    </div>
+  );
+}
+
+/** "+12 XP" rising over the screen. */
+export function XpBurst({ amount, onDone }: { amount: number; onDone: () => void }) {
+  useEffect(() => {
+    const t = setTimeout(onDone, 1200);
+    return () => clearTimeout(t);
+  }, [onDone]);
+  return (
+    <div className="burst" aria-live="polite">
+      <span>+{amount} XP</span>
+    </div>
+  );
+}
+
+/** Play Dutch text aloud. Shows the text as a fallback when no voice is available. */
+export function Speak({ text, voice, label = 'Listen', autoPlay = false, showTextOnFail = true }: { text: string; voice?: 'female' | 'male'; label?: string; autoPlay?: boolean; showTextOnFail?: boolean }) {
+  const { adapters } = useApp();
+  const [failed, setFailed] = useState<string | null>(null);
+  const [playing, setPlaying] = useState(false);
+  const play = async (rate: number) => {
+    setPlaying(true);
+    try {
+      await adapters.tts.speak(text, { voice, rate });
+      setFailed(null);
+    } catch (e) {
+      setFailed((e as Error).message);
+    } finally {
+      setPlaying(false);
+    }
+  };
+  useEffect(() => {
+    if (!autoPlay) return;
+    // Play once the screen has shown the exercise; stop if it moves on.
+    const t = setTimeout(() => void play(1), 150);
+    return () => {
+      clearTimeout(t);
+      adapters.tts.stop();
+    };
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [text, autoPlay]);
+  return (
+    <span className="row">
+      <button type="button" onClick={() => void play(1)} disabled={playing} aria-label={`${label}: play`}>
+        🔊 {label}
+      </button>
+      <button type="button" className="chip" onClick={() => void play(0.7)} disabled={playing} aria-label={`${label}: play slowly`}>
+        🐢 slow
+      </button>
+      {failed && (
+        <span className="small muted" role="status">
+          {failed}
+          {showTextOnFail && (
+            <>
+              {' '}
+              Text: <em>{text}</em>
+            </>
+          )}
+        </span>
+      )}
+    </span>
+  );
+}
+
+export function PersianNote({ text }: { text?: string }) {
+  const { showPersian } = useApp();
+  const [open, setOpen] = useState(false);
+  if (!text || !showPersian) return null;
+  return (
+    <div>
+      <button type="button" className="chip" aria-expanded={open} onClick={() => setOpen(!open)}>
+        فارسی note
+      </button>
+      {open && (
+        <div className="persian" lang="fa">
+          {text}
+        </div>
+      )}
+    </div>
+  );
+}
+
+export function IssueList({ issues }: { issues: CheckIssue[] }) {
+  if (!issues.length) return null;
+  return (
+    <ul>
+      {issues.map((i, k) => (
+        <li key={k}>{i.message}</li>
+      ))}
+    </ul>
+  );
+}
+
+const SKILL_LABEL: Record<string, string> = { listening: 'Listening', speaking: 'Speaking', reading: 'Reading', writing: 'Writing', grammar: 'Grammar' };
+
+/** Five-axis skill radar; values are unit positions 0 to 32. */
+export function SkillRadar({ values }: { values: { skill: string; position: number }[] }) {
+  const size = 240;
+  const c = size / 2;
+  const r = 85;
+  const pt = (i: number, v: number) => {
+    const a = -Math.PI / 2 + (i * 2 * Math.PI) / values.length;
+    return [c + Math.cos(a) * r * v, c + Math.sin(a) * r * v] as const;
+  };
+  const poly = (v: (i: number) => number) => values.map((_, i) => pt(i, v(i)).join(',')).join(' ');
+  return (
+    <svg className="radar" viewBox={`0 0 ${size} ${size}`} width={size} height={size} role="img" aria-label={`Skills: ${values.map((v) => `${v.skill} unit ${v.position}`).join(', ')}`}>
+      {[0.25, 0.5, 0.75, 1].map((g) => (
+        <polygon key={g} className="grid-line" points={poly(() => g)} />
+      ))}
+      <polygon className="area" points={poly((i) => Math.max(0.04, Math.min(1, values[i]!.position / 32)))} />
+      {values.map((v, i) => {
+        const [x, y] = pt(i, 1.2);
+        return (
+          <text key={v.skill} x={x} y={y} textAnchor="middle" dominantBaseline="middle">
+            {SKILL_LABEL[v.skill] ?? v.skill}
+          </text>
+        );
+      })}
+    </svg>
+  );
+}
+
+export function Notice({ text, onClose }: { text: string; onClose: () => void }) {
+  return (
+    <div className="feedback warn row" role="status">
+      <span style={{ flex: 1 }}>{text}</span>
+      <button type="button" className="ghost" onClick={onClose}>
+        Close
+      </button>
+    </div>
+  );
+}

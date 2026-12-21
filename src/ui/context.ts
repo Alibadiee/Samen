@@ -1,0 +1,37 @@
+import { createContext, useContext } from 'react';
+import type { Learning } from '../app/learning';
+import type { SamenService } from '../app/service';
+import type { KeyStore } from '../adapters/keys';
+import type { Adapters } from '../adapters/registry';
+
+export type Route =
+  | { name: 'home' }
+  | { name: 'session'; minutes: number }
+  | { name: 'units' }
+  | { name: 'lesson'; unitId: string; lessonId: string }
+  | { name: 'placement' }
+  | { name: 'report' }
+  | { name: 'coop' }
+  | { name: 'trouble' }
+  | { name: 'settings' };
+
+export interface AppCtx {
+  service: SamenService;
+  learning: Learning;
+  adapters: Adapters;
+  keys: KeyStore;
+  reloadAdapters: () => Promise<void>;
+  profileId: string;
+  showPersian: boolean;
+  go: (r: Route) => void;
+  /** Note shown when an AI call fell back to offline marking. */
+  notice: (text: string) => void;
+}
+
+export const AppContext = createContext<AppCtx | null>(null);
+
+export function useApp(): AppCtx {
+  const c = useContext(AppContext);
+  if (!c) throw new Error('AppContext missing');
+  return c;
+}

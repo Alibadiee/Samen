@@ -70,6 +70,14 @@ describe('replay', () => {
     expect(states.get('a')!.retrievability).toBeLessThan(1);
     expect(states.get('b')!.isLeech).toBe(true);
     expect(states.get('b')!.card.state).not.toBe(State.New);
+    // Remembered again over growing gaps: no longer a leech.
+    const recovered = [...leech];
+    let w = t;
+    for (const gap of [1, 3, 7, 15, 30]) {
+      w += gap * DAY;
+      recovered.push(log(3, w, gap));
+    }
+    expect(cardStates({ b: recovered }, 0.9, w).get('b')!.isLeech).toBe(false);
   });
 });
 

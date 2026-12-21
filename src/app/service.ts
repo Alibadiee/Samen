@@ -68,6 +68,12 @@ export class SamenService {
     return !!this.engine;
   }
 
+  /** A relay for co-op games on two laptops, when this computer is paired. */
+  async coopRelay(): Promise<Relay | null> {
+    const cfg = await this.store.getMeta('relay');
+    return cfg ? this.makeRelay(cfg) : null;
+  }
+
   /** Check the relay answers with this code before saving it. */
   async pair(url: string, code: string): Promise<{ folderName: string }> {
     const cfg = { url: url.trim(), code: code.trim().toUpperCase() };

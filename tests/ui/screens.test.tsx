@@ -15,7 +15,15 @@ describe('app shell', () => {
     fireEvent.click(screen.getByText('Add'));
     expect(await screen.findByText('Hoi Ali!')).toBeTruthy();
     fireEvent.click(screen.getByText('Switch learner'));
-    expect(await screen.findByText('Ali')).toBeTruthy();
+    expect(await screen.findByText('Who is learning tonight?')).toBeTruthy();
+    expect(await screen.findByRole('button', { name: 'Ali' })).toBeTruthy();
+  });
+
+  it('lets a fresh computer pair from the learner picker', async () => {
+    const service = await SamenService.start(`ui-f-${Math.random()}`, { autoSyncMs: 0 });
+    render(<App service={service} />);
+    fireEvent.click(await screen.findByText(/Already learning on another computer/));
+    expect(screen.getByLabelText('Relay address')).toBeTruthy();
   });
 
   it('shows a conflict prompt and resolves it with one click', async () => {
@@ -35,8 +43,9 @@ describe('app shell', () => {
     render(<App service={a} />);
     const keep = await screen.findByText(/Keep “Ali B”/);
     fireEvent.click(keep);
-    await waitFor(() => expect(screen.getByText('No conflicts. Everything is in step.')).toBeTruthy());
-    expect(screen.getByText('Hoi Ali B!')).toBeTruthy();
+    // Home hides the conflict card once nothing is left to choose.
+    await waitFor(() => expect(screen.queryByText(/Keep “Ali B”/)).toBeNull());
+    expect(await screen.findByText('Hoi Ali B!')).toBeTruthy();
   });
 
   it('shows a clear message when pairing fails', async () => {
@@ -47,6 +56,7 @@ describe('app shell', () => {
     const service = await SamenService.start(`ui-p-${Math.random()}`, { relayFactory: () => relay, autoSyncMs: 0 });
     await service.createProfile('Ali', 'tulip');
     render(<App service={service} />);
+    fireEvent.click(await screen.findByText('Settings'));
     fireEvent.change(await screen.findByLabelText('Relay address'), { target: { value: 'https://script.google.com/x' } });
     fireEvent.change(screen.getByLabelText('Sync code'), { target: { value: 'bad' } });
     fireEvent.click(screen.getByText('Pair this computer'));

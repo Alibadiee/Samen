@@ -1,0 +1,438 @@
+import { useEffect, useMemo, useRef, useState } from 'react';
+import { checkAnswer } from '../../learn/checker';
+import { COOP_INFO, COOP_MODES, CoopChannel, makeCoopSet, scoreCoop, type CoopAnswer, type CoopItem, type CoopMode, type CoopProgress, type CoopSet } from '../../learn/coop';
+import { lessonKey } from '../../learn/planner';
+import type { ProfileState } from '../../core/fold';
+import { ProgressBar, Speak, XpBurst } from '../components/bits';
+import { useApp } from '../context';
+import { ExercisePlayer } from '../players/ExercisePlayer';
+import { useLive } from '../useService';
+
+type Player = { profileId: string; name: string };
+
+/** The furthest unit a learner has reached (start unit, lessons done, units skipped). */
+function reach(st: ProfileState, units: readonly { id: string; number: number; lessons: { id: string }[] }[]): number {
+  let n = units.find((u) => u.id === (st.placement?.startUnitId ?? 'u01'))?.number ?? 1;
+  for (const u of units) if (u.lessons.some((l) => st.lessons[lessonKey(u.id, l.id)])) n = Math.max(n, u.number);
+  return n;
+}
+
+/** Answer one co-op item: a word (typed Dutch) or a course exercise. */
+function ItemPlayer({ item, onAnswer }: { item: CoopItem; onAnswer: (correct: boolean, ms: number) => void }) {
+  const [shown] = useState(() => Date.now());
+  const start = useRef(shown);
+  const [typed, setTyped] = useState('');
+  const [res, setRes] = useState<ReturnType<typeof checkAnswer> | null>(null);
+  const answered = useRef(false);
+  const send = (correct: boolean) => {
+    if (answered.current) return;
+    answered.current = true;
+    onAnswer(correct, Date.now() - start.current);
+  };
+  if (item.kind === 'exercise') return <ExercisePlayer exercise={item.exercise} onDone={(o) => onAnswer(o.correct, o.durationMs)} />;
+  return (
+    <div className="card stack">
+      <span className="badge">Dutch for… ({item.hint})</span>
+      <p className="big">{item.en}</p>
+      <input
+        type="text"
+        className={`answer ${res ? (res.verdict === 'wrong' ? 'bad' : 'good') : ''}`}
+        lang="nl"
+        aria-label="Dutch"
+        autoFocus
+        autoComplete="off"
+        spellCheck={false}
+        value={typed}
+        disabled={!!res}
+        onChange={(e) => setTyped(e.target.value)}
+        onKeyDown={(e) => {
+          if (e.key !== 'Enter') return;
+          if (!res && typed.trim()) setRes(checkAnswer(typed, item.answers));
+          else if (res) send(res.verdict !== 'wrong');
+        }}
+      />
+      {!res ? (
+        <button type="button" className="primary" disabled={!typed.trim()} onClick={() => setRes(checkAnswer(typed, item.answers))}>
+          Check
+        </button>
+      ) : (
+        <div className={`feedback ${res.verdict === 'wrong' ? 'bad' : 'good'}`}>
+          <strong>{item.answers[0]}</strong>
+          <div className="row">
+            <button type="button" className="primary" autoFocus onClick={() => send(res.verdict !== 'wrong')}>
+              Continue
+            </button>
+          </div>
+        </div>
+      )}
+    </div>
+  );
+}
+
+function Results({ mode, players, answers, onDone }: { mode: CoopMode; players: Player[]; answers: CoopAnswer[][]; onDone: () => void }) {
+  const s = scoreCoop(mode, answers[0] ?? [], answers[1] ?? []);
+  const team = COOP_INFO[mode].team;
+  const winner = s.mine === s.partner ? null : s.mine > s.partner ? players[0] : players[1];
+  return (
+    <div className="card center stack">
+      <h1>{team ? `Team score: ${s.team}` : winner ? `${winner.name} wins! 🏆` : 'A draw! 🤝'}</h1>
+      <p>
+        {players[0]?.name}: {s.mine} · {players[1]?.name}: {s.partner}
+        {mode === 'coopQuiz' && <> · both right on {s.bothRight}</>}
+      </p>
+      <button type="button" className="primary" onClick={onDone}>
+        Done
+      </button>
+    </div>
+  );
+}
+
+/** One laptop: take turns. */
+function SameLaptop({ set, players, onFinish }: { set: CoopSet; players: Player[]; onFinish: (answers: CoopAnswer[][]) => void }) {
+  const duel = !COOP_INFO[set.mode].team;
+  // Duels: every item is answered by both, in turn. Team modes: items alternate between players.
+  const turns = useMemo(() => (duel ? set.items.flatMap((it) => [0, 1].map((p) => ({ it, p }))) : set.items.map((it, k) => ({ it, p: k % 2 }))), [set, duel]);
+  const [k, setK] = useState(0);
+  const [answers, setAnswers] = useState<CoopAnswer[][]>([[], []]);
+  const [handOver, setHandOver] = useState(true);
+  const [reveal, setReveal] = useState(false);
+  const turn = turns[k];
+  if (!turn) return null;
+  const who = players[turn.p]!;
+  if (handOver) {
+    const isDictation = set.mode === 'dictationSwap' && turn.it.kind === 'exercise' && turn.it.exercise.kind === 'dictation';
+    const reader = players[1 - turn.p]!;
+    return (
+      <div className="card center stack">
+        <h2>{who.name}’s turn</h2>
+        {isDictation && turn.it.kind === 'exercise' && turn.it.exercise.kind === 'dictation' && (
+          <>
+            <p>
+              {reader.name}: read this aloud to {who.name} (or use the speaker button).
+            </p>
+            {reveal ? <p className="nl" lang="nl">{turn.it.exercise.audioText}</p> : <button type="button" onClick={() => setReveal(true)}>Show the sentence to {reader.name}</button>}
+          </>
+        )}
+        <button
+          type="button"
+          className="primary big"
+          onClick={() => {
+            setHandOver(false);
+            setReveal(false);
+          }}
+        >
+          {who.name} is ready
+        </button>
+      </div>
+    );
+  }
+  return (
+    <div className="stack">
+      <div className="between small muted">
+        <span>
+          {who.name} · {COOP_INFO[set.mode].title}
+        </span>
+        <span>
+          {k + 1} / {turns.length}
+        </span>
+      </div>
+      <ProgressBar value={k / turns.length} label="Game progress" />
+      <div key={k}>
+        <ItemPlayer
+          item={turn.it}
+          onAnswer={(correct, ms) => {
+            const next = answers.map((a, p) => (p === turn.p ? [...a, { itemId: turn.it.id, correct, ms }] : a));
+            setAnswers(next);
+            if (k + 1 >= turns.length) onFinish(next);
+            else {
+              setK(k + 1);
+              setHandOver(turns[k + 1]!.p !== turn.p);
+            }
+          }}
+        />
+      </div>
+    </div>
+  );
+}
+
+/** Roleplay together on one laptop: one reads the partner lines, the other answers; then swap. */
+function RoleplayTogether({ set, players, onFinish }: { set: CoopSet; players: Player[]; onFinish: (answers: CoopAnswer[][]) => void }) {
+  const rp = set.roleplay!.roleplay;
+  const [round, setRound] = useState(0);
+  const [line, setLine] = useState(0);
+  const [answers, setAnswers] = useState<CoopAnswer[][]>([[], []]);
+  const learner = players[round]!;
+  const partner = players[1 - round]!;
+  const s = rp.script[line]!;
+  const record = (ok: boolean) => {
+    const next = answers.map((a, p) => (p === round ? [...a, { itemId: `${round}-${line}`, correct: ok, ms: 0 }] : a));
+    setAnswers(next);
+    if (line + 1 < rp.script.length) setLine(line + 1);
+    else if (round === 0) {
+      setRound(1);
+      setLine(0);
+    } else onFinish(next);
+  };
+  return (
+    <div className="card stack">
+      <p className="small muted">{rp.setting}</p>
+      <p>
+        <strong>{partner.name}</strong> plays: {rp.partnerRole}. <strong>{learner.name}</strong> plays: {rp.learnerRole}.
+      </p>
+      <div className="bubble them">
+        <strong>{partner.name} says:</strong> <span lang="nl">{s.partner}</span> <Speak text={s.partner} label="" />
+      </div>
+      <p className="small">
+        {learner.name}, answer aloud. Idea: {s.hintEn}
+      </p>
+      <details>
+        <summary>{partner.name}: show possible answers</summary>
+        <ul lang="nl">{s.expected.map((x, i) => <li key={i}>{x}</li>)}</ul>
+      </details>
+      <div className="row">
+        <span className="small">{partner.name}, how was the answer?</span>
+        <button type="button" onClick={() => record(false)}>Needed help</button>
+        <button type="button" className="primary" onClick={() => record(true)}>Good</button>
+      </div>
+    </div>
+  );
+}
+
+/** Two laptops: both play the same items, progress shared through the relay. */
+function TwoLaptops({ channel, me, units, onFinish }: { channel: CoopChannel; me: Player; units: Parameters<typeof makeCoopSet>[1]; onFinish: (mine: CoopAnswer[], partner: CoopProgress | undefined) => void }) {
+  const set = useMemo(() => makeCoopSet(channel.meta.mode, units, channel.meta.upToUnit, channel.meta.seed, channel.meta.count), [channel, units]);
+  const [k, setK] = useState(0);
+  const [mine, setMine] = useState<CoopAnswer[]>([]);
+  const [partner, setPartner] = useState<CoopProgress | undefined>();
+  const [waiting, setWaiting] = useState(false);
+  const finished = useRef(false);
+
+  useEffect(() => {
+    let alive = true;
+    const poll = async () => {
+      try {
+        const all = await channel.progress();
+        const other = Object.values(all).find((p) => p.profileId !== me.profileId);
+        if (alive) setPartner(other);
+      } catch {
+        // Next poll will try again.
+      }
+    };
+    void poll();
+    const t = setInterval(() => void poll(), 3000);
+    return () => {
+      alive = false;
+      clearInterval(t);
+    };
+  }, [channel, me.profileId]);
+
+  useEffect(() => {
+    if (waiting && partner?.done && !finished.current) {
+      finished.current = true;
+      onFinish(mine, partner);
+    }
+  }, [waiting, partner, mine, onFinish]);
+
+  const item = set.items[k];
+  if (waiting || !item) {
+    return (
+      <div className="card center stack">
+        <h2>Waiting for {partner?.displayName ?? 'your partner'}…</h2>
+        <p className="small muted">{partner ? `${partner.answers.length} of ${set.items.length} answered` : 'Not joined yet'}</p>
+        <button type="button" className="ghost" onClick={() => !finished.current && ((finished.current = true), onFinish(mine, partner))}>
+          Don’t wait
+        </button>
+      </div>
+    );
+  }
+  return (
+    <div className="stack">
+      <div className="between small muted">
+        <span>
+          Code {channel.meta.code} · {COOP_INFO[channel.meta.mode].title}
+        </span>
+        <span>
+          You {k}/{set.items.length} · {partner ? `${partner.displayName} ${partner.answers.length}/${set.items.length}` : 'partner not joined yet'}
+        </span>
+      </div>
+      <ProgressBar value={k / set.items.length} label="Your progress" />
+      {!partner && (
+        <div className="card soft center">
+          On the other laptop: Co-op games, Two laptops, enter code <strong className="big">{channel.meta.code}</strong>. You can start already.
+        </div>
+      )}
+      <div key={k}>
+        <ItemPlayer
+          item={item}
+          onAnswer={async (correct, ms) => {
+            const next = [...mine, { itemId: item.id, correct, ms }];
+            setMine(next);
+            const done = k + 1 >= set.items.length;
+            await channel.publish({ profileId: me.profileId, displayName: me.name, answers: next, done, updatedAt: Date.now() }).catch(() => {});
+            if (done) setWaiting(true);
+            else setK(k + 1);
+          }}
+        />
+      </div>
+    </div>
+  );
+}
+
+export function Coop() {
+  const { learning, profileId, service, go } = useApp();
+  const data = useLive(async (s) => {
+    const profiles = await s.profiles();
+    const states = Object.fromEntries(await Promise.all(profiles.map(async (p) => [p.profileId, await s.profileState(p.profileId)] as const)));
+    return { profiles, states };
+  }, []);
+  const [mode, setMode] = useState<CoopMode>('wordDuel');
+  const [stage, setStage] = useState<'pick' | 'play' | 'remote' | 'results'>('pick');
+  const [set, setSet] = useState<CoopSet | null>(null);
+  const [players, setPlayers] = useState<Player[]>([]);
+  const [answers, setAnswers] = useState<CoopAnswer[][]>([]);
+  const [channel, setChannel] = useState<CoopChannel | null>(null);
+  const [code, setCode] = useState('');
+  const [error, setError] = useState<string | null>(null);
+  const [xp, setXp] = useState<number | null>(null);
+  const [gameMode, setGameMode] = useState<CoopMode>('wordDuel');
+
+  if (!data) return null;
+  const me: Player = { profileId, name: data.states[profileId]?.settings.displayName ?? 'Me' };
+  const partners = data.profiles.filter((p) => p.profileId !== profileId);
+
+  const finish = async (mode: CoopMode, ps: Player[], ans: CoopAnswer[][], sessionId: string, local: boolean) => {
+    setAnswers(ans);
+    setPlayers(ps);
+    setGameMode(mode);
+    setStage('results');
+    const s = scoreCoop(mode, ans[0] ?? [], ans[1] ?? []);
+    const myScore = COOP_INFO[mode].team ? s.team : s.mine;
+    const gained = await learning.coopResult(ps[0]!.profileId, { sessionId, mode, partnerProfileId: ps[1]!.profileId, score: myScore, partnerScore: COOP_INFO[mode].team ? s.team : s.partner });
+    if (local) await learning.coopResult(ps[1]!.profileId, { sessionId, mode, partnerProfileId: ps[0]!.profileId, score: COOP_INFO[mode].team ? s.team : s.partner, partnerScore: myScore });
+    setXp(gained);
+  };
+
+  if (stage === 'results') {
+    return (
+      <section>
+        {xp !== null && <XpBurst amount={xp} onDone={() => setXp(null)} />}
+        <Results mode={gameMode} players={players} answers={answers} onDone={() => setStage('pick')} />
+      </section>
+    );
+  }
+
+  if (stage === 'play' && set) {
+    const Comp = set.mode === 'roleplay' ? RoleplayTogether : SameLaptop;
+    return (
+      <section>
+        <Comp set={set} players={players} onFinish={(ans) => void finish(set.mode, players, ans, `local-${set.seed}`, true)} />
+      </section>
+    );
+  }
+
+  if (stage === 'remote' && channel) {
+    return (
+      <section>
+        <TwoLaptops
+          channel={channel}
+          me={me}
+          units={learning.units}
+          onFinish={(mine, partner) => {
+            const ps = [me, { profileId: partner?.profileId ?? 'unknown', name: partner?.displayName ?? 'Partner' }];
+            // A game nobody joined is removed at once; a played game stays until the next sweep so the partner can read the result.
+            if (!partner && channel.meta.hostProfileId === profileId) void channel.cleanUp().catch(() => {});
+            if (partner) void finish(channel.meta.mode, ps, [mine, partner.answers], channel.meta.code, false);
+            else setStage('pick');
+          }}
+        />
+      </section>
+    );
+  }
+
+  const startLocal = (partner: Player) => {
+    const up = Math.min(reach(data.states[profileId]!, learning.units), reach(data.states[partner.profileId]!, learning.units));
+    setPlayers([me, partner]);
+    setSet(makeCoopSet(mode, learning.units, up, crypto.randomUUID()));
+    setStage('play');
+  };
+
+  return (
+    <section className="stack">
+      <h1>Co-op games</h1>
+      <div className="grid">
+        {COOP_MODES.map((m) => (
+          <button type="button" key={m} className={`card option ${mode === m ? 'good' : ''}`} aria-pressed={mode === m} onClick={() => setMode(m)}>
+            <strong>{COOP_INFO[m].title}</strong>
+            <div className="small muted">{COOP_INFO[m].blurb}</div>
+          </button>
+        ))}
+      </div>
+      <div className="grid">
+        <div className="card stack">
+          <h2>One laptop</h2>
+          {partners.length === 0 ? (
+            <p className="small muted">Add your partner as a learner first (Switch learner, then add).</p>
+          ) : (
+            partners.map((p) => (
+              <button type="button" key={p.profileId} className="primary" onClick={() => startLocal({ profileId: p.profileId, name: p.displayName })}>
+                Play with {p.displayName}
+              </button>
+            ))
+          )}
+        </div>
+        <div className="card stack">
+          <h2>Two laptops</h2>
+          {!service.isPaired ? (
+            <p className="small muted">Both computers need sync set up (Settings) to play on two laptops.</p>
+          ) : mode === 'roleplay' ? (
+            <p className="small muted">Roleplay is played on one laptop, sitting together.</p>
+          ) : (
+            <>
+              <button
+                type="button"
+                className="primary"
+                onClick={async () => {
+                  setError(null);
+                  try {
+                    const relay = await service.coopRelay();
+                    const up = reach(data.states[profileId]!, learning.units);
+                    const ch = await CoopChannel.host(relay!, { mode, seed: `${Date.now()}`, upToUnit: up, count: 10, hostProfileId: profileId });
+                    setChannel(ch);
+                    setStage('remote');
+                  } catch (e) {
+                    setError((e as Error).message);
+                  }
+                }}
+              >
+                Start a game and get a code
+              </button>
+              <div className="row">
+                <input type="text" aria-label="Game code" placeholder="Code from the other laptop" value={code} onChange={(e) => setCode(e.target.value)} style={{ maxWidth: '12rem' }} />
+                <button
+                  type="button"
+                  disabled={code.trim().length < 5}
+                  onClick={async () => {
+                    setError(null);
+                    try {
+                      const relay = await service.coopRelay();
+                      setChannel(await CoopChannel.join(relay!, code));
+                      setStage('remote');
+                    } catch (e) {
+                      setError((e as Error).message);
+                    }
+                  }}
+                >
+                  Join
+                </button>
+              </div>
+            </>
+          )}
+          {error && <p role="alert" className="feedback bad">{error}</p>}
+        </div>
+      </div>
+      <button type="button" className="ghost" onClick={() => go({ name: 'home' })}>
+        Back
+      </button>
+    </section>
+  );
+}

@@ -28,8 +28,12 @@ export function parseCardId(cardId: string): WordCardRef | undefined {
   return { cardId, unitId: m[1]!, lexemeId: m[2]!, direction: m[3] as CardDirection };
 }
 
-/** A card that has lapsed this often is a leech: it leaves the normal queue and goes to "trouble words" practice. */
+/**
+ * A card that has lapsed this often, and is still weak (stability under a week), is a leech: it leaves the normal queue
+ * and goes to "trouble words" practice. Once it is remembered for a week again it returns to normal reviews.
+ */
 export const LEECH_LAPSES = 6;
+export const LEECH_RECOVERED_DAYS = 7;
 /** Longest interval, so nothing disappears for years while the two of you are still learning. */
 export const MAX_INTERVAL_DAYS = 365;
 
@@ -82,7 +86,7 @@ export function cardStates(
       card,
       retrievability: card.state === State.New ? 0 : scheduler.get_retrievability(card, new Date(now), false),
       isDue: card.due.getTime() <= now,
-      isLeech: card.lapses >= LEECH_LAPSES,
+      isLeech: card.lapses >= LEECH_LAPSES && card.stability < LEECH_RECOVERED_DAYS,
       reviews: reviews.length,
       lastRating: last?.rating as Grade | undefined,
     });

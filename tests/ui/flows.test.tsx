@@ -1,0 +1,199 @@
+// @vitest-environment jsdom
+import 'fake-indexeddb/auto';
+import { cleanup, fireEvent, render, screen, waitFor, within } from '@testing-library/react';
+import type { ReactNode } from 'react';
+import { OfflineLlm } from '../../src/adapters/llm';
+import { NoStt, SilentTts } from '../../src/adapters/speech';
+import { Learning } from '../../src/app/learning';
+import { SamenService } from '../../src/app/service';
+import { UNITS } from '../../src/content/load';
+import { FakeRelay } from '../../src/sync/fakeRelay';
+import { AppContext, type AppCtx } from '../../src/ui/context';
+import { Coop } from '../../src/ui/screens/Coop';
+import { LessonRunner, lessonSteps } from '../../src/ui/screens/LessonRunner';
+import { SessionRunner } from '../../src/ui/screens/SessionRunner';
+import { ServiceContext } from '../../src/ui/useService';
+import { answer } from './answer';
+
+afterEach(cleanup);
+
+async function setup(service?: SamenService) {
+  const s = service ?? (await SamenService.start(`flow-${Math.random()}`, { autoSyncMs: 0 }));
+  const learning = new Learning(s, UNITS);
+  return { service: s, learning };
+}
+
+function ctxFor(service: SamenService, learning: Learning, profileId: string): AppCtx {
+  return {
+    service,
+    learning,
+    adapters: { llm: new OfflineLlm(), tts: new SilentTts(), stt: new NoStt() },
+    keys: undefined as never,
+    reloadAdapters: async () => {},
+    profileId,
+    showPersian: false,
+    go: vi.fn(),
+    notice: vi.fn(),
+  };
+}
+
+function mount(ctx: AppCtx, node: ReactNode) {
+  return render(
+    <ServiceContext.Provider value={ctx.service}>
+      <AppContext.Provider value={ctx}>{node}</AppContext.Provider>
+    </ServiceContext.Provider>,
+  );
+}
+
+describe('tonight’s session', () => {
+  it('a new learner meets new words, rates them, and earns XP that is saved', async () => {
+    const { service, learning } = await setup();
+    const p = await service.createProfile('Ali', 'tulip');
+    mount(ctxFor(service, learning, p), <SessionRunner minutes={30} />);
+    await screen.findByText('Tonight’s practice');
+    let rated = 0;
+    const position = () => screen.queryByText(/\d+ \/ \d+ ·/)?.textContent;
+    for (let guard = 0; guard < 100 && !screen.queryByText(/Practice done!/); guard++) {
+      const at = position();
+      if (screen.queryByText('Got it')) fireEvent.click(screen.getByText('Got it'));
+      fireEvent.click(screen.getByText('Show meaning'));
+      // A double click is recorded once.
+      fireEvent.click(screen.getByText('Knew it'));
+      fireEvent.click(screen.getByText('Knew it'));
+      rated++;
+      await waitFor(() => expect(screen.queryByText(/Practice done!/) ?? position() !== at).toBeTruthy());
+    }
+    expect(screen.getByText(/Practice done!/)).toBeTruthy();
+    expect(rated).toBeGreaterThan(5);
+    const st = await service.profileState(p);
+    expect(Object.keys(st.reviewsByCard)).toHaveLength(rated);
+    await waitFor(async () => expect((await service.profileState(p)).xpTotal).toBeGreaterThan(0));
+    // The next lesson is offered at the end.
+    expect(screen.getByText('Start the lesson')).toBeTruthy();
+  });
+
+  it('a card you did not know comes back once at the end', async () => {
+    const { service, learning } = await setup();
+    const p = await service.createProfile('Sara', 'tulip');
+    mount(ctxFor(service, learning, p), <SessionRunner minutes={10} />);
+    await screen.findByText('Got it');
+    const total = () => Number(/\/ (\d+)/.exec(screen.getByText(/\d+ \/ \d+/).textContent ?? '')?.[1]);
+    const before = total();
+    fireEvent.click(screen.getByText('Got it'));
+    fireEvent.click(screen.getByText('Show meaning'));
+    fireEvent.click(screen.getByText('Didn’t know'));
+    await waitFor(() => expect(total()).toBe(before + 1));
+  });
+});
+
+describe('unit test', () => {
+  it('answering every item right passes the unit once, with the bonus', async () => {
+    const { service, learning } = await setup();
+    const p = await service.createProfile('Ali', 'tulip');
+    const unit = UNITS[0]!;
+    const steps = lessonSteps(unit, 'test');
+    mount(ctxFor(service, learning, p), <LessonRunner unitId={unit.id} lessonId="test" />);
+    for (let k = 0; k < steps.length; k++) {
+      const step = steps[k]!;
+      if (step.kind !== 'exercise') throw new Error('unit tests hold exercises only');
+      answer(step.exercise, true);
+      if (k + 1 < steps.length) {
+        const pct = String(Math.round(((k + 1) / steps.length) * 100));
+        await waitFor(() => expect(screen.getByRole('progressbar').getAttribute('aria-valuenow')).toBe(pct));
+      }
+    }
+    expect(await screen.findByText('Unit test passed! 🎉')).toBeTruthy();
+    expect(screen.getByText(/including the unit bonus/)).toBeTruthy();
+    const st = await service.profileState(p);
+    expect(st.lessons[`${unit.id}/test`]?.bestScore).toBeGreaterThanOrEqual(0.9);
+    expect(st.attemptsBySkill).toBeTruthy();
+  });
+
+  it('“I don’t know” on everything fails without feedback mid-test', async () => {
+    const { service, learning } = await setup();
+    const p = await service.createProfile('Ali', 'tulip');
+    const unit = UNITS[0]!;
+    const n = lessonSteps(unit, 'test').length;
+    mount(ctxFor(service, learning, p), <LessonRunner unitId={unit.id} lessonId="test" />);
+    for (let k = 0; k < n; k++) {
+      await screen.findByRole('progressbar');
+      // Shadowing items are self-rated, so they have no "I don’t know".
+      fireEvent.click(screen.queryByText('I don’t know') ?? screen.getByText('Hard'));
+      expect(screen.queryByText('Not quite.')).toBeNull();
+      if (k + 1 < n) await waitFor(() => expect(screen.getByRole('progressbar').getAttribute('aria-valuenow')).toBe(String(Math.round(((k + 1) / n) * 100))));
+    }
+    expect(await screen.findByText('Unit test done')).toBeTruthy();
+    expect(screen.getByText(/70% passes/)).toBeTruthy();
+  });
+});
+
+describe('co-op', () => {
+  it('one laptop word duel: turns alternate, results saved for both learners', async () => {
+    const { service, learning } = await setup();
+    const ali = await service.createProfile('Ali', 'tulip');
+    const sara = await service.createProfile('Sara', 'tulip');
+    mount(ctxFor(service, learning, ali), <Coop />);
+    fireEvent.click(await screen.findByText('Play with Sara'));
+    let turns = 0;
+    for (let guard = 0; guard < 100 && !screen.queryByText('Done'); guard++) {
+      const ready = screen.queryByText(/is ready$/);
+      if (ready) fireEvent.click(ready);
+      // Ali answers right, Sara types nonsense, so Ali wins.
+      const turnOf = screen.queryByText(/· Word duel/)?.textContent ?? '';
+      const input = screen.queryByLabelText('Dutch') as HTMLInputElement | null;
+      if (input && !input.disabled) {
+        const hint = screen.getByText(/Dutch for/).parentElement!;
+        const en = within(hint).getByText((_, el) => el?.className === 'big').textContent!;
+        const word = UNITS.flatMap((u) => u.lexicon).find((l) => l.en === en)!;
+        const right = turnOf.startsWith('Ali');
+        fireEvent.change(input, { target: { value: right ? (word.article ? `${word.article} ${word.lemma}` : word.lemma) : 'qqq' } });
+        fireEvent.click(screen.getByText('Check'));
+        fireEvent.click(screen.getByText('Continue'));
+        turns++;
+      }
+      await new Promise((r) => setTimeout(r, 0));
+    }
+    expect(turns).toBeGreaterThanOrEqual(10);
+    expect(await screen.findByText('Ali wins! 🏆')).toBeTruthy();
+    await waitFor(async () => {
+      expect((await service.profileState(ali)).coopResults).toHaveLength(1);
+      expect((await service.profileState(sara)).coopResults).toHaveLength(1);
+    });
+    const a = (await service.profileState(ali)).coopResults[0]!;
+    expect(a.score).toBeGreaterThan(a.partnerScore);
+  });
+
+  it('two laptops: host gets a code, partner joins, both see the result', async () => {
+    const relay = new FakeRelay();
+    const opts = { relayFactory: () => relay, autoSyncMs: 0 };
+    const sa = await SamenService.start(`coop-a-${Math.random()}`, opts);
+    const sb = await SamenService.start(`coop-b-${Math.random()}`, opts);
+    await sa.pair('https://script.google.com/x', 'c');
+    await sb.pair('https://script.google.com/x', 'c');
+    const ali = await sa.createProfile('Ali', 'tulip');
+    const sara = await sb.createProfile('Sara', 'tulip');
+    const A = mount(ctxFor(sa, new Learning(sa, UNITS), ali), <Coop />);
+    const B = mount(ctxFor(sb, new Learning(sb, UNITS), sara), <Coop />);
+    const a = within(A.container);
+    const b = within(B.container);
+    fireEvent.click(await a.findByText('Start a game and get a code'));
+    const code = (await a.findByText((_, el) => el?.tagName === 'STRONG' && /^[A-Z0-9]{5}$/.test(el.textContent ?? ''))).textContent!;
+    fireEvent.change(await b.findByLabelText('Game code'), { target: { value: code } });
+    fireEvent.click(b.getByText('Join'));
+    await b.findByLabelText('Dutch');
+    const play = async (w: typeof a) => {
+      for (let k = 0; k < 10; k++) {
+        const input = (await w.findByLabelText('Dutch')) as HTMLInputElement;
+        fireEvent.change(input, { target: { value: 'qqq' } });
+        fireEvent.click(w.getByText('Check'));
+        fireEvent.click(w.getByText('Continue'));
+        await waitFor(() => expect(w.queryByText('Continue')).toBeNull());
+      }
+    };
+    await play(a);
+    await play(b);
+    expect(await a.findByText('A draw! 🤝', undefined, { timeout: 8000 })).toBeTruthy();
+    expect(await b.findByText('A draw! 🤝', undefined, { timeout: 8000 })).toBeTruthy();
+    expect((await sa.profileState(ali)).coopResults[0]?.partnerProfileId).toBe(sara);
+  }, 20_000);
+});

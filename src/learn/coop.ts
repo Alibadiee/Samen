@@ -1,0 +1,239 @@
+import type { Exercise, Roleplay, Unit } from '../content/schema';
+import type { Relay } from '../sync/relay';
+import { produceAnswers } from './srs';
+
+/**
+ * Co-op modes. Every mode works on one laptop (taking turns) and on two laptops: both build the same item set
+ * from a shared seed, play at the same time, and see each other's progress through small files the relay passes along.
+ */
+export const COOP_MODES = ['wordDuel', 'grammarRelay', 'spotTheError', 'coopQuiz', 'dictationSwap', 'roleplay'] as const;
+export type CoopMode = (typeof COOP_MODES)[number];
+
+export const COOP_INFO: Record<CoopMode, { title: string; blurb: string; team: boolean }> = {
+  wordDuel: { title: 'Word duel', blurb: 'English word, type the Dutch with de/het. Fastest right answer scores more.', team: false },
+  grammarRelay: { title: 'Grammar relay', blurb: 'Take turns: each right answer passes the baton. One team score.', team: true },
+  spotTheError: { title: 'Spot the error', blurb: 'Each sentence has one mistake. Find and fix it before your partner.', team: false },
+  coopQuiz: { title: 'Co-op quiz', blurb: 'Mixed questions. Team score, with a bonus when you both get it right.', team: true },
+  dictationSwap: { title: 'Dictation swap', blurb: 'Listen and type. On one laptop, read the sentence aloud for your partner.', team: true },
+  roleplay: { title: 'Roleplay together', blurb: 'One plays the shop assistant, doctor or neighbour from the unit; then swap.', team: true },
+};
+
+export interface WordItem {
+  kind: 'word';
+  id: string;
+  en: string;
+  answers: string[];
+  hint: string;
+}
+export interface ExerciseItem {
+  kind: 'exercise';
+  id: string;
+  unitId: string;
+  exercise: Exercise;
+}
+export type CoopItem = WordItem | ExerciseItem;
+
+export interface CoopSet {
+  mode: CoopMode;
+  seed: string;
+  items: CoopItem[];
+  roleplay?: { unitId: string; roleplay: Roleplay };
+}
+
+/** Deterministic shuffle from a seed (mulberry32). */
+export function seededShuffle<T>(arr: readonly T[], seed: string): T[] {
+  let h = 1779033703 ^ seed.length;
+  for (let i = 0; i < seed.length; i++) {
+    h = Math.imul(h ^ seed.charCodeAt(i), 3432918353);
+    h = (h << 13) | (h >>> 19);
+  }
+  let s = h >>> 0;
+  const rnd = () => {
+    s = (s + 0x6d2b79f5) | 0;
+    let t = Math.imul(s ^ (s >>> 15), 1 | s);
+    t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t;
+    return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+  };
+  const out = [...arr];
+  for (let i = out.length - 1; i > 0; i--) {
+    const j = Math.floor(rnd() * (i + 1));
+    [out[i], out[j]] = [out[j]!, out[i]!];
+  }
+  return out;
+}
+
+const KINDS: Record<Exclude<CoopMode, 'wordDuel' | 'roleplay'>, Exercise['kind'][]> = {
+  grammarRelay: ['gapFill', 'conjugate', 'wordOrder', 'transform'],
+  spotTheError: ['errorSpot'],
+  coopQuiz: ['multipleChoice', 'listenChoose', 'translate', 'gapFill'],
+  dictationSwap: ['dictation'],
+};
+
+/**
+ * Build the item set. Units are the ones both learners have opened (the lower of the two positions),
+ * so neither meets material they haven't learnt.
+ */
+export function makeCoopSet(mode: CoopMode, units: readonly Unit[], upToUnit: number, seed: string, count = 10): CoopSet {
+  const pool = units.filter((u) => u.number <= Math.max(1, upToUnit));
+  if (mode === 'wordDuel') {
+    const words = pool.flatMap((u) => u.lexicon.map((l) => ({ u, l })));
+    const items: WordItem[] = seededShuffle(words, seed)
+      .slice(0, count)
+      .map(({ u, l }) => ({ kind: 'word', id: `${u.id}/${l.id}`, en: l.en, answers: produceAnswers(l), hint: l.pos === 'noun' ? 'noun: give de or het' : l.pos }));
+    return { mode, seed, items };
+  }
+  if (mode === 'roleplay') {
+    const u = seededShuffle(pool, seed)[0]!;
+    return { mode, seed, items: [], roleplay: { unitId: u.id, roleplay: u.roleplay } };
+  }
+  const kinds = KINDS[mode];
+  const all = pool.flatMap((u) => u.exercises.filter((e) => kinds.includes(e.kind)).map((exercise) => ({ u, exercise })));
+  const items: ExerciseItem[] = seededShuffle(all, seed)
+    .slice(0, count)
+    .map(({ u, exercise }) => ({ kind: 'exercise', id: `${u.id}/${exercise.id}`, unitId: u.id, exercise }));
+  return { mode, seed, items };
+}
+
+export interface CoopAnswer {
+  itemId: string;
+  correct: boolean;
+  ms: number;
+}
+
+/** Points for one answer: 10 for right, plus up to 5 for speed in duels. */
+export function pointsFor(mode: CoopMode, a: CoopAnswer): number {
+  if (!a.correct) return 0;
+  if (COOP_INFO[mode].team) return 10;
+  return 10 + Math.max(0, Math.round(5 - a.ms / 2000));
+}
+
+export interface CoopScore {
+  mine: number;
+  partner: number;
+  team: number;
+  bothRight: number;
+}
+
+export function scoreCoop(mode: CoopMode, mine: CoopAnswer[], partner: CoopAnswer[]): CoopScore {
+  const m = mine.reduce((n, a) => n + pointsFor(mode, a), 0);
+  const p = partner.reduce((n, a) => n + pointsFor(mode, a), 0);
+  const partnerRight = new Set(partner.filter((a) => a.correct).map((a) => a.itemId));
+  const bothRight = mine.filter((a) => a.correct && partnerRight.has(a.itemId)).length;
+  const bonus = mode === 'coopQuiz' ? bothRight * 5 : 0;
+  return { mine: m, partner: p, team: m + p + bonus, bothRight };
+}
+
+// ---------- two laptops ----------
+
+export interface CoopMeta {
+  v: 1;
+  code: string;
+  mode: CoopMode;
+  seed: string;
+  upToUnit: number;
+  count: number;
+  hostProfileId: string;
+  createdAt: number;
+}
+
+export interface CoopProgress {
+  v: 1;
+  profileId: string;
+  displayName: string;
+  answers: CoopAnswer[];
+  done: boolean;
+  updatedAt: number;
+}
+
+/** A finished or abandoned game's files are removed a day after its last move. */
+export const COOP_GAME_TTL_MS = 24 * 60 * 60 * 1000;
+
+const CODE_CHARS = 'ABCDEFGHJKLMNPQRSTUVWXYZ23456789';
+
+export function newCoopCode(random: () => number = Math.random): string {
+  let s = '';
+  for (let i = 0; i < 5; i++) s += CODE_CHARS[Math.floor(random() * CODE_CHARS.length)];
+  return s;
+}
+
+export class CoopNotFoundError extends Error {
+  constructor(code: string) {
+    super(`No game with code ${code}. Check the code on the other laptop.`);
+  }
+}
+
+/**
+ * A game shared through the relay: coop/<code>/meta.json written by the host, coop/<code>/<profileId>.json by each player.
+ * Each laptop only writes its own file, so there is nothing to conflict.
+ */
+export class CoopChannel {
+  private constructor(
+    private readonly relay: Relay,
+    readonly meta: CoopMeta,
+  ) {}
+
+  static async host(relay: Relay, meta: Omit<CoopMeta, 'v' | 'code' | 'createdAt'>, now = Date.now(), code = newCoopCode()): Promise<CoopChannel> {
+    // Old games are tidied when a new one starts, never at the end of a game: the partner may still need to read the result.
+    await CoopChannel.sweep(relay, now).catch(() => {});
+    const full: CoopMeta = { v: 1, code, createdAt: now, ...meta };
+    await relay.write(`coop/${code}/meta.json`, JSON.stringify(full));
+    return new CoopChannel(relay, full);
+  }
+
+  static async join(relay: Relay, code: string): Promise<CoopChannel> {
+    const c = code.trim().toUpperCase();
+    if (!/^[A-Z0-9]{5}$/.test(c)) throw new CoopNotFoundError(code);
+    const r = await relay.readMany([`coop/${c}/meta.json`]);
+    const raw = r[`coop/${c}/meta.json`];
+    if (!raw) throw new CoopNotFoundError(c);
+    return new CoopChannel(relay, JSON.parse(raw) as CoopMeta);
+  }
+
+  async publish(p: Omit<CoopProgress, 'v'>): Promise<void> {
+    await this.relay.write(`coop/${this.meta.code}/${p.profileId}.json`, JSON.stringify({ v: 1, ...p }));
+  }
+
+  /** Everyone's progress, keyed by profile id. */
+  async progress(): Promise<Record<string, CoopProgress>> {
+    const files = await this.relay.list(`coop/${this.meta.code}`);
+    const paths = files.map((f) => f.path).filter((p) => !p.endsWith('/meta.json'));
+    if (!paths.length) return {};
+    const contents = await this.relay.readMany(paths);
+    const out: Record<string, CoopProgress> = {};
+    for (const raw of Object.values(contents)) {
+      if (!raw) continue;
+      try {
+        const p = JSON.parse(raw) as CoopProgress;
+        out[p.profileId] = p;
+      } catch {
+        // A half-written file: skip it until the next poll.
+      }
+    }
+    return out;
+  }
+
+  /** Trash the files of games last touched more than `maxAgeMs` ago. */
+  static async sweep(relay: Relay, now = Date.now(), maxAgeMs = COOP_GAME_TTL_MS): Promise<number> {
+    const files = await relay.list('coop');
+    const byGame = new Map<string, number>();
+    for (const f of files) {
+      const game = f.path.split('/')[1];
+      if (game) byGame.set(game, Math.max(byGame.get(game) ?? 0, f.modified));
+    }
+    let n = 0;
+    for (const f of files) {
+      const last = byGame.get(f.path.split('/')[1] ?? '') ?? now;
+      if (now - last > maxAgeMs) {
+        await relay.trash(f.path);
+        n++;
+      }
+    }
+    return n;
+  }
+
+  /** Remove this game's files now (used when the host abandons a game nobody joined). */
+  async cleanUp(): Promise<void> {
+    const files = await this.relay.list(`coop/${this.meta.code}`);
+    for (const f of files) await this.relay.trash(f.path);
+  }
+}
