@@ -1,8 +1,8 @@
 import { expect, test } from '@playwright/test';
-import { addLearner, doWordCards, emulatedRelay, pair, watchErrors } from './fixtures';
+import { addLearner, doWordCards, emulatedSupabase, pair, watchErrors } from './fixtures';
 
-test('two computers: Sara learns on hers, her progress reaches Ali’s computer through his Drive relay', async ({ browser }) => {
-  const relay = emulatedRelay();
+test('two computers: Sara learns on hers, her progress reaches Ali’s computer through Supabase', async ({ browser }) => {
+  const relay = await emulatedSupabase();
   const aliPc = await browser.newContext();
   const saraPc = await browser.newContext();
   await relay.attach(aliPc);
@@ -36,8 +36,8 @@ test('two computers: Sara learns on hers, her progress reaches Ali’s computer 
   await ali.getByRole('button', { name: 'Switch learner' }).click();
   await ali.getByRole('button', { name: 'Sara', exact: true }).click();
   await expect(ali.locator('.nav .who')).toContainText(`Sara · ${saraXp} XP`);
-  const listed = JSON.parse(relay.relay.g.doPost({ postData: { contents: JSON.stringify({ code: relay.code, op: 'list', prefix: 'profiles' }) } }).text) as { files: { path: string }[] };
-  expect(listed.files.length).toBeGreaterThanOrEqual(2);
+  const listed = (await relay.sb.rpc('samen_list', { p_code: relay.code, p_prefix: 'profiles' })).body as { path: string }[];
+  expect(listed.length).toBeGreaterThanOrEqual(2);
 
   // Both learners are now available for one-laptop co-op on Ali's computer.
   await ali.getByRole('button', { name: 'Play together' }).click();
@@ -48,7 +48,7 @@ test('two computers: Sara learns on hers, her progress reaches Ali’s computer 
 });
 
 test('a wrong sync code is explained, not silently ignored', async ({ browser }) => {
-  const relay = emulatedRelay();
+  const relay = await emulatedSupabase();
   const ctx = await browser.newContext();
   await relay.attach(ctx);
   const page = await ctx.newPage();

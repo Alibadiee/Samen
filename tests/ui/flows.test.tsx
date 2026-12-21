@@ -256,8 +256,8 @@ describe('co-op', () => {
     const opts = { relayFactory: () => relay, autoSyncMs: 0 };
     const sa = await SamenService.start(`coop-a-${Math.random()}`, opts);
     const sb = await SamenService.start(`coop-b-${Math.random()}`, opts);
-    await sa.pair('https://script.google.com/x', 'c');
-    await sb.pair('https://script.google.com/x', 'c');
+    await sa.pair({ url: 'https://test.supabase.co', key: 'k', code: 'c' });
+    await sb.pair({ url: 'https://test.supabase.co', key: 'k', code: 'c' });
     const ali = await sa.createProfile('Ali', 'tulip');
     const sara = await sb.createProfile('Sara', 'tulip');
     const A = mount(ctxFor(sa, new Learning(sa, UNITS), ali), <Coop />);

@@ -1,5 +1,7 @@
 # ADR 0003: Sync through an Apps Script relay in Ali's Google Drive
 
+> Superseded for the transport by [0008](0008-supabase-sync.md): the same file-based sync now runs on Supabase.
+
 Date: 2026-12-21 · Status: accepted (replaces the browser OAuth design in the original plan)
 
 ## Decision

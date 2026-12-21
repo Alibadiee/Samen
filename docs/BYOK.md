@@ -29,7 +29,7 @@ have not met, and an "error" sentence must really contain an error.
 
 ## Where keys are kept
 - Only on the computer where you enter them (browser local storage). Each of you enters your own, or the same key on both.
-- Never in the progress log, never synced to Drive, never in a normal backup.
+- Never in the progress log, never synced to Supabase, never in a normal backup.
 - Optional passphrase: keys are then encrypted (PBKDF2-SHA256 310,000 rounds, AES-GCM 256) and unlocked once per session.
 - To move keys to the other computer: Settings, "Export keys (encrypted)" with a passphrase, then import there.
 - What the passphrase does not protect against: a malicious browser extension running in the page while keys are unlocked.

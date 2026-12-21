@@ -6,7 +6,7 @@ About 20 minutes in total.
 ## 1. Put the app online
 
 Samen is a static website: the built files in `dist/` are all there is. Your progress never lives on the website; it
-stays in each browser and in the Samen folder in Ali's Google Drive. Someone else opening the website sees an empty
+stays in each browser and in your Supabase project. Someone else opening the website sees an empty
 app and cannot reach your data (they don't have the sync code).
 
 ### Option A (recommended): Cloudflare Pages, free
@@ -32,7 +32,7 @@ Microphone recording, the offline app and reliable storage need a secure address
 Both options above qualify.
 
 ## 2. Set up sync (once, on Ali's computer)
-Follow [SYNC-SETUP.md](SYNC-SETUP.md). You end up with a relay address and a sync code.
+Follow [SUPABASE-SETUP.md](SUPABASE-SETUP.md). You end up with a Project URL, a publishable key and a sync code.
 
 ## 3. Each computer
 
@@ -40,18 +40,18 @@ Follow [SYNC-SETUP.md](SYNC-SETUP.md). You end up with a relay address and a syn
 1. Open the app address in Chrome or Edge (best Dutch voices and speech recognition). Optional: install it
    (address bar > *Install Samen*) so it opens like an app and works offline.
 2. *Who is learning tonight?* > type **Ali** > **Add**.
-3. **Settings** > **Sync**: paste the relay address and sync code > **Pair this computer**.
+3. **Settings** > **Sync**: paste the Project URL, publishable key and sync code > **Pair this computer**.
 4. **Today** > **Take the test** (placement, 15 to 20 minutes), or skip it and start at unit 1.
 
 **Sara's computer**
 1. Open the same app address.
 2. If Sara has used Samen before (or you are restoring): on the first screen open
-   *Already learning on another computer, or restoring?*, pair with the same relay address and code, and her learner
+   *Already learning on another computer, or restoring?*, pair with the same three values, and her learner
    appears. Otherwise add **Sara** as a new learner and pair under **Settings** > **Sync**.
 3. Placement test, then tonight's session.
 
-Sara never signs into Google. Her progress goes from her browser to the relay, which writes it into the Samen folder
-in Ali's Drive.
+Sara never signs in anywhere. Her progress goes from her browser to the Supabase project, and from there to Ali's
+computer.
 
 ## An evening with Samen
 1. **Today** shows the streak, minutes, and tonight's plan. Pick 20, 30, 45 or 60 minutes and press
@@ -64,7 +64,7 @@ in Ali's Drive.
 
 ## Backups
 **Settings** > **Backups** > **Download backup** saves both learners' progress in one file (keys are never included).
-Sync also writes weekly backups into the Drive folder. To restore, use *Restore from a backup file* and choose
+Sync also writes weekly backups into Supabase. To restore, use *Restore from a backup file* and choose
 *Merge* (safe, adds what is missing) or *Replace* (this computer only).
 
 ## Updating

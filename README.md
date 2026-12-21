@@ -1,8 +1,8 @@
 # Samen
 
 A gamified web app for two people learning Dutch together, from about A1.2 to B1 (Staatsexamen NT2 programme I).
-Each learner has their own progress on their own computer; progress syncs through a folder in one Google Drive,
-with no server, no sign-in in the app and no subscription. AI and neural voices are optional extras with your own keys.
+Each learner has their own progress on their own computer; progress syncs through a small database in your own free Supabase project,
+with no sign-in in the app and no subscription. AI and neural voices are optional extras with your own keys.
 
 ## What is in it
 - **Course:** 32 units (A1.2 to B1.2), 1,280 words, 2,332 exercises of 13 kinds, a conversation, grammar, reading,
@@ -22,7 +22,7 @@ with no server, no sign-in in the app and no subscription. AI and neural voices 
 | I want to… | Read |
 | --- | --- |
 | Put it online and set up both computers | [docs/SETUP.md](docs/SETUP.md) |
-| Connect the two computers through Google Drive | [docs/SYNC-SETUP.md](docs/SYNC-SETUP.md) |
+| Connect the two computers through Supabase | [docs/SUPABASE-SETUP.md](docs/SUPABASE-SETUP.md) |
 | Add AI or speech keys (optional) | [docs/BYOK.md](docs/BYOK.md) |
 | Know what is finished and what is not | [docs/READINESS.md](docs/READINESS.md) |
 | Continue development | [docs/HANDOFF.md](docs/HANDOFF.md), [docs/adr/](docs/adr/), [docs/SCHEMAS.md](docs/SCHEMAS.md) |
@@ -31,7 +31,7 @@ with no server, no sign-in in the app and no subscription. AI and neural voices 
 ```
 npm install
 npm run dev            # http://localhost:5173
-npm test               # 207 unit, property, integration and UI tests
+npm test               # 208 unit, property, integration and UI tests
 npm run test:e2e       # Playwright in Chrome (builds and serves the app itself)
 npm run typecheck && npm run lint
 ```

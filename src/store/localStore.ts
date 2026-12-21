@@ -15,7 +15,7 @@ export interface MetaShape {
   uploadedSeq: Record<string, number>;
   /** Last seen size and modified time per remote file, to skip unchanged files. */
   remoteCursor: Record<string, { size: number; modified: number }>;
-  relay: { url: string; code: string } | null;
+  relay: { url: string; key?: string; code: string } | null;
   /** Set when remote data was written by a newer app version. No writes until the app is updated. */
   readOnlyReason: string | null;
   lastSyncAt: number | null;

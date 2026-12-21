@@ -1,20 +1,22 @@
 import type { BrowserContext, Page } from '@playwright/test';
 import { expect } from '@playwright/test';
-import { loadRelayScript } from '../tests/sync/appsScriptHarness';
+import { startSupabase, TEST_KEY } from '../tests/sync/supabaseHarness';
 
-export const RELAY_URL = 'https://script.google.com/macros/s/e2e-test/exec';
+export const SUPABASE_URL = 'https://e2etest.supabase.co';
 
-/** One emulated relay (the real Code.gs in a VM), shared by every "computer" (browser context) that is routed to it. */
-export function emulatedRelay() {
-  const relay = loadRelayScript();
-  const code = relay.g.setup();
+/** One emulated Supabase project (the real setup.sql in Postgres), shared by every "computer" (browser context) routed to it. */
+export async function emulatedSupabase() {
+  const sb = await startSupabase();
   return {
-    code,
-    relay,
+    code: sb.code,
+    sb,
     async attach(ctx: BrowserContext) {
-      await ctx.route(`${RELAY_URL}**`, async (route) => {
-        const out = relay.g.doPost({ postData: { contents: route.request().postData() ?? '{}' } });
-        await route.fulfill({ status: 200, contentType: 'application/json', body: out.text, headers: { 'access-control-allow-origin': '*' } });
+      await ctx.route(`${SUPABASE_URL}/**`, async (route) => {
+        const req = route.request();
+        const cors = { 'access-control-allow-origin': '*', 'access-control-allow-headers': '*', 'access-control-allow-methods': 'POST, OPTIONS' };
+        if (req.method() === 'OPTIONS') return route.fulfill({ status: 204, headers: cors });
+        const res = await sb.fetchShim(req.url(), { method: 'POST', headers: await req.allHeaders(), body: req.postData() ?? '{}' });
+        await route.fulfill({ status: res.status, contentType: 'application/json', body: await res.text(), headers: cors });
       });
     },
   };
@@ -53,7 +55,8 @@ export async function doWordCards(page: Page, max = 100) {
 
 export async function pair(page: Page, code: string) {
   await page.getByRole('button', { name: 'Settings' }).click();
-  await page.getByLabel('Relay address').fill(RELAY_URL);
+  await page.getByLabel('Supabase project URL').fill(SUPABASE_URL);
+  await page.getByLabel('Publishable key').fill(TEST_KEY);
   await page.getByLabel('Sync code').fill(code);
   await page.getByRole('button', { name: 'Pair this computer' }).click();
 }

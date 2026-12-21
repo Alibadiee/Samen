@@ -2,8 +2,8 @@ import { defineConfig } from '@playwright/test';
 
 /**
  * Browser end-to-end tests against the production build.
- * The Apps Script relay is emulated by running relay/Code.gs in Node (see e2e/fixtures.ts),
- * so no Google account or network is needed.
+ * Supabase is emulated by running supabase/setup.sql in PGlite (see e2e/fixtures.ts),
+ * so no Supabase account or network is needed.
  */
 export default defineConfig({
   testDir: 'e2e',

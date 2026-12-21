@@ -13,7 +13,7 @@ export function issueText(i: SyncIssue): string {
     case 'auth':
       return 'The sync code was rejected. Pair this computer again with the current code.';
     case 'offline':
-      return `Can't reach the sync relay right now (${i.message}). Your work is saved here and will sync later.`;
+      return `Can't reach Supabase right now (${i.message}). Your work is saved here and will sync later.`;
     case 'corruptFile':
       return `A sync file is damaged (${i.path}, line ${i.line}). The other computer repairs it on its next sync.`;
     case 'wrongPlace':
@@ -32,6 +32,7 @@ export function SyncSettings() {
   const relay = useLive((s) => s.store.getMeta('relay'));
   const lastSync = useLive((s) => s.store.getMeta('lastSyncAt'));
   const [url, setUrl] = useState('');
+  const [key, setKey] = useState('');
   const [code, setCode] = useState('');
   const [busy, setBusy] = useState(false);
   const [msg, setMsg] = useState<string | null>(null);
@@ -41,8 +42,8 @@ export function SyncSettings() {
     setBusy(true);
     setMsg(null);
     try {
-      const r = await service.pair(url, code);
-      setMsg(`Paired with the “${r.folderName}” folder.`);
+      await service.pair({ url, key, code });
+      setMsg('Paired with your Supabase project.');
     } catch (e) {
       setMsg((e as Error).message);
     } finally {
@@ -79,9 +80,14 @@ export function SyncSettings() {
             void pair();
           }}
         >
+          <p className="small muted">From your Supabase project: Project Settings, API. See docs/SUPABASE-SETUP.md.</p>
           <label>
-            Relay address
-            <input value={url} onChange={(e) => setUrl(e.target.value)} placeholder="https://script.google.com/macros/s/…/exec" required />
+            Supabase project URL
+            <input value={url} onChange={(e) => setUrl(e.target.value)} placeholder="https://abcd1234.supabase.co" required autoComplete="off" />
+          </label>
+          <label>
+            Publishable key
+            <input value={key} onChange={(e) => setKey(e.target.value)} placeholder="sb_publishable_…" required autoComplete="off" spellCheck={false} />
           </label>
           <label>
             Sync code

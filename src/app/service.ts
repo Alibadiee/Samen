@@ -6,7 +6,7 @@ import { uuidv7 } from '../core/ids';
 import { LocalStore } from '../store/localStore';
 import { SyncEngine, type SyncReport } from '../sync/engine';
 import type { Relay } from '../sync/relay';
-import { RelayClient } from '../sync/relayClient';
+import { normaliseSupabaseUrl, SupabaseRelay, type SupabaseConfig } from '../sync/supabaseRelay';
 
 export class ConflictPendingError extends Error {
   constructor(readonly field: SettingField) {
@@ -16,7 +16,7 @@ export class ConflictPendingError extends Error {
 
 export interface ServiceOptions {
   /** Build a relay from saved pairing details. Tests inject a fake. */
-  relayFactory?: (cfg: { url: string; code: string }) => Relay;
+  relayFactory?: (cfg: SupabaseConfig) => Relay;
   autoSyncMs?: number;
 }
 
@@ -40,7 +40,9 @@ export class SamenService {
   static async start(dbName = 'samen', opts: ServiceOptions = {}) {
     const s = new SamenService(await LocalStore.open(dbName), opts);
     const relay = await s.store.getMeta('relay');
-    if (relay) s.connect(relay);
+    // Pairings from before the switch to Supabase (Apps Script, no key) are dropped; the computer pairs again.
+    if (relay && 'key' in relay && relay.key) s.connect(relay as SupabaseConfig);
+    else if (relay) await s.store.setMeta('relay', null);
     return s;
   }
 
@@ -52,11 +54,11 @@ export class SamenService {
     for (const fn of this.listeners) fn();
   }
 
-  private makeRelay(cfg: { url: string; code: string }) {
-    return this.opts.relayFactory ? this.opts.relayFactory(cfg) : new RelayClient(cfg);
+  private makeRelay(cfg: SupabaseConfig) {
+    return this.opts.relayFactory ? this.opts.relayFactory(cfg) : new SupabaseRelay(cfg);
   }
 
-  private connect(cfg: { url: string; code: string }) {
+  private connect(cfg: SupabaseConfig) {
     this.engine = new SyncEngine(this.store, this.makeRelay(cfg));
     if (this.opts.autoSyncMs !== 0) {
       if (this.timer) clearInterval(this.timer);
@@ -71,12 +73,12 @@ export class SamenService {
   /** A relay for co-op games on two laptops, when this computer is paired. */
   async coopRelay(): Promise<Relay | null> {
     const cfg = await this.store.getMeta('relay');
-    return cfg ? this.makeRelay(cfg) : null;
+    return cfg?.key ? this.makeRelay({ ...cfg, key: cfg.key }) : null;
   }
 
-  /** Check the relay answers with this code before saving it. */
-  async pair(url: string, code: string): Promise<{ folderName: string }> {
-    const cfg = { url: url.trim(), code: code.trim().toUpperCase() };
+  /** Check Supabase answers with this key and code before saving them. */
+  async pair(input: SupabaseConfig): Promise<{ folderName: string }> {
+    const cfg: SupabaseConfig = { url: normaliseSupabaseUrl(input.url), key: input.key.trim(), code: input.code.trim().toUpperCase() };
     const relay = this.makeRelay(cfg);
     const r = await relay.ping();
     await this.store.setMeta('relay', cfg);

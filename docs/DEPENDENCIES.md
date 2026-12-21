@@ -11,13 +11,14 @@
 | typescript, eslint, typescript-eslint | Apache-2.0 / MIT | Type checking and lint |
 | vitest, fast-check, @testing-library/react, jsdom, fake-indexeddb | MIT / Apache-2.0 | Tests |
 | @playwright/test | Apache-2.0 | Browser end-to-end tests (Chrome) |
+| @electric-sql/pglite | Apache-2.0 | Real Postgres in tests, to run `supabase/setup.sql` |
 | tsx | MIT | Running build scripts |
 
-External services (all optional except the relay for sync):
+External services (all optional except Supabase for sync):
 
 | Service | Needed for | Cost |
 | --- | --- | --- |
-| Google Apps Script + Drive (Ali's account) | Sync between computers | Free |
+| Supabase (Ali's free project) | Sync between computers | Free plan (500 MB; pauses after ~1 week unused) |
 | Anthropic API (your key) | Hints, open-answer and writing marking, extra exercises, roleplay, monthly review | Pay per use; capped by a daily call limit |
 | Azure Speech or OpenAI (your key) | Neural Dutch voices, speech recognition, pronunciation scores (Azure) | Pay per use, free tiers exist |
 | Browser Web Speech | Default voices and live recognition | Free; quality depends on browser (Chrome/Edge best) |

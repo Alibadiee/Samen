@@ -7,16 +7,26 @@ async function pairOfComputers() {
   const opts = { relayFactory: () => relay, autoSyncMs: 0 };
   const a = await SamenService.start(`svc-a-${Math.random()}`, opts);
   const b = await SamenService.start(`svc-b-${Math.random()}`, opts);
-  await a.pair('https://script.google.com/x', 'code');
-  await b.pair('https://script.google.com/x', 'code');
+  await a.pair({ url: 'https://test.supabase.co', key: 'k', code: 'code' });
+  await b.pair({ url: 'https://test.supabase.co', key: 'k', code: 'code' });
   return { a, b, relay };
 }
 
 describe('SamenService', () => {
+  it('an old Apps Script pairing is dropped on start, so the computer pairs again with Supabase', async () => {
+    const name = `svc-old-${Math.random()}`;
+    const s1 = await SamenService.start(name, { autoSyncMs: 0 });
+    await s1.store.setMeta('relay', { url: 'https://script.google.com/x', code: 'OLD' });
+    await s1.shutdown();
+    const s2 = await SamenService.start(name, { autoSyncMs: 0 });
+    expect(s2.isPaired).toBe(false);
+    expect(await s2.store.getMeta('relay')).toBeNull();
+  });
+
   it('pairing checks the relay and saves the details', async () => {
     const { a } = await pairOfComputers();
     expect(a.isPaired).toBe(true);
-    expect(await a.store.getMeta('relay')).toEqual({ url: 'https://script.google.com/x', code: 'CODE' });
+    expect(await a.store.getMeta('relay')).toEqual({ url: 'https://test.supabase.co', key: 'k', code: 'CODE' });
   });
 
   it('end to end: offline edits on two computers produce a prompt, and the choice syncs', async () => {

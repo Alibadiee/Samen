@@ -79,8 +79,8 @@ describe('Learning', () => {
     const opts = { relayFactory: () => relay, autoSyncMs: 0 };
     const a = await SamenService.start(`pa-${Math.random()}`, opts);
     const b = await SamenService.start(`pb-${Math.random()}`, opts);
-    await a.pair('https://script.google.com/x', 'c');
-    await b.pair('https://script.google.com/x', 'c');
+    await a.pair({ url: 'https://test.supabase.co', key: 'k', code: 'c' });
+    await b.pair({ url: 'https://test.supabase.co', key: 'k', code: 'c' });
     const p = await a.createProfile('Ali', 'bike');
     await a.syncNow();
     await b.syncNow();

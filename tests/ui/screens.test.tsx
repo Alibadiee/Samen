@@ -23,7 +23,7 @@ describe('app shell', () => {
     const service = await SamenService.start(`ui-f-${Math.random()}`, { autoSyncMs: 0 });
     render(<App service={service} />);
     fireEvent.click(await screen.findByText(/Already learning on another computer/));
-    expect(screen.getByLabelText('Relay address')).toBeTruthy();
+    expect(screen.getByLabelText('Supabase project URL')).toBeTruthy();
   });
 
   it('shows a conflict prompt and resolves it with one click', async () => {
@@ -31,8 +31,8 @@ describe('app shell', () => {
     const opts = { relayFactory: () => relay, autoSyncMs: 0 };
     const a = await SamenService.start(`ui-a-${Math.random()}`, opts);
     const b = await SamenService.start(`ui-b-${Math.random()}`, opts);
-    await a.pair('https://script.google.com/x', 'c');
-    await b.pair('https://script.google.com/x', 'c');
+    await a.pair({ url: 'https://test.supabase.co', key: 'k', code: 'c' });
+    await b.pair({ url: 'https://test.supabase.co', key: 'k', code: 'c' });
     const p = await a.createProfile('Ali', 'tulip');
     await a.syncNow();
     await b.syncNow();
@@ -57,7 +57,8 @@ describe('app shell', () => {
     await service.createProfile('Ali', 'tulip');
     render(<App service={service} />);
     fireEvent.click(await screen.findByText('Settings'));
-    fireEvent.change(await screen.findByLabelText('Relay address'), { target: { value: 'https://script.google.com/x' } });
+    fireEvent.change(await screen.findByLabelText('Supabase project URL'), { target: { value: 'https://abcd.supabase.co' } });
+    fireEvent.change(screen.getByLabelText('Publishable key'), { target: { value: 'sb_publishable_x' } });
     fireEvent.change(screen.getByLabelText('Sync code'), { target: { value: 'bad' } });
     fireEvent.click(screen.getByText('Pair this computer'));
     expect(await screen.findByText(/sync code was rejected/)).toBeTruthy();
