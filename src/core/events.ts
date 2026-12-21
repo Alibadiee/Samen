@@ -80,6 +80,8 @@ export const AttemptPayload = z.object({
   errorTags: z.array(z.string()).max(50),
   durationMs: z.number().int().min(0).max(3_600_000),
   evaluator: Evaluator,
+  /** Grammar tags the exercise practises (added after schema v1 shipped; optional so old events stay valid). */
+  tags: z.array(z.string()).max(10).optional(),
 });
 
 export const LessonCompletedPayload = z.object({

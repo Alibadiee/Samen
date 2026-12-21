@@ -599,6 +599,13 @@ See [ADR 0002](adr/0002-event-log.md) for why.
                 "self",
                 "exact"
               ]
+            },
+            "tags": {
+              "maxItems": 10,
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
             }
           },
           "required": [

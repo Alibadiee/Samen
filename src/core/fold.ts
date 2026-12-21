@@ -58,6 +58,10 @@ export interface ProfileState {
   lessons: Record<string, { unitId: string; bestScore: number; completions: number; lastWall: number }>;
   attemptsBySkill: Record<Skill, { count: number; scoreSum: number }>;
   errorTagCounts: Record<string, number>;
+  /** Per grammar tag, recent practice outcomes (newest last, at most 60): for weak-point detection that forgets old mistakes. */
+  tagHistory: Record<string, { wall: number; ok: boolean }[]>;
+  /** When each exercise ("<unit>/<exercise>") was last answered. */
+  exerciseLastWall: Record<string, number>;
   reviewsByCard: Record<string, ReviewLog[]>;
   coopResults: PayloadOf<'coopResult'>[];
   eventCount: number;
@@ -103,6 +107,8 @@ export function foldProfile(profileId: string, allEvents: SamenEvent[], upToHlc?
       grammar: { count: 0, scoreSum: 0 },
     },
     errorTagCounts: {},
+    tagHistory: {},
+    exerciseLastWall: {},
     reviewsByCard: {},
     coopResults: [],
     eventCount: events.length,
@@ -154,6 +160,12 @@ export function foldProfile(profileId: string, allEvents: SamenEvent[], upToHlc?
         s.count++;
         s.scoreSum += e.payload.score;
         for (const t of e.payload.errorTags) state.errorTagCounts[t] = (state.errorTagCounts[t] ?? 0) + 1;
+        state.exerciseLastWall[e.payload.exerciseId] = wall;
+        for (const t of new Set([...(e.payload.tags ?? []), ...e.payload.errorTags])) {
+          const h = (state.tagHistory[t] ??= []);
+          h.push({ wall, ok: !e.payload.errorTags.includes(t) });
+          if (h.length > 60) h.shift();
+        }
         addMinutes(state, day, e.payload.durationMs);
         break;
       }
