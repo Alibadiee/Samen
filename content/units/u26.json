@@ -1,0 +1,2448 @@
+{
+ "id": "u26",
+ "number": 26,
+ "level": "B1",
+ "title": "School and parents' evening",
+ "titleNl": "School en de ouderavond",
+ "scenario": "Daan goes to the parents' evening at his son Sem's primary school and talks with the teacher about progress, behaviour and secondary school.",
+ "canDo": [
+  {
+   "id": "cd-1",
+   "skill": "speaking",
+   "text": "Can discuss a child's progress with a teacher, ask follow-up questions and express a concern."
+  },
+  {
+   "id": "cd-2",
+   "skill": "listening",
+   "text": "Can follow what a teacher says about results, behaviour and next steps."
+  },
+  {
+   "id": "cd-3",
+   "skill": "reading",
+   "text": "Can understand a school newsletter and an email from a teacher, including dates and what parents are asked to do."
+  },
+  {
+   "id": "cd-4",
+   "skill": "writing",
+   "text": "Can write an email to a teacher asking for a meeting and explaining a worry."
+  },
+  {
+   "id": "cd-5",
+   "skill": "grammar",
+   "text": "Can use the passive with worden and zijn and the four main uses of er."
+  }
+ ],
+ "lexicon": [
+  {
+   "id": "l-ouderavond",
+   "lemma": "ouderavond",
+   "pos": "noun",
+   "article": "de",
+   "plural": "ouderavonden",
+   "en": "parents' evening",
+   "example": {
+    "nl": "Dinsdag is er een ouderavond op school.",
+    "en": "On Tuesday there is a parents' evening at school."
+   },
+   "fa": "جلسه اولیا و مربیان"
+  },
+  {
+   "id": "l-tienminutengesprek",
+   "lemma": "tienminutengesprek",
+   "pos": "noun",
+   "article": "het",
+   "plural": "tienminutengesprekken",
+   "en": "short parent-teacher talk",
+   "example": {
+    "nl": "Ik heb om half acht een tienminutengesprek.",
+    "en": "I have a ten-minute talk at half past seven."
+   }
+  },
+  {
+   "id": "l-leerkracht",
+   "lemma": "leerkracht",
+   "pos": "noun",
+   "article": "de",
+   "plural": "leerkrachten",
+   "en": "teacher (primary school)",
+   "example": {
+    "nl": "De leerkracht van Sem is heel geduldig.",
+    "en": "Sem's teacher is very patient."
+   },
+   "fa": "آموزگار"
+  },
+  {
+   "id": "l-leerling",
+   "lemma": "leerling",
+   "pos": "noun",
+   "article": "de",
+   "plural": "leerlingen",
+   "en": "pupil",
+   "example": {
+    "nl": "Er zitten dertig leerlingen in de klas.",
+    "en": "There are thirty pupils in the class."
+   },
+   "fa": "دانش‌آموز"
+  },
+  {
+   "id": "l-basisschool",
+   "lemma": "basisschool",
+   "pos": "noun",
+   "article": "de",
+   "plural": "basisscholen",
+   "en": "primary school",
+   "example": {
+    "nl": "Sem zit op de basisschool in onze wijk.",
+    "en": "Sem goes to the primary school in our neighbourhood."
+   },
+   "fa": "دبستان"
+  },
+  {
+   "id": "l-groep",
+   "lemma": "groep",
+   "pos": "noun",
+   "article": "de",
+   "plural": "groepen",
+   "en": "group; year class in primary school",
+   "example": {
+    "nl": "Hij zit nu in groep zeven.",
+    "en": "He is in year group seven now."
+   },
+   "note": "Dutch primary school has groups 1 to 8, from age four to twelve."
+  },
+  {
+   "id": "l-rapport",
+   "lemma": "rapport",
+   "pos": "noun",
+   "article": "het",
+   "plural": "rapporten",
+   "en": "school report",
+   "example": {
+    "nl": "Vrijdag krijgen de kinderen hun rapport.",
+    "en": "On Friday the children get their report."
+   },
+   "fa": "کارنامه"
+  },
+  {
+   "id": "l-toets",
+   "lemma": "toets",
+   "pos": "noun",
+   "article": "de",
+   "plural": "toetsen",
+   "en": "test",
+   "example": {
+    "nl": "De toets rekenen was moeilijk.",
+    "en": "The maths test was difficult."
+   },
+   "fa": "امتحان"
+  },
+  {
+   "id": "l-vak",
+   "lemma": "vak",
+   "pos": "noun",
+   "article": "het",
+   "plural": "vakken",
+   "en": "subject",
+   "example": {
+    "nl": "Wat is je beste vak?",
+    "en": "What is your best subject?"
+   },
+   "fa": "درس"
+  },
+  {
+   "id": "l-vooruitgang",
+   "lemma": "vooruitgang",
+   "pos": "noun",
+   "article": "de",
+   "en": "progress",
+   "example": {
+    "nl": "Er zit veel vooruitgang in zijn lezen.",
+    "en": "There is a lot of progress in his reading."
+   },
+   "fa": "پیشرفت"
+  },
+  {
+   "id": "l-gedrag",
+   "lemma": "gedrag",
+   "pos": "noun",
+   "article": "het",
+   "en": "behaviour",
+   "example": {
+    "nl": "Over zijn gedrag zijn we tevreden.",
+    "en": "We are satisfied with his behaviour."
+   },
+   "fa": "رفتار"
+  },
+  {
+   "id": "l-schooladvies",
+   "lemma": "schooladvies",
+   "pos": "noun",
+   "article": "het",
+   "plural": "schooladviezen",
+   "en": "advice on secondary school level",
+   "example": {
+    "nl": "In groep acht krijgt elk kind een schooladvies.",
+    "en": "In group eight every child receives a school recommendation."
+   }
+  },
+  {
+   "id": "l-nieuwsbrief",
+   "lemma": "nieuwsbrief",
+   "pos": "noun",
+   "article": "de",
+   "plural": "nieuwsbrieven",
+   "en": "newsletter",
+   "example": {
+    "nl": "De data staan in de nieuwsbrief.",
+    "en": "The dates are in the newsletter."
+   }
+  },
+  {
+   "id": "l-studiedag",
+   "lemma": "studiedag",
+   "pos": "noun",
+   "article": "de",
+   "plural": "studiedagen",
+   "en": "teacher training day (no school)",
+   "example": {
+    "nl": "Maandag is er een studiedag, dus de kinderen zijn vrij.",
+    "en": "On Monday there is a training day, so the children are off."
+   }
+  },
+  {
+   "id": "l-schoolreis",
+   "lemma": "schoolreis",
+   "pos": "noun",
+   "article": "de",
+   "plural": "schoolreizen",
+   "en": "school trip",
+   "example": {
+    "nl": "De schoolreis gaat naar een dierentuin.",
+    "en": "The school trip goes to a zoo."
+   }
+  },
+  {
+   "id": "l-ouderbijdrage",
+   "lemma": "ouderbijdrage",
+   "pos": "noun",
+   "article": "de",
+   "plural": "ouderbijdragen",
+   "en": "parental contribution",
+   "example": {
+    "nl": "De ouderbijdrage is vrijwillig.",
+    "en": "The parental contribution is voluntary."
+   }
+  },
+  {
+   "id": "l-concentratie",
+   "lemma": "concentratie",
+   "pos": "noun",
+   "article": "de",
+   "en": "concentration",
+   "example": {
+    "nl": "Zijn concentratie is na de pauze minder.",
+    "en": "His concentration is weaker after the break."
+   },
+   "fa": "تمرکز"
+  },
+  {
+   "id": "l-rekenen",
+   "lemma": "rekenen",
+   "pos": "verb",
+   "verb": {
+    "present3": "rekent",
+    "pastSg": "rekende",
+    "pastPl": "rekenden",
+    "participle": "gerekend",
+    "aux": "hebben",
+    "irregular": false
+   },
+   "en": "to do arithmetic",
+   "example": {
+    "nl": "De kinderen rekenen elke ochtend.",
+    "en": "The children do arithmetic every morning."
+   },
+   "fa": "حساب کردن"
+  },
+  {
+   "id": "l-opletten",
+   "lemma": "opletten",
+   "pos": "verb",
+   "verb": {
+    "present3": "let op",
+    "pastSg": "lette op",
+    "pastPl": "letten op",
+    "participle": "opgelet",
+    "aux": "hebben",
+    "irregular": false,
+    "separablePrefix": "op"
+   },
+   "en": "to pay attention",
+   "example": {
+    "nl": "Sem let niet altijd goed op.",
+    "en": "Sem does not always pay attention."
+   },
+   "fa": "دقت کردن"
+  },
+  {
+   "id": "l-verbeteren",
+   "lemma": "verbeteren",
+   "pos": "verb",
+   "verb": {
+    "present3": "verbetert",
+    "pastSg": "verbeterde",
+    "pastPl": "verbeterden",
+    "participle": "verbeterd",
+    "aux": "hebben/zijn",
+    "irregular": false
+   },
+   "en": "to improve, to correct",
+   "example": {
+    "nl": "Zijn spelling is sterk verbeterd.",
+    "en": "His spelling has improved a lot."
+   },
+   "fa": "بهتر شدن"
+  },
+  {
+   "id": "l-pesten",
+   "lemma": "pesten",
+   "pos": "verb",
+   "verb": {
+    "present3": "pest",
+    "pastSg": "pestte",
+    "pastPl": "pestten",
+    "participle": "gepest",
+    "aux": "hebben",
+    "irregular": false
+   },
+   "en": "to bully",
+   "example": {
+    "nl": "Op deze school wordt pesten niet geaccepteerd.",
+    "en": "At this school bullying is not accepted."
+   },
+   "fa": "قلدری کردن"
+  },
+  {
+   "id": "l-nakijken",
+   "lemma": "nakijken",
+   "pos": "verb",
+   "verb": {
+    "present3": "kijkt na",
+    "pastSg": "keek na",
+    "pastPl": "keken na",
+    "participle": "nagekeken",
+    "aux": "hebben",
+    "irregular": true,
+    "separablePrefix": "na"
+   },
+   "en": "to mark, to check",
+   "example": {
+    "nl": "De juf kijkt de toetsen na.",
+    "en": "The teacher marks the tests."
+   }
+  },
+  {
+   "id": "l-organiseren",
+   "lemma": "organiseren",
+   "pos": "verb",
+   "verb": {
+    "present3": "organiseert",
+    "pastSg": "organiseerde",
+    "pastPl": "organiseerden",
+    "participle": "georganiseerd",
+    "aux": "hebben",
+    "irregular": false
+   },
+   "en": "to organise",
+   "example": {
+    "nl": "De school organiseert een informatieavond.",
+    "en": "The school organises an information evening."
+   }
+  },
+  {
+   "id": "l-zich-zorgen",
+   "lemma": "zich zorgen maken",
+   "pos": "verb",
+   "verb": {
+    "present3": "maakt zich zorgen",
+    "pastSg": "maakte zich zorgen",
+    "pastPl": "maakten zich zorgen",
+    "participle": "zich zorgen gemaakt",
+    "aux": "hebben",
+    "irregular": false,
+    "reflexive": true
+   },
+   "en": "to worry",
+   "example": {
+    "nl": "Ik maak me zorgen over zijn concentratie.",
+    "en": "I am worried about his concentration."
+   },
+   "fa": "نگران بودن"
+  },
+  {
+   "id": "l-meedoen",
+   "lemma": "meedoen",
+   "pos": "verb",
+   "verb": {
+    "present3": "doet mee",
+    "pastSg": "deed mee",
+    "pastPl": "deden mee",
+    "participle": "meegedaan",
+    "aux": "hebben",
+    "irregular": true,
+    "separablePrefix": "mee"
+   },
+   "en": "to join in, take part",
+   "example": {
+    "nl": "Hij doet goed mee in de klas.",
+    "en": "He participates well in class."
+   }
+  },
+  {
+   "id": "l-tevreden",
+   "lemma": "tevreden",
+   "pos": "adj",
+   "en": "satisfied",
+   "example": {
+    "nl": "De juf is tevreden over hem.",
+    "en": "The teacher is satisfied with him."
+   },
+   "fa": "راضی"
+  },
+  {
+   "id": "l-vrijwillig",
+   "lemma": "vrijwillig",
+   "pos": "adj",
+   "en": "voluntary",
+   "example": {
+    "nl": "Meedoen is vrijwillig.",
+    "en": "Taking part is voluntary."
+   },
+   "fa": "داوطلبانه"
+  },
+  {
+   "id": "l-cijfer",
+   "lemma": "cijfer",
+   "pos": "noun",
+   "article": "het",
+   "plural": "cijfers",
+   "en": "mark, grade",
+   "example": {
+    "nl": "Voor taal had ze een goed cijfer.",
+    "en": "She had a good mark for language."
+   },
+   "fa": "نمره"
+  },
+  {
+   "id": "l-achterstand",
+   "lemma": "achterstand",
+   "pos": "noun",
+   "article": "de",
+   "plural": "achterstanden",
+   "en": "a lag, being behind",
+   "example": {
+    "nl": "Na zijn ziekte had hij een kleine achterstand.",
+    "en": "After his illness he was a bit behind."
+   },
+   "fa": "عقب‌ماندگی درسی"
+  },
+  {
+   "id": "l-gemiddeld",
+   "lemma": "gemiddeld",
+   "pos": "adj",
+   "en": "average",
+   "example": {
+    "nl": "Zijn cijfers zijn gemiddeld.",
+    "en": "His marks are average."
+   },
+   "fa": "متوسط"
+  },
+  {
+   "id": "l-begrijpend-lezen",
+   "lemma": "begrijpend lezen",
+   "pos": "phrase",
+   "en": "reading comprehension",
+   "example": {
+    "nl": "Begrijpend lezen is nog lastig voor hem.",
+    "en": "Reading comprehension is still tricky for him."
+   }
+  },
+  {
+   "id": "l-voortgezet",
+   "lemma": "voortgezet onderwijs",
+   "pos": "phrase",
+   "en": "secondary education",
+   "example": {
+    "nl": "Na groep acht gaan ze naar het voortgezet onderwijs.",
+    "en": "After group eight they go to secondary education."
+   }
+  },
+  {
+   "id": "l-directeur",
+   "lemma": "directeur",
+   "pos": "noun",
+   "article": "de",
+   "plural": "directeuren",
+   "en": "head teacher, director",
+   "example": {
+    "nl": "De directeur opent de ouderavond.",
+    "en": "The head teacher opens the parents' evening."
+   },
+   "fa": "مدیر"
+  },
+  {
+   "id": "l-overblijven",
+   "lemma": "overblijf",
+   "pos": "noun",
+   "article": "de",
+   "en": "lunchtime supervision at school",
+   "example": {
+    "nl": "Sem gaat drie dagen per week naar de overblijf.",
+    "en": "Sem stays at school for lunch three days a week."
+   }
+  },
+  {
+   "id": "l-spreekbeurt",
+   "lemma": "spreekbeurt",
+   "pos": "noun",
+   "article": "de",
+   "plural": "spreekbeurten",
+   "en": "class presentation by a pupil",
+   "example": {
+    "nl": "Volgende week houdt Sem een spreekbeurt over vulkanen.",
+    "en": "Next week Sem gives a talk about volcanoes."
+   },
+   "fa": "کنفرانس کلاسی"
+  },
+  {
+   "id": "l-faalangst",
+   "lemma": "faalangst",
+   "pos": "noun",
+   "article": "de",
+   "en": "fear of failure",
+   "example": {
+    "nl": "Sommige kinderen hebben last van faalangst.",
+    "en": "Some children suffer from fear of failure."
+   }
+  },
+  {
+   "id": "l-leerplicht",
+   "lemma": "leerplicht",
+   "pos": "noun",
+   "article": "de",
+   "en": "compulsory education",
+   "example": {
+    "nl": "In Nederland begint de leerplicht op vijf jaar.",
+    "en": "In the Netherlands compulsory education starts at age five."
+   }
+  },
+  {
+   "id": "l-oudercommissie",
+   "lemma": "oudercommissie",
+   "pos": "noun",
+   "article": "de",
+   "plural": "oudercommissies",
+   "en": "parents' committee",
+   "example": {
+    "nl": "De oudercommissie helpt bij de feesten.",
+    "en": "The parents' committee helps with the parties."
+   }
+  },
+  {
+   "id": "l-begeleiden",
+   "lemma": "begeleiden",
+   "pos": "verb",
+   "verb": {
+    "present3": "begeleidt",
+    "pastSg": "begeleidde",
+    "pastPl": "begeleidden",
+    "participle": "begeleid",
+    "aux": "hebben",
+    "irregular": false
+   },
+   "en": "to guide, support",
+   "example": {
+    "nl": "Een extra juf begeleidt de kleine groep.",
+    "en": "An extra teacher supports the small group."
+   },
+   "fa": "همراهی و راهنمایی کردن"
+  }
+ ],
+ "grammar": [
+  {
+   "id": "g-passive",
+   "tag": "passive",
+   "title": "The passive: worden and zijn",
+   "explanation": "The passive puts the thing that undergoes the action first; who does it is unimportant or added with **door**.\n\nPresent: *worden* + past participle: *De toetsen **worden** nagekeken.* Simple past: *werd / werden*: *De brief **werd** gisteren verstuurd.* The participle goes to the end of a main clause.\n\nPerfect: Dutch uses **zijn** + participle, and *geworden* is left out: *De brief **is** verstuurd* (has been sent). Compare: *De deur wordt gesloten* (someone is closing it now) and *De deur is gesloten* (it is closed: the result).\n\nWith a modal: modal + participle + *worden*: *Het huiswerk **moet** morgen **ingeleverd worden**.*\n\nThe active object becomes the passive subject: *De juf bespreekt **het rapport*** → ***Het rapport** wordt door de juf besproken.* If there is no subject to promote, use *er*: *Er wordt veel gelezen in deze klas.* Schools, letters and news use the passive often; in daily speech the active with *ze* is common too.",
+   "examples": [
+    {
+     "nl": "De toetsen worden door de juf nagekeken.",
+     "en": "The tests are marked by the teacher."
+    },
+    {
+     "nl": "Het rapport wordt vrijdag besproken.",
+     "en": "The report will be discussed on Friday."
+    },
+    {
+     "nl": "De ouders werden per e-mail uitgenodigd.",
+     "en": "The parents were invited by email."
+    },
+    {
+     "nl": "De nieuwsbrief is al verstuurd.",
+     "en": "The newsletter has already been sent."
+    },
+    {
+     "nl": "Het formulier moet voor vrijdag ingevuld worden.",
+     "en": "The form must be filled in before Friday."
+    }
+   ],
+   "commonErrors": [
+    {
+     "wrong": "De brief is verstuurd geworden.",
+     "right": "De brief is verstuurd.",
+     "why": "The perfect passive uses zijn without geworden."
+    },
+    {
+     "wrong": "De toetsen wordt nagekeken.",
+     "right": "De toetsen worden nagekeken.",
+     "why": "The verb agrees with the plural subject."
+    },
+    {
+     "wrong": "Het rapport wordt besproken van de juf.",
+     "right": "Het rapport wordt door de juf besproken.",
+     "why": "The doer is introduced with door."
+    }
+   ],
+   "fa": "Like Persian شدن: the passive helper is worden, but in the perfect it is zijn."
+  },
+  {
+   "id": "g-er",
+   "tag": "erUses",
+   "title": "The four uses of er",
+   "explanation": "*er* has four jobs, and one sentence can combine them.\n\n1. **There is / there are** (new, indefinite subject): *Er zijn dertig leerlingen.* Also *Er staat een tafel in de klas.*\n2. **Place** (there, already mentioned, unstressed): *Sem zit op de Kompas. Hij zit **er** al vier jaar.* At the start of a sentence use stressed *daar*.\n3. **Quantity**: *er* replaces a noun after a number or a word like *veel*, *geen*, *een paar*: *Hoeveel kinderen heb je? Ik heb **er** twee.* English says \"two\" alone; Dutch needs *er*.\n4. **With a preposition** (for a thing or an idea): *Ik denk aan de toets* → *Ik denk **eraan***. When other words come in between, they split: *Ik denk **er** vaak **aan**.* Note *met* becomes *mee* and *tot* becomes *toe*: *ermee*, *ertoe*. For people use a pronoun: *aan hem*.\n\nAlso with the impersonal passive: *Er wordt veel gelachen.* Position: *er* comes right after the verb or after the subject in an inversion: *Zijn er nog vragen?* *Morgen is er geen school.*",
+   "examples": [
+    {
+     "nl": "Er zijn nog twee plaatsen vrij.",
+     "en": "There are still two places free."
+    },
+    {
+     "nl": "Ik ken de school goed, want ik heb er zelf gezeten.",
+     "en": "I know the school well, because I went there myself."
+    },
+    {
+     "nl": "Hoeveel toetsen zijn er? Er zijn er vijf.",
+     "en": "How many tests are there? There are five."
+    },
+    {
+     "nl": "We hebben er lang over gesproken.",
+     "en": "We talked about it for a long time."
+    },
+    {
+     "nl": "Er wordt op deze school veel voorgelezen.",
+     "en": "There is a lot of reading aloud at this school."
+    }
+   ],
+   "commonErrors": [
+    {
+     "wrong": "Hoeveel broers heb je? Ik heb twee.",
+     "right": "Hoeveel broers heb je? Ik heb er twee.",
+     "why": "After a number without a noun you need er."
+    },
+    {
+     "wrong": "Ik maak me zorgen over het.",
+     "right": "Ik maak me er zorgen over.",
+     "why": "For things, do not use preposition + het; use er + preposition."
+    },
+    {
+     "wrong": "Morgen is geen school.",
+     "right": "Morgen is er geen school.",
+     "why": "An indefinite new subject needs er."
+    }
+   ],
+   "fa": "Persian has no equivalent of quantitative er: «دو تا دارم» is Ik heb er twee."
+  }
+ ],
+ "dialogue": {
+  "id": "d-main",
+  "title": "Tien minuten over Sem",
+  "setting": "Daan has a ten-minute talk with juf Karin about his son Sem, who is in group seven.",
+  "speakers": [
+   {
+    "name": "Karin",
+    "role": "teacher",
+    "voice": "female"
+   },
+   {
+    "name": "Daan",
+    "role": "father",
+    "voice": "male"
+   }
+  ],
+  "lines": [
+   {
+    "speaker": "Karin",
+    "nl": "Goedenavond, meneer. Fijn dat u er bent. Gaat u zitten.",
+    "en": "Good evening, sir. Nice that you are here. Take a seat."
+   },
+   {
+    "speaker": "Daan",
+    "nl": "Dank u wel. Ik ben benieuwd hoe het met Sem gaat.",
+    "en": "Thank you. I am curious how Sem is doing."
+   },
+   {
+    "speaker": "Karin",
+    "nl": "Over het algemeen gaat het goed. Hij doet goed mee en zijn rekenen is sterk verbeterd.",
+    "en": "In general it goes well. He participates well and his arithmetic has improved a lot."
+   },
+   {
+    "speaker": "Daan",
+    "nl": "Dat is fijn om te horen. We hebben er thuis veel aan gedaan.",
+    "en": "That is nice to hear. We worked on it a lot at home."
+   },
+   {
+    "speaker": "Karin",
+    "nl": "Dat merk je. Begrijpend lezen is nog wel lastig voor hem.",
+    "en": "You can tell. Reading comprehension is still tricky for him, though."
+   },
+   {
+    "speaker": "Daan",
+    "nl": "Wat kunnen we daar thuis aan doen?",
+    "en": "What can we do about that at home?"
+   },
+   {
+    "speaker": "Karin",
+    "nl": "Lees samen een paar keer per week en stel er vragen over.",
+    "en": "Read together a few times a week and ask questions about it."
+   },
+   {
+    "speaker": "Daan",
+    "nl": "Goed idee. Ik maak me ook zorgen over zijn concentratie.",
+    "en": "Good idea. I am also worried about his concentration."
+   },
+   {
+    "speaker": "Karin",
+    "nl": "Daar hebben we het al over gehad in de klas. Na de pauze let hij minder goed op.",
+    "en": "We have already talked about that in class. After the break he pays less attention."
+   },
+   {
+    "speaker": "Daan",
+    "nl": "Wordt daar iets aan gedaan?",
+    "en": "Is anything being done about that?"
+   },
+   {
+    "speaker": "Karin",
+    "nl": "Ja, hij zit nu vooraan en hij krijgt kleine taken. Dat werkt goed.",
+    "en": "Yes, he sits at the front now and gets small tasks. That works well."
+   },
+   {
+    "speaker": "Daan",
+    "nl": "En hoe gaat het met de andere kinderen? Vorig jaar werd hij soms geplaagd.",
+    "en": "And how is it with the other children? Last year he was sometimes teased."
+   },
+   {
+    "speaker": "Karin",
+    "nl": "Dat is nu veel beter. Hij heeft twee goede vrienden in de klas, en soms spelen er ook anderen mee.",
+    "en": "That is much better now. He has two good friends in the class, and sometimes others join in too."
+   },
+   {
+    "speaker": "Daan",
+    "nl": "Fijn. Wanneer krijgt hij eigenlijk het schooladvies?",
+    "en": "Good. When will he actually get the school recommendation?"
+   },
+   {
+    "speaker": "Karin",
+    "nl": "Volgend jaar, in groep acht. In januari wordt er eerst een voorlopig advies gegeven.",
+    "en": "Next year, in group eight. In January a provisional recommendation is given first."
+   },
+   {
+    "speaker": "Daan",
+    "nl": "Dan weten we waar we aan toe zijn. Bedankt voor het gesprek.",
+    "en": "Then we know where we stand. Thanks for the talk."
+   }
+  ],
+  "questions": [
+   {
+    "id": "dq1",
+    "question": "Which subject has improved a lot?",
+    "options": [
+     "Arithmetic",
+     "Reading comprehension",
+     "Gym"
+    ],
+    "correct": 0
+   },
+   {
+    "id": "dq2",
+    "question": "What should they do at home for reading?",
+    "options": [
+     "Buy a computer",
+     "Read together and ask questions",
+     "Hire a tutor"
+    ],
+    "correct": 1
+   },
+   {
+    "id": "dq3",
+    "question": "What did the school do about his concentration?",
+    "options": [
+     "He sits at the front and gets small tasks",
+     "He gets extra homework",
+     "He has longer breaks"
+    ],
+    "correct": 0
+   },
+   {
+    "id": "dq4",
+    "question": "When is the school recommendation given?",
+    "options": [
+     "This week",
+     "In group eight",
+     "In group six"
+    ],
+    "correct": 1
+   }
+  ]
+ },
+ "readings": [
+  {
+   "id": "r-nieuwsbrief",
+   "title": "Nieuwsbrief basisschool De Kompas",
+   "genre": "school newsletter",
+   "text": "Beste ouders en verzorgers,\n\nDe herfst is begonnen en op school wordt er hard gewerkt. In deze nieuwsbrief leest u de belangrijkste data.\n\nOuderavond\nOp dinsdag 12 november organiseren we een ouderavond voor alle groepen. De avond begint om zeven uur. Eerst vertelt de directeur iets over het nieuwe rekenprogramma. Daarna zijn er de tienminutengesprekken met de leerkracht van uw kind. U wordt daarvoor per e-mail uitgenodigd. Via de link kunt u zelf een tijd kiezen. Die link is tot vrijdag 8 november geldig.\n\nStudiedag\nMaandag 25 november is er een studiedag voor het team. De kinderen zijn die dag vrij. Is er geen opvang? Neem dan contact op met de buitenschoolse opvang in de wijk. Er zijn daar nog een paar plaatsen vrij.\n\nSchoolreis\nDe groepen zes, zeven en acht gaan in mei op schoolreis. De kosten worden betaald uit de ouderbijdrage. Die bijdrage is vrijwillig: als u niet kunt betalen, mag uw kind natuurlijk gewoon mee.\n\nPesten\nDeze maand wordt er in alle klassen gesproken over pesten. Praat er thuis ook eens over. Kinderen vertellen vaak meer aan tafel dan op school. Ziet u dat uw kind verdrietig is of niet meer graag naar school gaat? Laat het ons dan snel weten, zodat we samen kunnen kijken wat er aan de hand is.\n\nHulp gezocht\nVoor de bibliotheek op school zoeken we ouders die één ochtend per week willen helpen met voorlezen. Heeft u zin en tijd? Stuur een bericht aan juf Karin. Een goede uitspraak is niet het belangrijkste; enthousiasme wel.\n\nMet vriendelijke groet,\nHet team van De Kompas",
+   "questions": [
+    {
+     "id": "rq1",
+     "question": "How do parents choose a time for the short talk?",
+     "options": [
+      "By phone",
+      "Via a link in an email",
+      "At the door"
+     ],
+     "correct": 1
+    },
+    {
+     "id": "rq2",
+     "question": "What happens on 25 November?",
+     "options": [
+      "The children have a day off",
+      "There is a school trip",
+      "The library opens"
+     ],
+     "correct": 0
+    },
+    {
+     "id": "rq3",
+     "question": "What if parents cannot pay the contribution?",
+     "options": [
+      "The child stays at home",
+      "The child can still come",
+      "They must pay later"
+     ],
+     "correct": 1
+    },
+    {
+     "id": "rq4",
+     "question": "What kind of help is the school looking for?",
+     "options": [
+      "Parents to read aloud",
+      "Parents to cook",
+      "Parents to clean"
+     ],
+     "correct": 0
+    }
+   ],
+   "glossary": [
+    {
+     "nl": "verzorgers",
+     "en": "carers, guardians"
+    },
+    {
+     "nl": "rekenprogramma",
+     "en": "maths programme"
+    },
+    {
+     "nl": "directeur",
+     "en": "head teacher"
+    },
+    {
+     "nl": "geldig",
+     "en": "valid"
+    },
+    {
+     "nl": "opvang",
+     "en": "childcare"
+    },
+    {
+     "nl": "buitenschoolse opvang",
+     "en": "after-school care"
+    },
+    {
+     "nl": "wijk",
+     "en": "neighbourhood"
+    },
+    {
+     "nl": "verdrietig",
+     "en": "sad"
+    },
+    {
+     "nl": "aan de hand",
+     "en": "going on"
+    },
+    {
+     "nl": "bibliotheek",
+     "en": "library"
+    },
+    {
+     "nl": "uitspraak",
+     "en": "pronunciation"
+    },
+    {
+     "nl": "enthousiasme",
+     "en": "enthusiasm"
+    },
+    {
+     "nl": "aan tafel",
+     "en": "at the dinner table"
+    }
+   ]
+  },
+  {
+   "id": "r-email",
+   "title": "E-mail van de juf",
+   "genre": "email",
+   "text": "Onderwerp: Sem – afspraak over lezen\n\nBeste Daan,\n\nBedankt voor het fijne gesprek van dinsdag. Zoals beloofd stuur ik je een kort overzicht van wat we hebben besproken.\n\nSem doet goed mee in de klas en hij werkt steeds zelfstandiger. Vooral zijn rekenen is dit jaar sterk verbeterd. Op de laatste toets had hij een acht. Daar mag hij trots op zijn. Ook tijdens gym en tekenen doet hij goed mee. In de groep is hij vriendelijk en hij helpt andere kinderen als ze iets niet snappen.\n\nBegrijpend lezen blijft lastig. Hij leest de woorden goed, maar hij onthoudt niet altijd wat er in de tekst staat. Daarom wordt hij twee keer per week in een kleine groep geholpen. Thuis kunnen jullie helpen door samen te lezen. Vraag na een bladzijde bijvoorbeeld: wat is er gebeurd? Wat denk je dat er straks gaat gebeuren? Een kwartier is genoeg. Kies een boek dat hij zelf leuk vindt, ook als het een stripboek is.\n\nWe hebben het ook over zijn concentratie gehad. Sinds hij vooraan zit, gaat het beter. Na de lunch mag hij vijf minuten bewegen, bijvoorbeeld door de schriften uit te delen. Ik merk dat hij daarna weer goed kan opletten.\n\nIn januari bespreken we de resultaten opnieuw. Als het nodig is, wordt er dan een extra plan gemaakt. Volgend jaar in groep acht krijgt hij het schooladvies, dus het is goed om nu al op zijn lezen te letten. Heb je eerder vragen of zie je thuis iets opvallends, dan hoor ik dat graag. Je kunt me na schooltijd altijd even bellen.\n\nHartelijke groet,\nJuf Karin",
+   "questions": [
+    {
+     "id": "rr1",
+     "question": "What mark did Sem get on the last arithmetic test?",
+     "options": [
+      "A six",
+      "An eight",
+      "A ten"
+     ],
+     "correct": 1
+    },
+    {
+     "id": "rr2",
+     "question": "What is his problem with reading?",
+     "options": [
+      "He cannot read the words",
+      "He does not always remember what the text says",
+      "He reads too slowly to finish"
+     ],
+     "correct": 1
+    },
+    {
+     "id": "rr3",
+     "question": "How long should they read together?",
+     "options": [
+      "A quarter of an hour",
+      "An hour",
+      "Five minutes"
+     ],
+     "correct": 0
+    },
+    {
+     "id": "rr4",
+     "question": "What helps his concentration after lunch?",
+     "options": [
+      "Eating sweets",
+      "Moving for five minutes",
+      "Watching a film"
+     ],
+     "correct": 1
+    }
+   ],
+   "glossary": [
+    {
+     "nl": "beloofd",
+     "en": "promised"
+    },
+    {
+     "nl": "overzicht",
+     "en": "overview"
+    },
+    {
+     "nl": "trots",
+     "en": "proud"
+    },
+    {
+     "nl": "onthoudt",
+     "en": "remembers"
+    },
+    {
+     "nl": "bladzijde",
+     "en": "page"
+    },
+    {
+     "nl": "kwartier",
+     "en": "quarter of an hour"
+    },
+    {
+     "nl": "stripboek",
+     "en": "comic book"
+    },
+    {
+     "nl": "vooraan",
+     "en": "at the front"
+    },
+    {
+     "nl": "schriften",
+     "en": "exercise books"
+    },
+    {
+     "nl": "uit te delen",
+     "en": "to hand out"
+    },
+    {
+     "nl": "resultaten",
+     "en": "results"
+    },
+    {
+     "nl": "opvallends",
+     "en": "something striking"
+    },
+    {
+     "nl": "bewegen",
+     "en": "to move"
+    }
+   ]
+  }
+ ],
+ "writing": [
+  {
+   "id": "w-email",
+   "prompt": "Write an email to your child's teacher. Say you have a worry (for example: your child does not want to go to school), give some details, ask what is being done and ask for a meeting.",
+   "promptNl": "Schrijf een e-mail aan de juf of meester.",
+   "register": "formal",
+   "minWords": 80,
+   "maxWords": 180,
+   "contentPoints": [
+    "Explain why you are writing",
+    "Describe the worry with one or two details",
+    "Ask what the school can do",
+    "Propose a time to meet"
+   ],
+   "modelAnswer": "Beste juf Karin,\n\nIk schrijf u omdat ik me zorgen maak over Sem. De laatste weken wil hij 's ochtends niet naar school. Hij zegt dat hij buikpijn heeft, maar de dokter heeft niets gevonden. Gisteren vertelde hij dat er in de pauze soms kinderen lachen om zijn manier van praten.\n\nHeeft u daar iets van gemerkt? Wordt er in de klas over pesten gesproken? Ik wil hier graag samen over praten. Kunt u donderdag na half vier? Als dat niet lukt, hoor ik graag een andere dag.\n\nMet vriendelijke groet,\nDaan",
+   "targetTags": [
+    "passive",
+    "erUses",
+    "politeRegister"
+   ]
+  }
+ ],
+ "roleplay": {
+  "id": "rp-school",
+  "setting": "At a ten-minute talk, the teacher tells you about your child's progress.",
+  "learnerRole": "A parent",
+  "partnerRole": "Juf Karin, the teacher",
+  "goals": [
+   "Ask how your child is doing",
+   "Express a concern",
+   "Ask what you can do at home"
+  ],
+  "script": [
+   {
+    "partner": "Goedenavond, fijn dat u er bent. Heeft u zelf al een vraag?",
+    "partnerEn": "Good evening, glad you are here. Do you already have a question?",
+    "expected": [
+     "Ja, ik wil graag weten hoe het met mijn kind gaat.",
+     "Ja, hoe gaat het met zijn rekenen?"
+    ],
+    "hintEn": "Ask how your child is doing."
+   },
+   {
+    "partner": "Over het algemeen gaat het goed. Alleen lezen is nog lastig.",
+    "partnerEn": "In general it goes well. Only reading is still hard.",
+    "expected": [
+     "Wat kunnen we daar thuis aan doen?",
+     "Wordt daar op school iets aan gedaan?"
+    ],
+    "hintEn": "Ask what can be done."
+   },
+   {
+    "partner": "U kunt samen lezen en er vragen over stellen. Leest u weleens voor?",
+    "partnerEn": "You can read together and ask questions about it. Do you ever read aloud?",
+    "expected": [
+     "Ja, ik lees elke avond voor.",
+     "Nee, maar ik ga er deze week mee beginnen."
+    ],
+    "hintEn": "Answer honestly."
+   },
+   {
+    "partner": "Fijn. Maakt u zich verder nog ergens zorgen over?",
+    "partnerEn": "Good. Are you worried about anything else?",
+    "expected": [
+     "Ja, ik maak me zorgen over zijn concentratie.",
+     "Nee, verder ben ik tevreden."
+    ],
+    "hintEn": "Express a concern or say you are satisfied."
+   },
+   {
+    "partner": "Na de pauze is hij inderdaad wat druk. Hij zit nu vooraan.",
+    "partnerEn": "After the break he is indeed a bit restless. He sits at the front now.",
+    "expected": [
+     "Dat is een goed idee. Werkt het?",
+     "Fijn dat er iets aan gedaan wordt."
+    ],
+    "hintEn": "React positively."
+   },
+   {
+    "partner": "Het gaat al beter. Zullen we in januari weer even praten?",
+    "partnerEn": "It is already better. Shall we talk again in January?",
+    "expected": [
+     "Ja, graag. Dan hoor ik hoe het gaat.",
+     "Goed, ik wacht op de uitnodiging."
+    ],
+    "hintEn": "Agree to a follow-up."
+   }
+  ]
+ },
+ "exercises": [
+  {
+   "id": "x01",
+   "kind": "gapFill",
+   "skill": "grammar",
+   "tags": [
+    "passive"
+   ],
+   "prompt": "Fill in the gap.",
+   "text": "De toetsen ___ door de juf nagekeken.",
+   "gaps": [
+    [
+     "worden"
+    ]
+   ],
+   "en": "The tests are marked by the teacher."
+  },
+  {
+   "id": "x02",
+   "kind": "gapFill",
+   "skill": "grammar",
+   "tags": [
+    "passive"
+   ],
+   "prompt": "Fill in the gap.",
+   "text": "De brief ___ gisteren verstuurd.",
+   "gaps": [
+    [
+     "werd",
+     "is"
+    ]
+   ],
+   "en": "The letter was sent yesterday."
+  },
+  {
+   "id": "x03",
+   "kind": "gapFill",
+   "skill": "grammar",
+   "tags": [
+    "passive"
+   ],
+   "prompt": "Fill in the gap.",
+   "hint": "participle of uitnodigen",
+   "text": "Alle ouders worden per e-mail ___.",
+   "gaps": [
+    [
+     "uitgenodigd"
+    ]
+   ],
+   "en": "All parents are invited by email."
+  },
+  {
+   "id": "x04",
+   "kind": "gapFill",
+   "skill": "grammar",
+   "tags": [
+    "passive"
+   ],
+   "prompt": "Fill in the gap.",
+   "text": "Het rapport wordt ___ de juf besproken.",
+   "gaps": [
+    [
+     "door"
+    ]
+   ],
+   "en": "The report is discussed by the teacher."
+  },
+  {
+   "id": "x05",
+   "kind": "gapFill",
+   "skill": "grammar",
+   "tags": [
+    "passive",
+    "modalInf"
+   ],
+   "prompt": "Fill in the gap.",
+   "text": "Het formulier moet voor vrijdag ingevuld ___.",
+   "gaps": [
+    [
+     "worden"
+    ]
+   ],
+   "en": "The form must be filled in before Friday."
+  },
+  {
+   "id": "x06",
+   "kind": "gapFill",
+   "skill": "grammar",
+   "tags": [
+    "erUses"
+   ],
+   "prompt": "Fill in the gap.",
+   "text": "___ zijn dertig leerlingen in de klas.",
+   "gaps": [
+    [
+     "Er"
+    ]
+   ],
+   "en": "There are thirty pupils in the class."
+  },
+  {
+   "id": "x07",
+   "kind": "gapFill",
+   "skill": "grammar",
+   "tags": [
+    "erUses"
+   ],
+   "prompt": "Fill in the gap.",
+   "text": "Hoeveel kinderen heb je? Ik heb ___ twee.",
+   "gaps": [
+    [
+     "er"
+    ]
+   ],
+   "en": "How many children do you have? I have two."
+  },
+  {
+   "id": "x08",
+   "kind": "gapFill",
+   "skill": "grammar",
+   "tags": [
+    "erPreposition",
+    "erUses"
+   ],
+   "prompt": "Fill in the gap.",
+   "text": "Begrijpend lezen is lastig. Wat doen jullie ___?",
+   "gaps": [
+    [
+     "eraan",
+     "daaraan"
+    ]
+   ],
+   "en": "Reading comprehension is tricky. What do you do about it?"
+  },
+  {
+   "id": "x09",
+   "kind": "gapFill",
+   "skill": "grammar",
+   "tags": [
+    "erPreposition",
+    "erUses"
+   ],
+   "prompt": "Fill in the gap.",
+   "text": "Het rapport was goed. We zijn ___ heel blij ___.",
+   "gaps": [
+    [
+     "er",
+     "daar"
+    ],
+    [
+     "mee",
+     "over"
+    ]
+   ],
+   "en": "The report was good. We are very happy with it."
+  },
+  {
+   "id": "x10",
+   "kind": "gapFill",
+   "skill": "grammar",
+   "tags": [
+    "wordChoice"
+   ],
+   "prompt": "Fill in the gap.",
+   "text": "Ik maak me zorgen ___ zijn concentratie.",
+   "gaps": [
+    [
+     "over",
+     "om"
+    ]
+   ],
+   "en": "I am worried about his concentration."
+  },
+  {
+   "id": "x11",
+   "kind": "gapFill",
+   "skill": "grammar",
+   "tags": [
+    "wordChoice"
+   ],
+   "prompt": "Fill in the gap.",
+   "text": "Na groep acht gaan de kinderen naar het ___ onderwijs.",
+   "gaps": [
+    [
+     "voortgezet"
+    ]
+   ],
+   "en": "After group eight the children go to secondary education."
+  },
+  {
+   "id": "x12",
+   "kind": "gapFill",
+   "skill": "grammar",
+   "tags": [
+    "separable",
+    "perfectHebben"
+   ],
+   "prompt": "Fill in the gap.",
+   "hint": "participle of opletten",
+   "text": "Heb je wel goed ___ in de les?",
+   "gaps": [
+    [
+     "opgelet"
+    ]
+   ],
+   "en": "Did you pay proper attention in class?"
+  },
+  {
+   "id": "x13",
+   "kind": "gapFill",
+   "skill": "grammar",
+   "tags": [
+    "subordinators",
+    "verbFinal"
+   ],
+   "prompt": "Fill in the gap.",
+   "text": "Hoewel hij verlegen ___, heeft hij twee goede vrienden.",
+   "gaps": [
+    [
+     "is"
+    ]
+   ],
+   "en": "Although he is shy, he has two good friends."
+  },
+  {
+   "id": "x14",
+   "kind": "wordOrder",
+   "skill": "grammar",
+   "tags": [
+    "passive"
+   ],
+   "prompt": "Put the words in the right order.",
+   "tiles": [
+    "met",
+    "rapport",
+    "ouders",
+    "vrijdag",
+    "de",
+    "besproken.",
+    "Het",
+    "wordt"
+   ],
+   "en": "The report will be discussed with the parents on Friday.",
+   "answers": [
+    "Het rapport wordt vrijdag met de ouders besproken.",
+    "Het rapport wordt met de ouders vrijdag besproken."
+   ]
+  },
+  {
+   "id": "x15",
+   "kind": "wordOrder",
+   "skill": "grammar",
+   "tags": [
+    "passive"
+   ],
+   "prompt": "Put the words in the right order.",
+   "tiles": [
+    "per",
+    "De",
+    "uitgenodigd.",
+    "werden",
+    "ouders",
+    "e-mail"
+   ],
+   "en": "The parents were invited by email.",
+   "answers": [
+    "De ouders werden per e-mail uitgenodigd."
+   ]
+  },
+  {
+   "id": "x16",
+   "kind": "wordOrder",
+   "skill": "grammar",
+   "tags": [
+    "passive"
+   ],
+   "prompt": "Put the words in the right order.",
+   "tiles": [
+    "al",
+    "verstuurd.",
+    "is",
+    "gisteren",
+    "De",
+    "nieuwsbrief"
+   ],
+   "en": "The newsletter was already sent yesterday.",
+   "answers": [
+    "De nieuwsbrief is gisteren al verstuurd."
+   ]
+  },
+  {
+   "id": "x17",
+   "kind": "wordOrder",
+   "skill": "grammar",
+   "tags": [
+    "erUses",
+    "passive"
+   ],
+   "prompt": "Put the words in the right order.",
+   "tiles": [
+    "veel",
+    "voorgelezen.",
+    "Er",
+    "wordt",
+    "hier"
+   ],
+   "en": "There is a lot of reading aloud here.",
+   "answers": [
+    "Er wordt hier veel voorgelezen."
+   ]
+  },
+  {
+   "id": "x18",
+   "kind": "wordOrder",
+   "skill": "grammar",
+   "tags": [
+    "erUses"
+   ],
+   "prompt": "Put the words in the right order.",
+   "tiles": [
+    "Morgen",
+    "geen",
+    "er",
+    "is",
+    "school."
+   ],
+   "en": "Tomorrow there is no school.",
+   "answers": [
+    "Morgen is er geen school."
+   ]
+  },
+  {
+   "id": "x19",
+   "kind": "wordOrder",
+   "skill": "grammar",
+   "tags": [
+    "erPreposition"
+   ],
+   "prompt": "Put the words in the right order.",
+   "tiles": [
+    "lang",
+    "hebben",
+    "We",
+    "er",
+    "gesproken.",
+    "over"
+   ],
+   "en": "We talked about it for a long time.",
+   "answers": [
+    "We hebben er lang over gesproken."
+   ]
+  },
+  {
+   "id": "x20",
+   "kind": "wordOrder",
+   "skill": "grammar",
+   "tags": [
+    "erUses",
+    "questions"
+   ],
+   "prompt": "Put the words in the right order.",
+   "tiles": [
+    "het",
+    "nog",
+    "er",
+    "Zijn",
+    "schooladvies?",
+    "vragen",
+    "over"
+   ],
+   "en": "Are there any more questions about the school recommendation?",
+   "answers": [
+    "Zijn er nog vragen over het schooladvies?"
+   ]
+  },
+  {
+   "id": "x21",
+   "kind": "wordOrder",
+   "skill": "grammar",
+   "tags": [
+    "reflexive"
+   ],
+   "prompt": "Put the words in the right order.",
+   "tiles": [
+    "zorgen",
+    "me",
+    "over",
+    "gedrag.",
+    "zijn",
+    "Ik",
+    "maak"
+   ],
+   "en": "I am worried about his behaviour.",
+   "answers": [
+    "Ik maak me zorgen over zijn gedrag."
+   ]
+  },
+  {
+   "id": "x22",
+   "kind": "wordOrder",
+   "skill": "grammar",
+   "tags": [
+    "subordinators",
+    "discourse"
+   ],
+   "prompt": "Put the words in the right order.",
+   "tiles": [
+    "week",
+    "Daarom",
+    "keer",
+    "hij",
+    "geholpen.",
+    "wordt",
+    "twee",
+    "per"
+   ],
+   "en": "That is why he is helped twice a week.",
+   "answers": [
+    "Daarom wordt hij twee keer per week geholpen."
+   ]
+  },
+  {
+   "id": "x23",
+   "kind": "wordOrder",
+   "skill": "grammar",
+   "tags": [
+    "separable"
+   ],
+   "prompt": "Put the words in the right order.",
+   "tiles": [
+    "elke",
+    "leest",
+    "een",
+    "dag",
+    "De",
+    "verhaal",
+    "juf",
+    "voor."
+   ],
+   "en": "The teacher reads a story aloud every day.",
+   "answers": [
+    "De juf leest elke dag een verhaal voor."
+   ]
+  },
+  {
+   "id": "x24",
+   "kind": "conjugate",
+   "skill": "grammar",
+   "tags": [
+    "passive",
+    "presentTense"
+   ],
+   "prompt": "Fill in the present form of \"worden\".",
+   "verb": "worden",
+   "subject": "de toetsen",
+   "tense": "present",
+   "sentence": "De toetsen ___ morgen nagekeken.",
+   "answers": [
+    "worden"
+   ]
+  },
+  {
+   "id": "x25",
+   "kind": "conjugate",
+   "skill": "grammar",
+   "tags": [
+    "passive",
+    "imperfect"
+   ],
+   "prompt": "Fill in the imperfect form of \"worden\".",
+   "verb": "worden",
+   "subject": "het plan",
+   "tense": "imperfect",
+   "sentence": "Het plan ___ vorige week besproken.",
+   "answers": [
+    "werd"
+   ]
+  },
+  {
+   "id": "x26",
+   "kind": "conjugate",
+   "skill": "grammar",
+   "tags": [
+    "perfectHebben",
+    "participle"
+   ],
+   "prompt": "Give the perfect of \"verbeteren\" (it describes a change).",
+   "verb": "verbeteren",
+   "subject": "zijn spelling",
+   "tense": "perfect",
+   "sentence": "Zijn spelling ___ sterk ___.",
+   "answers": [
+    "is verbeterd"
+   ]
+  },
+  {
+   "id": "x27",
+   "kind": "conjugate",
+   "skill": "grammar",
+   "tags": [
+    "participle"
+   ],
+   "prompt": "Give the perfect of \"bespreken\".",
+   "verb": "bespreken",
+   "subject": "wij",
+   "tense": "perfect",
+   "sentence": "We ___ de resultaten al ___.",
+   "answers": [
+    "hebben besproken"
+   ]
+  },
+  {
+   "id": "x28",
+   "kind": "conjugate",
+   "skill": "grammar",
+   "tags": [
+    "separable",
+    "imperfect"
+   ],
+   "prompt": "Give the past tense of \"voorlezen\" (both parts).",
+   "verb": "voorlezen",
+   "subject": "de juf",
+   "tense": "imperfect",
+   "sentence": "De juf ___ gisteren een verhaal ___.",
+   "answers": [
+    "las voor"
+   ]
+  },
+  {
+   "id": "x29",
+   "kind": "translate",
+   "skill": "writing",
+   "tags": [
+    "passive"
+   ],
+   "prompt": "Translate into Dutch.",
+   "en": "The tests are marked by the teacher.",
+   "answers": [
+    "De toetsen worden door de juf nagekeken.",
+    "De toetsen worden door de leerkracht nagekeken.",
+    "De toetsen worden nagekeken door de juf.",
+    "De toetsen worden nagekeken door de leerkracht."
+   ]
+  },
+  {
+   "id": "x30",
+   "kind": "translate",
+   "skill": "writing",
+   "tags": [
+    "passive"
+   ],
+   "prompt": "Translate into Dutch.",
+   "en": "The letter has already been sent.",
+   "answers": [
+    "De brief is al verstuurd.",
+    "De brief is al verzonden.",
+    "De brief is al opgestuurd."
+   ]
+  },
+  {
+   "id": "x31",
+   "kind": "translate",
+   "skill": "writing",
+   "tags": [
+    "erUses"
+   ],
+   "prompt": "Translate into Dutch.",
+   "en": "There are thirty pupils in the class.",
+   "answers": [
+    "Er zitten dertig leerlingen in de klas.",
+    "Er zijn dertig leerlingen in de klas.",
+    "Er zitten 30 leerlingen in de klas.",
+    "Er zijn 30 leerlingen in de klas."
+   ]
+  },
+  {
+   "id": "x32",
+   "kind": "translate",
+   "skill": "writing",
+   "tags": [
+    "erUses"
+   ],
+   "prompt": "Translate into Dutch.",
+   "en": "How many children do you have? I have two. (informal)",
+   "answers": [
+    "Hoeveel kinderen heb je? Ik heb er twee.",
+    "Hoeveel kinderen heb jij? Ik heb er twee.",
+    "Hoeveel kinderen heb je? Ik heb er 2."
+   ]
+  },
+  {
+   "id": "x33",
+   "kind": "translate",
+   "skill": "writing",
+   "tags": [
+    "reflexive"
+   ],
+   "prompt": "Translate into Dutch.",
+   "en": "I am worried about his behaviour.",
+   "answers": [
+    "Ik maak me zorgen over zijn gedrag.",
+    "Ik maak mij zorgen over zijn gedrag.",
+    "Ik maak me zorgen om zijn gedrag.",
+    "Ik maak mij zorgen om zijn gedrag."
+   ]
+  },
+  {
+   "id": "x34",
+   "kind": "translate",
+   "skill": "writing",
+   "tags": [
+    "passive"
+   ],
+   "prompt": "Translate into Dutch.",
+   "en": "A lot is read in this class. (start with \"Er\")",
+   "answers": [
+    "Er wordt veel gelezen in deze klas.",
+    "Er wordt in deze klas veel gelezen."
+   ]
+  },
+  {
+   "id": "x35",
+   "kind": "translate",
+   "skill": "writing",
+   "tags": [
+    "questions",
+    "politeRegister"
+   ],
+   "prompt": "Translate into Dutch.",
+   "en": "Can we make an appointment? (use \"we\")",
+   "answers": [
+    "Kunnen we een afspraak maken?",
+    "Zullen we een afspraak maken?",
+    "Kunnen wij een afspraak maken?",
+    "Zullen wij een afspraak maken?"
+   ]
+  },
+  {
+   "id": "x36",
+   "kind": "transform",
+   "skill": "grammar",
+   "tags": [
+    "passive"
+   ],
+   "prompt": "Rewrite in the passive with \"door\".",
+   "source": "De juf kijkt de toets na.",
+   "answers": [
+    "De toets wordt door de juf nagekeken.",
+    "De toets wordt nagekeken door de juf."
+   ]
+  },
+  {
+   "id": "x37",
+   "kind": "transform",
+   "skill": "grammar",
+   "tags": [
+    "passive"
+   ],
+   "prompt": "Rewrite in the passive with \"door\".",
+   "source": "De school organiseert de ouderavond.",
+   "answers": [
+    "De ouderavond wordt door de school georganiseerd.",
+    "De ouderavond wordt georganiseerd door de school."
+   ]
+  },
+  {
+   "id": "x38",
+   "kind": "transform",
+   "skill": "grammar",
+   "tags": [
+    "passive"
+   ],
+   "prompt": "Rewrite in the passive without saying who.",
+   "source": "Ze hebben de brief al verstuurd.",
+   "answers": [
+    "De brief is al verstuurd."
+   ]
+  },
+  {
+   "id": "x39",
+   "kind": "transform",
+   "skill": "grammar",
+   "tags": [
+    "erUses"
+   ],
+   "prompt": "Replace the noun with \"er\". Answer: \"Ik heb ... .\"",
+   "source": "Ik heb drie kinderen.",
+   "answers": [
+    "Ik heb er drie."
+   ]
+  },
+  {
+   "id": "x40",
+   "kind": "transform",
+   "skill": "grammar",
+   "tags": [
+    "erPreposition",
+    "erUses"
+   ],
+   "prompt": "Replace \"over de toets\" with er + preposition.",
+   "source": "We praten over de toets.",
+   "answers": [
+    "We praten erover.",
+    "We praten er over.",
+    "Wij praten erover.",
+    "Wij praten er over."
+   ]
+  },
+  {
+   "id": "x41",
+   "kind": "errorSpot",
+   "skill": "grammar",
+   "tags": [
+    "passive"
+   ],
+   "prompt": "One thing is wrong. Write the whole sentence correctly.",
+   "sentence": "De brief is gisteren verstuurd geworden.",
+   "wrong": "verstuurd geworden",
+   "answers": [
+    "De brief is gisteren verstuurd."
+   ],
+   "why": "The perfect passive uses zijn without geworden."
+  },
+  {
+   "id": "x42",
+   "kind": "errorSpot",
+   "skill": "grammar",
+   "tags": [
+    "passive"
+   ],
+   "prompt": "One thing is wrong. Write the whole sentence correctly.",
+   "sentence": "De ouders wordt per e-mail uitgenodigd.",
+   "wrong": "wordt",
+   "answers": [
+    "De ouders worden per e-mail uitgenodigd."
+   ],
+   "why": "A plural subject needs worden."
+  },
+  {
+   "id": "x43",
+   "kind": "errorSpot",
+   "skill": "grammar",
+   "tags": [
+    "erUses"
+   ],
+   "prompt": "One thing is wrong. Write the whole sentence correctly.",
+   "sentence": "Hoeveel rapporten zijn er? Er zijn drie.",
+   "wrong": "Er zijn drie",
+   "answers": [
+    "Hoeveel rapporten zijn er? Er zijn er drie."
+   ],
+   "why": "A number without a noun needs a second er for the quantity."
+  },
+  {
+   "id": "x44",
+   "kind": "errorSpot",
+   "skill": "grammar",
+   "tags": [
+    "erPreposition"
+   ],
+   "prompt": "One thing is wrong. Write the whole sentence correctly.",
+   "sentence": "De toets is morgen en ik denk vaak aan het.",
+   "wrong": "aan het",
+   "answers": [
+    "De toets is morgen en ik denk er vaak aan."
+   ],
+   "why": "For a thing use er + preposition, not preposition + het."
+  },
+  {
+   "id": "x45",
+   "kind": "errorSpot",
+   "skill": "grammar",
+   "tags": [
+    "article"
+   ],
+   "prompt": "One thing is wrong. Write the whole sentence correctly.",
+   "sentence": "Het ouderavond begint om zeven uur.",
+   "wrong": "Het",
+   "answers": [
+    "De ouderavond begint om zeven uur."
+   ],
+   "why": "ouderavond ends in avond, which is a de-word."
+  },
+  {
+   "id": "x46",
+   "kind": "multipleChoice",
+   "skill": "reading",
+   "tags": [
+    "passive"
+   ],
+   "prompt": "Choose the best answer.",
+   "question": "Which sentence means the letter has already been sent?",
+   "options": [
+    "De brief is al verstuurd.",
+    "De brief wordt al verstuurd.",
+    "De brief gaat versturen."
+   ],
+   "correct": 0
+  },
+  {
+   "id": "x47",
+   "kind": "multipleChoice",
+   "skill": "reading",
+   "tags": [
+    "erUses"
+   ],
+   "prompt": "Choose the best answer.",
+   "question": "In \"Ik heb er twee\", what does \"er\" stand for?",
+   "options": [
+    "A quantity of something mentioned before",
+    "A place",
+    "A person"
+   ],
+   "correct": 0
+  },
+  {
+   "id": "x48",
+   "kind": "multipleChoice",
+   "skill": "reading",
+   "tags": [
+    "wordChoice"
+   ],
+   "prompt": "Choose the best answer.",
+   "question": "\"De ouderbijdrage is vrijwillig.\" What does this mean?",
+   "options": [
+    "You do not have to pay it.",
+    "You must pay it.",
+    "It is only for volunteers."
+   ],
+   "correct": 0
+  },
+  {
+   "id": "x49",
+   "kind": "multipleChoice",
+   "skill": "reading",
+   "tags": [
+    "wordChoice"
+   ],
+   "prompt": "Choose the best answer.",
+   "question": "\"Er zit veel vooruitgang in.\" What does the teacher mean?",
+   "options": [
+    "There is a lot of improvement.",
+    "There is a lot of homework.",
+    "Nothing has changed."
+   ],
+   "correct": 0
+  },
+  {
+   "id": "x50",
+   "kind": "dictation",
+   "skill": "listening",
+   "tags": [
+    "passive"
+   ],
+   "prompt": "Listen and type what you hear.",
+   "audioText": "De tienminutengesprekken worden volgende week gepland.",
+   "answers": [
+    "De tienminutengesprekken worden volgende week gepland."
+   ]
+  },
+  {
+   "id": "x51",
+   "kind": "dictation",
+   "skill": "listening",
+   "tags": [
+    "erUses"
+   ],
+   "prompt": "Listen and type what you hear.",
+   "audioText": "Er zijn nog een paar plaatsen vrij.",
+   "answers": [
+    "Er zijn nog een paar plaatsen vrij."
+   ]
+  },
+  {
+   "id": "x52",
+   "kind": "dictation",
+   "skill": "listening",
+   "tags": [
+    "erPreposition"
+   ],
+   "prompt": "Listen and type what you hear.",
+   "audioText": "Daar ga ik thuis met hem over praten.",
+   "answers": [
+    "Daar ga ik thuis met hem over praten."
+   ]
+  },
+  {
+   "id": "x53",
+   "kind": "dictation",
+   "skill": "listening",
+   "tags": [
+    "passive"
+   ],
+   "prompt": "Listen and type what you hear.",
+   "audioText": "Het huiswerk moet voor maandag ingeleverd worden.",
+   "answers": [
+    "Het huiswerk moet voor maandag ingeleverd worden."
+   ]
+  },
+  {
+   "id": "x54",
+   "kind": "listenChoose",
+   "skill": "listening",
+   "tags": [
+    "passive"
+   ],
+   "prompt": "Listen and answer the question.",
+   "audioText": "De schoolreis wordt betaald uit de ouderbijdrage.",
+   "question": "How is the school trip paid for?",
+   "options": [
+    "From the parental contribution",
+    "By the municipality",
+    "By each child separately"
+   ],
+   "correct": 0
+  },
+  {
+   "id": "x55",
+   "kind": "listenChoose",
+   "skill": "listening",
+   "tags": [
+    "erUses"
+   ],
+   "prompt": "Listen and answer the question.",
+   "audioText": "Er zijn vandaag drie leerkrachten ziek, dus groep vijf is vrij.",
+   "question": "Why is group five off?",
+   "options": [
+    "There is a school trip",
+    "Teachers are ill",
+    "It is a holiday"
+   ],
+   "correct": 1
+  },
+  {
+   "id": "x56",
+   "kind": "listenChoose",
+   "skill": "listening",
+   "tags": [
+    "passive"
+   ],
+   "prompt": "Listen and answer the question.",
+   "audioText": "Het gesprek is verplaatst naar donderdag om kwart over vier.",
+   "question": "When is the talk now?",
+   "options": [
+    "Thursday at quarter past four",
+    "Tuesday at quarter past four",
+    "Thursday at quarter to four"
+   ],
+   "correct": 0
+  },
+  {
+   "id": "x57",
+   "kind": "listenChoose",
+   "skill": "listening",
+   "tags": [
+    "wordChoice"
+   ],
+   "prompt": "Listen and answer the question.",
+   "audioText": "Ze is in het begin verlegen, maar daarna doet ze goed mee.",
+   "question": "What happens after a while?",
+   "options": [
+    "She participates well",
+    "She stays quiet",
+    "She goes home"
+   ],
+   "correct": 0
+  },
+  {
+   "id": "x58",
+   "kind": "dialogueComplete",
+   "skill": "speaking",
+   "tags": [
+    "wordChoice"
+   ],
+   "prompt": "Ask whether anything is still difficult.",
+   "lines": [
+    {
+     "speaker": "Juf",
+     "nl": "Over het algemeen gaat het goed met uw zoon."
+    },
+    {
+     "speaker": "U",
+     "nl": "___"
+    },
+    {
+     "speaker": "Juf",
+     "nl": "Begrijpend lezen is nog wat lastig."
+    }
+   ],
+   "gapIndex": 1,
+   "answers": [
+    "Zijn er ook dingen die nog lastig zijn?",
+    "Is er ook iets dat nog lastig is?",
+    "Wat gaat er nog niet zo goed?"
+   ]
+  },
+  {
+   "id": "x59",
+   "kind": "dialogueComplete",
+   "skill": "speaking",
+   "tags": [
+    "erPreposition"
+   ],
+   "prompt": "Ask if something is being done about it.",
+   "lines": [
+    {
+     "speaker": "Juf",
+     "nl": "Na de pauze let hij niet goed op."
+    },
+    {
+     "speaker": "U",
+     "nl": "___"
+    },
+    {
+     "speaker": "Juf",
+     "nl": "Ja, hij zit nu vooraan."
+    }
+   ],
+   "gapIndex": 1,
+   "answers": [
+    "Wordt daar iets aan gedaan?",
+    "Wordt er iets aan gedaan?",
+    "Doet u daar iets aan?"
+   ]
+  },
+  {
+   "id": "x60",
+   "kind": "dialogueComplete",
+   "skill": "speaking",
+   "tags": [
+    "politeRegister",
+    "questions"
+   ],
+   "prompt": "Suggest Thursday at four.",
+   "lines": [
+    {
+     "speaker": "Juf",
+     "nl": "Zullen we een nieuwe afspraak maken?"
+    },
+    {
+     "speaker": "U",
+     "nl": "___"
+    },
+    {
+     "speaker": "Juf",
+     "nl": "Donderdag om vier uur is prima."
+    }
+   ],
+   "gapIndex": 1,
+   "answers": [
+    "Kunt u donderdag om vier uur?",
+    "Kan het donderdag om vier uur?",
+    "Zou donderdag om vier uur kunnen?"
+   ]
+  },
+  {
+   "id": "x61",
+   "kind": "shadowing",
+   "skill": "speaking",
+   "tags": [
+    "passive"
+   ],
+   "prompt": "Listen, repeat aloud and compare.",
+   "fa": "Do not add a vowel before sp: ge-spro-ken.",
+   "text": "Er wordt in alle klassen over pesten gesproken.",
+   "en": "Bullying is being discussed in all classes.",
+   "focus": "Practise the two-syllable participle \"gesproken\" with a clear sp."
+  },
+  {
+   "id": "x62",
+   "kind": "shadowing",
+   "skill": "speaking",
+   "tags": [
+    "erPreposition"
+   ],
+   "prompt": "Listen, repeat aloud and compare.",
+   "text": "Daar wordt op school al iets aan gedaan.",
+   "en": "Something is already being done about it at school.",
+   "focus": "The ch in \"school\" is s followed by a throat sound."
+  },
+  {
+   "id": "x63",
+   "kind": "shadowing",
+   "skill": "speaking",
+   "tags": [
+    "erUses"
+   ],
+   "prompt": "Listen, repeat aloud and compare.",
+   "text": "Hoeveel leerlingen zijn er? Er zijn er achtentwintig.",
+   "en": "How many pupils are there? There are twenty-eight.",
+   "focus": "The two er in a row are both weak."
+  },
+  {
+   "id": "x64",
+   "kind": "minimalPair",
+   "skill": "listening",
+   "tags": [
+    "pronunciation"
+   ],
+   "prompt": "Which word do you hear?",
+   "pair": [
+    "bus",
+    "bos"
+   ],
+   "say": 0,
+   "focus": "Short u against short o."
+  },
+  {
+   "id": "x65",
+   "kind": "minimalPair",
+   "skill": "listening",
+   "tags": [
+    "pronunciation"
+   ],
+   "prompt": "Which word do you hear?",
+   "pair": [
+    "les",
+    "lees"
+   ],
+   "say": 1,
+   "focus": "Short e against long ee."
+  },
+  {
+   "id": "x66",
+   "kind": "minimalPair",
+   "skill": "listening",
+   "tags": [
+    "pronunciation"
+   ],
+   "prompt": "Which word do you hear?",
+   "pair": [
+    "koek",
+    "kook"
+   ],
+   "say": 0,
+   "focus": "oe against long oo."
+  },
+  {
+   "id": "x67",
+   "kind": "speakAnswer",
+   "skill": "speaking",
+   "tags": [
+    "passive"
+   ],
+   "prompt": "Answer aloud in a full sentence.",
+   "question": "Hoe worden ouders op de school bij jou in de buurt geïnformeerd?",
+   "questionEn": "How are parents informed at a school near you?",
+   "answers": [
+    "Ze worden per e-mail en via een app geïnformeerd.",
+    "Er wordt elke maand een nieuwsbrief verstuurd."
+   ]
+  },
+  {
+   "id": "x68",
+   "kind": "speakAnswer",
+   "skill": "speaking",
+   "tags": [
+    "erUses"
+   ],
+   "prompt": "Answer aloud in a full sentence.",
+   "question": "Hoeveel leerlingen zaten er vroeger in jouw klas?",
+   "questionEn": "How many pupils were in your class when you were young?",
+   "answers": [
+    "Er zaten er ongeveer dertig in mijn klas.",
+    "Er zaten dertig leerlingen in mijn klas."
+   ]
+  },
+  {
+   "id": "x69",
+   "kind": "speakAnswer",
+   "skill": "speaking",
+   "tags": [
+    "erPreposition"
+   ],
+   "prompt": "Answer aloud in a full sentence.",
+   "question": "Wat doe je eraan als je iets moeilijk vindt?",
+   "questionEn": "What do you do about it when you find something difficult?",
+   "answers": [
+    "Dan oefen ik er elke dag een beetje mee.",
+    "Dan vraag ik om hulp en ik oefen er thuis aan."
+   ]
+  }
+ ],
+ "unitTest": [
+  "x01",
+  "x04",
+  "x07",
+  "x10",
+  "x14",
+  "x17",
+  "x25",
+  "x27",
+  "x29",
+  "x32",
+  "x36",
+  "x39",
+  "x41",
+  "x43",
+  "x46",
+  "x48",
+  "x50",
+  "x54",
+  "x56",
+  "x58",
+  "x61",
+  "x67"
+ ],
+ "lessons": [
+  {
+   "id": "les-1",
+   "type": "dialogue",
+   "title": "Ten minutes about Sem",
+   "estMinutes": 12,
+   "steps": [
+    "d-main"
+   ]
+  },
+  {
+   "id": "les-2",
+   "type": "words",
+   "title": "Words for school",
+   "estMinutes": 12,
+   "steps": [
+    "x10",
+    "x11",
+    "x20",
+    "x21",
+    "x26",
+    "x27",
+    "x46",
+    "x47"
+   ]
+  },
+  {
+   "id": "les-3",
+   "type": "grammar",
+   "title": "The passive and er",
+   "estMinutes": 15,
+   "steps": [
+    "g-passive",
+    "g-er",
+    "x01",
+    "x02",
+    "x03",
+    "x04",
+    "x05",
+    "x06",
+    "x07",
+    "x08",
+    "x09",
+    "x14",
+    "x15",
+    "x16",
+    "x17",
+    "x18",
+    "x19",
+    "x24",
+    "x25",
+    "x36",
+    "x37",
+    "x38",
+    "x39",
+    "x41",
+    "x42",
+    "x43",
+    "x44"
+   ]
+  },
+  {
+   "id": "les-4",
+   "type": "readListen",
+   "title": "Read and listen: news from school",
+   "estMinutes": 15,
+   "steps": [
+    "r-nieuwsbrief",
+    "r-email",
+    "x48",
+    "x49",
+    "x50",
+    "x51",
+    "x52",
+    "x54",
+    "x55",
+    "x56"
+   ]
+  },
+  {
+   "id": "les-5",
+   "type": "write",
+   "title": "Write to the teacher",
+   "estMinutes": 15,
+   "steps": [
+    "w-email",
+    "x29",
+    "x30",
+    "x31",
+    "x32",
+    "x33",
+    "x34",
+    "x35"
+   ]
+  },
+  {
+   "id": "les-6",
+   "type": "speak",
+   "title": "Talk with the teacher",
+   "estMinutes": 12,
+   "steps": [
+    "rp-school",
+    "x58",
+    "x59",
+    "x60",
+    "x61",
+    "x62",
+    "x63",
+    "x64",
+    "x65",
+    "x67",
+    "x68"
+   ]
+  },
+  {
+   "id": "les-7",
+   "type": "review",
+   "title": "Review",
+   "estMinutes": 12,
+   "steps": [
+    "x12",
+    "x13",
+    "x22",
+    "x23",
+    "x28",
+    "x40",
+    "x45",
+    "x53",
+    "x57",
+    "x66",
+    "x69"
+   ]
+  }
+ ],
+ "faNotes": [
+  {
+   "topic": "School groups",
+   "note": "Dutch basisschool is groups 1 to 8 (ages 4 to 12), longer than the Persian دبستان; the secondary level is advised in group 8."
+  }
+ ]
+}

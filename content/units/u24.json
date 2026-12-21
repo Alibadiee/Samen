@@ -1,0 +1,2342 @@
+{
+ "id": "u24",
+ "number": 24,
+ "level": "B1",
+ "title": "Job interview",
+ "titleNl": "Het sollicitatiegesprek",
+ "scenario": "A job interview: introducing yourself, strengths and weaknesses, hypothetical situations and the offer.",
+ "canDo": [
+  {
+   "id": "cd-1",
+   "skill": "listening",
+   "text": "Can follow interview questions about background, strengths and situations."
+  },
+  {
+   "id": "cd-2",
+   "skill": "speaking",
+   "text": "Can describe strong and weak points with examples."
+  },
+  {
+   "id": "cd-3",
+   "skill": "speaking",
+   "text": "Can say what they would do in an imagined work situation."
+  },
+  {
+   "id": "cd-4",
+   "skill": "reading",
+   "text": "Can understand advice about interviews and a job offer e-mail."
+  },
+  {
+   "id": "cd-5",
+   "skill": "writing",
+   "text": "Can write a polite e-mail accepting an offer and asking a question."
+  },
+  {
+   "id": "cd-6",
+   "skill": "grammar",
+   "text": "Can use zou and zouden for hypothetical situations, wishes, advice and polite requests."
+  }
+ ],
+ "lexicon": [
+  {
+   "id": "l-sollicitatiegesprek",
+   "lemma": "sollicitatiegesprek",
+   "pos": "noun",
+   "article": "het",
+   "plural": "sollicitatiegesprekken",
+   "en": "job interview",
+   "fa": "مصاحبهٔ شغلی",
+   "example": {
+    "nl": "Morgen heb ik een sollicitatiegesprek.",
+    "en": "Tomorrow I have a job interview."
+   }
+  },
+  {
+   "id": "l-kandidaat",
+   "lemma": "kandidaat",
+   "pos": "noun",
+   "article": "de",
+   "plural": "kandidaten",
+   "en": "candidate",
+   "example": {
+    "nl": "Er zijn nog twee andere kandidaten.",
+    "en": "There are two other candidates."
+   }
+  },
+  {
+   "id": "l-kwaliteit",
+   "lemma": "kwaliteit",
+   "pos": "noun",
+   "article": "de",
+   "plural": "kwaliteiten",
+   "en": "quality, strength; quality (standard)",
+   "example": {
+    "nl": "Wat zijn uw kwaliteiten?",
+    "en": "What are your strengths?"
+   }
+  },
+  {
+   "id": "l-valkuil",
+   "lemma": "valkuil",
+   "pos": "noun",
+   "article": "de",
+   "plural": "valkuilen",
+   "en": "pitfall, weakness",
+   "example": {
+    "nl": "Mijn valkuil is dat ik te veel zelf wil doen.",
+    "en": "My pitfall is that I want to do too much myself."
+   },
+   "note": "A common interview word for a weak point."
+  },
+  {
+   "id": "l-uitdaging",
+   "lemma": "uitdaging",
+   "pos": "noun",
+   "article": "de",
+   "plural": "uitdagingen",
+   "en": "challenge",
+   "fa": "چالش",
+   "example": {
+    "nl": "Ik zoek een nieuwe uitdaging.",
+    "en": "I’m looking for a new challenge."
+   }
+  },
+  {
+   "id": "l-ambitie",
+   "lemma": "ambitie",
+   "pos": "noun",
+   "article": "de",
+   "plural": "ambities",
+   "en": "ambition",
+   "fa": "بلندپروازی، هدف",
+   "example": {
+    "nl": "Wat zijn uw ambities?",
+    "en": "What are your ambitions?"
+   }
+  },
+  {
+   "id": "l-doorgroeien",
+   "lemma": "doorgroeien",
+   "pos": "verb",
+   "verb": {
+    "present3": "groeit door",
+    "pastSg": "groeide door",
+    "pastPl": "groeiden door",
+    "participle": "doorgegroeid",
+    "aux": "zijn",
+    "separablePrefix": "door",
+    "irregular": false
+   },
+   "en": "to advance, to grow (in a career)",
+   "example": {
+    "nl": "Ik zou graag willen doorgroeien.",
+    "en": "I would like to advance."
+   }
+  },
+  {
+   "id": "l-ontwikkelen",
+   "lemma": "ontwikkelen",
+   "pos": "verb",
+   "verb": {
+    "present3": "ontwikkelt",
+    "pastSg": "ontwikkelde",
+    "pastPl": "ontwikkelden",
+    "participle": "ontwikkeld",
+    "aux": "hebben",
+    "irregular": false
+   },
+   "en": "to develop",
+   "fa": "توسعه دادن، پیشرفت کردن",
+   "example": {
+    "nl": "Ik wil mezelf verder ontwikkelen.",
+    "en": "I want to develop myself further."
+   }
+  },
+  {
+   "id": "l-samenwerken",
+   "lemma": "samenwerken",
+   "pos": "verb",
+   "verb": {
+    "present3": "werkt samen",
+    "pastSg": "werkte samen",
+    "pastPl": "werkten samen",
+    "participle": "samengewerkt",
+    "aux": "hebben",
+    "separablePrefix": "samen",
+    "irregular": false
+   },
+   "en": "to work together, to cooperate",
+   "fa": "همکاری کردن",
+   "example": {
+    "nl": "Ik werk graag samen met anderen.",
+    "en": "I like working with others."
+   }
+  },
+  {
+   "id": "l-overleggen",
+   "lemma": "overleggen",
+   "pos": "verb",
+   "verb": {
+    "present3": "overlegt",
+    "pastSg": "overlegde",
+    "pastPl": "overlegden",
+    "participle": "overlegd",
+    "aux": "hebben",
+    "irregular": false
+   },
+   "en": "to consult, to discuss",
+   "fa": "مشورت کردن",
+   "example": {
+    "nl": "Ik overleg eerst met mijn leidinggevende.",
+    "en": "I first consult my manager."
+   }
+  },
+  {
+   "id": "l-omgaan",
+   "lemma": "omgaan",
+   "pos": "verb",
+   "verb": {
+    "present3": "gaat om",
+    "pastSg": "ging om",
+    "pastPl": "gingen om",
+    "participle": "omgegaan",
+    "aux": "zijn",
+    "separablePrefix": "om",
+    "irregular": true
+   },
+   "en": "to deal, to cope (+ met)",
+   "example": {
+    "nl": "Hoe gaat u om met stress?",
+    "en": "How do you cope with stress?"
+   },
+   "note": "omgaan met + person or problem"
+  },
+  {
+   "id": "l-stress",
+   "lemma": "stress",
+   "pos": "noun",
+   "article": "de",
+   "en": "stress",
+   "fa": "استرس",
+   "example": {
+    "nl": "In de winter is er veel stress op het werk.",
+    "en": "In winter there is a lot of stress at work."
+   }
+  },
+  {
+   "id": "l-team",
+   "lemma": "team",
+   "pos": "noun",
+   "article": "het",
+   "plural": "teams",
+   "en": "team",
+   "fa": "تیم، گروه",
+   "example": {
+    "nl": "We werken in een klein team.",
+    "en": "We work in a small team."
+   }
+  },
+  {
+   "id": "l-verwachting",
+   "lemma": "verwachting",
+   "pos": "noun",
+   "article": "de",
+   "plural": "verwachtingen",
+   "en": "expectation",
+   "fa": "انتظار",
+   "example": {
+    "nl": "Wat zijn uw verwachtingen van deze baan?",
+    "en": "What are your expectations of this job?"
+   }
+  },
+  {
+   "id": "l-arbeidsvoorwaarden",
+   "lemma": "arbeidsvoorwaarde",
+   "pos": "noun",
+   "article": "de",
+   "plural": "arbeidsvoorwaarden",
+   "en": "employment condition",
+   "example": {
+    "nl": "We bespreken de arbeidsvoorwaarden later.",
+    "en": "We’ll discuss the employment conditions later."
+   }
+  },
+  {
+   "id": "l-vakantiedag",
+   "lemma": "vakantiedag",
+   "pos": "noun",
+   "article": "de",
+   "plural": "vakantiedagen",
+   "en": "holiday, day of leave",
+   "example": {
+    "nl": "Ik krijg 25 vakantiedagen per jaar.",
+    "en": "I get 25 days of leave a year."
+   }
+  },
+  {
+   "id": "l-aannemen",
+   "lemma": "aannemen",
+   "pos": "verb",
+   "verb": {
+    "present3": "neemt aan",
+    "pastSg": "nam aan",
+    "pastPl": "namen aan",
+    "participle": "aangenomen",
+    "aux": "hebben",
+    "separablePrefix": "aan",
+    "irregular": true
+   },
+   "en": "to hire; to accept",
+   "fa": "استخدام کردن",
+   "example": {
+    "nl": "Ze hebben mij aangenomen!",
+    "en": "They hired me!"
+   }
+  },
+  {
+   "id": "l-indruk",
+   "lemma": "indruk",
+   "pos": "noun",
+   "article": "de",
+   "plural": "indrukken",
+   "en": "impression",
+   "fa": "برداشت، تأثیر",
+   "example": {
+    "nl": "Ze maakte een goede indruk.",
+    "en": "She made a good impression."
+   }
+  },
+  {
+   "id": "l-zelfverzekerd",
+   "lemma": "zelfverzekerd",
+   "pos": "adj",
+   "en": "self-confident",
+   "fa": "بااعتمادبه‌نفس",
+   "example": {
+    "nl": "Ze kwam heel zelfverzekerd over.",
+    "en": "She came across as very confident."
+   }
+  },
+  {
+   "id": "l-benieuwd",
+   "lemma": "benieuwd",
+   "pos": "adj",
+   "en": "curious, keen to know (+ naar)",
+   "example": {
+    "nl": "Ik ben benieuwd naar uw reactie.",
+    "en": "I’m keen to hear your reaction."
+   }
+  },
+  {
+   "id": "l-enthousiast",
+   "lemma": "enthousiast",
+   "pos": "adj",
+   "en": "enthusiastic",
+   "example": {
+    "nl": "Hij is erg enthousiast over het project.",
+    "en": "He is very enthusiastic about the project."
+   }
+  },
+  {
+   "id": "l-perfectionistisch",
+   "lemma": "perfectionistisch",
+   "pos": "adj",
+   "en": "perfectionist",
+   "example": {
+    "nl": "Soms ben ik te perfectionistisch.",
+    "en": "Sometimes I’m too much of a perfectionist."
+   }
+  },
+  {
+   "id": "l-motivatie",
+   "lemma": "motivatie",
+   "pos": "noun",
+   "article": "de",
+   "en": "motivation",
+   "fa": "انگیزه",
+   "example": {
+    "nl": "Waar komt uw motivatie vandaan?",
+    "en": "Where does your motivation come from?"
+   }
+  },
+  {
+   "id": "l-project",
+   "lemma": "project",
+   "pos": "noun",
+   "article": "het",
+   "plural": "projecten",
+   "en": "project",
+   "fa": "پروژه",
+   "example": {
+    "nl": "Vertel eens over een project.",
+    "en": "Tell me about a project."
+   }
+  },
+  {
+   "id": "l-reden",
+   "lemma": "reden",
+   "pos": "noun",
+   "article": "de",
+   "plural": "redenen",
+   "en": "reason",
+   "fa": "دلیل",
+   "example": {
+    "nl": "Wat is de reden van uw overstap?",
+    "en": "What is the reason for your move?"
+   }
+  },
+  {
+   "id": "l-achtergrond",
+   "lemma": "achtergrond",
+   "pos": "noun",
+   "article": "de",
+   "plural": "achtergronden",
+   "en": "background",
+   "example": {
+    "nl": "Kunt u iets over uw achtergrond vertellen?",
+    "en": "Can you tell something about your background?"
+   }
+  },
+  {
+   "id": "l-verantwoordelijkheid",
+   "lemma": "verantwoordelijkheid",
+   "pos": "noun",
+   "article": "de",
+   "plural": "verantwoordelijkheden",
+   "en": "responsibility",
+   "fa": "مسئولیت",
+   "example": {
+    "nl": "Ik krijg graag verantwoordelijkheid.",
+    "en": "I like being given responsibility."
+   }
+  },
+  {
+   "id": "l-inwerken",
+   "lemma": "inwerken",
+   "pos": "verb",
+   "verb": {
+    "present3": "werkt in",
+    "pastSg": "werkte in",
+    "pastPl": "werkten in",
+    "participle": "ingewerkt",
+    "aux": "hebben",
+    "separablePrefix": "in",
+    "irregular": false
+   },
+   "en": "to train (a new colleague)",
+   "example": {
+    "nl": "Een collega gaat u de eerste week inwerken.",
+    "en": "A colleague will show you the ropes in the first week."
+   }
+  },
+  {
+   "id": "l-prioriteit",
+   "lemma": "prioriteit",
+   "pos": "noun",
+   "article": "de",
+   "plural": "prioriteiten",
+   "en": "priority",
+   "fa": "اولویت",
+   "example": {
+    "nl": "Ik stel eerst prioriteiten.",
+    "en": "I set priorities first."
+   }
+  },
+  {
+   "id": "l-sterk",
+   "lemma": "sterk",
+   "pos": "adj",
+   "en": "strong",
+   "fa": "قوی",
+   "example": {
+    "nl": "Wat is uw sterkste punt?",
+    "en": "What is your strongest point?"
+   }
+  },
+  {
+   "id": "l-zwak",
+   "lemma": "zwak",
+   "pos": "adj",
+   "en": "weak",
+   "fa": "ضعیف",
+   "example": {
+    "nl": "Noem ook een zwak punt.",
+    "en": "Also mention a weak point."
+   }
+  },
+  {
+   "id": "l-punt",
+   "lemma": "punt",
+   "pos": "noun",
+   "article": "het",
+   "plural": "punten",
+   "en": "point",
+   "example": {
+    "nl": "Dat is een goed punt.",
+    "en": "That is a good point."
+   }
+  },
+  {
+   "id": "l-dat-klopt",
+   "lemma": "dat klopt",
+   "pos": "phrase",
+   "en": "that’s right",
+   "example": {
+    "nl": "Dat klopt, ik heb economie gestudeerd.",
+    "en": "That’s right, I studied economics."
+   }
+  },
+  {
+   "id": "l-voorlopig",
+   "lemma": "voorlopig",
+   "pos": "adv",
+   "en": "for the time being",
+   "example": {
+    "nl": "Voorlopig werk ik drie dagen.",
+    "en": "For the time being I work three days."
+   }
+  },
+  {
+   "id": "l-uiteraard",
+   "lemma": "uiteraard",
+   "pos": "adv",
+   "en": "naturally, of course (formal)",
+   "example": {
+    "nl": "Uiteraard kunt u vragen stellen.",
+    "en": "Naturally you may ask questions."
+   }
+  }
+ ],
+ "grammar": [
+  {
+   "id": "g-conditional",
+   "tag": "conditional",
+   "title": "The conditional with zou and zouden",
+   "explanation": "Use **zou** (singular) or **zouden** (plural) plus an infinitive at the end. *Zou* is the past of *zullen* and works much like English ‘would’.\n\n**1. Imagined situations.** The *als*-part has a simple past, the other part has *zou*: *Als ik meer tijd **had**, **zou** ik een cursus **volgen**.* When the *als*-part comes first, the main clause starts with its verb: *…, zou ik …*. With *zijn, hebben* and modals you often hear the past on both sides: *Als ik rijk was, kocht ik een huis.*\n\n**2. Wishes.** *Ik **zou** graag willen doorgroeien.*\n\n**3. Advice.** *Ik **zou** eerst even **bellen**.* *Je **zou** eerder moeten beginnen.*\n\n**4. Polite requests.** *Zou u dat kunnen herhalen?*\n\n**Looking back**, use *zou* + participle + *hebben/zijn*, or more simply *had* / *was* + participle: *Ik zou het anders gedaan hebben. = Ik had het anders gedaan.*\n\nWith two or more verbs they pile up at the end: *Zou ik thuis **kunnen werken**?*",
+   "examples": [
+    {
+     "nl": "Als ik de baan kreeg, zou ik heel blij zijn.",
+     "en": "If I got the job, I would be very happy."
+    },
+    {
+     "nl": "Ik zou graag in een team werken.",
+     "en": "I would like to work in a team."
+    },
+    {
+     "nl": "Zou u de vraag kunnen herhalen?",
+     "en": "Could you repeat the question?"
+    },
+    {
+     "nl": "In die situatie zou ik eerst overleggen.",
+     "en": "In that situation I would consult first."
+    },
+    {
+     "nl": "We zouden het samen oplossen.",
+     "en": "We would solve it together."
+    }
+   ],
+   "commonErrors": [
+    {
+     "wrong": "Als ik meer tijd had, ik zou een cursus volgen.",
+     "right": "Als ik meer tijd had, zou ik een cursus volgen.",
+     "why": "After the als-clause the main clause starts with the verb."
+    },
+    {
+     "wrong": "Ik zou graag wil doorgroeien.",
+     "right": "Ik zou graag willen doorgroeien.",
+     "why": "After zou every other verb is an infinitive."
+    },
+    {
+     "wrong": "Wij zou het doen.",
+     "right": "Wij zouden het doen.",
+     "why": "Plural subjects take zouden."
+    }
+   ],
+   "fa": "Persian uses می with a past form for this (اگر وقت داشتم، کلاس می‌رفتم). Dutch uses a past tense after als and zou in the other part."
+  },
+  {
+   "id": "g-polite",
+   "tag": "politeRegister",
+   "title": "Staying polite in an interview",
+   "explanation": "In a job interview start with **u**, even if the other person looks young. Many Dutch employers soon say *Zeg maar je, hoor.* Then you may switch to *je*. Don’t switch before they invite you.\n\nMake requests and questions softer with **zou** and **kunnen/mogen**: *Zou u dat kunnen herhalen? Mag ik iets vragen? Ik zou graag willen weten hoe de werkweek eruitziet.*\n\nBuy time politely: *Dat is een goede vraag. Mag ik daar even over nadenken?*\n\nIf you didn’t understand, say so: *Sorry, ik heb dat niet helemaal begrepen. Kunt u het anders zeggen?* This is much better than guessing.\n\nDutch interviews are direct and informal compared with many cultures. Modesty is good, but **say clearly what you can do**: *Ik ben goed in plannen.* Give an example.\n\nAt the end thank them: *Bedankt voor het prettige gesprek.*",
+   "examples": [
+    {
+     "nl": "Mag ik u iets vragen?",
+     "en": "May I ask you something?"
+    },
+    {
+     "nl": "Zou u dat kunnen herhalen?",
+     "en": "Could you repeat that?"
+    },
+    {
+     "nl": "Mag ik daar even over nadenken?",
+     "en": "May I think about that for a moment?"
+    },
+    {
+     "nl": "Zeg maar je, hoor.",
+     "en": "Do call me je."
+    },
+    {
+     "nl": "Bedankt voor het prettige gesprek.",
+     "en": "Thank you for the pleasant conversation."
+    }
+   ],
+   "commonErrors": [
+    {
+     "wrong": "Ik wil een glas water.",
+     "right": "Zou ik een glas water mogen?",
+     "why": "Ik wil sounds demanding; use zou or mag."
+    },
+    {
+     "wrong": "Wat zeg je?",
+     "right": "Sorry, zou u dat kunnen herhalen?",
+     "why": "With an interviewer use u and a full polite question."
+    },
+    {
+     "wrong": "Kunt je dat uitleggen?",
+     "right": "Kunt u dat uitleggen?",
+     "why": "Do not mix u and je forms."
+    }
+   ]
+  }
+ ],
+ "dialogue": {
+  "id": "d-main",
+  "title": "Het sollicitatiegesprek",
+  "setting": "Sara has an interview at Zorgthuis Utrecht for the planner job.",
+  "speakers": [
+   {
+    "name": "Mevrouw Smit",
+    "role": "interviewer",
+    "voice": "female"
+   },
+   {
+    "name": "Sara",
+    "role": "candidate",
+    "voice": "female"
+   }
+  ],
+  "lines": [
+   {
+    "speaker": "Mevrouw Smit",
+    "nl": "Goedemorgen, mevrouw Ahmadi. Fijn dat u er bent. Zou u iets over uzelf kunnen vertellen?",
+    "en": "Good morning, Mrs Ahmadi. Good to have you here. Could you tell me something about yourself?"
+   },
+   {
+    "speaker": "Sara",
+    "nl": "Natuurlijk. Ik heb in Iran economie gestudeerd en ik werk nu drie dagen per week als administratief medewerker.",
+    "en": "Of course. I studied economics in Iran and I now work three days a week as an administrative assistant."
+   },
+   {
+    "speaker": "Mevrouw Smit",
+    "nl": "En waarom zou u graag bij ons willen werken?",
+    "en": "And why would you like to work for us?"
+   },
+   {
+    "speaker": "Sara",
+    "nl": "Ik vind de zorg belangrijk en ik zoek een nieuwe uitdaging. Bovendien zou ik graag willen doorgroeien.",
+    "en": "I find care important and I’m looking for a new challenge. Also, I would like to advance."
+   },
+   {
+    "speaker": "Mevrouw Smit",
+    "nl": "Wat zijn uw sterke punten?",
+    "en": "What are your strong points?"
+   },
+   {
+    "speaker": "Sara",
+    "nl": "Ik werk nauwkeurig en ik blijf rustig. Toen een collega ziek was, heb ik het rooster gemaakt.",
+    "en": "I work precisely and I stay calm. When a colleague was ill, I made the schedule."
+   },
+   {
+    "speaker": "Mevrouw Smit",
+    "nl": "En heeft u ook een valkuil?",
+    "en": "And do you have a pitfall too?"
+   },
+   {
+    "speaker": "Sara",
+    "nl": "Soms wil ik te veel zelf doen. Tegenwoordig vraag ik eerder om hulp.",
+    "en": "Sometimes I want to do too much myself. These days I ask for help sooner."
+   },
+   {
+    "speaker": "Mevrouw Smit",
+    "nl": "Stel: twee medewerkers zijn ziek en een cliënt is boos. Wat zou u doen?",
+    "en": "Suppose two staff are ill and a client is angry. What would you do?"
+   },
+   {
+    "speaker": "Sara",
+    "nl": "Ik zou eerst rustig naar de cliënt luisteren. Daarna zou ik met mijn leidinggevende overleggen.",
+    "en": "First I would listen calmly to the client. Then I would consult my manager."
+   },
+   {
+    "speaker": "Mevrouw Smit",
+    "nl": "Goed. Zeg maar je, hoor. Heb je zelf nog vragen?",
+    "en": "Good. Do call me je. Do you have any questions yourself?"
+   },
+   {
+    "speaker": "Sara",
+    "nl": "Ja. Hoe zou de eerste maand eruitzien?",
+    "en": "Yes. What would the first month look like?"
+   },
+   {
+    "speaker": "Mevrouw Smit",
+    "nl": "Een collega gaat je twee weken inwerken. Daarna plan je zelf.",
+    "en": "A colleague will train you for two weeks. After that you do the planning yourself."
+   },
+   {
+    "speaker": "Sara",
+    "nl": "Dat klinkt goed. En zou ik soms thuis kunnen werken?",
+    "en": "That sounds good. And could I sometimes work from home?"
+   },
+   {
+    "speaker": "Mevrouw Smit",
+    "nl": "Na de proeftijd kan dat een dag per week. Volgende week hoor je van ons.",
+    "en": "After the probation period that is possible one day a week. You’ll hear from us next week."
+   },
+   {
+    "speaker": "Sara",
+    "nl": "Dank u wel voor het prettige gesprek. Ik ben benieuwd!",
+    "en": "Thank you for the pleasant conversation. I’m keen to hear!"
+   }
+  ],
+  "questions": [
+   {
+    "id": "q1",
+    "question": "What did Sara study?",
+    "options": [
+     "Economics",
+     "Nursing",
+     "Dutch"
+    ],
+    "correct": 0
+   },
+   {
+    "id": "q2",
+    "question": "What is her pitfall?",
+    "options": [
+     "Wanting to do too much herself",
+     "Being late",
+     "Not liking teamwork"
+    ],
+    "correct": 0
+   },
+   {
+    "id": "q3",
+    "question": "What would she do first in the difficult situation?",
+    "options": [
+     "Listen to the client",
+     "Call her manager",
+     "Change the schedule"
+    ],
+    "correct": 0
+   },
+   {
+    "id": "q4",
+    "question": "When may she work from home?",
+    "options": [
+     "After the probation period",
+     "From the first week",
+     "Never"
+    ],
+    "correct": 0
+   }
+  ]
+ },
+ "readings": [
+  {
+   "id": "r-tips",
+   "title": "Zo bereid je je voor op een sollicitatiegesprek",
+   "genre": "online article",
+   "text": "Heb je een uitnodiging voor een sollicitatiegesprek? Gefeliciteerd! Je brief en je cv hebben een goede indruk gemaakt. Nu wil de werkgever weten wie je bent. Met een goede voorbereiding ga je zelfverzekerd naar binnen.\n\n1. Zoek informatie over het bedrijf\nLees de website en de vacature nog een keer. Wat doet de organisatie? Wat verwacht men van de nieuwe collega? Als je dat weet, kun je laten zien dat je echt gemotiveerd bent.\n\n2. Oefen met vragen\nVeel vragen komen vaak terug. ‘Kunt u iets over uzelf vertellen?’, ‘Wat zijn uw sterke en zwakke punten?’ en ‘Waar ziet u uzelf over vijf jaar?’ Schrijf korte antwoorden op en oefen ze hardop. Geef bij elk sterk punt een voorbeeld. Alleen zeggen dat je flexibel bent, is niet genoeg.\n\n3. Kom op tijd\nPlan je reis de dag ervoor. Zorg dat je tien minuten te vroeg bent. Als je onverwacht te laat zou komen, bel dan meteen even.\n\n4. Stel zelf ook vragen\nEen gesprek gaat twee kanten op. Vraag bijvoorbeeld hoe een werkweek eruitziet, hoe je wordt ingewerkt of welke kansen er zijn om door te groeien. Vraag in het eerste gesprek niet meteen naar je vakantiedagen.\n\n5. Sluit goed af\nBedank voor het gesprek en vraag wanneer je iets hoort. Heb je na een week nog niets gehoord? Dan mag je gerust bellen of een korte e-mail sturen.\n\nEn als je wordt afgewezen? Vraag dan om feedback. Daar kun je veel van leren, en de volgende keer gaat het vast beter.",
+   "questions": [
+    {
+     "id": "q1",
+     "question": "Why did the employer invite you, according to the text?",
+     "options": [
+      "Your letter and CV made a good impression",
+      "There were no other candidates",
+      "You know someone there"
+     ],
+     "correct": 0
+    },
+    {
+     "id": "q2",
+     "question": "What should you give with each strong point?",
+     "options": [
+      "An example",
+      "A diploma",
+      "A number"
+     ],
+     "correct": 0
+    },
+    {
+     "id": "q3",
+     "question": "What should you not ask about straight away?",
+     "options": [
+      "Holiday days",
+      "A working week",
+      "Training"
+     ],
+     "correct": 0
+    },
+    {
+     "id": "q4",
+     "question": "What can you do after a week without news?",
+     "options": [
+      "Call or send a short email",
+      "Visit the office",
+      "Nothing"
+     ],
+     "correct": 0
+    },
+    {
+     "id": "q5",
+     "question": "What does the text advise after a rejection?",
+     "options": [
+      "Ask for feedback",
+      "Stop applying",
+      "Complain"
+     ],
+     "correct": 0
+    }
+   ],
+   "glossary": [
+    {
+     "nl": "de voorbereiding",
+     "en": "preparation"
+    },
+    {
+     "nl": "men",
+     "en": "people, one"
+    },
+    {
+     "nl": "hardop",
+     "en": "aloud"
+    },
+    {
+     "nl": "de dag ervoor",
+     "en": "the day before"
+    },
+    {
+     "nl": "onverwacht",
+     "en": "unexpectedly"
+    },
+    {
+     "nl": "twee kanten op",
+     "en": "both ways"
+    },
+    {
+     "nl": "de feedback",
+     "en": "feedback"
+    }
+   ]
+  },
+  {
+   "id": "r-mail",
+   "title": "E-mail na het gesprek",
+   "genre": "e-mail",
+   "text": "Onderwerp: Uw sollicitatie als planner\n\nBeste Sara,\n\nBedankt voor het prettige gesprek van vorige week. Wij hebben een goede indruk van je gekregen. Je was goed voorbereid en je gaf duidelijke voorbeelden. Vooral je antwoord over de boze cliënt vonden wij sterk.\n\nWe hebben met drie kandidaten gesproken. Na overleg met het team willen we je graag de functie van planner aanbieden. Gefeliciteerd!\n\nWe stellen het volgende voor. Je begint op maandag 3 mei en je werkt 28 uur per week. Het contract is voor een jaar, met een proeftijd van twee maanden. Het salaris is € 2.750 bruto per maand bij 36 uur, dus bij 28 uur is dat naar verhouding minder. Je krijgt reiskostenvergoeding en een gratis taalcursus.\n\nDe eerste twee weken word je ingewerkt door je nieuwe collega Fatima. Zij werkt al acht jaar bij ons en kent het systeem heel goed. Na de proeftijd mag je een dag per week thuiswerken.\n\nZou je ons vóór vrijdag kunnen laten weten of je het aanbod accepteert? Als je nog vragen hebt over de arbeidsvoorwaarden, kun je mij altijd bellen. Ik zou het leuk vinden om je snel in ons team te zien.\n\nStuur ons daarna ook een kopie van je diploma en je bankgegevens, zodat we het contract kunnen klaarmaken. Op je eerste werkdag word je om negen uur bij de balie verwacht. Dan krijg je een laptop en een korte rondleiding door het gebouw. Daarna drinken we samen koffie, zodat je alle collega’s kunt leren kennen. Neem die dag ook je identiteitsbewijs mee.\n\nMet vriendelijke groet,\nKarin Smit\nTeamleider planning, Zorgthuis Utrecht",
+   "questions": [
+    {
+     "id": "q1",
+     "question": "What is the result?",
+     "options": [
+      "Sara is offered the job",
+      "Sara is rejected",
+      "There will be a second interview"
+     ],
+     "correct": 0
+    },
+    {
+     "id": "q2",
+     "question": "How many hours a week will she work?",
+     "options": [
+      "28",
+      "36",
+      "32"
+     ],
+     "correct": 0
+    },
+    {
+     "id": "q3",
+     "question": "Who will train her?",
+     "options": [
+      "Fatima",
+      "Karin Smit",
+      "Daan"
+     ],
+     "correct": 0
+    },
+    {
+     "id": "q4",
+     "question": "What must Sara do before Friday?",
+     "options": [
+      "Say whether she accepts",
+      "Send her diploma",
+      "Start working"
+     ],
+     "correct": 0
+    }
+   ],
+   "glossary": [
+    {
+     "nl": "naar verhouding",
+     "en": "proportionally"
+    },
+    {
+     "nl": "het aanbod",
+     "en": "offer"
+    },
+    {
+     "nl": "accepteren",
+     "en": "to accept"
+    },
+    {
+     "nl": "de bankgegevens",
+     "en": "bank details"
+    },
+    {
+     "nl": "klaarmaken",
+     "en": "to prepare"
+    },
+    {
+     "nl": "de rondleiding",
+     "en": "tour"
+    },
+    {
+     "nl": "de teamleider",
+     "en": "team leader"
+    }
+   ]
+  }
+ ],
+ "writing": [
+  {
+   "id": "w-bedankmail",
+   "prompt": "You were offered the job. Write a polite e-mail: thank them, accept and ask one question using zou.",
+   "promptNl": "Schrijf een e-mail waarin u het aanbod accepteert.",
+   "register": "formal",
+   "minWords": 60,
+   "maxWords": 130,
+   "contentPoints": [
+    "Thank them for the offer",
+    "Accept it and confirm the start date",
+    "Ask one polite question with zou",
+    "Close formally"
+   ],
+   "modelAnswer": "Beste mevrouw Smit,\n\nHartelijk dank voor uw e-mail. Ik ben heel blij met uw aanbod en ik neem het graag aan. Ik begin op maandag 3 mei. Ik heb nog een vraag over de taalcursus. Zou die cursus op een avond kunnen plaatsvinden? Dat zou voor mij het handigst zijn. De kopie van mijn diploma stuur ik u deze week.\n\nMet vriendelijke groet,\nSara Ahmadi",
+   "targetTags": [
+    "conditional",
+    "politeRegister"
+   ]
+  }
+ ],
+ "roleplay": {
+  "id": "rp-gesprek",
+  "setting": "A short job interview for a job of your choice.",
+  "learnerRole": "The candidate",
+  "partnerRole": "The interviewer",
+  "goals": [
+   "Introduce yourself",
+   "Name a strong point with an example",
+   "Say what you would do in a situation",
+   "Ask a polite question"
+  ],
+  "script": [
+   {
+    "partner": "Goedemiddag, gaat u zitten. Zou u iets over uzelf kunnen vertellen?",
+    "partnerEn": "Good afternoon, do sit down. Could you tell me about yourself?",
+    "expected": [
+     "Natuurlijk. Ik heb economie gestudeerd en nu werk ik op een kantoor.",
+     "Ik woon in Utrecht en ik werk nu als administratief medewerker."
+    ],
+    "hintEn": "Give your background briefly."
+   },
+   {
+    "partner": "Waarom zou u hier willen werken?",
+    "partnerEn": "Why would you want to work here?",
+    "expected": [
+     "Ik zou graag een nieuwe uitdaging willen.",
+     "Ik zou graag met mensen willen werken."
+    ],
+    "hintEn": "Use Ik zou graag … willen."
+   },
+   {
+    "partner": "Wat is een sterk punt van u?",
+    "partnerEn": "What is a strong point of yours?",
+    "expected": [
+     "Ik werk nauwkeurig. Ik maak bijvoorbeeld altijd een lijst.",
+     "Ik kan goed samenwerken met anderen."
+    ],
+    "hintEn": "Name a strength and give an example."
+   },
+   {
+    "partner": "En wat is uw valkuil?",
+    "partnerEn": "And what is your pitfall?",
+    "expected": [
+     "Soms wil ik te veel zelf doen.",
+     "Ik ben soms te perfectionistisch."
+    ],
+    "hintEn": "Be honest but positive."
+   },
+   {
+    "partner": "Stel dat het heel druk is. Wat zou u doen?",
+    "partnerEn": "Suppose it is very busy. What would you do?",
+    "expected": [
+     "Ik zou eerst prioriteiten stellen.",
+     "Dan zou ik met mijn leidinggevende overleggen."
+    ],
+    "hintEn": "Answer with Ik zou …"
+   },
+   {
+    "partner": "Heeft u zelf nog vragen?",
+    "partnerEn": "Do you have any questions yourself?",
+    "expected": [
+     "Ja, hoe zou mijn werkweek eruitzien?",
+     "Zou ik soms thuis kunnen werken?"
+    ],
+    "hintEn": "Ask politely with zou."
+   },
+   {
+    "partner": "Dat bespreken we graag. U hoort volgende week van ons.",
+    "partnerEn": "We’ll gladly discuss that. You’ll hear from us next week.",
+    "expected": [
+     "Dank u wel voor het prettige gesprek.",
+     "Hartelijk dank, ik hoor graag van u."
+    ],
+    "hintEn": "Thank them and close."
+   }
+  ]
+ },
+ "exercises": [
+  {
+   "id": "x01",
+   "kind": "listenChoose",
+   "skill": "listening",
+   "tags": [
+    "conditional"
+   ],
+   "prompt": "Listen and choose the answer.",
+   "audioText": "Ik zou eerst rustig naar de cliënt luisteren.",
+   "question": "What would the speaker do first?",
+   "options": [
+    "Listen to the client",
+    "Call a colleague",
+    "Go home"
+   ],
+   "correct": 0
+  },
+  {
+   "id": "x02",
+   "kind": "gapFill",
+   "skill": "grammar",
+   "tags": [
+    "conditional"
+   ],
+   "prompt": "Fill the gap to make it hypothetical (would).",
+   "text": "Stel dat een cliënt boos is. Wat ___ u doen?",
+   "gaps": [
+    [
+     "zou"
+    ]
+   ],
+   "en": "Suppose a client is angry. What would you do?"
+  },
+  {
+   "id": "x03",
+   "kind": "gapFill",
+   "skill": "grammar",
+   "tags": [
+    "conditional"
+   ],
+   "prompt": "Fill the gap to make it hypothetical (would).",
+   "text": "Daarna ___ ik met mijn leidinggevende overleggen.",
+   "gaps": [
+    [
+     "zou"
+    ]
+   ],
+   "en": "After that I would consult my manager."
+  },
+  {
+   "id": "x04",
+   "kind": "wordOrder",
+   "skill": "grammar",
+   "tags": [
+    "politeRegister",
+    "conditional"
+   ],
+   "prompt": "Put the words in the right order.",
+   "tiles": [
+    "Zou",
+    "u",
+    "iets",
+    "over",
+    "uzelf",
+    "kunnen",
+    "vertellen?"
+   ],
+   "en": "Could you tell something about yourself?",
+   "answers": [
+    "Zou u iets over uzelf kunnen vertellen?"
+   ]
+  },
+  {
+   "id": "x05",
+   "kind": "wordOrder",
+   "skill": "grammar",
+   "tags": [
+    "conditional"
+   ],
+   "prompt": "Put the words in the right order.",
+   "tiles": [
+    "Hoe",
+    "zou",
+    "de",
+    "eerste",
+    "maand",
+    "eruitzien?"
+   ],
+   "en": "What would the first month look like?",
+   "answers": [
+    "Hoe zou de eerste maand eruitzien?"
+   ]
+  },
+  {
+   "id": "x06",
+   "kind": "dialogueComplete",
+   "skill": "speaking",
+   "tags": [
+    "politeRegister"
+   ],
+   "prompt": "Ask politely whether you could sometimes work from home.",
+   "lines": [
+    {
+     "speaker": "Mevrouw Smit",
+     "nl": "Heb je nog vragen?"
+    },
+    {
+     "speaker": "Sara",
+     "nl": "___"
+    },
+    {
+     "speaker": "Mevrouw Smit",
+     "nl": "Na de proeftijd kan dat."
+    }
+   ],
+   "gapIndex": 1,
+   "answers": [
+    "Zou ik soms thuis kunnen werken?",
+    "Zou ik soms kunnen thuiswerken?",
+    "Kan ik soms thuiswerken?",
+    "Kan ik soms thuis werken?",
+    "Mag ik soms thuiswerken?",
+    "Mag ik soms thuis werken?",
+    "Zou ik af en toe thuis kunnen werken?",
+    "Is het mogelijk om soms thuis te werken?"
+   ]
+  },
+  {
+   "id": "x07",
+   "kind": "shadowing",
+   "skill": "speaking",
+   "tags": [
+    "politeRegister"
+   ],
+   "prompt": "Listen, repeat aloud and compare.",
+   "text": "Dank u wel voor het prettige gesprek.",
+   "en": "Thank you for the pleasant conversation.",
+   "focus": "Keep u clear; stress prettige."
+  },
+  {
+   "id": "x08",
+   "kind": "dictation",
+   "skill": "listening",
+   "tags": [
+    "conditional"
+   ],
+   "prompt": "Listen and type what you hear.",
+   "audioText": "Waarom zou u graag bij ons willen werken?",
+   "answers": [
+    "Waarom zou u graag bij ons willen werken?"
+   ]
+  },
+  {
+   "id": "x09",
+   "kind": "dialogueComplete",
+   "skill": "speaking",
+   "tags": [
+    "conditional"
+   ],
+   "prompt": "Say what you would do first if a client was angry.",
+   "lines": [
+    {
+     "speaker": "Mevrouw Smit",
+     "nl": "Een cliënt is boos. Wat zou u doen?"
+    },
+    {
+     "speaker": "Sara",
+     "nl": "___"
+    },
+    {
+     "speaker": "Mevrouw Smit",
+     "nl": "Goed antwoord."
+    }
+   ],
+   "gapIndex": 1,
+   "answers": [
+    "Ik zou eerst rustig luisteren.",
+    "Ik zou eerst rustig naar de cliënt luisteren.",
+    "Ik zou eerst naar de cliënt luisteren.",
+    "Eerst zou ik rustig luisteren.",
+    "Eerst zou ik rustig naar de cliënt luisteren.",
+    "Eerst zou ik naar de cliënt luisteren."
+   ]
+  },
+  {
+   "id": "x10",
+   "kind": "wordOrder",
+   "skill": "grammar",
+   "tags": [
+    "conditional"
+   ],
+   "prompt": "Put the words in the right order.",
+   "tiles": [
+    "Waarom",
+    "zou",
+    "u",
+    "bij",
+    "ons",
+    "willen",
+    "werken?"
+   ],
+   "en": "Why would you want to work for us?",
+   "answers": [
+    "Waarom zou u bij ons willen werken?",
+    "Waarom zou u willen werken bij ons?"
+   ]
+  },
+  {
+   "id": "x11",
+   "kind": "dictation",
+   "skill": "listening",
+   "tags": [
+    "politeRegister"
+   ],
+   "prompt": "Listen and type what you hear.",
+   "audioText": "Zou u iets over uzelf kunnen vertellen?",
+   "answers": [
+    "Zou u iets over uzelf kunnen vertellen?"
+   ]
+  },
+  {
+   "id": "x12",
+   "kind": "multipleChoice",
+   "skill": "reading",
+   "tags": [
+    "wordChoice"
+   ],
+   "prompt": "Choose the best answer.",
+   "question": "What is a „valkuil” in an interview?",
+   "options": [
+    "A weak point or pitfall",
+    "A strong point",
+    "A salary wish"
+   ],
+   "correct": 0
+  },
+  {
+   "id": "x13",
+   "kind": "multipleChoice",
+   "skill": "reading",
+   "tags": [
+    "wordChoice"
+   ],
+   "prompt": "Choose the best answer.",
+   "question": "„Ze hebben mij aangenomen.” What happened?",
+   "options": [
+    "I got the job",
+    "I was dismissed",
+    "I was interviewed"
+   ],
+   "correct": 0
+  },
+  {
+   "id": "x14",
+   "kind": "gapFill",
+   "skill": "grammar",
+   "tags": [
+    "prepositions",
+    "wordChoice"
+   ],
+   "prompt": "Fill in the preposition.",
+   "text": "Hoe gaat u om ___ stress?",
+   "gaps": [
+    [
+     "met"
+    ]
+   ],
+   "en": "How do you cope with stress?"
+  },
+  {
+   "id": "x15",
+   "kind": "gapFill",
+   "skill": "grammar",
+   "tags": [
+    "prepositions"
+   ],
+   "prompt": "Fill in the preposition.",
+   "text": "Ik bereid me voor ___ het gesprek.",
+   "gaps": [
+    [
+     "op"
+    ]
+   ],
+   "en": "I’m preparing for the interview."
+  },
+  {
+   "id": "x16",
+   "kind": "gapFill",
+   "skill": "grammar",
+   "tags": [
+    "wordChoice"
+   ],
+   "prompt": "Fill the gap.",
+   "hint": "curious",
+   "text": "Ik ben ___ naar uw reactie.",
+   "gaps": [
+    [
+     "benieuwd"
+    ]
+   ],
+   "en": "I’m keen to hear your reaction."
+  },
+  {
+   "id": "x17",
+   "kind": "gapFill",
+   "skill": "grammar",
+   "tags": [
+    "article"
+   ],
+   "prompt": "Fill in the article.",
+   "text": "Dat was ___ goede vraag.",
+   "gaps": [
+    [
+     "een"
+    ]
+   ],
+   "en": "That was a good question."
+  },
+  {
+   "id": "x18",
+   "kind": "gapFill",
+   "skill": "grammar",
+   "tags": [
+    "plural"
+   ],
+   "prompt": "Fill in the plural of \"kandidaat\".",
+   "text": "Er zijn nog twee andere ___.",
+   "gaps": [
+    [
+     "kandidaten"
+    ]
+   ],
+   "en": "There are two other candidates."
+  },
+  {
+   "id": "x19",
+   "kind": "conjugate",
+   "skill": "grammar",
+   "tags": [
+    "perfectHebben",
+    "participle"
+   ],
+   "prompt": "Give the right form of the verb.",
+   "verb": "aannemen",
+   "subject": "zij (ze, plural)",
+   "tense": "perfect",
+   "sentence": "Ze ___ mij ___.",
+   "answers": [
+    "hebben aangenomen"
+   ]
+  },
+  {
+   "id": "x20",
+   "kind": "conjugate",
+   "skill": "grammar",
+   "tags": [
+    "presentTense",
+    "separable"
+   ],
+   "prompt": "Give the right form of the verb.",
+   "verb": "omgaan",
+   "subject": "hij",
+   "tense": "present",
+   "sentence": "Hij ___ goed met stress ___.",
+   "answers": [
+    "gaat om"
+   ]
+  },
+  {
+   "id": "x21",
+   "kind": "translate",
+   "skill": "writing",
+   "tags": [
+    "wordChoice"
+   ],
+   "prompt": "Translate into Dutch.",
+   "en": "Tomorrow I have a job interview.",
+   "answers": [
+    "Morgen heb ik een sollicitatiegesprek.",
+    "Ik heb morgen een sollicitatiegesprek."
+   ]
+  },
+  {
+   "id": "x22",
+   "kind": "minimalPair",
+   "skill": "listening",
+   "tags": [
+    "pronunciation"
+   ],
+   "prompt": "Which word do you hear?",
+   "pair": [
+    "zou",
+    "zo"
+   ],
+   "say": 0,
+   "focus": "ou versus long oo."
+  },
+  {
+   "id": "x23",
+   "kind": "minimalPair",
+   "skill": "listening",
+   "tags": [
+    "pronunciation"
+   ],
+   "prompt": "Which word do you hear?",
+   "pair": [
+    "man",
+    "maan"
+   ],
+   "say": 1,
+   "focus": "Short a versus long aa."
+  },
+  {
+   "id": "x24",
+   "kind": "conjugate",
+   "skill": "grammar",
+   "tags": [
+    "conditional"
+   ],
+   "prompt": "Give the right form of the verb.",
+   "verb": "werken",
+   "subject": "ik",
+   "tense": "conditional",
+   "sentence": "In die situatie ___ ik harder ___.",
+   "answers": [
+    "zou werken"
+   ]
+  },
+  {
+   "id": "x25",
+   "kind": "conjugate",
+   "skill": "grammar",
+   "tags": [
+    "conditional"
+   ],
+   "prompt": "Give the right form of the verb.",
+   "verb": "doen",
+   "subject": "wij",
+   "tense": "conditional",
+   "sentence": "Dat ___ wij ook ___.",
+   "answers": [
+    "zouden doen"
+   ]
+  },
+  {
+   "id": "x26",
+   "kind": "conjugate",
+   "skill": "grammar",
+   "tags": [
+    "conditional"
+   ],
+   "prompt": "Give the right form of the verb.",
+   "verb": "krijgen",
+   "subject": "zij (ze, plural)",
+   "tense": "conditional",
+   "sentence": "Ze ___ meer vrije tijd ___.",
+   "answers": [
+    "zouden krijgen"
+   ]
+  },
+  {
+   "id": "x27",
+   "kind": "gapFill",
+   "skill": "grammar",
+   "tags": [
+    "conditional"
+   ],
+   "prompt": "Fill in the right form of \"hebben\".",
+   "text": "Als ik meer tijd ___, zou ik een cursus volgen.",
+   "gaps": [
+    [
+     "had"
+    ]
+   ],
+   "en": "If I had more time, I would take a course."
+  },
+  {
+   "id": "x28",
+   "kind": "gapFill",
+   "skill": "grammar",
+   "tags": [
+    "conditional"
+   ],
+   "prompt": "zou or zouden?",
+   "text": "Wij ___ graag met u samenwerken.",
+   "gaps": [
+    [
+     "zouden"
+    ]
+   ],
+   "en": "We would like to work with you."
+  },
+  {
+   "id": "x29",
+   "kind": "gapFill",
+   "skill": "grammar",
+   "tags": [
+    "conditional",
+    "modalInf"
+   ],
+   "prompt": "Fill in the right form of \"willen\".",
+   "text": "Ik zou graag ___ doorgroeien.",
+   "gaps": [
+    [
+     "willen"
+    ]
+   ],
+   "en": "I would like to advance."
+  },
+  {
+   "id": "x30",
+   "kind": "wordOrder",
+   "skill": "grammar",
+   "tags": [
+    "conditional",
+    "inversion"
+   ],
+   "prompt": "Put the words in the right order.",
+   "tiles": [
+    "Als",
+    "ik",
+    "de",
+    "baan",
+    "kreeg,",
+    "zou",
+    "ik",
+    "blij",
+    "zijn."
+   ],
+   "en": "If I got the job, I would be happy.",
+   "answers": [
+    "Als ik de baan kreeg, zou ik blij zijn.",
+    "Ik zou blij zijn als ik de baan kreeg."
+   ]
+  },
+  {
+   "id": "x31",
+   "kind": "wordOrder",
+   "skill": "grammar",
+   "tags": [
+    "conditional"
+   ],
+   "prompt": "Put the words in the right order.",
+   "tiles": [
+    "Ik",
+    "zou",
+    "eerst",
+    "even",
+    "bellen."
+   ],
+   "en": "I would call first.",
+   "answers": [
+    "Ik zou eerst even bellen."
+   ]
+  },
+  {
+   "id": "x32",
+   "kind": "wordOrder",
+   "skill": "grammar",
+   "tags": [
+    "politeRegister",
+    "conditional"
+   ],
+   "prompt": "Put the words in the right order.",
+   "tiles": [
+    "Zou",
+    "u",
+    "dat",
+    "kunnen",
+    "herhalen?"
+   ],
+   "en": "Could you repeat that?",
+   "answers": [
+    "Zou u dat kunnen herhalen?"
+   ]
+  },
+  {
+   "id": "x33",
+   "kind": "wordOrder",
+   "skill": "grammar",
+   "tags": [
+    "politeRegister"
+   ],
+   "prompt": "Put the words in the right order.",
+   "tiles": [
+    "Mag",
+    "ik",
+    "daar",
+    "even",
+    "over",
+    "nadenken?"
+   ],
+   "en": "May I think about that for a moment?",
+   "answers": [
+    "Mag ik daar even over nadenken?"
+   ]
+  },
+  {
+   "id": "x34",
+   "kind": "wordOrder",
+   "skill": "grammar",
+   "tags": [
+    "conditional"
+   ],
+   "prompt": "Put the words in the right order.",
+   "tiles": [
+    "Ik",
+    "had",
+    "het",
+    "anders",
+    "gedaan."
+   ],
+   "en": "I would have done it differently.",
+   "answers": [
+    "Ik had het anders gedaan."
+   ]
+  },
+  {
+   "id": "x35",
+   "kind": "transform",
+   "skill": "grammar",
+   "tags": [
+    "politeRegister",
+    "conditional"
+   ],
+   "prompt": "Make it polite with \"Zou u\".",
+   "source": "Kunt u dat uitleggen?",
+   "answers": [
+    "Zou u dat kunnen uitleggen?",
+    "Zou u dat uit kunnen leggen?"
+   ]
+  },
+  {
+   "id": "x36",
+   "kind": "transform",
+   "skill": "grammar",
+   "tags": [
+    "conditional"
+   ],
+   "prompt": "Rewrite with \"zou\" to make it advice.",
+   "source": "Ik bel eerst.",
+   "answers": [
+    "Ik zou eerst bellen."
+   ]
+  },
+  {
+   "id": "x37",
+   "kind": "transform",
+   "skill": "grammar",
+   "tags": [
+    "conditional",
+    "inversion"
+   ],
+   "prompt": "Make it imaginary. Start with \"Als ik rijk was\".",
+   "source": "Ik ben rijk. Ik koop een huis.",
+   "answers": [
+    "Als ik rijk was, zou ik een huis kopen.",
+    "Als ik rijk was, kocht ik een huis."
+   ]
+  },
+  {
+   "id": "x38",
+   "kind": "transform",
+   "skill": "grammar",
+   "tags": [
+    "politeRegister"
+   ],
+   "prompt": "Rewrite with u.",
+   "source": "Kun je je vraag herhalen?",
+   "answers": [
+    "Kunt u uw vraag herhalen?",
+    "Kan u uw vraag herhalen?"
+   ]
+  },
+  {
+   "id": "x39",
+   "kind": "errorSpot",
+   "skill": "grammar",
+   "tags": [
+    "conditional",
+    "inversion"
+   ],
+   "prompt": "One thing is wrong. Write the sentence correctly.",
+   "sentence": "Als ik meer tijd had, ik zou een cursus volgen.",
+   "wrong": "ik zou",
+   "answers": [
+    "Als ik meer tijd had, zou ik een cursus volgen."
+   ],
+   "why": "After the als-clause the verb comes first."
+  },
+  {
+   "id": "x40",
+   "kind": "errorSpot",
+   "skill": "grammar",
+   "tags": [
+    "conditional",
+    "modalInf"
+   ],
+   "prompt": "One thing is wrong. Write the sentence correctly.",
+   "sentence": "Ik zou graag wil doorgroeien.",
+   "wrong": "wil",
+   "answers": [
+    "Ik zou graag willen doorgroeien."
+   ],
+   "why": "After zou use the infinitive."
+  },
+  {
+   "id": "x41",
+   "kind": "errorSpot",
+   "skill": "grammar",
+   "tags": [
+    "conditional"
+   ],
+   "prompt": "One thing is wrong. Write the sentence correctly.",
+   "sentence": "Wij zou het samen oplossen.",
+   "wrong": "zou",
+   "answers": [
+    "Wij zouden het samen oplossen."
+   ],
+   "why": "Plural takes zouden."
+  },
+  {
+   "id": "x42",
+   "kind": "errorSpot",
+   "skill": "grammar",
+   "tags": [
+    "politeRegister"
+   ],
+   "prompt": "One thing is wrong. Write the sentence correctly.",
+   "sentence": "Meneer, kunt je dat herhalen?",
+   "wrong": "kunt je",
+   "answers": [
+    "Meneer, kunt u dat herhalen?"
+   ],
+   "why": "Do not mix u and je."
+  },
+  {
+   "id": "x43",
+   "kind": "errorSpot",
+   "skill": "grammar",
+   "tags": [
+    "conditional",
+    "verbFinal"
+   ],
+   "prompt": "One thing is wrong. Write the sentence correctly.",
+   "sentence": "Ze zegt dat ze zou graag bij ons werken.",
+   "wrong": "zou graag bij ons werken",
+   "answers": [
+    "Ze zegt dat ze graag bij ons zou werken.",
+    "Ze zegt dat ze graag bij ons werken zou."
+   ],
+   "why": "In a dat-clause zou goes to the end."
+  },
+  {
+   "id": "x44",
+   "kind": "multipleChoice",
+   "skill": "reading",
+   "tags": [
+    "wordChoice"
+   ],
+   "prompt": "Choose the best answer.",
+   "question": "The article says: „Alleen zeggen dat je flexibel bent, is niet genoeg.” Why?",
+   "options": [
+    "You should also give an example",
+    "Flexibility is not important",
+    "You should say it twice"
+   ],
+   "correct": 0
+  },
+  {
+   "id": "x45",
+   "kind": "multipleChoice",
+   "skill": "reading",
+   "tags": [
+    "conditional"
+   ],
+   "prompt": "Choose the best answer.",
+   "question": "„Als je onverwacht te laat zou komen, bel dan meteen.” When do you call?",
+   "options": [
+    "If you happen to be late",
+    "Always before the interview",
+    "If you get the job"
+   ],
+   "correct": 0
+  },
+  {
+   "id": "x46",
+   "kind": "listenChoose",
+   "skill": "listening",
+   "tags": [
+    "conditional"
+   ],
+   "prompt": "Listen and choose the answer.",
+   "audioText": "Als ik jou was, zou ik de dag ervoor de reis plannen.",
+   "question": "What is the advice?",
+   "options": [
+    "Plan the journey the day before",
+    "Arrive an hour late",
+    "Call the employer"
+   ],
+   "correct": 0
+  },
+  {
+   "id": "x47",
+   "kind": "listenChoose",
+   "skill": "listening",
+   "tags": [
+    "politeRegister"
+   ],
+   "prompt": "Listen and choose the answer.",
+   "audioText": "Zou je ons vóór vrijdag kunnen laten weten of je het aanbod accepteert?",
+   "question": "What is asked?",
+   "options": [
+    "Whether you accept the offer",
+    "When you are free",
+    "Where you live"
+   ],
+   "correct": 0
+  },
+  {
+   "id": "x48",
+   "kind": "listenChoose",
+   "skill": "listening",
+   "tags": [
+    "conditional"
+   ],
+   "prompt": "Listen and choose the answer.",
+   "audioText": "We zouden je graag de functie willen aanbieden.",
+   "question": "What is happening?",
+   "options": [
+    "A job is being offered",
+    "A job is being refused",
+    "A meeting is cancelled"
+   ],
+   "correct": 0
+  },
+  {
+   "id": "x49",
+   "kind": "dictation",
+   "skill": "listening",
+   "tags": [
+    "conditional"
+   ],
+   "prompt": "Listen and type what you hear.",
+   "audioText": "Ik zou het leuk vinden om in een team te werken.",
+   "answers": [
+    "Ik zou het leuk vinden om in een team te werken."
+   ]
+  },
+  {
+   "id": "x50",
+   "kind": "dictation",
+   "skill": "listening",
+   "tags": [
+    "politeRegister"
+   ],
+   "prompt": "Listen and type what you hear.",
+   "audioText": "Mag ik u nog iets vragen?",
+   "answers": [
+    "Mag ik u nog iets vragen?"
+   ]
+  },
+  {
+   "id": "x51",
+   "kind": "gapFill",
+   "skill": "grammar",
+   "tags": [
+    "politeRegister"
+   ],
+   "prompt": "Fill in the verb that makes it polite.",
+   "text": "___ u dat kunnen herhalen?",
+   "gaps": [
+    [
+     "Zou"
+    ]
+   ],
+   "en": "Could you repeat that?"
+  },
+  {
+   "id": "x52",
+   "kind": "translate",
+   "skill": "writing",
+   "tags": [
+    "conditional"
+   ],
+   "prompt": "Translate into Dutch.",
+   "en": "I would like to work in a team.",
+   "answers": [
+    "Ik zou graag in een team willen werken.",
+    "Ik zou graag in een team werken.",
+    "Ik wil graag in een team werken."
+   ]
+  },
+  {
+   "id": "x53",
+   "kind": "translate",
+   "skill": "writing",
+   "tags": [
+    "conditional"
+   ],
+   "prompt": "Translate into Dutch.",
+   "en": "If I had more time, I would take a course.",
+   "answers": [
+    "Als ik meer tijd had, zou ik een cursus volgen.",
+    "Ik zou een cursus volgen als ik meer tijd had.",
+    "Als ik meer tijd had, zou ik een cursus doen.",
+    "Ik zou een cursus doen als ik meer tijd had.",
+    "Als ik meer tijd had, volgde ik een cursus.",
+    "Als ik meer tijd zou hebben, zou ik een cursus volgen.",
+    "Als ik meer tijd zou hebben, zou ik een cursus doen.",
+    "Ik zou een cursus volgen als ik meer tijd zou hebben."
+   ]
+  },
+  {
+   "id": "x54",
+   "kind": "translate",
+   "skill": "writing",
+   "tags": [
+    "politeRegister",
+    "conditional"
+   ],
+   "prompt": "Translate into Dutch.",
+   "en": "Could you repeat the question? (formal)",
+   "answers": [
+    "Zou u de vraag kunnen herhalen?",
+    "Kunt u de vraag herhalen?",
+    "Kunt u de vraag nog een keer herhalen?",
+    "Zou u de vraag nog een keer kunnen herhalen?",
+    "Kunt u de vraag nog eens herhalen?",
+    "Kan u de vraag herhalen?"
+   ]
+  },
+  {
+   "id": "x55",
+   "kind": "translate",
+   "skill": "writing",
+   "tags": [
+    "conditional"
+   ],
+   "prompt": "Translate into Dutch.",
+   "en": "What would you do?",
+   "answers": [
+    "Wat zou je doen?",
+    "Wat zou jij doen?",
+    "Wat zou u doen?",
+    "Wat zouden jullie doen?"
+   ]
+  },
+  {
+   "id": "x56",
+   "kind": "translate",
+   "skill": "writing",
+   "tags": [
+    "politeRegister"
+   ],
+   "prompt": "Translate into Dutch.",
+   "en": "Thank you for the interview. (formal)",
+   "answers": [
+    "Dank u wel voor het gesprek.",
+    "Bedankt voor het gesprek.",
+    "Hartelijk dank voor het gesprek.",
+    "Dank u voor het gesprek."
+   ]
+  },
+  {
+   "id": "x57",
+   "kind": "translate",
+   "skill": "writing",
+   "tags": [
+    "perfectHebben"
+   ],
+   "prompt": "Translate into Dutch.",
+   "en": "They hired me.",
+   "answers": [
+    "Ze hebben mij aangenomen.",
+    "Ze hebben me aangenomen.",
+    "Zij hebben mij aangenomen.",
+    "Zij hebben me aangenomen.",
+    "Ik ben aangenomen.",
+    "Ze namen mij aan.",
+    "Ze namen me aan."
+   ]
+  },
+  {
+   "id": "x58",
+   "kind": "shadowing",
+   "skill": "speaking",
+   "tags": [
+    "conditional"
+   ],
+   "prompt": "Listen, repeat aloud and compare.",
+   "text": "Ik zou graag willen doorgroeien.",
+   "en": "I would like to advance.",
+   "focus": "zou, graag and the two g sounds in doorgroeien."
+  },
+  {
+   "id": "x59",
+   "kind": "shadowing",
+   "skill": "speaking",
+   "tags": [
+    "conditional",
+    "politeRegister"
+   ],
+   "prompt": "Listen, repeat aloud and compare.",
+   "text": "Zou ik soms thuis kunnen werken?",
+   "en": "Could I sometimes work from home?",
+   "focus": "ui in thuis; polite rising tone."
+  },
+  {
+   "id": "x60",
+   "kind": "speakAnswer",
+   "skill": "speaking",
+   "tags": [
+    "politeRegister"
+   ],
+   "prompt": "Answer aloud in Dutch.",
+   "question": "Kunt u iets over uzelf vertellen?",
+   "questionEn": "Can you tell something about yourself?",
+   "answers": [
+    "Ik heb economie gestudeerd en ik werk nu als administratief medewerker.",
+    "Ik kom uit Iran en ik woon nu in Utrecht."
+   ]
+  },
+  {
+   "id": "x61",
+   "kind": "speakAnswer",
+   "skill": "speaking",
+   "tags": [
+    "conditional"
+   ],
+   "prompt": "Answer aloud in Dutch.",
+   "question": "Wat zou je doen als een collega boos op je was?",
+   "questionEn": "What would you do if a colleague was angry with you?",
+   "answers": [
+    "Ik zou rustig met hem praten.",
+    "Ik zou eerst luisteren en daarna een oplossing zoeken."
+   ]
+  },
+  {
+   "id": "x62",
+   "kind": "speakAnswer",
+   "skill": "speaking",
+   "tags": [
+    "conditional"
+   ],
+   "prompt": "Answer aloud in Dutch.",
+   "question": "Wat is uw sterke punt?",
+   "questionEn": "What is your strong point?",
+   "answers": [
+    "Ik kan goed samenwerken.",
+    "Ik werk heel nauwkeurig, ik controleer alles."
+   ]
+  },
+  {
+   "id": "x63",
+   "kind": "speakAnswer",
+   "skill": "speaking",
+   "tags": [
+    "conditional"
+   ],
+   "prompt": "Answer aloud in Dutch.",
+   "question": "Waar zou je over vijf jaar willen werken?",
+   "questionEn": "Where would you like to work in five years?",
+   "answers": [
+    "Ik zou graag bij een grote organisatie willen werken.",
+    "Ik zou nog steeds in de zorg willen werken."
+   ]
+  },
+  {
+   "id": "x64",
+   "kind": "dialogueComplete",
+   "skill": "speaking",
+   "tags": [
+    "politeRegister"
+   ],
+   "prompt": "You did not understand the question. Ask politely to hear it again.",
+   "lines": [
+    {
+     "speaker": "Interviewer",
+     "nl": "Hoe ziet uw ideale werkweek eruit?"
+    },
+    {
+     "speaker": "Sara",
+     "nl": "___"
+    },
+    {
+     "speaker": "Interviewer",
+     "nl": "Natuurlijk, geen probleem."
+    }
+   ],
+   "gapIndex": 1,
+   "answers": [
+    "Sorry, zou u de vraag kunnen herhalen?",
+    "Sorry, kunt u de vraag herhalen?",
+    "Zou u de vraag kunnen herhalen?",
+    "Kunt u de vraag herhalen?",
+    "Sorry, zou u dat kunnen herhalen?",
+    "Sorry, kunt u dat herhalen?",
+    "Kunt u dat herhalen?",
+    "Zou u dat kunnen herhalen?"
+   ]
+  },
+  {
+   "id": "x65",
+   "kind": "transform",
+   "skill": "grammar",
+   "tags": [
+    "perfectHebben",
+    "modalInf"
+   ],
+   "prompt": "Rewrite in the perfect tense.",
+   "source": "Ik moet het rooster maken.",
+   "answers": [
+    "Ik heb het rooster moeten maken."
+   ]
+  },
+  {
+   "id": "x66",
+   "kind": "transform",
+   "skill": "grammar",
+   "tags": [
+    "indirectSpeech"
+   ],
+   "prompt": "Start with \"Mevrouw Smit vraagt of\".",
+   "source": "Heb je nog vragen?",
+   "answers": [
+    "Mevrouw Smit vraagt of ik nog vragen heb."
+   ]
+  },
+  {
+   "id": "x67",
+   "kind": "gapFill",
+   "skill": "grammar",
+   "tags": [
+    "reflexive"
+   ],
+   "prompt": "Fill the gap.",
+   "text": "Ik bereid ___ goed voor.",
+   "gaps": [
+    [
+     "me",
+     "mij"
+    ]
+   ],
+   "en": "I’m preparing well."
+  },
+  {
+   "id": "x68",
+   "kind": "gapFill",
+   "skill": "grammar",
+   "tags": [
+    "modalParticles"
+   ],
+   "prompt": "Fill in the particle.",
+   "text": "Zeg ___ je, hoor.",
+   "gaps": [
+    [
+     "maar"
+    ]
+   ],
+   "en": "Do call me je."
+  }
+ ],
+ "unitTest": [
+  "x01",
+  "x02",
+  "x04",
+  "x06",
+  "x12",
+  "x21",
+  "x24",
+  "x27",
+  "x30",
+  "x35",
+  "x37",
+  "x39",
+  "x42",
+  "x44",
+  "x46",
+  "x49",
+  "x52",
+  "x53",
+  "x54",
+  "x59",
+  "x60",
+  "x61",
+  "x65"
+ ],
+ "lessons": [
+  {
+   "id": "les-1",
+   "type": "dialogue",
+   "title": "Sara’s interview",
+   "estMinutes": 12,
+   "steps": [
+    "d-main",
+    "x01",
+    "x02",
+    "x03",
+    "x04",
+    "x05",
+    "x06",
+    "x07",
+    "x08",
+    "x09",
+    "x10",
+    "x11"
+   ]
+  },
+  {
+   "id": "les-2",
+   "type": "words",
+   "title": "Interview words",
+   "estMinutes": 12,
+   "steps": [
+    "x12",
+    "x13",
+    "x14",
+    "x15",
+    "x16",
+    "x17",
+    "x18",
+    "x19",
+    "x20",
+    "x21",
+    "x22",
+    "x23"
+   ]
+  },
+  {
+   "id": "les-3",
+   "type": "grammar",
+   "title": "Zou, zouden and staying polite",
+   "estMinutes": 15,
+   "steps": [
+    "g-conditional",
+    "g-polite",
+    "x24",
+    "x25",
+    "x26",
+    "x27",
+    "x28",
+    "x29",
+    "x30",
+    "x31",
+    "x32",
+    "x33",
+    "x34",
+    "x35",
+    "x36",
+    "x37",
+    "x38",
+    "x39",
+    "x40",
+    "x41",
+    "x42",
+    "x43"
+   ]
+  },
+  {
+   "id": "les-4",
+   "type": "readListen",
+   "title": "Tips and the job offer",
+   "estMinutes": 15,
+   "steps": [
+    "r-tips",
+    "r-mail",
+    "x44",
+    "x45",
+    "x46",
+    "x47",
+    "x48",
+    "x49",
+    "x50",
+    "x51"
+   ]
+  },
+  {
+   "id": "les-5",
+   "type": "write",
+   "title": "Accept the offer",
+   "estMinutes": 12,
+   "steps": [
+    "x52",
+    "x53",
+    "x54",
+    "x55",
+    "x56",
+    "x57",
+    "w-bedankmail"
+   ]
+  },
+  {
+   "id": "les-6",
+   "type": "speak",
+   "title": "Practise your interview",
+   "estMinutes": 15,
+   "steps": [
+    "rp-gesprek",
+    "x58",
+    "x59",
+    "x60",
+    "x61",
+    "x62",
+    "x63",
+    "x64"
+   ]
+  },
+  {
+   "id": "les-7",
+   "type": "review",
+   "title": "Review",
+   "estMinutes": 10,
+   "steps": [
+    "x65",
+    "x66",
+    "x67",
+    "x68"
+   ]
+  }
+ ],
+ "faNotes": [
+  {
+   "topic": "Directness",
+   "note": "In a Dutch interview, being very modest (تعارف) can sound like you lack confidence. Say what you can do and give an example."
+  },
+  {
+   "topic": "zou + ij/ui",
+   "note": "zou rhymes with English now, not with zo. ui in thuis has no Persian equivalent."
+  }
+ ]
+}

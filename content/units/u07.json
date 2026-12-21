@@ -1,0 +1,2592 @@
+{
+ "id": "u07",
+ "number": 7,
+ "level": "A2.1",
+ "title": "Making appointments by phone",
+ "titleNl": "Een afspraak maken",
+ "scenario": "Phoning the dentist, hairdresser or other services to make and change appointments.",
+ "canDo": [
+  {
+   "id": "cd-1",
+   "skill": "speaking",
+   "text": "Can make, change and cancel an appointment by phone."
+  },
+  {
+   "id": "cd-2",
+   "skill": "listening",
+   "text": "Can catch times and dates said on the phone and ask for repetition."
+  },
+  {
+   "id": "cd-3",
+   "skill": "reading",
+   "text": "Can understand an appointment confirmation and its rules."
+  },
+  {
+   "id": "cd-4",
+   "skill": "writing",
+   "text": "Can write a short email to reschedule an appointment."
+  },
+  {
+   "id": "cd-5",
+   "skill": "grammar",
+   "text": "Can talk about plans with gaan plus infinitive."
+  }
+ ],
+ "lexicon": [
+  {
+   "id": "l-afspraak",
+   "lemma": "afspraak",
+   "pos": "noun",
+   "article": "de",
+   "plural": "afspraken",
+   "en": "appointment",
+   "example": {
+    "nl": "Ik wil graag een afspraak maken.",
+    "en": "I would like to make an appointment."
+   },
+   "fa": "قرار ملاقات"
+  },
+  {
+   "id": "l-telefoon",
+   "lemma": "telefoon",
+   "pos": "noun",
+   "article": "de",
+   "plural": "telefoons",
+   "en": "telephone, phone",
+   "example": {
+    "nl": "De telefoon gaat.",
+    "en": "The phone is ringing."
+   },
+   "fa": "تلفن"
+  },
+  {
+   "id": "l-gesprek",
+   "lemma": "gesprek",
+   "pos": "noun",
+   "article": "het",
+   "plural": "gesprekken",
+   "en": "conversation, call",
+   "example": {
+    "nl": "Het gesprek duurt vijf minuten.",
+    "en": "The call takes five minutes."
+   },
+   "fa": "گفتگو"
+  },
+  {
+   "id": "l-tandarts",
+   "lemma": "tandarts",
+   "pos": "noun",
+   "article": "de",
+   "plural": "tandartsen",
+   "en": "dentist",
+   "example": {
+    "nl": "Morgen ga ik naar de tandarts.",
+    "en": "Tomorrow I am going to the dentist."
+   },
+   "fa": "دندانپزشک"
+  },
+  {
+   "id": "l-kapper",
+   "lemma": "kapper",
+   "pos": "noun",
+   "article": "de",
+   "plural": "kappers",
+   "en": "hairdresser",
+   "example": {
+    "nl": "Ik ga zaterdag naar de kapper.",
+    "en": "I am going to the hairdresser on Saturday."
+   },
+   "fa": "آرایشگر"
+  },
+  {
+   "id": "l-praktijk",
+   "lemma": "praktijk",
+   "pos": "noun",
+   "article": "de",
+   "plural": "praktijken",
+   "en": "practice (doctor, dentist)",
+   "example": {
+    "nl": "De praktijk is om vijf uur dicht.",
+    "en": "The practice closes at five."
+   }
+  },
+  {
+   "id": "l-assistent",
+   "lemma": "assistente",
+   "pos": "noun",
+   "article": "de",
+   "plural": "assistentes",
+   "en": "assistant (female), receptionist",
+   "example": {
+    "nl": "De assistente neemt de telefoon op.",
+    "en": "The assistant answers the phone."
+   }
+  },
+  {
+   "id": "l-agenda",
+   "lemma": "agenda",
+   "pos": "noun",
+   "article": "de",
+   "plural": "agenda's",
+   "en": "diary, calendar",
+   "example": {
+    "nl": "Ik kijk even in mijn agenda.",
+    "en": "Let me check my diary."
+   },
+   "fa": "تقویم"
+  },
+  {
+   "id": "l-voicemail",
+   "lemma": "voicemail",
+   "pos": "noun",
+   "article": "de",
+   "plural": "voicemails",
+   "en": "voicemail",
+   "example": {
+    "nl": "U kunt de voicemail inspreken.",
+    "en": "You can leave a voicemail."
+   }
+  },
+  {
+   "id": "l-bericht",
+   "lemma": "bericht",
+   "pos": "noun",
+   "article": "het",
+   "plural": "berichten",
+   "en": "message",
+   "example": {
+    "nl": "Ik stuur u een bericht.",
+    "en": "I will send you a message."
+   },
+   "fa": "پیام"
+  },
+  {
+   "id": "l-datum",
+   "lemma": "datum",
+   "pos": "noun",
+   "article": "de",
+   "plural": "data",
+   "en": "date",
+   "example": {
+    "nl": "Welke datum komt u uit?",
+    "en": "Which date suits you?"
+   },
+   "fa": "تاریخ"
+  },
+  {
+   "id": "l-geboortedatum",
+   "lemma": "geboortedatum",
+   "pos": "noun",
+   "article": "de",
+   "plural": "geboortedata",
+   "en": "date of birth",
+   "example": {
+    "nl": "Wat is uw geboortedatum?",
+    "en": "What is your date of birth?"
+   },
+   "fa": "تاریخ تولد",
+   "note": "Always asked on the phone by doctors and dentists."
+  },
+  {
+   "id": "l-controle",
+   "lemma": "controle",
+   "pos": "noun",
+   "article": "de",
+   "plural": "controles",
+   "en": "check-up",
+   "example": {
+    "nl": "Ik kom voor een controle.",
+    "en": "I am coming for a check-up."
+   },
+   "fa": "معاینه"
+  },
+  {
+   "id": "l-behandeling",
+   "lemma": "behandeling",
+   "pos": "noun",
+   "article": "de",
+   "plural": "behandelingen",
+   "en": "treatment",
+   "example": {
+    "nl": "De behandeling duurt een halfuur.",
+    "en": "The treatment takes half an hour."
+   },
+   "fa": "درمان"
+  },
+  {
+   "id": "l-halfuur",
+   "lemma": "halfuur",
+   "pos": "noun",
+   "article": "het",
+   "plural": "halfuren",
+   "en": "half an hour",
+   "example": {
+    "nl": "De controle duurt een halfuur.",
+    "en": "The check-up takes half an hour."
+   },
+   "fa": "نیم ساعت"
+  },
+  {
+   "id": "l-ogenblik",
+   "lemma": "ogenblik",
+   "pos": "noun",
+   "article": "het",
+   "plural": "ogenblikken",
+   "en": "moment",
+   "example": {
+    "nl": "Een ogenblikje, alstublieft.",
+    "en": "One moment, please."
+   },
+   "fa": "لحظه",
+   "note": "On the phone you often hear \"een ogenblikje\"."
+  },
+  {
+   "id": "l-verzetten",
+   "lemma": "verzetten",
+   "pos": "verb",
+   "verb": {
+    "present3": "verzet",
+    "pastSg": "verzette",
+    "pastPl": "verzetten",
+    "participle": "verzet",
+    "aux": "hebben",
+    "irregular": false
+   },
+   "en": "to move, reschedule",
+   "example": {
+    "nl": "Kan ik mijn afspraak verzetten?",
+    "en": "Can I reschedule my appointment?"
+   },
+   "fa": "جابجا کردن"
+  },
+  {
+   "id": "l-afzeggen",
+   "lemma": "afzeggen",
+   "pos": "verb",
+   "verb": {
+    "present3": "zegt af",
+    "pastSg": "zei af",
+    "pastPl": "zeiden af",
+    "participle": "afgezegd",
+    "aux": "hebben",
+    "irregular": true,
+    "separablePrefix": "af"
+   },
+   "en": "to cancel",
+   "example": {
+    "nl": "Ik moet de afspraak afzeggen.",
+    "en": "I have to cancel the appointment."
+   },
+   "fa": "لغو کردن"
+  },
+  {
+   "id": "l-bevestigen",
+   "lemma": "bevestigen",
+   "pos": "verb",
+   "verb": {
+    "present3": "bevestigt",
+    "pastSg": "bevestigde",
+    "pastPl": "bevestigden",
+    "participle": "bevestigd",
+    "aux": "hebben",
+    "irregular": false
+   },
+   "en": "to confirm",
+   "example": {
+    "nl": "Kunt u de afspraak bevestigen?",
+    "en": "Can you confirm the appointment?"
+   },
+   "fa": "تأیید کردن"
+  },
+  {
+   "id": "l-uitkomen",
+   "lemma": "uitkomen",
+   "pos": "verb",
+   "verb": {
+    "present3": "komt uit",
+    "pastSg": "kwam uit",
+    "pastPl": "kwamen uit",
+    "participle": "uitgekomen",
+    "aux": "zijn",
+    "irregular": true,
+    "separablePrefix": "uit"
+   },
+   "en": "to suit, be convenient",
+   "example": {
+    "nl": "Komt dinsdag u uit?",
+    "en": "Does Tuesday suit you?"
+   }
+  },
+  {
+   "id": "l-terugbellen",
+   "lemma": "terugbellen",
+   "pos": "verb",
+   "verb": {
+    "present3": "belt terug",
+    "pastSg": "belde terug",
+    "pastPl": "belden terug",
+    "participle": "teruggebeld",
+    "aux": "hebben",
+    "irregular": false,
+    "separablePrefix": "terug"
+   },
+   "en": "to call back",
+   "example": {
+    "nl": "Ik bel u vanmiddag terug.",
+    "en": "I will call you back this afternoon."
+   }
+  },
+  {
+   "id": "l-doorverbinden",
+   "lemma": "doorverbinden",
+   "pos": "verb",
+   "verb": {
+    "present3": "verbindt door",
+    "pastSg": "verbond door",
+    "pastPl": "verbonden door",
+    "participle": "doorverbonden",
+    "aux": "hebben",
+    "irregular": true,
+    "separablePrefix": "door"
+   },
+   "en": "to put through, transfer",
+   "example": {
+    "nl": "Ik verbind u even door.",
+    "en": "I will put you through."
+   }
+  },
+  {
+   "id": "l-opnemen",
+   "lemma": "opnemen",
+   "pos": "verb",
+   "verb": {
+    "present3": "neemt op",
+    "pastSg": "nam op",
+    "pastPl": "namen op",
+    "participle": "opgenomen",
+    "aux": "hebben",
+    "irregular": true,
+    "separablePrefix": "op"
+   },
+   "en": "to answer (the phone)",
+   "example": {
+    "nl": "Niemand neemt de telefoon op.",
+    "en": "Nobody answers the phone."
+   }
+  },
+  {
+   "id": "l-ophangen",
+   "lemma": "ophangen",
+   "pos": "verb",
+   "verb": {
+    "present3": "hangt op",
+    "pastSg": "hing op",
+    "pastPl": "hingen op",
+    "participle": "opgehangen",
+    "aux": "hebben",
+    "irregular": true,
+    "separablePrefix": "op"
+   },
+   "en": "to hang up",
+   "example": {
+    "nl": "Niet ophangen, alstublieft.",
+    "en": "Please do not hang up."
+   }
+  },
+  {
+   "id": "l-noteren",
+   "lemma": "noteren",
+   "pos": "verb",
+   "verb": {
+    "present3": "noteert",
+    "pastSg": "noteerde",
+    "pastPl": "noteerden",
+    "participle": "genoteerd",
+    "aux": "hebben",
+    "irregular": false
+   },
+   "en": "to write down, note",
+   "example": {
+    "nl": "Ik noteer uw nummer.",
+    "en": "I will note your number."
+   },
+   "fa": "یادداشت کردن"
+  },
+  {
+   "id": "l-verstaan",
+   "lemma": "verstaan",
+   "pos": "verb",
+   "verb": {
+    "present3": "verstaat",
+    "pastSg": "verstond",
+    "pastPl": "verstonden",
+    "participle": "verstaan",
+    "aux": "hebben",
+    "irregular": true
+   },
+   "en": "to hear and understand (sounds)",
+   "example": {
+    "nl": "Sorry, ik versta u niet goed.",
+    "en": "Sorry, I cannot hear you properly."
+   },
+   "fa": "شنیدن و فهمیدن",
+   "note": "verstaan is about hearing the words; begrijpen about meaning."
+  },
+  {
+   "id": "l-inplannen",
+   "lemma": "inplannen",
+   "pos": "verb",
+   "verb": {
+    "present3": "plant in",
+    "pastSg": "plande in",
+    "pastPl": "planden in",
+    "participle": "ingepland",
+    "aux": "hebben",
+    "irregular": false,
+    "separablePrefix": "in"
+   },
+   "en": "to schedule",
+   "example": {
+    "nl": "Ik plan u in voor vrijdag.",
+    "en": "I will schedule you for Friday."
+   }
+  },
+  {
+   "id": "l-wachten",
+   "lemma": "wachten",
+   "pos": "verb",
+   "verb": {
+    "present3": "wacht",
+    "pastSg": "wachtte",
+    "pastPl": "wachtten",
+    "participle": "gewacht",
+    "aux": "hebben",
+    "irregular": false
+   },
+   "en": "to wait",
+   "example": {
+    "nl": "Wilt u even wachten?",
+    "en": "Could you wait a moment?"
+   },
+   "fa": "صبر کردن"
+  },
+  {
+   "id": "l-passen",
+   "lemma": "passen",
+   "pos": "verb",
+   "verb": {
+    "present3": "past",
+    "pastSg": "paste",
+    "pastPl": "pasten",
+    "participle": "gepast",
+    "aux": "hebben",
+    "irregular": false
+   },
+   "en": "to fit; to suit",
+   "example": {
+    "nl": "Past woensdag bij u?",
+    "en": "Does Wednesday work for you?"
+   }
+  },
+  {
+   "id": "l-sturen",
+   "lemma": "sturen",
+   "pos": "verb",
+   "verb": {
+    "present3": "stuurt",
+    "pastSg": "stuurde",
+    "pastPl": "stuurden",
+    "participle": "gestuurd",
+    "aux": "hebben",
+    "irregular": false
+   },
+   "en": "to send",
+   "example": {
+    "nl": "Wij sturen u een bevestiging.",
+    "en": "We will send you a confirmation."
+   },
+   "fa": "فرستادن"
+  },
+  {
+   "id": "l-bevestiging",
+   "lemma": "bevestiging",
+   "pos": "noun",
+   "article": "de",
+   "plural": "bevestigingen",
+   "en": "confirmation",
+   "example": {
+    "nl": "U krijgt een bevestiging per e-mail.",
+    "en": "You will get a confirmation by email."
+   },
+   "fa": "تأیید"
+  },
+  {
+   "id": "l-bezet",
+   "lemma": "bezet",
+   "pos": "adj",
+   "en": "busy, engaged, taken",
+   "example": {
+    "nl": "Het nummer is bezet.",
+    "en": "The number is engaged."
+   },
+   "fa": "اشغال"
+  },
+  {
+   "id": "l-beschikbaar",
+   "lemma": "beschikbaar",
+   "pos": "adj",
+   "en": "available",
+   "example": {
+    "nl": "De tandarts is donderdag niet beschikbaar.",
+    "en": "The dentist is not available on Thursday."
+   },
+   "fa": "در دسترس"
+  },
+  {
+   "id": "l-dringend",
+   "lemma": "dringend",
+   "pos": "adj",
+   "en": "urgent",
+   "example": {
+    "nl": "Het is niet dringend.",
+    "en": "It is not urgent."
+   },
+   "fa": "فوری"
+  },
+  {
+   "id": "l-volgende",
+   "lemma": "volgende",
+   "pos": "adj",
+   "en": "next",
+   "example": {
+    "nl": "Kan het volgende week?",
+    "en": "Is next week possible?"
+   },
+   "fa": "بعدی"
+  },
+  {
+   "id": "l-vorige",
+   "lemma": "vorige",
+   "pos": "adj",
+   "en": "previous, last",
+   "example": {
+    "nl": "Vorige week was ik ziek.",
+    "en": "Last week I was ill."
+   },
+   "fa": "قبلی"
+  },
+  {
+   "id": "l-liever",
+   "lemma": "liever",
+   "pos": "adv",
+   "en": "rather, preferably",
+   "example": {
+    "nl": "Ik kom liever in de middag.",
+    "en": "I prefer to come in the afternoon."
+   },
+   "fa": "ترجیحاً"
+  },
+  {
+   "id": "l-helaas",
+   "lemma": "helaas",
+   "pos": "adv",
+   "en": "unfortunately",
+   "example": {
+    "nl": "Helaas is er geen plek.",
+    "en": "Unfortunately there is no slot."
+   },
+   "fa": "متأسفانه"
+  },
+  {
+   "id": "l-plek",
+   "lemma": "plek",
+   "pos": "noun",
+   "article": "de",
+   "plural": "plekken",
+   "en": "place; free slot",
+   "example": {
+    "nl": "Is er nog een plek op vrijdag?",
+    "en": "Is there still a slot on Friday?"
+   },
+   "fa": "جا"
+  },
+  {
+   "id": "l-metwie",
+   "lemma": "met wie spreek ik",
+   "pos": "phrase",
+   "en": "who am I speaking to",
+   "example": {
+    "nl": "Goedemorgen, met wie spreek ik?",
+    "en": "Good morning, who am I speaking to?"
+   }
+  },
+  {
+   "id": "l-spreektmet",
+   "lemma": "u spreekt met",
+   "pos": "phrase",
+   "en": "this is … speaking",
+   "example": {
+    "nl": "U spreekt met Ali Karimi.",
+    "en": "This is Ali Karimi speaking."
+   },
+   "note": "Dutch people answer the phone with their name: \"Met Ali.\""
+  }
+ ],
+ "grammar": [
+  {
+   "id": "g-gaan",
+   "tag": "gaanFuture",
+   "title": "gaan + infinitive: what is going to happen",
+   "explanation": "To talk about plans and the near future, use *gaan* + infinitive. *Gaan* is conjugated and takes position 2; the infinitive goes to the **end**, just like with *willen* and *kunnen*: *Ik ga morgen de tandarts bellen.*\n\nForms: *ik ga, jij gaat (ga je?), u gaat, hij gaat, wij/jullie/zij gaan*.\n\nQuestions: *Ga je de afspraak afzeggen? Wanneer gaat u komen?* With a separable verb, the infinitive stays in one word: *Ik ga u terugbellen.*\n\nDutch often uses just the present tense with a time word for the future: *Morgen bel ik u terug.* Both are correct. Use *gaan* to stress a plan or intention. Do not use *zullen* for ordinary plans; you will learn it later.\n\nWhen *gaan* means real movement (*Ik ga naar de kapper*), no second verb is needed.",
+   "examples": [
+    {
+     "nl": "Ik ga morgen een afspraak maken.",
+     "en": "I am going to make an appointment tomorrow."
+    },
+    {
+     "nl": "We gaan volgende week naar de tandarts.",
+     "en": "We are going to the dentist next week."
+    },
+    {
+     "nl": "Ga je haar terugbellen?",
+     "en": "Are you going to call her back?"
+    },
+    {
+     "nl": "Morgen ga ik de afspraak verzetten.",
+     "en": "Tomorrow I am going to reschedule the appointment."
+    },
+    {
+     "nl": "Hij gaat niet lang wachten.",
+     "en": "He is not going to wait long."
+    }
+   ],
+   "commonErrors": [
+    {
+     "wrong": "Ik ga bellen de tandarts.",
+     "right": "Ik ga de tandarts bellen.",
+     "why": "The infinitive goes to the end."
+    },
+    {
+     "wrong": "Ik ga terug bellen.",
+     "right": "Ik ga terugbellen.",
+     "why": "A separable verb is one word as an infinitive."
+    },
+    {
+     "wrong": "Ik ga te bellen.",
+     "right": "Ik ga bellen.",
+     "why": "No te after gaan."
+    }
+   ]
+  },
+  {
+   "id": "g-time",
+   "tag": "numbersTime",
+   "title": "Times and dates on the phone",
+   "explanation": "Dutch telling the time counts **towards** the next hour. *Half drie* is 2:30, not 3:30. *Kwart voor drie* is 2:45; *kwart over drie* is 3:15.\n\nAround the half, you count from the half hour: *tien voor half drie* is 2:20 and *vijf over half drie* is 2:35.\n\nUse *om* for a clock time (*om half tien*), *op* for a day or date (*op maandag, op 3 mei*), *in* for a month or a part of the day (*in juni, in de middag*). *Vanmiddag* means this afternoon; *morgenochtend* tomorrow morning.\n\nFor dates, say the normal number: *drie mei* (also *de derde mei*). Years are often said in two parts: *negentien vijfentachtig*. Appointment times are often said with the 24-hour clock in official messages: *14.30 uur*.",
+   "examples": [
+    {
+     "nl": "Uw afspraak is om half drie.",
+     "en": "Your appointment is at half past two."
+    },
+    {
+     "nl": "Ik kom om kwart voor tien.",
+     "en": "I will come at a quarter to ten."
+    },
+    {
+     "nl": "Kan het op dinsdag 12 mei?",
+     "en": "Is Tuesday 12 May possible?"
+    },
+    {
+     "nl": "Vanmiddag om vijf over half vier.",
+     "en": "This afternoon at 3:35."
+    },
+    {
+     "nl": "Ik ben geboren op drie juni.",
+     "en": "I was born on 3 June."
+    }
+   ],
+   "commonErrors": [
+    {
+     "wrong": "Half drie is 3:30.",
+     "right": "Half drie is 2:30.",
+     "why": "Dutch counts to the next hour."
+    },
+    {
+     "wrong": "Ik kom in maandag.",
+     "right": "Ik kom op maandag.",
+     "why": "Days take op."
+    },
+    {
+     "wrong": "De afspraak is op tien uur.",
+     "right": "De afspraak is om tien uur.",
+     "why": "Clock times take om."
+    }
+   ]
+  }
+ ],
+ "dialogue": {
+  "id": "d-main",
+  "title": "Een afspraak bij de tandarts",
+  "setting": "Ali calls the dental practice to make a check-up appointment for himself and Sara.",
+  "speakers": [
+   {
+    "name": "Assistente",
+    "role": "dentist’s assistant",
+    "voice": "female"
+   },
+   {
+    "name": "Ali",
+    "role": "patient",
+    "voice": "male"
+   }
+  ],
+  "lines": [
+   {
+    "speaker": "Assistente",
+    "nl": "Tandartspraktijk De Linde, goedemorgen. U spreekt met Fleur.",
+    "en": "De Linde dental practice, good morning. This is Fleur."
+   },
+   {
+    "speaker": "Ali",
+    "nl": "Goedemorgen, u spreekt met Ali Karimi. Ik wil graag een afspraak maken.",
+    "en": "Good morning, this is Ali Karimi. I would like to make an appointment."
+   },
+   {
+    "speaker": "Assistente",
+    "nl": "Voor uzelf?",
+    "en": "For yourself?"
+   },
+   {
+    "speaker": "Ali",
+    "nl": "Voor mij en mijn vrouw. Het is voor een controle.",
+    "en": "For me and my wife. It is for a check-up."
+   },
+   {
+    "speaker": "Assistente",
+    "nl": "Wat is uw geboortedatum?",
+    "en": "What is your date of birth?"
+   },
+   {
+    "speaker": "Ali",
+    "nl": "Drie mei negentien vijfentachtig.",
+    "en": "3 May 1985."
+   },
+   {
+    "speaker": "Assistente",
+    "nl": "Dank u. Een ogenblikje, ik kijk in de agenda.",
+    "en": "Thank you. One moment, I will check the diary."
+   },
+   {
+    "speaker": "Assistente",
+    "nl": "Kan het volgende week dinsdag om half tien?",
+    "en": "Is next Tuesday at half past nine possible?"
+   },
+   {
+    "speaker": "Ali",
+    "nl": "Sorry, ik versta u niet goed. Hoe laat?",
+    "en": "Sorry, I cannot hear you well. What time?"
+   },
+   {
+    "speaker": "Assistente",
+    "nl": "Om half tien. Dus negen uur dertig.",
+    "en": "At half past nine. So 9:30."
+   },
+   {
+    "speaker": "Ali",
+    "nl": "Dan moet ik werken. Kan het in de middag?",
+    "en": "Then I have to work. Is the afternoon possible?"
+   },
+   {
+    "speaker": "Assistente",
+    "nl": "Donderdag om kwart voor vier. Komt dat uit?",
+    "en": "Thursday at a quarter to four. Does that suit you?"
+   },
+   {
+    "speaker": "Ali",
+    "nl": "Ja, dat komt goed uit.",
+    "en": "Yes, that suits me well."
+   },
+   {
+    "speaker": "Assistente",
+    "nl": "Uw vrouw kan om kwart over vier komen.",
+    "en": "Your wife can come at a quarter past four."
+   },
+   {
+    "speaker": "Ali",
+    "nl": "Prima. Ik ga het even noteren.",
+    "en": "Great. I will just write it down."
+   },
+   {
+    "speaker": "Assistente",
+    "nl": "U krijgt ook een bevestiging per e-mail.",
+    "en": "You will also get a confirmation by email."
+   },
+   {
+    "speaker": "Ali",
+    "nl": "En als we niet kunnen komen?",
+    "en": "And if we cannot come?"
+   },
+   {
+    "speaker": "Assistente",
+    "nl": "Dan moet u de afspraak 24 uur van tevoren afzeggen.",
+    "en": "Then you have to cancel 24 hours in advance."
+   },
+   {
+    "speaker": "Ali",
+    "nl": "Oké. Dank u wel en tot donderdag.",
+    "en": "Okay. Thank you and see you Thursday."
+   }
+  ],
+  "questions": [
+   {
+    "id": "dq1",
+    "question": "Why is Ali calling?",
+    "options": [
+     "He wants a check-up appointment",
+     "He wants to cancel",
+     "He has toothache"
+    ],
+    "correct": 0
+   },
+   {
+    "id": "dq2",
+    "question": "Why is Tuesday not possible?",
+    "options": [
+     "The dentist is away",
+     "Ali has to work",
+     "Sara is ill"
+    ],
+    "correct": 1
+   },
+   {
+    "id": "dq3",
+    "question": "When is Ali’s appointment?",
+    "options": [
+     "Thursday at 3:45",
+     "Thursday at 4:15",
+     "Tuesday at 9:30"
+    ],
+    "correct": 0
+   },
+   {
+    "id": "dq4",
+    "question": "How long before the appointment must you cancel?",
+    "options": [
+     "One week",
+     "One hour",
+     "24 hours"
+    ],
+    "correct": 2
+   }
+  ]
+ },
+ "readings": [
+  {
+   "id": "r-email",
+   "title": "Bevestiging van uw afspraak",
+   "genre": "email",
+   "text": "Geachte heer Karimi,\n\nHierbij bevestigen wij uw afspraak bij Tandartspraktijk De Linde.\n\nDatum: donderdag 18 september\nTijd: 15.45 uur (kwart voor vier)\nBehandeling: controle bij tandarts Bakker\n\nWilt u vijf minuten voor uw afspraak komen? Neemt u uw identiteitsbewijs en uw zorgpas mee.\n\nKunt u niet komen? Dan moet u de afspraak minstens 24 uur van tevoren afzeggen. Bel ons tussen half negen en twaalf uur. Na twaalf uur kunt u een bericht op de voicemail achterlaten. Zeg duidelijk uw naam, uw geboortedatum en uw telefoonnummer. Wij bellen u dan terug.\n\nZegt u te laat af? Dan moet u de behandeling toch betalen.\n\nOok uw vrouw, mevrouw Karimi, heeft een afspraak op donderdag, om 16.15 uur (kwart over vier). Voor haar krijgt u een aparte e-mail.\n\nLet op: vanaf 1 oktober gaan wij verhuizen. Ons nieuwe adres is Lindelaan 25. Ons telefoonnummer blijft hetzelfde. Er is bij de nieuwe praktijk plek voor fietsen, maar niet veel plek voor auto's. Komt u met de bus? Dan stopt u bij de halte Lindeplein. Van daar is het twee minuten lopen.\n\nHeeft u nog vragen? Stuur ons een e-mail. Wij antwoorden meestal binnen twee werkdagen. Voor dringende vragen belt u ons.\n\nMet vriendelijke groet,\nFleur de Wit\nAssistente Tandartspraktijk De Linde",
+   "questions": [
+    {
+     "id": "r-email-q1",
+     "question": "What time should Ali arrive?",
+     "options": [
+      "15.45",
+      "16.15",
+      "15.40"
+     ],
+     "correct": 2
+    },
+    {
+     "id": "r-email-q2",
+     "question": "What must you bring?",
+     "options": [
+      "Money and a photo",
+      "Your ID and health insurance card",
+      "Your diary"
+     ],
+     "correct": 1
+    },
+    {
+     "id": "r-email-q3",
+     "question": "When can you phone the practice?",
+     "options": [
+      "All day",
+      "Between 8:30 and 12:00",
+      "Only after 12:00"
+     ],
+     "correct": 1
+    },
+    {
+     "id": "r-email-q4",
+     "question": "What happens if you cancel too late?",
+     "options": [
+      "You get no new appointment",
+      "You pay for the treatment",
+      "Nothing"
+     ],
+     "correct": 1
+    }
+   ],
+   "glossary": [
+    {
+     "nl": "Hierbij",
+     "en": "hereby"
+    },
+    {
+     "nl": "identiteitsbewijs",
+     "en": "ID document"
+    },
+    {
+     "nl": "zorgpas",
+     "en": "health insurance card"
+    },
+    {
+     "nl": "minstens",
+     "en": "at least"
+    },
+    {
+     "nl": "van tevoren",
+     "en": "in advance"
+    },
+    {
+     "nl": "achterlaten",
+     "en": "to leave behind"
+    },
+    {
+     "nl": "duidelijk",
+     "en": "clearly"
+    },
+    {
+     "nl": "toch",
+     "en": "anyway"
+    },
+    {
+     "nl": "aparte",
+     "en": "separate"
+    },
+    {
+     "nl": "halte",
+     "en": "bus stop"
+    },
+    {
+     "nl": "werkdagen",
+     "en": "working days"
+    },
+    {
+     "nl": "Let op",
+     "en": "please note"
+    },
+    {
+     "nl": "hetzelfde",
+     "en": "the same"
+    }
+   ]
+  },
+  {
+   "id": "r-app",
+   "title": "Berichten over de kapper",
+   "genre": "message",
+   "text": "Sara: Ali, ik ga vrijdag naar de kapper. Ga je mee? Ze hebben nog een plek om half drie en een plek om drie uur.\n\nAli: Ik kan vrijdag niet. Ik heb om twee uur een gesprek met mevrouw De Vries en ik weet niet hoe lang dat gaat duren.\n\nSara: En zaterdagochtend? De kapper is dan open van negen tot één uur.\n\nAli: Zaterdag is goed. Liever niet te vroeg. Kan het om elf uur?\n\nSara: Ik ga even bellen.\n\nSara: Om elf uur is bezet. Kwart over elf kan wel.\n\nAli: Prima! Ik zet het in mijn agenda.\n\nSara: En je vergeet de tandarts donderdag niet, hè? Kwart voor vier!\n\nAli: Nee, dat vergeet ik niet. Ik ga om drie uur van mijn werk weg.\n\nSara: Mooi. Zullen we na de tandarts samen boodschappen doen? En wat gaan we daarna eten?\n\nAli: Ik ga koken! Maar na de tandarts wil ik niets hards eten. Soep is goed.\n\nSara: Prima. Vergeet ook niet je moeder te bellen. Zij is zondag jarig.\n\nAli: O ja! Ik ga haar zondagochtend om tien uur bellen. In Iran is het dan al half één.\n\nSara: Dan ga ik ook even met haar praten. Tot vanavond!",
+   "questions": [
+    {
+     "id": "r-app-q1",
+     "question": "Why can’t Ali go on Friday?",
+     "options": [
+      "The hairdresser is closed",
+      "He has a meeting",
+      "He is at the dentist"
+     ],
+     "correct": 1
+    },
+    {
+     "id": "r-app-q2",
+     "question": "When is Ali’s hairdresser appointment?",
+     "options": [
+      "Saturday 11:00",
+      "Saturday 11:15",
+      "Friday 14:30"
+     ],
+     "correct": 1
+    },
+    {
+     "id": "r-app-q3",
+     "question": "When will Ali leave work on Thursday?",
+     "options": [
+      "At 3:45",
+      "At 3:00",
+      "At 2:00"
+     ],
+     "correct": 1
+    }
+   ],
+   "glossary": [
+    {
+     "nl": "Ga je mee?",
+     "en": "are you coming along?"
+    },
+    {
+     "nl": "duren",
+     "en": "to take (time)"
+    },
+    {
+     "nl": "zaterdagochtend",
+     "en": "Saturday morning"
+    },
+    {
+     "nl": "vergeet",
+     "en": "forget"
+    },
+    {
+     "nl": "wel",
+     "en": "does work"
+    }
+   ]
+  }
+ ],
+ "writing": [
+  {
+   "id": "w-cancel",
+   "prompt": "You cannot go to your dentist appointment. Write an email to the practice to reschedule.",
+   "promptNl": "Schrijf een e-mail om je afspraak te verzetten.",
+   "register": "formal",
+   "minWords": 40,
+   "maxWords": 90,
+   "contentPoints": [
+    "Say who you are and give your date of birth",
+    "Say which appointment you cannot keep",
+    "Explain briefly why",
+    "Propose two new moments and ask for a confirmation"
+   ],
+   "modelAnswer": "Geachte mevrouw De Wit,\n\nMijn naam is Ali Karimi en mijn geboortedatum is 3 mei 1985. Ik heb donderdag om kwart voor vier een afspraak bij de tandarts. Helaas kan ik niet komen, want ik moet werken. Kan ik de afspraak verzetten naar maandag om half vier of dinsdag in de ochtend? Kunt u de nieuwe afspraak bevestigen?\n\nMet vriendelijke groet,\nAli Karimi",
+   "targetTags": [
+    "modalInf",
+    "numbersTime",
+    "politeRegister"
+   ]
+  },
+  {
+   "id": "w-plan",
+   "prompt": "Send a friend a message about your plans for next week.",
+   "promptNl": "Stuur een bericht over je plannen voor volgende week.",
+   "register": "informal",
+   "minWords": 30,
+   "maxWords": 70,
+   "contentPoints": [
+    "Say two things you are going to do",
+    "Give a day and a time",
+    "Ask if your friend can meet"
+   ],
+   "modelAnswer": "Hoi Daan,\n\nVolgende week ga ik maandag naar de kapper en woensdag om half tien naar de tandarts. Donderdagavond ga ik niet werken. Kun je dan koffie drinken? Zullen we om half acht op het terras zitten?\n\nGroetjes,\nSara",
+   "targetTags": [
+    "gaanFuture",
+    "numbersTime"
+   ]
+  }
+ ],
+ "roleplay": {
+  "id": "rp-phone",
+  "setting": "You phone the hairdresser to make an appointment.",
+  "learnerRole": "A customer on the phone",
+  "partnerRole": "The hairdresser",
+  "goals": [
+   "Say your name",
+   "Ask for an appointment",
+   "React to a time and propose another",
+   "Spell or repeat your phone number",
+   "End the call politely"
+  ],
+  "script": [
+   {
+    "partner": "Kapsalon Knip, met Iris.",
+    "partnerEn": "Knip hair salon, this is Iris.",
+    "expected": [
+     "Goedemorgen, u spreekt met Sara.",
+     "Goedemiddag, met Ali Karimi."
+    ],
+    "hintEn": "Greet and give your name."
+   },
+   {
+    "partner": "Waarmee kan ik u helpen?",
+    "partnerEn": "How can I help you?",
+    "expected": [
+     "Ik wil graag een afspraak maken.",
+     "Kan ik een afspraak maken voor zaterdag?"
+    ],
+    "hintEn": "Ask for an appointment."
+   },
+   {
+    "partner": "Kan het morgen om half tien?",
+    "partnerEn": "Is tomorrow at 9:30 possible?",
+    "expected": [
+     "Nee, helaas niet. Kan het in de middag?",
+     "Sorry, dan moet ik werken. Kan het later?"
+    ],
+    "hintEn": "Say no and propose something else."
+   },
+   {
+    "partner": "Om kwart over drie heb ik nog een plek.",
+    "partnerEn": "I have a slot at 3:15.",
+    "expected": [
+     "Ja, dat komt goed uit.",
+     "Prima, kwart over drie is goed."
+    ],
+    "hintEn": "Accept the time."
+   },
+   {
+    "partner": "Wat is uw telefoonnummer?",
+    "partnerEn": "What is your phone number?",
+    "expected": [
+     "Mijn nummer is nul zes, twaalf, vierendertig, zesenvijftig, achtenzeventig.",
+     "Het is nul zes, een twee drie vier vijf zes zeven acht."
+    ],
+    "hintEn": "Give a number, slowly."
+   },
+   {
+    "partner": "Goed, ik noteer het. Tot morgen!",
+    "partnerEn": "Good, I will write it down. See you tomorrow!",
+    "expected": [
+     "Dank u wel, tot morgen.",
+     "Tot ziens en bedankt."
+    ],
+    "hintEn": "Say goodbye."
+   }
+  ]
+ },
+ "exercises": [
+  {
+   "id": "x01",
+   "kind": "gapFill",
+   "skill": "grammar",
+   "tags": [
+    "gaanFuture"
+   ],
+   "prompt": "Fill in the gap.",
+   "text": "Ik ___ morgen de kapper bellen.",
+   "gaps": [
+    [
+     "ga"
+    ]
+   ],
+   "en": "I am going to call the hairdresser tomorrow.",
+   "hint": "gaan"
+  },
+  {
+   "id": "x02",
+   "kind": "gapFill",
+   "skill": "grammar",
+   "tags": [
+    "gaanFuture"
+   ],
+   "prompt": "Fill in the gap.",
+   "text": "___ u vrijdag komen?",
+   "gaps": [
+    [
+     "Gaat"
+    ]
+   ],
+   "en": "Are you going to come on Friday?",
+   "hint": "gaan"
+  },
+  {
+   "id": "x03",
+   "kind": "gapFill",
+   "skill": "grammar",
+   "tags": [
+    "gaanFuture"
+   ],
+   "prompt": "Fill in the gap.",
+   "text": "Wij gaan de afspraak ___.",
+   "gaps": [
+    [
+     "verzetten",
+     "verplaatsen"
+    ]
+   ],
+   "en": "We are going to reschedule the appointment.",
+   "hint": "the infinitive for \"to move an appointment\""
+  },
+  {
+   "id": "x04",
+   "kind": "gapFill",
+   "skill": "grammar",
+   "tags": [
+    "numbersTime"
+   ],
+   "prompt": "Fill in the gap.",
+   "text": "14.30 uur is half ___.",
+   "gaps": [
+    [
+     "drie"
+    ]
+   ],
+   "hint": "count towards the next hour; write the number as a word"
+  },
+  {
+   "id": "x05",
+   "kind": "gapFill",
+   "skill": "grammar",
+   "tags": [
+    "numbersTime"
+   ],
+   "prompt": "Fill in the gap.",
+   "text": "15.45 uur is kwart ___ vier.",
+   "gaps": [
+    [
+     "voor"
+    ]
+   ]
+  },
+  {
+   "id": "x06",
+   "kind": "gapFill",
+   "skill": "grammar",
+   "tags": [
+    "numbersTime"
+   ],
+   "prompt": "Fill in the gap.",
+   "text": "Mijn afspraak is ___ maandag.",
+   "gaps": [
+    [
+     "op"
+    ]
+   ],
+   "en": "My appointment is on Monday."
+  },
+  {
+   "id": "x07",
+   "kind": "gapFill",
+   "skill": "grammar",
+   "tags": [
+    "numbersTime"
+   ],
+   "prompt": "Fill in the gap.",
+   "text": "De controle begint ___ half negen.",
+   "gaps": [
+    [
+     "om"
+    ]
+   ],
+   "en": "The check-up starts at half past eight."
+  },
+  {
+   "id": "x08",
+   "kind": "gapFill",
+   "skill": "grammar",
+   "tags": [
+    "modalInf"
+   ],
+   "prompt": "Fill in the gap.",
+   "text": "Sorry, ik ___ u niet goed verstaan.",
+   "gaps": [
+    [
+     "kan"
+    ]
+   ],
+   "en": "Sorry, I cannot hear you properly.",
+   "hint": "kunnen"
+  },
+  {
+   "id": "x09",
+   "kind": "gapFill",
+   "skill": "grammar",
+   "tags": [
+    "separable"
+   ],
+   "prompt": "Fill in the gap.",
+   "text": "Ik bel u vanmiddag ___.",
+   "gaps": [
+    [
+     "terug"
+    ]
+   ],
+   "en": "I will call you back this afternoon."
+  },
+  {
+   "id": "x10",
+   "kind": "gapFill",
+   "skill": "grammar",
+   "tags": [
+    "separable"
+   ],
+   "prompt": "Fill in the gap.",
+   "text": "Een ogenblikje, ik verbind u ___.",
+   "gaps": [
+    [
+     "door"
+    ]
+   ],
+   "en": "One moment, I will put you through."
+  },
+  {
+   "id": "x11",
+   "kind": "gapFill",
+   "skill": "grammar",
+   "tags": [
+    "wordChoice"
+   ],
+   "prompt": "Fill in the gap.",
+   "text": "Het nummer is ___. Ik bel straks weer.",
+   "gaps": [
+    [
+     "bezet"
+    ]
+   ],
+   "en": "The number is engaged. I will call again later."
+  },
+  {
+   "id": "x12",
+   "kind": "gapFill",
+   "skill": "grammar",
+   "tags": [
+    "wordChoice",
+    "politeRegister"
+   ],
+   "prompt": "Fill in the gap.",
+   "text": "Goedemorgen, u spreekt ___ Sara Karimi.",
+   "gaps": [
+    [
+     "met"
+    ]
+   ],
+   "en": "Good morning, this is Sara Karimi."
+  },
+  {
+   "id": "x13",
+   "kind": "wordOrder",
+   "skill": "grammar",
+   "tags": [
+    "gaanFuture"
+   ],
+   "prompt": "Put the words in the right order.",
+   "tiles": [
+    "Ik",
+    "ga",
+    "morgen",
+    "een",
+    "afspraak",
+    "maken."
+   ],
+   "en": "I am going to make an appointment tomorrow.",
+   "answers": [
+    "Ik ga morgen een afspraak maken.",
+    "Morgen ga ik een afspraak maken."
+   ]
+  },
+  {
+   "id": "x14",
+   "kind": "wordOrder",
+   "skill": "grammar",
+   "tags": [
+    "gaanFuture",
+    "inversion"
+   ],
+   "prompt": "Put the words in the right order.",
+   "tiles": [
+    "Volgende",
+    "week",
+    "gaan",
+    "we",
+    "de",
+    "tandarts",
+    "bellen."
+   ],
+   "en": "Next week we are going to call the dentist.",
+   "answers": [
+    "Volgende week gaan we de tandarts bellen.",
+    "We gaan volgende week de tandarts bellen."
+   ]
+  },
+  {
+   "id": "x15",
+   "kind": "wordOrder",
+   "skill": "grammar",
+   "tags": [
+    "gaanFuture"
+   ],
+   "prompt": "Put the words in the right order.",
+   "tiles": [
+    "Wanneer",
+    "ga",
+    "je",
+    "haar",
+    "terugbellen?"
+   ],
+   "en": "When are you going to call her back?",
+   "answers": [
+    "Wanneer ga je haar terugbellen?"
+   ]
+  },
+  {
+   "id": "x16",
+   "kind": "wordOrder",
+   "skill": "grammar",
+   "tags": [
+    "modalInf"
+   ],
+   "prompt": "Put the words in the right order.",
+   "tiles": [
+    "Kan",
+    "ik",
+    "de",
+    "afspraak",
+    "verzetten?"
+   ],
+   "en": "Can I reschedule the appointment?",
+   "answers": [
+    "Kan ik de afspraak verzetten?"
+   ]
+  },
+  {
+   "id": "x17",
+   "kind": "wordOrder",
+   "skill": "grammar",
+   "tags": [
+    "modalInf"
+   ],
+   "prompt": "Put the words in the right order.",
+   "tiles": [
+    "U",
+    "kunt",
+    "de",
+    "voicemail",
+    "inspreken."
+   ],
+   "en": "You can leave a voicemail.",
+   "answers": [
+    "U kunt de voicemail inspreken."
+   ]
+  },
+  {
+   "id": "x18",
+   "kind": "wordOrder",
+   "skill": "grammar",
+   "tags": [
+    "numbersTime"
+   ],
+   "prompt": "Put the words in the right order.",
+   "tiles": [
+    "Kunt",
+    "u",
+    "om",
+    "kwart",
+    "voor",
+    "tien",
+    "komen?"
+   ],
+   "en": "Can you come at 9:45?",
+   "answers": [
+    "Kunt u om kwart voor tien komen?"
+   ]
+  },
+  {
+   "id": "x19",
+   "kind": "wordOrder",
+   "skill": "grammar",
+   "tags": [
+    "v2",
+    "inversion"
+   ],
+   "prompt": "Put the words in the right order.",
+   "tiles": [
+    "Vanmiddag",
+    "bel",
+    "ik",
+    "u",
+    "terug."
+   ],
+   "en": "I will call you back this afternoon.",
+   "answers": [
+    "Vanmiddag bel ik u terug.",
+    "Ik bel u vanmiddag terug."
+   ]
+  },
+  {
+   "id": "x20",
+   "kind": "wordOrder",
+   "skill": "grammar",
+   "tags": [
+    "separable"
+   ],
+   "prompt": "Put the words in the right order.",
+   "tiles": [
+    "Ik",
+    "zeg",
+    "de",
+    "afspraak",
+    "af."
+   ],
+   "en": "I am cancelling the appointment.",
+   "answers": [
+    "Ik zeg de afspraak af."
+   ]
+  },
+  {
+   "id": "x21",
+   "kind": "wordOrder",
+   "skill": "grammar",
+   "tags": [
+    "numbersTime",
+    "questions"
+   ],
+   "prompt": "Put the words in the right order.",
+   "tiles": [
+    "Hoe",
+    "laat",
+    "begint",
+    "de",
+    "behandeling?"
+   ],
+   "en": "What time does the treatment start?",
+   "answers": [
+    "Hoe laat begint de behandeling?"
+   ]
+  },
+  {
+   "id": "x22",
+   "kind": "wordOrder",
+   "skill": "grammar",
+   "tags": [
+    "nietGeen",
+    "gaanFuture"
+   ],
+   "prompt": "Put the words in the right order.",
+   "tiles": [
+    "Wij",
+    "gaan",
+    "niet",
+    "lang",
+    "wachten."
+   ],
+   "en": "We are not going to wait long.",
+   "answers": [
+    "Wij gaan niet lang wachten."
+   ]
+  },
+  {
+   "id": "x23",
+   "kind": "conjugate",
+   "skill": "grammar",
+   "tags": [
+    "gaanFuture"
+   ],
+   "prompt": "Write the correct form of the verb.",
+   "verb": "gaan",
+   "subject": "jij",
+   "tense": "present",
+   "sentence": "___ je morgen werken?",
+   "answers": [
+    "Ga"
+   ]
+  },
+  {
+   "id": "x24",
+   "kind": "conjugate",
+   "skill": "grammar",
+   "tags": [
+    "gaanFuture"
+   ],
+   "prompt": "Write the correct form of the verb.",
+   "verb": "gaan",
+   "subject": "Sara",
+   "tense": "present",
+   "sentence": "Sara ___ de kapper bellen.",
+   "answers": [
+    "gaat"
+   ]
+  },
+  {
+   "id": "x25",
+   "kind": "conjugate",
+   "skill": "grammar",
+   "tags": [
+    "separable"
+   ],
+   "prompt": "Write the correct form of the verb.",
+   "verb": "afzeggen",
+   "subject": "ik",
+   "tense": "present",
+   "sentence": "Ik ___ de afspraak af.",
+   "answers": [
+    "zeg"
+   ]
+  },
+  {
+   "id": "x26",
+   "kind": "conjugate",
+   "skill": "grammar",
+   "tags": [
+    "separable"
+   ],
+   "prompt": "Write the correct form of the verb.",
+   "verb": "terugbellen",
+   "subject": "wij",
+   "tense": "present",
+   "sentence": "Wij ___ u morgen terug.",
+   "answers": [
+    "bellen"
+   ]
+  },
+  {
+   "id": "x27",
+   "kind": "conjugate",
+   "skill": "grammar",
+   "tags": [
+    "separable"
+   ],
+   "prompt": "Write the correct form of the verb.",
+   "verb": "uitkomen",
+   "subject": "dat",
+   "tense": "present",
+   "sentence": "Dat ___ mij goed uit.",
+   "answers": [
+    "komt"
+   ]
+  },
+  {
+   "id": "x28",
+   "kind": "conjugate",
+   "skill": "grammar",
+   "tags": [
+    "presentTense"
+   ],
+   "prompt": "Write the correct form of the verb.",
+   "verb": "verstaan",
+   "subject": "ik",
+   "tense": "present",
+   "sentence": "Ik ___ u niet goed.",
+   "answers": [
+    "versta"
+   ]
+  },
+  {
+   "id": "x29",
+   "kind": "translate",
+   "skill": "writing",
+   "tags": [
+    "gaanFuture"
+   ],
+   "prompt": "Translate into Dutch.",
+   "en": "I am going to call the dentist.",
+   "answers": [
+    "Ik ga de tandarts bellen.",
+    "Ik ga de tandarts opbellen."
+   ]
+  },
+  {
+   "id": "x30",
+   "kind": "translate",
+   "skill": "writing",
+   "tags": [
+    "modalInf"
+   ],
+   "prompt": "Translate into Dutch.",
+   "en": "I would like to make an appointment.",
+   "answers": [
+    "Ik wil graag een afspraak maken.",
+    "Ik zou graag een afspraak willen maken.",
+    "Ik zou graag een afspraak maken.",
+    "Ik wil een afspraak maken."
+   ]
+  },
+  {
+   "id": "x31",
+   "kind": "translate",
+   "skill": "writing",
+   "tags": [
+    "numbersTime"
+   ],
+   "prompt": "Translate into Dutch.",
+   "en": "The appointment is at half past two.",
+   "answers": [
+    "De afspraak is om half drie.",
+    "Mijn afspraak is om half drie."
+   ]
+  },
+  {
+   "id": "x32",
+   "kind": "translate",
+   "skill": "writing",
+   "tags": [
+    "numbersTime"
+   ],
+   "prompt": "Translate into Dutch.",
+   "en": "I will come at a quarter past ten.",
+   "answers": [
+    "Ik kom om kwart over tien.",
+    "Ik zal om kwart over tien komen.",
+    "Ik ga om kwart over tien komen."
+   ]
+  },
+  {
+   "id": "x33",
+   "kind": "translate",
+   "skill": "writing",
+   "tags": [
+    "modalInf",
+    "politeRegister"
+   ],
+   "prompt": "Translate into Dutch.",
+   "en": "Can you call me back? (formal)",
+   "answers": [
+    "Kunt u mij terugbellen?",
+    "Kunt u me terugbellen?",
+    "Kan u mij terugbellen?",
+    "Kan u me terugbellen?"
+   ]
+  },
+  {
+   "id": "x34",
+   "kind": "translate",
+   "skill": "writing",
+   "tags": [
+    "modalInf"
+   ],
+   "prompt": "Translate into Dutch.",
+   "en": "I have to cancel the appointment.",
+   "answers": [
+    "Ik moet de afspraak afzeggen.",
+    "Ik moet de afspraak annuleren.",
+    "Ik moet mijn afspraak afzeggen.",
+    "Ik moet mijn afspraak annuleren."
+   ]
+  },
+  {
+   "id": "x35",
+   "kind": "translate",
+   "skill": "writing",
+   "tags": [
+    "politeRegister"
+   ],
+   "prompt": "Translate into Dutch.",
+   "en": "What is your date of birth? (formal)",
+   "answers": [
+    "Wat is uw geboortedatum?"
+   ]
+  },
+  {
+   "id": "x36",
+   "kind": "translate",
+   "skill": "writing",
+   "tags": [
+    "gaanFuture",
+    "questions"
+   ],
+   "prompt": "Translate into Dutch.",
+   "en": "Are you going to reschedule the appointment? (informal)",
+   "answers": [
+    "Ga je de afspraak verzetten?",
+    "Ga jij de afspraak verzetten?",
+    "Ga je de afspraak verplaatsen?",
+    "Ga jij de afspraak verplaatsen?"
+   ]
+  },
+  {
+   "id": "x37",
+   "kind": "transform",
+   "skill": "grammar",
+   "tags": [
+    "gaanFuture"
+   ],
+   "prompt": "Rewrite with \"gaan\".",
+   "source": "Ik maak een afspraak.",
+   "answers": [
+    "Ik ga een afspraak maken."
+   ]
+  },
+  {
+   "id": "x38",
+   "kind": "transform",
+   "skill": "grammar",
+   "tags": [
+    "gaanFuture"
+   ],
+   "prompt": "Rewrite with \"gaan\".",
+   "source": "Zij belt morgen terug.",
+   "answers": [
+    "Zij gaat morgen terugbellen.",
+    "Morgen gaat zij terugbellen."
+   ]
+  },
+  {
+   "id": "x39",
+   "kind": "transform",
+   "skill": "grammar",
+   "tags": [
+    "gaanFuture",
+    "inversion"
+   ],
+   "prompt": "Start with \"Vrijdag\".",
+   "source": "Ik ga vrijdag naar de kapper.",
+   "answers": [
+    "Vrijdag ga ik naar de kapper."
+   ]
+  },
+  {
+   "id": "x40",
+   "kind": "transform",
+   "skill": "grammar",
+   "tags": [
+    "modalInf"
+   ],
+   "prompt": "Add \"moeten\".",
+   "source": "Ik zeg de afspraak af.",
+   "answers": [
+    "Ik moet de afspraak afzeggen."
+   ]
+  },
+  {
+   "id": "x41",
+   "kind": "transform",
+   "skill": "grammar",
+   "tags": [
+    "questions"
+   ],
+   "prompt": "Make a formal question.",
+   "source": "U komt om drie uur.",
+   "answers": [
+    "Komt u om drie uur?"
+   ]
+  },
+  {
+   "id": "x42",
+   "kind": "errorSpot",
+   "skill": "grammar",
+   "tags": [
+    "gaanFuture"
+   ],
+   "prompt": "One part is wrong. Correct the sentence.",
+   "sentence": "Ik ga bellen de tandarts.",
+   "wrong": "bellen de tandarts",
+   "why": "The infinitive goes to the end.",
+   "answers": [
+    "Ik ga de tandarts bellen."
+   ]
+  },
+  {
+   "id": "x43",
+   "kind": "errorSpot",
+   "skill": "grammar",
+   "tags": [
+    "numbersTime"
+   ],
+   "prompt": "One part is wrong. Correct the sentence.",
+   "sentence": "De afspraak is op half tien.",
+   "wrong": "op",
+   "why": "Clock times take om.",
+   "answers": [
+    "De afspraak is om half tien."
+   ]
+  },
+  {
+   "id": "x44",
+   "kind": "errorSpot",
+   "skill": "grammar",
+   "tags": [
+    "numbersTime"
+   ],
+   "prompt": "One part is wrong. Correct the sentence.",
+   "sentence": "Ik heb in dinsdag geen tijd.",
+   "wrong": "in",
+   "why": "Days take op.",
+   "answers": [
+    "Ik heb op dinsdag geen tijd.",
+    "Ik heb dinsdag geen tijd."
+   ]
+  },
+  {
+   "id": "x45",
+   "kind": "errorSpot",
+   "skill": "grammar",
+   "tags": [
+    "separable",
+    "gaanFuture"
+   ],
+   "prompt": "One part is wrong. Correct the sentence.",
+   "sentence": "Ik ga u morgen terug bellen.",
+   "wrong": "terug bellen",
+   "why": "The infinitive of a separable verb is one word.",
+   "answers": [
+    "Ik ga u morgen terugbellen."
+   ]
+  },
+  {
+   "id": "x46",
+   "kind": "errorSpot",
+   "skill": "grammar",
+   "tags": [
+    "v2",
+    "inversion"
+   ],
+   "prompt": "One part is wrong. Correct the sentence.",
+   "sentence": "Donderdag ik ga naar de tandarts.",
+   "wrong": "ik ga",
+   "why": "After a fronted time word, the verb comes second.",
+   "answers": [
+    "Donderdag ga ik naar de tandarts.",
+    "Ik ga donderdag naar de tandarts."
+   ]
+  },
+  {
+   "id": "x47",
+   "kind": "multipleChoice",
+   "skill": "reading",
+   "tags": [
+    "numbersTime"
+   ],
+   "prompt": "Choose the best answer.",
+   "question": "The assistant says \"half vier\". Which time is that?",
+   "options": [
+    "4:00",
+    "3:30",
+    "4:30"
+   ],
+   "correct": 1
+  },
+  {
+   "id": "x48",
+   "kind": "multipleChoice",
+   "skill": "reading",
+   "tags": [
+    "numbersTime"
+   ],
+   "prompt": "Choose the best answer.",
+   "question": "\"Tien voor half zes\" is:",
+   "options": [
+    "5:20",
+    "6:20",
+    "5:40"
+   ],
+   "correct": 0
+  },
+  {
+   "id": "x49",
+   "kind": "multipleChoice",
+   "skill": "reading",
+   "tags": [
+    "wordChoice"
+   ],
+   "prompt": "Choose the best answer.",
+   "question": "You did not hear the words clearly. What do you say?",
+   "options": [
+    "Ik versta u niet goed.",
+    "Ik kom niet uit.",
+    "Ik zeg het af."
+   ],
+   "correct": 0
+  },
+  {
+   "id": "x50",
+   "kind": "multipleChoice",
+   "skill": "reading",
+   "tags": [
+    "wordChoice"
+   ],
+   "prompt": "Choose the best answer.",
+   "question": "\"Kunt u de afspraak bevestigen?\" means:",
+   "options": [
+    "Can you move the appointment?",
+    "Can you cancel the appointment?",
+    "Can you confirm the appointment?"
+   ],
+   "correct": 2
+  },
+  {
+   "id": "x51",
+   "kind": "multipleChoice",
+   "skill": "reading",
+   "tags": [
+    "politeRegister"
+   ],
+   "prompt": "Choose the best answer.",
+   "question": "How do many Dutch people answer their phone?",
+   "options": [
+    "With \"Wie ben je?\"",
+    "With their name: \"Met Sara.\"",
+    "With \"Ja?\" only"
+   ],
+   "correct": 1
+  },
+  {
+   "id": "x52",
+   "kind": "dictation",
+   "skill": "listening",
+   "tags": [
+    "gaanFuture"
+   ],
+   "prompt": "Listen and type what you hear.",
+   "audioText": "Ik ga morgen de tandarts bellen.",
+   "answers": [
+    "Ik ga morgen de tandarts bellen."
+   ]
+  },
+  {
+   "id": "x53",
+   "kind": "dictation",
+   "skill": "listening",
+   "tags": [
+    "numbersTime"
+   ],
+   "prompt": "Listen and type what you hear.",
+   "audioText": "De afspraak is om half drie.",
+   "answers": [
+    "De afspraak is om half drie."
+   ]
+  },
+  {
+   "id": "x54",
+   "kind": "dictation",
+   "skill": "listening",
+   "tags": [
+    "modalInf"
+   ],
+   "prompt": "Listen and type what you hear.",
+   "audioText": "Kan het volgende week?",
+   "answers": [
+    "Kan het volgende week?"
+   ]
+  },
+  {
+   "id": "x55",
+   "kind": "dictation",
+   "skill": "listening",
+   "tags": [
+    "politeRegister"
+   ],
+   "prompt": "Listen and type what you hear.",
+   "audioText": "Met wie spreek ik?",
+   "answers": [
+    "Met wie spreek ik?"
+   ]
+  },
+  {
+   "id": "x56",
+   "kind": "dictation",
+   "skill": "listening",
+   "tags": [
+    "separable"
+   ],
+   "prompt": "Listen and type what you hear.",
+   "audioText": "Ik bel u zo terug.",
+   "answers": [
+    "Ik bel u zo terug."
+   ]
+  },
+  {
+   "id": "x57",
+   "kind": "listenChoose",
+   "skill": "listening",
+   "tags": [
+    "numbersTime"
+   ],
+   "prompt": "Listen and answer the question.",
+   "audioText": "Uw afspraak is op woensdag om kwart voor elf.",
+   "question": "What time is the appointment?",
+   "options": [
+    "11:45",
+    "10:45",
+    "11:15"
+   ],
+   "correct": 1
+  },
+  {
+   "id": "x58",
+   "kind": "listenChoose",
+   "skill": "listening",
+   "tags": [
+    "numbersTime"
+   ],
+   "prompt": "Listen and answer the question.",
+   "audioText": "Kunt u om half twee komen? Niet om half drie, dan is het bezet.",
+   "question": "Which time is offered?",
+   "options": [
+    "3:30",
+    "1:30",
+    "2:30"
+   ],
+   "correct": 1
+  },
+  {
+   "id": "x59",
+   "kind": "listenChoose",
+   "skill": "listening",
+   "tags": [
+    "wordChoice"
+   ],
+   "prompt": "Listen and answer the question.",
+   "audioText": "Helaas is de tandarts vandaag ziek. Wij moeten uw afspraak verzetten.",
+   "question": "Why does the practice call?",
+   "options": [
+    "To confirm today’s appointment",
+    "To ask for payment",
+    "To reschedule because the dentist is ill"
+   ],
+   "correct": 2
+  },
+  {
+   "id": "x60",
+   "kind": "listenChoose",
+   "skill": "listening",
+   "tags": [
+    "gaanFuture"
+   ],
+   "prompt": "Listen and answer the question.",
+   "audioText": "Ik ga u vanmiddag om vier uur terugbellen.",
+   "question": "What will happen?",
+   "options": [
+    "The practice closes at four",
+    "You must call at four",
+    "You will be called back at four"
+   ],
+   "correct": 2
+  },
+  {
+   "id": "x61",
+   "kind": "listenChoose",
+   "skill": "listening",
+   "tags": [
+    "wordChoice"
+   ],
+   "prompt": "Listen and answer the question.",
+   "audioText": "Dit is de voicemail van huisartsenpraktijk Zuid. Wij zijn nu gesloten.",
+   "question": "What do you learn?",
+   "options": [
+    "The doctor is on the phone",
+    "The practice is closed now",
+    "Your appointment is confirmed"
+   ],
+   "correct": 1
+  },
+  {
+   "id": "x62",
+   "kind": "dialogueComplete",
+   "skill": "speaking",
+   "tags": [
+    "numbersTime"
+   ],
+   "prompt": "Complete the conversation.",
+   "lines": [
+    {
+     "speaker": "Assistente",
+     "nl": "Kan het maandag om half tien?"
+    },
+    {
+     "speaker": "Ali",
+     "nl": "___"
+    }
+   ],
+   "gapIndex": 1,
+   "answers": [
+    "Ja, dat komt goed uit.",
+    "Nee, helaas niet. Kan het in de middag?",
+    "Sorry, dan moet ik werken."
+   ]
+  },
+  {
+   "id": "x63",
+   "kind": "dialogueComplete",
+   "skill": "speaking",
+   "tags": [
+    "politeRegister"
+   ],
+   "prompt": "Complete the conversation.",
+   "lines": [
+    {
+     "speaker": "Assistente",
+     "nl": "___"
+    },
+    {
+     "speaker": "Sara",
+     "nl": "Sara Karimi, ik wil graag een afspraak."
+    }
+   ],
+   "gapIndex": 0,
+   "answers": [
+    "Goedemorgen, met wie spreek ik?",
+    "Met wie spreek ik?",
+    "Goedemiddag, met wie spreek ik?"
+   ]
+  },
+  {
+   "id": "x64",
+   "kind": "dialogueComplete",
+   "skill": "speaking",
+   "tags": [
+    "modalInf"
+   ],
+   "prompt": "Complete the conversation.",
+   "lines": [
+    {
+     "speaker": "Sara",
+     "nl": "Kunt u dat herhalen?"
+    },
+    {
+     "speaker": "Assistente",
+     "nl": "___"
+    }
+   ],
+   "gapIndex": 1,
+   "answers": [
+    "Natuurlijk. Donderdag om kwart over vier.",
+    "Ja hoor. Ik zeg het nog een keer.",
+    "Natuurlijk, ik zeg het langzaam."
+   ]
+  },
+  {
+   "id": "x65",
+   "kind": "dialogueComplete",
+   "skill": "speaking",
+   "tags": [
+    "gaanFuture"
+   ],
+   "prompt": "Complete the conversation.",
+   "lines": [
+    {
+     "speaker": "Daan",
+     "nl": "Wat ga je zaterdag doen?"
+    },
+    {
+     "speaker": "Ali",
+     "nl": "___"
+    }
+   ],
+   "gapIndex": 1,
+   "answers": [
+    "Ik ga naar de kapper.",
+    "Zaterdag ga ik naar de kapper.",
+    "Ik ga niet werken."
+   ]
+  },
+  {
+   "id": "x66",
+   "kind": "shadowing",
+   "skill": "speaking",
+   "tags": [
+    "modalInf"
+   ],
+   "prompt": "Listen, then say it aloud.",
+   "text": "Ik wil graag een afspraak maken.",
+   "en": "I would like to make an appointment.",
+   "focus": "g in graag; long aa in afspraak and maken."
+  },
+  {
+   "id": "x67",
+   "kind": "shadowing",
+   "skill": "speaking",
+   "tags": [
+    "politeRegister"
+   ],
+   "prompt": "Listen, then say it aloud.",
+   "text": "Goedemorgen, u spreekt met Ali Karimi.",
+   "en": "Good morning, this is Ali Karimi.",
+   "focus": "Say sp directly, without a vowel before it: spreekt."
+  },
+  {
+   "id": "x68",
+   "kind": "shadowing",
+   "skill": "speaking",
+   "tags": [
+    "numbersTime"
+   ],
+   "prompt": "Listen, then say it aloud.",
+   "text": "Kan het donderdag om kwart voor vier?",
+   "en": "Is Thursday at 3:45 possible?",
+   "focus": "kw at the start of kwart."
+  },
+  {
+   "id": "x69",
+   "kind": "shadowing",
+   "skill": "speaking",
+   "tags": [
+    "modalInf"
+   ],
+   "prompt": "Listen, then say it aloud.",
+   "text": "Sorry, ik versta u niet goed. Kunt u dat herhalen?",
+   "en": "Sorry, I did not catch that. Could you repeat?",
+   "focus": "st in versta; rising question tune."
+  },
+  {
+   "id": "x70",
+   "kind": "minimalPair",
+   "skill": "listening",
+   "tags": [
+    "pronunciation"
+   ],
+   "prompt": "Which word do you hear?",
+   "pair": [
+    "zes",
+    "zus"
+   ],
+   "say": 0,
+   "focus": "e against u"
+  },
+  {
+   "id": "x71",
+   "kind": "minimalPair",
+   "skill": "listening",
+   "tags": [
+    "pronunciation"
+   ],
+   "prompt": "Which word do you hear?",
+   "pair": [
+    "maar",
+    "meer"
+   ],
+   "say": 1,
+   "focus": "aa against ee"
+  },
+  {
+   "id": "x72",
+   "kind": "minimalPair",
+   "skill": "listening",
+   "tags": [
+    "pronunciation"
+   ],
+   "prompt": "Which word do you hear?",
+   "pair": [
+    "bel",
+    "bal"
+   ],
+   "say": 0,
+   "focus": "e against short a"
+  },
+  {
+   "id": "x73",
+   "kind": "speakAnswer",
+   "skill": "speaking",
+   "tags": [
+    "gaanFuture"
+   ],
+   "prompt": "Answer the question aloud.",
+   "question": "Wat ga je morgen doen?",
+   "questionEn": "What are you going to do tomorrow?",
+   "answers": [
+    "Ik ga morgen werken.",
+    "Morgen ga ik boodschappen doen.",
+    "Ik ga naar de tandarts."
+   ]
+  },
+  {
+   "id": "x74",
+   "kind": "speakAnswer",
+   "skill": "speaking",
+   "tags": [
+    "numbersTime"
+   ],
+   "prompt": "Answer the question aloud.",
+   "question": "Hoe laat is het nu? Zeg: 2.30 uur.",
+   "questionEn": "What time is it? Say 2:30.",
+   "answers": [
+    "Het is half drie."
+   ]
+  },
+  {
+   "id": "x75",
+   "kind": "speakAnswer",
+   "skill": "speaking",
+   "tags": [
+    "numbersTime",
+    "politeRegister"
+   ],
+   "prompt": "Answer the question aloud.",
+   "question": "Wat is uw geboortedatum?",
+   "questionEn": "What is your date of birth?",
+   "answers": [
+    "Mijn geboortedatum is drie mei negentien vijfentachtig.",
+    "Ik ben geboren op tien juni negentien negentig."
+   ]
+  },
+  {
+   "id": "x76",
+   "kind": "speakAnswer",
+   "skill": "speaking",
+   "tags": [
+    "modalInf"
+   ],
+   "prompt": "Answer the question aloud.",
+   "question": "U moet uw afspraak afzeggen. Wat zegt u aan de telefoon?",
+   "questionEn": "You have to cancel. What do you say?",
+   "answers": [
+    "Ik moet mijn afspraak afzeggen.",
+    "Sorry, ik kan niet komen. Kan ik de afspraak verzetten?"
+   ]
+  }
+ ],
+ "unitTest": [
+  "x09",
+  "x10",
+  "x11",
+  "x12",
+  "x20",
+  "x21",
+  "x22",
+  "x27",
+  "x28",
+  "x35",
+  "x36",
+  "x40",
+  "x41",
+  "x45",
+  "x46",
+  "x50",
+  "x51",
+  "x55",
+  "x56",
+  "x60",
+  "x61",
+  "x65",
+  "x76"
+ ],
+ "lessons": [
+  {
+   "id": "les-1",
+   "type": "dialogue",
+   "title": "Calling the dentist",
+   "estMinutes": 12,
+   "steps": [
+    "d-main",
+    "x57",
+    "x58",
+    "x59",
+    "x62",
+    "x63",
+    "x18",
+    "x19"
+   ]
+  },
+  {
+   "id": "les-2",
+   "type": "words",
+   "title": "Phone words",
+   "estMinutes": 10,
+   "steps": [
+    "x47",
+    "x48",
+    "x49",
+    "x01",
+    "x02",
+    "x03",
+    "x04",
+    "x05",
+    "x06",
+    "x70",
+    "x71",
+    "x72"
+   ]
+  },
+  {
+   "id": "les-3",
+   "type": "grammar",
+   "title": "gaan and telling the time",
+   "estMinutes": 15,
+   "steps": [
+    "g-gaan",
+    "g-time",
+    "x07",
+    "x08",
+    "x09",
+    "x10",
+    "x11",
+    "x12",
+    "x23",
+    "x24",
+    "x25",
+    "x26",
+    "x27",
+    "x28",
+    "x13",
+    "x14",
+    "x15",
+    "x16",
+    "x17"
+   ]
+  },
+  {
+   "id": "les-4",
+   "type": "readListen",
+   "title": "Confirmations and messages",
+   "estMinutes": 15,
+   "steps": [
+    "r-email",
+    "r-app",
+    "x50",
+    "x51",
+    "x52",
+    "x53",
+    "x54",
+    "x55",
+    "x56",
+    "x60",
+    "x61"
+   ]
+  },
+  {
+   "id": "les-5",
+   "type": "write",
+   "title": "Reschedule by email",
+   "estMinutes": 15,
+   "steps": [
+    "w-cancel",
+    "w-plan",
+    "x29",
+    "x30",
+    "x31",
+    "x32",
+    "x33",
+    "x34",
+    "x35",
+    "x36",
+    "x37",
+    "x38",
+    "x39",
+    "x40",
+    "x41"
+   ]
+  },
+  {
+   "id": "les-6",
+   "type": "speak",
+   "title": "On the phone",
+   "estMinutes": 12,
+   "steps": [
+    "rp-phone",
+    "x66",
+    "x67",
+    "x68",
+    "x69",
+    "x73",
+    "x74",
+    "x75",
+    "x76",
+    "x64",
+    "x65"
+   ]
+  },
+  {
+   "id": "les-7",
+   "type": "review",
+   "title": "Check yourself",
+   "estMinutes": 8,
+   "steps": [
+    "x42",
+    "x43",
+    "x44",
+    "x45",
+    "x46",
+    "x20",
+    "x21",
+    "x22"
+   ]
+  }
+ ],
+ "faNotes": [
+  {
+   "topic": "half drie",
+   "note": "In Persian \"سه و نیم\" is 3:30, but Dutch half drie is 2:30: half an hour before three."
+  },
+  {
+   "topic": "sp and st",
+   "note": "Start spreken and stuur directly with s; Persian speakers tend to add a vowel before the cluster."
+  }
+ ]
+}

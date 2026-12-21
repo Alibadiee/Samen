@@ -1,0 +1,2408 @@
+{
+ "id": "u23",
+ "number": 23,
+ "level": "B1",
+ "title": "Looking for work",
+ "titleNl": "Werk zoeken",
+ "scenario": "Job hunting: reading a vacancy, writing a formal application and talking about past experience.",
+ "canDo": [
+  {
+   "id": "cd-1",
+   "skill": "reading",
+   "text": "Can understand the tasks, requirements and conditions in a job advert."
+  },
+  {
+   "id": "cd-2",
+   "skill": "writing",
+   "text": "Can write a clear formal application letter with a suitable opening and closing."
+  },
+  {
+   "id": "cd-3",
+   "skill": "speaking",
+   "text": "Can explain to an agency or colleague what experience they have and why they are looking."
+  },
+  {
+   "id": "cd-4",
+   "skill": "listening",
+   "text": "Can follow advice about applying for jobs in a conversation between colleagues."
+  },
+  {
+   "id": "cd-5",
+   "skill": "grammar",
+   "text": "Can use the perfect with modal verbs (heb moeten werken)."
+  },
+  {
+   "id": "cd-6",
+   "skill": "speaking",
+   "text": "Can ask an employer polite questions about the contract."
+  }
+ ],
+ "lexicon": [
+  {
+   "id": "l-vacature",
+   "lemma": "vacature",
+   "pos": "noun",
+   "article": "de",
+   "plural": "vacatures",
+   "en": "job vacancy",
+   "fa": "موقعیت شغلی خالی",
+   "example": {
+    "nl": "Ik zag een interessante vacature online.",
+    "en": "I saw an interesting vacancy online."
+   }
+  },
+  {
+   "id": "l-sollicitatie",
+   "lemma": "sollicitatie",
+   "pos": "noun",
+   "article": "de",
+   "plural": "sollicitaties",
+   "en": "job application",
+   "example": {
+    "nl": "Mijn sollicitatie is verstuurd.",
+    "en": "My application has been sent."
+   }
+  },
+  {
+   "id": "l-sollicitatiebrief",
+   "lemma": "sollicitatiebrief",
+   "pos": "noun",
+   "article": "de",
+   "plural": "sollicitatiebrieven",
+   "en": "cover letter",
+   "example": {
+    "nl": "Ik schrijf een sollicitatiebrief.",
+    "en": "I’m writing a cover letter."
+   }
+  },
+  {
+   "id": "l-cv",
+   "lemma": "cv",
+   "pos": "noun",
+   "article": "het",
+   "plural": "cv's",
+   "en": "CV, résumé",
+   "fa": "رزومه",
+   "example": {
+    "nl": "Stuur uw cv als bijlage mee.",
+    "en": "Attach your CV."
+   }
+  },
+  {
+   "id": "l-functie",
+   "lemma": "functie",
+   "pos": "noun",
+   "article": "de",
+   "plural": "functies",
+   "en": "position, job; function",
+   "example": {
+    "nl": "De functie is voor 32 uur per week.",
+    "en": "The position is for 32 hours a week."
+   }
+  },
+  {
+   "id": "l-werkgever",
+   "lemma": "werkgever",
+   "pos": "noun",
+   "article": "de",
+   "plural": "werkgevers",
+   "en": "employer",
+   "fa": "کارفرما",
+   "example": {
+    "nl": "Mijn werkgever betaalt mijn reiskosten.",
+    "en": "My employer pays my travel costs."
+   }
+  },
+  {
+   "id": "l-werknemer",
+   "lemma": "werknemer",
+   "pos": "noun",
+   "article": "de",
+   "plural": "werknemers",
+   "en": "employee",
+   "fa": "کارمند",
+   "example": {
+    "nl": "Het bedrijf heeft vijftig werknemers.",
+    "en": "The company has fifty employees."
+   }
+  },
+  {
+   "id": "l-vaardigheid",
+   "lemma": "vaardigheid",
+   "pos": "noun",
+   "article": "de",
+   "plural": "vaardigheden",
+   "en": "skill",
+   "fa": "مهارت",
+   "example": {
+    "nl": "Noem drie vaardigheden in je cv.",
+    "en": "Mention three skills in your CV."
+   }
+  },
+  {
+   "id": "l-eigenschap",
+   "lemma": "eigenschap",
+   "pos": "noun",
+   "article": "de",
+   "plural": "eigenschappen",
+   "en": "quality, characteristic",
+   "example": {
+    "nl": "Nauwkeurig is een goede eigenschap.",
+    "en": "Being precise is a good quality."
+   }
+  },
+  {
+   "id": "l-contract",
+   "lemma": "contract",
+   "pos": "noun",
+   "article": "het",
+   "plural": "contracten",
+   "en": "contract",
+   "fa": "قرارداد",
+   "example": {
+    "nl": "Mijn contract loopt in mei af.",
+    "en": "My contract expires in May."
+   }
+  },
+  {
+   "id": "l-salaris",
+   "lemma": "salaris",
+   "pos": "noun",
+   "article": "het",
+   "plural": "salarissen",
+   "en": "salary",
+   "fa": "حقوق",
+   "example": {
+    "nl": "Het salaris hangt af van uw ervaring.",
+    "en": "The salary depends on your experience."
+   }
+  },
+  {
+   "id": "l-proeftijd",
+   "lemma": "proeftijd",
+   "pos": "noun",
+   "article": "de",
+   "plural": "proeftijden",
+   "en": "probation period",
+   "example": {
+    "nl": "De proeftijd is twee maanden.",
+    "en": "The probation period is two months."
+   }
+  },
+  {
+   "id": "l-uitkering",
+   "lemma": "uitkering",
+   "pos": "noun",
+   "article": "de",
+   "plural": "uitkeringen",
+   "en": "benefit (social security)",
+   "example": {
+    "nl": "Hij krijgt een uitkering.",
+    "en": "He receives a benefit."
+   }
+  },
+  {
+   "id": "l-uitzendbureau",
+   "lemma": "uitzendbureau",
+   "pos": "noun",
+   "article": "het",
+   "plural": "uitzendbureaus",
+   "en": "employment agency",
+   "example": {
+    "nl": "Via een uitzendbureau vond ik snel werk.",
+    "en": "I quickly found work through an agency."
+   }
+  },
+  {
+   "id": "l-organisatie",
+   "lemma": "organisatie",
+   "pos": "noun",
+   "article": "de",
+   "plural": "organisaties",
+   "en": "organisation",
+   "example": {
+    "nl": "Onze organisatie zoekt nieuwe mensen.",
+    "en": "Our organisation is looking for new people."
+   }
+  },
+  {
+   "id": "l-afwijzing",
+   "lemma": "afwijzing",
+   "pos": "noun",
+   "article": "de",
+   "plural": "afwijzingen",
+   "en": "rejection",
+   "example": {
+    "nl": "Ik heb al drie afwijzingen gekregen.",
+    "en": "I have already had three rejections."
+   }
+  },
+  {
+   "id": "l-afwijzen",
+   "lemma": "afwijzen",
+   "pos": "verb",
+   "verb": {
+    "present3": "wijst af",
+    "pastSg": "wees af",
+    "pastPl": "wezen af",
+    "participle": "afgewezen",
+    "aux": "hebben",
+    "separablePrefix": "af",
+    "irregular": true
+   },
+   "en": "to reject",
+   "fa": "رد کردن",
+   "example": {
+    "nl": "Ze hebben mijn sollicitatie afgewezen.",
+    "en": "They rejected my application."
+   }
+  },
+  {
+   "id": "l-reageren",
+   "lemma": "reageren",
+   "pos": "verb",
+   "verb": {
+    "present3": "reageert",
+    "pastSg": "reageerde",
+    "pastPl": "reageerden",
+    "participle": "gereageerd",
+    "aux": "hebben",
+    "irregular": false
+   },
+   "en": "to respond, to react",
+   "example": {
+    "nl": "U kunt tot 1 juni reageren.",
+    "en": "You can respond until 1 June."
+   }
+  },
+  {
+   "id": "l-aanbieden",
+   "lemma": "aanbieden",
+   "pos": "verb",
+   "verb": {
+    "present3": "biedt aan",
+    "pastSg": "bood aan",
+    "pastPl": "boden aan",
+    "participle": "aangeboden",
+    "aux": "hebben",
+    "separablePrefix": "aan",
+    "irregular": true
+   },
+   "en": "to offer",
+   "fa": "پیشنهاد دادن",
+   "example": {
+    "nl": "Wij bieden een goed salaris aan.",
+    "en": "We offer a good salary."
+   }
+  },
+  {
+   "id": "l-ontslaan",
+   "lemma": "ontslaan",
+   "pos": "verb",
+   "verb": {
+    "present3": "ontslaat",
+    "pastSg": "ontsloeg",
+    "pastPl": "ontsloegen",
+    "participle": "ontslagen",
+    "aux": "hebben",
+    "irregular": true
+   },
+   "en": "to dismiss, to sack",
+   "fa": "اخراج کردن",
+   "example": {
+    "nl": "Ze hebben niemand ontslagen.",
+    "en": "They didn’t dismiss anyone."
+   }
+  },
+  {
+   "id": "l-aflopen",
+   "lemma": "aflopen",
+   "pos": "verb",
+   "verb": {
+    "present3": "loopt af",
+    "pastSg": "liep af",
+    "pastPl": "liepen af",
+    "participle": "afgelopen",
+    "aux": "zijn",
+    "separablePrefix": "af",
+    "irregular": true
+   },
+   "en": "to end, to expire",
+   "example": {
+    "nl": "Mijn contract is in mei afgelopen.",
+    "en": "My contract ended in May."
+   }
+  },
+  {
+   "id": "l-beschikken",
+   "lemma": "beschikken",
+   "pos": "verb",
+   "verb": {
+    "present3": "beschikt",
+    "pastSg": "beschikte",
+    "pastPl": "beschikten",
+    "participle": "beschikt",
+    "aux": "hebben",
+    "irregular": false
+   },
+   "en": "to have (at one’s disposal) (+ over)",
+   "example": {
+    "nl": "U beschikt over goede computervaardigheden.",
+    "en": "You have good computer skills."
+   },
+   "note": "formal: beschikken over"
+  },
+  {
+   "id": "l-gemotiveerd",
+   "lemma": "gemotiveerd",
+   "pos": "adj",
+   "en": "motivated",
+   "fa": "باانگیزه",
+   "example": {
+    "nl": "Ik ben heel gemotiveerd.",
+    "en": "I am very motivated."
+   }
+  },
+  {
+   "id": "l-nauwkeurig",
+   "lemma": "nauwkeurig",
+   "pos": "adj",
+   "en": "precise, accurate",
+   "fa": "دقیق",
+   "example": {
+    "nl": "Zij werkt erg nauwkeurig.",
+    "en": "She works very precisely."
+   }
+  },
+  {
+   "id": "l-zelfstandig",
+   "lemma": "zelfstandig",
+   "pos": "adj",
+   "en": "independent(ly)",
+   "example": {
+    "nl": "Je kunt goed zelfstandig werken.",
+    "en": "You can work well independently."
+   }
+  },
+  {
+   "id": "l-flexibel",
+   "lemma": "flexibel",
+   "pos": "adj",
+   "en": "flexible",
+   "example": {
+    "nl": "We zoeken een flexibele collega.",
+    "en": "We are looking for a flexible colleague."
+   }
+  },
+  {
+   "id": "l-geschikt",
+   "lemma": "geschikt",
+   "pos": "adj",
+   "en": "suitable",
+   "fa": "مناسب",
+   "example": {
+    "nl": "Ik denk dat ik geschikt ben voor deze functie.",
+    "en": "I think I am suitable for this position."
+   }
+  },
+  {
+   "id": "l-parttime",
+   "lemma": "parttime",
+   "pos": "adv",
+   "en": "part-time",
+   "example": {
+    "nl": "Ik wil graag parttime werken.",
+    "en": "I would like to work part-time."
+   }
+  },
+  {
+   "id": "l-geacht",
+   "lemma": "geacht",
+   "pos": "adj",
+   "en": "Dear … (formal letters: respected)",
+   "example": {
+    "nl": "Geachte mevrouw De Vries,",
+    "en": "Dear Mrs De Vries,"
+   },
+   "note": "Geachte heer/mevrouw, …"
+  },
+  {
+   "id": "l-met-vriendelijke-groet",
+   "lemma": "met vriendelijke groet",
+   "pos": "phrase",
+   "en": "kind regards (formal closing)",
+   "example": {
+    "nl": "Met vriendelijke groet, Sara Ahmadi",
+    "en": "Kind regards, Sara Ahmadi"
+   }
+  },
+  {
+   "id": "l-naar-aanleiding",
+   "lemma": "naar aanleiding van",
+   "pos": "phrase",
+   "en": "with reference to, following",
+   "example": {
+    "nl": "Naar aanleiding van uw vacature schrijf ik u.",
+    "en": "I am writing with reference to your vacancy."
+   },
+   "note": "formal letter opening"
+  },
+  {
+   "id": "l-in-afwachting",
+   "lemma": "in afwachting van",
+   "pos": "phrase",
+   "en": "looking forward to (formal)",
+   "example": {
+    "nl": "In afwachting van uw reactie verblijf ik.",
+    "en": "Looking forward to your reply."
+   }
+  },
+  {
+   "id": "l-graag",
+   "lemma": "graag",
+   "pos": "adv",
+   "en": "gladly; would like to",
+   "example": {
+    "nl": "Ik kom graag langs voor een gesprek.",
+    "en": "I would like to come in for an interview."
+   }
+  },
+  {
+   "id": "l-momenteel",
+   "lemma": "momenteel",
+   "pos": "adv",
+   "en": "at the moment",
+   "example": {
+    "nl": "Momenteel werk ik als assistent.",
+    "en": "At the moment I work as an assistant."
+   }
+  },
+  {
+   "id": "l-eis",
+   "lemma": "eis",
+   "pos": "noun",
+   "article": "de",
+   "plural": "eisen",
+   "en": "requirement, demand",
+   "example": {
+    "nl": "Ik voldoe aan alle eisen.",
+    "en": "I meet all the requirements."
+   }
+  },
+  {
+   "id": "l-planner",
+   "lemma": "planner",
+   "pos": "noun",
+   "article": "de",
+   "plural": "planners",
+   "en": "planner, scheduler",
+   "example": {
+    "nl": "De planner maakt elke week het rooster.",
+    "en": "The planner makes the schedule every week."
+   }
+  },
+  {
+   "id": "l-thuiszorg",
+   "lemma": "thuiszorg",
+   "pos": "noun",
+   "article": "de",
+   "en": "home care",
+   "example": {
+    "nl": "Ik werk in de thuiszorg.",
+    "en": "I work in home care."
+   }
+  },
+  {
+   "id": "l-erkennen",
+   "lemma": "erkennen",
+   "pos": "verb",
+   "verb": {
+    "present3": "erkent",
+    "pastSg": "erkende",
+    "pastPl": "erkenden",
+    "participle": "erkend",
+    "aux": "hebben",
+    "irregular": false
+   },
+   "en": "to recognise",
+   "example": {
+    "nl": "Mijn diploma is in Nederland erkend.",
+    "en": "My diploma is recognised in the Netherlands."
+   }
+  },
+  {
+   "id": "l-verlengen",
+   "lemma": "verlengen",
+   "pos": "verb",
+   "verb": {
+    "present3": "verlengt",
+    "pastSg": "verlengde",
+    "pastPl": "verlengden",
+    "participle": "verlengd",
+    "aux": "hebben",
+    "irregular": false
+   },
+   "en": "to extend, to renew",
+   "example": {
+    "nl": "Ze hebben mijn contract verlengd.",
+    "en": "They have extended my contract."
+   }
+  }
+ ],
+ "grammar": [
+  {
+   "id": "g-modalperfect",
+   "tag": "perfectHebben",
+   "title": "The perfect with modal verbs: heeft moeten werken",
+   "explanation": "In the perfect, a modal verb does not become a past participle when another verb follows it. Dutch uses *hebben* plus **two infinitives** at the end: first the modal, then the main verb.\n\n*Ik **heb** lang **moeten wachten**.* (not *gemoeten*)\n*Hij **heeft** niet **kunnen komen**.*\n*We **hebben** nooit **mogen werken**.*\n\nThe conjugated *hebben* stays in second position; the two infinitives go to the end. In a subordinate clause all three come at the end: *…omdat ik lang **heb moeten wachten**.*\n\nThe same ‘double infinitive’ happens with **laten**: *Ik heb mijn brief **laten controleren**.* With **gaan** and **blijven** the auxiliary is **zijn**: *Ik **ben gaan solliciteren**. Ze **is blijven werken**.*\n\nOnly when the modal stands alone, without another verb, do you use a participle: *Ik heb dat niet **gewild**.* (*gekund, gemoeten, gemogen, gewild*)",
+   "examples": [
+    {
+     "nl": "Ik heb drie maanden moeten zoeken.",
+     "en": "I had to search for three months."
+    },
+    {
+     "nl": "Ze heeft niet kunnen solliciteren.",
+     "en": "She wasn’t able to apply."
+    },
+    {
+     "nl": "Ik heb mijn cv laten controleren.",
+     "en": "I had my CV checked."
+    },
+    {
+     "nl": "Daarom ben ik gaan studeren.",
+     "en": "That’s why I started studying."
+    },
+    {
+     "nl": "Ik denk dat hij heeft moeten overwerken.",
+     "en": "I think he had to work overtime."
+    }
+   ],
+   "commonErrors": [
+    {
+     "wrong": "Ik heb lang gemoeten wachten.",
+     "right": "Ik heb lang moeten wachten.",
+     "why": "With a second verb the modal stays in the infinitive."
+    },
+    {
+     "wrong": "Ik heb wachten moeten.",
+     "right": "Ik heb moeten wachten.",
+     "why": "The order is modal first, then main verb."
+    },
+    {
+     "wrong": "Ik heb gaan solliciteren.",
+     "right": "Ik ben gaan solliciteren.",
+     "why": "gaan takes zijn."
+    }
+   ],
+   "fa": "Persian would say مجبور شدم منتظر بمانم with one conjugated verb; Dutch puts two bare infinitives at the end."
+  },
+  {
+   "id": "g-formal",
+   "tag": "politeRegister",
+   "title": "Writing a formal letter",
+   "explanation": "In a Dutch application letter you use **u**, **uw** and fairly fixed phrases. Keep it polite but not flowery: Dutch employers like a clear, direct letter.\n\n**Opening:** *Geachte mevrouw De Vries,* or *Geachte heer/mevrouw,* if you don’t know the name. The first sentence after the comma starts with a capital letter.\n\n**First sentence:** *Naar aanleiding van uw vacature solliciteer ik naar de functie van administratief medewerker.* Because the phrase comes first, the verb follows immediately: inversion.\n\n**Middle:** say what you do now (*Momenteel werk ik…*), what you can do (*Ik beschik over…*) and why you want this job (*Deze functie spreekt mij aan, omdat…*).\n\n**Ending:** *Graag licht ik mijn sollicitatie toe in een gesprek.* and *In afwachting van uw reactie,*\n\n**Closing:** *Met vriendelijke groet,* followed by your name.\n\nAvoid particles such as *hoor* or *even*, and write words in full.",
+   "examples": [
+    {
+     "nl": "Geachte heer Bakker,",
+     "en": "Dear Mr Bakker,"
+    },
+    {
+     "nl": "Graag solliciteer ik naar de functie van planner.",
+     "en": "I would like to apply for the position of planner."
+    },
+    {
+     "nl": "Ik zou graag met u kennismaken.",
+     "en": "I would very much like to meet you."
+    },
+    {
+     "nl": "Met vriendelijke groet,",
+     "en": "Kind regards,"
+    }
+   ],
+   "commonErrors": [
+    {
+     "wrong": "Hoi mevrouw De Vries,",
+     "right": "Geachte mevrouw De Vries,",
+     "why": "Hoi is informal; use Geachte in a letter of application."
+    },
+    {
+     "wrong": "Ik hoor graag van je.",
+     "right": "Ik hoor graag van u.",
+     "why": "Use u, not je, with an unknown employer."
+    },
+    {
+     "wrong": "Naar aanleiding van uw vacature ik solliciteer.",
+     "right": "Naar aanleiding van uw vacature solliciteer ik.",
+     "why": "The opening phrase is one element, so the verb comes next."
+    }
+   ],
+   "fa": "Like Persian شما, u is the polite form. Start the letter with Geachte, the equivalent of جناب/سرکار."
+  }
+ ],
+ "dialogue": {
+  "id": "d-main",
+  "title": "Op zoek naar een nieuwe baan",
+  "setting": "Over coffee at work. Sara’s contract is ending and she asks her colleague Daan for advice.",
+  "speakers": [
+   {
+    "name": "Sara",
+    "role": "looking for a job",
+    "voice": "female"
+   },
+   {
+    "name": "Daan",
+    "role": "colleague",
+    "voice": "male"
+   }
+  ],
+  "lines": [
+   {
+    "speaker": "Daan",
+    "nl": "Je ziet er moe uit, Sara. Heb je slecht geslapen?",
+    "en": "You look tired, Sara. Did you sleep badly?"
+   },
+   {
+    "speaker": "Sara",
+    "nl": "Ja. Mijn contract loopt in mei af en ik heb nog niets gevonden.",
+    "en": "Yes. My contract ends in May and I haven’t found anything yet."
+   },
+   {
+    "speaker": "Daan",
+    "nl": "O, wat vervelend. Ben je al gaan solliciteren?",
+    "en": "Oh, how annoying. Have you started applying?"
+   },
+   {
+    "speaker": "Sara",
+    "nl": "Ik heb al vier brieven verstuurd, maar ik ben twee keer afgewezen.",
+    "en": "I’ve already sent four letters, but I’ve been rejected twice."
+   },
+   {
+    "speaker": "Daan",
+    "nl": "Dat hoort erbij. Ik heb vorig jaar ook drie maanden moeten zoeken.",
+    "en": "That’s part of it. Last year I had to search for three months too."
+   },
+   {
+    "speaker": "Sara",
+    "nl": "Echt? Dat wist ik niet. Hoe heb je deze baan dan gevonden?",
+    "en": "Really? I didn’t know that. So how did you find this job?"
+   },
+   {
+    "speaker": "Daan",
+    "nl": "Via een uitzendbureau. Eerst kreeg ik een contract voor zes maanden.",
+    "en": "Through an agency. At first I got a six-month contract."
+   },
+   {
+    "speaker": "Sara",
+    "nl": "Ik heb gisteren een mooie vacature gezien, voor een functie als planner.",
+    "en": "Yesterday I saw a nice vacancy for a position as a planner."
+   },
+   {
+    "speaker": "Daan",
+    "nl": "Klinkt goed. Voldoe je aan de eisen?",
+    "en": "Sounds good. Do you meet the requirements?"
+   },
+   {
+    "speaker": "Sara",
+    "nl": "Bijna. Ze vragen twee jaar ervaring en goede computervaardigheden.",
+    "en": "Almost. They ask for two years’ experience and good computer skills."
+   },
+   {
+    "speaker": "Daan",
+    "nl": "Die heb je toch? Je bent heel nauwkeurig en je werkt zelfstandig.",
+    "en": "You have those, don’t you? You’re very precise and you work independently."
+   },
+   {
+    "speaker": "Sara",
+    "nl": "Mijn Nederlands vind ik nog een probleem. Ik heb nooit een formele brief hoeven schrijven.",
+    "en": "I still think my Dutch is a problem. I’ve never had to write a formal letter."
+   },
+   {
+    "speaker": "Daan",
+    "nl": "Geen zorgen. Schrijf eerst een versie en laat mij hem controleren.",
+    "en": "Don’t worry. Write a first version and let me check it."
+   },
+   {
+    "speaker": "Sara",
+    "nl": "Wat aardig! Ik stuur hem vanavond.",
+    "en": "How kind! I’ll send it this evening."
+   },
+   {
+    "speaker": "Daan",
+    "nl": "Prima. En schrijf niet dat je alles kunt, hoor. Wees gewoon eerlijk.",
+    "en": "Great. And don’t write that you can do everything. Just be honest."
+   }
+  ],
+  "questions": [
+   {
+    "id": "q1",
+    "question": "Why is Sara looking for a job?",
+    "options": [
+     "Her contract ends in May",
+     "She was dismissed",
+     "She wants a higher salary"
+    ],
+    "correct": 0
+   },
+   {
+    "id": "q2",
+    "question": "How did Daan find his job?",
+    "options": [
+     "Through a friend",
+     "Through an employment agency",
+     "Through a newspaper advert"
+    ],
+    "correct": 1
+   },
+   {
+    "id": "q3",
+    "question": "What does the vacancy require?",
+    "options": [
+     "A Dutch diploma",
+     "Two years’ experience and computer skills",
+     "Full-time availability only"
+    ],
+    "correct": 1
+   },
+   {
+    "id": "q4",
+    "question": "What does Daan offer?",
+    "options": [
+     "To check her letter",
+     "To call the employer",
+     "To write the letter for her"
+    ],
+    "correct": 0
+   }
+  ]
+ },
+ "readings": [
+  {
+   "id": "r-vacature",
+   "title": "Vacature: planner bij Zorgthuis Utrecht",
+   "genre": "job advert",
+   "text": "Zorgthuis Utrecht zoekt een planner (24 tot 32 uur per week)\n\nOver ons\nZorgthuis Utrecht is een organisatie voor thuiszorg met ongeveer tweehonderd werknemers. Wij helpen oudere mensen, zodat zij zo lang mogelijk zelfstandig thuis kunnen blijven wonen. Onze verzorgenden komen elke dag bij honderden cliënten in Utrecht en omgeving. Daarom is een goede planning heel belangrijk.\n\nWat ga je doen?\nAls planner maak je elke week het rooster voor onze verzorgenden. Je beantwoordt telefoontjes van cliënten en medewerkers en je zoekt snel een oplossing als iemand ziek is. Je werkt nauw samen met twee andere planners. Soms moet je een lastig gesprek voeren, bijvoorbeeld als een medewerker op het laatste moment niet kan komen. In de eerste weken krijg je begeleiding van een ervaren collega, die je het systeem uitlegt.\n\nWie zoeken wij?\nJe hebt minimaal een mbo-opleiding en twee jaar ervaring met administratief werk. Je werkt nauwkeurig, je blijft rustig als het druk is en je bent flexibel. Goede computervaardigheden zijn belangrijk. Je spreekt en schrijft goed Nederlands (ongeveer niveau B1).\n\nWat bieden wij?\nEen contract voor een jaar, met een proeftijd van twee maanden. Daarna kunnen we het contract verlengen. Het salaris ligt tussen € 2.600 en € 3.100 bruto per maand, op basis van 36 uur. Je krijgt reiskostenvergoeding en 25 vakantiedagen. We bieden ook een gratis taalcursus aan.\n\nSolliciteren?\nStuur je cv en een korte sollicitatiebrief vóór 15 maart naar mevrouw K. Smit via het formulier op onze website. De eerste gesprekken zijn in de week van 22 maart. Ook als je niet aan alle eisen voldoet, mag je reageren. Vertel dan in je brief waarom je denkt dat je geschikt bent.\n\nHeb je vragen over de functie? Bel dan gerust met Karin Smit, tussen 9.00 en 12.00 uur.",
+   "questions": [
+    {
+     "id": "q1",
+     "question": "What is the main task?",
+     "options": [
+      "Making the schedule for care workers",
+      "Visiting clients at home",
+      "Teaching a language course"
+     ],
+     "correct": 0
+    },
+    {
+     "id": "q2",
+     "question": "How long is the first contract?",
+     "options": [
+      "Two months",
+      "One year",
+      "Permanent"
+     ],
+     "correct": 1
+    },
+    {
+     "id": "q3",
+     "question": "Which extra is offered?",
+     "options": [
+      "A free language course",
+      "A car",
+      "A bonus"
+     ],
+     "correct": 0
+    },
+    {
+     "id": "q4",
+     "question": "What should you send?",
+     "options": [
+      "Your CV and a short letter",
+      "Only your diploma",
+      "A video"
+     ],
+     "correct": 0
+    },
+    {
+     "id": "q5",
+     "question": "When are the first interviews?",
+     "options": [
+      "In the week of 22 March",
+      "Before 15 March",
+      "In May"
+     ],
+     "correct": 0
+    }
+   ],
+   "glossary": [
+    {
+     "nl": "de thuiszorg",
+     "en": "home care"
+    },
+    {
+     "nl": "de verzorgende",
+     "en": "care worker"
+    },
+    {
+     "nl": "het rooster",
+     "en": "schedule"
+    },
+    {
+     "nl": "de cliënt",
+     "en": "client"
+    },
+    {
+     "nl": "nauw samenwerken",
+     "en": "to work closely together"
+    },
+    {
+     "nl": "minimaal",
+     "en": "at least"
+    },
+    {
+     "nl": "verlengen",
+     "en": "to extend"
+    },
+    {
+     "nl": "bruto",
+     "en": "gross"
+    },
+    {
+     "nl": "op basis van",
+     "en": "based on"
+    },
+    {
+     "nl": "de reiskostenvergoeding",
+     "en": "travel allowance"
+    },
+    {
+     "nl": "mbo",
+     "en": "secondary vocational education"
+    }
+   ]
+  },
+  {
+   "id": "r-brief",
+   "title": "Een sollicitatiebrief",
+   "genre": "formal letter",
+   "text": "Geachte mevrouw Smit,\n\nNaar aanleiding van uw vacature op de website van Zorgthuis Utrecht solliciteer ik naar de functie van planner. De zorg voor oudere mensen vind ik belangrijk werk en ik lever daar graag een bijdrage aan.\n\nMomenteel werk ik drie dagen per week als administratief medewerker bij een klein bedrijf. Daar houd ik de agenda’s bij, beantwoord ik e-mails en help ik klanten aan de telefoon. Toen een collega lang ziek was, heb ik ook het rooster moeten maken. Dat vond ik leuk en het ging goed. Sindsdien help ik elke maand met de planning. Ik heb daarbij geleerd om duidelijk te overleggen en snel een oplossing te zoeken, ook als er iets onverwachts gebeurt.\n\nIn Iran heb ik economie gestudeerd en mijn diploma is in Nederland erkend. Ik werk nauwkeurig en zelfstandig, en ik blijf rustig als het druk is. Door een verhuizing heb ik daarna een nieuwe start moeten maken. Mijn Nederlands wordt steeds beter. Ik volg twee avonden per week een cursus en ik heb mijn examen op niveau B1 bijna gehaald.\n\nDe functie bij uw organisatie spreekt mij aan, omdat u aandacht heeft voor de cliënten en voor uw medewerkers. Ik zou graag van uw ervaren planners willen leren en ik denk dat ik goed in uw team pas.\n\nIk ben vanaf 1 mei beschikbaar en ik kan 28 tot 32 uur per week werken. Graag licht ik mijn sollicitatie toe in een persoonlijk gesprek. Mijn cv stuur ik als bijlage mee.\n\nIn afwachting van uw reactie.\n\nMet vriendelijke groet,\nSara Ahmadi",
+   "questions": [
+    {
+     "id": "q1",
+     "question": "Which job does Sara apply for?",
+     "options": [
+      "Planner",
+      "Care worker",
+      "Teacher"
+     ],
+     "correct": 0
+    },
+    {
+     "id": "q2",
+     "question": "What did Sara have to do when a colleague was ill?",
+     "options": [
+      "Make the schedule",
+      "Visit clients",
+      "Write letters in Persian"
+     ],
+     "correct": 0
+    },
+    {
+     "id": "q3",
+     "question": "When can she start?",
+     "options": [
+      "1 May",
+      "15 March",
+      "Immediately"
+     ],
+     "correct": 0
+    },
+    {
+     "id": "q4",
+     "question": "What does she say about her Dutch?",
+     "options": [
+      "It is getting better",
+      "It is perfect",
+      "She does not speak it at work"
+     ],
+     "correct": 0
+    }
+   ],
+   "glossary": [
+    {
+     "nl": "een bijdrage leveren aan",
+     "en": "to contribute to"
+    },
+    {
+     "nl": "bijhouden",
+     "en": "to keep up to date"
+    },
+    {
+     "nl": "de agenda",
+     "en": "diary, calendar"
+    },
+    {
+     "nl": "erkend",
+     "en": "recognised"
+    },
+    {
+     "nl": "sindsdien",
+     "en": "since then"
+    },
+    {
+     "nl": "onverwacht",
+     "en": "unexpected"
+    },
+    {
+     "nl": "toelichten",
+     "en": "to explain further"
+    },
+    {
+     "nl": "de bijlage",
+     "en": "attachment"
+    }
+   ]
+  }
+ ],
+ "writing": [
+  {
+   "id": "w-brief",
+   "prompt": "Write a short formal application letter for the planner vacancy (or a job you would like).",
+   "promptNl": "Schrijf een korte sollicitatiebrief.",
+   "register": "formal",
+   "minWords": 80,
+   "maxWords": 160,
+   "contentPoints": [
+    "Open formally and say which job you apply for",
+    "Describe your experience, using one perfect with a modal (heb … moeten/kunnen …)",
+    "Explain why you are suitable",
+    "Close formally and say you would like an interview"
+   ],
+   "modelAnswer": "Geachte mevrouw Smit,\n\nNaar aanleiding van uw vacature solliciteer ik naar de functie van planner. Ik heb vier jaar ervaring met administratief werk. In mijn vorige baan heb ik vaak snel een oplossing moeten zoeken, en daar ben ik goed in geworden. Ik werk nauwkeurig en zelfstandig en ik ben flexibel. Deze functie spreekt mij aan, omdat ik graag met mensen werk. Ik ben vanaf mei beschikbaar. Graag licht ik mijn sollicitatie toe in een gesprek.\n\nMet vriendelijke groet,\nAli Ahmadi",
+   "targetTags": [
+    "politeRegister",
+    "perfectHebben"
+   ]
+  }
+ ],
+ "roleplay": {
+  "id": "rp-bureau",
+  "setting": "You call an employment agency about a vacancy.",
+  "learnerRole": "A job seeker",
+  "partnerRole": "A consultant at an employment agency",
+  "goals": [
+   "Say which vacancy you are calling about",
+   "Describe your experience using the perfect",
+   "Ask about the contract",
+   "Stay polite with u"
+  ],
+  "script": [
+   {
+    "partner": "Goedemiddag, u spreekt met Lisa van Uitzendbureau Noord. Waarmee kan ik u helpen?",
+    "partnerEn": "Good afternoon, this is Lisa from Uitzendbureau Noord. How can I help you?",
+    "expected": [
+     "Goedemiddag, ik bel over de vacature voor planner.",
+     "Goedemiddag, ik heb een vraag over een vacature."
+    ],
+    "hintEn": "Say why you are calling."
+   },
+   {
+    "partner": "Natuurlijk. Hebt u al ervaring in deze functie?",
+    "partnerEn": "Of course. Do you have experience in this position?",
+    "expected": [
+     "Ja, ik heb twee jaar ervaring met administratief werk.",
+     "Ja, ik heb wel eens een rooster moeten maken."
+    ],
+    "hintEn": "Describe your experience."
+   },
+   {
+    "partner": "Mooi. Waarom zoekt u een andere baan?",
+    "partnerEn": "Good. Why are you looking for another job?",
+    "expected": [
+     "Mijn contract loopt in mei af.",
+     "Ik zou graag meer uren willen werken."
+    ],
+    "hintEn": "Give a reason."
+   },
+   {
+    "partner": "Hoeveel uur kunt u werken?",
+    "partnerEn": "How many hours can you work?",
+    "expected": [
+     "Ik kan 32 uur per week werken.",
+     "Ik wil graag parttime werken, ongeveer 28 uur."
+    ],
+    "hintEn": "Say how many hours."
+   },
+   {
+    "partner": "Kunt u uw cv naar ons sturen?",
+    "partnerEn": "Can you send us your CV?",
+    "expected": [
+     "Ja, ik stuur het vandaag nog.",
+     "Natuurlijk, ik zal het vanmiddag versturen."
+    ],
+    "hintEn": "Promise to send it."
+   },
+   {
+    "partner": "Hebt u zelf nog vragen?",
+    "partnerEn": "Do you have any questions yourself?",
+    "expected": [
+     "Ja, wat voor contract biedt u aan?",
+     "Is er een proeftijd?"
+    ],
+    "hintEn": "Ask about the contract or probation period."
+   },
+   {
+    "partner": "Het is eerst een contract voor zes maanden. Ik neem deze week contact met u op.",
+    "partnerEn": "It is a six-month contract at first. I will contact you this week.",
+    "expected": [
+     "Dank u wel, ik hoor graag van u.",
+     "Prima, hartelijk dank en tot ziens."
+    ],
+    "hintEn": "Thank her and close politely."
+   }
+  ]
+ },
+ "exercises": [
+  {
+   "id": "x01",
+   "kind": "listenChoose",
+   "skill": "listening",
+   "tags": [
+    "perfectZijn"
+   ],
+   "prompt": "Listen and choose the answer.",
+   "audioText": "Ben je al gaan solliciteren? Ja, ik heb al vier brieven verstuurd.",
+   "question": "How many letters have been sent?",
+   "options": [
+    "Four",
+    "Two",
+    "Three"
+   ],
+   "correct": 0
+  },
+  {
+   "id": "x02",
+   "kind": "dialogueComplete",
+   "skill": "speaking",
+   "tags": [
+    "perfectHebben",
+    "modalInf"
+   ],
+   "prompt": "Say that you have never had to write a formal letter.",
+   "lines": [
+    {
+     "speaker": "Daan",
+     "nl": "Je kunt toch zelf een formele brief schrijven?"
+    },
+    {
+     "speaker": "Sara",
+     "nl": "___"
+    },
+    {
+     "speaker": "Daan",
+     "nl": "Dan help ik je."
+    }
+   ],
+   "gapIndex": 1,
+   "answers": [
+    "Ik heb nooit een formele brief hoeven schrijven.",
+    "Ik heb nog nooit een formele brief hoeven schrijven.",
+    "Ik heb nooit een formele brief hoeven te schrijven.",
+    "Ik heb nog nooit een formele brief hoeven te schrijven.",
+    "Ik heb nooit een formele brief moeten schrijven.",
+    "Ik heb nog nooit een formele brief moeten schrijven."
+   ]
+  },
+  {
+   "id": "x03",
+   "kind": "wordOrder",
+   "skill": "grammar",
+   "tags": [
+    "perfectZijn"
+   ],
+   "prompt": "Put the words in the right order.",
+   "tiles": [
+    "Ben",
+    "je",
+    "al",
+    "gaan",
+    "solliciteren?"
+   ],
+   "en": "Have you started applying yet?",
+   "answers": [
+    "Ben je al gaan solliciteren?"
+   ]
+  },
+  {
+   "id": "x04",
+   "kind": "listenChoose",
+   "skill": "listening",
+   "tags": [
+    "perfectHebben"
+   ],
+   "prompt": "Listen and choose the answer.",
+   "audioText": "Ik heb vorig jaar ook drie maanden moeten zoeken.",
+   "question": "What happened?",
+   "options": [
+    "The speaker had to search for three months",
+    "The speaker wanted to quit after three months",
+    "The speaker worked for three months"
+   ],
+   "correct": 0
+  },
+  {
+   "id": "x05",
+   "kind": "gapFill",
+   "skill": "grammar",
+   "tags": [
+    "perfectHebben"
+   ],
+   "prompt": "Fill in the verb \"zoeken\" in the right form.",
+   "text": "Ik heb vorig jaar drie maanden moeten ___.",
+   "gaps": [
+    [
+     "zoeken"
+    ]
+   ],
+   "en": "Last year I had to search for three months."
+  },
+  {
+   "id": "x06",
+   "kind": "gapFill",
+   "skill": "grammar",
+   "tags": [
+    "perfectHebben",
+    "modalInf"
+   ],
+   "prompt": "Fill in the second part of \"aflopen\".",
+   "text": "Mijn contract loopt in mei ___.",
+   "gaps": [
+    [
+     "af"
+    ]
+   ],
+   "en": "My contract ends in May."
+  },
+  {
+   "id": "x07",
+   "kind": "wordOrder",
+   "skill": "grammar",
+   "tags": [
+    "perfectHebben"
+   ],
+   "prompt": "Put the words in the right order.",
+   "tiles": [
+    "Ik",
+    "heb",
+    "al",
+    "vier",
+    "brieven",
+    "verstuurd."
+   ],
+   "en": "I have already sent four letters.",
+   "answers": [
+    "Ik heb al vier brieven verstuurd."
+   ]
+  },
+  {
+   "id": "x08",
+   "kind": "dialogueComplete",
+   "skill": "speaking",
+   "tags": [
+    "perfectHebben"
+   ],
+   "prompt": "Tell Daan that you have not found anything yet.",
+   "lines": [
+    {
+     "speaker": "Daan",
+     "nl": "Heb je al een nieuwe baan?"
+    },
+    {
+     "speaker": "Sara",
+     "nl": "___"
+    },
+    {
+     "speaker": "Daan",
+     "nl": "Dat komt wel goed."
+    }
+   ],
+   "gapIndex": 1,
+   "answers": [
+    "Nee, ik heb nog niets gevonden.",
+    "Nee, ik heb nog niks gevonden.",
+    "Nee, nog niet. Ik heb nog niets gevonden.",
+    "Nee, ik heb nog geen baan gevonden.",
+    "Nee, ik heb nog geen nieuwe baan gevonden."
+   ]
+  },
+  {
+   "id": "x09",
+   "kind": "dictation",
+   "skill": "listening",
+   "tags": [
+    "perfectHebben"
+   ],
+   "prompt": "Listen and type what you hear.",
+   "audioText": "Ik ben twee keer afgewezen.",
+   "answers": [
+    "Ik ben twee keer afgewezen."
+   ]
+  },
+  {
+   "id": "x10",
+   "kind": "shadowing",
+   "skill": "speaking",
+   "tags": [
+    "perfectHebben"
+   ],
+   "prompt": "Listen, repeat aloud and compare.",
+   "text": "Ik heb vorig jaar ook drie maanden moeten zoeken.",
+   "en": "I had to search for three months last year too.",
+   "focus": "Keep moeten zoeken together as one unit."
+  },
+  {
+   "id": "x11",
+   "kind": "multipleChoice",
+   "skill": "reading",
+   "tags": [
+    "wordChoice"
+   ],
+   "prompt": "Choose the best answer.",
+   "question": "What is a „proeftijd”?",
+   "options": [
+    "A probation period",
+    "A salary step",
+    "A trial letter"
+   ],
+   "correct": 0
+  },
+  {
+   "id": "x12",
+   "kind": "multipleChoice",
+   "skill": "reading",
+   "tags": [
+    "wordChoice"
+   ],
+   "prompt": "Choose the best answer.",
+   "question": "Which word means \"employer\"?",
+   "options": [
+    "de werkgever",
+    "de werknemer",
+    "het uitzendbureau",
+    "de uitkering"
+   ],
+   "correct": 0
+  },
+  {
+   "id": "x13",
+   "kind": "gapFill",
+   "skill": "grammar",
+   "tags": [
+    "wordChoice"
+   ],
+   "prompt": "Fill the gap.",
+   "hint": "to apply",
+   "text": "Ik wil graag naar die functie ___.",
+   "gaps": [
+    [
+     "solliciteren"
+    ]
+   ],
+   "en": "I would like to apply for that position."
+  },
+  {
+   "id": "x14",
+   "kind": "gapFill",
+   "skill": "grammar",
+   "tags": [
+    "article"
+   ],
+   "prompt": "de or het?",
+   "text": "___ salaris hangt af van uw ervaring.",
+   "gaps": [
+    [
+     "Het"
+    ]
+   ],
+   "en": "The salary depends on your experience."
+  },
+  {
+   "id": "x15",
+   "kind": "gapFill",
+   "skill": "grammar",
+   "tags": [
+    "wordChoice"
+   ],
+   "prompt": "Fill the gap.",
+   "text": "Ik heb vier jaar ___ in de zorg.",
+   "gaps": [
+    [
+     "ervaring",
+     "werkervaring"
+    ]
+   ],
+   "en": "I have four years’ experience in care."
+  },
+  {
+   "id": "x16",
+   "kind": "gapFill",
+   "skill": "grammar",
+   "tags": [
+    "plural"
+   ],
+   "prompt": "Fill in the plural of \"vaardigheid\".",
+   "text": "Noem drie ___ in je cv.",
+   "gaps": [
+    [
+     "vaardigheden"
+    ]
+   ],
+   "en": "Mention three skills in your CV."
+  },
+  {
+   "id": "x17",
+   "kind": "gapFill",
+   "skill": "grammar",
+   "tags": [
+    "wordChoice",
+    "prepositions"
+   ],
+   "prompt": "Fill in the preposition.",
+   "text": "U beschikt ___ goede computervaardigheden.",
+   "gaps": [
+    [
+     "over"
+    ]
+   ],
+   "en": "You have good computer skills."
+  },
+  {
+   "id": "x18",
+   "kind": "conjugate",
+   "skill": "grammar",
+   "tags": [
+    "perfectHebben",
+    "participle"
+   ],
+   "prompt": "Give the right form of the verb.",
+   "verb": "afwijzen",
+   "subject": "zij (ze, plural)",
+   "tense": "perfect",
+   "sentence": "Ze ___ mijn sollicitatie ___.",
+   "answers": [
+    "hebben afgewezen"
+   ]
+  },
+  {
+   "id": "x19",
+   "kind": "conjugate",
+   "skill": "grammar",
+   "tags": [
+    "perfectZijn",
+    "participle"
+   ],
+   "prompt": "Give the right form of the verb.",
+   "verb": "aflopen",
+   "subject": "het contract",
+   "tense": "perfect",
+   "sentence": "Het contract ___ in mei ___.",
+   "answers": [
+    "is afgelopen"
+   ]
+  },
+  {
+   "id": "x20",
+   "kind": "translate",
+   "skill": "writing",
+   "tags": [
+    "wordChoice"
+   ],
+   "prompt": "Translate into Dutch.",
+   "en": "I am available from March.",
+   "answers": [
+    "Ik ben vanaf maart beschikbaar.",
+    "Vanaf maart ben ik beschikbaar.",
+    "Ik ben beschikbaar vanaf maart."
+   ]
+  },
+  {
+   "id": "x21",
+   "kind": "minimalPair",
+   "skill": "listening",
+   "tags": [
+    "pronunciation"
+   ],
+   "prompt": "Which word do you hear?",
+   "pair": [
+    "baan",
+    "ban"
+   ],
+   "say": 0,
+   "focus": "Long aa in baan versus short a."
+  },
+  {
+   "id": "x22",
+   "kind": "minimalPair",
+   "skill": "listening",
+   "tags": [
+    "pronunciation"
+   ],
+   "prompt": "Which word do you hear?",
+   "pair": [
+    "week",
+    "wek"
+   ],
+   "say": 0,
+   "focus": "Long ee versus short e."
+  },
+  {
+   "id": "x23",
+   "kind": "conjugate",
+   "skill": "grammar",
+   "tags": [
+    "perfectHebben",
+    "modalInf"
+   ],
+   "prompt": "Give the right form of the verb.",
+   "verb": "moeten wachten",
+   "subject": "ik",
+   "tense": "perfect",
+   "sentence": "Ik ___ lang ___.",
+   "answers": [
+    "heb moeten wachten"
+   ]
+  },
+  {
+   "id": "x24",
+   "kind": "conjugate",
+   "skill": "grammar",
+   "tags": [
+    "perfectHebben",
+    "modalInf"
+   ],
+   "prompt": "Give the right form of the verb.",
+   "verb": "kunnen komen",
+   "subject": "hij",
+   "tense": "perfect",
+   "sentence": "Hij ___ niet ___.",
+   "answers": [
+    "heeft kunnen komen"
+   ]
+  },
+  {
+   "id": "x25",
+   "kind": "conjugate",
+   "skill": "grammar",
+   "tags": [
+    "perfectHebben",
+    "modalInf"
+   ],
+   "prompt": "Give the right form of the verb.",
+   "verb": "mogen werken",
+   "subject": "wij",
+   "tense": "perfect",
+   "sentence": "Wij ___ daar niet ___.",
+   "answers": [
+    "hebben mogen werken"
+   ]
+  },
+  {
+   "id": "x26",
+   "kind": "gapFill",
+   "skill": "grammar",
+   "tags": [
+    "perfectHebben",
+    "modalInf"
+   ],
+   "prompt": "Fill in the right form of \"kunnen\".",
+   "text": "Ze heeft niet ___ solliciteren.",
+   "gaps": [
+    [
+     "kunnen"
+    ]
+   ],
+   "en": "She wasn’t able to apply."
+  },
+  {
+   "id": "x27",
+   "kind": "gapFill",
+   "skill": "grammar",
+   "tags": [
+    "perfectHebben"
+   ],
+   "prompt": "Fill in the right form of \"willen\" (no other verb follows).",
+   "text": "Ik heb dat nooit ___.",
+   "gaps": [
+    [
+     "gewild"
+    ]
+   ],
+   "en": "I never wanted that."
+  },
+  {
+   "id": "x28",
+   "kind": "gapFill",
+   "skill": "grammar",
+   "tags": [
+    "perfectZijn"
+   ],
+   "prompt": "hebben or zijn?",
+   "text": "Ik ___ in januari gaan solliciteren.",
+   "gaps": [
+    [
+     "ben"
+    ]
+   ],
+   "en": "I started applying in January."
+  },
+  {
+   "id": "x29",
+   "kind": "wordOrder",
+   "skill": "grammar",
+   "tags": [
+    "perfectHebben",
+    "modalInf"
+   ],
+   "prompt": "Put the words in the right order.",
+   "tiles": [
+    "Gisteren",
+    "heb",
+    "ik",
+    "moeten",
+    "overwerken."
+   ],
+   "en": "Yesterday I had to work overtime.",
+   "answers": [
+    "Gisteren heb ik moeten overwerken.",
+    "Ik heb gisteren moeten overwerken."
+   ]
+  },
+  {
+   "id": "x30",
+   "kind": "wordOrder",
+   "skill": "grammar",
+   "tags": [
+    "perfectHebben",
+    "verbFinal"
+   ],
+   "prompt": "Put the words in the right order.",
+   "tiles": [
+    "Ik",
+    "ben",
+    "moe",
+    "omdat",
+    "ik",
+    "heb",
+    "moeten",
+    "overwerken."
+   ],
+   "en": "I’m tired because I had to work overtime.",
+   "answers": [
+    "Ik ben moe omdat ik heb moeten overwerken.",
+    "Omdat ik heb moeten overwerken, ben ik moe."
+   ]
+  },
+  {
+   "id": "x31",
+   "kind": "wordOrder",
+   "skill": "grammar",
+   "tags": [
+    "perfectHebben",
+    "modalInf"
+   ],
+   "prompt": "Put the words in the right order.",
+   "tiles": [
+    "Ik",
+    "heb",
+    "mijn",
+    "brief",
+    "laten",
+    "controleren."
+   ],
+   "en": "I had my letter checked.",
+   "answers": [
+    "Ik heb mijn brief laten controleren."
+   ]
+  },
+  {
+   "id": "x32",
+   "kind": "wordOrder",
+   "skill": "grammar",
+   "tags": [
+    "politeRegister",
+    "inversion"
+   ],
+   "prompt": "Put the words in the right order.",
+   "tiles": [
+    "Graag",
+    "licht",
+    "ik",
+    "mijn",
+    "sollicitatie",
+    "toe."
+   ],
+   "en": "I would like to explain my application.",
+   "answers": [
+    "Graag licht ik mijn sollicitatie toe.",
+    "Ik licht mijn sollicitatie graag toe."
+   ]
+  },
+  {
+   "id": "x33",
+   "kind": "transform",
+   "skill": "grammar",
+   "tags": [
+    "perfectHebben",
+    "modalInf"
+   ],
+   "prompt": "Rewrite in the perfect tense.",
+   "source": "Ik moet lang zoeken.",
+   "answers": [
+    "Ik heb lang moeten zoeken."
+   ]
+  },
+  {
+   "id": "x34",
+   "kind": "transform",
+   "skill": "grammar",
+   "tags": [
+    "perfectHebben",
+    "modalInf"
+   ],
+   "prompt": "Rewrite in the perfect tense.",
+   "source": "Hij kan niet komen.",
+   "answers": [
+    "Hij heeft niet kunnen komen."
+   ]
+  },
+  {
+   "id": "x35",
+   "kind": "transform",
+   "skill": "grammar",
+   "tags": [
+    "perfectHebben",
+    "verbFinal"
+   ],
+   "prompt": "Start with \"Ik denk dat\".",
+   "source": "Ze heeft moeten overwerken.",
+   "answers": [
+    "Ik denk dat ze heeft moeten overwerken.",
+    "Ik denk dat zij heeft moeten overwerken."
+   ]
+  },
+  {
+   "id": "x36",
+   "kind": "transform",
+   "skill": "grammar",
+   "tags": [
+    "politeRegister"
+   ],
+   "prompt": "Make it formal (use u).",
+   "source": "Kun je mij je telefoonnummer geven?",
+   "answers": [
+    "Kunt u mij uw telefoonnummer geven?",
+    "Kunt u me uw telefoonnummer geven?",
+    "Kan u mij uw telefoonnummer geven?",
+    "Zou u mij uw telefoonnummer kunnen geven?"
+   ]
+  },
+  {
+   "id": "x37",
+   "kind": "errorSpot",
+   "skill": "grammar",
+   "tags": [
+    "perfectHebben",
+    "modalInf"
+   ],
+   "prompt": "One thing is wrong. Write the sentence correctly.",
+   "sentence": "Ik heb lang gemoeten wachten.",
+   "wrong": "gemoeten",
+   "answers": [
+    "Ik heb lang moeten wachten."
+   ],
+   "why": "With a second verb the modal stays an infinitive."
+  },
+  {
+   "id": "x38",
+   "kind": "errorSpot",
+   "skill": "grammar",
+   "tags": [
+    "perfectHebben",
+    "modalInf"
+   ],
+   "prompt": "One thing is wrong. Write the sentence correctly.",
+   "sentence": "We hebben niet komen kunnen.",
+   "wrong": "komen kunnen",
+   "answers": [
+    "We hebben niet kunnen komen."
+   ],
+   "why": "The modal comes before the main verb."
+  },
+  {
+   "id": "x39",
+   "kind": "errorSpot",
+   "skill": "grammar",
+   "tags": [
+    "perfectZijn"
+   ],
+   "prompt": "One thing is wrong. Write the sentence correctly.",
+   "sentence": "Daarna heeft ze gaan studeren.",
+   "wrong": "heeft",
+   "answers": [
+    "Daarna is ze gaan studeren."
+   ],
+   "why": "gaan takes zijn."
+  },
+  {
+   "id": "x40",
+   "kind": "errorSpot",
+   "skill": "grammar",
+   "tags": [
+    "politeRegister"
+   ],
+   "prompt": "One thing is wrong. Write the sentence correctly.",
+   "sentence": "Geachte mevrouw Smit, Graag hoor ik van je.",
+   "wrong": "je",
+   "answers": [
+    "Geachte mevrouw Smit, Graag hoor ik van u."
+   ],
+   "why": "A formal letter uses u."
+  },
+  {
+   "id": "x41",
+   "kind": "errorSpot",
+   "skill": "grammar",
+   "tags": [
+    "politeRegister",
+    "inversion"
+   ],
+   "prompt": "One thing is wrong. Write the sentence correctly.",
+   "sentence": "Naar aanleiding van uw vacature ik solliciteer naar de functie van planner.",
+   "wrong": "ik solliciteer",
+   "answers": [
+    "Naar aanleiding van uw vacature solliciteer ik naar de functie van planner."
+   ],
+   "why": "The opening phrase is one element, so the verb comes next."
+  },
+  {
+   "id": "x42",
+   "kind": "multipleChoice",
+   "skill": "reading",
+   "tags": [
+    "wordChoice"
+   ],
+   "prompt": "Choose the best answer.",
+   "question": "The advert says: „Daarna kunnen we het contract verlengen.” What does this mean?",
+   "options": [
+    "The contract may be extended",
+    "The contract will end for sure",
+    "The salary will rise"
+   ],
+   "correct": 0
+  },
+  {
+   "id": "x43",
+   "kind": "multipleChoice",
+   "skill": "reading",
+   "tags": [
+    "politeRegister"
+   ],
+   "prompt": "Choose the best answer.",
+   "question": "Which opening is right for a formal letter to an unknown person?",
+   "options": [
+    "Geachte heer/mevrouw,",
+    "Lieve allemaal,",
+    "Hoi daar,"
+   ],
+   "correct": 0
+  },
+  {
+   "id": "x44",
+   "kind": "listenChoose",
+   "skill": "listening",
+   "tags": [
+    "politeRegister"
+   ],
+   "prompt": "Listen and choose the answer.",
+   "audioText": "Heeft u vragen over de functie? Belt u dan gerust met mevrouw Smit, tussen negen en twaalf uur.",
+   "question": "When can you call?",
+   "options": [
+    "Between nine and twelve",
+    "After twelve",
+    "Only on Friday"
+   ],
+   "correct": 0
+  },
+  {
+   "id": "x45",
+   "kind": "listenChoose",
+   "skill": "listening",
+   "tags": [
+    "perfectHebben"
+   ],
+   "prompt": "Listen and choose the answer.",
+   "audioText": "Toen mijn collega ziek was, heb ik het rooster moeten maken.",
+   "question": "What did the speaker have to do?",
+   "options": [
+    "Make the schedule",
+    "Call the doctor",
+    "Stay at home"
+   ],
+   "correct": 0
+  },
+  {
+   "id": "x46",
+   "kind": "dictation",
+   "skill": "listening",
+   "tags": [
+    "perfectHebben"
+   ],
+   "prompt": "Listen and type what you hear.",
+   "audioText": "Ik heb mijn diploma laten erkennen.",
+   "answers": [
+    "Ik heb mijn diploma laten erkennen."
+   ]
+  },
+  {
+   "id": "x47",
+   "kind": "dictation",
+   "skill": "listening",
+   "tags": [
+    "politeRegister"
+   ],
+   "prompt": "Listen and type what you hear.",
+   "audioText": "Ik hoor graag van u.",
+   "answers": [
+    "Ik hoor graag van u."
+   ]
+  },
+  {
+   "id": "x48",
+   "kind": "gapFill",
+   "skill": "grammar",
+   "tags": [
+    "politeRegister"
+   ],
+   "prompt": "Open the formal letter.",
+   "text": "___ mevrouw De Vries,",
+   "gaps": [
+    [
+     "Geachte",
+     "Beste"
+    ]
+   ],
+   "en": "Dear Mrs De Vries,"
+  },
+  {
+   "id": "x49",
+   "kind": "gapFill",
+   "skill": "grammar",
+   "tags": [
+    "politeRegister"
+   ],
+   "prompt": "Fill in the formal possessive.",
+   "text": "In afwachting van ___ reactie.",
+   "gaps": [
+    [
+     "uw"
+    ]
+   ],
+   "en": "Looking forward to your reply."
+  },
+  {
+   "id": "x50",
+   "kind": "wordOrder",
+   "skill": "grammar",
+   "tags": [
+    "politeRegister"
+   ],
+   "prompt": "Put the words in the right order.",
+   "tiles": [
+    "Met",
+    "vriendelijke",
+    "groet,",
+    "Sara",
+    "Ahmadi"
+   ],
+   "en": "Kind regards, Sara Ahmadi",
+   "answers": [
+    "Met vriendelijke groet, Sara Ahmadi"
+   ]
+  },
+  {
+   "id": "x51",
+   "kind": "dialogueComplete",
+   "skill": "speaking",
+   "tags": [
+    "politeRegister"
+   ],
+   "prompt": "Ask formally when the interviews are.",
+   "lines": [
+    {
+     "speaker": "Sara",
+     "nl": "___"
+    },
+    {
+     "speaker": "Mevrouw Smit",
+     "nl": "In de week van 22 maart."
+    }
+   ],
+   "gapIndex": 0,
+   "answers": [
+    "Kunt u mij vertellen wanneer de gesprekken zijn?",
+    "Wanneer zijn de gesprekken?",
+    "Mag ik vragen wanneer de gesprekken zijn?",
+    "Weet u wanneer de gesprekken zijn?",
+    "Wanneer vinden de gesprekken plaats?",
+    "Kunt u mij vertellen wanneer de gesprekken plaatsvinden?",
+    "Kunt u me vertellen wanneer de gesprekken zijn?",
+    "Zou u mij kunnen vertellen wanneer de gesprekken zijn?"
+   ]
+  },
+  {
+   "id": "x52",
+   "kind": "dictation",
+   "skill": "listening",
+   "tags": [
+    "perfectHebben"
+   ],
+   "prompt": "Listen and type what you hear.",
+   "audioText": "Wij hebben drie weken moeten wachten.",
+   "answers": [
+    "Wij hebben drie weken moeten wachten."
+   ]
+  },
+  {
+   "id": "x53",
+   "kind": "wordOrder",
+   "skill": "grammar",
+   "tags": [
+    "politeRegister"
+   ],
+   "prompt": "Put the words in the right order.",
+   "tiles": [
+    "In",
+    "afwachting",
+    "van",
+    "uw",
+    "reactie."
+   ],
+   "en": "Looking forward to your reply.",
+   "answers": [
+    "In afwachting van uw reactie."
+   ]
+  },
+  {
+   "id": "x54",
+   "kind": "translate",
+   "skill": "writing",
+   "tags": [
+    "perfectHebben",
+    "modalInf"
+   ],
+   "prompt": "Translate into Dutch.",
+   "en": "I have had to search for a long time.",
+   "answers": [
+    "Ik heb lang moeten zoeken."
+   ]
+  },
+  {
+   "id": "x55",
+   "kind": "translate",
+   "skill": "writing",
+   "tags": [
+    "perfectHebben",
+    "modalInf"
+   ],
+   "prompt": "Translate into Dutch.",
+   "en": "He could not come.",
+   "answers": [
+    "Hij heeft niet kunnen komen.",
+    "Hij kon niet komen."
+   ]
+  },
+  {
+   "id": "x56",
+   "kind": "translate",
+   "skill": "writing",
+   "tags": [
+    "perfectZijn"
+   ],
+   "prompt": "Translate into Dutch.",
+   "en": "She has started working.",
+   "answers": [
+    "Ze is gaan werken.",
+    "Zij is gaan werken.",
+    "Ze is begonnen met werken.",
+    "Zij is begonnen met werken.",
+    "Ze is begonnen te werken.",
+    "Zij is begonnen te werken."
+   ]
+  },
+  {
+   "id": "x57",
+   "kind": "translate",
+   "skill": "writing",
+   "tags": [
+    "politeRegister"
+   ],
+   "prompt": "Translate into Dutch.",
+   "en": "I would like to apply for this position.",
+   "answers": [
+    "Ik wil graag naar deze functie solliciteren.",
+    "Ik wil graag solliciteren naar deze functie.",
+    "Graag solliciteer ik naar deze functie.",
+    "Ik zou graag naar deze functie willen solliciteren.",
+    "Ik zou graag willen solliciteren naar deze functie.",
+    "Ik solliciteer graag naar deze functie.",
+    "Ik zou graag naar deze functie solliciteren.",
+    "Ik zou graag solliciteren naar deze functie.",
+    "Ik wil graag op deze functie solliciteren.",
+    "Ik wil graag solliciteren op deze functie."
+   ]
+  },
+  {
+   "id": "x58",
+   "kind": "translate",
+   "skill": "writing",
+   "tags": [
+    "politeRegister"
+   ],
+   "prompt": "Translate into Dutch.",
+   "en": "Can you send me your CV? (formal)",
+   "answers": [
+    "Kunt u mij uw cv sturen?",
+    "Kunt u me uw cv sturen?",
+    "Kunt u mij uw cv toesturen?",
+    "Kunt u me uw cv toesturen?",
+    "Kunt u uw cv naar mij sturen?",
+    "Zou u mij uw cv kunnen sturen?",
+    "Kan u mij uw cv sturen?"
+   ]
+  },
+  {
+   "id": "x59",
+   "kind": "shadowing",
+   "skill": "speaking",
+   "tags": [
+    "politeRegister"
+   ],
+   "prompt": "Listen, repeat aloud and compare.",
+   "text": "Ik zou graag met u kennismaken.",
+   "en": "I would very much like to meet you.",
+   "focus": "zou and graag; keep u clear."
+  },
+  {
+   "id": "x60",
+   "kind": "shadowing",
+   "skill": "speaking",
+   "tags": [
+    "perfectHebben",
+    "modalInf"
+   ],
+   "prompt": "Listen, repeat aloud and compare.",
+   "text": "Ik heb daar nooit mogen werken.",
+   "en": "I was never allowed to work there.",
+   "focus": "Dutch g in mogen; w in werken."
+  },
+  {
+   "id": "x61",
+   "kind": "speakAnswer",
+   "skill": "speaking",
+   "tags": [
+    "perfectHebben"
+   ],
+   "prompt": "Answer aloud in Dutch.",
+   "hint": "Ik heb … moeten …",
+   "question": "Wat heb je in je vorige baan moeten doen?",
+   "questionEn": "What did you have to do in your previous job?",
+   "answers": [
+    "Ik heb veel e-mails moeten beantwoorden.",
+    "Ik heb klanten moeten helpen.",
+    "Ik heb het rooster moeten maken."
+   ]
+  },
+  {
+   "id": "x62",
+   "kind": "speakAnswer",
+   "skill": "speaking",
+   "tags": [
+    "politeRegister"
+   ],
+   "prompt": "Answer aloud in Dutch.",
+   "question": "Waarom bent u geschikt voor deze functie?",
+   "questionEn": "Why are you suitable for this position?",
+   "answers": [
+    "Ik ben geschikt omdat ik nauwkeurig werk.",
+    "Ik heb veel ervaring en ik ben gemotiveerd."
+   ]
+  },
+  {
+   "id": "x63",
+   "kind": "speakAnswer",
+   "skill": "speaking",
+   "tags": [
+    "perfectHebben"
+   ],
+   "prompt": "Answer aloud in Dutch.",
+   "question": "Heb je ooit lang op iets moeten wachten?",
+   "questionEn": "Have you ever had to wait a long time for something?",
+   "answers": [
+    "Ja, ik heb lang op mijn diploma moeten wachten.",
+    "Ja, ik heb een jaar op een huis moeten wachten."
+   ]
+  },
+  {
+   "id": "x64",
+   "kind": "transform",
+   "skill": "grammar",
+   "tags": [
+    "indirectSpeech"
+   ],
+   "prompt": "Start with \"Daan zegt dat\".",
+   "source": "Ik heb ook moeten zoeken.",
+   "answers": [
+    "Daan zegt dat hij ook heeft moeten zoeken."
+   ]
+  },
+  {
+   "id": "x65",
+   "kind": "gapFill",
+   "skill": "grammar",
+   "tags": [
+    "reflexive"
+   ],
+   "prompt": "Fill the gap.",
+   "text": "Ik verheug ___ op het gesprek.",
+   "gaps": [
+    [
+     "me",
+     "mij"
+    ]
+   ],
+   "en": "I’m looking forward to the interview."
+  },
+  {
+   "id": "x66",
+   "kind": "gapFill",
+   "skill": "grammar",
+   "tags": [
+    "subordinators"
+   ],
+   "prompt": "Fill the gap.",
+   "text": "Weet u ___ de functie nog beschikbaar is?",
+   "gaps": [
+    [
+     "of"
+    ]
+   ],
+   "en": "Do you know whether the position is still available?"
+  },
+  {
+   "id": "x67",
+   "kind": "wordOrder",
+   "skill": "grammar",
+   "tags": [
+    "omdatWant",
+    "verbFinal"
+   ],
+   "prompt": "Put the words in the right order.",
+   "tiles": [
+    "Ik",
+    "solliciteer",
+    "omdat",
+    "mijn",
+    "contract",
+    "afloopt."
+   ],
+   "en": "I’m applying because my contract is ending.",
+   "answers": [
+    "Ik solliciteer omdat mijn contract afloopt.",
+    "Omdat mijn contract afloopt, solliciteer ik."
+   ]
+  },
+  {
+   "id": "x68",
+   "kind": "gapFill",
+   "skill": "grammar",
+   "tags": [
+    "modalParticles"
+   ],
+   "prompt": "Fill in a particle that softens the request.",
+   "text": "Stuur je brief maar ___ op, dan kijk ik ernaar.",
+   "gaps": [
+    [
+     "even"
+    ]
+   ],
+   "en": "Just send your letter and I’ll have a look."
+  }
+ ],
+ "unitTest": [
+  "x04",
+  "x08",
+  "x10",
+  "x11",
+  "x18",
+  "x23",
+  "x26",
+  "x28",
+  "x29",
+  "x32",
+  "x33",
+  "x36",
+  "x37",
+  "x40",
+  "x42",
+  "x45",
+  "x47",
+  "x54",
+  "x55",
+  "x57",
+  "x61",
+  "x62",
+  "x64"
+ ],
+ "lessons": [
+  {
+   "id": "les-1",
+   "type": "dialogue",
+   "title": "Sara’s job hunt",
+   "estMinutes": 12,
+   "steps": [
+    "d-main",
+    "x01",
+    "x02",
+    "x03",
+    "x04",
+    "x05",
+    "x06",
+    "x07",
+    "x08",
+    "x09",
+    "x10"
+   ]
+  },
+  {
+   "id": "les-2",
+   "type": "words",
+   "title": "Words for jobs and applications",
+   "estMinutes": 12,
+   "steps": [
+    "x11",
+    "x12",
+    "x13",
+    "x14",
+    "x15",
+    "x16",
+    "x17",
+    "x18",
+    "x19",
+    "x20",
+    "x21",
+    "x22"
+   ]
+  },
+  {
+   "id": "les-3",
+   "type": "grammar",
+   "title": "Heeft moeten werken and formal style",
+   "estMinutes": 15,
+   "steps": [
+    "g-modalperfect",
+    "g-formal",
+    "x23",
+    "x24",
+    "x25",
+    "x26",
+    "x27",
+    "x28",
+    "x29",
+    "x30",
+    "x31",
+    "x32",
+    "x33",
+    "x34",
+    "x35",
+    "x36",
+    "x37",
+    "x38",
+    "x39",
+    "x40",
+    "x41"
+   ]
+  },
+  {
+   "id": "les-4",
+   "type": "readListen",
+   "title": "The advert and the letter",
+   "estMinutes": 15,
+   "steps": [
+    "r-vacature",
+    "r-brief",
+    "x42",
+    "x43",
+    "x44",
+    "x45",
+    "x46",
+    "x47",
+    "x48",
+    "x49",
+    "x50",
+    "x51",
+    "x52",
+    "x53"
+   ]
+  },
+  {
+   "id": "les-5",
+   "type": "write",
+   "title": "Write your application",
+   "estMinutes": 15,
+   "steps": [
+    "x54",
+    "x55",
+    "x56",
+    "x57",
+    "x58",
+    "w-brief"
+   ]
+  },
+  {
+   "id": "les-6",
+   "type": "speak",
+   "title": "Call the agency",
+   "estMinutes": 12,
+   "steps": [
+    "rp-bureau",
+    "x59",
+    "x60",
+    "x61",
+    "x62",
+    "x63"
+   ]
+  },
+  {
+   "id": "les-7",
+   "type": "review",
+   "title": "Review",
+   "estMinutes": 10,
+   "steps": [
+    "x64",
+    "x65",
+    "x66",
+    "x67",
+    "x68"
+   ]
+  }
+ ],
+ "faNotes": [
+  {
+   "topic": "Two infinitives",
+   "note": "Dutch ik heb moeten werken has no Persian parallel: do not add ge- to the modal. Think of moeten werken as one block at the end."
+  },
+  {
+   "topic": "Direct style",
+   "note": "Dutch application letters are short and concrete. Long Persian-style compliments to the reader sound unusual."
+  }
+ ]
+}

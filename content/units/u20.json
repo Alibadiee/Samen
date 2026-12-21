@@ -1,0 +1,2422 @@
+{
+ "id": "u20",
+ "number": 20,
+ "level": "A2.2",
+ "title": "Plans and the future",
+ "titleNl": "Plannen en de toekomst",
+ "scenario": "At the end of the year Ali, Sara and Daan talk about plans: courses, exams, a new job, travel and good resolutions.",
+ "canDo": [
+  {
+   "id": "cd-1",
+   "skill": "speaking",
+   "text": "Can talk about plans, hopes and intentions for the coming year."
+  },
+  {
+   "id": "cd-2",
+   "skill": "speaking",
+   "text": "Can make a promise or a prediction and say how sure you are."
+  },
+  {
+   "id": "cd-3",
+   "skill": "listening",
+   "text": "Can follow a conversation about what people are going to do."
+  },
+  {
+   "id": "cd-4",
+   "skill": "reading",
+   "text": "Can understand a short text about New Year's resolutions and plans."
+  },
+  {
+   "id": "cd-5",
+   "skill": "writing",
+   "text": "Can write an informal message about future plans and ask about someone else's."
+  },
+  {
+   "id": "cd-6",
+   "skill": "grammar",
+   "text": "Can use gaan, zullen and dat-clauses to talk about the future."
+  }
+ ],
+ "lexicon": [
+  {
+   "id": "l-niveau",
+   "lemma": "niveau",
+   "pos": "noun",
+   "article": "het",
+   "plural": "niveaus",
+   "en": "level",
+   "example": {
+    "nl": "Ik wil niveau B1 halen.",
+    "en": "I want to reach level B1."
+   },
+   "fa": "سطح"
+  },
+  {
+   "id": "l-kans",
+   "lemma": "kans",
+   "pos": "noun",
+   "article": "de",
+   "plural": "kansen",
+   "en": "chance",
+   "example": {
+    "nl": "Met een diploma heb je meer kans op werk.",
+    "en": "With a diploma you have a better chance of work."
+   },
+   "fa": "شانس، فرصت"
+  },
+  {
+   "id": "l-roken",
+   "lemma": "roken",
+   "pos": "verb",
+   "verb": {
+    "present3": "rookt",
+    "pastSg": "rookte",
+    "pastPl": "rookten",
+    "participle": "gerookt",
+    "aux": "hebben",
+    "irregular": false
+   },
+   "en": "to smoke",
+   "example": {
+    "nl": "Hij rookt niet meer.",
+    "en": "He doesn't smoke any more."
+   },
+   "fa": "سیگار کشیدن"
+  },
+  {
+   "id": "l-nieuwjaar",
+   "lemma": "nieuwjaar",
+   "pos": "noun",
+   "article": "het",
+   "en": "New Year",
+   "example": {
+    "nl": "Met nieuwjaar maken mensen voornemens.",
+    "en": "At New Year people make resolutions."
+   },
+   "fa": "سال نو"
+  },
+  {
+   "id": "l-doorgaan",
+   "lemma": "doorgaan",
+   "pos": "verb",
+   "verb": {
+    "present3": "gaat door",
+    "pastSg": "ging door",
+    "pastPl": "gingen door",
+    "participle": "doorgegaan",
+    "aux": "zijn",
+    "irregular": true,
+    "separablePrefix": "door"
+   },
+   "en": "to continue",
+   "example": {
+    "nl": "Ga zo door!",
+    "en": "Keep it up!"
+   },
+   "fa": "ادامه دادن"
+  },
+  {
+   "id": "l-mislukken",
+   "lemma": "mislukken",
+   "pos": "verb",
+   "verb": {
+    "present3": "mislukt",
+    "pastSg": "mislukte",
+    "pastPl": "mislukten",
+    "participle": "mislukt",
+    "aux": "zijn",
+    "irregular": false
+   },
+   "en": "to fail, to go wrong",
+   "example": {
+    "nl": "Het plan is mislukt.",
+    "en": "The plan failed."
+   },
+   "fa": "شکست خوردن"
+  },
+  {
+   "id": "l-toekomst",
+   "lemma": "toekomst",
+   "pos": "noun",
+   "article": "de",
+   "en": "future",
+   "example": {
+    "nl": "Wat zijn je plannen voor de toekomst?",
+    "en": "What are your plans for the future?"
+   },
+   "fa": "آینده"
+  },
+  {
+   "id": "l-plan",
+   "lemma": "plan",
+   "pos": "noun",
+   "article": "het",
+   "plural": "plannen",
+   "en": "plan",
+   "example": {
+    "nl": "Ik heb een plan voor het nieuwe jaar.",
+    "en": "I have a plan for the new year."
+   },
+   "fa": "برنامه، نقشه"
+  },
+  {
+   "id": "l-van-plan-zijn",
+   "lemma": "van plan zijn",
+   "pos": "phrase",
+   "en": "to intend to",
+   "example": {
+    "nl": "Ik ben van plan om meer te sporten.",
+    "en": "I intend to exercise more."
+   },
+   "fa": "قصد داشتن",
+   "note": "van plan zijn (om) te + infinitive"
+  },
+  {
+   "id": "l-voornemen",
+   "lemma": "voornemen",
+   "pos": "noun",
+   "article": "het",
+   "plural": "voornemens",
+   "en": "resolution, intention",
+   "example": {
+    "nl": "Mijn goede voornemen is elke dag Nederlands oefenen.",
+    "en": "My resolution is to practise Dutch every day."
+   },
+   "fa": "تصمیم (سال نو)"
+  },
+  {
+   "id": "l-doel",
+   "lemma": "doel",
+   "pos": "noun",
+   "article": "het",
+   "plural": "doelen",
+   "en": "goal",
+   "example": {
+    "nl": "Mijn doel is niveau B1.",
+    "en": "My goal is level B1."
+   },
+   "fa": "هدف"
+  },
+  {
+   "id": "l-droom",
+   "lemma": "droom",
+   "pos": "noun",
+   "article": "de",
+   "plural": "dromen",
+   "en": "dream",
+   "example": {
+    "nl": "Een eigen bedrijf is mijn droom.",
+    "en": "A business of my own is my dream."
+   },
+   "fa": "رؤیا"
+  },
+  {
+   "id": "l-dromen",
+   "lemma": "dromen",
+   "pos": "verb",
+   "verb": {
+    "present3": "droomt",
+    "pastSg": "droomde",
+    "pastPl": "droomden",
+    "participle": "gedroomd",
+    "aux": "hebben",
+    "irregular": false
+   },
+   "en": "to dream",
+   "example": {
+    "nl": "Ik droom van een huis met een tuin.",
+    "en": "I dream of a house with a garden."
+   },
+   "fa": "خواب دیدن، آرزو داشتن"
+  },
+  {
+   "id": "l-hopen",
+   "lemma": "hopen",
+   "pos": "verb",
+   "verb": {
+    "present3": "hoopt",
+    "pastSg": "hoopte",
+    "pastPl": "hoopten",
+    "participle": "gehoopt",
+    "aux": "hebben",
+    "irregular": false
+   },
+   "en": "to hope",
+   "example": {
+    "nl": "Ik hoop dat ik het examen haal.",
+    "en": "I hope that I pass the exam."
+   },
+   "fa": "امیدوار بودن"
+  },
+  {
+   "id": "l-denken",
+   "lemma": "denken",
+   "pos": "verb",
+   "verb": {
+    "present3": "denkt",
+    "pastSg": "dacht",
+    "pastPl": "dachten",
+    "participle": "gedacht",
+    "aux": "hebben",
+    "irregular": true
+   },
+   "en": "to think",
+   "example": {
+    "nl": "Ik denk dat het gaat lukken.",
+    "en": "I think it is going to work out."
+   },
+   "fa": "فکر کردن"
+  },
+  {
+   "id": "l-lukken",
+   "lemma": "lukken",
+   "pos": "verb",
+   "verb": {
+    "present3": "lukt",
+    "pastSg": "lukte",
+    "pastPl": "lukten",
+    "participle": "gelukt",
+    "aux": "zijn",
+    "irregular": false
+   },
+   "en": "to succeed, to work out",
+   "example": {
+    "nl": "Het is me gelukt!",
+    "en": "I managed it!"
+   },
+   "fa": "موفق شدن",
+   "note": "Impersonal: het lukt mij = I manage."
+  },
+  {
+   "id": "l-halen",
+   "lemma": "halen",
+   "pos": "verb",
+   "verb": {
+    "present3": "haalt",
+    "pastSg": "haalde",
+    "pastPl": "haalden",
+    "participle": "gehaald",
+    "aux": "hebben",
+    "irregular": false
+   },
+   "en": "to fetch; to pass (an exam)",
+   "example": {
+    "nl": "Ze wil volgend jaar haar rijbewijs halen.",
+    "en": "She wants to get her driving licence next year."
+   },
+   "fa": "گرفتن، قبول شدن"
+  },
+  {
+   "id": "l-zakken",
+   "lemma": "zakken",
+   "pos": "verb",
+   "verb": {
+    "present3": "zakt",
+    "pastSg": "zakte",
+    "pastPl": "zakten",
+    "participle": "gezakt",
+    "aux": "zijn",
+    "irregular": false
+   },
+   "en": "to fail (an exam)",
+   "example": {
+    "nl": "Als je zakt, mag je het opnieuw doen.",
+    "en": "If you fail, you may do it again."
+   },
+   "fa": "رد شدن (در امتحان)"
+  },
+  {
+   "id": "l-rijbewijs",
+   "lemma": "rijbewijs",
+   "pos": "noun",
+   "article": "het",
+   "plural": "rijbewijzen",
+   "en": "driving licence",
+   "example": {
+    "nl": "Mijn Iraanse rijbewijs is hier niet meer geldig.",
+    "en": "My Iranian driving licence is no longer valid here."
+   },
+   "fa": "گواهینامه"
+  },
+  {
+   "id": "l-rijles",
+   "lemma": "rijles",
+   "pos": "noun",
+   "article": "de",
+   "plural": "rijlessen",
+   "en": "driving lesson",
+   "example": {
+    "nl": "Volgende week begin ik met rijles.",
+    "en": "Next week I start driving lessons."
+   },
+   "fa": "کلاس رانندگی"
+  },
+  {
+   "id": "l-inburgering",
+   "lemma": "inburgering",
+   "pos": "noun",
+   "article": "de",
+   "en": "civic integration",
+   "example": {
+    "nl": "Voor de inburgering moet je examens doen.",
+    "en": "For civic integration you have to take exams."
+   },
+   "fa": "ادغام اجتماعی"
+  },
+  {
+   "id": "l-solliciteren",
+   "lemma": "solliciteren",
+   "pos": "verb",
+   "verb": {
+    "present3": "solliciteert",
+    "pastSg": "solliciteerde",
+    "pastPl": "solliciteerden",
+    "participle": "gesolliciteerd",
+    "aux": "hebben",
+    "irregular": false
+   },
+   "en": "to apply for a job",
+   "example": {
+    "nl": "Na het examen ga ik solliciteren.",
+    "en": "After the exam I'm going to apply for jobs."
+   },
+   "fa": "درخواست کار دادن"
+  },
+  {
+   "id": "l-bedrijf",
+   "lemma": "bedrijf",
+   "pos": "noun",
+   "article": "het",
+   "plural": "bedrijven",
+   "en": "company, business",
+   "example": {
+    "nl": "Ze wil later een eigen bedrijf beginnen.",
+    "en": "She wants to start her own business later."
+   },
+   "fa": "شرکت"
+  },
+  {
+   "id": "l-vrijwilligerswerk",
+   "lemma": "vrijwilligerswerk",
+   "pos": "noun",
+   "article": "het",
+   "en": "voluntary work",
+   "example": {
+    "nl": "Ik ga vrijwilligerswerk doen in de bibliotheek.",
+    "en": "I'm going to do voluntary work at the library."
+   },
+   "fa": "کار داوطلبانه"
+  },
+  {
+   "id": "l-sparen",
+   "lemma": "sparen",
+   "pos": "verb",
+   "verb": {
+    "present3": "spaart",
+    "pastSg": "spaarde",
+    "pastPl": "spaarden",
+    "participle": "gespaard",
+    "aux": "hebben",
+    "irregular": false
+   },
+   "en": "to save (money)",
+   "example": {
+    "nl": "Wij sparen voor een reis naar Japan.",
+    "en": "We're saving for a trip to Japan."
+   },
+   "fa": "پس‌انداز کردن"
+  },
+  {
+   "id": "l-hypotheek",
+   "lemma": "hypotheek",
+   "pos": "noun",
+   "article": "de",
+   "plural": "hypotheken",
+   "en": "mortgage",
+   "example": {
+    "nl": "Voor een koophuis heb je een hypotheek nodig.",
+    "en": "To buy a house you need a mortgage."
+   },
+   "fa": "وام مسکن"
+  },
+  {
+   "id": "l-koophuis",
+   "lemma": "koophuis",
+   "pos": "noun",
+   "article": "het",
+   "plural": "koophuizen",
+   "en": "owner-occupied house",
+   "example": {
+    "nl": "Over een paar jaar willen we een koophuis.",
+    "en": "In a few years we want to buy our own house."
+   },
+   "fa": "خانهٔ ملکی"
+  },
+  {
+   "id": "l-veranderen",
+   "lemma": "veranderen",
+   "pos": "verb",
+   "verb": {
+    "present3": "verandert",
+    "pastSg": "veranderde",
+    "pastPl": "veranderden",
+    "participle": "veranderd",
+    "aux": "hebben/zijn",
+    "irregular": false
+   },
+   "en": "to change",
+   "example": {
+    "nl": "Volgend jaar verandert er veel.",
+    "en": "A lot will change next year."
+   },
+   "fa": "تغییر کردن"
+  },
+  {
+   "id": "l-stoppen",
+   "lemma": "stoppen",
+   "pos": "verb",
+   "verb": {
+    "present3": "stopt",
+    "pastSg": "stopte",
+    "pastPl": "stopten",
+    "participle": "gestopt",
+    "aux": "hebben/zijn",
+    "irregular": false
+   },
+   "en": "to stop, to quit",
+   "example": {
+    "nl": "Hij wil stoppen met roken.",
+    "en": "He wants to quit smoking."
+   },
+   "fa": "ترک کردن، ایستادن"
+  },
+  {
+   "id": "l-volhouden",
+   "lemma": "volhouden",
+   "pos": "verb",
+   "verb": {
+    "present3": "houdt vol",
+    "pastSg": "hield vol",
+    "pastPl": "hielden vol",
+    "participle": "volgehouden",
+    "aux": "hebben",
+    "irregular": true,
+    "separablePrefix": "vol"
+   },
+   "en": "to keep up, to persevere",
+   "example": {
+    "nl": "Het is moeilijk om dat vol te houden.",
+    "en": "It's hard to keep that up."
+   },
+   "fa": "ادامه دادن"
+  },
+  {
+   "id": "l-zich-verheugen-op",
+   "lemma": "zich verheugen op",
+   "pos": "verb",
+   "verb": {
+    "present3": "verheugt zich",
+    "pastSg": "verheugde zich",
+    "pastPl": "verheugden zich",
+    "participle": "verheugd",
+    "aux": "hebben",
+    "irregular": false,
+    "reflexive": true
+   },
+   "en": "to look forward to",
+   "example": {
+    "nl": "Ik verheug me op de zomer.",
+    "en": "I'm looking forward to the summer."
+   },
+   "fa": "مشتاقانه منتظر بودن"
+  },
+  {
+   "id": "l-misschien",
+   "lemma": "misschien",
+   "pos": "adv",
+   "en": "maybe",
+   "example": {
+    "nl": "Misschien ga ik volgend jaar studeren.",
+    "en": "Maybe I'll study next year."
+   },
+   "fa": "شاید"
+  },
+  {
+   "id": "l-waarschijnlijk",
+   "lemma": "waarschijnlijk",
+   "pos": "adv",
+   "en": "probably",
+   "example": {
+    "nl": "We blijven waarschijnlijk in Utrecht.",
+    "en": "We'll probably stay in Utrecht."
+   },
+   "fa": "احتمالاً"
+  },
+  {
+   "id": "l-zeker",
+   "lemma": "zeker",
+   "pos": "adv",
+   "en": "certainly, sure",
+   "example": {
+    "nl": "Ik kom zeker.",
+    "en": "I'll certainly come."
+   },
+   "fa": "حتماً"
+  },
+  {
+   "id": "l-binnenkort",
+   "lemma": "binnenkort",
+   "pos": "adv",
+   "en": "soon, shortly",
+   "example": {
+    "nl": "Binnenkort krijg ik de uitslag.",
+    "en": "I'll get the result soon."
+   },
+   "fa": "به‌زودی"
+  },
+  {
+   "id": "l-uiteindelijk",
+   "lemma": "uiteindelijk",
+   "pos": "adv",
+   "en": "eventually, in the end",
+   "example": {
+    "nl": "Uiteindelijk wil ik als ingenieur werken.",
+    "en": "Eventually I want to work as an engineer."
+   },
+   "fa": "در نهایت"
+  },
+  {
+   "id": "l-volgend",
+   "lemma": "volgend",
+   "pos": "adj",
+   "en": "next",
+   "example": {
+    "nl": "Volgend jaar gaan we verhuizen.",
+    "en": "Next year we're going to move."
+   },
+   "fa": "بعدی"
+  },
+  {
+   "id": "l-eigen",
+   "lemma": "eigen",
+   "pos": "adj",
+   "en": "own",
+   "example": {
+    "nl": "Ik wil een eigen huis.",
+    "en": "I want my own house."
+   },
+   "fa": "خودِ، شخصی"
+  },
+  {
+   "id": "l-over-een-jaar",
+   "lemma": "over een jaar",
+   "pos": "phrase",
+   "en": "in a year's time",
+   "example": {
+    "nl": "Over een jaar spreek ik beter Nederlands.",
+    "en": "In a year I'll speak better Dutch."
+   },
+   "fa": "یک سال دیگر"
+  },
+  {
+   "id": "l-beginnen-aan",
+   "lemma": "beginnen aan",
+   "pos": "phrase",
+   "en": "to start on",
+   "example": {
+    "nl": "In september begin ik aan een cursus.",
+    "en": "In September I start a course."
+   },
+   "fa": "شروع کردن"
+  }
+ ],
+ "grammar": [
+  {
+   "id": "g-future",
+   "tag": "zullen",
+   "title": "Talking about the future: present, gaan and zullen",
+   "explanation": "Dutch often needs no special future form. With a time word the **present** is enough: *Morgen **bel** ik je.*\n\n**gaan + infinitive** is for plans and things that are about to happen: *Ik **ga** volgend jaar rijles **nemen**.* The infinitive goes to the end.\n\n**zullen + infinitive** is used for:\n- a **promise**: *Ik **zal** je helpen.*\n- an **offer or suggestion** as a question: ***Zal** ik koffie zetten?* ***Zullen** we beginnen?*\n- a **prediction** or formal statement, often with *wel* for probability: *Dat **zal wel** lukken.* (That will probably work out.)\n\nForms: *ik zal, jij zult/zal, u zult/zal, hij zal, wij/jullie/zij zullen*. After *zal* never use *te*.\n\nEnglish *will* is therefore often **not** *zal*: *I'll see you tomorrow* = *Ik zie je morgen.* Using *zal* for every future sentence sounds formal or like a solemn promise.",
+   "examples": [
+    {
+     "nl": "Ik ga in september een cursus volgen.",
+     "en": "I'm going to take a course in September."
+    },
+    {
+     "nl": "Ik zal je morgen bellen.",
+     "en": "I'll call you tomorrow (promise)."
+    },
+    {
+     "nl": "Zullen we samen oefenen?",
+     "en": "Shall we practise together?"
+    },
+    {
+     "nl": "Het examen zal wel lukken.",
+     "en": "The exam will probably go fine."
+    },
+    {
+     "nl": "Volgend jaar verhuizen we.",
+     "en": "Next year we're moving."
+    }
+   ],
+   "commonErrors": [
+    {
+     "wrong": "Ik zal gaan te studeren.",
+     "right": "Ik ga studeren.",
+     "why": "Use one future verb and no te."
+    },
+    {
+     "wrong": "Ik ga volgend jaar neem rijles.",
+     "right": "Ik ga volgend jaar rijles nemen.",
+     "why": "After gaan the infinitive goes to the end."
+    },
+    {
+     "wrong": "Zal wij beginnen?",
+     "right": "Zullen we beginnen?",
+     "why": "With we the plural is zullen."
+    }
+   ],
+   "fa": "فارسی «خواهم» دارد، اما زبان روزمره اغلب زمان حال را می‌گوید؛ Dutch does the same. Keep zal for promises and offers."
+  },
+  {
+   "id": "g-dat",
+   "tag": "subordinators",
+   "title": "dat-clauses: Ik hoop dat…, Ik denk dat…",
+   "explanation": "After verbs like *hopen, denken, weten, verwachten, beloven, vinden* and expressions like *ik ben bang* you can add a clause with **dat** (*that*). In English you may drop *that*; in Dutch you normally keep it.\n\nThe clause is subordinate, so **all verbs go to the end**: *Ik hoop **dat** ik het examen **haal**.* With gaan, zullen or a modal, both verbs are at the end, the conjugated one usually first: *Ik denk dat ik **ga verhuizen**.* *Ik beloof dat ik **zal komen**.*\n\nIn the perfect both orders are fine: *dat hij **is geslaagd*** or *dat hij **geslaagd is***.\n\nA separable verb stays together: *Ik denk dat ik **me aanmeld**.*\n\nWhen the dat-clause comes first, the main clause starts with its verb: *Dat hij komt, **weet** ik zeker.*\n\nTo hope or plan to do something yourself you can also use **te**: *Ik hoop snel werk **te** vinden.*",
+   "examples": [
+    {
+     "nl": "Ik hoop dat ik een baan vind.",
+     "en": "I hope I find a job."
+    },
+    {
+     "nl": "Zij denkt dat ze gaat verhuizen.",
+     "en": "She thinks she is going to move."
+    },
+    {
+     "nl": "Ik beloof dat ik zal komen.",
+     "en": "I promise that I will come."
+    },
+    {
+     "nl": "Ik weet zeker dat het lukt.",
+     "en": "I'm sure it will work out."
+    },
+    {
+     "nl": "Hij zegt dat hij volgend jaar stopt.",
+     "en": "He says he is quitting next year."
+    }
+   ],
+   "commonErrors": [
+    {
+     "wrong": "Ik hoop dat ik ga morgen slagen.",
+     "right": "Ik hoop dat ik morgen ga slagen.",
+     "why": "All verbs go to the end of the dat-clause."
+    },
+    {
+     "wrong": "Ik denk dat is het moeilijk.",
+     "right": "Ik denk dat het moeilijk is.",
+     "why": "The verb goes to the end after dat."
+    },
+    {
+     "wrong": "Ik hoop je komt.",
+     "right": "Ik hoop dat je komt.",
+     "why": "Keep dat."
+    }
+   ]
+  }
+ ],
+ "dialogue": {
+  "id": "d-main",
+  "title": "Plans for the new year",
+  "setting": "It is the last working week of the year; Sara and Daan have coffee, and Ali joins them.",
+  "speakers": [
+   {
+    "name": "Sara",
+    "role": "colleague",
+    "voice": "female"
+   },
+   {
+    "name": "Daan",
+    "role": "Sara's colleague",
+    "voice": "male"
+   },
+   {
+    "name": "Ali",
+    "role": "Sara's husband",
+    "voice": "male"
+   }
+  ],
+  "lines": [
+   {
+    "speaker": "Daan",
+    "nl": "Nog een week en dan is het al nieuwjaar. Heb jij goede voornemens?",
+    "en": "One more week and it's New Year already. Do you have any resolutions?"
+   },
+   {
+    "speaker": "Sara",
+    "nl": "Ja. Ik ga volgend jaar examen doen voor Nederlands.",
+    "en": "Yes. I'm going to take a Dutch exam next year."
+   },
+   {
+    "speaker": "Daan",
+    "nl": "Wat goed! Wanneer is dat?",
+    "en": "Great! When is that?"
+   },
+   {
+    "speaker": "Sara",
+    "nl": "In juni. Ik hoop dat ik in één keer slaag.",
+    "en": "In June. I hope I pass first time."
+   },
+   {
+    "speaker": "Daan",
+    "nl": "Dat zal vast wel lukken. Je spreekt al heel goed.",
+    "en": "I'm sure that will work out. You already speak very well."
+   },
+   {
+    "speaker": "Sara",
+    "nl": "Dank je. En jij? Wat ben jij van plan?",
+    "en": "Thanks. And you? What are you planning?"
+   },
+   {
+    "speaker": "Daan",
+    "nl": "Ik denk dat ik ga stoppen met roken.",
+    "en": "I think I'm going to quit smoking."
+   },
+   {
+    "speaker": "Sara",
+    "nl": "Dat heb je vorig jaar ook gezegd!",
+    "en": "You said that last year too!"
+   },
+   {
+    "speaker": "Daan",
+    "nl": "Klopt, maar nu beloof ik dat ik het volhoud.",
+    "en": "True, but now I promise I'll keep it up."
+   },
+   {
+    "speaker": "Ali",
+    "nl": "Hoi allebei. Waar hebben jullie het over?",
+    "en": "Hi both. What are you talking about?"
+   },
+   {
+    "speaker": "Sara",
+    "nl": "Over onze plannen. Vertel jij eens wat jij wilt.",
+    "en": "About our plans. You tell what you want."
+   },
+   {
+    "speaker": "Ali",
+    "nl": "Ik wil mijn rijbewijs halen. Volgende maand begin ik met rijles.",
+    "en": "I want to get my driving licence. I start driving lessons next month."
+   },
+   {
+    "speaker": "Daan",
+    "nl": "Spannend! En daarna een auto kopen?",
+    "en": "Exciting! And buy a car afterwards?"
+   },
+   {
+    "speaker": "Ali",
+    "nl": "Misschien. Eerst gaan we sparen voor een reis.",
+    "en": "Maybe. First we're going to save for a trip."
+   },
+   {
+    "speaker": "Sara",
+    "nl": "Over een paar jaar willen we misschien een koophuis.",
+    "en": "In a few years we might want to buy a house."
+   },
+   {
+    "speaker": "Ali",
+    "nl": "Maar dat duurt nog wel even, denk ik.",
+    "en": "But that will take a while yet, I think."
+   },
+   {
+    "speaker": "Daan",
+    "nl": "Zullen we in december volgend jaar weer kijken wat er gelukt is?",
+    "en": "Shall we look again next December to see what worked out?"
+   },
+   {
+    "speaker": "Sara",
+    "nl": "Afgesproken!",
+    "en": "Deal!"
+   }
+  ],
+  "questions": [
+   {
+    "id": "q1",
+    "question": "What is Sara going to do in June?",
+    "options": [
+     "Move house",
+     "Take a Dutch exam",
+     "Start a new job"
+    ],
+    "correct": 1
+   },
+   {
+    "id": "q2",
+    "question": "What did Daan say last year too?",
+    "options": [
+     "That he would quit smoking",
+     "That he would buy a car",
+     "That he would travel"
+    ],
+    "correct": 0
+   },
+   {
+    "id": "q3",
+    "question": "What will Ali start next month?",
+    "options": [
+     "A Dutch course",
+     "Driving lessons",
+     "Voluntary work"
+    ],
+    "correct": 1
+   },
+   {
+    "id": "q4",
+    "question": "What are Ali and Sara saving for first?",
+    "options": [
+     "A car",
+     "A trip",
+     "A house"
+    ],
+    "correct": 1
+   }
+  ]
+ },
+ "readings": [
+  {
+   "id": "r-blog",
+   "title": "Good resolutions: will you keep them?",
+   "genre": "article",
+   "text": "Goede voornemens: houd je ze vol?\n\nElk jaar in januari beginnen veel Nederlanders aan iets nieuws. Ze gaan meer sporten, minder snoepen of eindelijk die cursus volgen. Maar na een paar weken zijn veel mensen alweer gestopt. Hoe komt dat?\n\nVaak is het doel te groot. Wie zegt: \"Ik ga elke dag twee uur studeren\", houdt dat meestal niet lang vol. Beter is een klein plan dat je echt kunt uitvoeren, bijvoorbeeld: \"Ik ga elke avond tien minuten woorden oefenen.\"\n\nHet helpt ook als je anderen over je plan vertelt. Spreek met een vriend of je partner af dat jullie elkaar elke week vragen hoe het gaat. Dan is de kans groter dat je doorgaat.\n\nEn gaat het een dag niet? Dat is niet erg. Denk niet dat alles mislukt is. Morgen begin je gewoon weer. Wie elke maand even kijkt wat al gelukt is, ziet dat kleine stappen samen veel verschil maken.\n\nMarieke, onze buurvrouw van 64, heeft dit jaar maar één voornemen. \"Ik ga Perzisch leren koken,\" zegt ze lachend. \"Mijn nieuwe buren hebben beloofd dat ze me helpen. Ik verheug me er nu al op!\"",
+   "questions": [
+    {
+     "id": "q1",
+     "question": "Why do many people stop?",
+     "options": [
+      "The goal is often too big",
+      "The courses are expensive",
+      "They don't like sport"
+     ],
+     "correct": 0
+    },
+    {
+     "id": "q2",
+     "question": "Which plan is better?",
+     "options": [
+      "Two hours every day",
+      "Ten minutes every evening",
+      "One whole day a week"
+     ],
+     "correct": 1
+    },
+    {
+     "id": "q3",
+     "question": "What helps you continue?",
+     "options": [
+      "Telling others about your plan",
+      "Keeping it secret",
+      "Buying things"
+     ],
+     "correct": 0
+    },
+    {
+     "id": "q4",
+     "question": "What is Marieke's resolution?",
+     "options": [
+      "To learn to cook Persian food",
+      "To quit smoking",
+      "To learn Dutch"
+     ],
+     "correct": 0
+    }
+   ],
+   "glossary": [
+    {
+     "nl": "eindelijk",
+     "en": "finally"
+    },
+    {
+     "nl": "alweer",
+     "en": "already again"
+    },
+    {
+     "nl": "uitvoeren",
+     "en": "to carry out"
+    },
+    {
+     "nl": "bijvoorbeeld",
+     "en": "for example"
+    },
+    {
+     "nl": "elkaar",
+     "en": "each other"
+    },
+    {
+     "nl": "doorgaan",
+     "en": "to go on"
+    },
+    {
+     "nl": "de kans",
+     "en": "chance"
+    },
+    {
+     "nl": "mislukt",
+     "en": "failed"
+    },
+    {
+     "nl": "lachend",
+     "en": "laughing"
+    },
+    {
+     "nl": "de partner",
+     "en": "partner"
+    },
+    {
+     "nl": "de stap",
+     "en": "step"
+    },
+    {
+     "nl": "het verschil",
+     "en": "difference"
+    }
+   ]
+  }
+ ],
+ "writing": [
+  {
+   "id": "w-plannen",
+   "prompt": "A friend from your Dutch class asks what you are going to do next year. Write a message about your plans and ask about theirs.",
+   "register": "informal",
+   "minWords": 60,
+   "maxWords": 120,
+   "contentPoints": [
+    "Say two plans you have",
+    "Say what you hope",
+    "Say how you will keep it up",
+    "Ask about your friend's plans"
+   ],
+   "modelAnswer": "Hoi Nadia,\n\nLeuk dat je vraagt naar mijn plannen! Volgend jaar ga ik examen doen voor Nederlands. Ik hoop dat ik in één keer slaag. Daarna wil ik solliciteren als ingenieur. Ik ben ook van plan om meer te fietsen. Om dat vol te houden, ga ik samen met mijn buurvrouw. En jij? Wat ga jij doen? Zullen we elke week samen oefenen?\n\nGroetjes,\nSara",
+   "targetTags": [
+    "gaanFuture",
+    "subordinators",
+    "zullen"
+   ],
+   "promptNl": "Wat zijn jouw plannen?"
+  }
+ ],
+ "roleplay": {
+  "id": "rp-plannen",
+  "setting": "A chat with Daan at the coffee machine about next year.",
+  "learnerRole": "A colleague with plans",
+  "partnerRole": "Daan, a friendly colleague",
+  "goals": [
+   "Talk about two plans",
+   "Express a hope",
+   "Make a promise or suggestion"
+  ],
+  "script": [
+   {
+    "partner": "Heb jij goede voornemens voor volgend jaar?",
+    "partnerEn": "Do you have resolutions for next year?",
+    "expected": [
+     "Ja, ik ga meer Nederlands oefenen.",
+     "Ja, ik ben van plan om meer te sporten."
+    ],
+    "hintEn": "Tell a resolution with gaan or van plan."
+   },
+   {
+    "partner": "Mooi! En op je werk, wat wil je daar?",
+    "partnerEn": "Nice! And at work, what do you want there?",
+    "expected": [
+     "Ik wil een opleiding volgen.",
+     "Ik hoop dat ik een nieuwe baan vind."
+    ],
+    "hintEn": "Name a work plan or hope."
+   },
+   {
+    "partner": "Denk je dat dat gaat lukken?",
+    "partnerEn": "Do you think that will work out?",
+    "expected": [
+     "Ja, ik denk dat het wel lukt.",
+     "Ik hoop het. Ik zal mijn best doen."
+    ],
+    "hintEn": "Answer with dat or zal."
+   },
+   {
+    "partner": "Ga je nog op vakantie?",
+    "partnerEn": "Are you still going on holiday?",
+    "expected": [
+     "Misschien gaan we in de zomer naar Italië.",
+     "We gaan waarschijnlijk naar Iran."
+    ],
+    "hintEn": "Say maybe or probably."
+   },
+   {
+    "partner": "Ik zoek iemand om samen mee te sporten. Iets voor jou?",
+    "partnerEn": "I'm looking for someone to exercise with. Something for you?",
+    "expected": [
+     "Ja, leuk! Zullen we op dinsdag beginnen?",
+     "Ik moet er nog even over nadenken."
+    ],
+    "hintEn": "Suggest a day or say you'll think about it."
+   },
+   {
+    "partner": "Dinsdag is prima. Vergeet je het niet?",
+    "partnerEn": "Tuesday is fine. You won't forget?",
+    "expected": [
+     "Nee, ik beloof dat ik kom.",
+     "Nee hoor, ik zal er zijn."
+    ],
+    "hintEn": "Promise to come."
+   }
+  ]
+ },
+ "exercises": [
+  {
+   "id": "x01",
+   "kind": "listenChoose",
+   "skill": "listening",
+   "tags": [
+    "gaanFuture"
+   ],
+   "prompt": "Listen and answer the question.",
+   "audioText": "Ik ga volgend jaar examen doen voor Nederlands.",
+   "question": "What is the plan?",
+   "options": [
+    "To take a Dutch exam",
+    "To teach Dutch",
+    "To move abroad"
+   ],
+   "correct": 0
+  },
+  {
+   "id": "x02",
+   "kind": "gapFill",
+   "skill": "grammar",
+   "tags": [
+    "subordinators"
+   ],
+   "prompt": "Fill in the gap.",
+   "text": "Ik ___ dat ik in één keer slaag.",
+   "gaps": [
+    [
+     "hoop"
+    ]
+   ],
+   "hint": "hope"
+  },
+  {
+   "id": "x03",
+   "kind": "wordOrder",
+   "skill": "grammar",
+   "tags": [
+    "zullen",
+    "questions"
+   ],
+   "prompt": "Put the words in the right order.",
+   "tiles": [
+    "Zullen",
+    "we",
+    "volgend",
+    "jaar",
+    "weer",
+    "kijken?"
+   ],
+   "en": "Shall we look again next year?",
+   "answers": [
+    "Zullen we volgend jaar weer kijken?"
+   ]
+  },
+  {
+   "id": "x04",
+   "kind": "gapFill",
+   "skill": "grammar",
+   "tags": [
+    "subordinators",
+    "verbFinal"
+   ],
+   "prompt": "Fill in the gap.",
+   "text": "Nu beloof ik dat ik het ___.",
+   "gaps": [
+    [
+     "volhoud"
+    ]
+   ],
+   "hint": "keep up (volhouden)"
+  },
+  {
+   "id": "x05",
+   "kind": "dictation",
+   "skill": "listening",
+   "tags": [
+    "gaanFuture"
+   ],
+   "prompt": "Listen and type what you hear.",
+   "audioText": "Volgende maand begin ik met rijles.",
+   "answers": [
+    "Volgende maand begin ik met rijles."
+   ]
+  },
+  {
+   "id": "x06",
+   "kind": "multipleChoice",
+   "skill": "reading",
+   "tags": [
+    "zullen"
+   ],
+   "prompt": "Choose the best answer.",
+   "question": "Daan says: 'Dat zal vast wel lukken.' What does he mean?",
+   "options": [
+    "It will surely work out.",
+    "It must happen.",
+    "It might fail."
+   ],
+   "correct": 0
+  },
+  {
+   "id": "x07",
+   "kind": "wordOrder",
+   "skill": "grammar",
+   "tags": [
+    "subordinators",
+    "gaanFuture"
+   ],
+   "prompt": "Put the words in the right order.",
+   "tiles": [
+    "Ik",
+    "denk",
+    "dat",
+    "ik",
+    "ga",
+    "stoppen."
+   ],
+   "en": "I think I'm going to quit.",
+   "answers": [
+    "Ik denk dat ik ga stoppen.",
+    "Ik denk dat ik stoppen ga."
+   ]
+  },
+  {
+   "id": "x08",
+   "kind": "wordOrder",
+   "skill": "grammar",
+   "tags": [
+    "modalInf"
+   ],
+   "prompt": "Put the words in the right order.",
+   "tiles": [
+    "Ik",
+    "wil",
+    "volgende",
+    "maand",
+    "met",
+    "rijles",
+    "beginnen."
+   ],
+   "en": "I want to start driving lessons next month.",
+   "answers": [
+    "Ik wil volgende maand met rijles beginnen.",
+    "Volgende maand wil ik met rijles beginnen."
+   ]
+  },
+  {
+   "id": "x09",
+   "kind": "dictation",
+   "skill": "listening",
+   "tags": [
+    "wordChoice"
+   ],
+   "prompt": "Listen and type what you hear.",
+   "audioText": "Wij sparen voor een koophuis.",
+   "answers": [
+    "Wij sparen voor een koophuis."
+   ]
+  },
+  {
+   "id": "x10",
+   "kind": "gapFill",
+   "skill": "grammar",
+   "tags": [
+    "wordChoice"
+   ],
+   "prompt": "Fill in the gap.",
+   "text": "Voor een koophuis heb je meestal een ___ nodig.",
+   "gaps": [
+    [
+     "hypotheek"
+    ]
+   ],
+   "hint": "mortgage"
+  },
+  {
+   "id": "x11",
+   "kind": "gapFill",
+   "skill": "grammar",
+   "tags": [
+    "wordChoice"
+   ],
+   "prompt": "Fill in the gap.",
+   "text": "Ik wil mijn ___ halen, dus ik neem rijles.",
+   "gaps": [
+    [
+     "rijbewijs"
+    ]
+   ]
+  },
+  {
+   "id": "x12",
+   "kind": "gapFill",
+   "skill": "grammar",
+   "tags": [
+    "wordChoice",
+    "prepositions"
+   ],
+   "prompt": "Fill in the gap.",
+   "text": "Wij ___ voor een reis: elke maand zetten we geld apart.",
+   "gaps": [
+    [
+     "sparen"
+    ]
+   ],
+   "hint": "save money"
+  },
+  {
+   "id": "x13",
+   "kind": "multipleChoice",
+   "skill": "reading",
+   "tags": [
+    "wordChoice"
+   ],
+   "prompt": "Choose the best answer.",
+   "question": "What is the opposite of 'slagen'?",
+   "options": [
+    "zakken",
+    "stoppen",
+    "sparen"
+   ],
+   "correct": 0
+  },
+  {
+   "id": "x14",
+   "kind": "multipleChoice",
+   "skill": "reading",
+   "tags": [
+    "wordChoice"
+   ],
+   "prompt": "Choose the best answer.",
+   "question": "'Ik verheug me op de zomer.' What does it mean?",
+   "options": [
+    "I am looking forward to the summer.",
+    "I am worried about the summer.",
+    "I remember the summer."
+   ],
+   "correct": 0
+  },
+  {
+   "id": "x15",
+   "kind": "translate",
+   "skill": "writing",
+   "tags": [
+    "wordChoice",
+    "gaanFuture"
+   ],
+   "prompt": "Translate into Dutch.",
+   "en": "I am going to apply for a job.",
+   "answers": [
+    "Ik ga solliciteren.",
+    "Ik ga naar een baan solliciteren.",
+    "Ik ga solliciteren naar een baan.",
+    "Ik ga op een baan solliciteren.",
+    "Ik ga solliciteren op een baan."
+   ]
+  },
+  {
+   "id": "x16",
+   "kind": "minimalPair",
+   "skill": "listening",
+   "tags": [
+    "pronunciation"
+   ],
+   "prompt": "Which word do you hear?",
+   "pair": [
+    "hopen",
+    "hoppen"
+   ],
+   "say": 0,
+   "focus": "long oo vs short o"
+  },
+  {
+   "id": "x17",
+   "kind": "minimalPair",
+   "skill": "listening",
+   "tags": [
+    "pronunciation"
+   ],
+   "prompt": "Which word do you hear?",
+   "pair": [
+    "doel",
+    "duel"
+   ],
+   "say": 0,
+   "focus": "oe vs uu + e"
+  },
+  {
+   "id": "x18",
+   "kind": "minimalPair",
+   "skill": "listening",
+   "tags": [
+    "pronunciation"
+   ],
+   "prompt": "Which word do you hear?",
+   "pair": [
+    "zakken",
+    "zaken"
+   ],
+   "say": 1,
+   "focus": "short a vs long aa"
+  },
+  {
+   "id": "x19",
+   "kind": "gapFill",
+   "skill": "grammar",
+   "tags": [
+    "zullen"
+   ],
+   "prompt": "Fill in the gap.",
+   "text": "___ ik je even helpen met je tas?",
+   "gaps": [
+    [
+     "Zal"
+    ]
+   ]
+  },
+  {
+   "id": "x20",
+   "kind": "gapFill",
+   "skill": "grammar",
+   "tags": [
+    "zullen"
+   ],
+   "prompt": "Fill in the gap.",
+   "text": "___ we samen oefenen voor het examen?",
+   "gaps": [
+    [
+     "Zullen"
+    ]
+   ]
+  },
+  {
+   "id": "x21",
+   "kind": "gapFill",
+   "skill": "grammar",
+   "tags": [
+    "gaanFuture"
+   ],
+   "prompt": "Fill in the gap.",
+   "text": "Volgend jaar ___ (gaan) wij verhuizen.",
+   "gaps": [
+    [
+     "gaan"
+    ]
+   ]
+  },
+  {
+   "id": "x22",
+   "kind": "gapFill",
+   "skill": "grammar",
+   "tags": [
+    "subordinators"
+   ],
+   "prompt": "Fill in the gap.",
+   "text": "Ik verwacht ___ het volgend jaar beter gaat.",
+   "gaps": [
+    [
+     "dat"
+    ]
+   ]
+  },
+  {
+   "id": "x23",
+   "kind": "gapFill",
+   "skill": "grammar",
+   "tags": [
+    "gaanFuture",
+    "negationPosition"
+   ],
+   "prompt": "Fill in the gap.",
+   "text": "Ik ga niet meer ___ (roken).",
+   "gaps": [
+    [
+     "roken"
+    ]
+   ]
+  },
+  {
+   "id": "x24",
+   "kind": "conjugate",
+   "skill": "grammar",
+   "tags": [
+    "zullen"
+   ],
+   "prompt": "Write the future form of the verb.",
+   "verb": "komen",
+   "subject": "ik (a promise, with zullen)",
+   "tense": "future",
+   "sentence": "Ik ___ morgen ___.",
+   "answers": [
+    "zal komen",
+    "zal ... komen"
+   ]
+  },
+  {
+   "id": "x25",
+   "kind": "conjugate",
+   "skill": "grammar",
+   "tags": [
+    "gaanFuture"
+   ],
+   "prompt": "Write the future form of the verb.",
+   "verb": "sparen",
+   "subject": "wij (with gaan)",
+   "tense": "future",
+   "sentence": "Wij ___ voor een auto ___.",
+   "answers": [
+    "gaan sparen",
+    "gaan ... sparen"
+   ]
+  },
+  {
+   "id": "x26",
+   "kind": "conjugate",
+   "skill": "grammar",
+   "tags": [
+    "zullen"
+   ],
+   "prompt": "Write the future form of the verb.",
+   "verb": "helpen",
+   "subject": "zij (plural, with zullen)",
+   "tense": "future",
+   "sentence": "Zij ___ ons ___.",
+   "answers": [
+    "zullen helpen",
+    "zullen ... helpen"
+   ]
+  },
+  {
+   "id": "x27",
+   "kind": "conjugate",
+   "skill": "grammar",
+   "tags": [
+    "gaanFuture",
+    "separable"
+   ],
+   "prompt": "Write the future form of the verb.",
+   "verb": "aanvragen",
+   "subject": "hij (with gaan)",
+   "tense": "future",
+   "sentence": "Hij ___ een paspoort ___.",
+   "answers": [
+    "gaat aanvragen",
+    "gaat ... aanvragen"
+   ]
+  },
+  {
+   "id": "x28",
+   "kind": "conjugate",
+   "skill": "grammar",
+   "tags": [
+    "presentTense"
+   ],
+   "prompt": "Write the present form of the verb.",
+   "verb": "hopen",
+   "subject": "hij",
+   "tense": "present",
+   "sentence": "Hij ___ dat hij slaagt.",
+   "answers": [
+    "hoopt"
+   ]
+  },
+  {
+   "id": "x29",
+   "kind": "wordOrder",
+   "skill": "grammar",
+   "tags": [
+    "gaanFuture"
+   ],
+   "prompt": "Put the words in the right order.",
+   "tiles": [
+    "Ik",
+    "ga",
+    "in",
+    "september",
+    "een",
+    "cursus",
+    "volgen."
+   ],
+   "en": "I'm going to take a course in September.",
+   "answers": [
+    "Ik ga in september een cursus volgen.",
+    "In september ga ik een cursus volgen."
+   ]
+  },
+  {
+   "id": "x30",
+   "kind": "wordOrder",
+   "skill": "grammar",
+   "tags": [
+    "zullen"
+   ],
+   "prompt": "Put the words in the right order.",
+   "tiles": [
+    "Ik",
+    "zal",
+    "je",
+    "morgen",
+    "bellen."
+   ],
+   "en": "I'll call you tomorrow, I promise.",
+   "answers": [
+    "Ik zal je morgen bellen.",
+    "Morgen zal ik je bellen."
+   ]
+  },
+  {
+   "id": "x31",
+   "kind": "wordOrder",
+   "skill": "grammar",
+   "tags": [
+    "subordinators",
+    "verbFinal"
+   ],
+   "prompt": "Put the words in the right order.",
+   "tiles": [
+    "Ik",
+    "hoop",
+    "dat",
+    "ik",
+    "werk",
+    "vind."
+   ],
+   "en": "I hope I find work.",
+   "answers": [
+    "Ik hoop dat ik werk vind."
+   ]
+  },
+  {
+   "id": "x32",
+   "kind": "wordOrder",
+   "skill": "grammar",
+   "tags": [
+    "subordinators",
+    "inversion"
+   ],
+   "prompt": "Put the words in the right order.",
+   "tiles": [
+    "Misschien",
+    "gaan",
+    "we",
+    "in",
+    "de",
+    "zomer",
+    "reizen."
+   ],
+   "en": "Maybe we'll travel in the summer.",
+   "answers": [
+    "Misschien gaan we in de zomer reizen.",
+    "We gaan misschien in de zomer reizen."
+   ]
+  },
+  {
+   "id": "x33",
+   "kind": "transform",
+   "skill": "grammar",
+   "tags": [
+    "gaanFuture"
+   ],
+   "prompt": "Rewrite with 'gaan' + infinitive.",
+   "source": "Ik zoek een nieuwe baan.",
+   "answers": [
+    "Ik ga een nieuwe baan zoeken."
+   ]
+  },
+  {
+   "id": "x34",
+   "kind": "transform",
+   "skill": "grammar",
+   "tags": [
+    "zullen",
+    "questions"
+   ],
+   "prompt": "Make an offer with 'Zal ik…?'",
+   "source": "Ik maak het eten.",
+   "answers": [
+    "Zal ik het eten maken?"
+   ]
+  },
+  {
+   "id": "x35",
+   "kind": "transform",
+   "skill": "grammar",
+   "tags": [
+    "subordinators",
+    "verbFinal"
+   ],
+   "prompt": "Start with 'Ik denk dat'.",
+   "source": "Het examen is moeilijk.",
+   "answers": [
+    "Ik denk dat het examen moeilijk is."
+   ]
+  },
+  {
+   "id": "x36",
+   "kind": "transform",
+   "skill": "grammar",
+   "tags": [
+    "subordinators",
+    "gaanFuture"
+   ],
+   "prompt": "Start with 'Ik hoop dat'.",
+   "source": "Wij gaan volgend jaar verhuizen.",
+   "answers": [
+    "Ik hoop dat wij volgend jaar gaan verhuizen.",
+    "Ik hoop dat we volgend jaar gaan verhuizen.",
+    "Ik hoop dat wij volgend jaar verhuizen gaan."
+   ]
+  },
+  {
+   "id": "x37",
+   "kind": "transform",
+   "skill": "grammar",
+   "tags": [
+    "subordinators",
+    "perfectZijn"
+   ],
+   "prompt": "Start with 'Ik hoor dat'.",
+   "source": "Daan is geslaagd.",
+   "answers": [
+    "Ik hoor dat Daan is geslaagd.",
+    "Ik hoor dat Daan geslaagd is."
+   ]
+  },
+  {
+   "id": "x38",
+   "kind": "errorSpot",
+   "skill": "grammar",
+   "tags": [
+    "gaanFuture"
+   ],
+   "prompt": "One part is wrong. Write the correct sentence.",
+   "sentence": "Ik ga volgend jaar te studeren.",
+   "wrong": "te studeren",
+   "answers": [
+    "Ik ga volgend jaar studeren."
+   ],
+   "why": "No te after gaan."
+  },
+  {
+   "id": "x39",
+   "kind": "errorSpot",
+   "skill": "grammar",
+   "tags": [
+    "subordinators",
+    "verbFinal"
+   ],
+   "prompt": "One part is wrong. Write the correct sentence.",
+   "sentence": "Ik denk dat is het een goed plan.",
+   "wrong": "is het",
+   "answers": [
+    "Ik denk dat het een goed plan is."
+   ],
+   "why": "The verb goes to the end after dat."
+  },
+  {
+   "id": "x40",
+   "kind": "errorSpot",
+   "skill": "grammar",
+   "tags": [
+    "zullen"
+   ],
+   "prompt": "One part is wrong. Write the correct sentence.",
+   "sentence": "Zal wij nu beginnen?",
+   "wrong": "Zal",
+   "answers": [
+    "Zullen wij nu beginnen?"
+   ],
+   "why": "With wij use zullen."
+  },
+  {
+   "id": "x41",
+   "kind": "errorSpot",
+   "skill": "grammar",
+   "tags": [
+    "inversion",
+    "gaanFuture"
+   ],
+   "prompt": "One part is wrong. Write the correct sentence.",
+   "sentence": "Volgend jaar wij gaan sparen.",
+   "wrong": "wij gaan",
+   "answers": [
+    "Volgend jaar gaan wij sparen."
+   ],
+   "why": "The verb comes second."
+  },
+  {
+   "id": "x42",
+   "kind": "errorSpot",
+   "skill": "grammar",
+   "tags": [
+    "subordinators"
+   ],
+   "prompt": "One part is wrong. Write the correct sentence.",
+   "sentence": "Ik beloof als ik op tijd kom.",
+   "wrong": "als",
+   "answers": [
+    "Ik beloof dat ik op tijd kom."
+   ],
+   "why": "After beloven use dat."
+  },
+  {
+   "id": "x43",
+   "kind": "listenChoose",
+   "skill": "listening",
+   "tags": [
+    "subordinators"
+   ],
+   "prompt": "Listen and answer the question.",
+   "audioText": "Mijn nieuwe buren hebben beloofd dat ze me helpen.",
+   "question": "What have the neighbours promised?",
+   "options": [
+    "To help",
+    "To move",
+    "To cook every day"
+   ],
+   "correct": 0
+  },
+  {
+   "id": "x44",
+   "kind": "listenChoose",
+   "skill": "listening",
+   "tags": [
+    "gaanFuture"
+   ],
+   "prompt": "Listen and answer the question.",
+   "audioText": "Ik ga elke avond tien minuten woorden oefenen.",
+   "question": "How long will the speaker practise?",
+   "options": [
+    "Ten minutes",
+    "Two hours",
+    "One hour"
+   ],
+   "correct": 0
+  },
+  {
+   "id": "x45",
+   "kind": "listenChoose",
+   "skill": "listening",
+   "tags": [
+    "zullen"
+   ],
+   "prompt": "Listen and answer the question.",
+   "audioText": "Zullen we elkaar elke week vragen hoe het gaat?",
+   "question": "What is this?",
+   "options": [
+    "A suggestion",
+    "A complaint",
+    "A question about the past"
+   ],
+   "correct": 0
+  },
+  {
+   "id": "x46",
+   "kind": "dictation",
+   "skill": "listening",
+   "tags": [
+    "subordinators"
+   ],
+   "prompt": "Listen and type what you hear.",
+   "audioText": "Denk niet dat alles mislukt is.",
+   "answers": [
+    "Denk niet dat alles mislukt is."
+   ]
+  },
+  {
+   "id": "x47",
+   "kind": "dictation",
+   "skill": "listening",
+   "tags": [
+    "gaanFuture"
+   ],
+   "prompt": "Listen and type what you hear.",
+   "audioText": "Morgen begin je gewoon weer.",
+   "answers": [
+    "Morgen begin je gewoon weer."
+   ]
+  },
+  {
+   "id": "x48",
+   "kind": "multipleChoice",
+   "skill": "reading",
+   "tags": [
+    "wordChoice"
+   ],
+   "prompt": "Choose the best answer.",
+   "question": "'Dan is de kans groter dat je doorgaat.' What does it mean?",
+   "options": [
+    "You are more likely to continue.",
+    "You get a big opportunity to stop.",
+    "You must go faster."
+   ],
+   "correct": 0
+  },
+  {
+   "id": "x49",
+   "kind": "translate",
+   "skill": "writing",
+   "tags": [
+    "subordinators"
+   ],
+   "prompt": "Translate into Dutch.",
+   "en": "I hope that you come.",
+   "answers": [
+    "Ik hoop dat je komt.",
+    "Ik hoop dat jij komt.",
+    "Ik hoop dat u komt.",
+    "Ik hoop dat jullie komen."
+   ]
+  },
+  {
+   "id": "x50",
+   "kind": "translate",
+   "skill": "writing",
+   "tags": [
+    "zullen"
+   ],
+   "prompt": "Translate into Dutch.",
+   "en": "I will help you, I promise.",
+   "answers": [
+    "Ik zal je helpen, dat beloof ik.",
+    "Ik zal je helpen, ik beloof het.",
+    "Ik beloof dat ik je zal helpen.",
+    "Ik beloof dat ik je help.",
+    "Ik zal u helpen, dat beloof ik.",
+    "Ik zal je helpen, ik beloof het je."
+   ]
+  },
+  {
+   "id": "x51",
+   "kind": "translate",
+   "skill": "writing",
+   "tags": [
+    "gaanFuture"
+   ],
+   "prompt": "Translate into Dutch.",
+   "en": "Next year we are going to move.",
+   "answers": [
+    "Volgend jaar gaan we verhuizen.",
+    "Volgend jaar gaan wij verhuizen.",
+    "We gaan volgend jaar verhuizen.",
+    "Wij gaan volgend jaar verhuizen.",
+    "Volgend jaar verhuizen we.",
+    "Volgend jaar verhuizen wij."
+   ]
+  },
+  {
+   "id": "x52",
+   "kind": "translate",
+   "skill": "writing",
+   "tags": [
+    "wordChoice"
+   ],
+   "prompt": "Translate into Dutch.",
+   "en": "Maybe I will start a course.",
+   "answers": [
+    "Misschien ga ik een cursus doen.",
+    "Misschien ga ik een cursus volgen.",
+    "Misschien begin ik een cursus.",
+    "Misschien begin ik aan een cursus.",
+    "Misschien ga ik aan een cursus beginnen.",
+    "Misschien ga ik met een cursus beginnen."
+   ]
+  },
+  {
+   "id": "x53",
+   "kind": "translate",
+   "skill": "writing",
+   "tags": [
+    "zullen",
+    "questions"
+   ],
+   "prompt": "Translate into Dutch.",
+   "en": "Shall we start?",
+   "answers": [
+    "Zullen we beginnen?",
+    "Zullen wij beginnen?"
+   ]
+  },
+  {
+   "id": "x54",
+   "kind": "wordOrder",
+   "skill": "grammar",
+   "tags": [
+    "omTe"
+   ],
+   "prompt": "Put the words in the right order.",
+   "tiles": [
+    "Ik",
+    "ben",
+    "van",
+    "plan",
+    "om",
+    "meer",
+    "te",
+    "sporten."
+   ],
+   "en": "I intend to exercise more.",
+   "answers": [
+    "Ik ben van plan om meer te sporten."
+   ]
+  },
+  {
+   "id": "x55",
+   "kind": "shadowing",
+   "skill": "speaking",
+   "tags": [
+    "subordinators"
+   ],
+   "prompt": "Listen, then repeat aloud.",
+   "text": "Ik hoop dat ik in één keer slaag.",
+   "en": "I hope I pass first time.",
+   "focus": "long oo, and the sl cluster"
+  },
+  {
+   "id": "x56",
+   "kind": "shadowing",
+   "skill": "speaking",
+   "tags": [
+    "zullen"
+   ],
+   "prompt": "Listen, then repeat aloud.",
+   "text": "Dat zal vast wel lukken.",
+   "en": "That will surely work out.",
+   "focus": "short a in zal and vast; soft w"
+  },
+  {
+   "id": "x57",
+   "kind": "shadowing",
+   "skill": "speaking",
+   "tags": [
+    "gaanFuture"
+   ],
+   "prompt": "Listen, then repeat aloud.",
+   "text": "Volgend jaar ga ik mijn rijbewijs halen.",
+   "en": "Next year I'm going to get my driving licence.",
+   "focus": "g in volgend and ga; ij in rijbewijs"
+  },
+  {
+   "id": "x58",
+   "kind": "shadowing",
+   "skill": "speaking",
+   "tags": [
+    "omTe"
+   ],
+   "prompt": "Listen, then repeat aloud.",
+   "text": "Ik ben van plan om meer te fietsen.",
+   "en": "I intend to cycle more.",
+   "focus": "long ee and ie"
+  },
+  {
+   "id": "x59",
+   "kind": "speakAnswer",
+   "skill": "speaking",
+   "tags": [
+    "gaanFuture"
+   ],
+   "prompt": "Answer the question aloud.",
+   "question": "Wat ga je dit weekend doen?",
+   "questionEn": "What are you going to do this weekend?",
+   "answers": [
+    "Ik ga mijn vrienden bezoeken.",
+    "Dit weekend ga ik wandelen."
+   ]
+  },
+  {
+   "id": "x60",
+   "kind": "speakAnswer",
+   "skill": "speaking",
+   "tags": [
+    "subordinators"
+   ],
+   "prompt": "Answer the question aloud.",
+   "question": "Wat hoop je voor volgend jaar?",
+   "questionEn": "What do you hope for next year?",
+   "answers": [
+    "Ik hoop dat ik een nieuwe baan vind.",
+    "Ik hoop dat ik voor mijn examen slaag."
+   ]
+  },
+  {
+   "id": "x61",
+   "kind": "speakAnswer",
+   "skill": "speaking",
+   "tags": [
+    "zullen"
+   ],
+   "prompt": "Answer the question aloud.",
+   "question": "Je buurvrouw draagt een zware tas. Wat zeg je?",
+   "questionEn": "Your neighbour is carrying a heavy bag. What do you say?",
+   "answers": [
+    "Zal ik u even helpen?",
+    "Zal ik je tas dragen?"
+   ]
+  },
+  {
+   "id": "x62",
+   "kind": "speakAnswer",
+   "skill": "speaking",
+   "tags": [
+    "gaanFuture"
+   ],
+   "prompt": "Answer the question aloud.",
+   "question": "Waar wil je over vijf jaar wonen?",
+   "questionEn": "Where do you want to live in five years?",
+   "answers": [
+    "Over vijf jaar wil ik in een eigen huis wonen.",
+    "Ik denk dat ik in Utrecht blijf wonen."
+   ]
+  },
+  {
+   "id": "x63",
+   "kind": "dialogueComplete",
+   "skill": "speaking",
+   "tags": [
+    "zullen"
+   ],
+   "prompt": "Say the missing line.",
+   "lines": [
+    {
+     "speaker": "Daan",
+     "nl": "Ik heb zo'n dorst."
+    },
+    {
+     "speaker": "Sara",
+     "nl": "___"
+    },
+    {
+     "speaker": "Daan",
+     "nl": "Ja, lekker!"
+    }
+   ],
+   "gapIndex": 1,
+   "answers": [
+    "Zal ik koffie halen?",
+    "Zal ik thee zetten?",
+    "Zal ik iets te drinken halen?"
+   ],
+   "hint": "Offer to get or make a drink."
+  },
+  {
+   "id": "x64",
+   "kind": "dialogueComplete",
+   "skill": "speaking",
+   "tags": [
+    "subordinators"
+   ],
+   "prompt": "Say the missing line.",
+   "lines": [
+    {
+     "speaker": "Sara",
+     "nl": "Morgen heb ik examen."
+    },
+    {
+     "speaker": "Ali",
+     "nl": "___"
+    },
+    {
+     "speaker": "Sara",
+     "nl": "Dank je wel!"
+    }
+   ],
+   "gapIndex": 1,
+   "answers": [
+    "Ik hoop dat je slaagt.",
+    "Ik weet zeker dat je slaagt.",
+    "Veel succes, het zal wel lukken.",
+    "Ik denk dat het wel lukt."
+   ],
+   "hint": "Encourage her."
+  },
+  {
+   "id": "x65",
+   "kind": "dialogueComplete",
+   "skill": "speaking",
+   "tags": [
+    "gaanFuture"
+   ],
+   "prompt": "Say the missing line.",
+   "lines": [
+    {
+     "speaker": "Ali",
+     "nl": "Wat ga je na de cursus doen?"
+    },
+    {
+     "speaker": "Jij",
+     "nl": "___"
+    },
+    {
+     "speaker": "Ali",
+     "nl": "Dat klinkt als een goed plan."
+    }
+   ],
+   "gapIndex": 1,
+   "answers": [
+    "Ik ga solliciteren.",
+    "Daarna ga ik solliciteren.",
+    "Ik ga een baan zoeken.",
+    "Daarna ga ik werk zoeken."
+   ],
+   "hint": "Say you will look for work."
+  },
+  {
+   "id": "x66",
+   "kind": "gapFill",
+   "skill": "grammar",
+   "tags": [
+    "erPreposition"
+   ],
+   "prompt": "Fill in the gap.",
+   "text": "De vakantie komt eraan en ik verheug ___ al op.",
+   "gaps": [
+    [
+     "me er",
+     "mij er"
+    ]
+   ]
+  },
+  {
+   "id": "x67",
+   "kind": "gapFill",
+   "skill": "grammar",
+   "tags": [
+    "relativeClause"
+   ],
+   "prompt": "Fill in the gap.",
+   "text": "Ik zoek een opleiding ___ niet te lang duurt.",
+   "gaps": [
+    [
+     "die"
+    ]
+   ]
+  },
+  {
+   "id": "x68",
+   "kind": "gapFill",
+   "skill": "grammar",
+   "tags": [
+    "timeClauses"
+   ],
+   "prompt": "Fill in the gap.",
+   "text": "___ ik klein was, wilde ik piloot worden.",
+   "gaps": [
+    [
+     "Toen"
+    ]
+   ]
+  },
+  {
+   "id": "x69",
+   "kind": "transform",
+   "skill": "grammar",
+   "tags": [
+    "timeClauses",
+    "verbFinal"
+   ],
+   "prompt": "Join with 'als'. Start with 'Als'.",
+   "source": "Ik haal mijn examen. Ik geef een feest.",
+   "answers": [
+    "Als ik mijn examen haal, geef ik een feest."
+   ]
+  },
+  {
+   "id": "x70",
+   "kind": "errorSpot",
+   "skill": "grammar",
+   "tags": [
+    "perfectZijn"
+   ],
+   "prompt": "One part is wrong. Write the correct sentence.",
+   "sentence": "Daan heeft voor zijn examen geslaagd.",
+   "wrong": "heeft",
+   "answers": [
+    "Daan is voor zijn examen geslaagd."
+   ],
+   "why": "slagen takes zijn."
+  }
+ ],
+ "unitTest": [
+  "x01",
+  "x02",
+  "x05",
+  "x11",
+  "x13",
+  "x15",
+  "x19",
+  "x21",
+  "x28",
+  "x29",
+  "x31",
+  "x33",
+  "x34",
+  "x38",
+  "x40",
+  "x43",
+  "x47",
+  "x49",
+  "x54",
+  "x55",
+  "x59",
+  "x67",
+  "x69",
+  "x70"
+ ],
+ "lessons": [
+  {
+   "id": "les-1",
+   "type": "dialogue",
+   "title": "Plans at the coffee machine",
+   "estMinutes": 12,
+   "steps": [
+    "d-main",
+    "x01",
+    "x02",
+    "x03",
+    "x04",
+    "x05",
+    "x06",
+    "x07",
+    "x08"
+   ]
+  },
+  {
+   "id": "les-2",
+   "type": "words",
+   "title": "Words for plans and dreams",
+   "estMinutes": 12,
+   "steps": [
+    "x09",
+    "x10",
+    "x11",
+    "x12",
+    "x13",
+    "x14",
+    "x15",
+    "x16",
+    "x17",
+    "x18"
+   ]
+  },
+  {
+   "id": "les-3",
+   "type": "grammar",
+   "title": "gaan, zullen and dat",
+   "estMinutes": 15,
+   "steps": [
+    "g-future",
+    "g-dat",
+    "x19",
+    "x20",
+    "x21",
+    "x22",
+    "x23",
+    "x24",
+    "x25",
+    "x26",
+    "x27",
+    "x28",
+    "x29",
+    "x30",
+    "x31",
+    "x32",
+    "x33",
+    "x34",
+    "x35",
+    "x36",
+    "x37",
+    "x38",
+    "x39",
+    "x40",
+    "x41",
+    "x42"
+   ]
+  },
+  {
+   "id": "les-4",
+   "type": "readListen",
+   "title": "Keeping resolutions",
+   "estMinutes": 12,
+   "steps": [
+    "r-blog",
+    "x43",
+    "x44",
+    "x45",
+    "x46",
+    "x47",
+    "x48"
+   ]
+  },
+  {
+   "id": "les-5",
+   "type": "write",
+   "title": "Write about your plans",
+   "estMinutes": 10,
+   "steps": [
+    "w-plannen",
+    "x49",
+    "x50",
+    "x51",
+    "x52",
+    "x53",
+    "x54"
+   ]
+  },
+  {
+   "id": "les-6",
+   "type": "speak",
+   "title": "Talk about next year",
+   "estMinutes": 12,
+   "steps": [
+    "x55",
+    "x56",
+    "x57",
+    "x58",
+    "x59",
+    "x60",
+    "x61",
+    "x62",
+    "x63",
+    "x64",
+    "x65",
+    "rp-plannen"
+   ]
+  },
+  {
+   "id": "les-7",
+   "type": "review",
+   "title": "Review and mix",
+   "estMinutes": 8,
+   "steps": [
+    "x66",
+    "x67",
+    "x68",
+    "x69",
+    "x70"
+   ]
+  }
+ ],
+ "faNotes": [
+  {
+   "topic": "خواهم = zal?",
+   "note": "Not every Persian future is zal. For plans say ik ga + verb, or just the present with a time word."
+  },
+  {
+   "topic": "Long and short vowels",
+   "note": "hopen/hoppen and zaken/zakken differ only in vowel length; Persian speakers should exaggerate the difference at first."
+  }
+ ]
+}

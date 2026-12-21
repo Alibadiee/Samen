@@ -1,0 +1,2453 @@
+{
+ "id": "u01",
+ "number": 1,
+ "level": "A1.2",
+ "title": "Meeting people",
+ "titleNl": "Kennismaken",
+ "scenario": "Ali and Sara have just moved to Utrecht and meet their neighbour Marieke.",
+ "canDo": [
+  {
+   "id": "cd-1",
+   "skill": "speaking",
+   "text": "Can introduce yourself: name, where you are from, where you live and what work you do."
+  },
+  {
+   "id": "cd-2",
+   "skill": "speaking",
+   "text": "Can introduce your partner or a colleague to someone else."
+  },
+  {
+   "id": "cd-3",
+   "skill": "listening",
+   "text": "Can understand simple questions about your name, origin, job and languages."
+  },
+  {
+   "id": "cd-4",
+   "skill": "reading",
+   "text": "Can read a short welcome note from a neighbour or an introduction message at work."
+  },
+  {
+   "id": "cd-5",
+   "skill": "writing",
+   "text": "Can write a short message introducing yourself."
+  },
+  {
+   "id": "cd-6",
+   "skill": "grammar",
+   "text": "Can conjugate regular verbs, zijn and hebben, and keep the verb in second position."
+  }
+ ],
+ "lexicon": [
+  {
+   "id": "l-naam",
+   "lemma": "naam",
+   "pos": "noun",
+   "article": "de",
+   "plural": "namen",
+   "en": "name",
+   "fa": "نام",
+   "example": {
+    "nl": "Mijn naam is Sara.",
+    "en": "My name is Sara."
+   }
+  },
+  {
+   "id": "l-voornaam",
+   "lemma": "voornaam",
+   "pos": "noun",
+   "article": "de",
+   "plural": "voornamen",
+   "en": "first name",
+   "fa": "اسم کوچک",
+   "example": {
+    "nl": "Wat is uw voornaam?",
+    "en": "What is your first name?"
+   }
+  },
+  {
+   "id": "l-achternaam",
+   "lemma": "achternaam",
+   "pos": "noun",
+   "article": "de",
+   "plural": "achternamen",
+   "en": "surname",
+   "fa": "نام خانوادگی",
+   "example": {
+    "nl": "Kunt u uw achternaam spellen?",
+    "en": "Can you spell your surname?"
+   }
+  },
+  {
+   "id": "l-buurman",
+   "lemma": "buurman",
+   "pos": "noun",
+   "article": "de",
+   "plural": "buurmannen",
+   "en": "(male) neighbour",
+   "fa": "همسایه (مرد)",
+   "example": {
+    "nl": "Onze buurman heet Peter.",
+    "en": "Our neighbour is called Peter."
+   },
+   "note": "The plural \"buren\" means neighbours in general."
+  },
+  {
+   "id": "l-buurvrouw",
+   "lemma": "buurvrouw",
+   "pos": "noun",
+   "article": "de",
+   "plural": "buurvrouwen",
+   "en": "(female) neighbour",
+   "fa": "همسایه (زن)",
+   "example": {
+    "nl": "Marieke is onze buurvrouw.",
+    "en": "Marieke is our neighbour."
+   }
+  },
+  {
+   "id": "l-adres",
+   "lemma": "adres",
+   "pos": "noun",
+   "article": "het",
+   "plural": "adressen",
+   "en": "address",
+   "fa": "نشانی",
+   "example": {
+    "nl": "Wat is jullie adres?",
+    "en": "What is your address?"
+   }
+  },
+  {
+   "id": "l-huisnummer",
+   "lemma": "huisnummer",
+   "pos": "noun",
+   "article": "het",
+   "plural": "huisnummers",
+   "en": "house number",
+   "fa": "پلاک",
+   "example": {
+    "nl": "Ons huisnummer is twaalf.",
+    "en": "Our house number is twelve."
+   }
+  },
+  {
+   "id": "l-telefoonnummer",
+   "lemma": "telefoonnummer",
+   "pos": "noun",
+   "article": "het",
+   "plural": "telefoonnummers",
+   "en": "phone number",
+   "fa": "شماره تلفن",
+   "example": {
+    "nl": "Mag ik je telefoonnummer?",
+    "en": "May I have your phone number?"
+   }
+  },
+  {
+   "id": "l-beroep",
+   "lemma": "beroep",
+   "pos": "noun",
+   "article": "het",
+   "plural": "beroepen",
+   "en": "profession",
+   "fa": "شغل",
+   "example": {
+    "nl": "Wat is uw beroep?",
+    "en": "What is your profession?"
+   }
+  },
+  {
+   "id": "l-baan",
+   "lemma": "baan",
+   "pos": "noun",
+   "article": "de",
+   "plural": "banen",
+   "en": "job",
+   "fa": "کار، شغل",
+   "example": {
+    "nl": "Daan heeft een leuke baan.",
+    "en": "Daan has a nice job."
+   }
+  },
+  {
+   "id": "l-ingenieur",
+   "lemma": "ingenieur",
+   "pos": "noun",
+   "article": "de",
+   "plural": "ingenieurs",
+   "en": "engineer",
+   "fa": "مهندس",
+   "example": {
+    "nl": "Ali is ingenieur.",
+    "en": "Ali is an engineer."
+   },
+   "note": "No article before a profession after zijn."
+  },
+  {
+   "id": "l-leraar",
+   "lemma": "leraar",
+   "pos": "noun",
+   "article": "de",
+   "plural": "leraren",
+   "en": "teacher",
+   "fa": "معلم",
+   "example": {
+    "nl": "Mijn moeder is leraar.",
+    "en": "My mother is a teacher."
+   }
+  },
+  {
+   "id": "l-verpleegkundige",
+   "lemma": "verpleegkundige",
+   "pos": "noun",
+   "article": "de",
+   "plural": "verpleegkundigen",
+   "en": "nurse",
+   "fa": "پرستار",
+   "example": {
+    "nl": "Mijn zus is verpleegkundige.",
+    "en": "My sister is a nurse."
+   }
+  },
+  {
+   "id": "l-collega",
+   "lemma": "collega",
+   "pos": "noun",
+   "article": "de",
+   "plural": "collega's",
+   "en": "colleague",
+   "fa": "همکار",
+   "example": {
+    "nl": "Daan is mijn collega.",
+    "en": "Daan is my colleague."
+   }
+  },
+  {
+   "id": "l-cursus",
+   "lemma": "cursus",
+   "pos": "noun",
+   "article": "de",
+   "plural": "cursussen",
+   "en": "course",
+   "fa": "دوره آموزشی",
+   "example": {
+    "nl": "We doen een cursus Nederlands.",
+    "en": "We are taking a Dutch course."
+   }
+  },
+  {
+   "id": "l-hobby",
+   "lemma": "hobby",
+   "pos": "noun",
+   "article": "de",
+   "plural": "hobby's",
+   "en": "hobby",
+   "fa": "سرگرمی",
+   "example": {
+    "nl": "Mijn hobby is koken.",
+    "en": "My hobby is cooking."
+   }
+  },
+  {
+   "id": "l-heten",
+   "lemma": "heten",
+   "pos": "verb",
+   "verb": {
+    "present3": "heet",
+    "pastSg": "heette",
+    "pastPl": "heetten",
+    "participle": "geheten",
+    "aux": "hebben",
+    "irregular": false
+   },
+   "en": "to be called",
+   "fa": "نامیده شدن",
+   "example": {
+    "nl": "Hoe heet je?",
+    "en": "What is your name?"
+   }
+  },
+  {
+   "id": "l-wonen",
+   "lemma": "wonen",
+   "pos": "verb",
+   "verb": {
+    "present3": "woont",
+    "pastSg": "woonde",
+    "pastPl": "woonden",
+    "participle": "gewoond",
+    "aux": "hebben",
+    "irregular": false
+   },
+   "en": "to live (reside)",
+   "fa": "زندگی کردن (ساکن بودن)",
+   "example": {
+    "nl": "Wij wonen in Utrecht.",
+    "en": "We live in Utrecht."
+   }
+  },
+  {
+   "id": "l-komen",
+   "lemma": "komen",
+   "pos": "verb",
+   "verb": {
+    "present3": "komt",
+    "pastSg": "kwam",
+    "pastPl": "kwamen",
+    "participle": "gekomen",
+    "aux": "zijn",
+    "irregular": true
+   },
+   "en": "to come",
+   "fa": "آمدن",
+   "example": {
+    "nl": "Ik kom uit Iran.",
+    "en": "I come from Iran."
+   }
+  },
+  {
+   "id": "l-werken",
+   "lemma": "werken",
+   "pos": "verb",
+   "verb": {
+    "present3": "werkt",
+    "pastSg": "werkte",
+    "pastPl": "werkten",
+    "participle": "gewerkt",
+    "aux": "hebben",
+    "irregular": false
+   },
+   "en": "to work",
+   "fa": "کار کردن",
+   "example": {
+    "nl": "Sara werkt bij een bank.",
+    "en": "Sara works at a bank."
+   }
+  },
+  {
+   "id": "l-spreken",
+   "lemma": "spreken",
+   "pos": "verb",
+   "verb": {
+    "present3": "spreekt",
+    "pastSg": "sprak",
+    "pastPl": "spraken",
+    "participle": "gesproken",
+    "aux": "hebben",
+    "irregular": true
+   },
+   "en": "to speak",
+   "fa": "صحبت کردن",
+   "example": {
+    "nl": "Spreek je Engels?",
+    "en": "Do you speak English?"
+   }
+  },
+  {
+   "id": "l-leren",
+   "lemma": "leren",
+   "pos": "verb",
+   "verb": {
+    "present3": "leert",
+    "pastSg": "leerde",
+    "pastPl": "leerden",
+    "participle": "geleerd",
+    "aux": "hebben",
+    "irregular": false
+   },
+   "en": "to learn",
+   "fa": "یاد گرفتن",
+   "example": {
+    "nl": "Ik leer Nederlands.",
+    "en": "I am learning Dutch."
+   }
+  },
+  {
+   "id": "l-kennismaken",
+   "lemma": "kennismaken",
+   "pos": "verb",
+   "verb": {
+    "present3": "maakt kennis",
+    "pastSg": "maakte kennis",
+    "pastPl": "maakten kennis",
+    "participle": "kennisgemaakt",
+    "aux": "hebben",
+    "separablePrefix": "kennis",
+    "irregular": false
+   },
+   "en": "to get acquainted",
+   "fa": "آشنا شدن",
+   "example": {
+    "nl": "Ik wil graag kennismaken.",
+    "en": "I would like to get to know you."
+   }
+  },
+  {
+   "id": "l-voorstellen",
+   "lemma": "voorstellen",
+   "pos": "verb",
+   "verb": {
+    "present3": "stelt voor",
+    "pastSg": "stelde voor",
+    "pastPl": "stelden voor",
+    "participle": "voorgesteld",
+    "aux": "hebben",
+    "separablePrefix": "voor",
+    "irregular": false
+   },
+   "en": "to introduce",
+   "fa": "معرفی کردن",
+   "example": {
+    "nl": "Ik stel mijn man voor.",
+    "en": "I introduce my husband."
+   },
+   "note": "\"Zich voorstellen\" = to introduce yourself."
+  },
+  {
+   "id": "l-begrijpen",
+   "lemma": "begrijpen",
+   "pos": "verb",
+   "verb": {
+    "present3": "begrijpt",
+    "pastSg": "begreep",
+    "pastPl": "begrepen",
+    "participle": "begrepen",
+    "aux": "hebben",
+    "irregular": true
+   },
+   "en": "to understand",
+   "fa": "فهمیدن",
+   "example": {
+    "nl": "Ik begrijp het niet.",
+    "en": "I do not understand it."
+   }
+  },
+  {
+   "id": "l-herhalen",
+   "lemma": "herhalen",
+   "pos": "verb",
+   "verb": {
+    "present3": "herhaalt",
+    "pastSg": "herhaalde",
+    "pastPl": "herhaalden",
+    "participle": "herhaald",
+    "aux": "hebben",
+    "irregular": false
+   },
+   "en": "to repeat",
+   "fa": "تکرار کردن",
+   "example": {
+    "nl": "Kunt u dat herhalen?",
+    "en": "Can you repeat that?"
+   }
+  },
+  {
+   "id": "l-spellen",
+   "lemma": "spellen",
+   "pos": "verb",
+   "verb": {
+    "present3": "spelt",
+    "pastSg": "spelde",
+    "pastPl": "spelden",
+    "participle": "gespeld",
+    "aux": "hebben",
+    "irregular": false
+   },
+   "en": "to spell",
+   "fa": "هجی کردن",
+   "example": {
+    "nl": "Hoe spel je dat?",
+    "en": "How do you spell that?"
+   }
+  },
+  {
+   "id": "l-verhuizen",
+   "lemma": "verhuizen",
+   "pos": "verb",
+   "verb": {
+    "present3": "verhuist",
+    "pastSg": "verhuisde",
+    "pastPl": "verhuisden",
+    "participle": "verhuisd",
+    "aux": "zijn",
+    "irregular": false
+   },
+   "en": "to move house",
+   "fa": "اسباب‌کشی کردن",
+   "example": {
+    "nl": "Ze zijn naar Utrecht verhuisd.",
+    "en": "They have moved to Utrecht."
+   }
+  },
+  {
+   "id": "l-getrouwd",
+   "lemma": "getrouwd",
+   "pos": "adj",
+   "en": "married",
+   "fa": "متأهل",
+   "example": {
+    "nl": "Ali en Sara zijn getrouwd.",
+    "en": "Ali and Sara are married."
+   }
+  },
+  {
+   "id": "l-aardig",
+   "lemma": "aardig",
+   "pos": "adj",
+   "en": "kind, nice (of people)",
+   "fa": "مهربان",
+   "example": {
+    "nl": "Onze buurvrouw is heel aardig.",
+    "en": "Our neighbour is very kind."
+   }
+  },
+  {
+   "id": "l-druk",
+   "lemma": "druk",
+   "pos": "adj",
+   "en": "busy",
+   "fa": "شلوغ، پرمشغله",
+   "example": {
+    "nl": "Ik heb een drukke week.",
+    "en": "I have a busy week."
+   }
+  },
+  {
+   "id": "l-rustig",
+   "lemma": "rustig",
+   "pos": "adj",
+   "en": "quiet, calm",
+   "fa": "آرام",
+   "example": {
+    "nl": "Het is een rustige straat.",
+    "en": "It is a quiet street."
+   }
+  },
+  {
+   "id": "l-langzaam",
+   "lemma": "langzaam",
+   "pos": "adv",
+   "en": "slowly",
+   "fa": "آهسته",
+   "example": {
+    "nl": "Kunt u langzaam praten?",
+    "en": "Can you speak slowly?"
+   }
+  },
+  {
+   "id": "l-welkom",
+   "lemma": "welkom",
+   "pos": "adj",
+   "en": "welcome",
+   "fa": "خوش آمدید",
+   "example": {
+    "nl": "Welkom in onze straat!",
+    "en": "Welcome to our street!"
+   }
+  },
+  {
+   "id": "l-vandaan",
+   "lemma": "vandaan",
+   "pos": "adv",
+   "en": "from (a place)",
+   "fa": "از (کجا)",
+   "example": {
+    "nl": "Waar kom je vandaan?",
+    "en": "Where do you come from?"
+   },
+   "note": "Used with waar: Waar ... vandaan?"
+  },
+  {
+   "id": "l-beetje",
+   "lemma": "een beetje",
+   "pos": "phrase",
+   "en": "a little",
+   "fa": "کمی",
+   "example": {
+    "nl": "Ik spreek een beetje Nederlands.",
+    "en": "I speak a little Dutch."
+   }
+  },
+  {
+   "id": "l-samen",
+   "lemma": "samen",
+   "pos": "adv",
+   "en": "together",
+   "fa": "با هم",
+   "example": {
+    "nl": "We leren samen Nederlands.",
+    "en": "We learn Dutch together."
+   }
+  },
+  {
+   "id": "l-sinds",
+   "lemma": "sinds",
+   "pos": "prep",
+   "en": "since, for (time up to now)",
+   "fa": "از (زمانی)",
+   "example": {
+    "nl": "Ik woon hier sinds mei.",
+    "en": "I have lived here since May."
+   },
+   "note": "Dutch uses the present tense here."
+  },
+  {
+   "id": "l-aangenaam",
+   "lemma": "aangenaam",
+   "pos": "interj",
+   "en": "pleased to meet you",
+   "fa": "خوشبختم",
+   "example": {
+    "nl": "Ik ben Daan. Aangenaam.",
+    "en": "I am Daan. Pleased to meet you."
+   }
+  },
+  {
+   "id": "l-goedemorgen",
+   "lemma": "goedemorgen",
+   "pos": "interj",
+   "en": "good morning",
+   "fa": "صبح بخیر",
+   "example": {
+    "nl": "Goedemorgen, mevrouw De Vries.",
+    "en": "Good morning, Mrs De Vries."
+   }
+  },
+  {
+   "id": "l-goedemiddag",
+   "lemma": "goedemiddag",
+   "pos": "interj",
+   "en": "good afternoon",
+   "fa": "ظهر بخیر",
+   "example": {
+    "nl": "Goedemiddag, meneer.",
+    "en": "Good afternoon, sir."
+   }
+  },
+  {
+   "id": "l-goedenavond",
+   "lemma": "goedenavond",
+   "pos": "interj",
+   "en": "good evening",
+   "fa": "عصر بخیر",
+   "example": {
+    "nl": "Goedenavond allemaal.",
+    "en": "Good evening, everyone."
+   }
+  },
+  {
+   "id": "l-tot-ziens",
+   "lemma": "tot ziens",
+   "pos": "phrase",
+   "en": "goodbye",
+   "fa": "خداحافظ",
+   "example": {
+    "nl": "Tot ziens en een fijne avond!",
+    "en": "Goodbye and have a nice evening!"
+   }
+  },
+  {
+   "id": "l-perzisch",
+   "lemma": "Perzisch",
+   "pos": "adj",
+   "en": "Persian",
+   "fa": "فارسی",
+   "example": {
+    "nl": "Thuis spreken we Perzisch.",
+    "en": "At home we speak Persian."
+   },
+   "note": "Languages and nationalities take a capital."
+  },
+  {
+   "id": "l-allebei",
+   "lemma": "allebei",
+   "pos": "pron",
+   "en": "both",
+   "fa": "هر دو",
+   "example": {
+    "nl": "We werken allebei.",
+    "en": "We both work."
+   }
+  }
+ ],
+ "grammar": [
+  {
+   "id": "g-present",
+   "tag": "presentTense",
+   "title": "Present tense, zijn and hebben",
+   "explanation": "Find the **stem**: take off *-en* from the infinitive (*werken → werk*). Keep vowel sounds: *wonen → woon*, *leren → leer*; never end a stem in a double consonant: *spellen → spel*. A final v or z becomes f or s: *verhuizen → verhuis*.\n\n- *ik werk* (stem)\n- *jij/je, u, hij, zij, het werkt* (stem + t)\n- *wij, jullie, zij werken* (infinitive)\n\nWhen **je/jij comes after the verb** (questions, or after another first element), the t disappears: *Werk je? Waar woon je?* This only happens with je/jij: *Werkt u? Werkt hij?*\n\nA stem that already ends in t gets no extra t: *ik heet, jij heet*.\n\n**zijn**: *ik ben, jij bent (ben je?), u bent, hij is, wij/jullie/zij zijn*.\n**hebben**: *ik heb, jij hebt (heb je?), u hebt (or u heeft), hij heeft, wij/jullie/zij hebben*.\n\nDutch also uses the present for something that started in the past and still continues: *Ik woon hier sinds mei* (I have lived here since May).",
+   "examples": [
+    {
+     "nl": "Ik woon in Utrecht.",
+     "en": "I live in Utrecht."
+    },
+    {
+     "nl": "Jij werkt bij een bank.",
+     "en": "You work at a bank."
+    },
+    {
+     "nl": "Waar woon je?",
+     "en": "Where do you live?"
+    },
+    {
+     "nl": "Sara heeft een drukke baan.",
+     "en": "Sara has a busy job."
+    },
+    {
+     "nl": "Wij zijn getrouwd.",
+     "en": "We are married."
+    },
+    {
+     "nl": "Hoe heet u?",
+     "en": "What is your name? (formal)"
+    }
+   ],
+   "commonErrors": [
+    {
+     "wrong": "Werkt je hier?",
+     "right": "Werk je hier?",
+     "why": "No -t when je follows the verb."
+    },
+    {
+     "wrong": "Hij werk in Amsterdam.",
+     "right": "Hij werkt in Amsterdam.",
+     "why": "hij/zij/het always take stem + t."
+    },
+    {
+     "wrong": "Ik ben 30 jaar en ik ben een huis.",
+     "right": "Ik ben 30 jaar en ik heb een huis.",
+     "why": "zijn = to be, hebben = to have."
+    }
+   ],
+   "fa": "مثل فارسی، شناسه فعل با فاعل تغییر می‌کند؛ اما در هلندی فاعل را نمی‌توان حذف کرد: Ik werk."
+  },
+  {
+   "id": "g-v2",
+   "tag": "v2",
+   "title": "The verb is in second position",
+   "explanation": "In a normal Dutch statement the conjugated verb is always the **second element**. An element is one block of meaning, not one word.\n\n| 1 | 2 (verb) | rest |\n| *Ik* | *woon* | *in Utrecht.* |\n| *Mijn buurvrouw* | *heet* | *Marieke.* |\n| *Nu* | *woon* | *ik in Utrecht.* |\n\nIf you start with something other than the subject (*nu, vandaag, in Iran*), the verb stays second and the subject moves **behind** it. English does not do this: \"Now I live here\" becomes *Nu woon ik hier*.\n\n**Question-word questions** follow the same pattern: question word, verb, subject: *Waar werk je?* **Yes/no questions** start with the verb: *Spreek je Engels?*\n\n*En*, *maar* and *of* only connect two sentences; they do not count as position one: *Ik ben ingenieur en ik werk in Delft.*\n\nThis matters a lot for Persian speakers: in Persian the verb comes at the end, but in a Dutch main clause it must come early.",
+   "examples": [
+    {
+     "nl": "Ik kom uit Iran.",
+     "en": "I come from Iran."
+    },
+    {
+     "nl": "Sinds mei wonen we in Utrecht.",
+     "en": "We have lived in Utrecht since May."
+    },
+    {
+     "nl": "Vandaag ben ik thuis.",
+     "en": "Today I am at home."
+    },
+    {
+     "nl": "Waar werkt Sara?",
+     "en": "Where does Sara work?"
+    },
+    {
+     "nl": "Spreekt u Engels?",
+     "en": "Do you speak English?"
+    }
+   ],
+   "commonErrors": [
+    {
+     "wrong": "Nu ik woon in Utrecht.",
+     "right": "Nu woon ik in Utrecht.",
+     "why": "The verb must be the second element."
+    },
+    {
+     "wrong": "Ik Nederlands leer.",
+     "right": "Ik leer Nederlands.",
+     "why": "Do not keep the verb at the end as in Persian."
+    },
+    {
+     "wrong": "Waar je woont?",
+     "right": "Waar woon je?",
+     "why": "In a question the verb comes right after the question word."
+    }
+   ],
+   "fa": "در فارسی فعل آخر جمله می‌آید، ولی در جمله اصلی هلندی فعل همیشه در جایگاه دوم است."
+  }
+ ],
+ "dialogue": {
+  "id": "d-main",
+  "title": "New neighbours",
+  "setting": "On a Saturday morning, Marieke rings the doorbell of the new neighbours.",
+  "speakers": [
+   {
+    "name": "Marieke",
+    "role": "neighbour",
+    "voice": "female"
+   },
+   {
+    "name": "Ali",
+    "role": "new neighbour",
+    "voice": "male"
+   },
+   {
+    "name": "Sara",
+    "role": "new neighbour",
+    "voice": "female"
+   }
+  ],
+  "lines": [
+   {
+    "speaker": "Marieke",
+    "nl": "Goedemorgen! Ik ben Marieke, jullie buurvrouw van nummer veertien.",
+    "en": "Good morning! I am Marieke, your neighbour from number fourteen."
+   },
+   {
+    "speaker": "Ali",
+    "nl": "Goedemorgen. Wat leuk! Ik ben Ali.",
+    "en": "Good morning. How nice! I am Ali."
+   },
+   {
+    "speaker": "Marieke",
+    "nl": "Aangenaam, Ali. Welkom in onze straat.",
+    "en": "Pleased to meet you, Ali. Welcome to our street."
+   },
+   {
+    "speaker": "Ali",
+    "nl": "Dank u wel. En dit is mijn vrouw, Sara.",
+    "en": "Thank you. And this is my wife, Sara."
+   },
+   {
+    "speaker": "Sara",
+    "nl": "Hallo, Marieke. Leuk je te ontmoeten.",
+    "en": "Hello, Marieke. Nice to meet you."
+   },
+   {
+    "speaker": "Marieke",
+    "nl": "Waar komen jullie vandaan?",
+    "en": "Where do you come from?"
+   },
+   {
+    "speaker": "Sara",
+    "nl": "Wij komen uit Iran. Sinds mei wonen we in Utrecht.",
+    "en": "We come from Iran. We have lived in Utrecht since May."
+   },
+   {
+    "speaker": "Marieke",
+    "nl": "Jullie spreken al goed Nederlands!",
+    "en": "You already speak good Dutch!"
+   },
+   {
+    "speaker": "Ali",
+    "nl": "Een beetje. We doen samen een cursus. Kunt u langzaam praten?",
+    "en": "A little. We are taking a course together. Can you speak slowly?"
+   },
+   {
+    "speaker": "Marieke",
+    "nl": "Natuurlijk. En zeg maar je, hoor. Wat voor werk doen jullie?",
+    "en": "Of course. And do say \"je\". What kind of work do you do?"
+   },
+   {
+    "speaker": "Ali",
+    "nl": "Ik ben ingenieur. Ik werk in Amersfoort.",
+    "en": "I am an engineer. I work in Amersfoort."
+   },
+   {
+    "speaker": "Sara",
+    "nl": "En ik werk bij een bank in Utrecht. Werk jij ook?",
+    "en": "And I work at a bank in Utrecht. Do you work too?"
+   },
+   {
+    "speaker": "Marieke",
+    "nl": "Nee, ik werk niet meer. Ik was verpleegkundige. Nu heb ik veel tijd.",
+    "en": "No, I no longer work. I was a nurse. Now I have a lot of time."
+   },
+   {
+    "speaker": "Sara",
+    "nl": "Heb je zin in een kopje thee?",
+    "en": "Would you like a cup of tea?"
+   },
+   {
+    "speaker": "Marieke",
+    "nl": "Ja, graag! Maar heel even, want ik heb straks een afspraak.",
+    "en": "Yes, please! But only briefly, because I have an appointment later."
+   },
+   {
+    "speaker": "Ali",
+    "nl": "Kom binnen.",
+    "en": "Come in."
+   }
+  ],
+  "questions": [
+   {
+    "id": "q1",
+    "question": "Where does Marieke live?",
+    "options": [
+     "At number forty",
+     "At number fourteen",
+     "At number twelve"
+    ],
+    "correct": 1
+   },
+   {
+    "id": "q2",
+    "question": "Since when have Ali and Sara lived in Utrecht?",
+    "options": [
+     "Since March",
+     "Since last week",
+     "Since May"
+    ],
+    "correct": 2
+   },
+   {
+    "id": "q3",
+    "question": "What does Ali ask Marieke to do?",
+    "options": [
+     "To spell her name",
+     "To speak English",
+     "To speak slowly"
+    ],
+    "correct": 2
+   },
+   {
+    "id": "q4",
+    "question": "What was Marieke's job?",
+    "options": [
+     "Nurse",
+     "Bank employee",
+     "Teacher"
+    ],
+    "correct": 0
+   }
+  ]
+ },
+ "readings": [
+  {
+   "id": "r-note",
+   "title": "A note in the letterbox",
+   "genre": "message",
+   "text": "Beste nieuwe buren,\n\nWelkom in de Lindestraat! Mijn naam is Marieke de Boer en ik woon op nummer veertien. Ik woon hier al dertig jaar. Het is een rustige en gezellige straat.\n\nIk werk niet meer, dus ik ben vaak thuis. Ik heb een hond. Hij heet Bram en hij is heel lief. Mijn hobby's zijn koken en wandelen.\n\nOp zaterdagmiddag drinken we koffie met een paar buren. Hebben jullie zin om te komen? Dan leren jullie de mensen uit de straat kennen. De koffie is om drie uur, bij mij thuis. Jullie hoeven niets mee te nemen.\n\nHeb je een vraag over de straat, het afval of de winkels? Bel gerust aan of stuur een berichtje. Mijn telefoonnummer staat onder aan deze brief.\n\nTot zaterdag!\n\nGroetjes,\nMarieke",
+   "questions": [
+    {
+     "id": "q5",
+     "question": "How long has Marieke lived in the street?",
+     "options": [
+      "Three years",
+      "Thirty years",
+      "Since May"
+     ],
+     "correct": 1
+    },
+    {
+     "id": "q6",
+     "question": "Who is Bram?",
+     "options": [
+      "Her dog",
+      "A neighbour",
+      "Her husband"
+     ],
+     "correct": 0
+    },
+    {
+     "id": "q7",
+     "question": "What happens on Saturday at three o'clock?",
+     "options": [
+      "A Dutch course",
+      "Coffee with neighbours at Marieke's",
+      "A walk in the park"
+     ],
+     "correct": 1
+    },
+    {
+     "id": "q8",
+     "question": "What can you do if you have a question?",
+     "options": [
+      "Write to the gemeente",
+      "Ring her bell or send a message",
+      "Wait until Saturday only"
+     ],
+     "correct": 1
+    }
+   ],
+   "glossary": [
+    {
+     "nl": "de buren",
+     "en": "neighbours"
+    },
+    {
+     "nl": "gezellig",
+     "en": "cosy, pleasant"
+    },
+    {
+     "nl": "de hond",
+     "en": "dog"
+    },
+    {
+     "nl": "lief",
+     "en": "sweet"
+    },
+    {
+     "nl": "wandelen",
+     "en": "to walk"
+    },
+    {
+     "nl": "zin hebben om",
+     "en": "to feel like"
+    },
+    {
+     "nl": "het afval",
+     "en": "rubbish"
+    },
+    {
+     "nl": "niets mee te nemen",
+     "en": "(no need) to bring anything"
+    },
+    {
+     "nl": "bel gerust aan",
+     "en": "feel free to ring the bell"
+    },
+    {
+     "nl": "de brief",
+     "en": "letter"
+    }
+   ]
+  }
+ ],
+ "writing": [
+  {
+   "id": "w-intro",
+   "prompt": "Write a short reply to Marieke. Introduce yourself (and your partner) and say thank you for the invitation.",
+   "promptNl": "Stel jezelf voor aan je buurvrouw.",
+   "register": "informal",
+   "minWords": 30,
+   "maxWords": 80,
+   "contentPoints": [
+    "Your name and where you come from",
+    "Where you live now and since when",
+    "Your work or what you do",
+    "Say whether you will come on Saturday"
+   ],
+   "modelAnswer": "Beste Marieke,\n\nDank je wel voor je brief. Ik ben Sara en mijn man heet Ali. Wij komen uit Iran en sinds mei wonen we in Utrecht. Ik werk bij een bank en Ali is ingenieur. We leren samen Nederlands. Zaterdag komen we graag koffie drinken!\n\nGroetjes,\nSara",
+   "targetTags": [
+    "presentTense",
+    "v2",
+    "zijnHebben"
+   ]
+  }
+ ],
+ "roleplay": {
+  "id": "rp-buur",
+  "setting": "You meet a new colleague, Daan, at the coffee machine.",
+  "learnerRole": "You are new at work.",
+  "partnerRole": "Daan, a friendly colleague.",
+  "goals": [
+   "Greet and give your name",
+   "Say where you come from and where you live",
+   "Say something about your work and Dutch course",
+   "Say goodbye"
+  ],
+  "script": [
+   {
+    "partner": "Hoi! Ik ben Daan. En jij?",
+    "partnerEn": "Hi! I am Daan. And you?",
+    "expected": [
+     "Hoi Daan, ik ben Sara. Aangenaam.",
+     "Ik heet Ali. Leuk je te ontmoeten."
+    ],
+    "hintEn": "Give your name and say nice to meet you."
+   },
+   {
+    "partner": "Waar kom je vandaan?",
+    "partnerEn": "Where are you from?",
+    "expected": [
+     "Ik kom uit Iran."
+    ],
+    "hintEn": "Say you come from Iran."
+   },
+   {
+    "partner": "En waar woon je nu?",
+    "partnerEn": "And where do you live now?",
+    "expected": [
+     "Ik woon in Utrecht.",
+     "Nu woon ik in Utrecht.",
+     "Sinds mei woon ik in Utrecht."
+    ],
+    "hintEn": "Say you live in Utrecht."
+   },
+   {
+    "partner": "Ben je getrouwd?",
+    "partnerEn": "Are you married?",
+    "expected": [
+     "Ja, ik ben getrouwd.",
+     "Nee, ik ben niet getrouwd."
+    ],
+    "hintEn": "Answer with ben."
+   },
+   {
+    "partner": "Spreek je al lang Nederlands?",
+    "partnerEn": "Have you spoken Dutch for long?",
+    "expected": [
+     "Nee, ik spreek een beetje Nederlands.",
+     "Ik leer het sinds mei. Ik doe een cursus."
+    ],
+    "hintEn": "Say you speak a little or are taking a course."
+   },
+   {
+    "partner": "Ik moet weer aan het werk. Tot straks!",
+    "partnerEn": "I have to get back to work. See you later!",
+    "expected": [
+     "Tot straks, Daan!",
+     "Oké, tot ziens!"
+    ],
+    "hintEn": "Say goodbye."
+   }
+  ]
+ },
+ "exercises": [
+  {
+   "id": "x01",
+   "kind": "multipleChoice",
+   "skill": "reading",
+   "tags": [
+    "wordChoice"
+   ],
+   "prompt": "Choose the best answer.",
+   "question": "Someone says \"Hoe heet je?\". What do they want to know?",
+   "options": [
+    "Your name",
+    "Where you live",
+    "How you are",
+    "Your age"
+   ],
+   "correct": 0
+  },
+  {
+   "id": "x02",
+   "kind": "multipleChoice",
+   "skill": "reading",
+   "tags": [
+    "wordChoice"
+   ],
+   "prompt": "Choose the best answer.",
+   "question": "You meet your new manager at 9:00. What do you say?",
+   "options": [
+    "Doei, mevrouw!",
+    "Goedemorgen, mevrouw De Vries.",
+    "Goedenavond, mevrouw De Vries.",
+    "Goedemiddag, mevrouw De Vries."
+   ],
+   "correct": 1
+  },
+  {
+   "id": "x03",
+   "kind": "gapFill",
+   "skill": "grammar",
+   "tags": [
+    "wordChoice"
+   ],
+   "prompt": "Fill in the gap.",
+   "text": "Waar kom je ___?",
+   "gaps": [
+    [
+     "vandaan"
+    ]
+   ],
+   "en": "Where do you come from?"
+  },
+  {
+   "id": "x04",
+   "kind": "gapFill",
+   "skill": "grammar",
+   "tags": [
+    "wordChoice"
+   ],
+   "prompt": "Fill in the gap.",
+   "text": "Wat is uw ___? — Ik ben ingenieur.",
+   "gaps": [
+    [
+     "beroep",
+     "werk"
+    ]
+   ],
+   "en": "What is your profession? — I am an engineer."
+  },
+  {
+   "id": "x05",
+   "kind": "gapFill",
+   "skill": "grammar",
+   "tags": [
+    "wordChoice"
+   ],
+   "prompt": "Fill in the gap.",
+   "text": "Kunt u dat ___? Ik begrijp het niet.",
+   "gaps": [
+    [
+     "herhalen"
+    ]
+   ],
+   "en": "Can you repeat that? I do not understand."
+  },
+  {
+   "id": "x06",
+   "kind": "translate",
+   "skill": "writing",
+   "tags": [
+    "wordChoice",
+    "presentTense"
+   ],
+   "prompt": "Translate into Dutch.",
+   "en": "I speak a little Dutch.",
+   "answers": [
+    "Ik spreek een beetje Nederlands."
+   ]
+  },
+  {
+   "id": "x07",
+   "kind": "translate",
+   "skill": "writing",
+   "tags": [
+    "wordChoice",
+    "politeRegister"
+   ],
+   "prompt": "Translate into Dutch.",
+   "en": "Can you (formal) speak slowly?",
+   "answers": [
+    "Kunt u langzaam praten?",
+    "Kunt u langzaam spreken?",
+    "Kunt u langzamer praten?",
+    "Kunt u langzamer spreken?",
+    "Kan u langzaam praten?",
+    "Kan u langzaam spreken?"
+   ]
+  },
+  {
+   "id": "x08",
+   "kind": "listenChoose",
+   "skill": "listening",
+   "tags": [
+    "wordChoice"
+   ],
+   "prompt": "Listen and answer.",
+   "audioText": "Mijn achternaam is De Boer en mijn voornaam is Marieke.",
+   "question": "What is the speaker's first name?",
+   "options": [
+    "Maria",
+    "Marieke",
+    "De Boer"
+   ],
+   "correct": 1
+  },
+  {
+   "id": "x09",
+   "kind": "listenChoose",
+   "skill": "listening",
+   "tags": [
+    "numbersTime"
+   ],
+   "prompt": "Listen and answer.",
+   "audioText": "Wij wonen op nummer veertien.",
+   "question": "Which house number do you hear?",
+   "options": [
+    "24",
+    "14",
+    "40",
+    "4"
+   ],
+   "correct": 1
+  },
+  {
+   "id": "x10",
+   "kind": "minimalPair",
+   "skill": "listening",
+   "tags": [
+    "pronunciation"
+   ],
+   "prompt": "Which word do you hear?",
+   "pair": [
+    "man",
+    "maan"
+   ],
+   "say": 1,
+   "focus": "Short a versus long aa"
+  },
+  {
+   "id": "x11",
+   "kind": "minimalPair",
+   "skill": "listening",
+   "tags": [
+    "pronunciation"
+   ],
+   "prompt": "Which word do you hear?",
+   "pair": [
+    "vol",
+    "wol"
+   ],
+   "say": 1,
+   "focus": "v versus w: Dutch w is soft, with teeth lightly on the lip"
+  },
+  {
+   "id": "x12",
+   "kind": "gapFill",
+   "skill": "grammar",
+   "tags": [
+    "presentTense"
+   ],
+   "prompt": "Fill in the gap.",
+   "text": "Ik ___ in Utrecht. (wonen)",
+   "gaps": [
+    [
+     "woon"
+    ]
+   ],
+   "en": "I live in Utrecht."
+  },
+  {
+   "id": "x13",
+   "kind": "gapFill",
+   "skill": "grammar",
+   "tags": [
+    "presentTense"
+   ],
+   "prompt": "Fill in the gap.",
+   "text": "Sara ___ bij een bank. (werken)",
+   "gaps": [
+    [
+     "werkt"
+    ]
+   ],
+   "en": "Sara works at a bank."
+  },
+  {
+   "id": "x14",
+   "kind": "gapFill",
+   "skill": "grammar",
+   "tags": [
+    "presentTense"
+   ],
+   "prompt": "Fill in the gap.",
+   "text": "Waar ___ je? (wonen)",
+   "gaps": [
+    [
+     "woon"
+    ]
+   ],
+   "en": "Where do you live?"
+  },
+  {
+   "id": "x15",
+   "kind": "gapFill",
+   "skill": "grammar",
+   "tags": [
+    "presentTense"
+   ],
+   "prompt": "Fill in the gap.",
+   "text": "___ u Engels? (spreken)",
+   "gaps": [
+    [
+     "Spreekt"
+    ]
+   ],
+   "en": "Do you speak English?"
+  },
+  {
+   "id": "x16",
+   "kind": "gapFill",
+   "skill": "grammar",
+   "tags": [
+    "zijnHebben"
+   ],
+   "prompt": "Fill in the gap.",
+   "text": "Ali en Sara ___ getrouwd.",
+   "gaps": [
+    [
+     "zijn"
+    ]
+   ],
+   "en": "Ali and Sara are married."
+  },
+  {
+   "id": "x17",
+   "kind": "gapFill",
+   "skill": "grammar",
+   "tags": [
+    "zijnHebben"
+   ],
+   "prompt": "Fill in the gap.",
+   "text": "Marieke ___ veel tijd.",
+   "gaps": [
+    [
+     "heeft"
+    ]
+   ],
+   "en": "Marieke has a lot of time."
+  },
+  {
+   "id": "x18",
+   "kind": "gapFill",
+   "skill": "grammar",
+   "tags": [
+    "zijnHebben"
+   ],
+   "prompt": "Fill in the gap.",
+   "text": "___ je een hond?",
+   "gaps": [
+    [
+     "Heb"
+    ]
+   ],
+   "en": "Do you have a dog?"
+  },
+  {
+   "id": "x19",
+   "kind": "gapFill",
+   "skill": "grammar",
+   "tags": [
+    "zijnHebben"
+   ],
+   "prompt": "Fill in the gap.",
+   "text": "Jij ___ onze nieuwe buurman.",
+   "gaps": [
+    [
+     "bent"
+    ]
+   ],
+   "en": "You are our new neighbour."
+  },
+  {
+   "id": "x20",
+   "kind": "gapFill",
+   "skill": "grammar",
+   "tags": [
+    "presentTense"
+   ],
+   "prompt": "Fill in the gap.",
+   "text": "Ik ___ Nederlands en mijn man ___ ook Nederlands. (leren)",
+   "gaps": [
+    [
+     "leer"
+    ],
+    [
+     "leert"
+    ]
+   ]
+  },
+  {
+   "id": "x21",
+   "kind": "conjugate",
+   "skill": "grammar",
+   "tags": [
+    "presentTense"
+   ],
+   "prompt": "Give the present tense form of \"verhuizen\".",
+   "verb": "verhuizen",
+   "subject": "ik",
+   "tense": "present",
+   "sentence": "Ik ___ in mei.",
+   "answers": [
+    "verhuis"
+   ]
+  },
+  {
+   "id": "x22",
+   "kind": "conjugate",
+   "skill": "grammar",
+   "tags": [
+    "presentTense"
+   ],
+   "prompt": "Give the present tense form of \"heten\".",
+   "verb": "heten",
+   "subject": "jij",
+   "tense": "present",
+   "sentence": "Jij ___ toch Daan?",
+   "answers": [
+    "heet"
+   ]
+  },
+  {
+   "id": "x23",
+   "kind": "conjugate",
+   "skill": "grammar",
+   "tags": [
+    "presentTense"
+   ],
+   "prompt": "Give the present tense form of \"spellen\".",
+   "verb": "spellen",
+   "subject": "hij",
+   "tense": "present",
+   "sentence": "Hij ___ zijn naam.",
+   "answers": [
+    "spelt"
+   ]
+  },
+  {
+   "id": "x24",
+   "kind": "conjugate",
+   "skill": "grammar",
+   "tags": [
+    "zijnHebben"
+   ],
+   "prompt": "Give the present tense form of \"hebben\".",
+   "verb": "hebben",
+   "subject": "zij (Sara)",
+   "tense": "present",
+   "sentence": "Zij ___ een drukke baan.",
+   "answers": [
+    "heeft"
+   ]
+  },
+  {
+   "id": "x25",
+   "kind": "conjugate",
+   "skill": "grammar",
+   "tags": [
+    "presentTense"
+   ],
+   "prompt": "Give the present tense form of \"begrijpen\".",
+   "verb": "begrijpen",
+   "subject": "wij",
+   "tense": "present",
+   "sentence": "Wij ___ het niet.",
+   "answers": [
+    "begrijpen"
+   ]
+  },
+  {
+   "id": "x26",
+   "kind": "conjugate",
+   "skill": "grammar",
+   "tags": [
+    "presentTense"
+   ],
+   "prompt": "Give the present tense form of \"komen\".",
+   "verb": "komen",
+   "subject": "Daan",
+   "tense": "present",
+   "sentence": "Daan ___ uit Nederland.",
+   "answers": [
+    "komt"
+   ]
+  },
+  {
+   "id": "x27",
+   "kind": "wordOrder",
+   "skill": "grammar",
+   "tags": [
+    "v2"
+   ],
+   "prompt": "Put the words in the right order.",
+   "tiles": [
+    "Mijn",
+    "buurvrouw",
+    "heet",
+    "Marieke."
+   ],
+   "en": "My neighbour is called Marieke.",
+   "answers": [
+    "Mijn buurvrouw heet Marieke."
+   ]
+  },
+  {
+   "id": "x28",
+   "kind": "wordOrder",
+   "skill": "grammar",
+   "tags": [
+    "v2",
+    "inversion"
+   ],
+   "prompt": "Put the words in the right order.",
+   "tiles": [
+    "Nu",
+    "woon",
+    "ik",
+    "in",
+    "Utrecht."
+   ],
+   "en": "I live in Utrecht now.",
+   "answers": [
+    "Nu woon ik in Utrecht.",
+    "Ik woon nu in Utrecht.",
+    "In Utrecht woon ik nu."
+   ]
+  },
+  {
+   "id": "x29",
+   "kind": "wordOrder",
+   "skill": "grammar",
+   "tags": [
+    "v2",
+    "questions"
+   ],
+   "prompt": "Put the words in the right order.",
+   "tiles": [
+    "Waar",
+    "werkt",
+    "je",
+    "vrouw?"
+   ],
+   "en": "Where does your wife work?",
+   "answers": [
+    "Waar werkt je vrouw?"
+   ]
+  },
+  {
+   "id": "x30",
+   "kind": "wordOrder",
+   "skill": "grammar",
+   "tags": [
+    "v2",
+    "questions"
+   ],
+   "prompt": "Put the words in the right order.",
+   "tiles": [
+    "spreek",
+    "je",
+    "thuis",
+    "Perzisch?"
+   ],
+   "en": "Do you speak Persian at home?",
+   "answers": [
+    "Spreek je thuis Perzisch?",
+    "Spreek je Perzisch thuis?"
+   ]
+  },
+  {
+   "id": "x31",
+   "kind": "wordOrder",
+   "skill": "grammar",
+   "tags": [
+    "v2"
+   ],
+   "prompt": "Put the words in the right order.",
+   "tiles": [
+    "we",
+    "doen",
+    "samen",
+    "een",
+    "cursus"
+   ],
+   "en": "We are taking a course together.",
+   "answers": [
+    "We doen samen een cursus.",
+    "Samen doen we een cursus."
+   ]
+  },
+  {
+   "id": "x32",
+   "kind": "wordOrder",
+   "skill": "grammar",
+   "tags": [
+    "v2",
+    "inversion"
+   ],
+   "prompt": "Put the words in the right order.",
+   "tiles": [
+    "sinds",
+    "mei",
+    "wonen",
+    "wij",
+    "hier."
+   ],
+   "en": "We have lived here since May.",
+   "answers": [
+    "Sinds mei wonen wij hier.",
+    "Wij wonen hier sinds mei.",
+    "Wij wonen sinds mei hier.",
+    "Hier wonen wij sinds mei."
+   ]
+  },
+  {
+   "id": "x33",
+   "kind": "wordOrder",
+   "skill": "grammar",
+   "tags": [
+    "v2",
+    "questions"
+   ],
+   "prompt": "Put the words in the right order.",
+   "tiles": [
+    "Hoe",
+    "spel",
+    "je",
+    "dat?"
+   ],
+   "en": "How do you spell that?",
+   "answers": [
+    "Hoe spel je dat?"
+   ]
+  },
+  {
+   "id": "x34",
+   "kind": "wordOrder",
+   "skill": "grammar",
+   "tags": [
+    "v2",
+    "inversion"
+   ],
+   "prompt": "Put the words in the right order.",
+   "tiles": [
+    "vandaag",
+    "ben",
+    "ik",
+    "thuis"
+   ],
+   "en": "I am at home today.",
+   "answers": [
+    "Vandaag ben ik thuis.",
+    "Ik ben vandaag thuis.",
+    "Thuis ben ik vandaag."
+   ]
+  },
+  {
+   "id": "x35",
+   "kind": "transform",
+   "skill": "grammar",
+   "tags": [
+    "v2",
+    "inversion"
+   ],
+   "prompt": "Start the sentence with \"Vandaag\".",
+   "source": "Ik werk vandaag thuis.",
+   "answers": [
+    "Vandaag werk ik thuis."
+   ]
+  },
+  {
+   "id": "x36",
+   "kind": "transform",
+   "skill": "grammar",
+   "tags": [
+    "presentTense",
+    "questions"
+   ],
+   "prompt": "Make it a yes/no question.",
+   "source": "Je woont in Utrecht.",
+   "answers": [
+    "Woon je in Utrecht?",
+    "Woon jij in Utrecht?"
+   ]
+  },
+  {
+   "id": "x37",
+   "kind": "transform",
+   "skill": "grammar",
+   "tags": [
+    "presentTense"
+   ],
+   "prompt": "Change the subject to \"hij\".",
+   "source": "Ik spreek Perzisch.",
+   "answers": [
+    "Hij spreekt Perzisch."
+   ]
+  },
+  {
+   "id": "x38",
+   "kind": "transform",
+   "skill": "grammar",
+   "tags": [
+    "zijnHebben"
+   ],
+   "prompt": "Change the subject to \"wij\".",
+   "source": "Ik ben getrouwd.",
+   "answers": [
+    "Wij zijn getrouwd.",
+    "We zijn getrouwd."
+   ]
+  },
+  {
+   "id": "x39",
+   "kind": "transform",
+   "skill": "grammar",
+   "tags": [
+    "v2",
+    "inversion"
+   ],
+   "prompt": "Start the sentence with \"Nu\".",
+   "source": "We leren nu Nederlands.",
+   "answers": [
+    "Nu leren we Nederlands.",
+    "Nu leren wij Nederlands."
+   ]
+  },
+  {
+   "id": "x40",
+   "kind": "errorSpot",
+   "skill": "grammar",
+   "tags": [
+    "presentTense"
+   ],
+   "prompt": "One thing is wrong. Write the correct sentence.",
+   "sentence": "Werkt je in Amsterdam?",
+   "wrong": "Werkt",
+   "answers": [
+    "Werk je in Amsterdam?"
+   ],
+   "why": "When je follows the verb, the verb has no -t."
+  },
+  {
+   "id": "x41",
+   "kind": "errorSpot",
+   "skill": "grammar",
+   "tags": [
+    "v2",
+    "inversion"
+   ],
+   "prompt": "One thing is wrong. Write the correct sentence.",
+   "sentence": "Vandaag ik ben thuis.",
+   "wrong": "ik ben",
+   "answers": [
+    "Vandaag ben ik thuis.",
+    "Ik ben vandaag thuis."
+   ],
+   "why": "After a first element like \"vandaag\" the verb comes next, then the subject."
+  },
+  {
+   "id": "x42",
+   "kind": "errorSpot",
+   "skill": "grammar",
+   "tags": [
+    "presentTense"
+   ],
+   "prompt": "One thing is wrong. Write the correct sentence.",
+   "sentence": "Mijn man werk in Amersfoort.",
+   "wrong": "werk",
+   "answers": [
+    "Mijn man werkt in Amersfoort."
+   ],
+   "why": "A third person subject takes stem + t."
+  },
+  {
+   "id": "x43",
+   "kind": "errorSpot",
+   "skill": "grammar",
+   "tags": [
+    "zijnHebben"
+   ],
+   "prompt": "One thing is wrong. Write the correct sentence.",
+   "sentence": "Ik heb getrouwd.",
+   "wrong": "heb",
+   "answers": [
+    "Ik ben getrouwd."
+   ],
+   "why": "\"To be married\" uses zijn."
+  },
+  {
+   "id": "x44",
+   "kind": "errorSpot",
+   "skill": "grammar",
+   "tags": [
+    "v2",
+    "questions"
+   ],
+   "prompt": "One thing is wrong. Write the correct sentence.",
+   "sentence": "Waar je woont?",
+   "wrong": "je woont",
+   "answers": [
+    "Waar woon je?"
+   ],
+   "why": "In a question the verb comes directly after the question word, and drops -t before je."
+  },
+  {
+   "id": "x45",
+   "kind": "multipleChoice",
+   "skill": "reading",
+   "tags": [
+    "presentTense"
+   ],
+   "prompt": "Choose the best answer.",
+   "question": "In the note, why is Marieke often at home?",
+   "options": [
+    "She is ill.",
+    "She no longer works.",
+    "She works from home."
+   ],
+   "correct": 1
+  },
+  {
+   "id": "x46",
+   "kind": "multipleChoice",
+   "skill": "reading",
+   "tags": [
+    "wordChoice"
+   ],
+   "prompt": "Choose the best answer.",
+   "question": "\"Jullie hoeven niets mee te nemen.\" means:",
+   "options": [
+    "You do not need to bring anything.",
+    "You are not allowed to bring anything.",
+    "Please bring something."
+   ],
+   "correct": 0
+  },
+  {
+   "id": "x47",
+   "kind": "dictation",
+   "skill": "listening",
+   "tags": [
+    "presentTense"
+   ],
+   "prompt": "Listen and type what you hear.",
+   "audioText": "Ik kom uit Iran.",
+   "answers": [
+    "Ik kom uit Iran."
+   ]
+  },
+  {
+   "id": "x48",
+   "kind": "dictation",
+   "skill": "listening",
+   "tags": [
+    "v2"
+   ],
+   "prompt": "Listen and type what you hear.",
+   "audioText": "Hoe heet je?",
+   "answers": [
+    "Hoe heet je?",
+    "Hoe heet jij?"
+   ]
+  },
+  {
+   "id": "x49",
+   "kind": "dictation",
+   "skill": "listening",
+   "tags": [
+    "v2",
+    "inversion"
+   ],
+   "prompt": "Listen and type what you hear.",
+   "audioText": "Sinds mei wonen we in Utrecht.",
+   "answers": [
+    "Sinds mei wonen we in Utrecht."
+   ]
+  },
+  {
+   "id": "x50",
+   "kind": "dictation",
+   "skill": "listening",
+   "tags": [
+    "zijnHebben"
+   ],
+   "prompt": "Listen and type what you hear.",
+   "audioText": "Zij heeft een nieuwe baan.",
+   "answers": [
+    "Zij heeft een nieuwe baan.",
+    "Ze heeft een nieuwe baan."
+   ]
+  },
+  {
+   "id": "x51",
+   "kind": "listenChoose",
+   "skill": "listening",
+   "tags": [
+    "presentTense"
+   ],
+   "prompt": "Listen and answer.",
+   "audioText": "Mijn collega heet Daan. Hij woont in Zeist, maar hij werkt in Utrecht.",
+   "question": "Where does Daan live?",
+   "options": [
+    "In Amersfoort",
+    "In Utrecht",
+    "In Zeist"
+   ],
+   "correct": 2
+  },
+  {
+   "id": "x52",
+   "kind": "listenChoose",
+   "skill": "listening",
+   "tags": [
+    "zijnHebben"
+   ],
+   "prompt": "Listen and answer.",
+   "audioText": "Ik ben niet getrouwd, maar ik heb wel een vriendin.",
+   "question": "What is true about the speaker?",
+   "options": [
+    "They are married.",
+    "They have no partner.",
+    "They have a girlfriend but are not married."
+   ],
+   "correct": 2
+  },
+  {
+   "id": "x53",
+   "kind": "minimalPair",
+   "skill": "listening",
+   "tags": [
+    "pronunciation"
+   ],
+   "prompt": "Which word do you hear?",
+   "pair": [
+    "wil",
+    "wiel"
+   ],
+   "say": 0,
+   "focus": "Short i versus ie"
+  },
+  {
+   "id": "x54",
+   "kind": "translate",
+   "skill": "writing",
+   "tags": [
+    "presentTense",
+    "v2"
+   ],
+   "prompt": "Translate into Dutch.",
+   "en": "My name is Ali and I come from Iran.",
+   "answers": [
+    "Mijn naam is Ali en ik kom uit Iran.",
+    "Ik heet Ali en ik kom uit Iran.",
+    "Ik ben Ali en ik kom uit Iran."
+   ]
+  },
+  {
+   "id": "x55",
+   "kind": "translate",
+   "skill": "writing",
+   "tags": [
+    "presentTense",
+    "questions"
+   ],
+   "prompt": "Translate into Dutch.",
+   "en": "Where do you (informal) work?",
+   "answers": [
+    "Waar werk je?",
+    "Waar werk jij?"
+   ]
+  },
+  {
+   "id": "x56",
+   "kind": "translate",
+   "skill": "writing",
+   "tags": [
+    "zijnHebben"
+   ],
+   "prompt": "Translate into Dutch.",
+   "en": "This is my wife, Sara.",
+   "answers": [
+    "Dit is mijn vrouw, Sara.",
+    "Dit is mijn vrouw Sara."
+   ]
+  },
+  {
+   "id": "x57",
+   "kind": "translate",
+   "skill": "writing",
+   "tags": [
+    "v2",
+    "inversion"
+   ],
+   "prompt": "Translate into Dutch.",
+   "en": "Now we live in Utrecht.",
+   "answers": [
+    "Nu wonen we in Utrecht.",
+    "Nu wonen wij in Utrecht.",
+    "We wonen nu in Utrecht.",
+    "Wij wonen nu in Utrecht."
+   ]
+  },
+  {
+   "id": "x58",
+   "kind": "translate",
+   "skill": "writing",
+   "tags": [
+    "zijnHebben"
+   ],
+   "prompt": "Translate into Dutch.",
+   "en": "I have an appointment.",
+   "answers": [
+    "Ik heb een afspraak."
+   ]
+  },
+  {
+   "id": "x59",
+   "kind": "dialogueComplete",
+   "skill": "speaking",
+   "tags": [
+    "presentTense"
+   ],
+   "prompt": "Sara comes from Iran. Say her line.",
+   "lines": [
+    {
+     "speaker": "Daan",
+     "nl": "Waar kom je vandaan?"
+    },
+    {
+     "speaker": "Sara",
+     "nl": "___"
+    },
+    {
+     "speaker": "Daan",
+     "nl": "O, wat leuk!"
+    }
+   ],
+   "gapIndex": 1,
+   "answers": [
+    "Ik kom uit Iran.",
+    "Uit Iran."
+   ]
+  },
+  {
+   "id": "x60",
+   "kind": "dialogueComplete",
+   "skill": "speaking",
+   "tags": [
+    "politeRegister"
+   ],
+   "prompt": "Reply: pleased to meet you, and welcome.",
+   "lines": [
+    {
+     "speaker": "Ali",
+     "nl": "Mag ik me even voorstellen? Ik ben Ali."
+    },
+    {
+     "speaker": "Mevrouw De Vries",
+     "nl": "___"
+    },
+    {
+     "speaker": "Ali",
+     "nl": "Dank u wel."
+    }
+   ],
+   "gapIndex": 1,
+   "answers": [
+    "Aangenaam. Welkom!",
+    "Aangenaam, Ali. Welkom.",
+    "Aangenaam. Welkom."
+   ]
+  },
+  {
+   "id": "x61",
+   "kind": "dialogueComplete",
+   "skill": "speaking",
+   "tags": [
+    "presentTense",
+    "questions"
+   ],
+   "prompt": "Ask the question that fits the answer.",
+   "lines": [
+    {
+     "speaker": "Marieke",
+     "nl": "___"
+    },
+    {
+     "speaker": "Ali",
+     "nl": "Ik ben ingenieur."
+    }
+   ],
+   "gapIndex": 0,
+   "answers": [
+    "Wat voor werk doe je?",
+    "Wat is je beroep?",
+    "Wat doe je voor werk?",
+    "Wat voor werk doet u?",
+    "Wat is uw beroep?"
+   ]
+  },
+  {
+   "id": "x62",
+   "kind": "shadowing",
+   "skill": "speaking",
+   "tags": [
+    "pronunciation"
+   ],
+   "prompt": "Listen, then say the sentence.",
+   "text": "Goedemorgen, ik ben jullie buurvrouw.",
+   "en": "Good morning, I am your neighbour.",
+   "focus": "Dutch g (like غ/خ) and the ui sound"
+  },
+  {
+   "id": "x63",
+   "kind": "shadowing",
+   "skill": "speaking",
+   "tags": [
+    "pronunciation"
+   ],
+   "prompt": "Listen, then say the sentence.",
+   "text": "Ik spreek een beetje Nederlands.",
+   "en": "I speak a little Dutch.",
+   "focus": "spr- without a vowel in front of the s"
+  },
+  {
+   "id": "x64",
+   "kind": "shadowing",
+   "skill": "speaking",
+   "tags": [
+    "pronunciation",
+    "v2"
+   ],
+   "prompt": "Listen, then say the sentence.",
+   "text": "Waar kom je vandaan?",
+   "en": "Where are you from?",
+   "focus": "Long aa and soft w"
+  },
+  {
+   "id": "x65",
+   "kind": "speakAnswer",
+   "skill": "speaking",
+   "tags": [
+    "presentTense"
+   ],
+   "prompt": "Answer the question aloud.",
+   "question": "Hoe heet je?",
+   "questionEn": "What is your name?",
+   "answers": [
+    "Ik heet Ali.",
+    "Ik heet Sara.",
+    "Mijn naam is Sara."
+   ]
+  },
+  {
+   "id": "x66",
+   "kind": "speakAnswer",
+   "skill": "speaking",
+   "tags": [
+    "presentTense",
+    "v2"
+   ],
+   "prompt": "Answer the question aloud.",
+   "question": "Waar woon je?",
+   "questionEn": "Where do you live?",
+   "answers": [
+    "Ik woon in Utrecht.",
+    "In Utrecht."
+   ]
+  },
+  {
+   "id": "x67",
+   "kind": "speakAnswer",
+   "skill": "speaking",
+   "tags": [
+    "zijnHebben"
+   ],
+   "prompt": "Answer the question aloud.",
+   "question": "Wat voor werk doe je?",
+   "questionEn": "What kind of work do you do?",
+   "answers": [
+    "Ik ben ingenieur.",
+    "Ik werk bij een bank."
+   ]
+  },
+  {
+   "id": "x68",
+   "kind": "gapFill",
+   "skill": "grammar",
+   "tags": [
+    "presentTense",
+    "zijnHebben"
+   ],
+   "prompt": "Fill in the gap.",
+   "text": "Dit ___ Daan. Hij ___ mijn collega en hij ___ een hond.",
+   "gaps": [
+    [
+     "is"
+    ],
+    [
+     "is"
+    ],
+    [
+     "heeft"
+    ]
+   ]
+  },
+  {
+   "id": "x69",
+   "kind": "wordOrder",
+   "skill": "grammar",
+   "tags": [
+    "v2"
+   ],
+   "prompt": "Put the words in the right order.",
+   "tiles": [
+    "mijn",
+    "man",
+    "en",
+    "ik",
+    "werken",
+    "allebei"
+   ],
+   "en": "My husband and I both work.",
+   "answers": [
+    "Mijn man en ik werken allebei."
+   ]
+  },
+  {
+   "id": "x70",
+   "kind": "translate",
+   "skill": "writing",
+   "tags": [
+    "presentTense"
+   ],
+   "prompt": "Translate into Dutch.",
+   "en": "We are learning Dutch together.",
+   "answers": [
+    "We leren samen Nederlands.",
+    "Wij leren samen Nederlands.",
+    "We leren Nederlands samen.",
+    "Wij leren Nederlands samen."
+   ]
+  }
+ ],
+ "unitTest": [
+  "x02",
+  "x04",
+  "x09",
+  "x13",
+  "x14",
+  "x17",
+  "x24",
+  "x28",
+  "x32",
+  "x35",
+  "x40",
+  "x41",
+  "x45",
+  "x47",
+  "x50",
+  "x51",
+  "x54",
+  "x56",
+  "x59",
+  "x64",
+  "x65"
+ ],
+ "lessons": [
+  {
+   "id": "les-1",
+   "type": "dialogue",
+   "title": "New neighbours",
+   "estMinutes": 10,
+   "steps": [
+    "d-main"
+   ]
+  },
+  {
+   "id": "les-2",
+   "type": "words",
+   "title": "Names, work and greetings",
+   "estMinutes": 12,
+   "steps": [
+    "x01",
+    "x02",
+    "x03",
+    "x04",
+    "x05",
+    "x06",
+    "x07",
+    "x08",
+    "x09",
+    "x10",
+    "x11"
+   ]
+  },
+  {
+   "id": "les-3",
+   "type": "grammar",
+   "title": "Present tense and verb second",
+   "estMinutes": 15,
+   "steps": [
+    "g-present",
+    "g-v2",
+    "x12",
+    "x13",
+    "x14",
+    "x15",
+    "x16",
+    "x17",
+    "x18",
+    "x19",
+    "x20",
+    "x21",
+    "x22",
+    "x23",
+    "x24",
+    "x25",
+    "x26",
+    "x27",
+    "x28",
+    "x29",
+    "x30",
+    "x31",
+    "x32",
+    "x33",
+    "x34",
+    "x35",
+    "x36",
+    "x37",
+    "x38",
+    "x39",
+    "x40",
+    "x41",
+    "x42",
+    "x43",
+    "x44"
+   ]
+  },
+  {
+   "id": "les-4",
+   "type": "readListen",
+   "title": "A note from Marieke",
+   "estMinutes": 12,
+   "steps": [
+    "r-note",
+    "x45",
+    "x46",
+    "x47",
+    "x48",
+    "x49",
+    "x50",
+    "x51",
+    "x52",
+    "x53"
+   ]
+  },
+  {
+   "id": "les-5",
+   "type": "write",
+   "title": "Introduce yourself in writing",
+   "estMinutes": 10,
+   "steps": [
+    "w-intro",
+    "x54",
+    "x55",
+    "x56",
+    "x57",
+    "x58"
+   ]
+  },
+  {
+   "id": "les-6",
+   "type": "speak",
+   "title": "Meet a colleague",
+   "estMinutes": 12,
+   "steps": [
+    "rp-buur",
+    "x59",
+    "x60",
+    "x61",
+    "x62",
+    "x63",
+    "x64",
+    "x65",
+    "x66",
+    "x67"
+   ]
+  },
+  {
+   "id": "les-7",
+   "type": "review",
+   "title": "Review",
+   "estMinutes": 8,
+   "steps": [
+    "x68",
+    "x69",
+    "x70"
+   ]
+  }
+ ],
+ "faNotes": [
+  {
+   "topic": "Verb position",
+   "note": "Persian puts the verb last; a Dutch main clause puts it second: \"Ik leer Nederlands\", not \"Ik Nederlands leer\"."
+  },
+  {
+   "topic": "Clusters spr-, st-",
+   "note": "Do not add a vowel before them: say \"spreek\", not \"espreek\"."
+  },
+  {
+   "topic": "Dutch w",
+   "note": "Dutch w is softer than Persian و: the lower lip only lightly touches the teeth."
+  }
+ ]
+}

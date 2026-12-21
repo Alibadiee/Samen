@@ -1,0 +1,2481 @@
+{
+  "id": "u16",
+  "number": 16,
+  "level": "A2.2",
+  "title": "Municipality, BSN and DigiD",
+  "titleNl": "Gemeente, BSN en DigiD",
+  "scenario": "Registering, reporting a move and using DigiD: dealing with official Dutch.",
+  "canDo": [
+    {
+      "id": "cd-1",
+      "skill": "speaking",
+      "text": "Can register or report a move at the municipality counter using formal u."
+    },
+    {
+      "id": "cd-2",
+      "skill": "listening",
+      "text": "Can understand which documents are needed and what happens next."
+    },
+    {
+      "id": "cd-3",
+      "skill": "reading",
+      "text": "Can understand the main points of a municipal information notice."
+    },
+    {
+      "id": "cd-4",
+      "skill": "writing",
+      "text": "Can write a short formal email about a problem with an application."
+    },
+    {
+      "id": "cd-5",
+      "skill": "grammar",
+      "text": "Can recognise and form simple passive sentences with worden and zijn."
+    },
+    {
+      "id": "cd-6",
+      "skill": "grammar",
+      "text": "Can use te plus infinitive, including with hoeven and separable verbs."
+    }
+  ],
+  "lexicon": [
+    {
+      "lemma": "gemeente",
+      "pos": "noun",
+      "article": "de",
+      "plural": "gemeenten",
+      "en": "municipality",
+      "fa": "شهرداری",
+      "example": {
+        "nl": "De gemeente stuurt mij een brief.",
+        "en": "The municipality sends me a letter."
+      },
+      "id": "l-gemeente"
+    },
+    {
+      "lemma": "balie",
+      "pos": "noun",
+      "article": "de",
+      "plural": "balies",
+      "en": "front desk",
+      "example": {
+        "nl": "Ik vraag het even aan de balie.",
+        "en": "I’ll just ask at the desk."
+      },
+      "id": "l-balie"
+    },
+    {
+      "lemma": "ambtenaar",
+      "pos": "noun",
+      "article": "de",
+      "plural": "ambtenaren",
+      "en": "civil servant",
+      "example": {
+        "nl": "De ambtenaar controleert mijn paspoort.",
+        "en": "The civil servant checks my passport."
+      },
+      "id": "l-ambtenaar"
+    },
+    {
+      "lemma": "burgerservicenummer",
+      "pos": "noun",
+      "article": "het",
+      "plural": "burgerservicenummers",
+      "en": "citizen service number (BSN)",
+      "example": {
+        "nl": "Uw burgerservicenummer staat op uw paspoort of identiteitskaart.",
+        "en": "Your BSN is on your passport or identity card."
+      },
+      "note": "Usually called \"BSN\".",
+      "id": "l-burgerservicenummer"
+    },
+    {
+      "lemma": "paspoort",
+      "pos": "noun",
+      "article": "het",
+      "plural": "paspoorten",
+      "en": "passport",
+      "fa": "گذرنامه",
+      "example": {
+        "nl": "Vergeet uw paspoort niet.",
+        "en": "Don’t forget your passport."
+      },
+      "id": "l-paspoort"
+    },
+    {
+      "lemma": "identiteitsbewijs",
+      "pos": "noun",
+      "article": "het",
+      "plural": "identiteitsbewijzen",
+      "en": "proof of identity, ID",
+      "fa": "مدرک شناسایی",
+      "example": {
+        "nl": "U moet een geldig identiteitsbewijs meenemen.",
+        "en": "You must bring a valid ID."
+      },
+      "id": "l-identiteitsbewijs"
+    },
+    {
+      "lemma": "verblijfsvergunning",
+      "pos": "noun",
+      "article": "de",
+      "plural": "verblijfsvergunningen",
+      "en": "residence permit",
+      "fa": "اجازه اقامت",
+      "example": {
+        "nl": "Mijn verblijfsvergunning is vijf jaar geldig.",
+        "en": "My residence permit is valid for five years."
+      },
+      "id": "l-verblijfsvergunning"
+    },
+    {
+      "lemma": "formulier",
+      "pos": "noun",
+      "article": "het",
+      "plural": "formulieren",
+      "en": "form",
+      "fa": "فرم",
+      "example": {
+        "nl": "Vul dit formulier in.",
+        "en": "Fill in this form."
+      },
+      "id": "l-formulier"
+    },
+    {
+      "lemma": "handtekening",
+      "pos": "noun",
+      "article": "de",
+      "plural": "handtekeningen",
+      "en": "signature",
+      "fa": "امضا",
+      "example": {
+        "nl": "Hier moet uw handtekening komen.",
+        "en": "Your signature goes here."
+      },
+      "id": "l-handtekening"
+    },
+    {
+      "lemma": "verhuizing",
+      "pos": "noun",
+      "article": "de",
+      "plural": "verhuizingen",
+      "en": "move (to a new home)",
+      "fa": "اسباب‌کشی",
+      "example": {
+        "nl": "Ik wil mijn verhuizing doorgeven.",
+        "en": "I want to report my move."
+      },
+      "id": "l-verhuizing"
+    },
+    {
+      "lemma": "inschrijven",
+      "pos": "verb",
+      "verb": {
+        "present3": "schrijft in",
+        "pastSg": "schreef in",
+        "pastPl": "schreven in",
+        "participle": "ingeschreven",
+        "aux": "hebben",
+        "separablePrefix": "in",
+        "reflexive": true,
+        "irregular": true
+      },
+      "en": "to register",
+      "fa": "ثبت نام کردن",
+      "example": {
+        "nl": "U moet zich inschrijven bij de gemeente.",
+        "en": "You must register with the municipality."
+      },
+      "id": "l-inschrijven"
+    },
+    {
+      "lemma": "inschrijving",
+      "pos": "noun",
+      "article": "de",
+      "plural": "inschrijvingen",
+      "en": "registration",
+      "example": {
+        "nl": "De inschrijving is gratis.",
+        "en": "Registration is free."
+      },
+      "id": "l-inschrijving"
+    },
+    {
+      "lemma": "aanvragen",
+      "pos": "verb",
+      "verb": {
+        "present3": "vraagt aan",
+        "pastSg": "vroeg aan",
+        "pastPl": "vroegen aan",
+        "participle": "aangevraagd",
+        "aux": "hebben",
+        "separablePrefix": "aan",
+        "irregular": true
+      },
+      "en": "to apply for, request",
+      "fa": "درخواست دادن",
+      "example": {
+        "nl": "Ik wil een DigiD aanvragen.",
+        "en": "I want to apply for a DigiD."
+      },
+      "id": "l-aanvragen"
+    },
+    {
+      "lemma": "aanvraag",
+      "pos": "noun",
+      "article": "de",
+      "plural": "aanvragen",
+      "en": "application, request",
+      "fa": "درخواست",
+      "example": {
+        "nl": "Uw aanvraag wordt behandeld.",
+        "en": "Your application is being processed."
+      },
+      "id": "l-aanvraag"
+    },
+    {
+      "lemma": "behandelen",
+      "pos": "verb",
+      "verb": {
+        "present3": "behandelt",
+        "pastSg": "behandelde",
+        "pastPl": "behandelden",
+        "participle": "behandeld",
+        "aux": "hebben",
+        "irregular": false
+      },
+      "en": "to process; to treat",
+      "example": {
+        "nl": "Ze behandelen de aanvraag binnen twee weken.",
+        "en": "They process the application within two weeks."
+      },
+      "id": "l-behandelen"
+    },
+    {
+      "lemma": "versturen",
+      "pos": "verb",
+      "verb": {
+        "present3": "verstuurt",
+        "pastSg": "verstuurde",
+        "pastPl": "verstuurden",
+        "participle": "verstuurd",
+        "aux": "hebben",
+        "irregular": false
+      },
+      "en": "to send",
+      "example": {
+        "nl": "De brief wordt morgen verstuurd.",
+        "en": "The letter will be sent tomorrow."
+      },
+      "id": "l-versturen"
+    },
+    {
+      "lemma": "ontvangen",
+      "pos": "verb",
+      "verb": {
+        "present3": "ontvangt",
+        "pastSg": "ontving",
+        "pastPl": "ontvingen",
+        "participle": "ontvangen",
+        "aux": "hebben",
+        "irregular": true
+      },
+      "en": "to receive",
+      "fa": "دریافت کردن",
+      "example": {
+        "nl": "U ontvangt de code per post.",
+        "en": "You will receive the code by post."
+      },
+      "id": "l-ontvangen"
+    },
+    {
+      "lemma": "ondertekenen",
+      "pos": "verb",
+      "verb": {
+        "present3": "ondertekent",
+        "pastSg": "ondertekende",
+        "pastPl": "ondertekenden",
+        "participle": "ondertekend",
+        "aux": "hebben",
+        "irregular": false
+      },
+      "en": "to sign",
+      "fa": "امضا کردن",
+      "example": {
+        "nl": "Wilt u hier ondertekenen?",
+        "en": "Would you sign here?"
+      },
+      "id": "l-ondertekenen"
+    },
+    {
+      "lemma": "inloggen",
+      "pos": "verb",
+      "verb": {
+        "present3": "logt in",
+        "pastSg": "logde in",
+        "pastPl": "logden in",
+        "participle": "ingelogd",
+        "aux": "hebben",
+        "separablePrefix": "in",
+        "irregular": false
+      },
+      "en": "to log in",
+      "example": {
+        "nl": "Ik kan niet inloggen.",
+        "en": "I can’t log in."
+      },
+      "id": "l-inloggen"
+    },
+    {
+      "lemma": "gegevens",
+      "pos": "noun",
+      "article": "de",
+      "plural": "gegevens",
+      "en": "details, data",
+      "fa": "اطلاعات",
+      "example": {
+        "nl": "Kloppen uw gegevens?",
+        "en": "Are your details correct?"
+      },
+      "id": "l-gegevens"
+    },
+    {
+      "lemma": "gebruikersnaam",
+      "pos": "noun",
+      "article": "de",
+      "plural": "gebruikersnamen",
+      "en": "username",
+      "example": {
+        "nl": "Vul uw gebruikersnaam in.",
+        "en": "Enter your username."
+      },
+      "id": "l-gebruikersnaam"
+    },
+    {
+      "lemma": "activeringscode",
+      "pos": "noun",
+      "article": "de",
+      "plural": "activeringscodes",
+      "en": "activation code",
+      "example": {
+        "nl": "De activeringscode komt per brief.",
+        "en": "The activation code comes by letter."
+      },
+      "id": "l-activeringscode"
+    },
+    {
+      "lemma": "toeslag",
+      "pos": "noun",
+      "article": "de",
+      "plural": "toeslagen",
+      "en": "allowance, benefit",
+      "example": {
+        "nl": "Met DigiD kunt u een toeslag aanvragen.",
+        "en": "With DigiD you can apply for an allowance."
+      },
+      "id": "l-toeslag"
+    },
+    {
+      "lemma": "belasting",
+      "pos": "noun",
+      "article": "de",
+      "plural": "belastingen",
+      "en": "tax",
+      "fa": "مالیات",
+      "example": {
+        "nl": "Ik moet belasting betalen.",
+        "en": "I have to pay tax."
+      },
+      "id": "l-belasting"
+    },
+    {
+      "lemma": "uittreksel",
+      "pos": "noun",
+      "article": "het",
+      "plural": "uittreksels",
+      "en": "extract (official record)",
+      "example": {
+        "nl": "Ik heb een uittreksel van de gemeente nodig.",
+        "en": "I need an extract from the municipality."
+      },
+      "id": "l-uittreksel"
+    },
+    {
+      "lemma": "geldig",
+      "pos": "adj",
+      "en": "valid",
+      "fa": "معتبر",
+      "example": {
+        "nl": "Is uw paspoort nog geldig?",
+        "en": "Is your passport still valid?"
+      },
+      "id": "l-geldig"
+    },
+    {
+      "lemma": "verplicht",
+      "pos": "adj",
+      "en": "compulsory",
+      "fa": "اجباری",
+      "example": {
+        "nl": "Inschrijven is verplicht.",
+        "en": "Registering is compulsory."
+      },
+      "id": "l-verplicht"
+    },
+    {
+      "lemma": "officieel",
+      "pos": "adj",
+      "en": "official",
+      "fa": "رسمی",
+      "example": {
+        "nl": "Dit is een officiële brief.",
+        "en": "This is an official letter."
+      },
+      "id": "l-officieel"
+    },
+    {
+      "lemma": "binnen",
+      "pos": "prep",
+      "en": "within",
+      "example": {
+        "nl": "Geef de verhuizing binnen vijf dagen door.",
+        "en": "Report the move within five days."
+      },
+      "id": "l-binnen"
+    },
+    {
+      "id": "l-per-post",
+      "lemma": "per post",
+      "pos": "phrase",
+      "en": "by post",
+      "example": {
+        "nl": "U krijgt de brief per post.",
+        "en": "You get the letter by post."
+      }
+    },
+    {
+      "id": "l-nodig-hebben",
+      "lemma": "nodig hebben",
+      "pos": "phrase",
+      "en": "to need",
+      "example": {
+        "nl": "Wat heb ik nodig?",
+        "en": "What do I need?"
+      }
+    },
+    {
+      "lemma": "verlopen",
+      "pos": "verb",
+      "verb": {
+        "present3": "verloopt",
+        "pastSg": "verliep",
+        "pastPl": "verliepen",
+        "participle": "verlopen",
+        "aux": "zijn",
+        "irregular": true
+      },
+      "en": "to expire",
+      "example": {
+        "nl": "Mijn paspoort verloopt in mei.",
+        "en": "My passport expires in May."
+      },
+      "id": "l-verlopen"
+    },
+    {
+      "lemma": "activeren",
+      "pos": "verb",
+      "verb": {
+        "present3": "activeert",
+        "pastSg": "activeerde",
+        "pastPl": "activeerden",
+        "participle": "geactiveerd",
+        "aux": "hebben",
+        "irregular": false
+      },
+      "en": "to activate",
+      "fa": "فعال کردن",
+      "example": {
+        "nl": "U moet uw DigiD eerst activeren.",
+        "en": "You must activate your DigiD first."
+      },
+      "id": "l-activeren"
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g-passive",
+      "tag": "passive",
+      "title": "The passive with worden and zijn",
+      "explanation": "Official Dutch often leaves out who does something. Then the **passive** is used. For an action that is happening, use **worden + past participle**: *De aanvraag **wordt behandeld**.* (The application is being processed.) The thing that undergoes the action is the subject, so the verb agrees with it: *De gegevens **worden** gecontroleerd.* The conjugated form of *worden* is in second position and the participle goes to the **end**: *Uw paspoort **wordt** eerst door de ambtenaar **gecontroleerd**.* The doer, if mentioned, takes **door**. For the **result**, when the action is finished, use **zijn + participle**: *De brief **is verstuurd**.* (The letter has been sent.) Dutch does not add *geworden* here. Past of the ongoing passive: *werd / werden*: *De code werd gisteren verstuurd.* In a subordinate clause both verbs go to the end: *omdat uw aanvraag nog **wordt behandeld***. You will meet the passive in letters from the gemeente; in speech, *ze* is often more natural: *Ze sturen u een brief.*",
+      "examples": [
+        {
+          "nl": "Uw aanvraag wordt behandeld.",
+          "en": "Your application is being processed."
+        },
+        {
+          "nl": "De gegevens worden gecontroleerd.",
+          "en": "The details are being checked."
+        },
+        {
+          "nl": "De activeringscode wordt per post verstuurd.",
+          "en": "The activation code is sent by post."
+        },
+        {
+          "nl": "De brief is al verstuurd.",
+          "en": "The letter has already been sent."
+        },
+        {
+          "nl": "U wordt door een medewerker geholpen.",
+          "en": "You will be helped by a member of staff."
+        }
+      ],
+      "commonErrors": [
+        {
+          "wrong": "De brief is verstuurd geworden.",
+          "right": "De brief is verstuurd.",
+          "why": "No geworden in the perfect passive."
+        },
+        {
+          "wrong": "De gegevens wordt gecontroleerd.",
+          "right": "De gegevens worden gecontroleerd.",
+          "why": "The verb agrees with the plural subject."
+        },
+        {
+          "wrong": "Uw aanvraag wordt behandeld door morgen.",
+          "right": "Uw aanvraag wordt morgen behandeld.",
+          "why": "The participle goes to the end; door only introduces the doer."
+        }
+      ]
+    },
+    {
+      "id": "g-te",
+      "tag": "teInfinitive",
+      "title": "te + infinitive",
+      "explanation": "Many verbs take a second verb with **te**. The *te + infinitive* goes to the **end** of the sentence. Common ones: *proberen te* (try to), *vergeten te* (forget to), *beginnen te* (begin to), *beloven te* (promise to) and *hoeven … te* (need to). **Hoeven** is used with a negative word (*niet, geen, alleen maar*): *U **hoeft niet te** betalen.* This is the usual negative of *moeten*: *U moet komen* → *U hoeft niet te komen.* Separable verbs put **te between the two parts**, written as three words: *in te vullen, mee te nemen, door te geven*: *U vergeet uw paspoort mee te nemen.* Modal verbs (*kunnen, moeten, willen, mogen, zullen*) and *gaan* **never** take te: *Ik wil inloggen.* Polite official phrases: *U wordt verzocht te wachten.* *Vergeet niet uw formulier te ondertekenen.* Compare *om te*, which expresses purpose (*om in te loggen*).",
+      "examples": [
+        {
+          "nl": "U hoeft niet lang te wachten.",
+          "en": "You don’t need to wait long."
+        },
+        {
+          "nl": "Ik probeer in te loggen.",
+          "en": "I am trying to log in."
+        },
+        {
+          "nl": "Vergeet niet uw paspoort mee te nemen.",
+          "en": "Don’t forget to bring your passport."
+        },
+        {
+          "nl": "Ik ben vergeten het formulier in te vullen.",
+          "en": "I forgot to fill in the form."
+        },
+        {
+          "nl": "U hoeft geen afspraak te maken.",
+          "en": "You don’t need to make an appointment."
+        }
+      ],
+      "commonErrors": [
+        {
+          "wrong": "U hoeft niet betalen.",
+          "right": "U hoeft niet te betalen.",
+          "why": "Hoeven takes te."
+        },
+        {
+          "wrong": "Ik probeer te inloggen.",
+          "right": "Ik probeer in te loggen.",
+          "why": "te goes between the prefix and the verb."
+        },
+        {
+          "wrong": "U kunt te wachten.",
+          "right": "U kunt wachten.",
+          "why": "Modal verbs take a bare infinitive."
+        }
+      ]
+    }
+  ],
+  "dialogue": {
+    "id": "d-main",
+    "title": "Een verhuizing doorgeven",
+    "setting": "Sara has moved within the Netherlands and reports it at the municipality counter in Utrecht. She also asks about DigiD.",
+    "speakers": [
+      {
+        "name": "Ambtenaar",
+        "role": "municipal officer",
+        "voice": "male"
+      },
+      {
+        "name": "Sara",
+        "role": "resident",
+        "voice": "female"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "Ambtenaar",
+        "nl": "Goedemorgen. U hebt een afspraak om tien uur?",
+        "en": "Good morning. You have an appointment at ten?"
+      },
+      {
+        "speaker": "Sara",
+        "nl": "Ja, mijn naam is Sara Karimi. Ik wil mijn verhuizing doorgeven.",
+        "en": "Yes, my name is Sara Karimi. I want to report my move."
+      },
+      {
+        "speaker": "Ambtenaar",
+        "nl": "Prima. Mag ik uw identiteitsbewijs zien?",
+        "en": "Fine. May I see your ID?"
+      },
+      {
+        "speaker": "Sara",
+        "nl": "Natuurlijk. Hier is mijn verblijfsvergunning, en ook mijn paspoort.",
+        "en": "Of course. Here is my residence permit, and also my passport."
+      },
+      {
+        "speaker": "Ambtenaar",
+        "nl": "Dank u. Wanneer bent u verhuisd?",
+        "en": "Thank you. When did you move?"
+      },
+      {
+        "speaker": "Sara",
+        "nl": "Drie dagen geleden.",
+        "en": "Three days ago."
+      },
+      {
+        "speaker": "Ambtenaar",
+        "nl": "Dan bent u op tijd. Een verhuizing moet binnen vijf dagen worden doorgegeven.",
+        "en": "Then you are in time. A move has to be reported within five days."
+      },
+      {
+        "speaker": "Sara",
+        "nl": "Gelukkig. Moet ik een formulier invullen?",
+        "en": "Good. Do I have to fill in a form?"
+      },
+      {
+        "speaker": "Ambtenaar",
+        "nl": "Ja, dit formulier. U hoeft alleen uw nieuwe adres en de datum in te vullen.",
+        "en": "Yes, this form. You only need to fill in your new address and the date."
+      },
+      {
+        "speaker": "Sara",
+        "nl": "Moet mijn man ook komen?",
+        "en": "Does my husband have to come too?"
+      },
+      {
+        "speaker": "Ambtenaar",
+        "nl": "Nee, hij hoeft niet te komen. U kunt de verhuizing ook voor hem doorgeven.",
+        "en": "No, he doesn’t need to come. You can report the move for him too."
+      },
+      {
+        "speaker": "Sara",
+        "nl": "Fijn. Ik heb nog een vraag. Ik probeer met DigiD in te loggen, maar het lukt niet.",
+        "en": "Good. I have another question. I am trying to log in with DigiD, but it doesn’t work."
+      },
+      {
+        "speaker": "Ambtenaar",
+        "nl": "Hebt u DigiD al geactiveerd?",
+        "en": "Have you activated DigiD yet?"
+      },
+      {
+        "speaker": "Sara",
+        "nl": "Geactiveerd? Nee, ik denk het niet.",
+        "en": "Activated? No, I don’t think so."
+      },
+      {
+        "speaker": "Ambtenaar",
+        "nl": "Na de aanvraag wordt een activeringscode per post verstuurd. Die moet u online invullen.",
+        "en": "After the application, an activation code is sent by post. You have to enter it online."
+      },
+      {
+        "speaker": "Sara",
+        "nl": "O, die brief ligt nog op tafel!",
+        "en": "Oh, that letter is still on the table!"
+      },
+      {
+        "speaker": "Ambtenaar",
+        "nl": "Dan weet u wat u moet doen. Wilt u hier nog ondertekenen?",
+        "en": "Then you know what to do. Would you please sign here?"
+      },
+      {
+        "speaker": "Sara",
+        "nl": "Ja hoor. Wordt de bevestiging ook per post gestuurd?",
+        "en": "Sure. Is the confirmation sent by post too?"
+      },
+      {
+        "speaker": "Ambtenaar",
+        "nl": "Ja, die ontvangt u binnen een week.",
+        "en": "Yes, you’ll receive it within a week."
+      }
+    ],
+    "questions": [
+      {
+        "id": "dq1",
+        "question": "Why is Sara at the town hall?",
+        "options": [
+          "To report a move",
+          "To get a passport",
+          "To pay tax"
+        ],
+        "correct": 0
+      },
+      {
+        "id": "dq2",
+        "question": "Within how many days must a move be reported?",
+        "options": [
+          "Three",
+          "Five",
+          "Fourteen"
+        ],
+        "correct": 1
+      },
+      {
+        "id": "dq3",
+        "question": "Does her husband have to come?",
+        "options": [
+          "Yes",
+          "No",
+          "Only to sign"
+        ],
+        "correct": 1
+      },
+      {
+        "id": "dq4",
+        "question": "Why can’t she log in to DigiD?",
+        "options": [
+          "She forgot her password",
+          "She has not activated it yet",
+          "Her passport is not valid"
+        ],
+        "correct": 1
+      }
+    ]
+  },
+  "readings": [
+    {
+      "id": "r-notice",
+      "title": "Informatie van de gemeente: nieuw in Utrecht",
+      "genre": "notice",
+      "text": "Welkom in onze gemeente!\n\nKomt u uit het buitenland en gaat u langer dan vier maanden in Nederland wonen? Dan moet u zich inschrijven bij de gemeente. Daarvoor maakt u online een afspraak.\n\nWat neemt u mee?\n- een geldig paspoort of een geldige identiteitskaart;\n- uw verblijfsvergunning, als u die nodig hebt;\n- uw huurcontract of een ander bewijs van uw adres;\n- uw geboorteakte, soms met een vertaling.\n\nNa de inschrijving krijgt u een burgerservicenummer (BSN). Dit nummer hebt u bijvoorbeeld nodig om te werken, om een bankrekening te openen en om naar de dokter te gaan.\n\nDigiD aanvragen\nMet DigiD kunt u veilig inloggen bij de overheid, bij uw zorgverzekering en bij de Belastingdienst. U vraagt DigiD aan op de website. Daarna wordt een brief met een activeringscode naar uw adres gestuurd. Vergeet niet de code op tijd in te vullen, want de code is niet lang geldig. Geef uw wachtwoord nooit aan iemand anders. Een medewerker van DigiD vraagt nooit om uw wachtwoord.\n\nVerhuizen\nVerhuist u binnen Nederland? Geef uw nieuwe adres dan binnen vijf dagen na de verhuizing door. Dat kan online. U hoeft niet naar het gemeentehuis te komen.\n\nHebt u vragen? Bel ons op werkdagen tussen negen en vijf uur.",
+      "questions": [
+        {
+          "id": "rq1",
+          "question": "Who must register with the municipality?",
+          "options": [
+            "Every tourist",
+            "Someone from abroad staying more than four months",
+            "Only people with a job"
+          ],
+          "correct": 1
+        },
+        {
+          "id": "rq2",
+          "question": "What do you get after registration?",
+          "options": [
+            "A BSN",
+            "A bank account",
+            "A passport"
+          ],
+          "correct": 0
+        },
+        {
+          "id": "rq3",
+          "question": "How does the activation code arrive?",
+          "options": [
+            "By text message",
+            "By letter",
+            "By email"
+          ],
+          "correct": 1
+        },
+        {
+          "id": "rq4",
+          "question": "What is true about reporting a move within the Netherlands?",
+          "options": [
+            "It must be done at the town hall",
+            "It can be done online",
+            "It must be done within five weeks"
+          ],
+          "correct": 1
+        }
+      ],
+      "glossary": [
+        {
+          "nl": "buitenland",
+          "en": "abroad"
+        },
+        {
+          "nl": "huurcontract",
+          "en": "rental contract"
+        },
+        {
+          "nl": "bewijs",
+          "en": "proof"
+        },
+        {
+          "nl": "geboorteakte",
+          "en": "birth certificate"
+        },
+        {
+          "nl": "vertaling",
+          "en": "translation"
+        },
+        {
+          "nl": "bankrekening",
+          "en": "bank account"
+        },
+        {
+          "nl": "openen",
+          "en": "to open"
+        },
+        {
+          "nl": "overheid",
+          "en": "government"
+        },
+        {
+          "nl": "zorgverzekering",
+          "en": "health insurance"
+        },
+        {
+          "nl": "Belastingdienst",
+          "en": "tax office"
+        },
+        {
+          "nl": "veilig",
+          "en": "safe"
+        },
+        {
+          "nl": "identiteitskaart",
+          "en": "identity card"
+        },
+        {
+          "nl": "bijvoorbeeld",
+          "en": "for example"
+        },
+        {
+          "nl": "nooit",
+          "en": "never"
+        },
+        {
+          "nl": "werkdagen",
+          "en": "working days"
+        }
+      ]
+    }
+  ],
+  "writing": [
+    {
+      "id": "w-email",
+      "prompt": "You have not received your DigiD activation letter. Write a short formal email to the helpdesk.",
+      "promptNl": "Schrijf een e-mail: u hebt de brief met de activeringscode nog niet ontvangen.",
+      "register": "formal",
+      "minWords": 60,
+      "maxWords": 120,
+      "contentPoints": [
+        "Say when you applied",
+        "Explain the problem",
+        "Ask whether the letter has been sent",
+        "Use u and close politely"
+      ],
+      "modelAnswer": "Geachte heer, mevrouw, twee weken geleden heb ik een DigiD aangevraagd. Ik heb de brief met de activeringscode nog niet ontvangen. Daarom kan ik niet inloggen. Kunt u mij vertellen of de brief al is verstuurd? Mijn adres is Lindelaan 12 in Utrecht. Moet ik DigiD opnieuw aanvragen, of hoef ik alleen te wachten? Alvast bedankt voor uw hulp. Met vriendelijke groet, Sara Karimi",
+      "targetTags": [
+        "politeRegister",
+        "passive",
+        "teInfinitive"
+      ]
+    }
+  ],
+  "roleplay": {
+    "id": "rp-main",
+    "setting": "At the counter of the municipality, you want to register and ask about DigiD.",
+    "learnerRole": "A new resident.",
+    "partnerRole": "Municipal officer at the counter.",
+    "goals": [
+      "Say why you came",
+      "Answer questions about documents and address",
+      "Ask what happens next",
+      "Use u throughout"
+    ],
+    "script": [
+      {
+        "partner": "Goedemiddag. Waarmee kan ik u helpen?",
+        "partnerEn": "Good afternoon. How can I help you?",
+        "expected": [
+          "Ik wil me graag inschrijven bij de gemeente.",
+          "Goedemiddag, ik heb een afspraak om me in te schrijven."
+        ],
+        "hintEn": "Say that you want to register."
+      },
+      {
+        "partner": "Hebt u een geldig identiteitsbewijs bij u?",
+        "partnerEn": "Do you have a valid ID with you?",
+        "expected": [
+          "Ja, hier is mijn paspoort.",
+          "Ja, mijn paspoort en mijn verblijfsvergunning."
+        ],
+        "hintEn": "Hand over your documents."
+      },
+      {
+        "partner": "Wat is uw adres?",
+        "partnerEn": "What is your address?",
+        "expected": [
+          "Ik woon op de Lindelaan 12 in Utrecht.",
+          "Mijn adres is Lindelaan 12."
+        ],
+        "hintEn": "Give your address."
+      },
+      {
+        "partner": "Wilt u dit formulier invullen en ondertekenen?",
+        "partnerEn": "Would you fill in and sign this form?",
+        "expected": [
+          "Ja, natuurlijk. Moet ik alles invullen?",
+          "Natuurlijk. Waar moet ik ondertekenen?"
+        ],
+        "hintEn": "Agree and ask a question."
+      },
+      {
+        "partner": "Uw gegevens worden nu gecontroleerd.",
+        "partnerEn": "Your details are now being checked.",
+        "expected": [
+          "Krijg ik vandaag mijn BSN?",
+          "Wanneer ontvang ik mijn burgerservicenummer?"
+        ],
+        "hintEn": "Ask about your BSN."
+      },
+      {
+        "partner": "U ontvangt binnen twee weken een brief.",
+        "partnerEn": "You will receive a letter within two weeks.",
+        "expected": [
+          "Dank u wel. Kan ik dan DigiD aanvragen?",
+          "Prima, hartelijk dank voor uw hulp."
+        ],
+        "hintEn": "Thank them or ask about DigiD."
+      }
+    ]
+  },
+  "faNotes": [
+    {
+      "topic": "No te after modals",
+      "note": "After «kunnen, moeten, willen» add no «te»; after «hoeven, proberen, vergeten» you do."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "x01",
+      "kind": "gapFill",
+      "skill": "grammar",
+      "tags": [
+        "passive"
+      ],
+      "prompt": "Fill in the gap.",
+      "text": "Uw aanvraag ___ nu behandeld.",
+      "en": "Your application is being processed now.",
+      "gaps": [
+        [
+          "wordt"
+        ]
+      ]
+    },
+    {
+      "id": "x02",
+      "kind": "gapFill",
+      "skill": "grammar",
+      "tags": [
+        "passive"
+      ],
+      "prompt": "Fill in the gap.",
+      "text": "De gegevens ___ gecontroleerd.",
+      "en": "The details are being checked.",
+      "gaps": [
+        [
+          "worden"
+        ]
+      ]
+    },
+    {
+      "id": "x03",
+      "kind": "gapFill",
+      "skill": "grammar",
+      "tags": [
+        "passive",
+        "participle"
+      ],
+      "prompt": "Fill in the gap.",
+      "hint": "versturen",
+      "text": "De brief wordt morgen ___.",
+      "en": "The letter will be sent tomorrow.",
+      "gaps": [
+        [
+          "verstuurd",
+          "gestuurd",
+          "verzonden"
+        ]
+      ]
+    },
+    {
+      "id": "x04",
+      "kind": "gapFill",
+      "skill": "grammar",
+      "tags": [
+        "passive"
+      ],
+      "prompt": "Fill in the gap.",
+      "text": "De activeringscode ___ al verstuurd. Ik heb de brief gisteren gekregen.",
+      "en": "The activation code has already been sent. I got the letter yesterday.",
+      "gaps": [
+        [
+          "is",
+          "was",
+          "werd"
+        ]
+      ]
+    },
+    {
+      "id": "x05",
+      "kind": "gapFill",
+      "skill": "grammar",
+      "tags": [
+        "teInfinitive"
+      ],
+      "prompt": "Fill in the gap.",
+      "text": "U hoeft niet ___ betalen.",
+      "en": "You don’t need to pay.",
+      "gaps": [
+        [
+          "te"
+        ]
+      ]
+    },
+    {
+      "id": "x06",
+      "kind": "gapFill",
+      "skill": "grammar",
+      "tags": [
+        "teInfinitive",
+        "separable"
+      ],
+      "prompt": "Fill in the gap.",
+      "hint": "meenemen with te",
+      "text": "Vergeet niet uw paspoort ___.",
+      "en": "Don’t forget to bring your passport.",
+      "gaps": [
+        [
+          "mee te nemen"
+        ]
+      ]
+    },
+    {
+      "id": "x07",
+      "kind": "gapFill",
+      "skill": "grammar",
+      "tags": [
+        "teInfinitive",
+        "separable"
+      ],
+      "prompt": "Fill in the gap.",
+      "hint": "inloggen with te",
+      "text": "Ik probeer ___, maar het lukt niet.",
+      "en": "I am trying to log in, but it doesn’t work.",
+      "gaps": [
+        [
+          "in te loggen"
+        ]
+      ]
+    },
+    {
+      "id": "x08",
+      "kind": "gapFill",
+      "skill": "grammar",
+      "tags": [
+        "teInfinitive"
+      ],
+      "prompt": "Fill in the gap.",
+      "hint": "hoeven",
+      "text": "U ___ geen afspraak te maken.",
+      "en": "You don’t need to make an appointment.",
+      "gaps": [
+        [
+          "hoeft"
+        ]
+      ]
+    },
+    {
+      "id": "x09",
+      "kind": "gapFill",
+      "skill": "grammar",
+      "tags": [
+        "politeRegister"
+      ],
+      "prompt": "Fill in the gap.",
+      "text": "Mag ik ___ paspoort zien, mevrouw?",
+      "en": "May I see your passport, madam?",
+      "gaps": [
+        [
+          "uw"
+        ]
+      ]
+    },
+    {
+      "id": "x10",
+      "kind": "gapFill",
+      "skill": "grammar",
+      "tags": [
+        "politeRegister",
+        "presentTense"
+      ],
+      "prompt": "Fill in the gap.",
+      "text": "Meneer, ___ u hier even ondertekenen?",
+      "en": "Sir, would you sign here for a moment?",
+      "gaps": [
+        [
+          "wilt",
+          "wil",
+          "kunt",
+          "kan",
+          "zou"
+        ]
+      ]
+    },
+    {
+      "id": "x11",
+      "kind": "gapFill",
+      "skill": "writing",
+      "tags": [
+        "wordChoice"
+      ],
+      "prompt": "Fill in the gap.",
+      "text": "Is uw paspoort nog ___, of is het verlopen?",
+      "en": "Is your passport still valid, or has it expired?",
+      "gaps": [
+        [
+          "geldig"
+        ]
+      ]
+    },
+    {
+      "id": "x12",
+      "kind": "gapFill",
+      "skill": "writing",
+      "tags": [
+        "wordChoice"
+      ],
+      "prompt": "Fill in the gap.",
+      "text": "U krijgt de code niet per e-mail, maar per ___.",
+      "en": "You don’t get the code by email, but by post.",
+      "gaps": [
+        [
+          "post",
+          "brief"
+        ]
+      ]
+    },
+    {
+      "id": "x13",
+      "kind": "gapFill",
+      "skill": "writing",
+      "tags": [
+        "wordChoice"
+      ],
+      "prompt": "Fill in the gap.",
+      "text": "Ik ben mijn ___ vergeten, dus ik kan niet inloggen.",
+      "en": "I have forgotten my password, so I can’t log in.",
+      "gaps": [
+        [
+          "wachtwoord",
+          "gebruikersnaam"
+        ]
+      ]
+    },
+    {
+      "id": "x14",
+      "kind": "wordOrder",
+      "skill": "grammar",
+      "tags": [
+        "passive"
+      ],
+      "prompt": "Put the words in the right order.",
+      "tiles": [
+        "Uw",
+        "paspoort",
+        "wordt",
+        "door",
+        "de",
+        "ambtenaar",
+        "gecontroleerd."
+      ],
+      "en": "Your passport is checked by the officer.",
+      "answers": [
+        "Uw paspoort wordt door de ambtenaar gecontroleerd."
+      ]
+    },
+    {
+      "id": "x15",
+      "kind": "wordOrder",
+      "skill": "grammar",
+      "tags": [
+        "passive"
+      ],
+      "prompt": "Put the words in the right order.",
+      "tiles": [
+        "De",
+        "brief",
+        "is",
+        "al",
+        "verstuurd."
+      ],
+      "en": "The letter has already been sent.",
+      "answers": [
+        "De brief is al verstuurd."
+      ]
+    },
+    {
+      "id": "x16",
+      "kind": "wordOrder",
+      "skill": "grammar",
+      "tags": [
+        "teInfinitive"
+      ],
+      "prompt": "Put the words in the right order.",
+      "tiles": [
+        "U",
+        "hoeft",
+        "niet",
+        "lang",
+        "te",
+        "wachten."
+      ],
+      "en": "You don’t need to wait long.",
+      "answers": [
+        "U hoeft niet lang te wachten."
+      ]
+    },
+    {
+      "id": "x17",
+      "kind": "wordOrder",
+      "skill": "grammar",
+      "tags": [
+        "teInfinitive",
+        "separable"
+      ],
+      "prompt": "Put the words in the right order.",
+      "tiles": [
+        "Ik",
+        "probeer",
+        "een",
+        "formulier",
+        "in",
+        "te",
+        "vullen."
+      ],
+      "en": "I am trying to fill in a form.",
+      "answers": [
+        "Ik probeer een formulier in te vullen."
+      ]
+    },
+    {
+      "id": "x18",
+      "kind": "wordOrder",
+      "skill": "grammar",
+      "tags": [
+        "passive",
+        "inversion"
+      ],
+      "prompt": "Put the words in the right order.",
+      "tiles": [
+        "morgen",
+        "wordt",
+        "de",
+        "code",
+        "verstuurd."
+      ],
+      "en": "Tomorrow the code will be sent.",
+      "answers": [
+        "Morgen wordt de code verstuurd.",
+        "De code wordt morgen verstuurd."
+      ]
+    },
+    {
+      "id": "x19",
+      "kind": "wordOrder",
+      "skill": "grammar",
+      "tags": [
+        "politeRegister",
+        "modalInf"
+      ],
+      "prompt": "Put the words in the right order.",
+      "tiles": [
+        "Kunt",
+        "u",
+        "mij",
+        "zeggen",
+        "waar",
+        "loket",
+        "drie",
+        "is?"
+      ],
+      "en": "Can you tell me where counter three is?",
+      "answers": [
+        "Kunt u mij zeggen waar loket drie is?"
+      ]
+    },
+    {
+      "id": "x20",
+      "kind": "wordOrder",
+      "skill": "grammar",
+      "tags": [
+        "separable",
+        "modalInf"
+      ],
+      "prompt": "Put the words in the right order.",
+      "tiles": [
+        "U",
+        "moet",
+        "uw",
+        "verhuizing",
+        "binnen",
+        "vijf",
+        "dagen",
+        "doorgeven."
+      ],
+      "en": "You must report your move within five days.",
+      "answers": [
+        "U moet uw verhuizing binnen vijf dagen doorgeven.",
+        "Binnen vijf dagen moet u uw verhuizing doorgeven."
+      ]
+    },
+    {
+      "id": "x21",
+      "kind": "wordOrder",
+      "skill": "grammar",
+      "tags": [
+        "perfectZijn"
+      ],
+      "prompt": "Put the words in the right order.",
+      "tiles": [
+        "Wij",
+        "zijn",
+        "vorige",
+        "maand",
+        "naar",
+        "Utrecht",
+        "verhuisd."
+      ],
+      "en": "We moved to Utrecht last month.",
+      "answers": [
+        "Wij zijn vorige maand naar Utrecht verhuisd.",
+        "Vorige maand zijn wij naar Utrecht verhuisd.",
+        "Wij zijn vorige maand verhuisd naar Utrecht."
+      ]
+    },
+    {
+      "id": "x22",
+      "kind": "wordOrder",
+      "skill": "grammar",
+      "tags": [
+        "omdatWant",
+        "passive",
+        "verbFinal"
+      ],
+      "prompt": "Put the words in the right order.",
+      "tiles": [
+        "Ik",
+        "wacht",
+        "omdat",
+        "mijn",
+        "aanvraag",
+        "nog",
+        "wordt",
+        "behandeld."
+      ],
+      "en": "I am waiting because my application is still being processed.",
+      "answers": [
+        "Ik wacht omdat mijn aanvraag nog wordt behandeld.",
+        "Ik wacht omdat mijn aanvraag nog behandeld wordt."
+      ]
+    },
+    {
+      "id": "x23",
+      "kind": "wordOrder",
+      "skill": "grammar",
+      "tags": [
+        "questions",
+        "passive"
+      ],
+      "prompt": "Put the words in the right order.",
+      "tiles": [
+        "Wordt",
+        "de",
+        "bevestiging",
+        "per",
+        "post",
+        "gestuurd?"
+      ],
+      "en": "Is the confirmation sent by post?",
+      "answers": [
+        "Wordt de bevestiging per post gestuurd?"
+      ]
+    },
+    {
+      "id": "x24",
+      "kind": "conjugate",
+      "skill": "grammar",
+      "tags": [
+        "passive",
+        "presentTense"
+      ],
+      "prompt": "Give the correct present form of \"worden\".",
+      "verb": "worden",
+      "subject": "de gegevens",
+      "tense": "present",
+      "sentence": "De gegevens ___ gecontroleerd.",
+      "answers": [
+        "worden"
+      ]
+    },
+    {
+      "id": "x25",
+      "kind": "conjugate",
+      "skill": "grammar",
+      "tags": [
+        "perfectZijn",
+        "participle"
+      ],
+      "prompt": "Give the correct perfect form of \"verhuizen\".",
+      "verb": "verhuizen",
+      "subject": "wij",
+      "tense": "perfect",
+      "sentence": "Wij ___ vorig jaar ___.",
+      "answers": [
+        "zijn verhuisd"
+      ]
+    },
+    {
+      "id": "x26",
+      "kind": "conjugate",
+      "skill": "grammar",
+      "tags": [
+        "perfectHebben",
+        "participle"
+      ],
+      "prompt": "Give the correct perfect form of \"aanvragen\".",
+      "verb": "aanvragen",
+      "subject": "ik",
+      "tense": "perfect",
+      "sentence": "Ik ___ DigiD ___.",
+      "answers": [
+        "heb aangevraagd"
+      ]
+    },
+    {
+      "id": "x27",
+      "kind": "conjugate",
+      "skill": "grammar",
+      "tags": [
+        "passive",
+        "imperfect"
+      ],
+      "prompt": "Give the correct imperfect form of \"worden\".",
+      "verb": "worden",
+      "subject": "de brief",
+      "tense": "imperfect",
+      "sentence": "De brief ___ gisteren verstuurd.",
+      "answers": [
+        "werd"
+      ]
+    },
+    {
+      "id": "x28",
+      "kind": "conjugate",
+      "skill": "grammar",
+      "tags": [
+        "perfectHebben",
+        "participle"
+      ],
+      "prompt": "Give the correct perfect form of \"ontvangen\".",
+      "verb": "ontvangen",
+      "subject": "u",
+      "tense": "perfect",
+      "sentence": "U ___ de brief al ___.",
+      "answers": [
+        "hebt ontvangen",
+        "heeft ontvangen"
+      ]
+    },
+    {
+      "id": "x29",
+      "kind": "conjugate",
+      "skill": "grammar",
+      "tags": [
+        "teInfinitive",
+        "presentTense"
+      ],
+      "prompt": "Give the correct present form of \"hoeven\".",
+      "verb": "hoeven",
+      "subject": "u",
+      "tense": "present",
+      "sentence": "U ___ niet te komen.",
+      "answers": [
+        "hoeft"
+      ]
+    },
+    {
+      "id": "x30",
+      "kind": "translate",
+      "skill": "writing",
+      "tags": [
+        "passive"
+      ],
+      "prompt": "Translate into Dutch.",
+      "en": "Your application is being processed.",
+      "answers": [
+        "Uw aanvraag wordt behandeld.",
+        "Je aanvraag wordt behandeld."
+      ]
+    },
+    {
+      "id": "x31",
+      "kind": "translate",
+      "skill": "writing",
+      "tags": [
+        "teInfinitive",
+        "politeRegister"
+      ],
+      "prompt": "Translate into Dutch.",
+      "en": "You don’t need to pay. (formal)",
+      "answers": [
+        "U hoeft niet te betalen."
+      ]
+    },
+    {
+      "id": "x32",
+      "kind": "translate",
+      "skill": "writing",
+      "tags": [
+        "politeRegister"
+      ],
+      "prompt": "Translate into Dutch.",
+      "en": "What is your address? (formal)",
+      "answers": [
+        "Wat is uw adres?"
+      ]
+    },
+    {
+      "id": "x33",
+      "kind": "translate",
+      "skill": "writing",
+      "tags": [
+        "modalInf"
+      ],
+      "prompt": "Translate into Dutch.",
+      "en": "I want to apply for a DigiD.",
+      "answers": [
+        "Ik wil een DigiD aanvragen.",
+        "Ik wil DigiD aanvragen.",
+        "Ik wil graag een DigiD aanvragen.",
+        "Ik wil graag DigiD aanvragen."
+      ]
+    },
+    {
+      "id": "x34",
+      "kind": "translate",
+      "skill": "writing",
+      "tags": [
+        "perfectZijn"
+      ],
+      "prompt": "Translate into Dutch.",
+      "en": "We have moved. (moved house)",
+      "answers": [
+        "Wij zijn verhuisd.",
+        "We zijn verhuisd."
+      ]
+    },
+    {
+      "id": "x35",
+      "kind": "translate",
+      "skill": "writing",
+      "tags": [
+        "teInfinitive",
+        "separable"
+      ],
+      "prompt": "Translate into Dutch.",
+      "en": "I am trying to log in.",
+      "answers": [
+        "Ik probeer in te loggen."
+      ]
+    },
+    {
+      "id": "x36",
+      "kind": "translate",
+      "skill": "writing",
+      "tags": [
+        "passive"
+      ],
+      "prompt": "Translate into Dutch.",
+      "en": "The letter has been sent.",
+      "answers": [
+        "De brief is verstuurd.",
+        "De brief is gestuurd.",
+        "De brief is verzonden."
+      ]
+    },
+    {
+      "id": "x37",
+      "kind": "translate",
+      "skill": "writing",
+      "tags": [
+        "politeRegister",
+        "modalInf"
+      ],
+      "prompt": "Translate into Dutch.",
+      "en": "May I see your ID? (formal)",
+      "answers": [
+        "Mag ik uw identiteitsbewijs zien?",
+        "Mag ik uw ID zien?",
+        "Mag ik uw legitimatie zien?",
+        "Kan ik uw identiteitsbewijs zien?",
+        "Kan ik uw legitimatie zien?"
+      ]
+    },
+    {
+      "id": "x38",
+      "kind": "transform",
+      "skill": "grammar",
+      "tags": [
+        "passive"
+      ],
+      "prompt": "Rewrite in the passive (without \"ze\").",
+      "source": "Ze controleren uw gegevens.",
+      "answers": [
+        "Uw gegevens worden gecontroleerd."
+      ]
+    },
+    {
+      "id": "x39",
+      "kind": "transform",
+      "skill": "grammar",
+      "tags": [
+        "passive"
+      ],
+      "prompt": "Rewrite in the passive (without \"ze\").",
+      "source": "Ze sturen de brief morgen.",
+      "answers": [
+        "De brief wordt morgen gestuurd.",
+        "Morgen wordt de brief gestuurd."
+      ]
+    },
+    {
+      "id": "x40",
+      "kind": "transform",
+      "skill": "grammar",
+      "tags": [
+        "teInfinitive"
+      ],
+      "prompt": "Rewrite with \"hoeft niet\": you don’t have to.",
+      "source": "U moet wachten.",
+      "answers": [
+        "U hoeft niet te wachten."
+      ]
+    },
+    {
+      "id": "x41",
+      "kind": "transform",
+      "skill": "grammar",
+      "tags": [
+        "teInfinitive",
+        "separable"
+      ],
+      "prompt": "Start with \"Vergeet niet\".",
+      "source": "Neem uw paspoort mee!",
+      "answers": [
+        "Vergeet niet uw paspoort mee te nemen.",
+        "Vergeet niet uw paspoort mee te nemen!",
+        "Vergeet niet om uw paspoort mee te nemen.",
+        "Vergeet niet om uw paspoort mee te nemen!"
+      ]
+    },
+    {
+      "id": "x42",
+      "kind": "transform",
+      "skill": "grammar",
+      "tags": [
+        "teInfinitive",
+        "separable"
+      ],
+      "prompt": "Start with \"Ik probeer\".",
+      "source": "Ik vul het formulier in.",
+      "answers": [
+        "Ik probeer het formulier in te vullen."
+      ]
+    },
+    {
+      "id": "x43",
+      "kind": "transform",
+      "skill": "grammar",
+      "tags": [
+        "politeRegister"
+      ],
+      "prompt": "Make it formal (u).",
+      "source": "Heb je je paspoort bij je?",
+      "answers": [
+        "Hebt u uw paspoort bij u?",
+        "Heeft u uw paspoort bij u?"
+      ]
+    },
+    {
+      "id": "x44",
+      "kind": "errorSpot",
+      "skill": "grammar",
+      "tags": [
+        "teInfinitive"
+      ],
+      "prompt": "One thing is wrong. Write the correct sentence.",
+      "sentence": "U hoeft niet betalen voor de inschrijving.",
+      "wrong": "niet betalen",
+      "answers": [
+        "U hoeft niet te betalen voor de inschrijving."
+      ],
+      "why": "Hoeven takes te."
+    },
+    {
+      "id": "x45",
+      "kind": "errorSpot",
+      "skill": "grammar",
+      "tags": [
+        "teInfinitive",
+        "separable"
+      ],
+      "prompt": "One thing is wrong. Write the correct sentence.",
+      "sentence": "Ik probeer te inloggen met DigiD.",
+      "wrong": "te inloggen",
+      "answers": [
+        "Ik probeer in te loggen met DigiD."
+      ],
+      "why": "te goes between the parts of a separable verb."
+    },
+    {
+      "id": "x46",
+      "kind": "errorSpot",
+      "skill": "grammar",
+      "tags": [
+        "passive"
+      ],
+      "prompt": "One thing is wrong. Write the correct sentence.",
+      "sentence": "De gegevens wordt gecontroleerd.",
+      "wrong": "wordt",
+      "answers": [
+        "De gegevens worden gecontroleerd."
+      ],
+      "why": "The plural subject needs worden."
+    },
+    {
+      "id": "x47",
+      "kind": "errorSpot",
+      "skill": "grammar",
+      "tags": [
+        "passive"
+      ],
+      "prompt": "One thing is wrong. Write the correct sentence.",
+      "sentence": "De brief is gisteren verstuurd geworden.",
+      "wrong": "verstuurd geworden",
+      "answers": [
+        "De brief is gisteren verstuurd."
+      ],
+      "why": "No geworden in the perfect passive."
+    },
+    {
+      "id": "x48",
+      "kind": "errorSpot",
+      "skill": "grammar",
+      "tags": [
+        "politeRegister",
+        "possessive"
+      ],
+      "prompt": "One thing is wrong. Write the correct sentence.",
+      "sentence": "Meneer, mag ik je handtekening, alstublieft?",
+      "wrong": "je",
+      "answers": [
+        "Meneer, mag ik uw handtekening, alstublieft?"
+      ],
+      "why": "With alstublieft and meneer, stay formal: uw."
+    },
+    {
+      "id": "x49",
+      "kind": "multipleChoice",
+      "skill": "reading",
+      "tags": [
+        "wordChoice"
+      ],
+      "prompt": "Choose the best answer.",
+      "question": "What do you need a BSN for?",
+      "options": [
+        "To work and to see a doctor",
+        "To buy bread",
+        "To take a bus"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "x50",
+      "kind": "multipleChoice",
+      "skill": "reading",
+      "tags": [
+        "politeRegister"
+      ],
+      "prompt": "Choose the best answer.",
+      "question": "Which sentence suits a letter from the gemeente?",
+      "options": [
+        "Kom even langs, joh!",
+        "U wordt verzocht een afspraak te maken.",
+        "Ga je nog langskomen?"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "x51",
+      "kind": "multipleChoice",
+      "skill": "reading",
+      "tags": [
+        "passive"
+      ],
+      "prompt": "Choose the best answer.",
+      "question": "\"Uw aanvraag wordt behandeld\" means:",
+      "options": [
+        "Your application has been rejected",
+        "Your application is being processed",
+        "You must apply again"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "x52",
+      "kind": "multipleChoice",
+      "skill": "reading",
+      "tags": [
+        "teInfinitive"
+      ],
+      "prompt": "Choose the best answer.",
+      "question": "\"U hoeft niet te komen\" means:",
+      "options": [
+        "You may not come",
+        "You don’t need to come",
+        "You cannot come"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "x53",
+      "kind": "multipleChoice",
+      "skill": "reading",
+      "tags": [
+        "wordChoice"
+      ],
+      "prompt": "Choose the best answer.",
+      "question": "You want to report a move. You say:",
+      "options": [
+        "Ik wil mijn verhuizing doorgeven.",
+        "Ik wil mijn verhuizing afzeggen.",
+        "Ik wil mijn verhuizing terugbetalen."
+      ],
+      "correct": 0
+    },
+    {
+      "id": "x54",
+      "kind": "dictation",
+      "skill": "listening",
+      "tags": [
+        "passive"
+      ],
+      "prompt": "Listen and type what you hear.",
+      "audioText": "Uw aanvraag wordt morgen behandeld.",
+      "answers": [
+        "Uw aanvraag wordt morgen behandeld."
+      ]
+    },
+    {
+      "id": "x55",
+      "kind": "dictation",
+      "skill": "listening",
+      "tags": [
+        "politeRegister"
+      ],
+      "prompt": "Listen and type what you hear.",
+      "audioText": "Hebt u een geldig paspoort bij u?",
+      "answers": [
+        "Hebt u een geldig paspoort bij u?",
+        "Heeft u een geldig paspoort bij u?"
+      ]
+    },
+    {
+      "id": "x56",
+      "kind": "dictation",
+      "skill": "listening",
+      "tags": [
+        "teInfinitive"
+      ],
+      "prompt": "Listen and type what you hear.",
+      "audioText": "U hoeft geen afspraak te maken.",
+      "answers": [
+        "U hoeft geen afspraak te maken."
+      ]
+    },
+    {
+      "id": "x57",
+      "kind": "dictation",
+      "skill": "listening",
+      "tags": [
+        "passive"
+      ],
+      "prompt": "Listen and type what you hear.",
+      "audioText": "De brief wordt per post verstuurd.",
+      "answers": [
+        "De brief wordt per post verstuurd."
+      ]
+    },
+    {
+      "id": "x58",
+      "kind": "dictation",
+      "skill": "listening",
+      "tags": [
+        "perfectZijn"
+      ],
+      "prompt": "Listen and type what you hear.",
+      "audioText": "Ik ben vorige week verhuisd.",
+      "answers": [
+        "Ik ben vorige week verhuisd."
+      ]
+    },
+    {
+      "id": "x59",
+      "kind": "listenChoose",
+      "skill": "listening",
+      "tags": [
+        "passive"
+      ],
+      "prompt": "Listen and answer the question.",
+      "audioText": "Uw nieuwe wachtwoord wordt per sms naar u gestuurd.",
+      "question": "How will the password be sent?",
+      "options": [
+        "By post",
+        "By text message",
+        "By email"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "x60",
+      "kind": "listenChoose",
+      "skill": "listening",
+      "tags": [
+        "teInfinitive"
+      ],
+      "prompt": "Listen and answer the question.",
+      "audioText": "U hoeft niet naar het loket te komen, u kunt het online regelen.",
+      "question": "What should you do?",
+      "options": [
+        "Come to the counter",
+        "Arrange it online",
+        "Phone the municipality"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "x61",
+      "kind": "listenChoose",
+      "skill": "listening",
+      "tags": [
+        "numbersTime"
+      ],
+      "prompt": "Listen and answer the question.",
+      "audioText": "Het gemeentehuis is op donderdag tot acht uur open.",
+      "question": "Until when is the town hall open on Thursday?",
+      "options": [
+        "Six o’clock",
+        "Eight o’clock",
+        "Nine o’clock"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "x62",
+      "kind": "listenChoose",
+      "skill": "listening",
+      "tags": [
+        "politeRegister"
+      ],
+      "prompt": "Listen and answer the question.",
+      "audioText": "Neemt u plaats, u wordt zo geholpen.",
+      "question": "What should you do?",
+      "options": [
+        "Sit down and wait",
+        "Come back tomorrow",
+        "Sign a form"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "x63",
+      "kind": "listenChoose",
+      "skill": "listening",
+      "tags": [
+        "wordChoice"
+      ],
+      "prompt": "Listen and answer the question.",
+      "audioText": "Uw identiteitsbewijs is verlopen, u moet eerst een nieuw bewijs aanvragen.",
+      "question": "What is the problem?",
+      "options": [
+        "The ID is no longer valid",
+        "The ID is lost",
+        "The form is wrong"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "x64",
+      "kind": "dialogueComplete",
+      "skill": "speaking",
+      "tags": [
+        "politeRegister"
+      ],
+      "prompt": "Complete the conversation.",
+      "hint": "Say why you came.",
+      "lines": [
+        {
+          "speaker": "Ambtenaar",
+          "nl": "Waarmee kan ik u helpen?"
+        },
+        {
+          "speaker": "Sara",
+          "nl": "___"
+        },
+        {
+          "speaker": "Ambtenaar",
+          "nl": "Prima, dan heb ik uw identiteitsbewijs nodig."
+        }
+      ],
+      "gapIndex": 1,
+      "answers": [
+        "Ik wil mijn verhuizing doorgeven.",
+        "Ik wil graag mijn verhuizing doorgeven.",
+        "Ik wil me inschrijven bij de gemeente.",
+        "Ik wil me graag inschrijven.",
+        "Ik kom mijn verhuizing doorgeven."
+      ]
+    },
+    {
+      "id": "x65",
+      "kind": "dialogueComplete",
+      "skill": "speaking",
+      "tags": [
+        "teInfinitive"
+      ],
+      "prompt": "Complete the conversation.",
+      "hint": "No, it isn’t necessary.",
+      "lines": [
+        {
+          "speaker": "Sara",
+          "nl": "Moet mijn man ook komen?"
+        },
+        {
+          "speaker": "Ambtenaar",
+          "nl": "___"
+        }
+      ],
+      "gapIndex": 1,
+      "answers": [
+        "Nee, hij hoeft niet te komen.",
+        "Nee, uw man hoeft niet te komen.",
+        "Nee, dat hoeft niet.",
+        "Nee, hij hoeft niet mee te komen."
+      ]
+    },
+    {
+      "id": "x66",
+      "kind": "dialogueComplete",
+      "skill": "speaking",
+      "tags": [
+        "politeRegister",
+        "questions"
+      ],
+      "prompt": "Complete the conversation.",
+      "hint": "Ask when the confirmation comes.",
+      "lines": [
+        {
+          "speaker": "Sara",
+          "nl": "___"
+        },
+        {
+          "speaker": "Ambtenaar",
+          "nl": "Die ontvangt u binnen een week."
+        }
+      ],
+      "gapIndex": 0,
+      "answers": [
+        "Wanneer ontvang ik de bevestiging?",
+        "Wanneer krijg ik de bevestiging?",
+        "Wanneer wordt de bevestiging gestuurd?",
+        "Wanneer wordt de bevestiging verstuurd?",
+        "Wanneer krijg ik de brief?"
+      ]
+    },
+    {
+      "id": "x67",
+      "kind": "dialogueComplete",
+      "skill": "speaking",
+      "tags": [
+        "politeRegister"
+      ],
+      "prompt": "Complete the conversation.",
+      "hint": "Ask for ID.",
+      "lines": [
+        {
+          "speaker": "Ambtenaar",
+          "nl": "___"
+        },
+        {
+          "speaker": "Sara",
+          "nl": "Ja, hier is mijn paspoort."
+        }
+      ],
+      "gapIndex": 0,
+      "answers": [
+        "Mag ik uw identiteitsbewijs zien?",
+        "Hebt u een identiteitsbewijs bij u?",
+        "Heeft u een identiteitsbewijs bij u?",
+        "Mag ik uw paspoort zien?",
+        "Hebt u uw paspoort bij u?",
+        "Heeft u uw paspoort bij u?"
+      ]
+    },
+    {
+      "id": "x68",
+      "kind": "shadowing",
+      "skill": "speaking",
+      "tags": [
+        "politeRegister"
+      ],
+      "prompt": "Listen, then say it aloud.",
+      "text": "Mag ik uw identiteitsbewijs zien?",
+      "en": "May I see your ID?",
+      "focus": "uw [yw]; ei in identiteit like ij."
+    },
+    {
+      "id": "x69",
+      "kind": "shadowing",
+      "skill": "speaking",
+      "tags": [
+        "passive"
+      ],
+      "prompt": "Listen, then say it aloud.",
+      "text": "Uw aanvraag wordt zo snel mogelijk behandeld.",
+      "en": "Your application will be processed as soon as possible.",
+      "focus": "Initial sn- in snel without a vowel in front."
+    },
+    {
+      "id": "x70",
+      "kind": "shadowing",
+      "skill": "speaking",
+      "tags": [
+        "teInfinitive"
+      ],
+      "prompt": "Listen, then say it aloud.",
+      "text": "U hoeft niet lang te wachten.",
+      "en": "You don’t need to wait long.",
+      "focus": "oe in hoeft; te is very short."
+    },
+    {
+      "id": "x71",
+      "kind": "shadowing",
+      "skill": "speaking",
+      "tags": [
+        "teInfinitive",
+        "separable"
+      ],
+      "prompt": "Listen, then say it aloud.",
+      "text": "Vergeet niet het formulier in te vullen.",
+      "en": "Don’t forget to fill in the form.",
+      "focus": "g in vergeet like Persian غ/خ."
+    },
+    {
+      "id": "x72",
+      "kind": "minimalPair",
+      "skill": "listening",
+      "tags": [
+        "pronunciation"
+      ],
+      "prompt": "Which word do you hear?",
+      "pair": [
+        "loot",
+        "lot"
+      ],
+      "say": 0,
+      "focus": "Long oo versus short o."
+    },
+    {
+      "id": "x73",
+      "kind": "minimalPair",
+      "skill": "listening",
+      "tags": [
+        "pronunciation"
+      ],
+      "prompt": "Which word do you hear?",
+      "pair": [
+        "pas",
+        "paas"
+      ],
+      "say": 0,
+      "focus": "Short a versus long aa."
+    },
+    {
+      "id": "x74",
+      "kind": "minimalPair",
+      "skill": "listening",
+      "tags": [
+        "pronunciation"
+      ],
+      "prompt": "Which word do you hear?",
+      "pair": [
+        "boer",
+        "buur"
+      ],
+      "say": 0,
+      "focus": "oe versus uu."
+    },
+    {
+      "id": "x75",
+      "kind": "speakAnswer",
+      "skill": "speaking",
+      "tags": [
+        "politeRegister"
+      ],
+      "prompt": "Answer the question aloud.",
+      "question": "Waarmee kan ik u helpen?",
+      "questionEn": "How can I help you?",
+      "answers": [
+        "Ik wil me graag inschrijven.",
+        "Ik wil mijn verhuizing doorgeven.",
+        "Ik heb een vraag over DigiD."
+      ]
+    },
+    {
+      "id": "x76",
+      "kind": "speakAnswer",
+      "skill": "speaking",
+      "tags": [
+        "teInfinitive"
+      ],
+      "prompt": "Answer the question aloud.",
+      "question": "Wat vergeet u weleens te doen?",
+      "questionEn": "What do you sometimes forget to do?",
+      "answers": [
+        "Ik vergeet soms mijn wachtwoord op te schrijven.",
+        "Ik vergeet weleens mijn paspoort mee te nemen.",
+        "Ik vergeet soms te betalen."
+      ]
+    },
+    {
+      "id": "x77",
+      "kind": "speakAnswer",
+      "skill": "speaking",
+      "tags": [
+        "perfectZijn"
+      ],
+      "prompt": "Answer the question aloud.",
+      "question": "Wanneer bent u verhuisd?",
+      "questionEn": "When did you move?",
+      "answers": [
+        "Ik ben vorige maand verhuisd.",
+        "Ik ben twee jaar geleden verhuisd.",
+        "Drie dagen geleden."
+      ]
+    },
+    {
+      "id": "x78",
+      "kind": "speakAnswer",
+      "skill": "speaking",
+      "tags": [
+        "wordChoice"
+      ],
+      "prompt": "Answer the question aloud.",
+      "question": "Wat neemt u mee naar de gemeente?",
+      "questionEn": "What do you take to the municipality?",
+      "answers": [
+        "Ik neem mijn paspoort en mijn verblijfsvergunning mee.",
+        "Een geldig identiteitsbewijs.",
+        "Mijn paspoort en mijn huurcontract."
+      ]
+    }
+  ],
+  "unitTest": [
+    "x11",
+    "x12",
+    "x13",
+    "x22",
+    "x23",
+    "x29",
+    "x36",
+    "x37",
+    "x43",
+    "x47",
+    "x48",
+    "x52",
+    "x53",
+    "x57",
+    "x58",
+    "x62",
+    "x63",
+    "x67",
+    "x71",
+    "x77",
+    "x78",
+    "x74"
+  ],
+  "lessons": [
+    {
+      "id": "les-1",
+      "type": "dialogue",
+      "title": "At the municipality counter",
+      "estMinutes": 12,
+      "steps": [
+        "d-main",
+        "x59",
+        "x60",
+        "x61",
+        "x62",
+        "x63",
+        "x64",
+        "x65",
+        "x66",
+        "x67"
+      ]
+    },
+    {
+      "id": "les-2",
+      "type": "words",
+      "title": "Official words",
+      "estMinutes": 10,
+      "steps": [
+        "x49",
+        "x50",
+        "x51",
+        "x52",
+        "x53",
+        "x11",
+        "x12",
+        "x13",
+        "x72",
+        "x73",
+        "x74"
+      ]
+    },
+    {
+      "id": "les-3",
+      "type": "grammar",
+      "title": "The passive and te",
+      "estMinutes": 15,
+      "steps": [
+        "g-passive",
+        "g-te",
+        "x01",
+        "x02",
+        "x03",
+        "x04",
+        "x05",
+        "x06",
+        "x07",
+        "x08",
+        "x09",
+        "x10",
+        "x14",
+        "x15",
+        "x16",
+        "x17",
+        "x18",
+        "x19",
+        "x20",
+        "x21",
+        "x22",
+        "x23",
+        "x24",
+        "x25",
+        "x26",
+        "x27",
+        "x28",
+        "x29"
+      ]
+    },
+    {
+      "id": "les-4",
+      "type": "readListen",
+      "title": "Notice for new residents",
+      "estMinutes": 14,
+      "steps": [
+        "r-notice",
+        "x54",
+        "x55",
+        "x56",
+        "x57",
+        "x58"
+      ]
+    },
+    {
+      "id": "les-5",
+      "type": "write",
+      "title": "Email the helpdesk",
+      "estMinutes": 15,
+      "steps": [
+        "w-email",
+        "x30",
+        "x31",
+        "x32",
+        "x33",
+        "x34",
+        "x35",
+        "x36",
+        "x37",
+        "x38",
+        "x39",
+        "x40",
+        "x41",
+        "x42",
+        "x43",
+        "x44",
+        "x45",
+        "x46",
+        "x47",
+        "x48"
+      ]
+    },
+    {
+      "id": "les-6",
+      "type": "speak",
+      "title": "Speak: at the counter",
+      "estMinutes": 12,
+      "steps": [
+        "rp-main",
+        "x68",
+        "x69",
+        "x70",
+        "x71",
+        "x75",
+        "x76",
+        "x77",
+        "x78"
+      ]
+    },
+    {
+      "id": "les-7",
+      "type": "review",
+      "title": "Review",
+      "estMinutes": 8,
+      "steps": [
+        "x01",
+        "x14",
+        "x24",
+        "x30",
+        "x38",
+        "x44",
+        "x54",
+        "x59",
+        "x64",
+        "x75"
+      ]
+    }
+  ]
+}

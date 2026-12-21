@@ -39,6 +39,8 @@ export const LexemeEntry = z
     fa: z.string().max(120).optional(),
     example: z.object({ nl: Nl, en: En }),
     note: z.string().max(200).optional(),
+    /** A word taught earlier, taught again here with a different meaning. */
+    newSense: z.boolean().optional(),
   })
   .superRefine((x, ctx) => {
     if (x.pos === 'noun' && !x.article) ctx.addIssue({ code: 'custom', message: `noun ${x.lemma} needs an article` });

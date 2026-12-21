@@ -1,0 +1,2611 @@
+{
+ "id": "u05",
+ "number": 5,
+ "level": "A1.2",
+ "title": "At the café and restaurant",
+ "titleNl": "In het café",
+ "scenario": "Ordering, asking and paying in a café or restaurant.",
+ "canDo": [
+  {
+   "id": "cd-1",
+   "skill": "speaking",
+   "text": "Can order food and drinks politely in a café or restaurant."
+  },
+  {
+   "id": "cd-2",
+   "skill": "speaking",
+   "text": "Can ask for the bill and say how you want to pay."
+  },
+  {
+   "id": "cd-3",
+   "skill": "listening",
+   "text": "Can understand a waiter’s usual questions about the order and payment."
+  },
+  {
+   "id": "cd-4",
+   "skill": "reading",
+   "text": "Can find prices, opening times and rules on a simple menu."
+  },
+  {
+   "id": "cd-5",
+   "skill": "writing",
+   "text": "Can write a short message to accept an invitation or book a table."
+  },
+  {
+   "id": "cd-6",
+   "skill": "grammar",
+   "text": "Can use willen, kunnen and mogen with an infinitive at the end."
+  }
+ ],
+ "lexicon": [
+  {
+   "id": "l-drankje",
+   "lemma": "drankje",
+   "pos": "noun",
+   "article": "het",
+   "plural": "drankjes",
+   "en": "a drink",
+   "example": {
+    "nl": "Wil je nog een drankje?",
+    "en": "Would you like another drink?"
+   },
+   "fa": "نوشیدنی"
+  },
+  {
+   "id": "l-menukaart",
+   "lemma": "menukaart",
+   "pos": "noun",
+   "article": "de",
+   "plural": "menukaarten",
+   "en": "menu (card)",
+   "example": {
+    "nl": "De menukaart ligt op tafel.",
+    "en": "The menu is on the table."
+   }
+  },
+  {
+   "id": "l-reservering",
+   "lemma": "reservering",
+   "pos": "noun",
+   "article": "de",
+   "plural": "reserveringen",
+   "en": "reservation",
+   "example": {
+    "nl": "Ik heb een reservering voor vanavond.",
+    "en": "I have a reservation for tonight."
+   },
+   "fa": "رزرو"
+  },
+  {
+   "id": "l-bediening",
+   "lemma": "bediening",
+   "pos": "noun",
+   "article": "de",
+   "en": "service (staff)",
+   "example": {
+    "nl": "De bediening is hier heel vriendelijk.",
+    "en": "The service here is very friendly."
+   }
+  },
+  {
+   "id": "l-kraanwater",
+   "lemma": "kraanwater",
+   "pos": "noun",
+   "article": "het",
+   "en": "tap water",
+   "example": {
+    "nl": "Mag ik een glas kraanwater?",
+    "en": "May I have a glass of tap water?"
+   }
+  },
+  {
+   "id": "l-heerlijk",
+   "lemma": "heerlijk",
+   "pos": "adj",
+   "en": "delicious, lovely",
+   "example": {
+    "nl": "De soep is heerlijk.",
+    "en": "The soup is delicious."
+   }
+  },
+  {
+   "id": "l-cafe",
+   "lemma": "café",
+   "pos": "noun",
+   "article": "het",
+   "plural": "cafés",
+   "en": "café",
+   "example": {
+    "nl": "Het café is op de hoek.",
+    "en": "The café is on the corner."
+   },
+   "fa": "کافه"
+  },
+  {
+   "id": "l-terras",
+   "lemma": "terras",
+   "pos": "noun",
+   "article": "het",
+   "plural": "terrassen",
+   "en": "terrace, outdoor seating",
+   "example": {
+    "nl": "We zitten op het terras.",
+    "en": "We are sitting on the terrace."
+   }
+  },
+  {
+   "id": "l-kaart",
+   "lemma": "kaart",
+   "pos": "noun",
+   "article": "de",
+   "plural": "kaarten",
+   "en": "menu; card",
+   "example": {
+    "nl": "Mag ik de kaart?",
+    "en": "May I have the menu?"
+   }
+  },
+  {
+   "id": "l-ober",
+   "lemma": "ober",
+   "pos": "noun",
+   "article": "de",
+   "plural": "obers",
+   "en": "waiter",
+   "example": {
+    "nl": "De ober brengt de koffie.",
+    "en": "The waiter brings the coffee."
+   },
+   "fa": "پیشخدمت"
+  },
+  {
+   "id": "l-rekening",
+   "lemma": "rekening",
+   "pos": "noun",
+   "article": "de",
+   "plural": "rekeningen",
+   "en": "bill",
+   "example": {
+    "nl": "Mag ik de rekening?",
+    "en": "May I have the bill?"
+   },
+   "fa": "صورت‌حساب"
+  },
+  {
+   "id": "l-fooi",
+   "lemma": "fooi",
+   "pos": "noun",
+   "article": "de",
+   "plural": "fooien",
+   "en": "tip",
+   "example": {
+    "nl": "We geven een kleine fooi.",
+    "en": "We give a small tip."
+   },
+   "fa": "انعام"
+  },
+  {
+   "id": "l-kopje",
+   "lemma": "kopje",
+   "pos": "noun",
+   "article": "het",
+   "plural": "kopjes",
+   "en": "cup",
+   "example": {
+    "nl": "Een kopje thee, alstublieft.",
+    "en": "A cup of tea, please."
+   },
+   "fa": "فنجان"
+  },
+  {
+   "id": "l-glas",
+   "lemma": "glas",
+   "pos": "noun",
+   "article": "het",
+   "plural": "glazen",
+   "en": "glass",
+   "example": {
+    "nl": "Mag ik een glas water?",
+    "en": "May I have a glass of water?"
+   },
+   "fa": "لیوان"
+  },
+  {
+   "id": "l-bord",
+   "lemma": "bord",
+   "pos": "noun",
+   "article": "het",
+   "plural": "borden",
+   "en": "plate",
+   "example": {
+    "nl": "Het bord is nog warm.",
+    "en": "The plate is still warm."
+   },
+   "fa": "بشقاب"
+  },
+  {
+   "id": "l-vork",
+   "lemma": "vork",
+   "pos": "noun",
+   "article": "de",
+   "plural": "vorken",
+   "en": "fork",
+   "example": {
+    "nl": "Ik heb geen vork.",
+    "en": "I have no fork."
+   },
+   "fa": "چنگال"
+  },
+  {
+   "id": "l-mes",
+   "lemma": "mes",
+   "pos": "noun",
+   "article": "het",
+   "plural": "messen",
+   "en": "knife",
+   "example": {
+    "nl": "Mag ik een ander mes?",
+    "en": "May I have another knife?"
+   },
+   "fa": "چاقو"
+  },
+  {
+   "id": "l-lepel",
+   "lemma": "lepel",
+   "pos": "noun",
+   "article": "de",
+   "plural": "lepels",
+   "en": "spoon",
+   "example": {
+    "nl": "De lepel ligt naast het bord.",
+    "en": "The spoon is next to the plate."
+   },
+   "fa": "قاشق"
+  },
+  {
+   "id": "l-sap",
+   "lemma": "sap",
+   "pos": "noun",
+   "article": "het",
+   "plural": "sappen",
+   "en": "juice",
+   "example": {
+    "nl": "Ik wil graag een glas sap.",
+    "en": "I would like a glass of juice."
+   },
+   "fa": "آبمیوه"
+  },
+  {
+   "id": "l-wijn",
+   "lemma": "wijn",
+   "pos": "noun",
+   "article": "de",
+   "plural": "wijnen",
+   "en": "wine",
+   "example": {
+    "nl": "De wijn is lekker.",
+    "en": "The wine is nice."
+   },
+   "fa": "شراب"
+  },
+  {
+   "id": "l-biertje",
+   "lemma": "biertje",
+   "pos": "noun",
+   "article": "het",
+   "plural": "biertjes",
+   "en": "a (glass of) beer",
+   "example": {
+    "nl": "Twee biertjes, alstublieft.",
+    "en": "Two beers, please."
+   }
+  },
+  {
+   "id": "l-suiker",
+   "lemma": "suiker",
+   "pos": "noun",
+   "article": "de",
+   "plural": "suikers",
+   "en": "sugar",
+   "example": {
+    "nl": "Ik gebruik geen suiker.",
+    "en": "I do not use sugar."
+   },
+   "fa": "شکر"
+  },
+  {
+   "id": "l-soep",
+   "lemma": "soep",
+   "pos": "noun",
+   "article": "de",
+   "plural": "soepen",
+   "en": "soup",
+   "example": {
+    "nl": "De soep is heet.",
+    "en": "The soup is hot."
+   },
+   "fa": "سوپ"
+  },
+  {
+   "id": "l-salade",
+   "lemma": "salade",
+   "pos": "noun",
+   "article": "de",
+   "plural": "salades",
+   "en": "salad",
+   "example": {
+    "nl": "Zij kiest een salade.",
+    "en": "She chooses a salad."
+   },
+   "fa": "سالاد"
+  },
+  {
+   "id": "l-vlees",
+   "lemma": "vlees",
+   "pos": "noun",
+   "article": "het",
+   "en": "meat",
+   "example": {
+    "nl": "Ik eet geen vlees.",
+    "en": "I do not eat meat."
+   },
+   "fa": "گوشت"
+  },
+  {
+   "id": "l-gerecht",
+   "lemma": "gerecht",
+   "pos": "noun",
+   "article": "het",
+   "plural": "gerechten",
+   "en": "dish",
+   "example": {
+    "nl": "Wat is het gerecht van de dag?",
+    "en": "What is the dish of the day?"
+   },
+   "fa": "غذا"
+  },
+  {
+   "id": "l-toetje",
+   "lemma": "toetje",
+   "pos": "noun",
+   "article": "het",
+   "plural": "toetjes",
+   "en": "dessert",
+   "example": {
+    "nl": "Wil je nog een toetje?",
+    "en": "Would you like a dessert?"
+   },
+   "fa": "دسر"
+  },
+  {
+   "id": "l-appeltaart",
+   "lemma": "appeltaart",
+   "pos": "noun",
+   "article": "de",
+   "plural": "appeltaarten",
+   "en": "apple pie",
+   "example": {
+    "nl": "De appeltaart met slagroom is heerlijk.",
+    "en": "The apple pie with whipped cream is delicious."
+   }
+  },
+  {
+   "id": "l-slagroom",
+   "lemma": "slagroom",
+   "pos": "noun",
+   "article": "de",
+   "en": "whipped cream",
+   "example": {
+    "nl": "Met of zonder slagroom?",
+    "en": "With or without whipped cream?"
+   },
+   "fa": "خامه"
+  },
+  {
+   "id": "l-bestellen",
+   "lemma": "bestellen",
+   "pos": "verb",
+   "verb": {
+    "present3": "bestelt",
+    "pastSg": "bestelde",
+    "pastPl": "bestelden",
+    "participle": "besteld",
+    "aux": "hebben",
+    "irregular": false
+   },
+   "en": "to order",
+   "example": {
+    "nl": "Wilt u nu bestellen?",
+    "en": "Would you like to order now?"
+   },
+   "fa": "سفارش دادن"
+  },
+  {
+   "id": "l-reserveren",
+   "lemma": "reserveren",
+   "pos": "verb",
+   "verb": {
+    "present3": "reserveert",
+    "pastSg": "reserveerde",
+    "pastPl": "reserveerden",
+    "participle": "gereserveerd",
+    "aux": "hebben",
+    "irregular": false
+   },
+   "en": "to reserve, book",
+   "example": {
+    "nl": "Ik wil graag een tafel reserveren.",
+    "en": "I would like to book a table."
+   },
+   "fa": "رزرو کردن"
+  },
+  {
+   "id": "l-kiezen",
+   "lemma": "kiezen",
+   "pos": "verb",
+   "verb": {
+    "present3": "kiest",
+    "pastSg": "koos",
+    "pastPl": "kozen",
+    "participle": "gekozen",
+    "aux": "hebben",
+    "irregular": true
+   },
+   "en": "to choose",
+   "example": {
+    "nl": "Je mag kiezen.",
+    "en": "You may choose."
+   },
+   "fa": "انتخاب کردن"
+  },
+  {
+   "id": "l-brengen",
+   "lemma": "brengen",
+   "pos": "verb",
+   "verb": {
+    "present3": "brengt",
+    "pastSg": "bracht",
+    "pastPl": "brachten",
+    "participle": "gebracht",
+    "aux": "hebben",
+    "irregular": true
+   },
+   "en": "to bring",
+   "example": {
+    "nl": "Kunt u nog een glas brengen?",
+    "en": "Could you bring another glass?"
+   },
+   "fa": "آوردن"
+  },
+  {
+   "id": "l-krijgen",
+   "lemma": "krijgen",
+   "pos": "verb",
+   "verb": {
+    "present3": "krijgt",
+    "pastSg": "kreeg",
+    "pastPl": "kregen",
+    "participle": "gekregen",
+    "aux": "hebben",
+    "irregular": true
+   },
+   "en": "to get, receive",
+   "example": {
+    "nl": "Mag ik een menu? Ja, u krijgt de kaart zo.",
+    "en": "May I have a menu? Yes, you will get it in a moment."
+   },
+   "fa": "دریافت کردن"
+  },
+  {
+   "id": "l-smaken",
+   "lemma": "smaken",
+   "pos": "verb",
+   "verb": {
+    "present3": "smaakt",
+    "pastSg": "smaakte",
+    "pastPl": "smaakten",
+    "participle": "gesmaakt",
+    "aux": "hebben",
+    "irregular": false
+   },
+   "en": "to taste (good)",
+   "example": {
+    "nl": "Smaakt het?",
+    "en": "Is it tasting good?"
+   }
+  },
+  {
+   "id": "l-heet",
+   "lemma": "heet",
+   "pos": "adj",
+   "en": "very hot",
+   "example": {
+    "nl": "Pas op, de thee is heet.",
+    "en": "Careful, the tea is very hot."
+   },
+   "fa": "داغ"
+  },
+  {
+   "id": "l-koud",
+   "lemma": "koud",
+   "pos": "adj",
+   "en": "cold",
+   "example": {
+    "nl": "Het biertje is lekker koud.",
+    "en": "The beer is nice and cold."
+   },
+   "fa": "سرد"
+  },
+  {
+   "id": "l-vegetarisch",
+   "lemma": "vegetarisch",
+   "pos": "adj",
+   "en": "vegetarian",
+   "example": {
+    "nl": "Heeft u ook vegetarische gerechten?",
+    "en": "Do you also have vegetarian dishes?"
+   },
+   "fa": "گیاهی"
+  },
+  {
+   "id": "l-apart",
+   "lemma": "apart",
+   "pos": "adv",
+   "en": "separately",
+   "example": {
+    "nl": "We willen graag apart betalen.",
+    "en": "We would like to pay separately."
+   },
+   "fa": "جداگانه"
+  },
+  {
+   "id": "l-allergisch",
+   "lemma": "allergisch",
+   "pos": "adj",
+   "en": "allergic",
+   "example": {
+    "nl": "Ik ben allergisch voor noten.",
+    "en": "I am allergic to nuts."
+   },
+   "fa": "حساس"
+  },
+  {
+   "id": "l-noot",
+   "lemma": "noot",
+   "pos": "noun",
+   "article": "de",
+   "plural": "noten",
+   "en": "nut",
+   "example": {
+    "nl": "Zitten er noten in de taart?",
+    "en": "Are there nuts in the pie?"
+   },
+   "fa": "آجیل"
+  },
+  {
+   "id": "l-eetsmakelijk",
+   "lemma": "eet smakelijk",
+   "pos": "phrase",
+   "en": "enjoy your meal",
+   "example": {
+    "nl": "Hier is de soep. Eet smakelijk!",
+    "en": "Here is the soup. Enjoy your meal!"
+   },
+   "fa": "نوش جان"
+  }
+ ],
+ "grammar": [
+  {
+   "id": "g-modals",
+   "tag": "modalInf",
+   "title": "willen, kunnen, mogen + infinitive",
+   "explanation": "Modal verbs say what you want (*willen*), can (*kunnen*) or are allowed to (*mogen*) do. The modal is the conjugated verb, so it takes position 2. The other verb stays an infinitive and goes to the **end** of the sentence: *Ik wil vanavond in een restaurant eten.* Everything else sits between the two verbs.\n\nSingular forms: *ik wil, kan, mag*; *jij wilt/wil, kunt/kan, mag*; *u wilt, kunt, mag*; *hij/zij wil, kan, mag* (no -t!). Plural: *wij willen, kunnen, mogen*.\n\nIn a yes/no question the modal comes first: *Kan ik hier pinnen?* After a question word it comes second: *Wat wilt u drinken?* When *jij* follows the verb, the -t disappears: *Wil je koffie?*, *Kun je dat herhalen?*\n\nIf the action is obvious, Dutch often drops the infinitive: *Ik wil graag een koffie.* *Mag ik de rekening?*",
+   "examples": [
+    {
+     "nl": "Ik wil graag een tafel reserveren.",
+     "en": "I would like to book a table."
+    },
+    {
+     "nl": "Kunt u de kaart brengen?",
+     "en": "Could you bring the menu?"
+    },
+    {
+     "nl": "Mag ik hier zitten?",
+     "en": "May I sit here?"
+    },
+    {
+     "nl": "We kunnen op het terras eten.",
+     "en": "We can eat on the terrace."
+    },
+    {
+     "nl": "Wat wil je drinken?",
+     "en": "What would you like to drink?"
+    },
+    {
+     "nl": "Hij kan vanavond niet komen.",
+     "en": "He cannot come this evening."
+    }
+   ],
+   "commonErrors": [
+    {
+     "wrong": "Ik wil eten een broodje.",
+     "right": "Ik wil een broodje eten.",
+     "why": "The infinitive goes to the very end."
+    },
+    {
+     "wrong": "Hij wilt koffie.",
+     "right": "Hij wil koffie.",
+     "why": "No -t after hij, zij or het with a modal."
+    },
+    {
+     "wrong": "Ik kan te betalen.",
+     "right": "Ik kan betalen.",
+     "why": "No te after a modal verb."
+    },
+    {
+     "wrong": "Wilt je iets drinken?",
+     "right": "Wil je iets drinken?",
+     "why": "The -t disappears when je follows the verb."
+    }
+   ]
+  },
+  {
+   "id": "g-polite",
+   "tag": "politeRegister",
+   "title": "u or je: being polite",
+   "explanation": "Dutch has an informal *je/jij* and a formal *u*. In a café or restaurant, staff usually say *u* to adults they do not know, although young, informal places often say *je*. You can safely answer with *u*. Use *je* with friends, family, colleagues and children.\n\n*U* takes the verb with -t: *u wilt, u kunt, u neemt, u heeft*. The -t stays when the verb comes first: *Wilt u koffie?* (but *Wil je koffie?*).\n\nMore polite than *Ik wil* is *Ik wil graag* or a question with *mag ik*: *Mag ik een koffie?* Add *alstublieft* (formal) or *alsjeblieft* (informal). Both mean *please* and also *here you are*. *Dank u wel* is the formal thank you; *dank je wel* the informal one. A bare command such as *Breng mij koffie* sounds rude.",
+   "examples": [
+    {
+     "nl": "Wilt u iets drinken?",
+     "en": "Would you like something to drink? (formal)"
+    },
+    {
+     "nl": "Wil je iets drinken?",
+     "en": "Would you like something to drink? (informal)"
+    },
+    {
+     "nl": "Mag ik een kopje thee, alstublieft?",
+     "en": "May I have a cup of tea, please?"
+    },
+    {
+     "nl": "Alsjeblieft, je biertje.",
+     "en": "Here you are, your beer."
+    },
+    {
+     "nl": "Dank u wel en tot ziens.",
+     "en": "Thank you and goodbye."
+    }
+   ],
+   "commonErrors": [
+    {
+     "wrong": "Wil u een toetje?",
+     "right": "Wilt u een toetje?",
+     "why": "After u the verb keeps its -t, also in questions."
+    },
+    {
+     "wrong": "Breng mij koffie.",
+     "right": "Mag ik een koffie, alstublieft?",
+     "why": "A bare command sounds rude when ordering."
+    },
+    {
+     "wrong": "Dank u wel, je bent aardig.",
+     "right": "Dank u wel, u bent aardig.",
+     "why": "Do not mix u and je with the same person."
+    }
+   ]
+  }
+ ],
+ "dialogue": {
+  "id": "d-main",
+  "title": "Samen iets drinken",
+  "setting": "Ali and Sara sit down at a café terrace in the centre of Utrecht and order.",
+  "speakers": [
+   {
+    "name": "Ali",
+    "role": "customer",
+    "voice": "male"
+   },
+   {
+    "name": "Sara",
+    "role": "customer",
+    "voice": "female"
+   },
+   {
+    "name": "Ober",
+    "role": "waiter",
+    "voice": "male"
+   }
+  ],
+  "lines": [
+   {
+    "speaker": "Sara",
+    "nl": "Kijk, er is nog een tafel op het terras.",
+    "en": "Look, there is still a table on the terrace."
+   },
+   {
+    "speaker": "Ali",
+    "nl": "Mooi. We kunnen lekker in de zon zitten.",
+    "en": "Great. We can sit nicely in the sun."
+   },
+   {
+    "speaker": "Ober",
+    "nl": "Goedemiddag. Wilt u iets drinken?",
+    "en": "Good afternoon. Would you like something to drink?"
+   },
+   {
+    "speaker": "Sara",
+    "nl": "Ja, graag. Mag ik een verse muntthee?",
+    "en": "Yes, please. May I have a fresh mint tea?"
+   },
+   {
+    "speaker": "Ober",
+    "nl": "Natuurlijk. En voor u, meneer?",
+    "en": "Of course. And for you, sir?"
+   },
+   {
+    "speaker": "Ali",
+    "nl": "Ik wil graag een koffie met melk.",
+    "en": "I would like a coffee with milk."
+   },
+   {
+    "speaker": "Ober",
+    "nl": "Wilt u er ook iets bij eten?",
+    "en": "Would you like something to eat with it?"
+   },
+   {
+    "speaker": "Ali",
+    "nl": "Kunnen we de kaart zien?",
+    "en": "Can we see the menu?"
+   },
+   {
+    "speaker": "Ober",
+    "nl": "Ja, ik kom de kaart zo brengen.",
+    "en": "Yes, I will bring the menu in a moment."
+   },
+   {
+    "speaker": "Sara",
+    "nl": "Wat neem jij? De appeltaart is hier lekker.",
+    "en": "What are you having? The apple pie is good here."
+   },
+   {
+    "speaker": "Ali",
+    "nl": "Dan neem ik appeltaart. Met slagroom!",
+    "en": "Then I will have apple pie. With whipped cream!"
+   },
+   {
+    "speaker": "Sara",
+    "nl": "Ik wil graag een broodje, maar geen vlees.",
+    "en": "I would like a sandwich, but no meat."
+   },
+   {
+    "speaker": "Ober",
+    "nl": "U kunt een broodje kaas of een broodje ei kiezen.",
+    "en": "You can choose a cheese sandwich or an egg sandwich."
+   },
+   {
+    "speaker": "Sara",
+    "nl": "Een broodje kaas, alstublieft.",
+    "en": "A cheese sandwich, please."
+   },
+   {
+    "speaker": "Ober",
+    "nl": "Komt eraan.",
+    "en": "Coming right up."
+   },
+   {
+    "speaker": "Ali",
+    "nl": "Meneer, mogen we betalen?",
+    "en": "Excuse me, may we pay?"
+   },
+   {
+    "speaker": "Ober",
+    "nl": "Ja hoor. Samen of apart?",
+    "en": "Sure. Together or separately?"
+   },
+   {
+    "speaker": "Ali",
+    "nl": "Samen. Kan ik pinnen?",
+    "en": "Together. Can I pay by card?"
+   },
+   {
+    "speaker": "Ober",
+    "nl": "Natuurlijk. Dat is samen zestien euro vijftig.",
+    "en": "Of course. That is sixteen euros fifty altogether."
+   },
+   {
+    "speaker": "Sara",
+    "nl": "Dank u wel. Het was heel lekker.",
+    "en": "Thank you. It was very nice."
+   }
+  ],
+  "questions": [
+   {
+    "id": "dq1",
+    "question": "Where do Ali and Sara sit?",
+    "options": [
+     "At the bar",
+     "Inside by the window",
+     "On the terrace"
+    ],
+    "correct": 2
+   },
+   {
+    "id": "dq2",
+    "question": "What does Sara drink?",
+    "options": [
+     "Fresh mint tea",
+     "Juice",
+     "Coffee with milk"
+    ],
+    "correct": 0
+   },
+   {
+    "id": "dq3",
+    "question": "What does Sara not want on her sandwich?",
+    "options": [
+     "Egg",
+     "Cheese",
+     "Meat"
+    ],
+    "correct": 2
+   },
+   {
+    "id": "dq4",
+    "question": "How do they pay?",
+    "options": [
+     "Separately, in cash",
+     "Together, by card",
+     "Separately, by card"
+    ],
+    "correct": 1
+   }
+  ]
+ },
+ "readings": [
+  {
+   "id": "r-menu",
+   "title": "Café De Brug",
+   "genre": "menu",
+   "text": "Welkom bij Café De Brug!\n\nWij zijn open van dinsdag tot en met zondag, van tien uur tot elf uur 's avonds. Op maandag zijn wij dicht.\n\nDrinken: koffie 3 euro, verse muntthee 3,50, sap 3,25, glas wijn 4,50, biertje 3,75. Kraanwater is gratis.\n\nLunch (tot vier uur): tomatensoep met brood 6 euro, broodje kaas 5,50, broodje kip 6,50, salade met geitenkaas en noten 11 euro.\n\nToetjes: appeltaart 4,25 (met slagroom 4,75), ijs 4 euro.\n\nBent u vegetarisch of allergisch? Dat kunt u aan de ober vertellen. Wij helpen u graag.\n\nU kunt bij ons alleen pinnen, niet contant betalen. Wilt u met zes mensen of meer eten? Dan moet u een tafel reserveren. Bel ons of stuur een bericht.\n\nBij mooi weer kunt u op het terras zitten. Honden mogen ook op het terras, maar niet binnen. U mag bij ons niet roken.",
+   "questions": [
+    {
+     "id": "r-menu-q1",
+     "question": "When is the café closed?",
+     "options": [
+      "On Tuesday",
+      "On Monday",
+      "On Sunday"
+     ],
+     "correct": 1
+    },
+    {
+     "id": "r-menu-q2",
+     "question": "What costs nothing?",
+     "options": [
+      "Coffee refills",
+      "Tap water",
+      "Bread"
+     ],
+     "correct": 1
+    },
+    {
+     "id": "r-menu-q3",
+     "question": "How can you pay?",
+     "options": [
+      "By card or in cash",
+      "Only by card",
+      "Only in cash"
+     ],
+     "correct": 1
+    },
+    {
+     "id": "r-menu-q4",
+     "question": "When must you reserve?",
+     "options": [
+      "Only on the terrace",
+      "For six people or more",
+      "Every evening"
+     ],
+     "correct": 1
+    }
+   ],
+   "glossary": [
+    {
+     "nl": "dicht",
+     "en": "closed"
+    },
+    {
+     "nl": "kraanwater",
+     "en": "tap water"
+    },
+    {
+     "nl": "gratis",
+     "en": "free"
+    },
+    {
+     "nl": "geitenkaas",
+     "en": "goat cheese"
+    },
+    {
+     "nl": "vertellen",
+     "en": "to tell"
+    },
+    {
+     "nl": "bericht",
+     "en": "message"
+    },
+    {
+     "nl": "stuur",
+     "en": "send"
+    },
+    {
+     "nl": "ijs",
+     "en": "ice cream"
+    }
+   ]
+  },
+  {
+   "id": "r-app",
+   "title": "Een bericht van Marieke",
+   "genre": "message",
+   "text": "Hoi Sara en Ali,\n\nZaterdag ben ik jarig! Ik word vijfenzestig. Willen jullie met mij eten? Ik wil graag naar het Italiaanse restaurant bij de kerk. Je kunt daar heerlijke pasta en pizza eten, en ze hebben ook veel vegetarische gerechten.\n\nIk heb een tafel gereserveerd om half zeven. Kunnen jullie dan? Jullie mogen ook later komen, dat is geen probleem. Jullie hoeven geen cadeau te kopen. Een gezellige avond is genoeg.\n\nIk betaal het eten. Het toetje mogen jullie zelf kiezen!\n\nHet restaurant is dicht bij ons huis, dus we kunnen samen lopen. Willen jullie om zes uur bij mij een drankje drinken? Dan gaan we daarna samen naar het restaurant.\n\nLaten jullie even weten of jullie kunnen?\n\nGroetjes,\nMarieke",
+   "questions": [
+    {
+     "id": "r-app-q1",
+     "question": "Why does Marieke invite them?",
+     "options": [
+      "It is her birthday",
+      "She is moving",
+      "She has a new job"
+     ],
+     "correct": 0
+    },
+    {
+     "id": "r-app-q2",
+     "question": "What time is the table booked for?",
+     "options": [
+      "7:30",
+      "8:00",
+      "6:30"
+     ],
+     "correct": 2
+    },
+    {
+     "id": "r-app-q3",
+     "question": "Who pays for the food?",
+     "options": [
+      "Ali and Sara",
+      "Everyone pays separately",
+      "Marieke"
+     ],
+     "correct": 2
+    }
+   ],
+   "glossary": [
+    {
+     "nl": "jarig",
+     "en": "having a birthday"
+    },
+    {
+     "nl": "kerk",
+     "en": "church"
+    },
+    {
+     "nl": "heerlijke",
+     "en": "delicious"
+    },
+    {
+     "nl": "cadeau",
+     "en": "present"
+    },
+    {
+     "nl": "genoeg",
+     "en": "enough"
+    },
+    {
+     "nl": "zelf",
+     "en": "yourself"
+    },
+    {
+     "nl": "Laten jullie even weten",
+     "en": "will you let me know"
+    },
+    {
+     "nl": "gezellige",
+     "en": "pleasant, cosy"
+    },
+    {
+     "nl": "Groetjes",
+     "en": "best wishes"
+    }
+   ]
+  }
+ ],
+ "writing": [
+  {
+   "id": "w-message",
+   "prompt": "Reply to Marieke: accept the invitation, say when you can come, and mention one thing you cannot or do not want to eat.",
+   "promptNl": "Schrijf een berichtje terug aan Marieke.",
+   "register": "informal",
+   "minWords": 30,
+   "maxWords": 70,
+   "contentPoints": [
+    "Thank her and say you want to come",
+    "Say what time you can come",
+    "Mention something you cannot or do not want to eat",
+    "Ask a question about the evening"
+   ],
+   "modelAnswer": "Hoi Marieke,\n\nDank je wel voor je bericht! Wij willen heel graag komen. Ali kan om half zeven, maar ik moet eerst werken. Ik kan om zeven uur komen. Ik eet geen vlees, maar dat is geen probleem in een Italiaans restaurant. Kunnen we daar buiten zitten?\n\nGroetjes,\nSara",
+   "targetTags": [
+    "modalInf",
+    "nietGeen"
+   ]
+  },
+  {
+   "id": "w-reserve",
+   "prompt": "Write a short, polite email to Café De Brug to book a table.",
+   "promptNl": "Schrijf een e-mail om een tafel te reserveren.",
+   "register": "formal",
+   "minWords": 30,
+   "maxWords": 80,
+   "contentPoints": [
+    "Say you want to reserve a table",
+    "Give the day, time and number of people",
+    "Ask for vegetarian food or mention an allergy",
+    "End politely"
+   ],
+   "modelAnswer": "Geachte heer of mevrouw,\n\nIk wil graag een tafel reserveren voor vrijdagavond om zeven uur. Wij komen met zes mensen. Een van ons is allergisch voor noten. Heeft u ook gerechten zonder noten? Mogen wij op het terras zitten?\n\nMet vriendelijke groet,\nAli Karimi",
+   "targetTags": [
+    "politeRegister",
+    "modalInf"
+   ]
+  }
+ ],
+ "roleplay": {
+  "id": "rp-order",
+  "setting": "You are at Café De Brug and want to order lunch and pay.",
+  "learnerRole": "A guest",
+  "partnerRole": "The waiter",
+  "goals": [
+   "Order a drink",
+   "Ask for the menu",
+   "Order something to eat",
+   "Ask to pay and say how"
+  ],
+  "script": [
+   {
+    "partner": "Goedemiddag! Wilt u iets drinken?",
+    "partnerEn": "Good afternoon! Would you like something to drink?",
+    "expected": [
+     "Ja, mag ik een koffie, alstublieft?",
+     "Ik wil graag een glas water."
+    ],
+    "hintEn": "Order a drink politely."
+   },
+   {
+    "partner": "Natuurlijk. Met melk en suiker?",
+    "partnerEn": "Of course. With milk and sugar?",
+    "expected": [
+     "Alleen met melk, alstublieft.",
+     "Nee, dank u wel."
+    ],
+    "hintEn": "Say what you want in it, or decline."
+   },
+   {
+    "partner": "Wilt u ook iets eten?",
+    "partnerEn": "Would you like to eat something too?",
+    "expected": [
+     "Ja, mag ik de kaart?",
+     "Ja, kan ik de kaart zien?"
+    ],
+    "hintEn": "Ask for the menu."
+   },
+   {
+    "partner": "Hier is de kaart. Wat wilt u bestellen?",
+    "partnerEn": "Here is the menu. What would you like to order?",
+    "expected": [
+     "Ik neem de tomatensoep.",
+     "Ik wil graag een broodje kaas."
+    ],
+    "hintEn": "Order with ik neem or ik wil graag."
+   },
+   {
+    "partner": "Heeft het gesmaakt?",
+    "partnerEn": "Did you enjoy it?",
+    "expected": [
+     "Ja, het was heel lekker.",
+     "Ja, heerlijk, dank u."
+    ],
+    "hintEn": "Say it was good."
+   },
+   {
+    "partner": "Wilt u nog een toetje?",
+    "partnerEn": "Would you like a dessert?",
+    "expected": [
+     "Nee, dank u. Mag ik de rekening?",
+     "Ja, mag ik de appeltaart?"
+    ],
+    "hintEn": "Ask for dessert or the bill."
+   },
+   {
+    "partner": "Dat is samen twaalf euro. Hoe wilt u betalen?",
+    "partnerEn": "That is twelve euros. How would you like to pay?",
+    "expected": [
+     "Kan ik pinnen?",
+     "Ik wil graag pinnen."
+    ],
+    "hintEn": "Say you want to pay by card."
+   }
+  ]
+ },
+ "exercises": [
+  {
+   "id": "x01",
+   "kind": "gapFill",
+   "skill": "grammar",
+   "tags": [
+    "modalInf"
+   ],
+   "prompt": "Fill in the gap.",
+   "text": "Ik ___ graag een kopje thee.",
+   "gaps": [
+    [
+     "wil"
+    ]
+   ],
+   "en": "I would like a cup of tea.",
+   "hint": "willen"
+  },
+  {
+   "id": "x02",
+   "kind": "gapFill",
+   "skill": "grammar",
+   "tags": [
+    "modalInf"
+   ],
+   "prompt": "Fill in the gap.",
+   "text": "___ u mij de kaart brengen?",
+   "gaps": [
+    [
+     "Kunt",
+     "Kan"
+    ]
+   ],
+   "en": "Could you bring me the menu?",
+   "hint": "kunnen"
+  },
+  {
+   "id": "x03",
+   "kind": "gapFill",
+   "skill": "grammar",
+   "tags": [
+    "modalInf"
+   ],
+   "prompt": "Fill in the gap.",
+   "text": "Hij ___ geen vlees eten. Hij is allergisch.",
+   "gaps": [
+    [
+     "mag",
+     "kan"
+    ]
+   ],
+   "en": "He is not allowed to / cannot eat meat. He is allergic.",
+   "hint": "mogen or kunnen"
+  },
+  {
+   "id": "x04",
+   "kind": "gapFill",
+   "skill": "grammar",
+   "tags": [
+    "modalInf"
+   ],
+   "prompt": "Fill in the gap.",
+   "text": "___ je een biertje of een glas wijn?",
+   "gaps": [
+    [
+     "Wil"
+    ]
+   ],
+   "en": "Do you want a beer or a glass of wine?",
+   "hint": "willen, question with je"
+  },
+  {
+   "id": "x05",
+   "kind": "gapFill",
+   "skill": "grammar",
+   "tags": [
+    "modalInf"
+   ],
+   "prompt": "Fill in the gap.",
+   "text": "Wij ___ op het terras zitten, want de tafel is vrij.",
+   "gaps": [
+    [
+     "kunnen",
+     "mogen"
+    ]
+   ],
+   "en": "We can sit on the terrace, because the table is free.",
+   "hint": "kunnen or mogen"
+  },
+  {
+   "id": "x06",
+   "kind": "gapFill",
+   "skill": "grammar",
+   "tags": [
+    "modalInf"
+   ],
+   "prompt": "Fill in the gap.",
+   "text": "Ik wil een tafel voor twee ___.",
+   "gaps": [
+    [
+     "reserveren"
+    ]
+   ],
+   "en": "I want to book a table for two.",
+   "hint": "the verb for \"to book\""
+  },
+  {
+   "id": "x07",
+   "kind": "gapFill",
+   "skill": "grammar",
+   "tags": [
+    "modalInf"
+   ],
+   "prompt": "Fill in the gap.",
+   "text": "Jullie mogen zelf een toetje ___.",
+   "gaps": [
+    [
+     "kiezen"
+    ]
+   ],
+   "en": "You may choose a dessert yourselves.",
+   "hint": "to choose"
+  },
+  {
+   "id": "x08",
+   "kind": "gapFill",
+   "skill": "grammar",
+   "tags": [
+    "wordChoice"
+   ],
+   "prompt": "Fill in the gap.",
+   "text": "Mag ik de ___? We willen betalen.",
+   "gaps": [
+    [
+     "rekening"
+    ]
+   ],
+   "en": "May I have the bill? We want to pay."
+  },
+  {
+   "id": "x09",
+   "kind": "gapFill",
+   "skill": "grammar",
+   "tags": [
+    "wordChoice"
+   ],
+   "prompt": "Fill in the gap.",
+   "text": "Ik heb geen ___ voor mijn soep.",
+   "gaps": [
+    [
+     "lepel"
+    ]
+   ],
+   "en": "I have no spoon for my soup."
+  },
+  {
+   "id": "x10",
+   "kind": "gapFill",
+   "skill": "grammar",
+   "tags": [
+    "wordChoice",
+    "plural"
+   ],
+   "prompt": "Fill in the gap.",
+   "text": "Mag ik twee ___ rode wijn?",
+   "gaps": [
+    [
+     "glazen"
+    ]
+   ],
+   "en": "May I have two glasses of red wine?",
+   "hint": "plural of glas"
+  },
+  {
+   "id": "x11",
+   "kind": "gapFill",
+   "skill": "grammar",
+   "tags": [
+    "politeRegister"
+   ],
+   "prompt": "Fill in the gap.",
+   "text": "___ u een tafel voor vier mensen?",
+   "gaps": [
+    [
+     "Heeft",
+     "Hebt"
+    ]
+   ],
+   "en": "Do you have a table for four people?",
+   "hint": "hebben"
+  },
+  {
+   "id": "x12",
+   "kind": "gapFill",
+   "skill": "grammar",
+   "tags": [
+    "erUses"
+   ],
+   "prompt": "Fill in the gap.",
+   "text": "Is ___ nog appeltaart?",
+   "gaps": [
+    [
+     "er"
+    ]
+   ],
+   "en": "Is there any apple pie left?"
+  },
+  {
+   "id": "x13",
+   "kind": "wordOrder",
+   "skill": "grammar",
+   "tags": [
+    "modalInf"
+   ],
+   "prompt": "Put the words in the right order.",
+   "tiles": [
+    "Ik",
+    "wil",
+    "graag",
+    "een",
+    "broodje",
+    "bestellen."
+   ],
+   "en": "I would like to order a sandwich.",
+   "answers": [
+    "Ik wil graag een broodje bestellen.",
+    "Graag wil ik een broodje bestellen."
+   ]
+  },
+  {
+   "id": "x14",
+   "kind": "wordOrder",
+   "skill": "grammar",
+   "tags": [
+    "modalInf"
+   ],
+   "prompt": "Put the words in the right order.",
+   "tiles": [
+    "Kan",
+    "ik",
+    "hier",
+    "met",
+    "pin",
+    "betalen?"
+   ],
+   "en": "Can I pay here by card?",
+   "answers": [
+    "Kan ik hier met pin betalen?"
+   ]
+  },
+  {
+   "id": "x15",
+   "kind": "wordOrder",
+   "skill": "grammar",
+   "tags": [
+    "modalInf"
+   ],
+   "prompt": "Put the words in the right order.",
+   "tiles": [
+    "Mogen",
+    "wij",
+    "buiten",
+    "zitten?"
+   ],
+   "en": "May we sit outside?",
+   "answers": [
+    "Mogen wij buiten zitten?"
+   ]
+  },
+  {
+   "id": "x16",
+   "kind": "wordOrder",
+   "skill": "grammar",
+   "tags": [
+    "modalInf",
+    "inversion"
+   ],
+   "prompt": "Put the words in the right order.",
+   "tiles": [
+    "Vanavond",
+    "kunnen",
+    "we",
+    "in",
+    "een",
+    "restaurant",
+    "eten"
+   ],
+   "en": "Tonight we can eat in a restaurant.",
+   "answers": [
+    "Vanavond kunnen we in een restaurant eten.",
+    "We kunnen vanavond in een restaurant eten."
+   ]
+  },
+  {
+   "id": "x17",
+   "kind": "wordOrder",
+   "skill": "grammar",
+   "tags": [
+    "modalInf"
+   ],
+   "prompt": "Put the words in the right order.",
+   "tiles": [
+    "Wat",
+    "wilt",
+    "u",
+    "bij",
+    "de",
+    "koffie",
+    "eten?"
+   ],
+   "en": "What would you like to eat with your coffee?",
+   "answers": [
+    "Wat wilt u bij de koffie eten?"
+   ]
+  },
+  {
+   "id": "x18",
+   "kind": "wordOrder",
+   "skill": "grammar",
+   "tags": [
+    "modalInf",
+    "nietGeen"
+   ],
+   "prompt": "Put the words in the right order.",
+   "tiles": [
+    "Zij",
+    "kan",
+    "vandaag",
+    "niet",
+    "komen."
+   ],
+   "en": "She cannot come today.",
+   "answers": [
+    "Zij kan vandaag niet komen.",
+    "Vandaag kan zij niet komen."
+   ]
+  },
+  {
+   "id": "x19",
+   "kind": "wordOrder",
+   "skill": "grammar",
+   "tags": [
+    "politeRegister"
+   ],
+   "prompt": "Put the words in the right order.",
+   "tiles": [
+    "Mag",
+    "ik",
+    "een",
+    "glas",
+    "water,",
+    "alstublieft?"
+   ],
+   "en": "May I have a glass of water, please?",
+   "answers": [
+    "Mag ik een glas water, alstublieft?"
+   ]
+  },
+  {
+   "id": "x20",
+   "kind": "wordOrder",
+   "skill": "grammar",
+   "tags": [
+    "modalInf"
+   ],
+   "prompt": "Put the words in the right order.",
+   "tiles": [
+    "Kunt",
+    "u",
+    "nog",
+    "een",
+    "vork",
+    "brengen?"
+   ],
+   "en": "Could you bring another fork?",
+   "answers": [
+    "Kunt u nog een vork brengen?"
+   ]
+  },
+  {
+   "id": "x21",
+   "kind": "wordOrder",
+   "skill": "grammar",
+   "tags": [
+    "v2",
+    "inversion"
+   ],
+   "prompt": "Put the words in the right order.",
+   "tiles": [
+    "Na",
+    "het",
+    "eten",
+    "drinken",
+    "wij",
+    "koffie"
+   ],
+   "en": "After the meal we drink coffee.",
+   "answers": [
+    "Na het eten drinken wij koffie.",
+    "Wij drinken na het eten koffie.",
+    "Wij drinken koffie na het eten.",
+    "Koffie drinken wij na het eten."
+   ]
+  },
+  {
+   "id": "x22",
+   "kind": "wordOrder",
+   "skill": "grammar",
+   "tags": [
+    "erUses"
+   ],
+   "prompt": "Put the words in the right order.",
+   "tiles": [
+    "Er",
+    "staan",
+    "twee",
+    "glazen",
+    "op",
+    "tafel"
+   ],
+   "en": "There are two glasses on the table.",
+   "answers": [
+    "Er staan twee glazen op tafel.",
+    "Op tafel staan er twee glazen."
+   ]
+  },
+  {
+   "id": "x23",
+   "kind": "conjugate",
+   "skill": "grammar",
+   "tags": [
+    "modalInf"
+   ],
+   "prompt": "Write the correct form of the verb.",
+   "verb": "willen",
+   "subject": "hij",
+   "tense": "present",
+   "sentence": "Hij ___ een salade.",
+   "answers": [
+    "wil"
+   ]
+  },
+  {
+   "id": "x24",
+   "kind": "conjugate",
+   "skill": "grammar",
+   "tags": [
+    "modalInf"
+   ],
+   "prompt": "Write the correct form of the verb.",
+   "verb": "kunnen",
+   "subject": "u",
+   "tense": "present",
+   "sentence": "___ u morgen komen?",
+   "answers": [
+    "Kunt",
+    "Kan"
+   ]
+  },
+  {
+   "id": "x25",
+   "kind": "conjugate",
+   "skill": "grammar",
+   "tags": [
+    "modalInf"
+   ],
+   "prompt": "Write the correct form of the verb.",
+   "verb": "mogen",
+   "subject": "ik",
+   "tense": "present",
+   "sentence": "___ ik de rekening?",
+   "answers": [
+    "Mag"
+   ]
+  },
+  {
+   "id": "x26",
+   "kind": "conjugate",
+   "skill": "grammar",
+   "tags": [
+    "modalInf"
+   ],
+   "prompt": "Write the correct form of the verb.",
+   "verb": "willen",
+   "subject": "wij",
+   "tense": "present",
+   "sentence": "Wij ___ graag apart betalen.",
+   "answers": [
+    "willen"
+   ]
+  },
+  {
+   "id": "x27",
+   "kind": "conjugate",
+   "skill": "grammar",
+   "tags": [
+    "modalInf",
+    "politeRegister"
+   ],
+   "prompt": "Write the correct form of the verb.",
+   "verb": "willen",
+   "subject": "u",
+   "tense": "present",
+   "sentence": "___ u melk in de koffie?",
+   "answers": [
+    "Wilt"
+   ]
+  },
+  {
+   "id": "x28",
+   "kind": "conjugate",
+   "skill": "grammar",
+   "tags": [
+    "presentTense"
+   ],
+   "prompt": "Write the correct form of the verb.",
+   "verb": "nemen",
+   "subject": "jij",
+   "tense": "present",
+   "sentence": "Wat ___ jij?",
+   "answers": [
+    "neem"
+   ]
+  },
+  {
+   "id": "x29",
+   "kind": "translate",
+   "skill": "writing",
+   "tags": [
+    "modalInf"
+   ],
+   "prompt": "Translate into Dutch.",
+   "en": "May I have the menu, please? (formal)",
+   "answers": [
+    "Mag ik de kaart, alstublieft?",
+    "Mag ik de menukaart, alstublieft?",
+    "Mag ik alstublieft de kaart?",
+    "Mag ik alstublieft de menukaart?",
+    "Mag ik de kaart alstublieft?",
+    "Mag ik de menukaart alstublieft?",
+    "Mag ik het menu, alstublieft?",
+    "Mag ik het menu alstublieft?"
+   ]
+  },
+  {
+   "id": "x30",
+   "kind": "translate",
+   "skill": "writing",
+   "tags": [
+    "modalInf"
+   ],
+   "prompt": "Translate into Dutch.",
+   "en": "I would like a cup of coffee.",
+   "answers": [
+    "Ik wil graag een kopje koffie.",
+    "Ik wil graag een kop koffie.",
+    "Ik zou graag een kopje koffie willen.",
+    "Ik wil een kopje koffie.",
+    "Ik wil een kop koffie."
+   ]
+  },
+  {
+   "id": "x31",
+   "kind": "translate",
+   "skill": "writing",
+   "tags": [
+    "modalInf"
+   ],
+   "prompt": "Translate into Dutch.",
+   "en": "Can I pay by card here?",
+   "answers": [
+    "Kan ik hier pinnen?",
+    "Kan ik hier met pin betalen?",
+    "Kan ik hier met de pin betalen?",
+    "Kan ik hier met mijn pinpas betalen?",
+    "Kan ik hier met de kaart betalen?",
+    "Kan ik hier met mijn kaart betalen?"
+   ]
+  },
+  {
+   "id": "x32",
+   "kind": "translate",
+   "skill": "writing",
+   "tags": [
+    "modalInf"
+   ],
+   "prompt": "Translate into Dutch.",
+   "en": "We want to book a table.",
+   "answers": [
+    "Wij willen een tafel reserveren.",
+    "We willen een tafel reserveren.",
+    "Wij willen graag een tafel reserveren.",
+    "We willen graag een tafel reserveren."
+   ]
+  },
+  {
+   "id": "x33",
+   "kind": "translate",
+   "skill": "writing",
+   "tags": [
+    "modalInf",
+    "politeRegister"
+   ],
+   "prompt": "Translate into Dutch.",
+   "en": "Do you want something to drink? (informal, one person)",
+   "answers": [
+    "Wil je iets drinken?",
+    "Wil jij iets drinken?",
+    "Wil je wat drinken?",
+    "Wil jij wat drinken?",
+    "Wil je iets te drinken?",
+    "Wil jij iets te drinken?"
+   ]
+  },
+  {
+   "id": "x34",
+   "kind": "translate",
+   "skill": "writing",
+   "tags": [
+    "presentTense"
+   ],
+   "prompt": "Translate into Dutch.",
+   "en": "I will have the soup. (ordering)",
+   "answers": [
+    "Ik neem de soep."
+   ]
+  },
+  {
+   "id": "x35",
+   "kind": "translate",
+   "skill": "writing",
+   "tags": [
+    "modalInf",
+    "nietGeen"
+   ],
+   "prompt": "Translate into Dutch.",
+   "en": "He cannot eat nuts.",
+   "answers": [
+    "Hij kan geen noten eten.",
+    "Hij mag geen noten eten."
+   ]
+  },
+  {
+   "id": "x36",
+   "kind": "translate",
+   "skill": "writing",
+   "tags": [
+    "wordChoice"
+   ],
+   "prompt": "Translate into Dutch.",
+   "en": "Enjoy your meal!",
+   "answers": [
+    "Eet smakelijk!",
+    "Smakelijk eten!",
+    "Smakelijk!"
+   ]
+  },
+  {
+   "id": "x37",
+   "kind": "transform",
+   "skill": "grammar",
+   "tags": [
+    "politeRegister"
+   ],
+   "prompt": "Make this question formal (use u).",
+   "source": "Wil je iets eten?",
+   "answers": [
+    "Wilt u iets eten?",
+    "Wilt u wat eten?"
+   ]
+  },
+  {
+   "id": "x38",
+   "kind": "transform",
+   "skill": "grammar",
+   "tags": [
+    "modalInf"
+   ],
+   "prompt": "Add \"willen\" to the sentence.",
+   "source": "Ik bestel een toetje.",
+   "answers": [
+    "Ik wil een toetje bestellen."
+   ]
+  },
+  {
+   "id": "x39",
+   "kind": "transform",
+   "skill": "grammar",
+   "tags": [
+    "modalInf",
+    "inversion"
+   ],
+   "prompt": "Start the sentence with \"Hier\".",
+   "source": "Je mag hier niet roken.",
+   "answers": [
+    "Hier mag je niet roken."
+   ]
+  },
+  {
+   "id": "x40",
+   "kind": "transform",
+   "skill": "grammar",
+   "tags": [
+    "modalInf"
+   ],
+   "prompt": "Turn this into a yes/no question.",
+   "source": "We kunnen op het terras zitten.",
+   "answers": [
+    "Kunnen we op het terras zitten?"
+   ]
+  },
+  {
+   "id": "x41",
+   "kind": "transform",
+   "skill": "grammar",
+   "tags": [
+    "modalInf"
+   ],
+   "prompt": "Add \"kunnen\" to the sentence.",
+   "source": "Zij komt vanavond.",
+   "answers": [
+    "Zij kan vanavond komen."
+   ]
+  },
+  {
+   "id": "x42",
+   "kind": "errorSpot",
+   "skill": "grammar",
+   "tags": [
+    "modalInf"
+   ],
+   "prompt": "One part is wrong. Correct the sentence.",
+   "sentence": "Ik wil eten een broodje kaas.",
+   "wrong": "eten een broodje kaas",
+   "why": "The infinitive goes to the end.",
+   "answers": [
+    "Ik wil een broodje kaas eten."
+   ]
+  },
+  {
+   "id": "x43",
+   "kind": "errorSpot",
+   "skill": "grammar",
+   "tags": [
+    "modalInf"
+   ],
+   "prompt": "One part is wrong. Correct the sentence.",
+   "sentence": "Mijn vriend wilt een biertje.",
+   "wrong": "wilt",
+   "why": "No -t after a third person with willen.",
+   "answers": [
+    "Mijn vriend wil een biertje."
+   ]
+  },
+  {
+   "id": "x44",
+   "kind": "errorSpot",
+   "skill": "grammar",
+   "tags": [
+    "politeRegister"
+   ],
+   "prompt": "One part is wrong. Correct the sentence.",
+   "sentence": "Wil u ook een toetje?",
+   "wrong": "Wil",
+   "why": "With u the form is wilt.",
+   "answers": [
+    "Wilt u ook een toetje?"
+   ]
+  },
+  {
+   "id": "x45",
+   "kind": "errorSpot",
+   "skill": "grammar",
+   "tags": [
+    "modalInf"
+   ],
+   "prompt": "One part is wrong. Correct the sentence.",
+   "sentence": "Kunnen wij hier te betalen?",
+   "wrong": "te betalen",
+   "why": "No te after a modal.",
+   "answers": [
+    "Kunnen wij hier betalen?"
+   ]
+  },
+  {
+   "id": "x46",
+   "kind": "errorSpot",
+   "skill": "grammar",
+   "tags": [
+    "article"
+   ],
+   "prompt": "One part is wrong. Correct the sentence.",
+   "sentence": "De glas is niet schoon.",
+   "wrong": "De",
+   "why": "It is het glas.",
+   "answers": [
+    "Het glas is niet schoon."
+   ]
+  },
+  {
+   "id": "x47",
+   "kind": "multipleChoice",
+   "skill": "reading",
+   "tags": [
+    "wordChoice"
+   ],
+   "prompt": "Choose the best answer.",
+   "question": "The waiter asks: \"Samen of apart?\" What do they want to know?",
+   "options": [
+    "Whether you want to sit together",
+    "Whether you pay one bill or separate bills",
+    "Whether you want milk on the side"
+   ],
+   "correct": 1
+  },
+  {
+   "id": "x48",
+   "kind": "multipleChoice",
+   "skill": "reading",
+   "tags": [
+    "politeRegister"
+   ],
+   "prompt": "Choose the best answer.",
+   "question": "You want the bill in a restaurant. What is the most natural thing to say?",
+   "options": [
+    "Mag ik de rekening, alstublieft?",
+    "Geef mij de rekening.",
+    "Ik moet de rekening."
+   ],
+   "correct": 0
+  },
+  {
+   "id": "x49",
+   "kind": "multipleChoice",
+   "skill": "reading",
+   "tags": [
+    "wordChoice"
+   ],
+   "prompt": "Choose the best answer.",
+   "question": "The sign says: \"Alleen pinnen.\" What does it mean?",
+   "options": [
+    "No tips",
+    "Only card payments",
+    "Only cash"
+   ],
+   "correct": 1
+  },
+  {
+   "id": "x50",
+   "kind": "multipleChoice",
+   "skill": "reading",
+   "tags": [
+    "modalInf"
+   ],
+   "prompt": "Choose the best answer.",
+   "question": "\"Je mag hier niet roken.\" means:",
+   "options": [
+    "You are not allowed to smoke here.",
+    "You cannot smoke because you have no cigarettes.",
+    "You do not want to smoke here."
+   ],
+   "correct": 0
+  },
+  {
+   "id": "x51",
+   "kind": "multipleChoice",
+   "skill": "reading",
+   "tags": [
+    "wordChoice"
+   ],
+   "prompt": "Choose the best answer.",
+   "question": "The ober says \"Komt eraan.\" What does he mean?",
+   "options": [
+    "Please come with me.",
+    "It is sold out.",
+    "Your order is on its way."
+   ],
+   "correct": 2
+  },
+  {
+   "id": "x52",
+   "kind": "dictation",
+   "skill": "listening",
+   "tags": [
+    "modalInf"
+   ],
+   "prompt": "Listen and type what you hear.",
+   "audioText": "Mag ik de rekening, alstublieft?",
+   "answers": [
+    "Mag ik de rekening, alstublieft?",
+    "Mag ik de rekening alstublieft?"
+   ]
+  },
+  {
+   "id": "x53",
+   "kind": "dictation",
+   "skill": "listening",
+   "tags": [
+    "modalInf"
+   ],
+   "prompt": "Listen and type what you hear.",
+   "audioText": "Wat wilt u drinken?",
+   "answers": [
+    "Wat wilt u drinken?"
+   ]
+  },
+  {
+   "id": "x54",
+   "kind": "dictation",
+   "skill": "listening",
+   "tags": [
+    "wordChoice"
+   ],
+   "prompt": "Listen and type what you hear.",
+   "audioText": "Een kopje thee met melk.",
+   "answers": [
+    "Een kopje thee met melk."
+   ]
+  },
+  {
+   "id": "x55",
+   "kind": "dictation",
+   "skill": "listening",
+   "tags": [
+    "modalInf"
+   ],
+   "prompt": "Listen and type what you hear.",
+   "audioText": "Kan ik hier pinnen?",
+   "answers": [
+    "Kan ik hier pinnen?"
+   ]
+  },
+  {
+   "id": "x56",
+   "kind": "dictation",
+   "skill": "listening",
+   "tags": [
+    "numbersTime"
+   ],
+   "prompt": "Listen and type what you hear.",
+   "audioText": "Dat is samen acht euro.",
+   "answers": [
+    "Dat is samen acht euro.",
+    "Dat is samen 8 euro."
+   ]
+  },
+  {
+   "id": "x57",
+   "kind": "listenChoose",
+   "skill": "listening",
+   "tags": [
+    "wordChoice"
+   ],
+   "prompt": "Listen and answer the question.",
+   "audioText": "Wij hebben helaas geen appeltaart meer.",
+   "question": "What is the problem?",
+   "options": [
+    "There is no coffee",
+    "The café is closed",
+    "The apple pie is sold out"
+   ],
+   "correct": 2
+  },
+  {
+   "id": "x58",
+   "kind": "listenChoose",
+   "skill": "listening",
+   "tags": [
+    "modalInf"
+   ],
+   "prompt": "Listen and answer the question.",
+   "audioText": "Ik wil graag een koffie, maar zonder suiker.",
+   "question": "How does the guest want the coffee?",
+   "options": [
+    "With sugar",
+    "Without milk",
+    "Without sugar"
+   ],
+   "correct": 2
+  },
+  {
+   "id": "x59",
+   "kind": "listenChoose",
+   "skill": "listening",
+   "tags": [
+    "numbersTime"
+   ],
+   "prompt": "Listen and answer the question.",
+   "audioText": "Dat is dan dertien euro vijftig, alstublieft.",
+   "question": "How much is it?",
+   "options": [
+    "€ 13,50",
+    "€ 30,50",
+    "€ 13,15"
+   ],
+   "correct": 0
+  },
+  {
+   "id": "x60",
+   "kind": "listenChoose",
+   "skill": "listening",
+   "tags": [
+    "modalInf"
+   ],
+   "prompt": "Listen and answer the question.",
+   "audioText": "U mag binnen zitten of buiten op het terras.",
+   "question": "What does the waiter offer?",
+   "options": [
+    "A takeaway",
+    "Only a seat inside",
+    "A seat inside or outside"
+   ],
+   "correct": 2
+  },
+  {
+   "id": "x61",
+   "kind": "listenChoose",
+   "skill": "listening",
+   "tags": [
+    "wordChoice"
+   ],
+   "prompt": "Listen and answer the question.",
+   "audioText": "Ik ben allergisch voor noten. Zitten er noten in de salade?",
+   "question": "What does the guest want to know?",
+   "options": [
+    "Whether the salad has meat",
+    "Whether the salad has nuts",
+    "How much the salad costs"
+   ],
+   "correct": 1
+  },
+  {
+   "id": "x62",
+   "kind": "dialogueComplete",
+   "skill": "speaking",
+   "tags": [
+    "modalInf"
+   ],
+   "prompt": "Complete the conversation.",
+   "lines": [
+    {
+     "speaker": "Ober",
+     "nl": "Wilt u iets drinken?"
+    },
+    {
+     "speaker": "Gast",
+     "nl": "___"
+    }
+   ],
+   "gapIndex": 1,
+   "answers": [
+    "Ja, mag ik een glas water?",
+    "Ja, ik wil graag een glas water.",
+    "Ja graag, een koffie, alstublieft."
+   ]
+  },
+  {
+   "id": "x63",
+   "kind": "dialogueComplete",
+   "skill": "speaking",
+   "tags": [
+    "modalInf"
+   ],
+   "prompt": "Complete the conversation.",
+   "lines": [
+    {
+     "speaker": "Gast",
+     "nl": "Mogen we betalen?"
+    },
+    {
+     "speaker": "Ober",
+     "nl": "___"
+    },
+    {
+     "speaker": "Gast",
+     "nl": "Samen, alstublieft."
+    }
+   ],
+   "gapIndex": 1,
+   "answers": [
+    "Ja hoor. Samen of apart?",
+    "Natuurlijk. Samen of apart?",
+    "Samen of apart?"
+   ]
+  },
+  {
+   "id": "x64",
+   "kind": "dialogueComplete",
+   "skill": "speaking",
+   "tags": [
+    "politeRegister"
+   ],
+   "prompt": "Complete the conversation.",
+   "lines": [
+    {
+     "speaker": "Ober",
+     "nl": "Heeft het gesmaakt?"
+    },
+    {
+     "speaker": "Gast",
+     "nl": "___"
+    }
+   ],
+   "gapIndex": 1,
+   "answers": [
+    "Ja, het was heel lekker, dank u.",
+    "Ja, het was heerlijk.",
+    "Ja, heel lekker."
+   ]
+  },
+  {
+   "id": "x65",
+   "kind": "dialogueComplete",
+   "skill": "speaking",
+   "tags": [
+    "modalInf"
+   ],
+   "prompt": "Complete the conversation.",
+   "lines": [
+    {
+     "speaker": "Gast",
+     "nl": "Kan ik hier pinnen?"
+    },
+    {
+     "speaker": "Ober",
+     "nl": "___"
+    }
+   ],
+   "gapIndex": 1,
+   "answers": [
+    "Ja, dat kan.",
+    "Ja, natuurlijk.",
+    "Nee, u kunt alleen contant betalen."
+   ]
+  },
+  {
+   "id": "x66",
+   "kind": "shadowing",
+   "skill": "speaking",
+   "tags": [
+    "politeRegister"
+   ],
+   "prompt": "Listen, then say it aloud.",
+   "text": "Mag ik een verse muntthee, alstublieft?",
+   "en": "May I have a fresh mint tea, please?",
+   "focus": "The ui and ch sounds are not here; focus on the clear st in alstublieft."
+  },
+  {
+   "id": "x67",
+   "kind": "shadowing",
+   "skill": "speaking",
+   "tags": [
+    "modalInf"
+   ],
+   "prompt": "Listen, then say it aloud.",
+   "text": "Wij willen graag apart betalen.",
+   "en": "We would like to pay separately.",
+   "focus": "Soft Dutch w in wij, willen."
+  },
+  {
+   "id": "x68",
+   "kind": "shadowing",
+   "skill": "speaking",
+   "tags": [
+    "modalInf"
+   ],
+   "prompt": "Listen, then say it aloud.",
+   "text": "Kunt u de rekening brengen?",
+   "en": "Could you bring the bill?",
+   "focus": "Short u in kunt; long ee in rekening."
+  },
+  {
+   "id": "x69",
+   "kind": "shadowing",
+   "skill": "speaking",
+   "tags": [
+    "wordChoice"
+   ],
+   "prompt": "Listen, then say it aloud.",
+   "text": "Dank u wel, het was erg lekker.",
+   "en": "Thank you, it was very nice.",
+   "focus": "Sentence rhythm; stress on lekker."
+  },
+  {
+   "id": "x70",
+   "kind": "minimalPair",
+   "skill": "listening",
+   "tags": [
+    "pronunciation"
+   ],
+   "prompt": "Which word do you hear?",
+   "pair": [
+    "kop",
+    "koop"
+   ],
+   "say": 0,
+   "focus": "short o against long oo"
+  },
+  {
+   "id": "x71",
+   "kind": "minimalPair",
+   "skill": "listening",
+   "tags": [
+    "pronunciation"
+   ],
+   "prompt": "Which word do you hear?",
+   "pair": [
+    "wil",
+    "wiel"
+   ],
+   "say": 1,
+   "focus": "short i against ie"
+  },
+  {
+   "id": "x72",
+   "kind": "minimalPair",
+   "skill": "listening",
+   "tags": [
+    "pronunciation"
+   ],
+   "prompt": "Which word do you hear?",
+   "pair": [
+    "tak",
+    "taak"
+   ],
+   "say": 1,
+   "focus": "short a against long aa"
+  },
+  {
+   "id": "x73",
+   "kind": "speakAnswer",
+   "skill": "speaking",
+   "tags": [
+    "modalInf"
+   ],
+   "prompt": "Answer the question aloud.",
+   "question": "Wat wil je drinken?",
+   "questionEn": "What would you like to drink?",
+   "answers": [
+    "Ik wil graag een kopje koffie.",
+    "Ik wil een glas water, alstublieft.",
+    "Doe mij maar een thee."
+   ]
+  },
+  {
+   "id": "x74",
+   "kind": "speakAnswer",
+   "skill": "speaking",
+   "tags": [
+    "modalInf"
+   ],
+   "prompt": "Answer the question aloud.",
+   "question": "Kunt u goed koken?",
+   "questionEn": "Can you cook well?",
+   "answers": [
+    "Ja, ik kan goed koken.",
+    "Nee, ik kan niet zo goed koken.",
+    "Een beetje."
+   ]
+  },
+  {
+   "id": "x75",
+   "kind": "speakAnswer",
+   "skill": "speaking",
+   "tags": [
+    "presentTense"
+   ],
+   "prompt": "Answer the question aloud.",
+   "question": "Wat eet je graag in een restaurant?",
+   "questionEn": "What do you like to eat in a restaurant?",
+   "answers": [
+    "Ik eet graag vis.",
+    "Ik eet graag pasta.",
+    "Ik eet graag een salade."
+   ]
+  },
+  {
+   "id": "x76",
+   "kind": "speakAnswer",
+   "skill": "speaking",
+   "tags": [
+    "politeRegister"
+   ],
+   "prompt": "Answer the question aloud.",
+   "question": "Hoe vraagt u om de rekening?",
+   "questionEn": "How do you ask for the bill?",
+   "answers": [
+    "Mag ik de rekening, alstublieft?",
+    "Kunnen we betalen?",
+    "Mogen we afrekenen?"
+   ]
+  }
+ ],
+ "unitTest": [
+  "x09",
+  "x10",
+  "x11",
+  "x12",
+  "x20",
+  "x21",
+  "x22",
+  "x27",
+  "x28",
+  "x35",
+  "x36",
+  "x40",
+  "x41",
+  "x45",
+  "x46",
+  "x50",
+  "x51",
+  "x55",
+  "x56",
+  "x60",
+  "x61",
+  "x65",
+  "x76"
+ ],
+ "lessons": [
+  {
+   "id": "les-1",
+   "type": "dialogue",
+   "title": "On the terrace",
+   "estMinutes": 12,
+   "steps": [
+    "d-main",
+    "x57",
+    "x58",
+    "x59",
+    "x62",
+    "x63",
+    "x18",
+    "x19"
+   ]
+  },
+  {
+   "id": "les-2",
+   "type": "words",
+   "title": "Café words",
+   "estMinutes": 10,
+   "steps": [
+    "x47",
+    "x48",
+    "x49",
+    "x01",
+    "x02",
+    "x03",
+    "x04",
+    "x05",
+    "x06",
+    "x70",
+    "x71",
+    "x72"
+   ]
+  },
+  {
+   "id": "les-3",
+   "type": "grammar",
+   "title": "Modal verbs and u or je",
+   "estMinutes": 15,
+   "steps": [
+    "g-modals",
+    "g-polite",
+    "x07",
+    "x08",
+    "x09",
+    "x10",
+    "x11",
+    "x12",
+    "x23",
+    "x24",
+    "x25",
+    "x26",
+    "x27",
+    "x28",
+    "x13",
+    "x14",
+    "x15",
+    "x16",
+    "x17"
+   ]
+  },
+  {
+   "id": "les-4",
+   "type": "readListen",
+   "title": "The menu and a message",
+   "estMinutes": 15,
+   "steps": [
+    "r-menu",
+    "r-app",
+    "x50",
+    "x51",
+    "x52",
+    "x53",
+    "x54",
+    "x55",
+    "x56",
+    "x60",
+    "x61"
+   ]
+  },
+  {
+   "id": "les-5",
+   "type": "write",
+   "title": "Reply and reserve",
+   "estMinutes": 15,
+   "steps": [
+    "w-message",
+    "w-reserve",
+    "x29",
+    "x30",
+    "x31",
+    "x32",
+    "x33",
+    "x34",
+    "x35",
+    "x36",
+    "x37",
+    "x38",
+    "x39",
+    "x40",
+    "x41"
+   ]
+  },
+  {
+   "id": "les-6",
+   "type": "speak",
+   "title": "Order out loud",
+   "estMinutes": 12,
+   "steps": [
+    "rp-order",
+    "x66",
+    "x67",
+    "x68",
+    "x69",
+    "x73",
+    "x74",
+    "x75",
+    "x76",
+    "x64",
+    "x65"
+   ]
+  },
+  {
+   "id": "les-7",
+   "type": "review",
+   "title": "Check yourself",
+   "estMinutes": 8,
+   "steps": [
+    "x42",
+    "x43",
+    "x44",
+    "x45",
+    "x46",
+    "x20",
+    "x21",
+    "x22"
+   ]
+  }
+ ],
+ "faNotes": [
+  {
+   "topic": "w sound",
+   "note": "Dutch w in wijn or wil is softer than Persian و: lower lip lightly touches the upper teeth with almost no friction."
+  },
+  {
+   "topic": "Initial clusters",
+   "note": "In straks, spreken or slagroom, start directly with s. Do not add a vowel before it (not \"esl-\")."
+  }
+ ]
+}

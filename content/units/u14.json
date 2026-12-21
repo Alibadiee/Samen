@@ -1,0 +1,2485 @@
+{
+ "id": "u14",
+ "number": 14,
+ "level": "A2.1",
+ "title": "Weather, seasons and holidays",
+ "titleNl": "Weer, seizoenen en vakantie",
+ "scenario": "Small talk about the weather and telling people about a holiday.",
+ "canDo": [
+  {
+   "id": "cd-1",
+   "skill": "speaking",
+   "text": "Can make small talk about the weather and the seasons."
+  },
+  {
+   "id": "cd-2",
+   "skill": "speaking",
+   "text": "Can say briefly how a holiday or weekend was, using was and had."
+  },
+  {
+   "id": "cd-3",
+   "skill": "listening",
+   "text": "Can understand the main points of a short, simple weather forecast."
+  },
+  {
+   "id": "cd-4",
+   "skill": "reading",
+   "text": "Can understand a holiday message from a colleague or friend."
+  },
+  {
+   "id": "cd-5",
+   "skill": "writing",
+   "text": "Can write a short message describing a holiday, the weather and the place."
+  },
+  {
+   "id": "cd-6",
+   "skill": "grammar",
+   "text": "Can use er is / er zijn and common diminutives."
+  }
+ ],
+ "lexicon": [
+  {
+   "lemma": "weer",
+   "pos": "noun",
+   "article": "het",
+   "en": "weather",
+   "fa": "هوا",
+   "example": {
+    "nl": "Wat een lekker weer vandaag!",
+    "en": "What lovely weather today!"
+   },
+   "id": "l-weer"
+  },
+  {
+   "lemma": "weerbericht",
+   "pos": "noun",
+   "article": "het",
+   "plural": "weerberichten",
+   "en": "weather forecast",
+   "example": {
+    "nl": "Volgens het weerbericht gaat het regenen.",
+    "en": "According to the forecast it is going to rain."
+   },
+   "id": "l-weerbericht"
+  },
+  {
+   "lemma": "zon",
+   "pos": "noun",
+   "article": "de",
+   "plural": "zonnen",
+   "en": "sun",
+   "fa": "خورشید",
+   "example": {
+    "nl": "De zon schijnt de hele dag.",
+    "en": "The sun shines all day."
+   },
+   "id": "l-zon"
+  },
+  {
+   "lemma": "regen",
+   "pos": "noun",
+   "article": "de",
+   "en": "rain",
+   "fa": "باران",
+   "example": {
+    "nl": "We lopen door de regen.",
+    "en": "We walk through the rain."
+   },
+   "id": "l-regen"
+  },
+  {
+   "lemma": "bui",
+   "pos": "noun",
+   "article": "de",
+   "plural": "buien",
+   "en": "shower (of rain)",
+   "example": {
+    "nl": "Er komt een bui aan.",
+    "en": "A shower is coming."
+   },
+   "id": "l-bui"
+  },
+  {
+   "lemma": "wolk",
+   "pos": "noun",
+   "article": "de",
+   "plural": "wolken",
+   "en": "cloud",
+   "fa": "ابر",
+   "example": {
+    "nl": "Er zijn veel wolken.",
+    "en": "There are many clouds."
+   },
+   "id": "l-wolk"
+  },
+  {
+   "lemma": "wind",
+   "pos": "noun",
+   "article": "de",
+   "plural": "winden",
+   "en": "wind",
+   "fa": "باد",
+   "example": {
+    "nl": "Er staat veel wind vandaag.",
+    "en": "It is very windy today."
+   },
+   "id": "l-wind"
+  },
+  {
+   "lemma": "waaien",
+   "pos": "verb",
+   "verb": {
+    "present3": "waait",
+    "pastSg": "waaide",
+    "pastPl": "waaiden",
+    "participle": "gewaaid",
+    "aux": "hebben",
+    "irregular": false
+   },
+   "en": "to blow (wind), be windy",
+   "example": {
+    "nl": "Het waait hard aan zee.",
+    "en": "It is very windy by the sea."
+   },
+   "id": "l-waaien"
+  },
+  {
+   "lemma": "storm",
+   "pos": "noun",
+   "article": "de",
+   "plural": "stormen",
+   "en": "storm",
+   "fa": "طوفان",
+   "example": {
+    "nl": "Vannacht was er een storm.",
+    "en": "There was a storm last night."
+   },
+   "id": "l-storm"
+  },
+  {
+   "lemma": "sneeuw",
+   "pos": "noun",
+   "article": "de",
+   "en": "snow",
+   "fa": "برف",
+   "example": {
+    "nl": "Er ligt sneeuw in de tuin.",
+    "en": "There is snow in the garden."
+   },
+   "id": "l-sneeuw"
+  },
+  {
+   "lemma": "sneeuwen",
+   "pos": "verb",
+   "verb": {
+    "present3": "sneeuwt",
+    "pastSg": "sneeuwde",
+    "pastPl": "sneeuwden",
+    "participle": "gesneeuwd",
+    "aux": "hebben",
+    "irregular": false
+   },
+   "en": "to snow",
+   "example": {
+    "nl": "In januari sneeuwde het een beetje.",
+    "en": "In January it snowed a little."
+   },
+   "id": "l-sneeuwen"
+  },
+  {
+   "lemma": "ijs",
+   "pos": "noun",
+   "article": "het",
+   "en": "ice; ice cream",
+   "fa": "یخ / بستنی",
+   "example": {
+    "nl": "Kunnen we al op het ijs staan?",
+    "en": "Can we stand on the ice yet?"
+   },
+   "id": "l-ijs"
+  },
+  {
+   "lemma": "graad",
+   "pos": "noun",
+   "article": "de",
+   "plural": "graden",
+   "en": "degree (temperature)",
+   "fa": "درجه",
+   "example": {
+    "nl": "Het is twintig graden.",
+    "en": "It is twenty degrees."
+   },
+   "id": "l-graad"
+  },
+  {
+   "lemma": "vriezen",
+   "pos": "verb",
+   "verb": {
+    "present3": "vriest",
+    "pastSg": "vroor",
+    "pastPl": "vroren",
+    "participle": "gevroren",
+    "aux": "hebben",
+    "irregular": true
+   },
+   "en": "to freeze",
+   "fa": "یخ زدن",
+   "example": {
+    "nl": "Het vriest vannacht.",
+    "en": "It will freeze tonight."
+   },
+   "id": "l-vriezen"
+  },
+  {
+   "lemma": "schijnen",
+   "pos": "verb",
+   "verb": {
+    "present3": "schijnt",
+    "pastSg": "scheen",
+    "pastPl": "schenen",
+    "participle": "geschenen",
+    "aux": "hebben",
+    "irregular": true
+   },
+   "en": "to shine",
+   "example": {
+    "nl": "Gisteren scheen de zon.",
+    "en": "Yesterday the sun was shining."
+   },
+   "id": "l-schijnen"
+  },
+  {
+   "lemma": "nat",
+   "pos": "adj",
+   "en": "wet",
+   "fa": "خیس",
+   "example": {
+    "nl": "Mijn jas is helemaal nat.",
+    "en": "My coat is completely wet."
+   },
+   "id": "l-nat"
+  },
+  {
+   "lemma": "droog",
+   "pos": "adj",
+   "en": "dry",
+   "fa": "خشک",
+   "example": {
+    "nl": "Morgen blijft het droog.",
+    "en": "Tomorrow it stays dry."
+   },
+   "id": "l-droog"
+  },
+  {
+   "lemma": "zonnig",
+   "pos": "adj",
+   "en": "sunny",
+   "example": {
+    "nl": "Het wordt een zonnige dag.",
+    "en": "It is going to be a sunny day."
+   },
+   "id": "l-zonnig"
+  },
+  {
+   "lemma": "bewolkt",
+   "pos": "adj",
+   "en": "cloudy",
+   "example": {
+    "nl": "Vanochtend was het bewolkt.",
+    "en": "This morning it was cloudy."
+   },
+   "id": "l-bewolkt"
+  },
+  {
+   "lemma": "seizoen",
+   "pos": "noun",
+   "article": "het",
+   "plural": "seizoenen",
+   "en": "season",
+   "fa": "فصل",
+   "example": {
+    "nl": "De lente is mijn favoriete seizoen.",
+    "en": "Spring is my favourite season."
+   },
+   "id": "l-seizoen"
+  },
+  {
+   "lemma": "lente",
+   "pos": "noun",
+   "article": "de",
+   "plural": "lentes",
+   "en": "spring",
+   "fa": "بهار",
+   "example": {
+    "nl": "In de lente bloeien de tulpen.",
+    "en": "In spring the tulips bloom."
+   },
+   "id": "l-lente"
+  },
+  {
+   "lemma": "zomer",
+   "pos": "noun",
+   "article": "de",
+   "plural": "zomers",
+   "en": "summer",
+   "fa": "تابستان",
+   "example": {
+    "nl": "Vorige zomer waren we in Italië.",
+    "en": "Last summer we were in Italy."
+   },
+   "id": "l-zomer"
+  },
+  {
+   "lemma": "herfst",
+   "pos": "noun",
+   "article": "de",
+   "plural": "herfsten",
+   "en": "autumn",
+   "fa": "پاییز",
+   "example": {
+    "nl": "In de herfst waait het vaak.",
+    "en": "In autumn it is often windy."
+   },
+   "id": "l-herfst"
+  },
+  {
+   "lemma": "winter",
+   "pos": "noun",
+   "article": "de",
+   "plural": "winters",
+   "en": "winter",
+   "fa": "زمستان",
+   "example": {
+    "nl": "De winter was zacht.",
+    "en": "The winter was mild."
+   },
+   "id": "l-winter"
+  },
+  {
+   "lemma": "vakantie",
+   "pos": "noun",
+   "article": "de",
+   "plural": "vakanties",
+   "en": "holiday, vacation",
+   "fa": "تعطیلات",
+   "example": {
+    "nl": "Hoe was je vakantie?",
+    "en": "How was your holiday?"
+   },
+   "id": "l-vakantie"
+  },
+  {
+   "lemma": "feestdag",
+   "pos": "noun",
+   "article": "de",
+   "plural": "feestdagen",
+   "en": "public holiday",
+   "example": {
+    "nl": "Koningsdag is een feestdag.",
+    "en": "King’s Day is a holiday."
+   },
+   "id": "l-feestdag"
+  },
+  {
+   "lemma": "reis",
+   "pos": "noun",
+   "article": "de",
+   "plural": "reizen",
+   "en": "journey, trip",
+   "fa": "سفر",
+   "example": {
+    "nl": "De reis was lang.",
+    "en": "The journey was long."
+   },
+   "id": "l-reis"
+  },
+  {
+   "lemma": "koffer",
+   "pos": "noun",
+   "article": "de",
+   "plural": "koffers",
+   "en": "suitcase",
+   "fa": "چمدان",
+   "example": {
+    "nl": "Mijn koffer is te zwaar.",
+    "en": "My suitcase is too heavy."
+   },
+   "id": "l-koffer"
+  },
+  {
+   "lemma": "paraplu",
+   "pos": "noun",
+   "article": "de",
+   "plural": "paraplu's",
+   "en": "umbrella",
+   "fa": "چتر",
+   "example": {
+    "nl": "Neem een paraplu mee.",
+    "en": "Take an umbrella."
+   },
+   "id": "l-paraplu"
+  },
+  {
+   "lemma": "strand",
+   "pos": "noun",
+   "article": "het",
+   "plural": "stranden",
+   "en": "beach",
+   "fa": "ساحل",
+   "example": {
+    "nl": "We waren elke dag op het strand.",
+    "en": "We were on the beach every day."
+   },
+   "id": "l-strand"
+  },
+  {
+   "lemma": "camping",
+   "pos": "noun",
+   "article": "de",
+   "plural": "campings",
+   "en": "campsite",
+   "example": {
+    "nl": "De camping was heel rustig.",
+    "en": "The campsite was very quiet."
+   },
+   "id": "l-camping"
+  },
+  {
+   "lemma": "huisje",
+   "pos": "noun",
+   "article": "het",
+   "plural": "huisjes",
+   "en": "holiday cottage; little house",
+   "example": {
+    "nl": "We huren een huisje in Zeeland.",
+    "en": "We rent a cottage in Zeeland."
+   },
+   "id": "l-huisje"
+  },
+  {
+   "lemma": "zonnetje",
+   "pos": "noun",
+   "article": "het",
+   "plural": "zonnetjes",
+   "en": "(nice) bit of sun",
+   "example": {
+    "nl": "Lekker, een zonnetje!",
+    "en": "Lovely, a bit of sun!"
+   },
+   "id": "l-zonnetje"
+  },
+  {
+   "lemma": "terrasje",
+   "pos": "noun",
+   "article": "het",
+   "plural": "terrasjes",
+   "en": "outdoor café table",
+   "example": {
+    "nl": "Zullen we een terrasje pakken?",
+    "en": "Shall we sit on a café terrace?"
+   },
+   "id": "l-terrasje"
+  },
+  {
+   "lemma": "vorig",
+   "pos": "adj",
+   "en": "last, previous",
+   "example": {
+    "nl": "Vorig jaar was ik in Iran.",
+    "en": "Last year I was in Iran."
+   },
+   "id": "l-vorig"
+  },
+  {
+   "lemma": "onweer",
+   "pos": "noun",
+   "article": "het",
+   "en": "thunderstorm",
+   "example": {
+    "nl": "Vanavond is er kans op onweer.",
+    "en": "There is a chance of thunder tonight."
+   },
+   "id": "l-onweer"
+  },
+  {
+   "lemma": "mist",
+   "pos": "noun",
+   "article": "de",
+   "en": "fog",
+   "fa": "مه",
+   "example": {
+    "nl": "Er is veel mist op de weg.",
+    "en": "There is a lot of fog on the road."
+   },
+   "id": "l-mist"
+  },
+  {
+   "lemma": "temperatuur",
+   "pos": "noun",
+   "article": "de",
+   "plural": "temperaturen",
+   "en": "temperature",
+   "fa": "دما",
+   "example": {
+    "nl": "De temperatuur stijgt.",
+    "en": "The temperature is rising."
+   },
+   "id": "l-temperatuur"
+  },
+  {
+   "lemma": "eiland",
+   "pos": "noun",
+   "article": "het",
+   "plural": "eilanden",
+   "en": "island",
+   "fa": "جزیره",
+   "example": {
+    "nl": "Texel is een eiland.",
+    "en": "Texel is an island."
+   },
+   "id": "l-eiland"
+  },
+  {
+   "lemma": "kachel",
+   "pos": "noun",
+   "article": "de",
+   "plural": "kachels",
+   "en": "stove, heater",
+   "fa": "بخاری",
+   "example": {
+    "nl": "De kachel staat aan.",
+    "en": "The heater is on."
+   },
+   "id": "l-kachel"
+  }
+ ],
+ "grammar": [
+  {
+   "id": "g-was-had",
+   "tag": "imperfect",
+   "title": "Was and had: the past you use every day",
+   "explanation": "For most past events spoken Dutch uses the perfect (*ik heb gewerkt*). But for **zijn** and **hebben** people normally use the simple past: *ik was*, *ik had*. Forms of *zijn*: **ik/je/u/hij was**, **wij/jullie/zij waren**. Forms of *hebben*: **ik/je/u/hij had**, **wij/jullie/zij hadden**. So say *Het was mooi weer* and *We hadden een leuke vakantie*, not *Het is geweest* for a simple description. The simple past also describes how things were: background, weather, feelings. Very common chunks: *Het was koud*, *Er was veel wind*, *Er waren veel toeristen*, *Ik had geen zin*, *We hadden geluk*. Word order stays normal: the verb is second, so after a time expression the subject comes after it: *Vorige week **was** ik in Parijs.* In questions it comes first: ***Had** je mooi weer?* For the past of weather verbs you may also meet *regende*, *sneeuwde*, *scheen*.",
+   "examples": [
+    {
+     "nl": "Vorige week was het heel warm.",
+     "en": "Last week it was very warm."
+    },
+    {
+     "nl": "We hadden een huisje aan zee.",
+     "en": "We had a cottage by the sea."
+    },
+    {
+     "nl": "Er waren veel mensen op het strand.",
+     "en": "There were many people on the beach."
+    },
+    {
+     "nl": "Had je mooi weer?",
+     "en": "Did you have nice weather?"
+    },
+    {
+     "nl": "Ik was gisteren erg moe.",
+     "en": "I was very tired yesterday."
+    }
+   ],
+   "commonErrors": [
+    {
+     "wrong": "Wij was in Spanje.",
+     "right": "Wij waren in Spanje.",
+     "why": "Plural subjects take waren."
+    },
+    {
+     "wrong": "Vorig jaar ik had een lange vakantie.",
+     "right": "Vorig jaar had ik een lange vakantie.",
+     "why": "The verb stays in second position."
+    },
+    {
+     "wrong": "Er was veel mensen.",
+     "right": "Er waren veel mensen.",
+     "why": "The verb agrees with the plural noun after er."
+    }
+   ]
+  },
+  {
+   "id": "g-er-dim",
+   "tag": "erUses",
+   "title": "Er is / er zijn, and the diminutive",
+   "explanation": "**Er is** and **er zijn** introduce something new, like English *there is/are*: *Er is een probleem.* *Er zijn twee opties.* The verb agrees with the noun that follows. In the past: *er was, er waren*. After a time or place word, *er* moves behind the verb: *Morgen is **er** storm.* In questions: *Is **er** nog plaats?* With weather, Dutch often uses *het* for the action (*het regent*, *het is koud*) but *er* for a thing that exists (*er is mist*, *er staat veel wind*, *er ligt sneeuw*). Do not use *er* with a definite noun: *De zon schijnt*, not *er schijnt de zon*. The **diminutive** ends in *-je* (*huis → huisje*, *terras → terrasje*), *-tje* (*stoel → stoeltje*), or *-etje* after a short vowel plus *l, m, n, r* (*zon → zonnetje*, *bal → balletje*). Every diminutive is a **het**-word with plural *-s*: *het huisje, de huisjes*. Diminutives sound small, friendly or cosy: *een kopje koffie, een lekker weertje*.",
+   "examples": [
+    {
+     "nl": "Er is vandaag veel wind.",
+     "en": "There is a lot of wind today."
+    },
+    {
+     "nl": "Morgen zijn er weer buien.",
+     "en": "Tomorrow there will be showers again."
+    },
+    {
+     "nl": "Is er nog een plekje op de camping?",
+     "en": "Is there still a spot at the campsite?"
+    },
+    {
+     "nl": "We drinken een kopje koffie in het zonnetje.",
+     "en": "We are having a cup of coffee in the sun."
+    },
+    {
+     "nl": "Het huisje was klein maar gezellig.",
+     "en": "The cottage was small but cosy."
+    }
+   ],
+   "commonErrors": [
+    {
+     "wrong": "Er is twee stranden.",
+     "right": "Er zijn twee stranden.",
+     "why": "Plural noun, plural verb."
+    },
+    {
+     "wrong": "De huisje was mooi.",
+     "right": "Het huisje was mooi.",
+     "why": "All diminutives are het-words."
+    },
+    {
+     "wrong": "Er schijnt de zon.",
+     "right": "De zon schijnt.",
+     "why": "Er is not used with a definite subject like de zon."
+    }
+   ]
+  }
+ ],
+ "dialogue": {
+  "id": "d-main",
+  "title": "Hoe was de vakantie?",
+  "setting": "Ali and Sara come back from a holiday and chat with their neighbour Marieke over the fence.",
+  "speakers": [
+   {
+    "name": "Marieke",
+    "role": "neighbour",
+    "voice": "female"
+   },
+   {
+    "name": "Ali",
+    "role": "husband",
+    "voice": "male"
+   },
+   {
+    "name": "Sara",
+    "role": "wife",
+    "voice": "female"
+   }
+  ],
+  "lines": [
+   {
+    "speaker": "Marieke",
+    "nl": "Hé, jullie zijn er weer! Hoe was de vakantie?",
+    "en": "Hey, you’re back! How was the holiday?"
+   },
+   {
+    "speaker": "Ali",
+    "nl": "Heel fijn, dank je. We waren een week op Texel.",
+    "en": "Very nice, thank you. We were on Texel for a week."
+   },
+   {
+    "speaker": "Marieke",
+    "nl": "Texel, leuk! Hadden jullie mooi weer?",
+    "en": "Texel, lovely! Did you have nice weather?"
+   },
+   {
+    "speaker": "Sara",
+    "nl": "De eerste dagen wel. Het was zonnig en twintig graden.",
+    "en": "The first days, yes. It was sunny and twenty degrees."
+   },
+   {
+    "speaker": "Ali",
+    "nl": "Maar woensdag was er een storm. Niet normaal!",
+    "en": "But on Wednesday there was a storm. Unbelievable!"
+   },
+   {
+    "speaker": "Marieke",
+    "nl": "O ja, hier waaide het ook hard. Mijn schutting is kapot.",
+    "en": "Oh yes, it was very windy here too. My fence is broken."
+   },
+   {
+    "speaker": "Sara",
+    "nl": "Ach, wat vervelend. Is er veel schade?",
+    "en": "Oh, how annoying. Is there much damage?"
+   },
+   {
+    "speaker": "Marieke",
+    "nl": "Valt mee. En wat deden jullie met dat weer?",
+    "en": "Not too bad. And what did you do in that weather?"
+   },
+   {
+    "speaker": "Ali",
+    "nl": "We hadden gelukkig een huisje met een kachel.",
+    "en": "Luckily we had a cottage with a stove."
+   },
+   {
+    "speaker": "Sara",
+    "nl": "En er was een klein museum in het dorp.",
+    "en": "And there was a small museum in the village."
+   },
+   {
+    "speaker": "Marieke",
+    "nl": "Was het druk op het eiland?",
+    "en": "Was it busy on the island?"
+   },
+   {
+    "speaker": "Ali",
+    "nl": "In het weekend wel. Er waren veel toeristen.",
+    "en": "At the weekend, yes. There were lots of tourists."
+   },
+   {
+    "speaker": "Sara",
+    "nl": "Door de week was het heerlijk rustig.",
+    "en": "During the week it was wonderfully quiet."
+   },
+   {
+    "speaker": "Marieke",
+    "nl": "Nou, vandaag is er weer een zonnetje. Kopje koffie in de tuin?",
+    "en": "Well, there’s a bit of sun again today. A cup of coffee in the garden?"
+   },
+   {
+    "speaker": "Ali",
+    "nl": "Graag! Maar volgens het weerbericht komt er straks een bui.",
+    "en": "Gladly! But according to the forecast a shower is coming later."
+   },
+   {
+    "speaker": "Marieke",
+    "nl": "Dan drinken we de koffie gewoon snel.",
+    "en": "Then we’ll just drink the coffee quickly."
+   }
+  ],
+  "questions": [
+   {
+    "id": "dq1",
+    "question": "Where did Ali and Sara go?",
+    "options": [
+     "To Zeeland",
+     "To Texel",
+     "To Friesland"
+    ],
+    "correct": 1
+   },
+   {
+    "id": "dq2",
+    "question": "What happened on Wednesday?",
+    "options": [
+     "It snowed",
+     "There was a storm",
+     "It was very hot"
+    ],
+    "correct": 1
+   },
+   {
+    "id": "dq3",
+    "question": "What is broken at Marieke’s?",
+    "options": [
+     "Her fence",
+     "Her window",
+     "Her stove"
+    ],
+    "correct": 0
+   },
+   {
+    "id": "dq4",
+    "question": "When was the island quiet?",
+    "options": [
+     "At the weekend",
+     "During the week",
+     "Never"
+    ],
+    "correct": 1
+   }
+  ]
+ },
+ "readings": [
+  {
+   "id": "r-message",
+   "title": "Bericht uit Zeeland",
+   "genre": "message",
+   "text": "Hoi Daan,\n\nGroetjes uit Zeeland! We zijn hier sinds zaterdag en we hebben het heel gezellig. We huren een klein huisje vlak bij het strand. Er is een keukentje, er zijn twee slaapkamers en er is zelfs een tuintje.\n\nDe eerste dag was het weer niet zo best. Er was veel wind en het regende de hele middag. We hadden gelukkig een paar spelletjes bij ons. 's Avonds aten we pannenkoeken in een restaurantje in het dorp.\n\nGisteren was het heel anders! De zon scheen en het was vierentwintig graden. We waren de hele dag op het strand. Het water was nog best koud, maar Ali ging toch zwemmen. Ik bleef lekker op mijn handdoek met een ijsje en een boek.\n\nMorgen wordt het weer slechter. Volgens het weerbericht zijn er buien en onweer. Misschien gaan we dan naar Middelburg. Daar is een mooie oude kerk en er zijn leuke winkeltjes.\n\nVrijdag komen we terug. Maandag ben ik weer op kantoor, met een kleurtje!\n\nLiefs,\nSara",
+   "questions": [
+    {
+     "id": "rq1",
+     "question": "What was the weather like on the first day?",
+     "options": [
+      "Sunny and warm",
+      "Windy and rainy",
+      "Snowy"
+     ],
+     "correct": 1
+    },
+    {
+     "id": "rq2",
+     "question": "What did Ali do yesterday?",
+     "options": [
+      "He went swimming",
+      "He read a book",
+      "He cooked pancakes"
+     ],
+     "correct": 0
+    },
+    {
+     "id": "rq3",
+     "question": "What do they maybe do tomorrow?",
+     "options": [
+      "Go to the beach",
+      "Visit Middelburg",
+      "Go home"
+     ],
+     "correct": 1
+    },
+    {
+     "id": "rq4",
+     "question": "When does Sara go back to work?",
+     "options": [
+      "Friday",
+      "Saturday",
+      "Monday"
+     ],
+     "correct": 2
+    }
+   ],
+   "glossary": [
+    {
+     "nl": "sinds",
+     "en": "since"
+    },
+    {
+     "nl": "vlak bij",
+     "en": "close to"
+    },
+    {
+     "nl": "zelfs",
+     "en": "even"
+    },
+    {
+     "nl": "best",
+     "en": "great; quite"
+    },
+    {
+     "nl": "spelletjes",
+     "en": "games"
+    },
+    {
+     "nl": "pannenkoeken",
+     "en": "pancakes"
+    },
+    {
+     "nl": "dorp",
+     "en": "village"
+    },
+    {
+     "nl": "zwemmen",
+     "en": "to swim"
+    },
+    {
+     "nl": "handdoek",
+     "en": "towel"
+    },
+    {
+     "nl": "onweer",
+     "en": "thunderstorm"
+    },
+    {
+     "nl": "kleurtje",
+     "en": "a tan"
+    },
+    {
+     "nl": "kerk",
+     "en": "church"
+    }
+   ]
+  }
+ ],
+ "writing": [
+  {
+   "id": "w-holiday",
+   "prompt": "Write a message to your colleague Daan about a holiday or a weekend away: where you were, what the weather was like and what you did.",
+   "register": "informal",
+   "minWords": 40,
+   "maxWords": 90,
+   "contentPoints": [
+    "Say where you were",
+    "Describe the weather with was / had",
+    "Mention one thing that was there (er was / er waren)",
+    "Use at least one diminutive"
+   ],
+   "modelAnswer": "Hoi Daan, vorige week was ik in Limburg. We hadden een klein huisje in een rustig dorp. Het weer was eerst slecht: er was veel regen en het was koud. Zaterdag scheen de zon en we zaten op een terrasje. Er waren veel toeristen, maar het was heel gezellig. Tot maandag! Groetjes, Sara",
+   "targetTags": [
+    "imperfect",
+    "erUses",
+    "diminutive"
+   ]
+  }
+ ],
+ "roleplay": {
+  "id": "rp-main",
+  "setting": "Monday morning at the coffee machine, a colleague asks about your holiday.",
+  "learnerRole": "You just came back from a week away.",
+  "partnerRole": "Curious colleague.",
+  "goals": [
+   "Say where you were",
+   "Describe the weather",
+   "Say what you liked or did not like",
+   "Ask a question back"
+  ],
+  "script": [
+   {
+    "partner": "Goedemorgen! Je was vorige week vrij, toch?",
+    "partnerEn": "Good morning! You were off last week, right?",
+    "expected": [
+     "Ja, we waren een week in Zeeland.",
+     "Klopt, ik was een weekje op vakantie."
+    ],
+    "hintEn": "Confirm and say where you were."
+   },
+   {
+    "partner": "Wat leuk! Hadden jullie mooi weer?",
+    "partnerEn": "How nice! Did you have good weather?",
+    "expected": [
+     "Ja, het was warm en zonnig.",
+     "Niet echt. We hadden veel regen."
+    ],
+    "hintEn": "Describe the weather."
+   },
+   {
+    "partner": "En wat deden jullie allemaal?",
+    "partnerEn": "And what did you all do?",
+    "expected": [
+     "We waren vaak op het strand.",
+     "We zaten lekker op een terrasje."
+    ],
+    "hintEn": "Say what you did."
+   },
+   {
+    "partner": "Was het druk?",
+    "partnerEn": "Was it busy?",
+    "expected": [
+     "Ja, er waren heel veel toeristen.",
+     "Nee, het was lekker rustig."
+    ],
+    "hintEn": "Use er waren or het was."
+   },
+   {
+    "partner": "Klinkt goed. Ik blijf dit jaar gewoon thuis.",
+    "partnerEn": "Sounds good. I’m just staying home this year.",
+    "expected": [
+     "Ook gezellig! Heb je al plannen?",
+     "Dat kan ook leuk zijn. Wat ga je doen?"
+    ],
+    "hintEn": "React and ask a question back."
+   }
+  ]
+ },
+ "faNotes": [
+  {
+   "topic": "weer",
+   "note": "«weer» is both \"weather\" (het weer) and \"again\": Vandaag is het weer mooi weer."
+  }
+ ],
+ "exercises": [
+  {
+   "id": "x01",
+   "kind": "gapFill",
+   "skill": "grammar",
+   "tags": [
+    "imperfect"
+   ],
+   "prompt": "Fill in the gap.",
+   "text": "Gisteren ___ het heel koud.",
+   "en": "Yesterday it was very cold.",
+   "gaps": [
+    [
+     "was",
+     "werd"
+    ]
+   ]
+  },
+  {
+   "id": "x02",
+   "kind": "gapFill",
+   "skill": "grammar",
+   "tags": [
+    "imperfect"
+   ],
+   "prompt": "Fill in the gap.",
+   "hint": "zijn",
+   "text": "Vorige zomer ___ wij in Italië.",
+   "en": "Last summer we were in Italy.",
+   "gaps": [
+    [
+     "waren"
+    ]
+   ]
+  },
+  {
+   "id": "x03",
+   "kind": "gapFill",
+   "skill": "grammar",
+   "tags": [
+    "imperfect"
+   ],
+   "prompt": "Fill in the gap.",
+   "text": "Ik ___ helaas geen paraplu bij me.",
+   "en": "Unfortunately I had no umbrella with me.",
+   "gaps": [
+    [
+     "had"
+    ]
+   ]
+  },
+  {
+   "id": "x04",
+   "kind": "gapFill",
+   "skill": "grammar",
+   "tags": [
+    "imperfect"
+   ],
+   "prompt": "Fill in the gap.",
+   "text": "___ jullie mooi weer?",
+   "en": "Did you have nice weather?",
+   "gaps": [
+    [
+     "Hadden"
+    ]
+   ]
+  },
+  {
+   "id": "x05",
+   "kind": "gapFill",
+   "skill": "grammar",
+   "tags": [
+    "erUses"
+   ],
+   "prompt": "Fill in the gap.",
+   "hint": "zijn",
+   "text": "Er ___ morgen veel buien.",
+   "en": "There will be many showers tomorrow.",
+   "gaps": [
+    [
+     "zijn"
+    ]
+   ]
+  },
+  {
+   "id": "x06",
+   "kind": "gapFill",
+   "skill": "grammar",
+   "tags": [
+    "erUses",
+    "imperfect"
+   ],
+   "prompt": "Fill in the gap.",
+   "hint": "zijn",
+   "text": "Er ___ gisteren veel mensen op het strand.",
+   "en": "There were many people on the beach yesterday.",
+   "gaps": [
+    [
+     "waren"
+    ]
+   ]
+  },
+  {
+   "id": "x07",
+   "kind": "gapFill",
+   "skill": "grammar",
+   "tags": [
+    "erUses",
+    "inversion"
+   ],
+   "prompt": "Fill in the gap.",
+   "text": "Vandaag is ___ veel wind.",
+   "en": "There is a lot of wind today.",
+   "gaps": [
+    [
+     "er"
+    ]
+   ]
+  },
+  {
+   "id": "x08",
+   "kind": "gapFill",
+   "skill": "grammar",
+   "tags": [
+    "diminutive"
+   ],
+   "prompt": "Fill in the gap.",
+   "hint": "kop + diminutive",
+   "text": "Zullen we een ___ koffie drinken in de tuin?",
+   "en": "Shall we have a small cup of coffee in the garden?",
+   "gaps": [
+    [
+     "kopje"
+    ]
+   ]
+  },
+  {
+   "id": "x09",
+   "kind": "gapFill",
+   "skill": "grammar",
+   "tags": [
+    "diminutive",
+    "article"
+   ],
+   "prompt": "Fill in the gap.",
+   "text": "___ huisje was klein maar gezellig.",
+   "en": "The cottage was small but cosy.",
+   "gaps": [
+    [
+     "Het"
+    ]
+   ]
+  },
+  {
+   "id": "x10",
+   "kind": "gapFill",
+   "skill": "grammar",
+   "tags": [
+    "diminutive"
+   ],
+   "prompt": "Fill in the gap.",
+   "hint": "zon + diminutive",
+   "text": "Lekker, eindelijk een ___!",
+   "en": "Nice, finally a bit of sun!",
+   "gaps": [
+    [
+     "zonnetje"
+    ]
+   ]
+  },
+  {
+   "id": "x11",
+   "kind": "gapFill",
+   "skill": "writing",
+   "tags": [
+    "wordChoice"
+   ],
+   "prompt": "Fill in the gap.",
+   "text": "Het ___ al de hele dag: neem een paraplu mee.",
+   "en": "It has been raining all day: take an umbrella.",
+   "gaps": [
+    [
+     "regent"
+    ]
+   ]
+  },
+  {
+   "id": "x12",
+   "kind": "gapFill",
+   "skill": "writing",
+   "tags": [
+    "wordChoice"
+   ],
+   "prompt": "Fill in the gap.",
+   "text": "Het is min vijf: het ___ hard.",
+   "en": "It is minus five: it is freezing hard.",
+   "gaps": [
+    [
+     "vriest"
+    ]
+   ]
+  },
+  {
+   "id": "x13",
+   "kind": "gapFill",
+   "skill": "writing",
+   "tags": [
+    "wordChoice"
+   ],
+   "prompt": "Fill in the gap.",
+   "text": "De lente, zomer, herfst en winter zijn de vier ___.",
+   "en": "Spring, summer, autumn and winter are the four seasons.",
+   "gaps": [
+    [
+     "seizoenen"
+    ]
+   ]
+  },
+  {
+   "id": "x14",
+   "kind": "wordOrder",
+   "skill": "grammar",
+   "tags": [
+    "imperfect"
+   ],
+   "prompt": "Put the words in the right order.",
+   "tiles": [
+    "Vorige",
+    "week",
+    "was",
+    "het",
+    "heel",
+    "warm."
+   ],
+   "en": "Last week it was very warm.",
+   "answers": [
+    "Vorige week was het heel warm.",
+    "Het was vorige week heel warm."
+   ]
+  },
+  {
+   "id": "x15",
+   "kind": "wordOrder",
+   "skill": "grammar",
+   "tags": [
+    "imperfect"
+   ],
+   "prompt": "Put the words in the right order.",
+   "tiles": [
+    "We",
+    "hadden",
+    "een",
+    "huisje",
+    "aan",
+    "zee."
+   ],
+   "en": "We had a cottage by the sea.",
+   "answers": [
+    "We hadden een huisje aan zee.",
+    "Aan zee hadden we een huisje."
+   ]
+  },
+  {
+   "id": "x16",
+   "kind": "wordOrder",
+   "skill": "grammar",
+   "tags": [
+    "imperfect",
+    "questions"
+   ],
+   "prompt": "Put the words in the right order.",
+   "tiles": [
+    "Hadden",
+    "jullie",
+    "een",
+    "goede",
+    "reis?"
+   ],
+   "en": "Did you have a good trip?",
+   "answers": [
+    "Hadden jullie een goede reis?"
+   ]
+  },
+  {
+   "id": "x17",
+   "kind": "wordOrder",
+   "skill": "grammar",
+   "tags": [
+    "erUses"
+   ],
+   "prompt": "Put the words in the right order.",
+   "tiles": [
+    "Er",
+    "is",
+    "nog",
+    "plaats",
+    "op",
+    "de",
+    "camping."
+   ],
+   "en": "There is still room at the campsite.",
+   "answers": [
+    "Er is nog plaats op de camping.",
+    "Op de camping is er nog plaats."
+   ]
+  },
+  {
+   "id": "x18",
+   "kind": "wordOrder",
+   "skill": "grammar",
+   "tags": [
+    "erUses",
+    "inversion"
+   ],
+   "prompt": "Put the words in the right order.",
+   "tiles": [
+    "morgen",
+    "zijn",
+    "er",
+    "weer",
+    "buien."
+   ],
+   "en": "Tomorrow there will be showers again.",
+   "answers": [
+    "Morgen zijn er weer buien.",
+    "Er zijn morgen weer buien."
+   ]
+  },
+  {
+   "id": "x19",
+   "kind": "wordOrder",
+   "skill": "grammar",
+   "tags": [
+    "erUses",
+    "questions"
+   ],
+   "prompt": "Put the words in the right order.",
+   "tiles": [
+    "Is",
+    "er",
+    "een",
+    "supermarkt",
+    "in",
+    "het",
+    "dorp?"
+   ],
+   "en": "Is there a supermarket in the village?",
+   "answers": [
+    "Is er een supermarkt in het dorp?",
+    "Is er in het dorp een supermarkt?"
+   ]
+  },
+  {
+   "id": "x20",
+   "kind": "wordOrder",
+   "skill": "grammar",
+   "tags": [
+    "v2",
+    "inversion"
+   ],
+   "prompt": "Put the words in the right order.",
+   "tiles": [
+    "in",
+    "de",
+    "herfst",
+    "waait",
+    "het",
+    "vaak."
+   ],
+   "en": "In autumn it is often windy.",
+   "answers": [
+    "In de herfst waait het vaak.",
+    "Het waait vaak in de herfst.",
+    "Het waait in de herfst vaak."
+   ]
+  },
+  {
+   "id": "x21",
+   "kind": "wordOrder",
+   "skill": "grammar",
+   "tags": [
+    "modalInf"
+   ],
+   "prompt": "Put the words in the right order.",
+   "tiles": [
+    "Morgen",
+    "kunnen",
+    "we",
+    "naar",
+    "het",
+    "strand",
+    "gaan."
+   ],
+   "en": "Tomorrow we can go to the beach.",
+   "answers": [
+    "Morgen kunnen we naar het strand gaan.",
+    "We kunnen morgen naar het strand gaan."
+   ]
+  },
+  {
+   "id": "x22",
+   "kind": "wordOrder",
+   "skill": "grammar",
+   "tags": [
+    "separable"
+   ],
+   "prompt": "Put the words in the right order.",
+   "tiles": [
+    "Neem",
+    "je",
+    "een",
+    "jas",
+    "mee?"
+   ],
+   "en": "Are you taking a coat?",
+   "answers": [
+    "Neem je een jas mee?"
+   ]
+  },
+  {
+   "id": "x23",
+   "kind": "wordOrder",
+   "skill": "grammar",
+   "tags": [
+    "perfectHebben"
+   ],
+   "prompt": "Put the words in the right order.",
+   "tiles": [
+    "Het",
+    "heeft",
+    "de",
+    "hele",
+    "nacht",
+    "geregend."
+   ],
+   "en": "It rained all night.",
+   "answers": [
+    "Het heeft de hele nacht geregend.",
+    "De hele nacht heeft het geregend."
+   ]
+  },
+  {
+   "id": "x24",
+   "kind": "conjugate",
+   "skill": "grammar",
+   "tags": [
+    "imperfect",
+    "zijnHebben"
+   ],
+   "prompt": "Give the correct imperfect form of \"zijn\".",
+   "verb": "zijn",
+   "subject": "wij",
+   "tense": "imperfect",
+   "sentence": "Wij ___ op vakantie.",
+   "answers": [
+    "waren"
+   ]
+  },
+  {
+   "id": "x25",
+   "kind": "conjugate",
+   "skill": "grammar",
+   "tags": [
+    "imperfect",
+    "zijnHebben"
+   ],
+   "prompt": "Give the correct imperfect form of \"hebben\".",
+   "verb": "hebben",
+   "subject": "zij (plural)",
+   "tense": "imperfect",
+   "sentence": "Zij ___ geen geluk met het weer.",
+   "answers": [
+    "hadden"
+   ]
+  },
+  {
+   "id": "x26",
+   "kind": "conjugate",
+   "skill": "grammar",
+   "tags": [
+    "imperfect",
+    "zijnHebben"
+   ],
+   "prompt": "Give the correct imperfect form of \"zijn\".",
+   "verb": "zijn",
+   "subject": "het",
+   "tense": "imperfect",
+   "sentence": "Het ___ een mooie dag.",
+   "answers": [
+    "was"
+   ]
+  },
+  {
+   "id": "x27",
+   "kind": "conjugate",
+   "skill": "grammar",
+   "tags": [
+    "imperfect",
+    "zijnHebben"
+   ],
+   "prompt": "Give the correct imperfect form of \"hebben\".",
+   "verb": "hebben",
+   "subject": "ik",
+   "tense": "imperfect",
+   "sentence": "Ik ___ het koud.",
+   "answers": [
+    "had"
+   ]
+  },
+  {
+   "id": "x28",
+   "kind": "conjugate",
+   "skill": "grammar",
+   "tags": [
+    "perfectHebben",
+    "participle"
+   ],
+   "prompt": "Give the correct perfect form of \"sneeuwen\".",
+   "verb": "sneeuwen",
+   "subject": "het",
+   "tense": "perfect",
+   "sentence": "Het ___ vannacht ___.",
+   "answers": [
+    "heeft gesneeuwd"
+   ]
+  },
+  {
+   "id": "x29",
+   "kind": "conjugate",
+   "skill": "grammar",
+   "tags": [
+    "presentTense"
+   ],
+   "prompt": "Give the correct present form of \"vriezen\".",
+   "verb": "vriezen",
+   "subject": "het",
+   "tense": "present",
+   "sentence": "Vannacht ___ het.",
+   "answers": [
+    "vriest"
+   ]
+  },
+  {
+   "id": "x30",
+   "kind": "translate",
+   "skill": "writing",
+   "tags": [
+    "imperfect"
+   ],
+   "prompt": "Translate into Dutch.",
+   "en": "The weather was beautiful.",
+   "answers": [
+    "Het weer was mooi.",
+    "Het weer was prachtig.",
+    "Het was mooi weer.",
+    "Het was prachtig weer."
+   ]
+  },
+  {
+   "id": "x31",
+   "kind": "translate",
+   "skill": "writing",
+   "tags": [
+    "imperfect"
+   ],
+   "prompt": "Translate into Dutch.",
+   "en": "We had a lot of rain.",
+   "answers": [
+    "We hadden veel regen.",
+    "Wij hadden veel regen."
+   ]
+  },
+  {
+   "id": "x32",
+   "kind": "translate",
+   "skill": "writing",
+   "tags": [
+    "imperfect",
+    "questions"
+   ],
+   "prompt": "Translate into Dutch.",
+   "en": "Where were you yesterday? (informal, one person)",
+   "answers": [
+    "Waar was je gisteren?",
+    "Waar was jij gisteren?",
+    "Waar was je gister?"
+   ]
+  },
+  {
+   "id": "x33",
+   "kind": "translate",
+   "skill": "writing",
+   "tags": [
+    "erUses"
+   ],
+   "prompt": "Translate into Dutch.",
+   "en": "There are two beaches.",
+   "answers": [
+    "Er zijn twee stranden."
+   ]
+  },
+  {
+   "id": "x34",
+   "kind": "translate",
+   "skill": "writing",
+   "tags": [
+    "presentTense"
+   ],
+   "prompt": "Translate into Dutch.",
+   "en": "It is raining.",
+   "answers": [
+    "Het regent."
+   ]
+  },
+  {
+   "id": "x35",
+   "kind": "translate",
+   "skill": "writing",
+   "tags": [
+    "presentTense"
+   ],
+   "prompt": "Translate into Dutch.",
+   "en": "It is twenty degrees.",
+   "answers": [
+    "Het is twintig graden.",
+    "Het is 20 graden."
+   ]
+  },
+  {
+   "id": "x36",
+   "kind": "translate",
+   "skill": "writing",
+   "tags": [
+    "diminutive"
+   ],
+   "prompt": "Translate into Dutch.",
+   "en": "a small house (diminutive)",
+   "answers": [
+    "een huisje",
+    "een klein huisje"
+   ]
+  },
+  {
+   "id": "x37",
+   "kind": "translate",
+   "skill": "writing",
+   "tags": [
+    "modalInf"
+   ],
+   "prompt": "Translate into Dutch.",
+   "en": "Can we sit in the sun?",
+   "answers": [
+    "Kunnen we in de zon zitten?",
+    "Kunnen we in het zonnetje zitten?",
+    "Kunnen wij in de zon zitten?",
+    "Kunnen wij in het zonnetje zitten?",
+    "Mogen we in de zon zitten?"
+   ]
+  },
+  {
+   "id": "x38",
+   "kind": "transform",
+   "skill": "grammar",
+   "tags": [
+    "imperfect"
+   ],
+   "prompt": "Put the sentence in the past.",
+   "source": "Het is koud en ik heb geen jas.",
+   "answers": [
+    "Het was koud en ik had geen jas."
+   ]
+  },
+  {
+   "id": "x39",
+   "kind": "transform",
+   "skill": "grammar",
+   "tags": [
+    "imperfect",
+    "erUses"
+   ],
+   "prompt": "Put the sentence in the past.",
+   "source": "Er zijn veel toeristen.",
+   "answers": [
+    "Er waren veel toeristen."
+   ]
+  },
+  {
+   "id": "x40",
+   "kind": "transform",
+   "skill": "grammar",
+   "tags": [
+    "inversion",
+    "imperfect"
+   ],
+   "prompt": "Start with \"Vorig jaar\".",
+   "source": "We waren vorig jaar in Turkije.",
+   "answers": [
+    "Vorig jaar waren we in Turkije."
+   ]
+  },
+  {
+   "id": "x41",
+   "kind": "transform",
+   "skill": "grammar",
+   "tags": [
+    "diminutive",
+    "article"
+   ],
+   "prompt": "Make the noun small (diminutive).",
+   "source": "Ik zie het huis.",
+   "answers": [
+    "Ik zie het huisje."
+   ]
+  },
+  {
+   "id": "x42",
+   "kind": "transform",
+   "skill": "grammar",
+   "tags": [
+    "erUses",
+    "inversion"
+   ],
+   "prompt": "Start with \"Vanavond\".",
+   "source": "Er is vanavond een storm.",
+   "answers": [
+    "Vanavond is er een storm."
+   ]
+  },
+  {
+   "id": "x43",
+   "kind": "transform",
+   "skill": "grammar",
+   "tags": [
+    "diminutive",
+    "plural"
+   ],
+   "prompt": "Put the sentence in the plural.",
+   "source": "Het terrasje is vol.",
+   "answers": [
+    "De terrasjes zijn vol."
+   ]
+  },
+  {
+   "id": "x44",
+   "kind": "errorSpot",
+   "skill": "grammar",
+   "tags": [
+    "imperfect"
+   ],
+   "prompt": "One thing is wrong. Write the correct sentence.",
+   "sentence": "Wij was drie dagen in Londen.",
+   "wrong": "was",
+   "answers": [
+    "Wij waren drie dagen in Londen."
+   ],
+   "why": "Plural subject takes waren."
+  },
+  {
+   "id": "x45",
+   "kind": "errorSpot",
+   "skill": "grammar",
+   "tags": [
+    "inversion",
+    "v2"
+   ],
+   "prompt": "One thing is wrong. Write the correct sentence.",
+   "sentence": "Gisteren ik had geen tijd.",
+   "wrong": "ik had",
+   "answers": [
+    "Gisteren had ik geen tijd."
+   ],
+   "why": "After a time word the verb comes before the subject."
+  },
+  {
+   "id": "x46",
+   "kind": "errorSpot",
+   "skill": "grammar",
+   "tags": [
+    "erUses"
+   ],
+   "prompt": "One thing is wrong. Write the correct sentence.",
+   "sentence": "Er is veel wolken vandaag.",
+   "wrong": "is",
+   "answers": [
+    "Er zijn veel wolken vandaag."
+   ],
+   "why": "Wolken is plural, so use zijn."
+  },
+  {
+   "id": "x47",
+   "kind": "errorSpot",
+   "skill": "grammar",
+   "tags": [
+    "diminutive",
+    "article"
+   ],
+   "prompt": "One thing is wrong. Write the correct sentence.",
+   "sentence": "We huren een mooie huisje.",
+   "wrong": "mooie",
+   "answers": [
+    "We huren een mooi huisje."
+   ],
+   "why": "A het-word after een takes an adjective without -e."
+  },
+  {
+   "id": "x48",
+   "kind": "errorSpot",
+   "skill": "grammar",
+   "tags": [
+    "article",
+    "diminutive"
+   ],
+   "prompt": "One thing is wrong. Write the correct sentence.",
+   "sentence": "De zonnetje schijnt lekker.",
+   "wrong": "De",
+   "answers": [
+    "Het zonnetje schijnt lekker."
+   ],
+   "why": "Diminutives are always het-words."
+  },
+  {
+   "id": "x49",
+   "kind": "multipleChoice",
+   "skill": "reading",
+   "tags": [
+    "wordChoice"
+   ],
+   "prompt": "Choose the best answer.",
+   "question": "\"Er staat veel wind.\" This means:",
+   "options": [
+    "It is very windy.",
+    "There is a lot of rain.",
+    "It is cold."
+   ],
+   "correct": 0
+  },
+  {
+   "id": "x50",
+   "kind": "multipleChoice",
+   "skill": "reading",
+   "tags": [
+    "wordChoice"
+   ],
+   "prompt": "Choose the best answer.",
+   "question": "Which sentence is about freezing weather?",
+   "options": [
+    "Het waait hard.",
+    "Het vriest vannacht.",
+    "Het is bewolkt."
+   ],
+   "correct": 1
+  },
+  {
+   "id": "x51",
+   "kind": "multipleChoice",
+   "skill": "reading",
+   "tags": [
+    "diminutive"
+   ],
+   "prompt": "Choose the best answer.",
+   "question": "\"Een terrasje pakken\" means:",
+   "options": [
+    "to build a terrace",
+    "to sit outside at a café",
+    "to clean the garden"
+   ],
+   "correct": 1
+  },
+  {
+   "id": "x52",
+   "kind": "multipleChoice",
+   "skill": "reading",
+   "tags": [
+    "wordChoice"
+   ],
+   "prompt": "Choose the best answer.",
+   "question": "What do you take when the forecast says \"buien\"?",
+   "options": [
+    "Een paraplu",
+    "Een handdoek",
+    "Een koffer"
+   ],
+   "correct": 0
+  },
+  {
+   "id": "x53",
+   "kind": "multipleChoice",
+   "skill": "reading",
+   "tags": [
+    "wordChoice"
+   ],
+   "prompt": "Choose the best answer.",
+   "question": "\"Gelukkig bleef het droog.\" How does the speaker feel?",
+   "options": [
+    "Disappointed",
+    "Relieved",
+    "Angry"
+   ],
+   "correct": 1
+  },
+  {
+   "id": "x54",
+   "kind": "dictation",
+   "skill": "listening",
+   "tags": [
+    "imperfect"
+   ],
+   "prompt": "Listen and type what you hear.",
+   "audioText": "Het was gisteren erg warm.",
+   "answers": [
+    "Het was gisteren erg warm."
+   ]
+  },
+  {
+   "id": "x55",
+   "kind": "dictation",
+   "skill": "listening",
+   "tags": [
+    "erUses"
+   ],
+   "prompt": "Listen and type what you hear.",
+   "audioText": "Morgen zijn er veel wolken.",
+   "answers": [
+    "Morgen zijn er veel wolken."
+   ]
+  },
+  {
+   "id": "x56",
+   "kind": "dictation",
+   "skill": "listening",
+   "tags": [
+    "imperfect"
+   ],
+   "prompt": "Listen and type what you hear.",
+   "audioText": "We hadden een leuke vakantie.",
+   "answers": [
+    "We hadden een leuke vakantie.",
+    "Wij hadden een leuke vakantie."
+   ]
+  },
+  {
+   "id": "x57",
+   "kind": "dictation",
+   "skill": "listening",
+   "tags": [
+    "diminutive"
+   ],
+   "prompt": "Listen and type what you hear.",
+   "audioText": "Zullen we een terrasje pakken?",
+   "answers": [
+    "Zullen we een terrasje pakken?"
+   ]
+  },
+  {
+   "id": "x58",
+   "kind": "dictation",
+   "skill": "listening",
+   "tags": [
+    "wordChoice"
+   ],
+   "prompt": "Listen and type what you hear.",
+   "audioText": "Vannacht gaat het vriezen.",
+   "answers": [
+    "Vannacht gaat het vriezen."
+   ]
+  },
+  {
+   "id": "x59",
+   "kind": "listenChoose",
+   "skill": "listening",
+   "tags": [
+    "imperfect"
+   ],
+   "prompt": "Listen and answer the question.",
+   "audioText": "Vorige week hadden we elke dag regen.",
+   "question": "What was the weather like last week?",
+   "options": [
+    "Sunny",
+    "Rainy",
+    "Snowy"
+   ],
+   "correct": 1
+  },
+  {
+   "id": "x60",
+   "kind": "listenChoose",
+   "skill": "listening",
+   "tags": [
+    "numbersTime"
+   ],
+   "prompt": "Listen and answer the question.",
+   "audioText": "Morgen wordt het achttien graden en het blijft droog.",
+   "question": "What is true about tomorrow?",
+   "options": [
+    "It will be dry",
+    "It will be eighty degrees",
+    "It will rain"
+   ],
+   "correct": 0
+  },
+  {
+   "id": "x61",
+   "kind": "listenChoose",
+   "skill": "listening",
+   "tags": [
+    "erUses"
+   ],
+   "prompt": "Listen and answer the question.",
+   "audioText": "In het noorden is er vanavond kans op sneeuw.",
+   "question": "What may happen tonight in the north?",
+   "options": [
+    "Storm",
+    "Snow",
+    "Fog"
+   ],
+   "correct": 1
+  },
+  {
+   "id": "x62",
+   "kind": "listenChoose",
+   "skill": "listening",
+   "tags": [
+    "imperfect"
+   ],
+   "prompt": "Listen and answer the question.",
+   "audioText": "De camping was vol, maar er was nog een klein huisje vrij.",
+   "question": "Where could they stay?",
+   "options": [
+    "In a tent",
+    "In a cottage",
+    "In a hotel"
+   ],
+   "correct": 1
+  },
+  {
+   "id": "x63",
+   "kind": "listenChoose",
+   "skill": "listening",
+   "tags": [
+    "wordChoice"
+   ],
+   "prompt": "Listen and answer the question.",
+   "audioText": "Ik vind de herfst mooi, maar de lente is mijn favoriet.",
+   "question": "Which season does the speaker like best?",
+   "options": [
+    "Autumn",
+    "Spring",
+    "Summer"
+   ],
+   "correct": 1
+  },
+  {
+   "id": "x64",
+   "kind": "dialogueComplete",
+   "skill": "speaking",
+   "tags": [
+    "imperfect"
+   ],
+   "prompt": "Complete the conversation.",
+   "hint": "Positive, mention the weather.",
+   "lines": [
+    {
+     "speaker": "Daan",
+     "nl": "Hoe was je weekend?"
+    },
+    {
+     "speaker": "Sara",
+     "nl": "___"
+    },
+    {
+     "speaker": "Daan",
+     "nl": "Wat fijn. Was je in de tuin?"
+    }
+   ],
+   "gapIndex": 1,
+   "answers": [
+    "Het was heerlijk, we hadden mooi weer.",
+    "Het was heel fijn, het was mooi weer.",
+    "Heel leuk, het was lekker warm.",
+    "Het was fijn, de zon scheen."
+   ]
+  },
+  {
+   "id": "x65",
+   "kind": "dialogueComplete",
+   "skill": "speaking",
+   "tags": [
+    "imperfect"
+   ],
+   "prompt": "Complete the conversation.",
+   "hint": "Ask about the weather.",
+   "lines": [
+    {
+     "speaker": "Marieke",
+     "nl": "___"
+    },
+    {
+     "speaker": "Ali",
+     "nl": "Ja, het was zonnig en warm."
+    }
+   ],
+   "gapIndex": 0,
+   "answers": [
+    "Hadden jullie mooi weer?",
+    "Hadden jullie goed weer?",
+    "Was het mooi weer?",
+    "Was het weer mooi?",
+    "Had je mooi weer?"
+   ]
+  },
+  {
+   "id": "x66",
+   "kind": "dialogueComplete",
+   "skill": "speaking",
+   "tags": [
+    "erUses"
+   ],
+   "prompt": "Complete the conversation.",
+   "hint": "Ask at a campsite whether there is room.",
+   "lines": [
+    {
+     "speaker": "Toerist",
+     "nl": "___"
+    },
+    {
+     "speaker": "Receptie",
+     "nl": "Ja, er is nog één plaats vrij."
+    }
+   ],
+   "gapIndex": 0,
+   "answers": [
+    "Is er nog plaats?",
+    "Is er nog een plaats vrij?",
+    "Is er nog plek vrij?",
+    "Is er nog plek?",
+    "Hebt u nog een plaats vrij?",
+    "Heeft u nog een plaats vrij?"
+   ]
+  },
+  {
+   "id": "x67",
+   "kind": "dialogueComplete",
+   "skill": "speaking",
+   "tags": [
+    "gaanFuture"
+   ],
+   "prompt": "Complete the conversation.",
+   "hint": "Rain is coming.",
+   "lines": [
+    {
+     "speaker": "Sara",
+     "nl": "Wat zegt het weerbericht?"
+    },
+    {
+     "speaker": "Ali",
+     "nl": "___"
+    },
+    {
+     "speaker": "Sara",
+     "nl": "Dan neem ik een paraplu mee."
+    }
+   ],
+   "gapIndex": 1,
+   "answers": [
+    "Het gaat regenen.",
+    "Vanmiddag gaat het regenen.",
+    "Het gaat vandaag regenen.",
+    "Er komen buien.",
+    "Er komt een bui."
+   ]
+  },
+  {
+   "id": "x68",
+   "kind": "shadowing",
+   "skill": "speaking",
+   "tags": [
+    "imperfect"
+   ],
+   "prompt": "Listen, then say it aloud.",
+   "text": "Het was gisteren heerlijk weer.",
+   "en": "It was lovely weather yesterday.",
+   "focus": "ee in weer; ij in heerlijk is just -lijk [lək]."
+  },
+  {
+   "id": "x69",
+   "kind": "shadowing",
+   "skill": "speaking",
+   "tags": [
+    "erUses"
+   ],
+   "prompt": "Listen, then say it aloud.",
+   "text": "Er zijn vandaag veel wolken.",
+   "en": "There are many clouds today.",
+   "focus": "Er sounds like [ər] when unstressed."
+  },
+  {
+   "id": "x70",
+   "kind": "shadowing",
+   "skill": "speaking",
+   "tags": [
+    "diminutive"
+   ],
+   "prompt": "Listen, then say it aloud.",
+   "text": "Zullen we een kopje koffie drinken in het zonnetje?",
+   "en": "Shall we have a cup of coffee in the sun?",
+   "focus": "-je sounds [jə]; keep it light."
+  },
+  {
+   "id": "x71",
+   "kind": "shadowing",
+   "skill": "speaking",
+   "tags": [
+    "imperfect"
+   ],
+   "prompt": "Listen, then say it aloud.",
+   "text": "We hadden een huisje vlak bij het strand.",
+   "en": "We had a cottage close to the beach.",
+   "focus": "ui in huisje; str- without a vowel in front."
+  },
+  {
+   "id": "x72",
+   "kind": "minimalPair",
+   "skill": "listening",
+   "tags": [
+    "pronunciation"
+   ],
+   "prompt": "Which word do you hear?",
+   "pair": [
+    "zon",
+    "zoon"
+   ],
+   "say": 0,
+   "focus": "Short o versus long oo."
+  },
+  {
+   "id": "x73",
+   "kind": "minimalPair",
+   "skill": "listening",
+   "tags": [
+    "pronunciation"
+   ],
+   "prompt": "Which word do you hear?",
+   "pair": [
+    "bui",
+    "bij"
+   ],
+   "say": 0,
+   "focus": "ui versus ij."
+  },
+  {
+   "id": "x74",
+   "kind": "minimalPair",
+   "skill": "listening",
+   "tags": [
+    "pronunciation"
+   ],
+   "prompt": "Which word do you hear?",
+   "pair": [
+    "nat",
+    "naad"
+   ],
+   "say": 1,
+   "focus": "Short a versus long aa."
+  },
+  {
+   "id": "x75",
+   "kind": "speakAnswer",
+   "skill": "speaking",
+   "tags": [
+    "imperfect"
+   ],
+   "prompt": "Answer the question aloud.",
+   "question": "Hoe was het weer gisteren?",
+   "questionEn": "What was the weather like yesterday?",
+   "answers": [
+    "Het was koud en er was veel wind.",
+    "Het was mooi weer.",
+    "Gisteren regende het."
+   ]
+  },
+  {
+   "id": "x76",
+   "kind": "speakAnswer",
+   "skill": "speaking",
+   "tags": [
+    "presentTense"
+   ],
+   "prompt": "Answer the question aloud.",
+   "question": "Wat is je favoriete seizoen en waarom?",
+   "questionEn": "What is your favourite season and why?",
+   "answers": [
+    "Mijn favoriete seizoen is de lente, want het is niet te warm.",
+    "Ik vind de zomer het leukst, want de zon schijnt veel.",
+    "De herfst, want ik vind de kleuren mooi."
+   ]
+  },
+  {
+   "id": "x77",
+   "kind": "speakAnswer",
+   "skill": "speaking",
+   "tags": [
+    "imperfect",
+    "erUses"
+   ],
+   "prompt": "Answer the question aloud.",
+   "question": "Waar was je op je laatste vakantie en wat was daar?",
+   "questionEn": "Where were you on your last holiday and what was there?",
+   "answers": [
+    "Ik was in Turkije. Er waren mooie stranden.",
+    "We waren op Texel. Er was een leuk museum."
+   ]
+  },
+  {
+   "id": "x78",
+   "kind": "speakAnswer",
+   "skill": "speaking",
+   "tags": [
+    "diminutive"
+   ],
+   "prompt": "Answer the question aloud.",
+   "question": "Wat doe je als de zon schijnt?",
+   "questionEn": "What do you do when the sun is shining?",
+   "answers": [
+    "Dan zit ik op een terrasje.",
+    "Dan drink ik een kopje koffie in de tuin.",
+    "Dan ga ik een ijsje eten."
+   ]
+  }
+ ],
+ "unitTest": [
+  "x11",
+  "x12",
+  "x13",
+  "x22",
+  "x23",
+  "x29",
+  "x36",
+  "x37",
+  "x43",
+  "x47",
+  "x48",
+  "x52",
+  "x53",
+  "x57",
+  "x58",
+  "x62",
+  "x63",
+  "x67",
+  "x71",
+  "x77",
+  "x78",
+  "x74"
+ ],
+ "lessons": [
+  {
+   "id": "les-1",
+   "type": "dialogue",
+   "title": "Back from holiday",
+   "estMinutes": 12,
+   "steps": [
+    "d-main",
+    "x59",
+    "x60",
+    "x61",
+    "x62",
+    "x63",
+    "x64",
+    "x65",
+    "x66",
+    "x67"
+   ]
+  },
+  {
+   "id": "les-2",
+   "type": "words",
+   "title": "Weather and season words",
+   "estMinutes": 10,
+   "steps": [
+    "x49",
+    "x50",
+    "x51",
+    "x52",
+    "x53",
+    "x11",
+    "x12",
+    "x13",
+    "x72",
+    "x73",
+    "x74"
+   ]
+  },
+  {
+   "id": "les-3",
+   "type": "grammar",
+   "title": "Was, had, er and -je",
+   "estMinutes": 15,
+   "steps": [
+    "g-was-had",
+    "g-er-dim",
+    "x01",
+    "x02",
+    "x03",
+    "x04",
+    "x05",
+    "x06",
+    "x07",
+    "x08",
+    "x09",
+    "x10",
+    "x14",
+    "x15",
+    "x16",
+    "x17",
+    "x18",
+    "x19",
+    "x20",
+    "x21",
+    "x22",
+    "x23",
+    "x24",
+    "x25",
+    "x26",
+    "x27",
+    "x28",
+    "x29"
+   ]
+  },
+  {
+   "id": "les-4",
+   "type": "readListen",
+   "title": "A message from Zeeland",
+   "estMinutes": 14,
+   "steps": [
+    "r-message",
+    "x54",
+    "x55",
+    "x56",
+    "x57",
+    "x58"
+   ]
+  },
+  {
+   "id": "les-5",
+   "type": "write",
+   "title": "Write about your holiday",
+   "estMinutes": 15,
+   "steps": [
+    "w-holiday",
+    "x30",
+    "x31",
+    "x32",
+    "x33",
+    "x34",
+    "x35",
+    "x36",
+    "x37",
+    "x38",
+    "x39",
+    "x40",
+    "x41",
+    "x42",
+    "x43",
+    "x44",
+    "x45",
+    "x46",
+    "x47",
+    "x48"
+   ]
+  },
+  {
+   "id": "les-6",
+   "type": "speak",
+   "title": "Speak: how was it?",
+   "estMinutes": 12,
+   "steps": [
+    "rp-main",
+    "x68",
+    "x69",
+    "x70",
+    "x71",
+    "x75",
+    "x76",
+    "x77",
+    "x78"
+   ]
+  },
+  {
+   "id": "les-7",
+   "type": "review",
+   "title": "Review",
+   "estMinutes": 8,
+   "steps": [
+    "x01",
+    "x14",
+    "x24",
+    "x30",
+    "x38",
+    "x44",
+    "x54",
+    "x59",
+    "x64",
+    "x75"
+   ]
+  }
+ ]
+}

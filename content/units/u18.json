@@ -1,0 +1,2385 @@
+{
+ "id": "u18",
+ "number": 18,
+ "level": "A2.2",
+ "title": "Pharmacy and hospital",
+ "titleNl": "Bij de apotheek en in het ziekenhuis",
+ "scenario": "Ali collects medicine at the pharmacy, and Sara has a small procedure at the hospital: instructions, times and what to do before and after.",
+ "canDo": [
+  {
+   "id": "cd-1",
+   "skill": "listening",
+   "text": "Can follow instructions about when and how to take medicine."
+  },
+  {
+   "id": "cd-2",
+   "skill": "speaking",
+   "text": "Can ask a pharmacist questions about a prescription and side effects."
+  },
+  {
+   "id": "cd-3",
+   "skill": "reading",
+   "text": "Can understand a hospital appointment letter with preparation instructions."
+  },
+  {
+   "id": "cd-4",
+   "skill": "writing",
+   "text": "Can write a short message to change or ask about a hospital appointment."
+  },
+  {
+   "id": "cd-5",
+   "skill": "speaking",
+   "text": "Can explain when a complaint started and what happens when you do something."
+  },
+  {
+   "id": "cd-6",
+   "skill": "grammar",
+   "text": "Can use als, wanneer and toen, and clauses with voordat, nadat, zodra and totdat."
+  }
+ ],
+ "lexicon": [
+  {
+   "id": "l-capsule",
+   "lemma": "capsule",
+   "pos": "noun",
+   "article": "de",
+   "plural": "capsules",
+   "en": "capsule",
+   "example": {
+    "nl": "Neem 's ochtends één capsule.",
+    "en": "Take one capsule in the morning."
+   },
+   "fa": "کپسول"
+  },
+  {
+   "id": "l-ontsteking",
+   "lemma": "ontsteking",
+   "pos": "noun",
+   "article": "de",
+   "plural": "ontstekingen",
+   "en": "infection, inflammation",
+   "example": {
+    "nl": "De ontsteking is bijna weg.",
+    "en": "The infection is almost gone."
+   },
+   "fa": "عفونت، التهاب"
+  },
+  {
+   "id": "l-hooikoorts",
+   "lemma": "hooikoorts",
+   "pos": "noun",
+   "article": "de",
+   "en": "hay fever",
+   "example": {
+    "nl": "In het voorjaar heb ik hooikoorts.",
+    "en": "In spring I have hay fever."
+   },
+   "fa": "تب یونجه"
+  },
+  {
+   "id": "l-huid",
+   "lemma": "huid",
+   "pos": "noun",
+   "article": "de",
+   "en": "skin",
+   "example": {
+    "nl": "Mijn huid is rood en droog.",
+    "en": "My skin is red and dry."
+   },
+   "fa": "پوست"
+  },
+  {
+   "id": "l-legitimatiebewijs",
+   "lemma": "legitimatiebewijs",
+   "pos": "noun",
+   "article": "het",
+   "plural": "legitimatiebewijzen",
+   "en": "proof of identity",
+   "example": {
+    "nl": "Neem een geldig legitimatiebewijs mee.",
+    "en": "Bring valid ID."
+   },
+   "fa": "کارت شناسایی"
+  },
+  {
+   "id": "l-opmaken",
+   "lemma": "opmaken",
+   "pos": "verb",
+   "verb": {
+    "present3": "maakt op",
+    "pastSg": "maakte op",
+    "pastPl": "maakten op",
+    "participle": "opgemaakt",
+    "aux": "hebben",
+    "irregular": false,
+    "separablePrefix": "op"
+   },
+   "en": "to finish up (all of something)",
+   "example": {
+    "nl": "U moet de kuur opmaken.",
+    "en": "You must finish the course."
+   },
+   "fa": "تمام کردن"
+  },
+  {
+   "id": "l-terugkomen",
+   "lemma": "terugkomen",
+   "pos": "verb",
+   "verb": {
+    "present3": "komt terug",
+    "pastSg": "kwam terug",
+    "pastPl": "kwamen terug",
+    "participle": "teruggekomen",
+    "aux": "zijn",
+    "irregular": true,
+    "separablePrefix": "terug"
+   },
+   "en": "to come back",
+   "example": {
+    "nl": "De pijn kwam na een dag terug.",
+    "en": "The pain came back after a day."
+   },
+   "fa": "برگشتن"
+  },
+  {
+   "id": "l-zenuwachtig",
+   "lemma": "zenuwachtig",
+   "pos": "adj",
+   "en": "nervous",
+   "example": {
+    "nl": "Voor de ingreep was ik zenuwachtig.",
+    "en": "Before the procedure I was nervous."
+   },
+   "fa": "عصبی، مضطرب"
+  },
+  {
+   "id": "l-bloeddruk",
+   "lemma": "bloeddruk",
+   "pos": "noun",
+   "article": "de",
+   "en": "blood pressure",
+   "example": {
+    "nl": "Mijn bloeddruk is een beetje hoog.",
+    "en": "My blood pressure is a bit high."
+   },
+   "fa": "فشار خون"
+  },
+  {
+   "id": "l-uiterlijk",
+   "lemma": "uiterlijk",
+   "pos": "adv",
+   "en": "at the latest",
+   "example": {
+    "nl": "Bel uiterlijk een dag van tevoren.",
+    "en": "Call a day in advance at the latest."
+   },
+   "fa": "حداکثر تا"
+  },
+  {
+   "id": "l-apotheker",
+   "lemma": "apotheker",
+   "pos": "noun",
+   "article": "de",
+   "plural": "apothekers",
+   "en": "pharmacist",
+   "example": {
+    "nl": "De apotheker legt uit hoe je het middel gebruikt.",
+    "en": "The pharmacist explains how to use the medicine."
+   },
+   "fa": "داروساز"
+  },
+  {
+   "id": "l-herhaalrecept",
+   "lemma": "herhaalrecept",
+   "pos": "noun",
+   "article": "het",
+   "plural": "herhaalrecepten",
+   "en": "repeat prescription",
+   "example": {
+    "nl": "Voor mijn pillen vraag ik online een herhaalrecept aan.",
+    "en": "I request a repeat prescription for my pills online."
+   },
+   "fa": "نسخهٔ تکراری"
+  },
+  {
+   "id": "l-pil",
+   "lemma": "pil",
+   "pos": "noun",
+   "article": "de",
+   "plural": "pillen",
+   "en": "pill",
+   "example": {
+    "nl": "Ik slik elke ochtend een pil.",
+    "en": "I take a pill every morning."
+   },
+   "fa": "قرص"
+  },
+  {
+   "id": "l-zalf",
+   "lemma": "zalf",
+   "pos": "noun",
+   "article": "de",
+   "plural": "zalven",
+   "en": "ointment",
+   "example": {
+    "nl": "Smeer de zalf twee keer per dag op de huid.",
+    "en": "Apply the ointment to the skin twice a day."
+   },
+   "fa": "پماد"
+  },
+  {
+   "id": "l-druppel",
+   "lemma": "druppel",
+   "pos": "noun",
+   "article": "de",
+   "plural": "druppels",
+   "en": "drop",
+   "example": {
+    "nl": "Doe drie druppels in elk oor.",
+    "en": "Put three drops in each ear."
+   },
+   "fa": "قطره"
+  },
+  {
+   "id": "l-pijnstiller",
+   "lemma": "pijnstiller",
+   "pos": "noun",
+   "article": "de",
+   "plural": "pijnstillers",
+   "en": "painkiller",
+   "example": {
+    "nl": "Mag ik een pijnstiller nemen?",
+    "en": "May I take a painkiller?"
+   },
+   "fa": "مسکن"
+  },
+  {
+   "id": "l-antibiotica",
+   "lemma": "antibiotica",
+   "pos": "noun",
+   "article": "de",
+   "en": "antibiotics",
+   "example": {
+    "nl": "U moet de antibiotica helemaal opmaken.",
+    "en": "You must finish the whole course of antibiotics."
+   },
+   "fa": "آنتی‌بیوتیک"
+  },
+  {
+   "id": "l-kuur",
+   "lemma": "kuur",
+   "pos": "noun",
+   "article": "de",
+   "plural": "kuren",
+   "en": "course of treatment",
+   "example": {
+    "nl": "De kuur duurt zeven dagen.",
+    "en": "The course lasts seven days."
+   },
+   "fa": "دورهٔ درمان"
+  },
+  {
+   "id": "l-bijsluiter",
+   "lemma": "bijsluiter",
+   "pos": "noun",
+   "article": "de",
+   "plural": "bijsluiters",
+   "en": "patient leaflet",
+   "example": {
+    "nl": "Lees eerst de bijsluiter.",
+    "en": "Read the leaflet first."
+   },
+   "fa": "برگهٔ راهنمای دارو"
+  },
+  {
+   "id": "l-bijwerking",
+   "lemma": "bijwerking",
+   "pos": "noun",
+   "article": "de",
+   "plural": "bijwerkingen",
+   "en": "side effect",
+   "example": {
+    "nl": "Duizeligheid is een bekende bijwerking.",
+    "en": "Dizziness is a known side effect."
+   },
+   "fa": "عارضهٔ جانبی"
+  },
+  {
+   "id": "l-innemen",
+   "lemma": "innemen",
+   "pos": "verb",
+   "verb": {
+    "present3": "neemt in",
+    "pastSg": "nam in",
+    "pastPl": "namen in",
+    "participle": "ingenomen",
+    "aux": "hebben",
+    "irregular": true,
+    "separablePrefix": "in"
+   },
+   "en": "to take (medicine)",
+   "example": {
+    "nl": "Neem de tablet in met een glas water.",
+    "en": "Take the tablet with a glass of water."
+   },
+   "fa": "مصرف کردن (دارو)"
+  },
+  {
+   "id": "l-smeren",
+   "lemma": "smeren",
+   "pos": "verb",
+   "verb": {
+    "present3": "smeert",
+    "pastSg": "smeerde",
+    "pastPl": "smeerden",
+    "participle": "gesmeerd",
+    "aux": "hebben",
+    "irregular": false
+   },
+   "en": "to spread, to apply (ointment)",
+   "example": {
+    "nl": "Ik smeer de zalf op mijn arm.",
+    "en": "I apply the ointment to my arm."
+   },
+   "fa": "مالیدن"
+  },
+  {
+   "id": "l-ophalen",
+   "lemma": "ophalen",
+   "pos": "verb",
+   "verb": {
+    "present3": "haalt op",
+    "pastSg": "haalde op",
+    "pastPl": "haalden op",
+    "participle": "opgehaald",
+    "aux": "hebben",
+    "irregular": false,
+    "separablePrefix": "op"
+   },
+   "en": "to pick up, to collect",
+   "example": {
+    "nl": "Ik haal mijn medicijnen na het werk op.",
+    "en": "I collect my medicines after work."
+   },
+   "fa": "گرفتن، تحویل گرفتن"
+  },
+  {
+   "id": "l-melden",
+   "lemma": "melden",
+   "pos": "verb",
+   "verb": {
+    "present3": "meldt",
+    "pastSg": "meldde",
+    "pastPl": "meldden",
+    "participle": "gemeld",
+    "aux": "hebben",
+    "irregular": false
+   },
+   "en": "to report, to check in",
+   "example": {
+    "nl": "Meld u een kwartier van tevoren bij de balie.",
+    "en": "Check in at the desk fifteen minutes in advance."
+   },
+   "fa": "اطلاع دادن"
+  },
+  {
+   "id": "l-verwijsbrief",
+   "lemma": "verwijsbrief",
+   "pos": "noun",
+   "article": "de",
+   "plural": "verwijsbrieven",
+   "en": "referral letter",
+   "example": {
+    "nl": "Voor de specialist heeft u een verwijsbrief nodig.",
+    "en": "You need a referral letter for the specialist."
+   },
+   "fa": "معرفی‌نامه"
+  },
+  {
+   "id": "l-uitslag",
+   "lemma": "uitslag",
+   "pos": "noun",
+   "article": "de",
+   "plural": "uitslagen",
+   "en": "result",
+   "example": {
+    "nl": "Wanneer krijg ik de uitslag?",
+    "en": "When will I get the result?"
+   },
+   "fa": "نتیجه"
+  },
+  {
+   "id": "l-bloedprikken",
+   "lemma": "bloedprikken",
+   "pos": "verb",
+   "verb": {
+    "present3": "prikt bloed",
+    "pastSg": "prikte bloed",
+    "pastPl": "prikten bloed",
+    "participle": "bloedgeprikt",
+    "aux": "hebben",
+    "irregular": false
+   },
+   "en": "to take / have blood taken",
+   "example": {
+    "nl": "Morgen moet ik bloedprikken.",
+    "en": "Tomorrow I have to have blood taken."
+   },
+   "fa": "آزمایش خون دادن",
+   "note": "Mostly used as infinitive."
+  },
+  {
+   "id": "l-ingreep",
+   "lemma": "ingreep",
+   "pos": "noun",
+   "article": "de",
+   "plural": "ingrepen",
+   "en": "(minor) procedure",
+   "example": {
+    "nl": "Het is maar een kleine ingreep.",
+    "en": "It is only a minor procedure."
+   },
+   "fa": "عمل کوچک"
+  },
+  {
+   "id": "l-operatie",
+   "lemma": "operatie",
+   "pos": "noun",
+   "article": "de",
+   "plural": "operaties",
+   "en": "operation",
+   "example": {
+    "nl": "Na de operatie mocht ze naar huis.",
+    "en": "After the operation she was allowed home."
+   },
+   "fa": "عمل جراحی"
+  },
+  {
+   "id": "l-verdoving",
+   "lemma": "verdoving",
+   "pos": "noun",
+   "article": "de",
+   "plural": "verdovingen",
+   "en": "anaesthetic",
+   "example": {
+    "nl": "U krijgt een plaatselijke verdoving.",
+    "en": "You get a local anaesthetic."
+   },
+   "fa": "بی‌حسی"
+  },
+  {
+   "id": "l-nuchter",
+   "lemma": "nuchter",
+   "pos": "adj",
+   "en": "fasting; sober",
+   "example": {
+    "nl": "U moet nuchter zijn.",
+    "en": "You must be fasting."
+   },
+   "fa": "ناشتا"
+  },
+  {
+   "id": "l-wond",
+   "lemma": "wond",
+   "pos": "noun",
+   "article": "de",
+   "plural": "wonden",
+   "en": "wound",
+   "example": {
+    "nl": "Houd de wond droog.",
+    "en": "Keep the wound dry."
+   },
+   "fa": "زخم"
+  },
+  {
+   "id": "l-voordat",
+   "lemma": "voordat",
+   "pos": "conj",
+   "en": "before",
+   "example": {
+    "nl": "Lees de bijsluiter voordat u begint.",
+    "en": "Read the leaflet before you start."
+   },
+   "fa": "قبل از اینکه"
+  },
+  {
+   "id": "l-nadat",
+   "lemma": "nadat",
+   "pos": "conj",
+   "en": "after",
+   "example": {
+    "nl": "Nadat ik had gegeten, nam ik de pil.",
+    "en": "After I had eaten, I took the pill."
+   },
+   "fa": "بعد از اینکه"
+  },
+  {
+   "id": "l-zodra",
+   "lemma": "zodra",
+   "pos": "conj",
+   "en": "as soon as",
+   "example": {
+    "nl": "Ik bel u zodra de uitslag er is.",
+    "en": "I'll call you as soon as the result is in."
+   },
+   "fa": "به محض اینکه"
+  },
+  {
+   "id": "l-totdat",
+   "lemma": "totdat",
+   "pos": "conj",
+   "en": "until",
+   "example": {
+    "nl": "Blijf zitten totdat de verpleegkundige komt.",
+    "en": "Stay seated until the nurse comes."
+   },
+   "fa": "تا وقتی که"
+  },
+  {
+   "id": "l-sinds",
+   "lemma": "sinds",
+   "pos": "conj",
+   "en": "since",
+   "example": {
+    "nl": "Sinds ik die zalf gebruik, gaat het beter.",
+    "en": "Since I've been using that ointment, it's been better."
+   },
+   "fa": "از وقتی که"
+  },
+  {
+   "id": "l-van-tevoren",
+   "lemma": "van tevoren",
+   "pos": "phrase",
+   "en": "beforehand, in advance",
+   "example": {
+    "nl": "Bel van tevoren even.",
+    "en": "Call in advance."
+   },
+   "fa": "از قبل"
+  },
+  {
+   "id": "l-per-dag",
+   "lemma": "per dag",
+   "pos": "phrase",
+   "en": "per day",
+   "example": {
+    "nl": "Neem drie tabletten per dag.",
+    "en": "Take three tablets a day."
+   },
+   "fa": "در روز"
+  }
+ ],
+ "grammar": [
+  {
+   "id": "g-als",
+   "tag": "timeClauses",
+   "title": "als, wanneer and toen",
+   "explanation": "All three can be translated as *when*, but they are not interchangeable.\n\n**Toen** is for one event or one period **in the past**: *Toen ik gisteren bij de apotheek was, was het druk.*\n\n**Als** is for the present and future, for repeated events and for conditions (*if*): *Als ik die pil neem, word ik misselijk.* *Als u koorts krijgt, moet u bellen.* For a repeated past event you can also use *als* (or *telkens als*): *Als ik ziek was, bleef ik thuis.*\n\n**Wanneer** is the question word (*Wanneer komt de uitslag?*). As a conjunction it is a more formal *als*: *Wanneer u klachten heeft, neemt u contact op.*\n\nIn all these clauses the conjugated verb goes to the **end**. If the clause comes first, it fills position one, so the main clause starts with its verb: ***Als u klachten heeft, belt** u de huisarts.*",
+   "examples": [
+    {
+     "nl": "Als ik die pil neem, word ik slaperig.",
+     "en": "When I take that pill, I get sleepy."
+    },
+    {
+     "nl": "Toen ik in het ziekenhuis lag, kwam mijn buurvrouw.",
+     "en": "When I was in hospital, my neighbour came."
+    },
+    {
+     "nl": "Wanneer kan ik mijn medicijnen ophalen?",
+     "en": "When can I pick up my medicines?"
+    },
+    {
+     "nl": "Als u pijn heeft, mag u een pijnstiller nemen.",
+     "en": "If you are in pain, you may take a painkiller."
+    },
+    {
+     "nl": "Wanneer u zich niet goed voelt, kunt u bellen.",
+     "en": "When you don't feel well, you can call."
+    }
+   ],
+   "commonErrors": [
+    {
+     "wrong": "Als ik gisteren thuiskwam, was ik moe.",
+     "right": "Toen ik gisteren thuiskwam, was ik moe.",
+     "why": "One moment in the past takes toen."
+    },
+    {
+     "wrong": "Als u koorts heeft, u moet bellen.",
+     "right": "Als u koorts heeft, moet u bellen.",
+     "why": "The als-clause is position one; the verb follows."
+    },
+    {
+     "wrong": "Wanneer ik ben klaar, bel ik.",
+     "right": "Als ik klaar ben, bel ik.",
+     "why": "In a subordinate clause the verb goes to the end."
+    }
+   ],
+   "fa": "فارسی برای هر سه «وقتی» می‌گوید. Ask yourself: one time in the past? Then toen."
+  },
+  {
+   "id": "g-sub",
+   "tag": "subordinators",
+   "title": "voordat, nadat, zodra, totdat, sinds, terwijl",
+   "explanation": "These words start a subordinate clause, so the conjugated verb goes to the end: *voordat u **begint***, *zodra de uitslag er **is***.\n\n- **voordat** = before: *Was uw handen voordat u de zalf smeert.*\n- **nadat** = after. It often takes the perfect or past perfect: *Nadat ik had gegeten, nam ik de tablet.*\n- **zodra** = as soon as\n- **totdat** = until\n- **sinds** = since (from that moment): *Sinds ik dit slik, slaap ik beter.* Dutch uses the **present** here, where English says *have been*.\n- **terwijl** = while\n\nDo not confuse the conjunctions with the prepositions **voor** and **na**, which take a noun: *na **het eten***, *voor **de operatie***, but *nadat **ik heb gegeten***.\n\nWith a separable verb, the two parts join at the end: *voordat u de tablet **inneemt**.*",
+   "examples": [
+    {
+     "nl": "Lees de bijsluiter voordat u het medicijn gebruikt.",
+     "en": "Read the leaflet before you use the medicine."
+    },
+    {
+     "nl": "Ik bel u zodra ik de uitslag heb.",
+     "en": "I'll call you as soon as I have the result."
+    },
+    {
+     "nl": "Blijf liggen totdat de verpleegkundige komt.",
+     "en": "Stay lying down until the nurse comes."
+    },
+    {
+     "nl": "Sinds ik deze pillen slik, ben ik duizelig.",
+     "en": "Since I've been taking these pills, I've been dizzy."
+    },
+    {
+     "nl": "Ze las een boek terwijl ze wachtte.",
+     "en": "She read a book while she waited."
+    }
+   ],
+   "commonErrors": [
+    {
+     "wrong": "Na ik heb gegeten, neem ik de pil.",
+     "right": "Nadat ik heb gegeten, neem ik de pil.",
+     "why": "Before a clause use nadat, not na."
+    },
+    {
+     "wrong": "Voordat u neemt de tablet in, eet u iets.",
+     "right": "Voordat u de tablet inneemt, eet u iets.",
+     "why": "The separable verb joins and goes to the end."
+    },
+    {
+     "wrong": "Sinds ik heb dit medicijn, ik slaap goed.",
+     "right": "Sinds ik dit medicijn heb, slaap ik goed.",
+     "why": "Verb last in the clause, then verb first in the main clause."
+    }
+   ]
+  }
+ ],
+ "dialogue": {
+  "id": "d-main",
+  "title": "At the pharmacy",
+  "setting": "Ali collects a new prescription for Sara at the pharmacy counter.",
+  "speakers": [
+   {
+    "name": "Apothekersassistent",
+    "role": "pharmacy assistant",
+    "voice": "female"
+   },
+   {
+    "name": "Ali",
+    "role": "customer",
+    "voice": "male"
+   }
+  ],
+  "lines": [
+   {
+    "speaker": "Apothekersassistent",
+    "nl": "Goedemiddag, waarmee kan ik u helpen?",
+    "en": "Good afternoon, how can I help you?"
+   },
+   {
+    "speaker": "Ali",
+    "nl": "Ik kom medicijnen ophalen voor mijn vrouw, Sara Ahmadi.",
+    "en": "I've come to collect medicine for my wife, Sara Ahmadi."
+   },
+   {
+    "speaker": "Apothekersassistent",
+    "nl": "Mag ik haar geboortedatum?",
+    "en": "Can I have her date of birth?"
+   },
+   {
+    "speaker": "Ali",
+    "nl": "Drie mei negentien negentig.",
+    "en": "Third of May nineteen ninety."
+   },
+   {
+    "speaker": "Apothekersassistent",
+    "nl": "Dank u. De huisarts heeft antibiotica voorgeschreven. Heeft ze dit eerder gebruikt?",
+    "en": "Thank you. The GP has prescribed antibiotics. Has she used this before?"
+   },
+   {
+    "speaker": "Ali",
+    "nl": "Nee, volgens mij niet. Waar moet ze op letten?",
+    "en": "No, I don't think so. What should she watch out for?"
+   },
+   {
+    "speaker": "Apothekersassistent",
+    "nl": "Ze neemt drie keer per dag een capsule in, met een groot glas water.",
+    "en": "She takes one capsule three times a day, with a large glass of water."
+   },
+   {
+    "speaker": "Ali",
+    "nl": "Voor of na het eten?",
+    "en": "Before or after eating?"
+   },
+   {
+    "speaker": "Apothekersassistent",
+    "nl": "Dat maakt niet uit. Maar ze moet de kuur helemaal opmaken.",
+    "en": "It doesn't matter. But she must finish the whole course."
+   },
+   {
+    "speaker": "Ali",
+    "nl": "Ook als ze zich weer goed voelt?",
+    "en": "Even when she feels well again?"
+   },
+   {
+    "speaker": "Apothekersassistent",
+    "nl": "Ja, ook dan. Als ze eerder stopt, kan de ontsteking terugkomen.",
+    "en": "Yes, even then. If she stops early, the infection can come back."
+   },
+   {
+    "speaker": "Ali",
+    "nl": "Zijn er bijwerkingen?",
+    "en": "Are there any side effects?"
+   },
+   {
+    "speaker": "Apothekersassistent",
+    "nl": "Sommige mensen worden misselijk of krijgen buikpijn.",
+    "en": "Some people get nauseous or get a stomach ache."
+   },
+   {
+    "speaker": "Apothekersassistent",
+    "nl": "Zodra ze uitslag op haar huid krijgt, moet ze de huisarts bellen.",
+    "en": "As soon as she gets a rash on her skin, she must call the GP."
+   },
+   {
+    "speaker": "Ali",
+    "nl": "Mag ze er paracetamol bij nemen?",
+    "en": "May she take paracetamol with it?"
+   },
+   {
+    "speaker": "Apothekersassistent",
+    "nl": "Ja, dat kan gewoon. Gebruikt ze verder nog medicijnen?",
+    "en": "Yes, that's no problem. Is she using any other medicines?"
+   },
+   {
+    "speaker": "Ali",
+    "nl": "Alleen iets voor hooikoorts.",
+    "en": "Only something for hay fever."
+   },
+   {
+    "speaker": "Apothekersassistent",
+    "nl": "Prima. De uitleg staat ook in de bijsluiter.",
+    "en": "Fine. The explanation is also in the leaflet."
+   }
+  ],
+  "questions": [
+   {
+    "id": "q1",
+    "question": "How often must Sara take a capsule?",
+    "options": [
+     "Once a day",
+     "Twice a day",
+     "Three times a day"
+    ],
+    "correct": 2
+   },
+   {
+    "id": "q2",
+    "question": "What must she do with the course?",
+    "options": [
+     "Stop when she feels better",
+     "Finish all of it",
+     "Take it only with food"
+    ],
+    "correct": 1
+   },
+   {
+    "id": "q3",
+    "question": "When must she call the GP?",
+    "options": [
+     "If she gets a rash",
+     "If she feels nauseous once",
+     "If she takes paracetamol"
+    ],
+    "correct": 0
+   },
+   {
+    "id": "q4",
+    "question": "What else does she use?",
+    "options": [
+     "Something for hay fever",
+     "Sleeping pills",
+     "Nothing at all"
+    ],
+    "correct": 0
+   }
+  ]
+ },
+ "readings": [
+  {
+   "id": "r-brief",
+   "title": "Your appointment at the day-surgery unit",
+   "genre": "letter",
+   "text": "Beste mevrouw Ahmadi,\n\nU heeft op donderdag 14 januari om 9.30 uur een afspraak op de afdeling dagbehandeling van het ziekenhuis. De dokter haalt dan een klein plekje van uw rug weg. Dit is een kleine ingreep met een plaatselijke verdoving.\n\nVoordat u komt\nU hoeft niet nuchter te zijn. Eet gewoon een licht ontbijt. Gebruikt u medicijnen die uw bloed dunner maken? Bel ons dan minstens een week van tevoren. Neem een geldig legitimatiebewijs en een lijst van uw medicijnen mee.\n\nOp de dag zelf\nMeld u een kwartier van tevoren bij de balie op de tweede verdieping. Een verpleegkundige haalt u daar op. Nadat de dokter klaar is, blijft u nog twintig minuten zitten.\n\nWeer thuis\nDe eerste 24 uur mag de wond niet nat worden. Als u pijn heeft, mag u paracetamol nemen. Bel ons zodra de wond rood of dik wordt, of als u koorts krijgt.\n\nNa de ingreep kunt u meestal gewoon werken. Ga de eerste week niet zwemmen en til geen zware dingen. Na twee weken krijgt u de uitslag. De dokter belt u dan op.\n\nKunt u niet komen? Laat het ons uiterlijk 24 uur van tevoren weten.\n\nMet vriendelijke groet,\nAfdeling dagbehandeling",
+   "questions": [
+    {
+     "id": "q1",
+     "question": "Does Sara need to fast?",
+     "options": [
+      "Yes, from midnight",
+      "No, she can eat a light breakfast",
+      "Only no coffee"
+     ],
+     "correct": 1
+    },
+    {
+     "id": "q2",
+     "question": "Where does she check in?",
+     "options": [
+      "At the desk on the second floor",
+      "At the pharmacy",
+      "At the GP"
+     ],
+     "correct": 0
+    },
+    {
+     "id": "q3",
+     "question": "How long should the wound stay dry?",
+     "options": [
+      "One week",
+      "24 hours",
+      "Twenty minutes"
+     ],
+     "correct": 1
+    },
+    {
+     "id": "q4",
+     "question": "When should she call?",
+     "options": [
+      "Only if she cannot come",
+      "If the wound turns red or swells",
+      "After twenty minutes"
+     ],
+     "correct": 1
+    }
+   ],
+   "glossary": [
+    {
+     "nl": "de dagbehandeling",
+     "en": "day treatment unit"
+    },
+    {
+     "nl": "het plekje",
+     "en": "small spot"
+    },
+    {
+     "nl": "de rug",
+     "en": "back"
+    },
+    {
+     "nl": "het bloed",
+     "en": "blood"
+    },
+    {
+     "nl": "dunner maken",
+     "en": "to thin"
+    },
+    {
+     "nl": "minstens",
+     "en": "at least"
+    },
+    {
+     "nl": "het legitimatiebewijs",
+     "en": "proof of ID"
+    },
+    {
+     "nl": "geldig",
+     "en": "valid"
+    },
+    {
+     "nl": "meenemen",
+     "en": "to bring along"
+    },
+    {
+     "nl": "uiterlijk",
+     "en": "at the latest"
+    },
+    {
+     "nl": "plaatselijk",
+     "en": "local"
+    },
+    {
+     "nl": "tillen",
+     "en": "to lift"
+    },
+    {
+     "nl": "zwaar",
+     "en": "heavy"
+    }
+   ]
+  }
+ ],
+ "writing": [
+  {
+   "id": "w-afspraak",
+   "prompt": "You cannot make your appointment at the hospital. Write an e-mail to the department to move it, and ask one question about the preparation.",
+   "register": "formal",
+   "minWords": 60,
+   "maxWords": 120,
+   "contentPoints": [
+    "Say which appointment you mean",
+    "Explain why you cannot come",
+    "Ask for a new date or say when you can",
+    "Ask one question about the preparation"
+   ],
+   "modelAnswer": "Geachte heer, mevrouw,\n\nIk heb op donderdag 14 januari om 9.30 uur een afspraak op de afdeling dagbehandeling. Helaas kan ik dan niet komen, omdat ik voor mijn werk naar Groningen moet. Kan de afspraak naar de week daarna? Ik kan op maandag en dinsdag. Ik heb ook een vraag: mag ik zelf naar huis fietsen als de ingreep klaar is?\n\nMet vriendelijke groet,\nSara Ahmadi",
+   "targetTags": [
+    "timeClauses",
+    "politeRegister",
+    "omdatWant"
+   ]
+  }
+ ],
+ "roleplay": {
+  "id": "rp-apotheek",
+  "setting": "At the pharmacy counter: you collect an ointment prescribed by your GP.",
+  "learnerRole": "A customer with a new prescription",
+  "partnerRole": "Pharmacy assistant",
+  "goals": [
+   "Say why you are there",
+   "Ask how and when to use it",
+   "Ask about side effects"
+  ],
+  "script": [
+   {
+    "partner": "Goedemorgen, zegt u het maar.",
+    "partnerEn": "Good morning, what can I do for you?",
+    "expected": [
+     "Ik kom mijn medicijnen ophalen.",
+     "Ik kom een recept ophalen."
+    ],
+    "hintEn": "Say you have come to collect your medicine."
+   },
+   {
+    "partner": "Mag ik uw geboortedatum?",
+    "partnerEn": "Can I have your date of birth?",
+    "expected": [
+     "Natuurlijk. Ik ben geboren op drie mei.",
+     "Drie mei negentien negentig."
+    ],
+    "hintEn": "Give your date of birth."
+   },
+   {
+    "partner": "Het is een zalf voor uw huid. Heeft u die eerder gebruikt?",
+    "partnerEn": "It's an ointment for your skin. Have you used it before?",
+    "expected": [
+     "Nee, nog niet. Hoe moet ik die gebruiken?",
+     "Nee, hoe vaak moet ik smeren?"
+    ],
+    "hintEn": "Say no and ask how to use it."
+   },
+   {
+    "partner": "Twee keer per dag een dun laagje, 's ochtends en 's avonds.",
+    "partnerEn": "A thin layer twice a day, morning and evening.",
+    "expected": [
+     "Voor of na het douchen?",
+     "Moet ik smeren nadat ik heb gedoucht?"
+    ],
+    "hintEn": "Ask about the timing with showering."
+   },
+   {
+    "partner": "Na het douchen is het beste. Was wel eerst uw handen.",
+    "partnerEn": "After showering is best. But wash your hands first.",
+    "expected": [
+     "Zijn er ook bijwerkingen?",
+     "Heeft de zalf bijwerkingen?"
+    ],
+    "hintEn": "Ask about side effects."
+   },
+   {
+    "partner": "Soms wordt de huid een beetje rood. Als het erger wordt, belt u de huisarts.",
+    "partnerEn": "Sometimes the skin turns a bit red. If it gets worse, call the GP.",
+    "expected": [
+     "Goed, dan bel ik de huisarts.",
+     "Oké, als het erger wordt, bel ik."
+    ],
+    "hintEn": "Confirm what you will do."
+   },
+   {
+    "partner": "Heeft u nog andere vragen?",
+    "partnerEn": "Do you have any other questions?",
+    "expected": [
+     "Nee, dat was alles. Dank u wel.",
+     "Nee, het is duidelijk. Tot ziens."
+    ],
+    "hintEn": "Close the conversation politely."
+   }
+  ]
+ },
+ "exercises": [
+  {
+   "id": "x01",
+   "kind": "listenChoose",
+   "skill": "listening",
+   "tags": [
+    "numbersTime"
+   ],
+   "prompt": "Listen and answer the question.",
+   "audioText": "U neemt drie keer per dag een capsule in, met een groot glas water.",
+   "question": "How often do you take a capsule?",
+   "options": [
+    "Once",
+    "Twice",
+    "Three times"
+   ],
+   "correct": 2
+  },
+  {
+   "id": "x02",
+   "kind": "gapFill",
+   "skill": "grammar",
+   "tags": [
+    "wordChoice"
+   ],
+   "prompt": "Fill in the gap.",
+   "text": "Ik kom mijn medicijnen ___.",
+   "gaps": [
+    [
+     "ophalen"
+    ]
+   ]
+  },
+  {
+   "id": "x03",
+   "kind": "gapFill",
+   "skill": "grammar",
+   "tags": [
+    "timeClauses"
+   ],
+   "prompt": "Fill in the gap.",
+   "text": "___ ze eerder stopt, kan de ontsteking terugkomen.",
+   "gaps": [
+    [
+     "Als",
+     "Wanneer"
+    ]
+   ]
+  },
+  {
+   "id": "x04",
+   "kind": "wordOrder",
+   "skill": "grammar",
+   "tags": [
+    "subordinators",
+    "verbFinal"
+   ],
+   "prompt": "Put the words in the right order.",
+   "tiles": [
+    "Zodra",
+    "ze",
+    "uitslag",
+    "krijgt,",
+    "moet",
+    "ze",
+    "bellen."
+   ],
+   "en": "As soon as she gets a rash, she must call.",
+   "answers": [
+    "Zodra ze uitslag krijgt, moet ze bellen.",
+    "Ze moet bellen zodra ze uitslag krijgt."
+   ]
+  },
+  {
+   "id": "x05",
+   "kind": "dictation",
+   "skill": "listening",
+   "tags": [
+    "modalInf"
+   ],
+   "prompt": "Listen and type what you hear.",
+   "audioText": "Ze moet de kuur helemaal opmaken.",
+   "answers": [
+    "Ze moet de kuur helemaal opmaken."
+   ]
+  },
+  {
+   "id": "x06",
+   "kind": "multipleChoice",
+   "skill": "reading",
+   "tags": [
+    "wordChoice"
+   ],
+   "prompt": "Choose the best answer.",
+   "question": "The assistant says: 'Dat maakt niet uit.' What does it mean?",
+   "options": [
+    "It doesn't matter.",
+    "That is not possible.",
+    "She must not do that."
+   ],
+   "correct": 0
+  },
+  {
+   "id": "x07",
+   "kind": "wordOrder",
+   "skill": "grammar",
+   "tags": [
+    "questions",
+    "modalInf"
+   ],
+   "prompt": "Put the words in the right order.",
+   "tiles": [
+    "Mag",
+    "ze",
+    "er",
+    "paracetamol",
+    "bij",
+    "nemen?"
+   ],
+   "en": "May she take paracetamol with it?",
+   "answers": [
+    "Mag ze er paracetamol bij nemen?"
+   ]
+  },
+  {
+   "id": "x08",
+   "kind": "gapFill",
+   "skill": "grammar",
+   "tags": [
+    "wordChoice"
+   ],
+   "prompt": "Fill in the gap.",
+   "text": "De dokter heeft een nieuw ___ naar de apotheek gestuurd.",
+   "gaps": [
+    [
+     "recept",
+     "herhaalrecept"
+    ]
+   ],
+   "hint": "prescription"
+  },
+  {
+   "id": "x09",
+   "kind": "gapFill",
+   "skill": "grammar",
+   "tags": [
+    "wordChoice"
+   ],
+   "prompt": "Fill in the gap.",
+   "text": "Lees de ___ voordat u het medicijn gebruikt.",
+   "gaps": [
+    [
+     "bijsluiter"
+    ]
+   ],
+   "hint": "leaflet"
+  },
+  {
+   "id": "x10",
+   "kind": "gapFill",
+   "skill": "grammar",
+   "tags": [
+    "wordChoice"
+   ],
+   "prompt": "Fill in the gap.",
+   "text": "Voor de specialist heeft u een ___ van de huisarts nodig.",
+   "gaps": [
+    [
+     "verwijsbrief"
+    ]
+   ],
+   "hint": "referral letter"
+  },
+  {
+   "id": "x11",
+   "kind": "wordOrder",
+   "skill": "grammar",
+   "tags": [
+    "imperative"
+   ],
+   "prompt": "Put the words in the right order.",
+   "tiles": [
+    "Smeer",
+    "de",
+    "zalf",
+    "twee",
+    "keer",
+    "per",
+    "dag."
+   ],
+   "en": "Apply the ointment twice a day.",
+   "answers": [
+    "Smeer de zalf twee keer per dag."
+   ]
+  },
+  {
+   "id": "x12",
+   "kind": "multipleChoice",
+   "skill": "reading",
+   "tags": [
+    "wordChoice"
+   ],
+   "prompt": "Choose the best answer.",
+   "question": "What does 'U moet nuchter zijn' mean before a blood test?",
+   "options": [
+    "You must not eat or drink beforehand.",
+    "You must stay calm.",
+    "You must lie down."
+   ],
+   "correct": 0
+  },
+  {
+   "id": "x13",
+   "kind": "multipleChoice",
+   "skill": "reading",
+   "tags": [
+    "wordChoice"
+   ],
+   "prompt": "Choose the best answer.",
+   "question": "Which is a side effect?",
+   "options": [
+    "de balie",
+    "de duizeligheid",
+    "de verwijsbrief"
+   ],
+   "correct": 1
+  },
+  {
+   "id": "x14",
+   "kind": "translate",
+   "skill": "writing",
+   "tags": [
+    "wordChoice",
+    "politeRegister"
+   ],
+   "prompt": "Translate into Dutch.",
+   "en": "Are there any side effects?",
+   "answers": [
+    "Zijn er bijwerkingen?",
+    "Zijn er ook bijwerkingen?",
+    "Heeft het bijwerkingen?",
+    "Heeft dit bijwerkingen?"
+   ]
+  },
+  {
+   "id": "x15",
+   "kind": "minimalPair",
+   "skill": "listening",
+   "tags": [
+    "pronunciation"
+   ],
+   "prompt": "Which word do you hear?",
+   "pair": [
+    "pil",
+    "peil"
+   ],
+   "say": 0,
+   "focus": "short i vs ij/ei"
+  },
+  {
+   "id": "x16",
+   "kind": "minimalPair",
+   "skill": "listening",
+   "tags": [
+    "pronunciation"
+   ],
+   "prompt": "Which word do you hear?",
+   "pair": [
+    "zalf",
+    "zelf"
+   ],
+   "say": 0,
+   "focus": "short a vs short e"
+  },
+  {
+   "id": "x17",
+   "kind": "minimalPair",
+   "skill": "listening",
+   "tags": [
+    "pronunciation"
+   ],
+   "prompt": "Which word do you hear?",
+   "pair": [
+    "bed",
+    "bad"
+   ],
+   "say": 1,
+   "focus": "short e vs short a"
+  },
+  {
+   "id": "x18",
+   "kind": "gapFill",
+   "skill": "grammar",
+   "tags": [
+    "timeClauses"
+   ],
+   "prompt": "Fill in the gap.",
+   "text": "___ ik gisteren bij de apotheek was, was het heel druk.",
+   "gaps": [
+    [
+     "Toen"
+    ]
+   ]
+  },
+  {
+   "id": "x19",
+   "kind": "gapFill",
+   "skill": "grammar",
+   "tags": [
+    "timeClauses"
+   ],
+   "prompt": "Fill in the gap.",
+   "text": "___ ik die pil neem, word ik altijd slaperig.",
+   "gaps": [
+    [
+     "Als",
+     "Wanneer"
+    ]
+   ]
+  },
+  {
+   "id": "x20",
+   "kind": "gapFill",
+   "skill": "grammar",
+   "tags": [
+    "timeClauses",
+    "questions"
+   ],
+   "prompt": "Fill in the gap.",
+   "text": "___ krijg ik de uitslag?",
+   "gaps": [
+    [
+     "Wanneer"
+    ]
+   ]
+  },
+  {
+   "id": "x21",
+   "kind": "gapFill",
+   "skill": "grammar",
+   "tags": [
+    "subordinators"
+   ],
+   "prompt": "Fill in the gap.",
+   "text": "Was uw handen ___ u de zalf smeert.",
+   "gaps": [
+    [
+     "voordat"
+    ]
+   ],
+   "hint": "before"
+  },
+  {
+   "id": "x22",
+   "kind": "gapFill",
+   "skill": "grammar",
+   "tags": [
+    "subordinators"
+   ],
+   "prompt": "Fill in the gap.",
+   "text": "___ ik had gegeten, nam ik de tablet in.",
+   "gaps": [
+    [
+     "Nadat"
+    ]
+   ],
+   "hint": "after"
+  },
+  {
+   "id": "x23",
+   "kind": "gapFill",
+   "skill": "grammar",
+   "tags": [
+    "subordinators"
+   ],
+   "prompt": "Fill in the gap.",
+   "text": "Blijf zitten ___ de verpleegkundige u komt halen.",
+   "gaps": [
+    [
+     "totdat",
+     "tot"
+    ]
+   ],
+   "hint": "until"
+  },
+  {
+   "id": "x24",
+   "kind": "wordOrder",
+   "skill": "grammar",
+   "tags": [
+    "timeClauses",
+    "verbFinal"
+   ],
+   "prompt": "Put the words in the right order.",
+   "tiles": [
+    "Als",
+    "u",
+    "koorts",
+    "krijgt,",
+    "belt",
+    "u",
+    "ons."
+   ],
+   "en": "If you get a fever, you call us.",
+   "answers": [
+    "Als u koorts krijgt, belt u ons.",
+    "U belt ons als u koorts krijgt."
+   ]
+  },
+  {
+   "id": "x25",
+   "kind": "wordOrder",
+   "skill": "grammar",
+   "tags": [
+    "subordinators",
+    "verbFinal"
+   ],
+   "prompt": "Put the words in the right order.",
+   "tiles": [
+    "Ik",
+    "bel",
+    "zodra",
+    "ik",
+    "de",
+    "uitslag",
+    "heb."
+   ],
+   "en": "I'll call as soon as I have the result.",
+   "answers": [
+    "Ik bel zodra ik de uitslag heb."
+   ]
+  },
+  {
+   "id": "x26",
+   "kind": "wordOrder",
+   "skill": "grammar",
+   "tags": [
+    "subordinators",
+    "verbFinal"
+   ],
+   "prompt": "Put the words in the right order.",
+   "tiles": [
+    "Sinds",
+    "ik",
+    "dit",
+    "slik,",
+    "slaap",
+    "ik",
+    "beter."
+   ],
+   "en": "Since I've been taking this, I sleep better.",
+   "answers": [
+    "Sinds ik dit slik, slaap ik beter.",
+    "Ik slaap beter sinds ik dit slik."
+   ]
+  },
+  {
+   "id": "x27",
+   "kind": "wordOrder",
+   "skill": "grammar",
+   "tags": [
+    "subordinators",
+    "separable"
+   ],
+   "prompt": "Put the words in the right order.",
+   "tiles": [
+    "Eet",
+    "iets",
+    "voordat",
+    "u",
+    "de",
+    "tablet",
+    "inneemt."
+   ],
+   "en": "Eat something before you take the tablet.",
+   "answers": [
+    "Eet iets voordat u de tablet inneemt."
+   ]
+  },
+  {
+   "id": "x28",
+   "kind": "wordOrder",
+   "skill": "grammar",
+   "tags": [
+    "timeClauses",
+    "verbFinal"
+   ],
+   "prompt": "Put the words in the right order.",
+   "tiles": [
+    "Toen",
+    "ik",
+    "ziek",
+    "was,",
+    "kwam",
+    "de",
+    "buurvrouw."
+   ],
+   "en": "When I was ill, the neighbour came.",
+   "answers": [
+    "Toen ik ziek was, kwam de buurvrouw.",
+    "De buurvrouw kwam toen ik ziek was."
+   ]
+  },
+  {
+   "id": "x29",
+   "kind": "transform",
+   "skill": "grammar",
+   "tags": [
+    "timeClauses",
+    "verbFinal"
+   ],
+   "prompt": "Join with 'als'. Start with 'Als'.",
+   "source": "U heeft pijn. U mag een pijnstiller nemen.",
+   "answers": [
+    "Als u pijn heeft, mag u een pijnstiller nemen.",
+    "Als u pijn hebt, mag u een pijnstiller nemen."
+   ]
+  },
+  {
+   "id": "x30",
+   "kind": "transform",
+   "skill": "grammar",
+   "tags": [
+    "timeClauses",
+    "verbFinal"
+   ],
+   "prompt": "Join with 'toen'. Start with 'Toen'.",
+   "source": "Ik lag in het ziekenhuis. Mijn man kwam elke dag.",
+   "answers": [
+    "Toen ik in het ziekenhuis lag, kwam mijn man elke dag."
+   ]
+  },
+  {
+   "id": "x31",
+   "kind": "transform",
+   "skill": "grammar",
+   "tags": [
+    "subordinators",
+    "separable"
+   ],
+   "prompt": "Join with 'voordat'. Start with the first sentence.",
+   "source": "Lees de bijsluiter. U neemt het medicijn in.",
+   "answers": [
+    "Lees de bijsluiter voordat u het medicijn inneemt."
+   ]
+  },
+  {
+   "id": "x32",
+   "kind": "transform",
+   "skill": "grammar",
+   "tags": [
+    "subordinators",
+    "perfectHebben"
+   ],
+   "prompt": "Join with 'nadat'. Start with 'Nadat'.",
+   "source": "Ik heb gegeten. Ik neem de pil.",
+   "answers": [
+    "Nadat ik heb gegeten, neem ik de pil.",
+    "Nadat ik gegeten heb, neem ik de pil."
+   ]
+  },
+  {
+   "id": "x33",
+   "kind": "transform",
+   "skill": "grammar",
+   "tags": [
+    "subordinators"
+   ],
+   "prompt": "Join with 'totdat'. Start with the first sentence.",
+   "source": "U blijft liggen. De dokter komt.",
+   "answers": [
+    "U blijft liggen totdat de dokter komt."
+   ]
+  },
+  {
+   "id": "x34",
+   "kind": "errorSpot",
+   "skill": "grammar",
+   "tags": [
+    "timeClauses"
+   ],
+   "prompt": "One part is wrong. Write the correct sentence.",
+   "sentence": "Als ik vorige week in het ziekenhuis was, was ik zenuwachtig.",
+   "wrong": "Als",
+   "answers": [
+    "Toen ik vorige week in het ziekenhuis was, was ik zenuwachtig."
+   ],
+   "why": "One period in the past takes toen."
+  },
+  {
+   "id": "x35",
+   "kind": "errorSpot",
+   "skill": "grammar",
+   "tags": [
+    "timeClauses",
+    "inversion"
+   ],
+   "prompt": "One part is wrong. Write the correct sentence.",
+   "sentence": "Als u vragen heeft, u kunt bellen.",
+   "wrong": "u kunt",
+   "answers": [
+    "Als u vragen heeft, kunt u bellen."
+   ],
+   "why": "After the clause the verb comes first."
+  },
+  {
+   "id": "x36",
+   "kind": "errorSpot",
+   "skill": "grammar",
+   "tags": [
+    "subordinators",
+    "verbFinal"
+   ],
+   "prompt": "One part is wrong. Write the correct sentence.",
+   "sentence": "Ik wacht totdat de verpleegkundige komt mij halen.",
+   "wrong": "komt mij halen",
+   "answers": [
+    "Ik wacht totdat de verpleegkundige mij komt halen."
+   ],
+   "why": "In a subordinate clause the conjugated verb goes to the end."
+  },
+  {
+   "id": "x37",
+   "kind": "errorSpot",
+   "skill": "grammar",
+   "tags": [
+    "subordinators"
+   ],
+   "prompt": "One part is wrong. Write the correct sentence.",
+   "sentence": "Na de dokter klaar is, mag u naar huis.",
+   "wrong": "Na",
+   "answers": [
+    "Nadat de dokter klaar is, mag u naar huis."
+   ],
+   "why": "Before a clause use nadat."
+  },
+  {
+   "id": "x38",
+   "kind": "conjugate",
+   "skill": "grammar",
+   "tags": [
+    "imperfect"
+   ],
+   "prompt": "Write the simple past form of the verb.",
+   "verb": "voorschrijven",
+   "subject": "de dokter",
+   "tense": "imperfect",
+   "sentence": "Gisteren ___ de dokter antibiotica ___.",
+   "answers": [
+    "schreef voor",
+    "schreef ... voor"
+   ]
+  },
+  {
+   "id": "x39",
+   "kind": "conjugate",
+   "skill": "grammar",
+   "tags": [
+    "perfectHebben",
+    "participle"
+   ],
+   "prompt": "Write the perfect form of the verb.",
+   "verb": "innemen",
+   "subject": "ik",
+   "tense": "perfect",
+   "sentence": "Ik ___ de tablet ___.",
+   "answers": [
+    "heb ingenomen",
+    "heb ... ingenomen"
+   ]
+  },
+  {
+   "id": "x40",
+   "kind": "conjugate",
+   "skill": "grammar",
+   "tags": [
+    "presentTense",
+    "separable"
+   ],
+   "prompt": "Write the present form of the verb.",
+   "verb": "ophalen",
+   "subject": "hij",
+   "tense": "present",
+   "sentence": "Hij ___ zijn medicijnen ___.",
+   "answers": [
+    "haalt op",
+    "haalt ... op"
+   ]
+  },
+  {
+   "id": "x41",
+   "kind": "conjugate",
+   "skill": "grammar",
+   "tags": [
+    "perfectHebben",
+    "participle"
+   ],
+   "prompt": "Write the perfect form of the verb.",
+   "verb": "smeren",
+   "subject": "zij (singular)",
+   "tense": "perfect",
+   "sentence": "Zij ___ de zalf op de wond ___.",
+   "answers": [
+    "heeft gesmeerd",
+    "heeft ... gesmeerd"
+   ]
+  },
+  {
+   "id": "x42",
+   "kind": "listenChoose",
+   "skill": "listening",
+   "tags": [
+    "subordinators"
+   ],
+   "prompt": "Listen and answer the question.",
+   "audioText": "Nadat de dokter klaar is, blijft u nog twintig minuten zitten.",
+   "question": "What do you do after the doctor is finished?",
+   "options": [
+    "Go home at once",
+    "Sit for twenty minutes",
+    "Have breakfast"
+   ],
+   "correct": 1
+  },
+  {
+   "id": "x43",
+   "kind": "listenChoose",
+   "skill": "listening",
+   "tags": [
+    "timeClauses"
+   ],
+   "prompt": "Listen and answer the question.",
+   "audioText": "Bel ons als de wond rood wordt of als u koorts krijgt.",
+   "question": "When should you call?",
+   "options": [
+    "If the wound turns red or you get a fever",
+    "Every evening",
+    "Before the procedure"
+   ],
+   "correct": 0
+  },
+  {
+   "id": "x44",
+   "kind": "listenChoose",
+   "skill": "listening",
+   "tags": [
+    "modalInf"
+   ],
+   "prompt": "Listen and answer the question.",
+   "audioText": "Meld u een kwartier van tevoren bij de balie op de tweede verdieping.",
+   "question": "How early should you check in?",
+   "options": [
+    "Five minutes",
+    "Fifteen minutes",
+    "An hour"
+   ],
+   "correct": 1
+  },
+  {
+   "id": "x45",
+   "kind": "dictation",
+   "skill": "listening",
+   "tags": [
+    "subordinators"
+   ],
+   "prompt": "Listen and type what you hear.",
+   "audioText": "Ik bel u zodra de uitslag er is.",
+   "answers": [
+    "Ik bel u zodra de uitslag er is."
+   ]
+  },
+  {
+   "id": "x46",
+   "kind": "dictation",
+   "skill": "listening",
+   "tags": [
+    "imperative"
+   ],
+   "prompt": "Listen and type what you hear.",
+   "audioText": "Neem een lijst van uw medicijnen mee.",
+   "answers": [
+    "Neem een lijst van uw medicijnen mee."
+   ]
+  },
+  {
+   "id": "x47",
+   "kind": "dictation",
+   "skill": "listening",
+   "tags": [
+    "timeClauses"
+   ],
+   "prompt": "Listen and type what you hear.",
+   "audioText": "Toen ik wakker werd, had ik geen pijn meer.",
+   "answers": [
+    "Toen ik wakker werd, had ik geen pijn meer."
+   ]
+  },
+  {
+   "id": "x48",
+   "kind": "multipleChoice",
+   "skill": "reading",
+   "tags": [
+    "subordinators"
+   ],
+   "prompt": "Choose the best answer.",
+   "question": "'De eerste 24 uur mag de wond niet nat worden.' What may you not do the first day?",
+   "options": [
+    "Get the wound wet",
+    "Take painkillers",
+    "Call the hospital"
+   ],
+   "correct": 0
+  },
+  {
+   "id": "x49",
+   "kind": "translate",
+   "skill": "writing",
+   "tags": [
+    "politeRegister",
+    "modalInf"
+   ],
+   "prompt": "Translate into Dutch.",
+   "en": "I cannot come on Thursday.",
+   "answers": [
+    "Ik kan donderdag niet komen.",
+    "Ik kan op donderdag niet komen.",
+    "Donderdag kan ik niet komen.",
+    "Op donderdag kan ik niet komen."
+   ]
+  },
+  {
+   "id": "x50",
+   "kind": "translate",
+   "skill": "writing",
+   "tags": [
+    "timeClauses"
+   ],
+   "prompt": "Translate into Dutch.",
+   "en": "If I have a fever, I call the doctor.",
+   "answers": [
+    "Als ik koorts heb, bel ik de dokter.",
+    "Als ik koorts heb, bel ik de arts.",
+    "Als ik koorts heb, bel ik de huisarts.",
+    "Ik bel de dokter als ik koorts heb.",
+    "Ik bel de arts als ik koorts heb.",
+    "Ik bel de huisarts als ik koorts heb."
+   ]
+  },
+  {
+   "id": "x51",
+   "kind": "translate",
+   "skill": "writing",
+   "tags": [
+    "timeClauses",
+    "perfectHebben"
+   ],
+   "prompt": "Translate into Dutch.",
+   "en": "When I was in hospital, I read a lot.",
+   "answers": [
+    "Toen ik in het ziekenhuis lag, las ik veel.",
+    "Toen ik in het ziekenhuis was, las ik veel.",
+    "Toen ik in het ziekenhuis lag, heb ik veel gelezen.",
+    "Toen ik in het ziekenhuis was, heb ik veel gelezen.",
+    "Ik las veel toen ik in het ziekenhuis lag.",
+    "Ik las veel toen ik in het ziekenhuis was."
+   ]
+  },
+  {
+   "id": "x52",
+   "kind": "translate",
+   "skill": "writing",
+   "tags": [
+    "subordinators"
+   ],
+   "prompt": "Translate into Dutch.",
+   "en": "Please call us before you come.",
+   "answers": [
+    "Bel ons voordat u komt.",
+    "Bel ons even voordat u komt.",
+    "Bel ons alstublieft voordat u komt.",
+    "Belt u ons voordat u komt.",
+    "Belt u ons alstublieft voordat u komt.",
+    "Bel ons voordat je komt."
+   ]
+  },
+  {
+   "id": "x53",
+   "kind": "translate",
+   "skill": "writing",
+   "tags": [
+    "timeClauses",
+    "questions"
+   ],
+   "prompt": "Translate into Dutch.",
+   "en": "When can I pick up the medicine?",
+   "answers": [
+    "Wanneer kan ik het medicijn ophalen?",
+    "Wanneer kan ik de medicijnen ophalen?",
+    "Wanneer kan ik mijn medicijnen ophalen?",
+    "Wanneer mag ik het medicijn ophalen?",
+    "Wanneer mag ik de medicijnen ophalen?"
+   ]
+  },
+  {
+   "id": "x54",
+   "kind": "wordOrder",
+   "skill": "grammar",
+   "tags": [
+    "omdatWant",
+    "modalInf"
+   ],
+   "prompt": "Put the words in the right order.",
+   "tiles": [
+    "Ik",
+    "kan",
+    "niet",
+    "komen",
+    "omdat",
+    "ik",
+    "moet",
+    "werken."
+   ],
+   "en": "I can't come because I have to work.",
+   "answers": [
+    "Ik kan niet komen omdat ik moet werken.",
+    "Ik kan niet komen omdat ik werken moet."
+   ]
+  },
+  {
+   "id": "x55",
+   "kind": "shadowing",
+   "skill": "speaking",
+   "tags": [
+    "timeClauses"
+   ],
+   "prompt": "Listen, then repeat aloud.",
+   "text": "Als ik die pil neem, word ik misselijk.",
+   "en": "When I take that pill, I get nauseous.",
+   "focus": "final -d in word sounds like t"
+  },
+  {
+   "id": "x56",
+   "kind": "shadowing",
+   "skill": "speaking",
+   "tags": [
+    "subordinators"
+   ],
+   "prompt": "Listen, then repeat aloud.",
+   "text": "Lees de bijsluiter voordat u begint.",
+   "en": "Read the leaflet before you start.",
+   "focus": "the ui in bijsluiter"
+  },
+  {
+   "id": "x57",
+   "kind": "shadowing",
+   "skill": "speaking",
+   "tags": [
+    "questions"
+   ],
+   "prompt": "Listen, then repeat aloud.",
+   "text": "Heeft dit medicijn bijwerkingen?",
+   "en": "Does this medicine have side effects?",
+   "focus": "ij in medicijn and bijwerking"
+  },
+  {
+   "id": "x58",
+   "kind": "shadowing",
+   "skill": "speaking",
+   "tags": [
+    "politeRegister"
+   ],
+   "prompt": "Listen, then repeat aloud.",
+   "text": "Kunt u dat nog een keer uitleggen?",
+   "en": "Could you explain that once more?",
+   "focus": "ui in uitleggen: round the lips"
+  },
+  {
+   "id": "x59",
+   "kind": "speakAnswer",
+   "skill": "speaking",
+   "tags": [
+    "timeClauses"
+   ],
+   "prompt": "Answer the question aloud.",
+   "question": "Wat doet u als u koorts heeft?",
+   "questionEn": "What do you do when you have a fever?",
+   "answers": [
+    "Als ik koorts heb, blijf ik in bed.",
+    "Als ik koorts heb, neem ik paracetamol."
+   ]
+  },
+  {
+   "id": "x60",
+   "kind": "speakAnswer",
+   "skill": "speaking",
+   "tags": [
+    "timeClauses",
+    "imperfect"
+   ],
+   "prompt": "Answer the question aloud.",
+   "question": "Wanneer was u voor het laatst bij de dokter?",
+   "questionEn": "When did you last see the doctor?",
+   "answers": [
+    "Vorige maand was ik bij de dokter.",
+    "Toen ik griep had, was ik bij de dokter."
+   ]
+  },
+  {
+   "id": "x61",
+   "kind": "speakAnswer",
+   "skill": "speaking",
+   "tags": [
+    "subordinators"
+   ],
+   "prompt": "Answer the question aloud.",
+   "question": "Wat doet u voordat u gaat slapen?",
+   "questionEn": "What do you do before going to sleep?",
+   "answers": [
+    "Voordat ik ga slapen, lees ik een boek.",
+    "Voordat ik ga slapen, neem ik mijn pil."
+   ]
+  },
+  {
+   "id": "x62",
+   "kind": "speakAnswer",
+   "skill": "speaking",
+   "tags": [
+    "subordinators"
+   ],
+   "prompt": "Answer the question aloud.",
+   "question": "Wat doet u nadat u hebt gegeten?",
+   "questionEn": "What do you do after you have eaten?",
+   "answers": [
+    "Nadat ik heb gegeten, drink ik thee.",
+    "Nadat ik heb gegeten, was ik af."
+   ]
+  },
+  {
+   "id": "x63",
+   "kind": "dialogueComplete",
+   "skill": "speaking",
+   "tags": [
+    "wordChoice"
+   ],
+   "prompt": "Say the missing line.",
+   "lines": [
+    {
+     "speaker": "Assistent",
+     "nl": "Gebruikt u nog andere medicijnen?"
+    },
+    {
+     "speaker": "Jij",
+     "nl": "___"
+    },
+    {
+     "speaker": "Assistent",
+     "nl": "Goed, dat is geen probleem."
+    }
+   ],
+   "gapIndex": 1,
+   "answers": [
+    "Nee, ik gebruik geen andere medicijnen.",
+    "Nee, verder niets.",
+    "Alleen iets voor hooikoorts.",
+    "Ja, iets voor hooikoorts."
+   ],
+   "hint": "Say whether you use anything else."
+  },
+  {
+   "id": "x64",
+   "kind": "dialogueComplete",
+   "skill": "speaking",
+   "tags": [
+    "politeRegister"
+   ],
+   "prompt": "Say the missing line.",
+   "lines": [
+    {
+     "speaker": "Balie",
+     "nl": "Goedemorgen, waarmee kan ik u helpen?"
+    },
+    {
+     "speaker": "Jij",
+     "nl": "___"
+    },
+    {
+     "speaker": "Balie",
+     "nl": "Neemt u maar even plaats."
+    }
+   ],
+   "gapIndex": 1,
+   "answers": [
+    "Ik heb om half tien een afspraak.",
+    "Goedemorgen, ik heb om half tien een afspraak.",
+    "Ik heb een afspraak om half tien."
+   ],
+   "hint": "Say you have an appointment at 9.30."
+  },
+  {
+   "id": "x65",
+   "kind": "dialogueComplete",
+   "skill": "speaking",
+   "tags": [
+    "questions",
+    "timeClauses"
+   ],
+   "prompt": "Say the missing line.",
+   "lines": [
+    {
+     "speaker": "Jij",
+     "nl": "___"
+    },
+    {
+     "speaker": "Dokter",
+     "nl": "Zodra ik hem binnen heb, bel ik u."
+    }
+   ],
+   "gapIndex": 0,
+   "answers": [
+    "Wanneer krijg ik de uitslag?",
+    "Wanneer weet ik de uitslag?",
+    "Wanneer hoor ik de uitslag?"
+   ],
+   "hint": "Ask about the result."
+  },
+  {
+   "id": "x66",
+   "kind": "gapFill",
+   "skill": "grammar",
+   "tags": [
+    "imperfect"
+   ],
+   "prompt": "Fill in the gap.",
+   "text": "Toen ik klein was, ___ (zijn) ik vaak ziek.",
+   "gaps": [
+    [
+     "was"
+    ]
+   ]
+  },
+  {
+   "id": "x67",
+   "kind": "gapFill",
+   "skill": "grammar",
+   "tags": [
+    "perfectZijn"
+   ],
+   "prompt": "Fill in the gap.",
+   "text": "Sara ___ gisteren naar het ziekenhuis geweest.",
+   "gaps": [
+    [
+     "is"
+    ]
+   ]
+  },
+  {
+   "id": "x68",
+   "kind": "transform",
+   "skill": "grammar",
+   "tags": [
+    "imperfect"
+   ],
+   "prompt": "Put the sentence in the simple past.",
+   "source": "De verpleegkundige is heel aardig.",
+   "answers": [
+    "De verpleegkundige was heel aardig."
+   ]
+  },
+  {
+   "id": "x69",
+   "kind": "gapFill",
+   "skill": "grammar",
+   "tags": [
+    "reflexive"
+   ],
+   "prompt": "Fill in the gap.",
+   "text": "Ik voel ___ niet lekker.",
+   "gaps": [
+    [
+     "me",
+     "mij"
+    ]
+   ]
+  },
+  {
+   "id": "x70",
+   "kind": "errorSpot",
+   "skill": "grammar",
+   "tags": [
+    "omdatWant"
+   ],
+   "prompt": "One part is wrong. Write the correct sentence.",
+   "sentence": "Ik blijf thuis, omdat ik heb griep.",
+   "wrong": "ik heb griep",
+   "answers": [
+    "Ik blijf thuis, omdat ik griep heb."
+   ],
+   "why": "After omdat the verb goes to the end."
+  }
+ ],
+ "unitTest": [
+  "x01",
+  "x02",
+  "x05",
+  "x08",
+  "x12",
+  "x14",
+  "x18",
+  "x19",
+  "x22",
+  "x24",
+  "x25",
+  "x29",
+  "x31",
+  "x34",
+  "x37",
+  "x39",
+  "x42",
+  "x45",
+  "x50",
+  "x55",
+  "x59",
+  "x67"
+ ],
+ "lessons": [
+  {
+   "id": "les-1",
+   "type": "dialogue",
+   "title": "Collecting a prescription",
+   "estMinutes": 12,
+   "steps": [
+    "d-main",
+    "x01",
+    "x02",
+    "x03",
+    "x04",
+    "x05",
+    "x06",
+    "x07"
+   ]
+  },
+  {
+   "id": "les-2",
+   "type": "words",
+   "title": "Medicine and hospital words",
+   "estMinutes": 12,
+   "steps": [
+    "x08",
+    "x09",
+    "x10",
+    "x11",
+    "x12",
+    "x13",
+    "x14",
+    "x15",
+    "x16",
+    "x17"
+   ]
+  },
+  {
+   "id": "les-3",
+   "type": "grammar",
+   "title": "When, before and after",
+   "estMinutes": 15,
+   "steps": [
+    "g-als",
+    "g-sub",
+    "x18",
+    "x19",
+    "x20",
+    "x21",
+    "x22",
+    "x23",
+    "x24",
+    "x25",
+    "x26",
+    "x27",
+    "x28",
+    "x29",
+    "x30",
+    "x31",
+    "x32",
+    "x33",
+    "x34",
+    "x35",
+    "x36",
+    "x37",
+    "x38",
+    "x39",
+    "x40",
+    "x41"
+   ]
+  },
+  {
+   "id": "les-4",
+   "type": "readListen",
+   "title": "The hospital letter",
+   "estMinutes": 12,
+   "steps": [
+    "r-brief",
+    "x42",
+    "x43",
+    "x44",
+    "x45",
+    "x46",
+    "x47",
+    "x48"
+   ]
+  },
+  {
+   "id": "les-5",
+   "type": "write",
+   "title": "Move an appointment",
+   "estMinutes": 10,
+   "steps": [
+    "w-afspraak",
+    "x49",
+    "x50",
+    "x51",
+    "x52",
+    "x53",
+    "x54"
+   ]
+  },
+  {
+   "id": "les-6",
+   "type": "speak",
+   "title": "At the counter",
+   "estMinutes": 12,
+   "steps": [
+    "x55",
+    "x56",
+    "x57",
+    "x58",
+    "x59",
+    "x60",
+    "x61",
+    "x62",
+    "x63",
+    "x64",
+    "x65",
+    "rp-apotheek"
+   ]
+  },
+  {
+   "id": "les-7",
+   "type": "review",
+   "title": "Review and mix",
+   "estMinutes": 8,
+   "steps": [
+    "x66",
+    "x67",
+    "x68",
+    "x69",
+    "x70"
+   ]
+  }
+ ],
+ "faNotes": [
+  {
+   "topic": "als / toen",
+   "note": "Persian وقتی covers both. Use toen only for one moment or period in the past; otherwise als."
+  },
+  {
+   "topic": "ij and ui",
+   "note": "In medicijn (ei sound) and bijsluiter (ui), Persian has no exact equivalent for ui; start from a rounded front vowel."
+  }
+ ]
+}

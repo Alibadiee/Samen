@@ -1,0 +1,2325 @@
+{
+ "id": "u19",
+ "number": 19,
+ "level": "A2.2",
+ "title": "Renting and repairs",
+ "titleNl": "Huren en repareren",
+ "scenario": "Ali and Sara's shower leaks and mould appears. They report it to the housing corporation and arrange a plumber.",
+ "canDo": [
+  {
+   "id": "cd-1",
+   "skill": "speaking",
+   "text": "Can report a defect at home and say since when it has been there."
+  },
+  {
+   "id": "cd-2",
+   "skill": "listening",
+   "text": "Can understand a phone call about an appointment for a repair."
+  },
+  {
+   "id": "cd-3",
+   "skill": "reading",
+   "text": "Can understand a letter or notice from a landlord about maintenance."
+  },
+  {
+   "id": "cd-4",
+   "skill": "writing",
+   "text": "Can write a clear, polite e-mail to a landlord about a problem."
+  },
+  {
+   "id": "cd-5",
+   "skill": "grammar",
+   "text": "Can describe people and things with relative clauses with die, dat and waar."
+  },
+  {
+   "id": "cd-6",
+   "skill": "grammar",
+   "text": "Can use er with a preposition: erop, ermee, er ... aan."
+  }
+ ],
+ "lexicon": [
+  {
+   "id": "l-meterkast",
+   "lemma": "meterkast",
+   "pos": "noun",
+   "article": "de",
+   "plural": "meterkasten",
+   "en": "meter cupboard",
+   "example": {
+    "nl": "De hoofdkraan zit in de meterkast.",
+    "en": "The main tap is in the meter cupboard."
+   },
+   "fa": "جعبهٔ کنتور"
+  },
+  {
+   "id": "l-hoofdkraan",
+   "lemma": "hoofdkraan",
+   "pos": "noun",
+   "article": "de",
+   "plural": "hoofdkranen",
+   "en": "main water tap",
+   "example": {
+    "nl": "Draai eerst de hoofdkraan dicht.",
+    "en": "First turn off the main tap."
+   },
+   "fa": "شیر اصلی"
+  },
+  {
+   "id": "l-wasbak",
+   "lemma": "wasbak",
+   "pos": "noun",
+   "article": "de",
+   "plural": "wasbakken",
+   "en": "washbasin",
+   "example": {
+    "nl": "Onder de wasbak staat een emmer.",
+    "en": "There is a bucket under the washbasin."
+   },
+   "fa": "روشویی"
+  },
+  {
+   "id": "l-gebouw",
+   "lemma": "gebouw",
+   "pos": "noun",
+   "article": "het",
+   "plural": "gebouwen",
+   "en": "building",
+   "example": {
+    "nl": "In ons gebouw wonen twaalf gezinnen.",
+    "en": "Twelve families live in our building."
+   },
+   "fa": "ساختمان"
+  },
+  {
+   "id": "l-vlek",
+   "lemma": "vlek",
+   "pos": "noun",
+   "article": "de",
+   "plural": "vlekken",
+   "en": "stain, spot",
+   "example": {
+    "nl": "Er zit een bruine vlek op het plafond.",
+    "en": "There is a brown stain on the ceiling."
+   },
+   "fa": "لکه"
+  },
+  {
+   "id": "l-woning",
+   "lemma": "woning",
+   "pos": "noun",
+   "article": "de",
+   "plural": "woningen",
+   "en": "home, dwelling",
+   "example": {
+    "nl": "Onze woning is van een woningcorporatie.",
+    "en": "Our home belongs to a housing association."
+   },
+   "fa": "مسکن"
+  },
+  {
+   "id": "l-woningcorporatie",
+   "lemma": "woningcorporatie",
+   "pos": "noun",
+   "article": "de",
+   "plural": "woningcorporaties",
+   "en": "housing association",
+   "example": {
+    "nl": "De woningcorporatie regelt de reparaties.",
+    "en": "The housing association arranges the repairs."
+   },
+   "fa": "شرکت مسکن اجتماعی"
+  },
+  {
+   "id": "l-huur",
+   "lemma": "huur",
+   "pos": "noun",
+   "article": "de",
+   "plural": "huren",
+   "en": "rent",
+   "example": {
+    "nl": "De huur gaat elk jaar in juli omhoog.",
+    "en": "The rent goes up every year in July."
+   },
+   "fa": "اجاره"
+  },
+  {
+   "id": "l-huren",
+   "lemma": "huren",
+   "pos": "verb",
+   "verb": {
+    "present3": "huurt",
+    "pastSg": "huurde",
+    "pastPl": "huurden",
+    "participle": "gehuurd",
+    "aux": "hebben",
+    "irregular": false
+   },
+   "en": "to rent",
+   "example": {
+    "nl": "Wij huren een appartement in Utrecht.",
+    "en": "We rent a flat in Utrecht."
+   },
+   "fa": "اجاره کردن"
+  },
+  {
+   "id": "l-huurder",
+   "lemma": "huurder",
+   "pos": "noun",
+   "article": "de",
+   "plural": "huurders",
+   "en": "tenant",
+   "example": {
+    "nl": "De huurder moet kleine klussen zelf doen.",
+    "en": "The tenant has to do small jobs themselves."
+   },
+   "fa": "مستأجر"
+  },
+  {
+   "id": "l-verhuurder",
+   "lemma": "verhuurder",
+   "pos": "noun",
+   "article": "de",
+   "plural": "verhuurders",
+   "en": "landlord",
+   "example": {
+    "nl": "De verhuurder is verantwoordelijk voor het dak.",
+    "en": "The landlord is responsible for the roof."
+   },
+   "fa": "موجر، صاحبخانه"
+  },
+  {
+   "id": "l-huurcontract",
+   "lemma": "huurcontract",
+   "pos": "noun",
+   "article": "het",
+   "plural": "huurcontracten",
+   "en": "tenancy agreement",
+   "example": {
+    "nl": "In het huurcontract staat de opzegtermijn.",
+    "en": "The notice period is in the tenancy agreement."
+   },
+   "fa": "اجاره‌نامه"
+  },
+  {
+   "id": "l-borg",
+   "lemma": "borg",
+   "pos": "noun",
+   "article": "de",
+   "en": "deposit",
+   "example": {
+    "nl": "De borg krijg je terug als alles in orde is.",
+    "en": "You get the deposit back if everything is in order."
+   },
+   "fa": "ودیعه"
+  },
+  {
+   "id": "l-servicekosten",
+   "lemma": "servicekosten",
+   "pos": "noun",
+   "article": "de",
+   "en": "service charges",
+   "example": {
+    "nl": "De servicekosten zijn vijftig euro per maand.",
+    "en": "The service charges are fifty euros a month."
+   },
+   "fa": "هزینهٔ خدمات",
+   "note": "Plural-only word."
+  },
+  {
+   "id": "l-opzegtermijn",
+   "lemma": "opzegtermijn",
+   "pos": "noun",
+   "article": "de",
+   "plural": "opzegtermijnen",
+   "en": "notice period",
+   "example": {
+    "nl": "De opzegtermijn is één maand.",
+    "en": "The notice period is one month."
+   },
+   "fa": "مهلت فسخ"
+  },
+  {
+   "id": "l-opzeggen",
+   "lemma": "opzeggen",
+   "pos": "verb",
+   "verb": {
+    "present3": "zegt op",
+    "pastSg": "zei op",
+    "pastPl": "zeiden op",
+    "participle": "opgezegd",
+    "aux": "hebben",
+    "irregular": true,
+    "separablePrefix": "op"
+   },
+   "en": "to cancel, to give notice",
+   "example": {
+    "nl": "We willen de huur opzeggen.",
+    "en": "We want to give notice on the rental."
+   },
+   "fa": "فسخ کردن"
+  },
+  {
+   "id": "l-lekkage",
+   "lemma": "lekkage",
+   "pos": "noun",
+   "article": "de",
+   "plural": "lekkages",
+   "en": "leak",
+   "example": {
+    "nl": "We hebben een lekkage in de badkamer.",
+    "en": "We have a leak in the bathroom."
+   },
+   "fa": "نشتی آب"
+  },
+  {
+   "id": "l-lekken",
+   "lemma": "lekken",
+   "pos": "verb",
+   "verb": {
+    "present3": "lekt",
+    "pastSg": "lekte",
+    "pastPl": "lekten",
+    "participle": "gelekt",
+    "aux": "hebben",
+    "irregular": false
+   },
+   "en": "to leak",
+   "example": {
+    "nl": "De kraan lekt al een week.",
+    "en": "The tap has been leaking for a week."
+   },
+   "fa": "چکه کردن"
+  },
+  {
+   "id": "l-kraan",
+   "lemma": "kraan",
+   "pos": "noun",
+   "article": "de",
+   "plural": "kranen",
+   "en": "tap",
+   "example": {
+    "nl": "Draai de kraan goed dicht.",
+    "en": "Turn the tap off properly."
+   },
+   "fa": "شیر آب"
+  },
+  {
+   "id": "l-gootsteen",
+   "lemma": "gootsteen",
+   "pos": "noun",
+   "article": "de",
+   "plural": "gootstenen",
+   "en": "kitchen sink",
+   "example": {
+    "nl": "De gootsteen is verstopt.",
+    "en": "The sink is blocked."
+   },
+   "fa": "سینک"
+  },
+  {
+   "id": "l-afvoer",
+   "lemma": "afvoer",
+   "pos": "noun",
+   "article": "de",
+   "plural": "afvoeren",
+   "en": "drain",
+   "example": {
+    "nl": "Er zit haar in de afvoer.",
+    "en": "There is hair in the drain."
+   },
+   "fa": "فاضلاب"
+  },
+  {
+   "id": "l-verstopt",
+   "lemma": "verstopt",
+   "pos": "adj",
+   "en": "blocked, clogged",
+   "example": {
+    "nl": "De afvoer van de douche is verstopt.",
+    "en": "The shower drain is blocked."
+   },
+   "fa": "گرفته (لوله)"
+  },
+  {
+   "id": "l-verwarming",
+   "lemma": "verwarming",
+   "pos": "noun",
+   "article": "de",
+   "plural": "verwarmingen",
+   "en": "heating",
+   "example": {
+    "nl": "Zet de verwarming wat hoger.",
+    "en": "Turn the heating up a bit."
+   },
+   "fa": "شوفاژ، گرمایش"
+  },
+  {
+   "id": "l-cv-ketel",
+   "lemma": "cv-ketel",
+   "pos": "noun",
+   "article": "de",
+   "plural": "cv-ketels",
+   "en": "central heating boiler",
+   "example": {
+    "nl": "De cv-ketel maakt een raar geluid.",
+    "en": "The boiler is making a strange noise."
+   },
+   "fa": "پکیج"
+  },
+  {
+   "id": "l-schimmel",
+   "lemma": "schimmel",
+   "pos": "noun",
+   "article": "de",
+   "plural": "schimmels",
+   "en": "mould",
+   "example": {
+    "nl": "Op de muur zit zwarte schimmel.",
+    "en": "There is black mould on the wall."
+   },
+   "fa": "کپک"
+  },
+  {
+   "id": "l-vocht",
+   "lemma": "vocht",
+   "pos": "noun",
+   "article": "het",
+   "en": "damp, moisture",
+   "example": {
+    "nl": "Door het vocht ruikt de kamer niet fris.",
+    "en": "Because of the damp the room doesn't smell fresh."
+   },
+   "fa": "رطوبت"
+  },
+  {
+   "id": "l-plafond",
+   "lemma": "plafond",
+   "pos": "noun",
+   "article": "het",
+   "plural": "plafonds",
+   "en": "ceiling",
+   "example": {
+    "nl": "Het water komt door het plafond.",
+    "en": "The water comes through the ceiling."
+   },
+   "fa": "سقف"
+  },
+  {
+   "id": "l-vloer",
+   "lemma": "vloer",
+   "pos": "noun",
+   "article": "de",
+   "plural": "vloeren",
+   "en": "floor",
+   "example": {
+    "nl": "De vloer in de gang is nat.",
+    "en": "The floor in the hall is wet."
+   },
+   "fa": "کف"
+  },
+  {
+   "id": "l-dak",
+   "lemma": "dak",
+   "pos": "noun",
+   "article": "het",
+   "plural": "daken",
+   "en": "roof",
+   "example": {
+    "nl": "Na de storm was het dak beschadigd.",
+    "en": "After the storm the roof was damaged."
+   },
+   "fa": "بام"
+  },
+  {
+   "id": "l-slot",
+   "lemma": "slot",
+   "pos": "noun",
+   "article": "het",
+   "plural": "sloten",
+   "en": "lock",
+   "example": {
+    "nl": "Het slot van de voordeur is stuk.",
+    "en": "The front door lock is broken."
+   },
+   "fa": "قفل"
+  },
+  {
+   "id": "l-loodgieter",
+   "lemma": "loodgieter",
+   "pos": "noun",
+   "article": "de",
+   "plural": "loodgieters",
+   "en": "plumber",
+   "example": {
+    "nl": "De loodgieter komt morgenochtend.",
+    "en": "The plumber is coming tomorrow morning."
+   },
+   "fa": "لوله‌کش"
+  },
+  {
+   "id": "l-reparatie",
+   "lemma": "reparatie",
+   "pos": "noun",
+   "article": "de",
+   "plural": "reparaties",
+   "en": "repair",
+   "example": {
+    "nl": "De reparatie is gratis voor de huurder.",
+    "en": "The repair is free for the tenant."
+   },
+   "fa": "تعمیر"
+  },
+  {
+   "id": "l-onderhoud",
+   "lemma": "onderhoud",
+   "pos": "noun",
+   "article": "het",
+   "en": "maintenance",
+   "example": {
+    "nl": "In mei is er onderhoud aan de lift.",
+    "en": "There is maintenance on the lift in May."
+   },
+   "fa": "نگهداری"
+  },
+  {
+   "id": "l-klus",
+   "lemma": "klus",
+   "pos": "noun",
+   "article": "de",
+   "plural": "klussen",
+   "en": "job, odd job",
+   "example": {
+    "nl": "Een lamp vervangen is een kleine klus.",
+    "en": "Changing a light bulb is a small job."
+   },
+   "fa": "کار کوچک (خانه)"
+  },
+  {
+   "id": "l-verantwoordelijk",
+   "lemma": "verantwoordelijk",
+   "pos": "adj",
+   "en": "responsible",
+   "example": {
+    "nl": "De verhuurder is verantwoordelijk voor de cv-ketel.",
+    "en": "The landlord is responsible for the boiler."
+   },
+   "fa": "مسئول"
+  },
+  {
+   "id": "l-ventilatie",
+   "lemma": "ventilatie",
+   "pos": "noun",
+   "article": "de",
+   "en": "ventilation",
+   "example": {
+    "nl": "Zonder ventilatie krijg je sneller schimmel.",
+    "en": "Without ventilation you get mould more quickly."
+   },
+   "fa": "تهویه"
+  },
+  {
+   "id": "l-huurcommissie",
+   "lemma": "huurcommissie",
+   "pos": "noun",
+   "article": "de",
+   "en": "rent tribunal",
+   "example": {
+    "nl": "De huurcommissie helpt bij ruzie over de huur.",
+    "en": "The rent tribunal helps with disputes about rent."
+   },
+   "fa": "کمیسیون اجاره"
+  },
+  {
+   "id": "l-last-hebben-van",
+   "lemma": "last hebben van",
+   "pos": "phrase",
+   "en": "to suffer from, be bothered by",
+   "example": {
+    "nl": "We hebben last van het vocht.",
+    "en": "We're bothered by the damp."
+   },
+   "fa": "اذیت شدن از"
+  },
+  {
+   "id": "l-in-orde",
+   "lemma": "in orde",
+   "pos": "phrase",
+   "en": "in order, fine",
+   "example": {
+    "nl": "Is alles nu in orde?",
+    "en": "Is everything in order now?"
+   },
+   "fa": "درست و مرتب"
+  }
+ ],
+ "grammar": [
+  {
+   "id": "g-rel",
+   "tag": "relativeClause",
+   "title": "Relative clauses: die, dat and waar",
+   "explanation": "A relative clause gives more information about a noun. The relative word follows the noun and the conjugated verb goes to the **end**.\n\n- **die** for *de*-words and all plurals: *de kraan **die** lekt*, *de ramen **die** open staan*.\n- **dat** for singular *het*-words: *het raam **dat** niet sluit*.\n- With a preposition and a **thing**, use **waar** + preposition: *de douche **waaronder** het lek zit*, *het probleem **waarover** ik belde*. In speech the preposition often moves back: *het probleem **waar** ik **over** belde*.\n- With a preposition and a **person**, use preposition + **wie**: *de man **met wie** ik sprak*.\n- **waar** alone refers to a place: *het huis **waar** we wonen*.\n\nPut the clause straight after its noun, with a comma after it if the sentence continues: *De loodgieter **die** gisteren kwam, was aardig.* The main verb (*was*) then follows the comma.",
+   "examples": [
+    {
+     "nl": "De kraan die lekt, is al oud.",
+     "en": "The tap that leaks is already old."
+    },
+    {
+     "nl": "Het raam dat niet sluit, zit in de slaapkamer.",
+     "en": "The window that doesn't close is in the bedroom."
+    },
+    {
+     "nl": "De loodgieter die morgen komt, heet Kees.",
+     "en": "The plumber who is coming tomorrow is called Kees."
+    },
+    {
+     "nl": "De man met wie ik sprak, was vriendelijk.",
+     "en": "The man I spoke to was friendly."
+    },
+    {
+     "nl": "Dit is de reparatie waarover ik belde.",
+     "en": "This is the repair I called about."
+    }
+   ],
+   "commonErrors": [
+    {
+     "wrong": "Het huis die wij huren, is klein.",
+     "right": "Het huis dat wij huren, is klein.",
+     "why": "huis is a het-word, so dat."
+    },
+    {
+     "wrong": "De kraan die lekt al een week, is oud.",
+     "right": "De kraan die al een week lekt, is oud.",
+     "why": "The verb goes to the end of the relative clause."
+    },
+    {
+     "wrong": "De man met die ik sprak, was aardig.",
+     "right": "De man met wie ik sprak, was aardig.",
+     "why": "After a preposition, a person takes wie."
+    }
+   ],
+   "fa": "فارسی فقط «که» دارد. In Dutch choose die or dat from the gender of the noun."
+  },
+  {
+   "id": "g-erprep",
+   "tag": "erPreposition",
+   "title": "er + preposition: erop, ermee, er ... aan",
+   "explanation": "Dutch does not normally say *op het* or *met het* about a thing. Instead it uses **er** + preposition: *op het* → **erop**, *met het* → **ermee**, *aan het* → **eraan**, *van het* → **ervan**, *in het* → **erin**, *tot* → **ertoe**, *met* → **mee**.\n\nIf other words stand between them, **er** comes early (right after the verb or the subject) and the preposition near the end: *Ik heb **er** veel last **van**.* *We wachten **er** al een week **op**.*\n\nWithin one short sentence they may stand together: *Kijk ernaar.*\n\nFor a question, use **waar** + preposition: *Waar wacht u **op**?* For a person, keep the preposition and a pronoun: *Ik wacht op **hem**.*\n\n**er** can also point forward to a clause: *Ik reken **erop** dat u morgen komt.* *Ik ben **er** niet tevreden **over**.*",
+   "examples": [
+    {
+     "nl": "De kraan is stuk. Ik kan er niets mee.",
+     "en": "The tap is broken. I can't do anything with it."
+    },
+    {
+     "nl": "We wachten er al een week op.",
+     "en": "We've been waiting for it for a week."
+    },
+    {
+     "nl": "Er zit schimmel op de muur, en we hebben er last van.",
+     "en": "There's mould on the wall, and it bothers us."
+    },
+    {
+     "nl": "Ik reken erop dat u vandaag komt.",
+     "en": "I'm counting on you coming today."
+    },
+    {
+     "nl": "Waar wacht u op?",
+     "en": "What are you waiting for?"
+    }
+   ],
+   "commonErrors": [
+    {
+     "wrong": "Ik heb last van het. (the mould)",
+     "right": "Ik heb er last van.",
+     "why": "For things use er + preposition, not preposition + het."
+    },
+    {
+     "wrong": "Wij wachten erop al een week.",
+     "right": "Wij wachten er al een week op.",
+     "why": "When there are other words, split er and op."
+    },
+    {
+     "wrong": "Op wat wacht u?",
+     "right": "Waar wacht u op?",
+     "why": "Ask with waar + preposition."
+    }
+   ]
+  }
+ ],
+ "dialogue": {
+  "id": "d-main",
+  "title": "A call about a leak",
+  "setting": "Sara calls the housing corporation about water coming from the shower.",
+  "speakers": [
+   {
+    "name": "Medewerker",
+    "role": "employee of the housing association",
+    "voice": "male"
+   },
+   {
+    "name": "Sara",
+    "role": "tenant",
+    "voice": "female"
+   }
+  ],
+  "lines": [
+   {
+    "speaker": "Medewerker",
+    "nl": "Woningcorporatie De Linde, goedemorgen.",
+    "en": "De Linde housing association, good morning."
+   },
+   {
+    "speaker": "Sara",
+    "nl": "Goedemorgen. Ik bel over een lekkage in onze badkamer.",
+    "en": "Good morning. I'm calling about a leak in our bathroom."
+   },
+   {
+    "speaker": "Medewerker",
+    "nl": "Wat vervelend. Mag ik uw adres?",
+    "en": "How annoying. May I have your address?"
+   },
+   {
+    "speaker": "Sara",
+    "nl": "Kanaalstraat twaalf, in Utrecht. Wij zijn de huurders.",
+    "en": "Twelve Kanaalstraat, in Utrecht. We're the tenants."
+   },
+   {
+    "speaker": "Medewerker",
+    "nl": "Waar komt het water precies vandaan?",
+    "en": "Where exactly is the water coming from?"
+   },
+   {
+    "speaker": "Sara",
+    "nl": "Van onder de douche. Er ligt water op de vloer in de gang.",
+    "en": "From under the shower. There's water on the floor in the hall."
+   },
+   {
+    "speaker": "Medewerker",
+    "nl": "Sinds wanneer hebt u dat probleem?",
+    "en": "Since when have you had this problem?"
+   },
+   {
+    "speaker": "Sara",
+    "nl": "Sinds gisteravond. We kunnen de douche niet meer gebruiken.",
+    "en": "Since last night. We can't use the shower any more."
+   },
+   {
+    "speaker": "Medewerker",
+    "nl": "Hebt u de hoofdkraan al dichtgedraaid?",
+    "en": "Have you turned off the main tap?"
+   },
+   {
+    "speaker": "Sara",
+    "nl": "Nee, waar zit die?",
+    "en": "No, where is it?"
+   },
+   {
+    "speaker": "Medewerker",
+    "nl": "Meestal in de meterkast, naast de voordeur. Draait u die even dicht.",
+    "en": "Usually in the meter cupboard, next to the front door. Please turn it off."
+   },
+   {
+    "speaker": "Sara",
+    "nl": "Oké. Komt er vandaag nog iemand?",
+    "en": "OK. Is someone coming today?"
+   },
+   {
+    "speaker": "Medewerker",
+    "nl": "Ik stuur een loodgieter die vanmiddag tussen twee en vier kan.",
+    "en": "I'll send a plumber who can come this afternoon between two and four."
+   },
+   {
+    "speaker": "Sara",
+    "nl": "Fijn. Moeten we daarvoor betalen?",
+    "en": "Good. Do we have to pay for it?"
+   },
+   {
+    "speaker": "Medewerker",
+    "nl": "Nee, deze reparatie is voor ons. Daar hoeft u niet voor te betalen.",
+    "en": "No, this repair is on us. You don't have to pay for it."
+   },
+   {
+    "speaker": "Sara",
+    "nl": "En op de muur zit ook schimmel. Kan hij daar ook naar kijken?",
+    "en": "There's mould on the wall too. Can they look at that as well?"
+   },
+   {
+    "speaker": "Medewerker",
+    "nl": "Ik zet het erbij. Hij kijkt er zeker naar.",
+    "en": "I'll add it. They'll definitely look at it."
+   },
+   {
+    "speaker": "Sara",
+    "nl": "Dank u wel. Dan wacht ik op hem.",
+    "en": "Thank you. I'll wait for them then."
+   }
+  ],
+  "questions": [
+   {
+    "id": "q1",
+    "question": "What is the problem?",
+    "options": [
+     "A broken window",
+     "A leak in the bathroom",
+     "A lost key"
+    ],
+    "correct": 1
+   },
+   {
+    "id": "q2",
+    "question": "Since when?",
+    "options": [
+     "Last week",
+     "Since last night",
+     "Since this morning"
+    ],
+    "correct": 1
+   },
+   {
+    "id": "q3",
+    "question": "Where is the main tap usually?",
+    "options": [
+     "In the meter cupboard",
+     "Under the shower",
+     "On the roof"
+    ],
+    "correct": 0
+   },
+   {
+    "id": "q4",
+    "question": "Who pays for the repair?",
+    "options": [
+     "Sara",
+     "The housing association",
+     "The plumber"
+    ],
+    "correct": 1
+   }
+  ]
+ },
+ "readings": [
+  {
+   "id": "r-brief",
+   "title": "Maintenance in your building",
+   "genre": "letter",
+   "text": "Beste bewoners van de Kanaalstraat,\n\nIn de week van 8 tot en met 12 februari doen wij onderhoud aan de badkamers in uw gebouw. Een loodgieter die voor ons werkt, controleert bij elke woning de douche, de kraan en de afvoer. Als er iets kapot is, repareert hij het meteen. Dat kost u niets.\n\nDe ventilatie in de badkamer vervangen wij ook. Veel huurders hebben last van vocht en schimmel, en met de nieuwe ventilatie wordt dat minder.\n\nWat moet u zelf doen? Zorg dat er iemand thuis is op de dag die u op de kaart hieronder ziet. Kunt u dan niet? Bel ons dan voor 1 februari om een andere dag te kiezen. Haal ook de spullen weg die onder de wasbak staan, zodat de loodgieter erbij kan.\n\nHet water gaat die dag ongeveer twee uur uit. Zet daarom van tevoren een paar flessen water klaar.\n\nZiet u zelf schimmel of een lekkage? Wacht dan niet tot februari, maar meld het meteen via onze website. Bij een probleem dat dringend is, zoals een kapotte leiding, kunt u ons ook in het weekend bellen.\n\nHebt u vragen? U kunt ons bereiken van maandag tot en met vrijdag van 9 tot 17 uur.\n\nMet vriendelijke groet,\nWoningcorporatie De Linde",
+   "questions": [
+    {
+     "id": "q1",
+     "question": "What will the plumber check?",
+     "options": [
+      "The roof and windows",
+      "The shower, tap and drain",
+      "Only the heating"
+     ],
+     "correct": 1
+    },
+    {
+     "id": "q2",
+     "question": "Why is the ventilation being replaced?",
+     "options": [
+      "Because of the noise",
+      "To reduce damp and mould",
+      "Because tenants asked for new doors"
+     ],
+     "correct": 1
+    },
+    {
+     "id": "q3",
+     "question": "What should you do if you cannot be home?",
+     "options": [
+      "Call before 1 February",
+      "Leave the key with a neighbour",
+      "Do nothing"
+     ],
+     "correct": 0
+    },
+    {
+     "id": "q4",
+     "question": "What happens to the water?",
+     "options": [
+      "It is off for about two hours",
+      "It is off the whole week",
+      "It becomes cold"
+     ],
+     "correct": 0
+    }
+   ],
+   "glossary": [
+    {
+     "nl": "de bewoner",
+     "en": "resident"
+    },
+    {
+     "nl": "tot en met",
+     "en": "up to and including"
+    },
+    {
+     "nl": "het gebouw",
+     "en": "building"
+    },
+    {
+     "nl": "meteen",
+     "en": "immediately"
+    },
+    {
+     "nl": "de spullen",
+     "en": "things, stuff"
+    },
+    {
+     "nl": "de wasbak",
+     "en": "washbasin"
+    },
+    {
+     "nl": "zodat",
+     "en": "so that"
+    },
+    {
+     "nl": "ongeveer",
+     "en": "about"
+    },
+    {
+     "nl": "klaarzetten",
+     "en": "to get ready"
+    },
+    {
+     "nl": "erbij kunnen",
+     "en": "to be able to get to it"
+    },
+    {
+     "nl": "de leiding",
+     "en": "pipe"
+    }
+   ]
+  }
+ ],
+ "writing": [
+  {
+   "id": "w-schimmel",
+   "prompt": "Write an e-mail to your landlord about mould in your bedroom. Ask for a repair.",
+   "register": "formal",
+   "minWords": 70,
+   "maxWords": 120,
+   "contentPoints": [
+    "Say what the problem is and where",
+    "Say since when and what you have tried",
+    "Explain why it bothers you",
+    "Ask for an appointment"
+   ],
+   "modelAnswer": "Geachte heer Bakker,\n\nWij huren de woning aan de Kanaalstraat 12. Sinds drie weken zit er zwarte schimmel op de muur in de slaapkamer. Ik heb de muur schoongemaakt en elke dag het raam opengezet, maar de schimmel komt steeds terug. Wij hebben er veel last van, want de kamer ruikt niet fris. Kunt u iemand sturen die ernaar kijkt? Ik ben op dinsdag en donderdag thuis.\n\nMet vriendelijke groet,\nAli Ahmadi",
+   "targetTags": [
+    "relativeClause",
+    "erPreposition",
+    "politeRegister"
+   ],
+   "promptNl": "Schrijf een e-mail aan de verhuurder."
+  }
+ ],
+ "roleplay": {
+  "id": "rp-loodgieter",
+  "setting": "The plumber arrives at your home.",
+  "learnerRole": "A tenant with a problem",
+  "partnerRole": "Kees, the plumber",
+  "goals": [
+   "Explain the problem",
+   "Say since when it has been there",
+   "Ask what happens next"
+  ],
+  "script": [
+   {
+    "partner": "Goedemiddag, ik ben Kees, de loodgieter. Wat is het probleem?",
+    "partnerEn": "Good afternoon, I'm Kees, the plumber. What's the problem?",
+    "expected": [
+     "Er is een lekkage onder de douche.",
+     "De douche lekt. Er ligt water op de vloer."
+    ],
+    "hintEn": "Describe the leak."
+   },
+   {
+    "partner": "Sinds wanneer lekt het?",
+    "partnerEn": "Since when has it been leaking?",
+    "expected": [
+     "Sinds gisteravond.",
+     "Het lekt al sinds gisteren."
+    ],
+    "hintEn": "Say since when."
+   },
+   {
+    "partner": "Hebt u de douche daarna nog gebruikt?",
+    "partnerEn": "Have you used the shower since?",
+    "expected": [
+     "Nee, we hebben hem niet meer gebruikt.",
+     "Nee, we gebruiken hem niet meer."
+    ],
+    "hintEn": "Say no."
+   },
+   {
+    "partner": "Ik zie het al. De afvoer die onder de vloer zit, is kapot.",
+    "partnerEn": "I see it. The drain under the floor is broken.",
+    "expected": [
+     "Kunt u die vandaag nog repareren?",
+     "Kunt u hem vandaag repareren?"
+    ],
+    "hintEn": "Ask if it can be fixed today."
+   },
+   {
+    "partner": "Nee, ik moet een nieuw stuk bestellen. Ik kom donderdag terug.",
+    "partnerEn": "No, I need to order a new part. I'll be back on Thursday.",
+    "expected": [
+     "Kunnen we tot donderdag douchen?",
+     "Kunnen we de douche tot donderdag gebruiken?"
+    ],
+    "hintEn": "Ask about using the shower."
+   },
+   {
+    "partner": "Liever niet. Hebt u er verder nog vragen over?",
+    "partnerEn": "Better not. Do you have any other questions about it?",
+    "expected": [
+     "Ja, op de muur zit ook schimmel.",
+     "Ja, kunt u ook naar de schimmel kijken?"
+    ],
+    "hintEn": "Mention the mould."
+   },
+   {
+    "partner": "Daar kijk ik donderdag naar. Tot dan!",
+    "partnerEn": "I'll look at it on Thursday. See you then!",
+    "expected": [
+     "Dank u wel, tot donderdag.",
+     "Fijn, tot donderdag."
+    ],
+    "hintEn": "Say goodbye."
+   }
+  ]
+ },
+ "exercises": [
+  {
+   "id": "x01",
+   "kind": "listenChoose",
+   "skill": "listening",
+   "tags": [
+    "prepositions"
+   ],
+   "prompt": "Listen and answer the question.",
+   "audioText": "Er ligt water op de vloer in de gang, want het water komt van onder de douche.",
+   "question": "Where does the water come from?",
+   "options": [
+    "The kitchen tap",
+    "Under the shower",
+    "The roof"
+   ],
+   "correct": 1
+  },
+  {
+   "id": "x02",
+   "kind": "gapFill",
+   "skill": "grammar",
+   "tags": [
+    "relativeClause"
+   ],
+   "prompt": "Fill in the gap.",
+   "text": "Ik stuur een loodgieter ___ vanmiddag kan.",
+   "gaps": [
+    [
+     "die"
+    ]
+   ]
+  },
+  {
+   "id": "x03",
+   "kind": "gapFill",
+   "skill": "grammar",
+   "tags": [
+    "erPreposition"
+   ],
+   "prompt": "Fill in the gap.",
+   "text": "Ja, op de muur zit schimmel. Kan hij ___ ook naar kijken?",
+   "gaps": [
+    [
+     "daar",
+     "er"
+    ]
+   ]
+  },
+  {
+   "id": "x04",
+   "kind": "gapFill",
+   "skill": "grammar",
+   "tags": [
+    "wordChoice"
+   ],
+   "prompt": "Fill in the gap.",
+   "text": "Hebt u de hoofdkraan al ___?",
+   "gaps": [
+    [
+     "dichtgedraaid"
+    ]
+   ],
+   "hint": "turned off (dichtdraaien)"
+  },
+  {
+   "id": "x05",
+   "kind": "dictation",
+   "skill": "listening",
+   "tags": [
+    "questions"
+   ],
+   "prompt": "Listen and type what you hear.",
+   "audioText": "Sinds wanneer hebt u dat probleem?",
+   "answers": [
+    "Sinds wanneer hebt u dat probleem?"
+   ]
+  },
+  {
+   "id": "x06",
+   "kind": "multipleChoice",
+   "skill": "reading",
+   "tags": [
+    "wordChoice"
+   ],
+   "prompt": "Choose the best answer.",
+   "question": "'Deze reparatie is voor ons.' What does the employee mean?",
+   "options": [
+    "The association pays.",
+    "The association does not do this.",
+    "You must pay half."
+   ],
+   "correct": 0
+  },
+  {
+   "id": "x07",
+   "kind": "wordOrder",
+   "skill": "grammar",
+   "tags": [
+    "erPreposition",
+    "separable"
+   ],
+   "prompt": "Put the words in the right order.",
+   "tiles": [
+    "Hij",
+    "kijkt",
+    "er",
+    "zeker",
+    "naar."
+   ],
+   "en": "He will definitely look at it.",
+   "answers": [
+    "Hij kijkt er zeker naar."
+   ]
+  },
+  {
+   "id": "x08",
+   "kind": "gapFill",
+   "skill": "grammar",
+   "tags": [
+    "wordChoice"
+   ],
+   "prompt": "Fill in the gap.",
+   "text": "De ___ is verstopt: het water loopt niet weg.",
+   "gaps": [
+    [
+     "afvoer",
+     "gootsteen"
+    ]
+   ]
+  },
+  {
+   "id": "x09",
+   "kind": "gapFill",
+   "skill": "grammar",
+   "tags": [
+    "wordChoice"
+   ],
+   "prompt": "Fill in the gap.",
+   "text": "Wij zijn de huurders en meneer Bakker is de ___.",
+   "gaps": [
+    [
+     "verhuurder"
+    ]
+   ],
+   "hint": "landlord"
+  },
+  {
+   "id": "x10",
+   "kind": "dictation",
+   "skill": "listening",
+   "tags": [
+    "wordChoice"
+   ],
+   "prompt": "Listen and type what you hear.",
+   "audioText": "Als we verhuizen, krijgen we de borg terug.",
+   "answers": [
+    "Als we verhuizen, krijgen we de borg terug."
+   ]
+  },
+  {
+   "id": "x11",
+   "kind": "multipleChoice",
+   "skill": "reading",
+   "tags": [
+    "wordChoice"
+   ],
+   "prompt": "Choose the best answer.",
+   "question": "Which person fixes a leaking tap?",
+   "options": [
+    "de loodgieter",
+    "de huurder",
+    "de apotheker"
+   ],
+   "correct": 0
+  },
+  {
+   "id": "x12",
+   "kind": "multipleChoice",
+   "skill": "reading",
+   "tags": [
+    "wordChoice"
+   ],
+   "prompt": "Choose the best answer.",
+   "question": "What does 'de opzegtermijn is één maand' mean?",
+   "options": [
+    "You pay one month extra.",
+    "You must give one month's notice.",
+    "The contract lasts one month."
+   ],
+   "correct": 1
+  },
+  {
+   "id": "x13",
+   "kind": "translate",
+   "skill": "writing",
+   "tags": [
+    "wordChoice"
+   ],
+   "prompt": "Translate into Dutch.",
+   "en": "The heating is broken.",
+   "answers": [
+    "De verwarming is kapot.",
+    "De verwarming is stuk.",
+    "De verwarming doet het niet."
+   ]
+  },
+  {
+   "id": "x14",
+   "kind": "minimalPair",
+   "skill": "listening",
+   "tags": [
+    "pronunciation"
+   ],
+   "prompt": "Which word do you hear?",
+   "pair": [
+    "dak",
+    "tak"
+   ],
+   "say": 0,
+   "focus": "d versus t at the start"
+  },
+  {
+   "id": "x15",
+   "kind": "minimalPair",
+   "skill": "listening",
+   "tags": [
+    "pronunciation"
+   ],
+   "prompt": "Which word do you hear?",
+   "pair": [
+    "raam",
+    "ram"
+   ],
+   "say": 0,
+   "focus": "long aa vs short a"
+  },
+  {
+   "id": "x16",
+   "kind": "minimalPair",
+   "skill": "listening",
+   "tags": [
+    "pronunciation"
+   ],
+   "prompt": "Which word do you hear?",
+   "pair": [
+    "muur",
+    "moer"
+   ],
+   "say": 1,
+   "focus": "uu vs oe"
+  },
+  {
+   "id": "x17",
+   "kind": "gapFill",
+   "skill": "grammar",
+   "tags": [
+    "relativeClause",
+    "article"
+   ],
+   "prompt": "Fill in the gap.",
+   "text": "Het raam ___ niet goed sluit, zit in de slaapkamer.",
+   "gaps": [
+    [
+     "dat"
+    ]
+   ]
+  },
+  {
+   "id": "x18",
+   "kind": "gapFill",
+   "skill": "grammar",
+   "tags": [
+    "relativeClause"
+   ],
+   "prompt": "Fill in the gap.",
+   "text": "De kraan ___ lekt, is al heel oud.",
+   "gaps": [
+    [
+     "die"
+    ]
+   ]
+  },
+  {
+   "id": "x19",
+   "kind": "gapFill",
+   "skill": "grammar",
+   "tags": [
+    "relativeClause",
+    "plural"
+   ],
+   "prompt": "Fill in the gap.",
+   "text": "De huurders ___ last hebben van schimmel, kunnen ons bellen.",
+   "gaps": [
+    [
+     "die"
+    ]
+   ]
+  },
+  {
+   "id": "x20",
+   "kind": "gapFill",
+   "skill": "grammar",
+   "tags": [
+    "relativeClause",
+    "prepositions"
+   ],
+   "prompt": "Fill in the gap.",
+   "text": "De man met ___ ik sprak, was heel vriendelijk.",
+   "gaps": [
+    [
+     "wie"
+    ]
+   ]
+  },
+  {
+   "id": "x21",
+   "kind": "gapFill",
+   "skill": "grammar",
+   "tags": [
+    "relativeClause"
+   ],
+   "prompt": "Fill in the gap.",
+   "text": "Dit is het huis ___ wij tien jaar hebben gewoond.",
+   "gaps": [
+    [
+     "waar",
+     "waarin"
+    ]
+   ]
+  },
+  {
+   "id": "x22",
+   "kind": "gapFill",
+   "skill": "grammar",
+   "tags": [
+    "erPreposition",
+    "prepositions"
+   ],
+   "prompt": "Fill in the gap.",
+   "text": "Waar is de sleutel? Ik zoek ___ al een uur naar.",
+   "gaps": [
+    [
+     "er",
+     "daar"
+    ]
+   ]
+  },
+  {
+   "id": "x23",
+   "kind": "gapFill",
+   "skill": "grammar",
+   "tags": [
+    "erPreposition"
+   ],
+   "prompt": "Fill in the gap.",
+   "text": "We hebben vocht in huis en we hebben er veel last ___.",
+   "gaps": [
+    [
+     "van"
+    ]
+   ]
+  },
+  {
+   "id": "x24",
+   "kind": "wordOrder",
+   "skill": "grammar",
+   "tags": [
+    "relativeClause",
+    "verbFinal"
+   ],
+   "prompt": "Put the words in the right order.",
+   "tiles": [
+    "Ik",
+    "zoek",
+    "iemand",
+    "die",
+    "onze",
+    "douche",
+    "repareert."
+   ],
+   "en": "I'm looking for someone who repairs our shower.",
+   "answers": [
+    "Ik zoek iemand die onze douche repareert."
+   ]
+  },
+  {
+   "id": "x25",
+   "kind": "wordOrder",
+   "skill": "grammar",
+   "tags": [
+    "relativeClause",
+    "verbFinal"
+   ],
+   "prompt": "Put the words in the right order.",
+   "tiles": [
+    "Het",
+    "slot",
+    "dat",
+    "kapot",
+    "is,",
+    "zit",
+    "in",
+    "de",
+    "voordeur."
+   ],
+   "en": "The lock that is broken is in the front door.",
+   "answers": [
+    "Het slot dat kapot is, zit in de voordeur."
+   ]
+  },
+  {
+   "id": "x26",
+   "kind": "wordOrder",
+   "skill": "grammar",
+   "tags": [
+    "erPreposition"
+   ],
+   "prompt": "Put the words in the right order.",
+   "tiles": [
+    "We",
+    "wachten",
+    "er",
+    "al",
+    "een",
+    "week",
+    "op."
+   ],
+   "en": "We've been waiting for it for a week.",
+   "answers": [
+    "We wachten er al een week op."
+   ]
+  },
+  {
+   "id": "x27",
+   "kind": "wordOrder",
+   "skill": "grammar",
+   "tags": [
+    "erPreposition",
+    "modalInf"
+   ],
+   "prompt": "Put the words in the right order.",
+   "tiles": [
+    "Ik",
+    "kan",
+    "er",
+    "niets",
+    "mee",
+    "doen."
+   ],
+   "en": "I can't do anything with it.",
+   "answers": [
+    "Ik kan er niets mee doen."
+   ]
+  },
+  {
+   "id": "x28",
+   "kind": "wordOrder",
+   "skill": "grammar",
+   "tags": [
+    "erPreposition",
+    "questions"
+   ],
+   "prompt": "Put the words in the right order.",
+   "tiles": [
+    "Waar",
+    "wacht",
+    "u",
+    "nog",
+    "op?"
+   ],
+   "en": "What are you still waiting for?",
+   "answers": [
+    "Waar wacht u nog op?"
+   ]
+  },
+  {
+   "id": "x29",
+   "kind": "wordOrder",
+   "skill": "grammar",
+   "tags": [
+    "relativeClause",
+    "prepositions"
+   ],
+   "prompt": "Put the words in the right order.",
+   "tiles": [
+    "Dit",
+    "is",
+    "de",
+    "reparatie",
+    "waarover",
+    "ik",
+    "belde."
+   ],
+   "en": "This is the repair I called about.",
+   "answers": [
+    "Dit is de reparatie waarover ik belde."
+   ]
+  },
+  {
+   "id": "x30",
+   "kind": "transform",
+   "skill": "grammar",
+   "tags": [
+    "relativeClause"
+   ],
+   "prompt": "Join with 'die'. Start with 'De loodgieter'.",
+   "source": "De loodgieter is aardig. De loodgieter komt morgen.",
+   "answers": [
+    "De loodgieter die morgen komt, is aardig."
+   ]
+  },
+  {
+   "id": "x31",
+   "kind": "transform",
+   "skill": "grammar",
+   "tags": [
+    "relativeClause",
+    "article"
+   ],
+   "prompt": "Join with 'dat'. Start with 'Het dak'.",
+   "source": "Het dak is beschadigd. Wij moeten het dak repareren.",
+   "answers": [
+    "Het dak dat wij moeten repareren, is beschadigd.",
+    "Het dak dat we moeten repareren, is beschadigd.",
+    "Het dak dat wij repareren moeten, is beschadigd."
+   ]
+  },
+  {
+   "id": "x32",
+   "kind": "transform",
+   "skill": "grammar",
+   "tags": [
+    "erPreposition"
+   ],
+   "prompt": "Replace 'van de schimmel' with er ... van.",
+   "source": "Ik heb veel last van de schimmel.",
+   "answers": [
+    "Ik heb er veel last van."
+   ]
+  },
+  {
+   "id": "x33",
+   "kind": "transform",
+   "skill": "grammar",
+   "tags": [
+    "erPreposition"
+   ],
+   "prompt": "Replace 'op de loodgieter' with 'op hem'.",
+   "source": "Wij wachten op de loodgieter.",
+   "answers": [
+    "Wij wachten op hem.",
+    "We wachten op hem."
+   ]
+  },
+  {
+   "id": "x34",
+   "kind": "transform",
+   "skill": "grammar",
+   "tags": [
+    "erPreposition",
+    "questions"
+   ],
+   "prompt": "Make a question that asks about 'op de reparatie'. Keep u.",
+   "source": "U wacht op de reparatie.",
+   "answers": [
+    "Waar wacht u op?",
+    "Waarop wacht u?"
+   ]
+  },
+  {
+   "id": "x35",
+   "kind": "transform",
+   "skill": "grammar",
+   "tags": [
+    "erPreposition"
+   ],
+   "prompt": "Replace 'met de kapotte kraan' with ermee. Start with 'Ik kan'.",
+   "source": "Ik kan niets doen met de kapotte kraan.",
+   "answers": [
+    "Ik kan er niets mee doen.",
+    "Ik kan er niets mee."
+   ]
+  },
+  {
+   "id": "x36",
+   "kind": "errorSpot",
+   "skill": "grammar",
+   "tags": [
+    "relativeClause",
+    "article"
+   ],
+   "prompt": "One part is wrong. Write the correct sentence.",
+   "sentence": "Het huis die wij huren, is klein.",
+   "wrong": "die",
+   "answers": [
+    "Het huis dat wij huren, is klein."
+   ],
+   "why": "huis is a het-word."
+  },
+  {
+   "id": "x37",
+   "kind": "errorSpot",
+   "skill": "grammar",
+   "tags": [
+    "relativeClause",
+    "verbFinal"
+   ],
+   "prompt": "One part is wrong. Write the correct sentence.",
+   "sentence": "De buurman die woont boven ons, is aardig.",
+   "wrong": "woont boven ons",
+   "answers": [
+    "De buurman die boven ons woont, is aardig."
+   ],
+   "why": "The verb goes to the end of the relative clause."
+  },
+  {
+   "id": "x38",
+   "kind": "errorSpot",
+   "skill": "grammar",
+   "tags": [
+    "relativeClause"
+   ],
+   "prompt": "One part is wrong. Write the correct sentence.",
+   "sentence": "De vrouw met die ik belde, was vriendelijk.",
+   "wrong": "met die",
+   "answers": [
+    "De vrouw met wie ik belde, was vriendelijk."
+   ],
+   "why": "A person after a preposition takes wie."
+  },
+  {
+   "id": "x39",
+   "kind": "errorSpot",
+   "skill": "grammar",
+   "tags": [
+    "erPreposition"
+   ],
+   "prompt": "One part is wrong. Write the correct sentence.",
+   "sentence": "Er zit schimmel op de muur en we hebben last van het.",
+   "wrong": "van het",
+   "answers": [
+    "Er zit schimmel op de muur en we hebben er last van."
+   ],
+   "why": "For a thing use er ... van."
+  },
+  {
+   "id": "x40",
+   "kind": "conjugate",
+   "skill": "grammar",
+   "tags": [
+    "perfectHebben",
+    "participle"
+   ],
+   "prompt": "Write the perfect form of the verb.",
+   "verb": "repareren",
+   "subject": "de loodgieter",
+   "tense": "perfect",
+   "sentence": "De loodgieter ___ de douche ___.",
+   "answers": [
+    "heeft gerepareerd",
+    "heeft ... gerepareerd"
+   ]
+  },
+  {
+   "id": "x41",
+   "kind": "conjugate",
+   "skill": "grammar",
+   "tags": [
+    "imperfect"
+   ],
+   "prompt": "Write the simple past form of the verb.",
+   "verb": "lekken",
+   "subject": "de kraan",
+   "tense": "imperfect",
+   "sentence": "De kraan ___ de hele nacht.",
+   "answers": [
+    "lekte"
+   ]
+  },
+  {
+   "id": "x42",
+   "kind": "conjugate",
+   "skill": "grammar",
+   "tags": [
+    "perfectHebben",
+    "participle"
+   ],
+   "prompt": "Write the perfect form of the verb.",
+   "verb": "vervangen",
+   "subject": "ze (plural)",
+   "tense": "perfect",
+   "sentence": "Ze ___ de ventilatie ___.",
+   "answers": [
+    "hebben vervangen",
+    "hebben ... vervangen"
+   ]
+  },
+  {
+   "id": "x43",
+   "kind": "conjugate",
+   "skill": "grammar",
+   "tags": [
+    "perfectHebben",
+    "participle"
+   ],
+   "prompt": "Write the perfect form of the verb.",
+   "verb": "opzeggen",
+   "subject": "wij",
+   "tense": "perfect",
+   "sentence": "Wij ___ de huur ___.",
+   "answers": [
+    "hebben opgezegd",
+    "hebben ... opgezegd"
+   ]
+  },
+  {
+   "id": "x44",
+   "kind": "listenChoose",
+   "skill": "listening",
+   "tags": [
+    "numbersTime"
+   ],
+   "prompt": "Listen and answer the question.",
+   "audioText": "De loodgieter komt donderdag tussen twee en vier uur.",
+   "question": "When does the plumber come?",
+   "options": [
+    "Thursday afternoon",
+    "Tuesday morning",
+    "Friday at four"
+   ],
+   "correct": 0
+  },
+  {
+   "id": "x45",
+   "kind": "listenChoose",
+   "skill": "listening",
+   "tags": [
+    "imperative"
+   ],
+   "prompt": "Listen and answer the question.",
+   "audioText": "Zet de verwarming uit en bel ons zodra u water ziet.",
+   "question": "What should you do when you see water?",
+   "options": [
+    "Call them",
+    "Open the window",
+    "Pay the rent"
+   ],
+   "correct": 0
+  },
+  {
+   "id": "x46",
+   "kind": "listenChoose",
+   "skill": "listening",
+   "tags": [
+    "relativeClause"
+   ],
+   "prompt": "Listen and answer the question.",
+   "audioText": "Haal de spullen weg die onder de wasbak staan.",
+   "question": "What must you remove?",
+   "options": [
+    "Things under the washbasin",
+    "The washbasin itself",
+    "Things on the roof"
+   ],
+   "correct": 0
+  },
+  {
+   "id": "x47",
+   "kind": "dictation",
+   "skill": "listening",
+   "tags": [
+    "relativeClause"
+   ],
+   "prompt": "Listen and type what you hear.",
+   "audioText": "De huurders die last hebben van vocht, krijgen nieuwe ventilatie.",
+   "answers": [
+    "De huurders die last hebben van vocht, krijgen nieuwe ventilatie."
+   ]
+  },
+  {
+   "id": "x48",
+   "kind": "dictation",
+   "skill": "listening",
+   "tags": [
+    "modalInf"
+   ],
+   "prompt": "Listen and type what you hear.",
+   "audioText": "Kunt u dan niet? Bel ons om een andere dag te kiezen.",
+   "answers": [
+    "Kunt u dan niet? Bel ons om een andere dag te kiezen.",
+    "Kunt u dan niet bel ons om een andere dag te kiezen."
+   ]
+  },
+  {
+   "id": "x49",
+   "kind": "multipleChoice",
+   "skill": "reading",
+   "tags": [
+    "wordChoice"
+   ],
+   "prompt": "Choose the best answer.",
+   "question": "'Dat kost u niets.' What does it mean?",
+   "options": [
+    "It is free for you.",
+    "You pay later.",
+    "It is expensive."
+   ],
+   "correct": 0
+  },
+  {
+   "id": "x50",
+   "kind": "translate",
+   "skill": "writing",
+   "tags": [
+    "relativeClause"
+   ],
+   "prompt": "Translate into Dutch.",
+   "en": "This is the tap that leaks.",
+   "answers": [
+    "Dit is de kraan die lekt."
+   ]
+  },
+  {
+   "id": "x51",
+   "kind": "translate",
+   "skill": "writing",
+   "tags": [
+    "erPreposition"
+   ],
+   "prompt": "Translate into Dutch.",
+   "en": "We are very bothered by it.",
+   "answers": [
+    "We hebben er veel last van.",
+    "Wij hebben er veel last van.",
+    "We hebben er erg veel last van.",
+    "Wij hebben er erg veel last van.",
+    "We hebben er heel veel last van.",
+    "Wij hebben er heel veel last van."
+   ]
+  },
+  {
+   "id": "x52",
+   "kind": "translate",
+   "skill": "writing",
+   "tags": [
+    "politeRegister",
+    "modalInf"
+   ],
+   "prompt": "Translate into Dutch.",
+   "en": "Can you send someone?",
+   "answers": [
+    "Kunt u iemand sturen?",
+    "Kun je iemand sturen?",
+    "Kan u iemand sturen?"
+   ]
+  },
+  {
+   "id": "x53",
+   "kind": "translate",
+   "skill": "writing",
+   "tags": [
+    "prepositions",
+    "numbersTime"
+   ],
+   "prompt": "Translate into Dutch.",
+   "en": "The mould has been there for two weeks.",
+   "answers": [
+    "De schimmel zit er al twee weken.",
+    "De schimmel zit daar al twee weken.",
+    "Er zit al twee weken schimmel.",
+    "De schimmel is er al twee weken."
+   ]
+  },
+  {
+   "id": "x54",
+   "kind": "translate",
+   "skill": "writing",
+   "tags": [
+    "perfectHebben"
+   ],
+   "prompt": "Translate into Dutch.",
+   "en": "The plumber has repaired the shower.",
+   "answers": [
+    "De loodgieter heeft de douche gerepareerd."
+   ]
+  },
+  {
+   "id": "x55",
+   "kind": "shadowing",
+   "skill": "speaking",
+   "tags": [
+    "relativeClause"
+   ],
+   "prompt": "Listen, then repeat aloud.",
+   "text": "De loodgieter die morgen komt, heet Kees.",
+   "en": "The plumber who is coming tomorrow is called Kees.",
+   "focus": "the ie and ei sounds"
+  },
+  {
+   "id": "x56",
+   "kind": "shadowing",
+   "skill": "speaking",
+   "tags": [
+    "erPreposition"
+   ],
+   "prompt": "Listen, then repeat aloud.",
+   "text": "We hebben er veel last van.",
+   "en": "It bothers us a lot.",
+   "focus": "short a in last, long ee in veel"
+  },
+  {
+   "id": "x57",
+   "kind": "shadowing",
+   "skill": "speaking",
+   "tags": [
+    "politeRegister"
+   ],
+   "prompt": "Listen, then repeat aloud.",
+   "text": "Ik bel over een lekkage in onze badkamer.",
+   "en": "I'm calling about a leak in our bathroom.",
+   "focus": "stress on lek-KA-ge, with a soft g like zh"
+  },
+  {
+   "id": "x58",
+   "kind": "shadowing",
+   "skill": "speaking",
+   "tags": [
+    "questions"
+   ],
+   "prompt": "Listen, then repeat aloud.",
+   "text": "Waar zit de hoofdkraan?",
+   "en": "Where is the main tap?",
+   "focus": "long oo and aa"
+  },
+  {
+   "id": "x59",
+   "kind": "speakAnswer",
+   "skill": "speaking",
+   "tags": [
+    "relativeClause"
+   ],
+   "prompt": "Answer the question aloud.",
+   "question": "Wat voor huis wilt u graag huren?",
+   "questionEn": "What kind of home would you like to rent?",
+   "answers": [
+    "Ik wil een huis huren dat niet te duur is.",
+    "Ik wil een woning die een tuin heeft."
+   ]
+  },
+  {
+   "id": "x60",
+   "kind": "speakAnswer",
+   "skill": "speaking",
+   "tags": [
+    "erPreposition"
+   ],
+   "prompt": "Answer the question aloud.",
+   "question": "Uw verwarming is kapot. Wat doet u eraan?",
+   "questionEn": "Your heating is broken. What do you do about it?",
+   "answers": [
+    "Ik bel de woningcorporatie erover.",
+    "Ik bel een loodgieter die hem kan repareren."
+   ]
+  },
+  {
+   "id": "x61",
+   "kind": "speakAnswer",
+   "skill": "speaking",
+   "tags": [
+    "relativeClause"
+   ],
+   "prompt": "Answer the question aloud.",
+   "question": "Kunt u de persoon beschrijven die naast u woont?",
+   "questionEn": "Can you describe the person who lives next to you?",
+   "answers": [
+    "Naast mij woont een vrouw die heel aardig is.",
+    "Mijn buurman is een man die veel kookt."
+   ]
+  },
+  {
+   "id": "x62",
+   "kind": "speakAnswer",
+   "skill": "speaking",
+   "tags": [
+    "erPreposition"
+   ],
+   "prompt": "Answer the question aloud.",
+   "question": "Waar hebt u thuis soms last van?",
+   "questionEn": "What sometimes bothers you at home?",
+   "answers": [
+    "Ik heb soms last van lawaai.",
+    "Ik heb er last van dat het koud is."
+   ]
+  },
+  {
+   "id": "x63",
+   "kind": "dialogueComplete",
+   "skill": "speaking",
+   "tags": [
+    "wordChoice"
+   ],
+   "prompt": "Say the missing line.",
+   "lines": [
+    {
+     "speaker": "Medewerker",
+     "nl": "Mag ik uw adres?"
+    },
+    {
+     "speaker": "Jij",
+     "nl": "___"
+    },
+    {
+     "speaker": "Medewerker",
+     "nl": "Dank u wel. Wat is het probleem?"
+    }
+   ],
+   "gapIndex": 1,
+   "answers": [
+    "Kanaalstraat twaalf, in Utrecht.",
+    "Ik woon op de Kanaalstraat twaalf."
+   ],
+   "hint": "Give an address."
+  },
+  {
+   "id": "x64",
+   "kind": "dialogueComplete",
+   "skill": "speaking",
+   "tags": [
+    "erPreposition"
+   ],
+   "prompt": "Say the missing line.",
+   "lines": [
+    {
+     "speaker": "Jij",
+     "nl": "___"
+    },
+    {
+     "speaker": "Loodgieter",
+     "nl": "Ja hoor, ik kijk er meteen naar."
+    }
+   ],
+   "gapIndex": 0,
+   "answers": [
+    "Kunt u ook naar de schimmel kijken?",
+    "Kunt u ook even naar de kraan kijken?",
+    "Kunt u er even naar kijken?"
+   ],
+   "hint": "Ask the plumber to look at something."
+  },
+  {
+   "id": "x65",
+   "kind": "dialogueComplete",
+   "skill": "speaking",
+   "tags": [
+    "politeRegister"
+   ],
+   "prompt": "Say the missing line.",
+   "lines": [
+    {
+     "speaker": "Medewerker",
+     "nl": "Kan de loodgieter donderdag komen?"
+    },
+    {
+     "speaker": "Jij",
+     "nl": "___"
+    },
+    {
+     "speaker": "Medewerker",
+     "nl": "Prima, dan noteer ik dat."
+    }
+   ],
+   "gapIndex": 1,
+   "answers": [
+    "Ja, donderdag kan ik.",
+    "Ja, dat komt goed uit.",
+    "Ja, donderdag is goed."
+   ],
+   "hint": "Agree to Thursday."
+  },
+  {
+   "id": "x66",
+   "kind": "gapFill",
+   "skill": "grammar",
+   "tags": [
+    "subordinators"
+   ],
+   "prompt": "Fill in the gap.",
+   "text": "Bel ons ___ u water op de vloer ziet.",
+   "gaps": [
+    [
+     "zodra",
+     "als",
+     "wanneer"
+    ]
+   ]
+  },
+  {
+   "id": "x67",
+   "kind": "gapFill",
+   "skill": "grammar",
+   "tags": [
+    "timeClauses"
+   ],
+   "prompt": "Fill in the gap.",
+   "text": "___ we hier kwamen wonen, was alles nieuw.",
+   "gaps": [
+    [
+     "Toen"
+    ]
+   ]
+  },
+  {
+   "id": "x68",
+   "kind": "transform",
+   "skill": "grammar",
+   "tags": [
+    "imperfect"
+   ],
+   "prompt": "Put the sentence in the simple past.",
+   "source": "De douche lekt.",
+   "answers": [
+    "De douche lekte."
+   ]
+  },
+  {
+   "id": "x69",
+   "kind": "wordOrder",
+   "skill": "grammar",
+   "tags": [
+    "omdatWant"
+   ],
+   "prompt": "Put the words in the right order.",
+   "tiles": [
+    "We",
+    "bellen",
+    "omdat",
+    "de",
+    "kraan",
+    "lekt."
+   ],
+   "en": "We're calling because the tap leaks.",
+   "answers": [
+    "We bellen omdat de kraan lekt."
+   ]
+  },
+  {
+   "id": "x70",
+   "kind": "errorSpot",
+   "skill": "grammar",
+   "tags": [
+    "perfectZijn"
+   ],
+   "prompt": "One part is wrong. Write the correct sentence.",
+   "sentence": "Wij hebben vorig jaar naar deze woning verhuisd.",
+   "wrong": "hebben",
+   "answers": [
+    "Wij zijn vorig jaar naar deze woning verhuisd."
+   ],
+   "why": "verhuizen (moving to a place) takes zijn."
+  }
+ ],
+ "unitTest": [
+  "x01",
+  "x02",
+  "x05",
+  "x09",
+  "x11",
+  "x13",
+  "x17",
+  "x20",
+  "x22",
+  "x24",
+  "x26",
+  "x30",
+  "x32",
+  "x36",
+  "x39",
+  "x40",
+  "x44",
+  "x47",
+  "x50",
+  "x54",
+  "x55",
+  "x59",
+  "x66",
+  "x70"
+ ],
+ "lessons": [
+  {
+   "id": "les-1",
+   "type": "dialogue",
+   "title": "Calling the housing association",
+   "estMinutes": 12,
+   "steps": [
+    "d-main",
+    "x01",
+    "x02",
+    "x03",
+    "x04",
+    "x05",
+    "x06",
+    "x07"
+   ]
+  },
+  {
+   "id": "les-2",
+   "type": "words",
+   "title": "Home and repair words",
+   "estMinutes": 12,
+   "steps": [
+    "x08",
+    "x09",
+    "x10",
+    "x11",
+    "x12",
+    "x13",
+    "x14",
+    "x15",
+    "x16"
+   ]
+  },
+  {
+   "id": "les-3",
+   "type": "grammar",
+   "title": "die, dat and erop",
+   "estMinutes": 15,
+   "steps": [
+    "g-rel",
+    "g-erprep",
+    "x17",
+    "x18",
+    "x19",
+    "x20",
+    "x21",
+    "x22",
+    "x23",
+    "x24",
+    "x25",
+    "x26",
+    "x27",
+    "x28",
+    "x29",
+    "x30",
+    "x31",
+    "x32",
+    "x33",
+    "x34",
+    "x35",
+    "x36",
+    "x37",
+    "x38",
+    "x39",
+    "x40",
+    "x41",
+    "x42",
+    "x43"
+   ]
+  },
+  {
+   "id": "les-4",
+   "type": "readListen",
+   "title": "The maintenance letter",
+   "estMinutes": 12,
+   "steps": [
+    "r-brief",
+    "x44",
+    "x45",
+    "x46",
+    "x47",
+    "x48",
+    "x49"
+   ]
+  },
+  {
+   "id": "les-5",
+   "type": "write",
+   "title": "Report a problem in writing",
+   "estMinutes": 12,
+   "steps": [
+    "w-schimmel",
+    "x50",
+    "x51",
+    "x52",
+    "x53",
+    "x54"
+   ]
+  },
+  {
+   "id": "les-6",
+   "type": "speak",
+   "title": "The plumber visits",
+   "estMinutes": 12,
+   "steps": [
+    "x55",
+    "x56",
+    "x57",
+    "x58",
+    "x59",
+    "x60",
+    "x61",
+    "x62",
+    "x63",
+    "x64",
+    "x65",
+    "rp-loodgieter"
+   ]
+  },
+  {
+   "id": "les-7",
+   "type": "review",
+   "title": "Review and mix",
+   "estMinutes": 8,
+   "steps": [
+    "x66",
+    "x67",
+    "x68",
+    "x69",
+    "x70"
+   ]
+  }
+ ],
+ "faNotes": [
+  {
+   "topic": "één 'که'",
+   "note": "Persian که covers die, dat and waar. Check the noun: de/plural takes die, het takes dat."
+  },
+  {
+   "topic": "er",
+   "note": "Persian usually says از آن / روی آن. Dutch fuses it: ervan, erop, and often splits it: er ... van."
+  }
+ ]
+}

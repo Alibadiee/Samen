@@ -1,0 +1,2505 @@
+{
+ "id": "u17",
+ "number": 17,
+ "level": "A2.2",
+ "title": "When I was young",
+ "titleNl": "Toen ik jong was",
+ "scenario": "Neighbour Marieke shows old photos and everyone talks about childhood: where they grew up, what they played and what school was like.",
+ "canDo": [
+  {
+   "id": "cd-1",
+   "skill": "speaking",
+   "text": "Can describe what life was like when you were a child."
+  },
+  {
+   "id": "cd-2",
+   "skill": "speaking",
+   "text": "Can ask someone about their childhood and react to the answer."
+  },
+  {
+   "id": "cd-3",
+   "skill": "listening",
+   "text": "Can follow a relaxed conversation about memories from the past."
+  },
+  {
+   "id": "cd-4",
+   "skill": "reading",
+   "text": "Can understand a short personal story about someone's youth."
+  },
+  {
+   "id": "cd-5",
+   "skill": "writing",
+   "text": "Can write a short text about childhood habits, school and games."
+  },
+  {
+   "id": "cd-6",
+   "skill": "grammar",
+   "text": "Can form and use the simple past of common regular and irregular verbs."
+  }
+ ],
+ "lexicon": [
+  {
+   "id": "l-fotoalbum",
+   "lemma": "fotoalbum",
+   "pos": "noun",
+   "article": "het",
+   "plural": "fotoalbums",
+   "en": "photo album",
+   "example": {
+    "nl": "Marieke pakte een oud fotoalbum.",
+    "en": "Marieke got out an old photo album."
+   },
+   "fa": "آلبوم عکس"
+  },
+  {
+   "id": "l-pannenkoek",
+   "lemma": "pannenkoek",
+   "pos": "noun",
+   "article": "de",
+   "plural": "pannenkoeken",
+   "en": "pancake",
+   "example": {
+    "nl": "Op woensdag aten we pannenkoeken.",
+    "en": "On Wednesdays we ate pancakes."
+   },
+   "fa": "پنکیک"
+  },
+  {
+   "id": "l-koekje",
+   "lemma": "koekje",
+   "pos": "noun",
+   "article": "het",
+   "plural": "koekjes",
+   "en": "biscuit, cookie",
+   "example": {
+    "nl": "Bij de thee kregen we een koekje.",
+    "en": "With tea we got a biscuit."
+   },
+   "fa": "بیسکویت"
+  },
+  {
+   "id": "l-huisdier",
+   "lemma": "huisdier",
+   "pos": "noun",
+   "article": "het",
+   "plural": "huisdieren",
+   "en": "pet",
+   "example": {
+    "nl": "Had jij als kind een huisdier?",
+    "en": "Did you have a pet as a child?"
+   },
+   "fa": "حیوان خانگی"
+  },
+  {
+   "id": "l-oorlog",
+   "lemma": "oorlog",
+   "pos": "noun",
+   "article": "de",
+   "plural": "oorlogen",
+   "en": "war",
+   "example": {
+    "nl": "Mijn oma vertelde over de oorlog.",
+    "en": "My grandma told about the war."
+   },
+   "fa": "جنگ"
+  },
+  {
+   "id": "l-televisie",
+   "lemma": "televisie",
+   "pos": "noun",
+   "article": "de",
+   "plural": "televisies",
+   "en": "television",
+   "example": {
+    "nl": "Wij hadden thuis geen televisie.",
+    "en": "We had no television at home."
+   },
+   "fa": "تلویزیون"
+  },
+  {
+   "id": "l-vervelen",
+   "lemma": "vervelen",
+   "pos": "verb",
+   "verb": {
+    "present3": "verveelt zich",
+    "pastSg": "verveelde zich",
+    "pastPl": "verveelden zich",
+    "participle": "verveeld",
+    "aux": "hebben",
+    "irregular": false,
+    "reflexive": true
+   },
+   "en": "to be bored (zich vervelen)",
+   "example": {
+    "nl": "Wij verveelden ons nooit.",
+    "en": "We were never bored."
+   },
+   "fa": "حوصله سر رفتن"
+  },
+  {
+   "id": "l-voorlezen",
+   "lemma": "voorlezen",
+   "pos": "verb",
+   "verb": {
+    "present3": "leest voor",
+    "pastSg": "las voor",
+    "pastPl": "lazen voor",
+    "participle": "voorgelezen",
+    "aux": "hebben",
+    "irregular": true,
+    "separablePrefix": "voor"
+   },
+   "en": "to read aloud",
+   "example": {
+    "nl": "Mijn vader las elke avond voor.",
+    "en": "My father read aloud every evening."
+   },
+   "fa": "بلند خواندن (برای کسی)"
+  },
+  {
+   "id": "l-opblijven",
+   "lemma": "opblijven",
+   "pos": "verb",
+   "verb": {
+    "present3": "blijft op",
+    "pastSg": "bleef op",
+    "pastPl": "bleven op",
+    "participle": "opgebleven",
+    "aux": "zijn",
+    "irregular": true,
+    "separablePrefix": "op"
+   },
+   "en": "to stay up",
+   "example": {
+    "nl": "Ik mocht niet laat opblijven.",
+    "en": "I was not allowed to stay up late."
+   },
+   "fa": "بیدار ماندن"
+  },
+  {
+   "id": "l-durven",
+   "lemma": "durven",
+   "pos": "verb",
+   "verb": {
+    "present3": "durft",
+    "pastSg": "durfde",
+    "pastPl": "durfden",
+    "participle": "gedurfd",
+    "aux": "hebben",
+    "irregular": false
+   },
+   "en": "to dare",
+   "example": {
+    "nl": "Ik durfde niets te zeggen.",
+    "en": "I didn't dare say anything."
+   },
+   "fa": "جرأت داشتن"
+  },
+  {
+   "id": "l-jeugd",
+   "lemma": "jeugd",
+   "pos": "noun",
+   "article": "de",
+   "en": "youth, childhood",
+   "example": {
+    "nl": "Ik had een fijne jeugd.",
+    "en": "I had a nice childhood."
+   },
+   "fa": "دوران نوجوانی / کودکی"
+  },
+  {
+   "id": "l-vroeger",
+   "lemma": "vroeger",
+   "pos": "adv",
+   "en": "in the past, back then",
+   "example": {
+    "nl": "Vroeger woonde ik in een klein dorp.",
+    "en": "I used to live in a small village."
+   },
+   "fa": "قدیم‌ها"
+  },
+  {
+   "id": "l-opgroeien",
+   "lemma": "opgroeien",
+   "pos": "verb",
+   "verb": {
+    "present3": "groeit op",
+    "pastSg": "groeide op",
+    "pastPl": "groeiden op",
+    "participle": "opgegroeid",
+    "aux": "zijn",
+    "irregular": false,
+    "separablePrefix": "op"
+   },
+   "en": "to grow up",
+   "example": {
+    "nl": "Ik groeide op in Shiraz.",
+    "en": "I grew up in Shiraz."
+   },
+   "fa": "بزرگ شدن"
+  },
+  {
+   "id": "l-herinnering",
+   "lemma": "herinnering",
+   "pos": "noun",
+   "article": "de",
+   "plural": "herinneringen",
+   "en": "memory",
+   "example": {
+    "nl": "Dat is een mooie herinnering.",
+    "en": "That is a lovely memory."
+   },
+   "fa": "خاطره"
+  },
+  {
+   "id": "l-herinneren",
+   "lemma": "herinneren",
+   "pos": "verb",
+   "verb": {
+    "present3": "herinnert",
+    "pastSg": "herinnerde",
+    "pastPl": "herinnerden",
+    "participle": "herinnerd",
+    "aux": "hebben",
+    "irregular": false,
+    "reflexive": true
+   },
+   "en": "to remember",
+   "example": {
+    "nl": "Ik herinner me die dag nog goed.",
+    "en": "I still remember that day well."
+   },
+   "fa": "به یاد آوردن",
+   "note": "Reflexive: ik herinner me, jij herinnert je."
+  },
+  {
+   "id": "l-dorp",
+   "lemma": "dorp",
+   "pos": "noun",
+   "article": "het",
+   "plural": "dorpen",
+   "en": "village",
+   "example": {
+    "nl": "Het dorp had maar één school.",
+    "en": "The village had only one school."
+   },
+   "fa": "روستا"
+  },
+  {
+   "id": "l-platteland",
+   "lemma": "platteland",
+   "pos": "noun",
+   "article": "het",
+   "en": "countryside",
+   "example": {
+    "nl": "Ze groeide op op het platteland.",
+    "en": "She grew up in the countryside."
+   },
+   "fa": "حومه، روستا"
+  },
+  {
+   "id": "l-boerderij",
+   "lemma": "boerderij",
+   "pos": "noun",
+   "article": "de",
+   "plural": "boerderijen",
+   "en": "farm",
+   "example": {
+    "nl": "Mijn opa had een boerderij.",
+    "en": "My grandpa had a farm."
+   },
+   "fa": "مزرعه"
+  },
+  {
+   "id": "l-buitenspelen",
+   "lemma": "buitenspelen",
+   "pos": "verb",
+   "verb": {
+    "present3": "speelt buiten",
+    "pastSg": "speelde buiten",
+    "pastPl": "speelden buiten",
+    "participle": "buitengespeeld",
+    "aux": "hebben",
+    "irregular": false,
+    "separablePrefix": "buiten"
+   },
+   "en": "to play outside",
+   "example": {
+    "nl": "Kinderen speelden vroeger veel buiten.",
+    "en": "Children used to play outside a lot."
+   }
+  },
+  {
+   "id": "l-speelgoed",
+   "lemma": "speelgoed",
+   "pos": "noun",
+   "article": "het",
+   "en": "toys",
+   "example": {
+    "nl": "Wij hadden niet veel speelgoed.",
+    "en": "We didn't have many toys."
+   },
+   "fa": "اسباب‌بازی"
+  },
+  {
+   "id": "l-pop",
+   "lemma": "pop",
+   "pos": "noun",
+   "article": "de",
+   "plural": "poppen",
+   "en": "doll",
+   "example": {
+    "nl": "Mijn pop heette Lisa.",
+    "en": "My doll was called Lisa."
+   },
+   "fa": "عروسک"
+  },
+  {
+   "id": "l-knikker",
+   "lemma": "knikker",
+   "pos": "noun",
+   "article": "de",
+   "plural": "knikkers",
+   "en": "marble",
+   "example": {
+    "nl": "Op het schoolplein speelden we met knikkers.",
+    "en": "In the schoolyard we played with marbles."
+   },
+   "fa": "تیله"
+  },
+  {
+   "id": "l-verstoppertje",
+   "lemma": "verstoppertje",
+   "pos": "noun",
+   "article": "het",
+   "en": "hide-and-seek",
+   "example": {
+    "nl": "We speelden verstoppertje in de tuin.",
+    "en": "We played hide-and-seek in the garden."
+   },
+   "fa": "قایم‌باشک"
+  },
+  {
+   "id": "l-schoolplein",
+   "lemma": "schoolplein",
+   "pos": "noun",
+   "article": "het",
+   "plural": "schoolpleinen",
+   "en": "schoolyard",
+   "example": {
+    "nl": "Het schoolplein was klein.",
+    "en": "The schoolyard was small."
+   },
+   "fa": "حیاط مدرسه"
+  },
+  {
+   "id": "l-juf",
+   "lemma": "juf",
+   "pos": "noun",
+   "article": "de",
+   "plural": "juffen",
+   "en": "(female) primary school teacher",
+   "example": {
+    "nl": "Onze juf was heel lief.",
+    "en": "Our teacher was very sweet."
+   },
+   "fa": "خانم معلم"
+  },
+  {
+   "id": "l-meester",
+   "lemma": "meester",
+   "pos": "noun",
+   "article": "de",
+   "plural": "meesters",
+   "en": "(male) primary school teacher",
+   "example": {
+    "nl": "De meester las elke middag voor.",
+    "en": "The teacher read aloud every afternoon."
+   },
+   "fa": "آقا معلم"
+  },
+  {
+   "id": "l-klas",
+   "lemma": "klas",
+   "pos": "noun",
+   "article": "de",
+   "plural": "klassen",
+   "en": "class, classroom",
+   "example": {
+    "nl": "Er zaten dertig kinderen in mijn klas.",
+    "en": "There were thirty children in my class."
+   },
+   "fa": "کلاس"
+  },
+  {
+   "id": "l-uniform",
+   "lemma": "uniform",
+   "pos": "noun",
+   "article": "het",
+   "plural": "uniformen",
+   "en": "uniform",
+   "example": {
+    "nl": "Op mijn school droegen we een uniform.",
+    "en": "At my school we wore a uniform."
+   },
+   "fa": "لباس فرم"
+  },
+  {
+   "id": "l-dragen",
+   "lemma": "dragen",
+   "pos": "verb",
+   "verb": {
+    "present3": "draagt",
+    "pastSg": "droeg",
+    "pastPl": "droegen",
+    "participle": "gedragen",
+    "aux": "hebben",
+    "irregular": true
+   },
+   "en": "to wear, to carry",
+   "example": {
+    "nl": "Vroeger droeg ik altijd een bril.",
+    "en": "I always used to wear glasses."
+   },
+   "fa": "پوشیدن، حمل کردن"
+  },
+  {
+   "id": "l-verlegen",
+   "lemma": "verlegen",
+   "pos": "adj",
+   "en": "shy",
+   "example": {
+    "nl": "Als kind was ik erg verlegen.",
+    "en": "As a child I was very shy."
+   },
+   "fa": "خجالتی"
+  },
+  {
+   "id": "l-ondeugend",
+   "lemma": "ondeugend",
+   "pos": "adj",
+   "en": "naughty",
+   "example": {
+    "nl": "Mijn broer was een ondeugend jongetje.",
+    "en": "My brother was a naughty little boy."
+   },
+   "fa": "شیطان"
+  },
+  {
+   "id": "l-kattenkwaad",
+   "lemma": "kattenkwaad",
+   "pos": "noun",
+   "article": "het",
+   "en": "mischief",
+   "example": {
+    "nl": "Wij haalden vaak kattenkwaad uit.",
+    "en": "We often got up to mischief."
+   },
+   "fa": "شیطنت"
+  },
+  {
+   "id": "l-straf",
+   "lemma": "straf",
+   "pos": "noun",
+   "article": "de",
+   "plural": "straffen",
+   "en": "punishment",
+   "example": {
+    "nl": "Voor die grap kreeg ik straf.",
+    "en": "I got punished for that joke."
+   },
+   "fa": "تنبیه"
+  },
+  {
+   "id": "l-zakgeld",
+   "lemma": "zakgeld",
+   "pos": "noun",
+   "article": "het",
+   "en": "pocket money",
+   "example": {
+    "nl": "Van mijn zakgeld kocht ik snoep.",
+    "en": "I bought sweets with my pocket money."
+   },
+   "fa": "پول توجیبی"
+  },
+  {
+   "id": "l-snoep",
+   "lemma": "snoep",
+   "pos": "noun",
+   "article": "het",
+   "en": "sweets, candy",
+   "example": {
+    "nl": "We mochten alleen in het weekend snoep.",
+    "en": "We were only allowed sweets at the weekend."
+   },
+   "fa": "آب‌نبات"
+  },
+  {
+   "id": "l-klimmen",
+   "lemma": "klimmen",
+   "pos": "verb",
+   "verb": {
+    "present3": "klimt",
+    "pastSg": "klom",
+    "pastPl": "klommen",
+    "participle": "geklommen",
+    "aux": "hebben/zijn",
+    "irregular": true
+   },
+   "en": "to climb",
+   "example": {
+    "nl": "We klommen in de hoge boom.",
+    "en": "We climbed the tall tree."
+   },
+   "fa": "بالا رفتن"
+  },
+  {
+   "id": "l-boom",
+   "lemma": "boom",
+   "pos": "noun",
+   "article": "de",
+   "plural": "bomen",
+   "en": "tree",
+   "example": {
+    "nl": "Achter het huis stond een oude boom.",
+    "en": "There was an old tree behind the house."
+   },
+   "fa": "درخت"
+  },
+  {
+   "id": "l-verhaal",
+   "lemma": "verhaal",
+   "pos": "noun",
+   "article": "het",
+   "plural": "verhalen",
+   "en": "story",
+   "example": {
+    "nl": "Het verhaal was heel spannend.",
+    "en": "The story was very exciting."
+   },
+   "fa": "داستان"
+  },
+  {
+   "id": "l-zwemmen",
+   "lemma": "zwemmen",
+   "pos": "verb",
+   "verb": {
+    "present3": "zwemt",
+    "pastSg": "zwom",
+    "pastPl": "zwommen",
+    "participle": "gezwommen",
+    "aux": "hebben/zijn",
+    "irregular": true
+   },
+   "en": "to swim",
+   "example": {
+    "nl": "In de zomer zwommen we in de rivier.",
+    "en": "In summer we swam in the river."
+   },
+   "fa": "شنا کردن"
+  },
+  {
+   "id": "l-zwemles",
+   "lemma": "zwemles",
+   "pos": "noun",
+   "article": "de",
+   "plural": "zwemlessen",
+   "en": "swimming lesson",
+   "example": {
+    "nl": "Nederlandse kinderen hebben vroeg zwemles.",
+    "en": "Dutch children have swimming lessons early."
+   },
+   "fa": "کلاس شنا"
+  },
+  {
+   "id": "l-schaatsen",
+   "lemma": "schaatsen",
+   "pos": "verb",
+   "verb": {
+    "present3": "schaatst",
+    "pastSg": "schaatste",
+    "pastPl": "schaatsten",
+    "participle": "geschaatst",
+    "aux": "hebben/zijn",
+    "irregular": false
+   },
+   "en": "to skate",
+   "example": {
+    "nl": "In de winter schaatsten we op de sloot.",
+    "en": "In winter we skated on the ditch."
+   },
+   "fa": "اسکیت روی یخ"
+  },
+  {
+   "id": "l-sloot",
+   "lemma": "sloot",
+   "pos": "noun",
+   "article": "de",
+   "plural": "sloten",
+   "en": "ditch",
+   "example": {
+    "nl": "Ik viel als kind in de sloot.",
+    "en": "As a child I fell into the ditch."
+   },
+   "fa": "جوی آب"
+  },
+  {
+   "id": "l-toen",
+   "lemma": "toen",
+   "pos": "conj",
+   "en": "when (one time or period in the past)",
+   "example": {
+    "nl": "Toen ik klein was, had ik een hond.",
+    "en": "When I was little, I had a dog."
+   },
+   "fa": "وقتی (در گذشته)",
+   "note": "Toen + past; the verb goes to the end."
+  }
+ ],
+ "grammar": [
+  {
+   "id": "g-regular",
+   "tag": "imperfect",
+   "title": "The simple past: regular verbs",
+   "explanation": "Dutch uses the simple past (*imperfectum*) to describe how things were: habits, situations and background. Regular verbs add **-te/-ten** or **-de/-den** to the stem. The stem is the *ik* form: *ik werk*, *ik woon*.\n\nUse **-te(n)** when the last letter of the verb minus *-en* is one of **t, k, f, s, ch, p** (the consonants in *'t kofschip*): *werken → werkte, werkten*; *fietsen → fietste*. Otherwise use **-de(n)**: *wonen → woonde*, *spelen → speelde*.\n\nBe careful with *v* and *z*: *leven → ik leefde*, *reizen → ik reisde*. The spelling changes to *f/s*, but the original letter decides the ending, so it is *-de*.\n\nThere is one form for all singular subjects (*ik, je, hij speelde*) and one for plural (*we, jullie, ze speelden*). In a main clause the past verb is still in position two: *Vroeger **speelde** ik buiten.*",
+   "examples": [
+    {
+     "nl": "Ik woonde in een dorp.",
+     "en": "I lived in a village."
+    },
+    {
+     "nl": "Wij speelden elke dag op straat.",
+     "en": "We played in the street every day."
+    },
+    {
+     "nl": "Mijn vader werkte op een boerderij.",
+     "en": "My father worked on a farm."
+    },
+    {
+     "nl": "Zij fietsten samen naar school.",
+     "en": "They cycled to school together."
+    },
+    {
+     "nl": "Vroeger leefden de mensen anders.",
+     "en": "People used to live differently."
+    },
+    {
+     "nl": "In de zomer logeerde ik bij mijn oma.",
+     "en": "In summer I stayed with my grandma."
+    }
+   ],
+   "commonErrors": [
+    {
+     "wrong": "Ik werkde in een winkel.",
+     "right": "Ik werkte in een winkel.",
+     "why": "The k of werk is in 't kofschip, so the ending is -te."
+    },
+    {
+     "wrong": "Wij speelde buiten.",
+     "right": "Wij speelden buiten.",
+     "why": "A plural subject needs -den or -ten."
+    },
+    {
+     "wrong": "Vroeger ik woonde in Teheran.",
+     "right": "Vroeger woonde ik in Teheran.",
+     "why": "After a fronted word the verb stays second, then the subject."
+    }
+   ]
+  },
+  {
+   "id": "g-irregular",
+   "tag": "imperfect",
+   "title": "Irregular past forms and when to use the past",
+   "explanation": "Many frequent verbs change their vowel in the past: *lopen → liep*, *krijgen → kreeg*, *zitten → zat*, *klimmen → klom*, *vallen → viel*, *dragen → droeg*. The plural adds *-en*: *liepen, kregen, zaten*. Watch the vowel length: *ik zat*, *wij zaten*; *ik gaf*, *wij gaven*. Learn these as a set: infinitive, past, participle.\n\nImportant ones: *zijn → was, waren*; *hebben → had, hadden*; *gaan → ging*; *komen → kwam*; *doen → deed*; *zien → zag*; *mogen → mocht*; *moeten → moest*; *kunnen → kon*.\n\n**Past or perfect?** Use the perfect to report that something happened (*Ik heb in Shiraz gewoond*). Use the past to describe what it was like or what used to happen (*We hadden een kleine tuin en ik speelde daar elke dag*). People often open with the perfect and continue in the past.\n\nWith **toen** (when, back then) use the past: *Toen ik zes **was**, **ging** ik naar school.* The *toen* clause takes position one, so the main verb follows immediately.",
+   "examples": [
+    {
+     "nl": "Ik liep altijd naar school.",
+     "en": "I always walked to school."
+    },
+    {
+     "nl": "We kregen elke week zakgeld.",
+     "en": "We got pocket money every week."
+    },
+    {
+     "nl": "Ik mocht niet laat opblijven.",
+     "en": "I was not allowed to stay up late."
+    },
+    {
+     "nl": "Toen ik klein was, had ik een hond.",
+     "en": "When I was little, I had a dog."
+    },
+    {
+     "nl": "Mijn zus viel uit de boom.",
+     "en": "My sister fell out of the tree."
+    }
+   ],
+   "commonErrors": [
+    {
+     "wrong": "Toen ik klein was, ik had een hond.",
+     "right": "Toen ik klein was, had ik een hond.",
+     "why": "The toen-clause is position one, so the verb comes next."
+    },
+    {
+     "wrong": "Wij zitten vroeger in dezelfde klas.",
+     "right": "Wij zaten vroeger in dezelfde klas.",
+     "why": "Vroeger asks for the past: zaten."
+    },
+    {
+     "wrong": "Als ik zes was, ging ik naar school.",
+     "right": "Toen ik zes was, ging ik naar school.",
+     "why": "One moment or period in the past takes toen, not als."
+    }
+   ],
+   "fa": "فارسی هم «گذشتهٔ استمراری» دارد (می‌رفتم). In Dutch the simple past often does the job of Persian می‌...‌م for past habits."
+  }
+ ],
+ "dialogue": {
+  "id": "d-main",
+  "title": "Old photos",
+  "setting": "Marieke has invited Ali and Sara for coffee and shows them a photo album.",
+  "speakers": [
+   {
+    "name": "Marieke",
+    "role": "neighbour",
+    "voice": "female"
+   },
+   {
+    "name": "Sara",
+    "role": "neighbour of Marieke",
+    "voice": "female"
+   },
+   {
+    "name": "Ali",
+    "role": "Sara's husband",
+    "voice": "male"
+   }
+  ],
+  "lines": [
+   {
+    "speaker": "Marieke",
+    "nl": "Kijk, dit ben ik. Ik was toen zes jaar.",
+    "en": "Look, this is me. I was six then."
+   },
+   {
+    "speaker": "Sara",
+    "nl": "Wat een leuke foto! Waar was dat?",
+    "en": "What a nice photo! Where was that?"
+   },
+   {
+    "speaker": "Marieke",
+    "nl": "In een klein dorp in Friesland. Mijn ouders hadden daar een boerderij.",
+    "en": "In a small village in Friesland. My parents had a farm there."
+   },
+   {
+    "speaker": "Ali",
+    "nl": "Moest je als kind op de boerderij helpen?",
+    "en": "Did you have to help on the farm as a child?"
+   },
+   {
+    "speaker": "Marieke",
+    "nl": "Ja, elke ochtend. Ik gaf de kippen eten en daarna liep ik naar school.",
+    "en": "Yes, every morning. I fed the chickens and then walked to school."
+   },
+   {
+    "speaker": "Sara",
+    "nl": "Was de school ver?",
+    "en": "Was the school far?"
+   },
+   {
+    "speaker": "Marieke",
+    "nl": "Een half uur lopen. In de winter schaatsten we soms over de sloot.",
+    "en": "Half an hour on foot. In winter we sometimes skated along the ditch."
+   },
+   {
+    "speaker": "Ali",
+    "nl": "Echt waar? Dat klinkt als een film.",
+    "en": "Really? That sounds like a film."
+   },
+   {
+    "speaker": "Marieke",
+    "nl": "Het was niet altijd leuk, hoor. De meester was heel streng.",
+    "en": "It wasn't always fun, you know. The teacher was very strict."
+   },
+   {
+    "speaker": "Sara",
+    "nl": "Kreeg je vaak straf?",
+    "en": "Did you often get punished?"
+   },
+   {
+    "speaker": "Marieke",
+    "nl": "Soms wel. Ik haalde veel kattenkwaad uit.",
+    "en": "Sometimes, yes. I got up to a lot of mischief."
+   },
+   {
+    "speaker": "Marieke",
+    "nl": "En jullie? Hoe was jullie jeugd?",
+    "en": "And you two? What was your childhood like?"
+   },
+   {
+    "speaker": "Sara",
+    "nl": "Ik groeide op in een grote stad. We woonden in een flat.",
+    "en": "I grew up in a big city. We lived in a flat."
+   },
+   {
+    "speaker": "Sara",
+    "nl": "Ik speelde vaak met mijn neefjes op het dak.",
+    "en": "I often played with my cousins on the roof."
+   },
+   {
+    "speaker": "Ali",
+    "nl": "Ik was juist heel verlegen. Ik las liever een boek.",
+    "en": "I was very shy, actually. I preferred reading a book."
+   },
+   {
+    "speaker": "Ali",
+    "nl": "Maar in de zomer logeerden we bij mijn oma, en daar klom ik in alle bomen.",
+    "en": "But in summer we stayed with my grandma, and there I climbed all the trees."
+   },
+   {
+    "speaker": "Marieke",
+    "nl": "Mis je die tijd?",
+    "en": "Do you miss that time?"
+   },
+   {
+    "speaker": "Ali",
+    "nl": "Soms wel. Vooral het eten van mijn oma.",
+    "en": "Sometimes. Especially my grandma's food."
+   }
+  ],
+  "questions": [
+   {
+    "id": "q1",
+    "question": "Where did Marieke grow up?",
+    "options": [
+     "In a flat in the city",
+     "On a farm in a village in Friesland",
+     "At her grandma's house"
+    ],
+    "correct": 1
+   },
+   {
+    "id": "q2",
+    "question": "What did Marieke do in the morning?",
+    "options": [
+     "She fed the chickens",
+     "She went swimming",
+     "She read a book"
+    ],
+    "correct": 0
+   },
+   {
+    "id": "q3",
+    "question": "Where did Sara often play?",
+    "options": [
+     "On the roof",
+     "On the ditch",
+     "In a tree"
+    ],
+    "correct": 0
+   },
+   {
+    "id": "q4",
+    "question": "What was Ali like as a child?",
+    "options": [
+     "Naughty",
+     "Shy",
+     "Strict"
+    ],
+    "correct": 1
+   }
+  ]
+ },
+ "readings": [
+  {
+   "id": "r-blog",
+   "title": "Vroeger in onze straat",
+   "genre": "article",
+   "text": "Vroeger in onze straat\n\nVoor de buurtkrant schreef Marieke de Boer (64) over haar jeugd.\n\n\"Ik groeide op in een klein dorp in Friesland. Wij waren thuis met vijf kinderen. Ons huis was niet groot: ik sliep met mijn twee zussen in één kamer. 's Avonds lagen we nog lang te praten, tot mijn moeder boos werd.\n\nSpeelgoed hadden we niet veel. Ik had één pop en mijn broers hadden een zak met knikkers. Maar we verveelden ons nooit. Na school speelden we buiten: verstoppertje, voetbal of tikkertje. We kwamen pas thuis als het eten klaar was. Een telefoon had niemand bij zich.\n\nOp woensdagmiddag ging ik altijd naar mijn oma. Zij bakte pannenkoeken en vertelde verhalen over de oorlog. Die middagen mis ik nog steeds.\n\nWas vroeger alles beter? Nee, dat niet. De winters waren koud en we hadden alleen in de keuken verwarming. Maar de mensen in het dorp kenden elkaar en hielpen elkaar. Dat probeer ik nu in onze straat in Utrecht ook te doen. Daarom drink ik graag koffie met de buren. En als de kinderen uit de straat buiten spelen, kijk ik met een glimlach door het raam.\"",
+   "questions": [
+    {
+     "id": "q1",
+     "question": "How many children were there in Marieke's family?",
+     "options": [
+      "Three",
+      "Five",
+      "Two"
+     ],
+     "correct": 1
+    },
+    {
+     "id": "q2",
+     "question": "What did she do on Wednesday afternoons?",
+     "options": [
+      "She visited her grandma",
+      "She had swimming lessons",
+      "She played marbles at school"
+     ],
+     "correct": 0
+    },
+    {
+     "id": "q3",
+     "question": "Was everything better in the past, according to Marieke?",
+     "options": [
+      "Yes, everything",
+      "No, but people helped each other",
+      "No, people did not know each other"
+     ],
+     "correct": 1
+    },
+    {
+     "id": "q4",
+     "question": "When did the children come home?",
+     "options": [
+      "When it got cold",
+      "When dinner was ready",
+      "When the phone rang"
+     ],
+     "correct": 1
+    }
+   ],
+   "glossary": [
+    {
+     "nl": "de buurtkrant",
+     "en": "neighbourhood newsletter"
+    },
+    {
+     "nl": "vervelen",
+     "en": "to bore; zich vervelen = to be bored"
+    },
+    {
+     "nl": "tikkertje",
+     "en": "tag (game)"
+    },
+    {
+     "nl": "de pannenkoek",
+     "en": "pancake"
+    },
+    {
+     "nl": "de oorlog",
+     "en": "war"
+    },
+    {
+     "nl": "elkaar",
+     "en": "each other"
+    },
+    {
+     "nl": "pas",
+     "en": "only, not until"
+    },
+    {
+     "nl": "lagen",
+     "en": "lay (past of liggen)"
+    },
+    {
+     "nl": "de glimlach",
+     "en": "smile"
+    }
+   ]
+  }
+ ],
+ "writing": [
+  {
+   "id": "w-jeugd",
+   "prompt": "Marieke asks you to write a short piece about your childhood for the neighbourhood newsletter.",
+   "register": "informal",
+   "minWords": 60,
+   "maxWords": 120,
+   "contentPoints": [
+    "Say where you grew up",
+    "Describe what you often did or played",
+    "Say something about your school or a teacher",
+    "Say what you miss"
+   ],
+   "modelAnswer": "Ik groeide op in Shiraz. We woonden in een oud huis met een kleine tuin. Na school speelde ik buiten met de kinderen uit de straat. We voetbalden of speelden verstoppertje. Op school was ik verlegen, maar mijn juf was heel lief. Ze vertelde vaak mooie verhalen. In de zomer logeerde ik bij mijn oma. Haar eten mis ik nog steeds.",
+   "targetTags": [
+    "imperfect",
+    "v2"
+   ],
+   "promptNl": "Hoe was jouw jeugd?"
+  }
+ ],
+ "roleplay": {
+  "id": "rp-jeugd",
+  "setting": "Coffee at Marieke's: she asks about your childhood.",
+  "learnerRole": "A neighbour talking about their own childhood",
+  "partnerRole": "Marieke, curious and friendly",
+  "goals": [
+   "Say where you grew up",
+   "Describe games and school",
+   "Ask Marieke a question back"
+  ],
+  "script": [
+   {
+    "partner": "Waar ben jij eigenlijk opgegroeid?",
+    "partnerEn": "Where did you actually grow up?",
+    "expected": [
+     "Ik groeide op in Shiraz.",
+     "Ik ben in Teheran opgegroeid.",
+     "Ik groeide op in een klein dorp."
+    ],
+    "hintEn": "Say where you grew up."
+   },
+   {
+    "partner": "Woonden jullie in een huis of in een flat?",
+    "partnerEn": "Did you live in a house or a flat?",
+    "expected": [
+     "We woonden in een flat.",
+     "We woonden in een huis met een tuin."
+    ],
+    "hintEn": "Say what kind of home you had."
+   },
+   {
+    "partner": "Wat speelde je als kind het liefst?",
+    "partnerEn": "What did you most like playing as a child?",
+    "expected": [
+     "Ik speelde het liefst verstoppertje.",
+     "Ik voetbalde het liefst buiten.",
+     "Ik speelde het liefst met mijn pop."
+    ],
+    "hintEn": "Name a game, in the past tense."
+   },
+   {
+    "partner": "En hoe was het op school?",
+    "partnerEn": "And what was school like?",
+    "expected": [
+     "De school was leuk, maar de meester was streng.",
+     "Ik had een heel lieve juf.",
+     "Ik was verlegen op school."
+    ],
+    "hintEn": "Describe your school or teacher."
+   },
+   {
+    "partner": "Haalde je weleens kattenkwaad uit?",
+    "partnerEn": "Did you ever get up to mischief?",
+    "expected": [
+     "Ja, soms kreeg ik straf.",
+     "Nee, ik was heel rustig.",
+     "Ja, ik was heel ondeugend."
+    ],
+    "hintEn": "Answer honestly, in the past."
+   },
+   {
+    "partner": "Mis je iets van vroeger?",
+    "partnerEn": "Do you miss anything from the past?",
+    "expected": [
+     "Ik mis het eten van mijn oma. En jij?",
+     "Ik mis mijn oude vrienden. En jij?"
+    ],
+    "hintEn": "Say what you miss and ask back."
+   },
+   {
+    "partner": "Ik mis vooral de rust van het dorp. Kom je volgende week weer koffiedrinken?",
+    "partnerEn": "I mostly miss the calm of the village. Will you come for coffee again next week?",
+    "expected": [
+     "Ja, graag!",
+     "Ja, leuk, tot volgende week."
+    ],
+    "hintEn": "Accept the invitation."
+   }
+  ]
+ },
+ "exercises": [
+  {
+   "id": "x01",
+   "kind": "listenChoose",
+   "skill": "listening",
+   "tags": [
+    "imperfect"
+   ],
+   "prompt": "Listen and answer the question.",
+   "audioText": "Mijn ouders hadden een boerderij en ik moest elke ochtend helpen.",
+   "question": "What did the speaker have to do every morning?",
+   "options": [
+    "Walk to the city",
+    "Help on the farm",
+    "Cook breakfast"
+   ],
+   "correct": 1
+  },
+  {
+   "id": "x02",
+   "kind": "gapFill",
+   "skill": "grammar",
+   "tags": [
+    "imperfect"
+   ],
+   "prompt": "Fill in the gap.",
+   "text": "Ik ___ (zijn) toen zes jaar.",
+   "gaps": [
+    [
+     "was"
+    ]
+   ]
+  },
+  {
+   "id": "x03",
+   "kind": "gapFill",
+   "skill": "grammar",
+   "tags": [
+    "imperfect"
+   ],
+   "prompt": "Fill in the gap.",
+   "text": "Mijn ouders ___ (hebben) daar een boerderij.",
+   "gaps": [
+    [
+     "hadden"
+    ]
+   ]
+  },
+  {
+   "id": "x04",
+   "kind": "gapFill",
+   "skill": "grammar",
+   "tags": [
+    "imperfect"
+   ],
+   "prompt": "Fill in the gap.",
+   "text": "Ik ___ (geven) de kippen eten en daarna liep ik naar school.",
+   "gaps": [
+    [
+     "gaf"
+    ]
+   ]
+  },
+  {
+   "id": "x05",
+   "kind": "dictation",
+   "skill": "listening",
+   "tags": [
+    "imperfect"
+   ],
+   "prompt": "Listen and type what you hear.",
+   "audioText": "De meester was heel streng.",
+   "answers": [
+    "De meester was heel streng."
+   ]
+  },
+  {
+   "id": "x06",
+   "kind": "multipleChoice",
+   "skill": "reading",
+   "tags": [
+    "imperfect"
+   ],
+   "prompt": "Choose the best answer.",
+   "question": "Marieke says: 'Het was niet altijd leuk, hoor.' What does 'hoor' do here?",
+   "options": [
+    "It asks a question",
+    "It adds friendly emphasis",
+    "It means 'to hear'"
+   ],
+   "correct": 1
+  },
+  {
+   "id": "x07",
+   "kind": "wordOrder",
+   "skill": "grammar",
+   "tags": [
+    "questions",
+    "imperfect"
+   ],
+   "prompt": "Put the words in the right order.",
+   "tiles": [
+    "Waar",
+    "woonde",
+    "je",
+    "toen",
+    "je",
+    "klein",
+    "was?"
+   ],
+   "en": "Where did you live when you were little?",
+   "answers": [
+    "Waar woonde je toen je klein was?"
+   ]
+  },
+  {
+   "id": "x08",
+   "kind": "gapFill",
+   "skill": "grammar",
+   "tags": [
+    "wordChoice"
+   ],
+   "prompt": "Fill in the gap.",
+   "text": "In de pauze speelden we ___ op het ___.",
+   "gaps": [
+    [
+     "verstoppertje"
+    ],
+    [
+     "schoolplein"
+    ]
+   ],
+   "hint": "hide-and-seek; schoolyard"
+  },
+  {
+   "id": "x09",
+   "kind": "gapFill",
+   "skill": "grammar",
+   "tags": [
+    "wordChoice"
+   ],
+   "prompt": "Fill in the gap.",
+   "text": "Elke zaterdag kreeg ik mijn ___ en daarvan kocht ik snoep.",
+   "gaps": [
+    [
+     "zakgeld"
+    ]
+   ]
+  },
+  {
+   "id": "x10",
+   "kind": "gapFill",
+   "skill": "grammar",
+   "tags": [
+    "wordChoice",
+    "adjEnding"
+   ],
+   "prompt": "Fill in the gap.",
+   "text": "Als kind was ik erg ___: ik durfde niets te zeggen.",
+   "gaps": [
+    [
+     "verlegen"
+    ]
+   ],
+   "hint": "shy"
+  },
+  {
+   "id": "x11",
+   "kind": "multipleChoice",
+   "skill": "reading",
+   "tags": [
+    "wordChoice"
+   ],
+   "prompt": "Choose the best answer.",
+   "question": "Which word describes a child who often gets up to mischief?",
+   "options": [
+    "verlegen",
+    "ondeugend",
+    "gezellig"
+   ],
+   "correct": 1
+  },
+  {
+   "id": "x12",
+   "kind": "multipleChoice",
+   "skill": "reading",
+   "tags": [
+    "wordChoice"
+   ],
+   "prompt": "Choose the best answer.",
+   "question": "'Ik herinner me mijn eerste schooldag nog.' What does it mean?",
+   "options": [
+    "I remember my first school day.",
+    "I remind them of the first school day.",
+    "I miss my first school day."
+   ],
+   "correct": 0
+  },
+  {
+   "id": "x13",
+   "kind": "translate",
+   "skill": "writing",
+   "tags": [
+    "imperfect"
+   ],
+   "prompt": "Translate into Dutch.",
+   "en": "My grandma told stories.",
+   "answers": [
+    "Mijn oma vertelde verhalen.",
+    "Mijn oma heeft verhalen verteld.",
+    "Oma vertelde verhalen."
+   ]
+  },
+  {
+   "id": "x14",
+   "kind": "minimalPair",
+   "skill": "listening",
+   "tags": [
+    "pronunciation"
+   ],
+   "prompt": "Which word do you hear?",
+   "pair": [
+    "boom",
+    "bom"
+   ],
+   "say": 0,
+   "focus": "long oo vs short o"
+  },
+  {
+   "id": "x15",
+   "kind": "minimalPair",
+   "skill": "listening",
+   "tags": [
+    "pronunciation"
+   ],
+   "prompt": "Which word do you hear?",
+   "pair": [
+    "zat",
+    "zaad"
+   ],
+   "say": 1,
+   "focus": "short a vs long aa"
+  },
+  {
+   "id": "x16",
+   "kind": "minimalPair",
+   "skill": "listening",
+   "tags": [
+    "pronunciation"
+   ],
+   "prompt": "Which word do you hear?",
+   "pair": [
+    "viel",
+    "vil"
+   ],
+   "say": 0,
+   "focus": "long ie vs short i"
+  },
+  {
+   "id": "x17",
+   "kind": "conjugate",
+   "skill": "grammar",
+   "tags": [
+    "imperfect"
+   ],
+   "prompt": "Write the simple past form of the verb.",
+   "verb": "wonen",
+   "subject": "ik",
+   "tense": "imperfect",
+   "sentence": "Vroeger ___ ik in een dorp.",
+   "answers": [
+    "woonde"
+   ]
+  },
+  {
+   "id": "x18",
+   "kind": "conjugate",
+   "skill": "grammar",
+   "tags": [
+    "imperfect"
+   ],
+   "prompt": "Write the simple past form of the verb.",
+   "verb": "werken",
+   "subject": "mijn vader",
+   "tense": "imperfect",
+   "sentence": "Mijn vader ___ in een fabriek.",
+   "answers": [
+    "werkte"
+   ]
+  },
+  {
+   "id": "x19",
+   "kind": "conjugate",
+   "skill": "grammar",
+   "tags": [
+    "imperfect"
+   ],
+   "prompt": "Write the simple past form of the verb.",
+   "verb": "spelen",
+   "subject": "wij",
+   "tense": "imperfect",
+   "sentence": "Wij ___ elke dag buiten.",
+   "answers": [
+    "speelden"
+   ]
+  },
+  {
+   "id": "x20",
+   "kind": "conjugate",
+   "skill": "grammar",
+   "tags": [
+    "imperfect"
+   ],
+   "prompt": "Write the simple past form of the verb.",
+   "verb": "fietsen",
+   "subject": "zij (plural)",
+   "tense": "imperfect",
+   "sentence": "Zij ___ samen naar school.",
+   "answers": [
+    "fietsten"
+   ]
+  },
+  {
+   "id": "x21",
+   "kind": "conjugate",
+   "skill": "grammar",
+   "tags": [
+    "imperfect"
+   ],
+   "prompt": "Write the simple past form of the verb.",
+   "verb": "krijgen",
+   "subject": "ik",
+   "tense": "imperfect",
+   "sentence": "Ik ___ elke week zakgeld.",
+   "answers": [
+    "kreeg"
+   ]
+  },
+  {
+   "id": "x22",
+   "kind": "conjugate",
+   "skill": "grammar",
+   "tags": [
+    "imperfect"
+   ],
+   "prompt": "Write the simple past form of the verb.",
+   "verb": "lopen",
+   "subject": "de kinderen",
+   "tense": "imperfect",
+   "sentence": "De kinderen ___ door de sneeuw naar school.",
+   "answers": [
+    "liepen"
+   ]
+  },
+  {
+   "id": "x23",
+   "kind": "conjugate",
+   "skill": "grammar",
+   "tags": [
+    "imperfect"
+   ],
+   "prompt": "Write the simple past form of the verb.",
+   "verb": "zitten",
+   "subject": "we",
+   "tense": "imperfect",
+   "sentence": "We ___ in dezelfde klas.",
+   "answers": [
+    "zaten"
+   ]
+  },
+  {
+   "id": "x24",
+   "kind": "conjugate",
+   "skill": "grammar",
+   "tags": [
+    "imperfect"
+   ],
+   "prompt": "Write the simple past form of the verb.",
+   "verb": "leven",
+   "subject": "de mensen",
+   "tense": "imperfect",
+   "sentence": "De mensen ___ toen heel anders.",
+   "answers": [
+    "leefden"
+   ]
+  },
+  {
+   "id": "x25",
+   "kind": "wordOrder",
+   "skill": "grammar",
+   "tags": [
+    "imperfect"
+   ],
+   "prompt": "Put the words in the right order.",
+   "tiles": [
+    "We",
+    "klommen",
+    "vaak",
+    "in",
+    "de",
+    "oude",
+    "boom."
+   ],
+   "en": "We often climbed the old tree.",
+   "answers": [
+    "We klommen vaak in de oude boom.",
+    "Vaak klommen we in de oude boom."
+   ]
+  },
+  {
+   "id": "x26",
+   "kind": "gapFill",
+   "skill": "grammar",
+   "tags": [
+    "imperfect"
+   ],
+   "prompt": "Fill in the gap.",
+   "text": "Ik ___ (mogen) niet laat opblijven.",
+   "gaps": [
+    [
+     "mocht"
+    ]
+   ]
+  },
+  {
+   "id": "x27",
+   "kind": "wordOrder",
+   "skill": "grammar",
+   "tags": [
+    "imperfect",
+    "inversion"
+   ],
+   "prompt": "Put the words in the right order.",
+   "tiles": [
+    "Op",
+    "mijn",
+    "school",
+    "droegen",
+    "we",
+    "een",
+    "uniform."
+   ],
+   "en": "At my school we wore a uniform.",
+   "answers": [
+    "Op mijn school droegen we een uniform.",
+    "We droegen op mijn school een uniform."
+   ]
+  },
+  {
+   "id": "x28",
+   "kind": "gapFill",
+   "skill": "grammar",
+   "tags": [
+    "timeClauses",
+    "imperfect"
+   ],
+   "prompt": "Fill in the gap.",
+   "text": "___ ik klein was, had ik een hond.",
+   "gaps": [
+    [
+     "Toen"
+    ]
+   ]
+  },
+  {
+   "id": "x29",
+   "kind": "wordOrder",
+   "skill": "grammar",
+   "tags": [
+    "imperfect",
+    "inversion"
+   ],
+   "prompt": "Put the words in the right order.",
+   "tiles": [
+    "Vroeger",
+    "speelden",
+    "wij",
+    "altijd",
+    "buiten."
+   ],
+   "en": "We always used to play outside.",
+   "answers": [
+    "Vroeger speelden wij altijd buiten.",
+    "Wij speelden vroeger altijd buiten."
+   ]
+  },
+  {
+   "id": "x30",
+   "kind": "wordOrder",
+   "skill": "grammar",
+   "tags": [
+    "timeClauses",
+    "imperfect",
+    "verbFinal"
+   ],
+   "prompt": "Put the words in the right order.",
+   "tiles": [
+    "Toen",
+    "ik",
+    "jong",
+    "was,",
+    "woonde",
+    "ik",
+    "in",
+    "Iran."
+   ],
+   "en": "When I was young, I lived in Iran.",
+   "answers": [
+    "Toen ik jong was, woonde ik in Iran."
+   ]
+  },
+  {
+   "id": "x31",
+   "kind": "wordOrder",
+   "skill": "grammar",
+   "tags": [
+    "imperfect",
+    "modalInf"
+   ],
+   "prompt": "Put the words in the right order.",
+   "tiles": [
+    "Ik",
+    "moest",
+    "elke",
+    "ochtend",
+    "mijn",
+    "oma",
+    "helpen."
+   ],
+   "en": "I had to help my grandma every morning.",
+   "answers": [
+    "Ik moest elke ochtend mijn oma helpen.",
+    "Ik moest mijn oma elke ochtend helpen.",
+    "Elke ochtend moest ik mijn oma helpen."
+   ]
+  },
+  {
+   "id": "x32",
+   "kind": "transform",
+   "skill": "grammar",
+   "tags": [
+    "imperfect"
+   ],
+   "prompt": "Put the sentence in the simple past.",
+   "source": "Ik woon bij mijn ouders.",
+   "answers": [
+    "Ik woonde bij mijn ouders."
+   ]
+  },
+  {
+   "id": "x33",
+   "kind": "transform",
+   "skill": "grammar",
+   "tags": [
+    "imperfect"
+   ],
+   "prompt": "Put the sentence in the simple past.",
+   "source": "We gaan in de zomer naar het platteland.",
+   "answers": [
+    "We gingen in de zomer naar het platteland."
+   ]
+  },
+  {
+   "id": "x34",
+   "kind": "transform",
+   "skill": "grammar",
+   "tags": [
+    "imperfect",
+    "inversion"
+   ],
+   "prompt": "Start the sentence with 'Vroeger' and use the simple past.",
+   "source": "Mijn broer is heel ondeugend.",
+   "answers": [
+    "Vroeger was mijn broer heel ondeugend."
+   ]
+  },
+  {
+   "id": "x35",
+   "kind": "transform",
+   "skill": "grammar",
+   "tags": [
+    "timeClauses",
+    "imperfect"
+   ],
+   "prompt": "Join with 'toen'. Start with 'Toen'.",
+   "source": "Ik was zes. Ik kreeg een fiets.",
+   "answers": [
+    "Toen ik zes was, kreeg ik een fiets."
+   ]
+  },
+  {
+   "id": "x36",
+   "kind": "errorSpot",
+   "skill": "grammar",
+   "tags": [
+    "imperfect"
+   ],
+   "prompt": "One part is wrong. Write the correct sentence.",
+   "sentence": "Mijn moeder werkde in een ziekenhuis.",
+   "wrong": "werkde",
+   "answers": [
+    "Mijn moeder werkte in een ziekenhuis."
+   ],
+   "why": "werken: the k is in 't kofschip, so -te."
+  },
+  {
+   "id": "x37",
+   "kind": "errorSpot",
+   "skill": "grammar",
+   "tags": [
+    "imperfect",
+    "inversion"
+   ],
+   "prompt": "One part is wrong. Write the correct sentence.",
+   "sentence": "Vroeger ik had een rode fiets.",
+   "wrong": "ik had",
+   "answers": [
+    "Vroeger had ik een rode fiets."
+   ],
+   "why": "The verb must be second."
+  },
+  {
+   "id": "x38",
+   "kind": "errorSpot",
+   "skill": "grammar",
+   "tags": [
+    "imperfect"
+   ],
+   "prompt": "One part is wrong. Write the correct sentence.",
+   "sentence": "Wij speelde vaak met knikkers.",
+   "wrong": "speelde",
+   "answers": [
+    "Wij speelden vaak met knikkers."
+   ],
+   "why": "Plural subject: speelden."
+  },
+  {
+   "id": "x39",
+   "kind": "errorSpot",
+   "skill": "grammar",
+   "tags": [
+    "timeClauses",
+    "imperfect"
+   ],
+   "prompt": "One part is wrong. Write the correct sentence.",
+   "sentence": "Als ik acht was, leerde ik zwemmen.",
+   "wrong": "Als",
+   "answers": [
+    "Toen ik acht was, leerde ik zwemmen."
+   ],
+   "why": "A period in the past takes toen."
+  },
+  {
+   "id": "x40",
+   "kind": "errorSpot",
+   "skill": "grammar",
+   "tags": [
+    "article"
+   ],
+   "prompt": "One part is wrong. Write the correct sentence.",
+   "sentence": "Het juf was altijd heel lief.",
+   "wrong": "Het juf",
+   "answers": [
+    "De juf was altijd heel lief."
+   ],
+   "why": "juf is a de-word."
+  },
+  {
+   "id": "x41",
+   "kind": "gapFill",
+   "skill": "grammar",
+   "tags": [
+    "possessive",
+    "imperfect"
+   ],
+   "prompt": "Fill in the gap.",
+   "text": "Sara speelde vaak met ___ neefjes.",
+   "gaps": [
+    [
+     "haar"
+    ]
+   ],
+   "hint": "her"
+  },
+  {
+   "id": "x42",
+   "kind": "gapFill",
+   "skill": "grammar",
+   "tags": [
+    "nietGeen",
+    "imperfect"
+   ],
+   "prompt": "Fill in the gap.",
+   "text": "Wij hadden ___ televisie.",
+   "gaps": [
+    [
+     "geen"
+    ]
+   ]
+  },
+  {
+   "id": "x43",
+   "kind": "listenChoose",
+   "skill": "listening",
+   "tags": [
+    "imperfect"
+   ],
+   "prompt": "Listen and answer the question.",
+   "audioText": "Toen ik klein was, sliep ik met mijn twee zussen in één kamer.",
+   "question": "How many people slept in the room?",
+   "options": [
+    "Two",
+    "Three",
+    "Four"
+   ],
+   "correct": 1
+  },
+  {
+   "id": "x44",
+   "kind": "listenChoose",
+   "skill": "listening",
+   "tags": [
+    "imperfect"
+   ],
+   "prompt": "Listen and answer the question.",
+   "audioText": "Op woensdag ging ik altijd naar mijn oma. Zij bakte dan pannenkoeken.",
+   "question": "What did grandma do?",
+   "options": [
+    "She baked pancakes",
+    "She told the news",
+    "She went to school"
+   ],
+   "correct": 0
+  },
+  {
+   "id": "x45",
+   "kind": "listenChoose",
+   "skill": "listening",
+   "tags": [
+    "imperfect"
+   ],
+   "prompt": "Listen and answer the question.",
+   "audioText": "Vroeger was ik heel verlegen, maar nu praat ik met iedereen.",
+   "question": "What is true now?",
+   "options": [
+    "The speaker is still shy",
+    "The speaker talks to everyone",
+    "The speaker never talks"
+   ],
+   "correct": 1
+  },
+  {
+   "id": "x46",
+   "kind": "dictation",
+   "skill": "listening",
+   "tags": [
+    "imperfect"
+   ],
+   "prompt": "Listen and type what you hear.",
+   "audioText": "We speelden na school altijd buiten.",
+   "answers": [
+    "We speelden na school altijd buiten."
+   ]
+  },
+  {
+   "id": "x47",
+   "kind": "dictation",
+   "skill": "listening",
+   "tags": [
+    "imperfect",
+    "timeClauses"
+   ],
+   "prompt": "Listen and type what you hear.",
+   "audioText": "Toen ik zeven was, leerde ik fietsen.",
+   "answers": [
+    "Toen ik zeven was, leerde ik fietsen."
+   ]
+  },
+  {
+   "id": "x48",
+   "kind": "multipleChoice",
+   "skill": "reading",
+   "tags": [
+    "imperfect"
+   ],
+   "prompt": "Choose the best answer.",
+   "question": "'We kwamen pas thuis als het eten klaar was.' What does this mean?",
+   "options": [
+    "We did not come home until dinner was ready.",
+    "We came home before dinner was made.",
+    "We never ate at home."
+   ],
+   "correct": 0
+  },
+  {
+   "id": "x49",
+   "kind": "dictation",
+   "skill": "listening",
+   "tags": [
+    "imperfect"
+   ],
+   "prompt": "Listen and type what you hear.",
+   "audioText": "Mijn opa vertelde vaak spannende verhalen.",
+   "answers": [
+    "Mijn opa vertelde vaak spannende verhalen."
+   ]
+  },
+  {
+   "id": "x50",
+   "kind": "wordOrder",
+   "skill": "grammar",
+   "tags": [
+    "imperfect"
+   ],
+   "prompt": "Put the words in the right order.",
+   "tiles": [
+    "Wij",
+    "kregen",
+    "alleen",
+    "in",
+    "het",
+    "weekend",
+    "snoep."
+   ],
+   "en": "We only got sweets at the weekend.",
+   "answers": [
+    "Wij kregen alleen in het weekend snoep.",
+    "Alleen in het weekend kregen wij snoep."
+   ]
+  },
+  {
+   "id": "x51",
+   "kind": "translate",
+   "skill": "writing",
+   "tags": [
+    "imperfect"
+   ],
+   "prompt": "Translate into Dutch.",
+   "en": "When I was young, I lived in a village.",
+   "answers": [
+    "Toen ik jong was, woonde ik in een dorp.",
+    "Toen ik jong was woonde ik in een dorp.",
+    "Ik woonde in een dorp toen ik jong was."
+   ]
+  },
+  {
+   "id": "x52",
+   "kind": "translate",
+   "skill": "writing",
+   "tags": [
+    "imperfect"
+   ],
+   "prompt": "Translate into Dutch.",
+   "en": "We often played outside.",
+   "answers": [
+    "We speelden vaak buiten.",
+    "Wij speelden vaak buiten.",
+    "We hebben vaak buiten gespeeld.",
+    "Wij hebben vaak buiten gespeeld.",
+    "Vaak speelden we buiten.",
+    "Vaak speelden wij buiten."
+   ]
+  },
+  {
+   "id": "x53",
+   "kind": "translate",
+   "skill": "writing",
+   "tags": [
+    "imperfect"
+   ],
+   "prompt": "Translate into Dutch.",
+   "en": "My teacher was very strict.",
+   "answers": [
+    "Mijn juf was heel streng.",
+    "Mijn meester was heel streng.",
+    "Mijn juf was erg streng.",
+    "Mijn meester was erg streng.",
+    "Mijn leraar was heel streng.",
+    "Mijn leraar was erg streng.",
+    "Mijn lerares was heel streng.",
+    "Mijn lerares was erg streng."
+   ]
+  },
+  {
+   "id": "x54",
+   "kind": "translate",
+   "skill": "writing",
+   "tags": [
+    "imperfect",
+    "modalInf"
+   ],
+   "prompt": "Translate into Dutch.",
+   "en": "I was not allowed to watch TV.",
+   "answers": [
+    "Ik mocht geen tv kijken.",
+    "Ik mocht geen televisie kijken."
+   ]
+  },
+  {
+   "id": "x55",
+   "kind": "translate",
+   "skill": "writing",
+   "tags": [
+    "imperfect",
+    "inversion"
+   ],
+   "prompt": "Translate into Dutch.",
+   "en": "In the summer we swam in the river.",
+   "answers": [
+    "In de zomer zwommen we in de rivier.",
+    "In de zomer zwommen wij in de rivier.",
+    "We zwommen in de zomer in de rivier.",
+    "Wij zwommen in de zomer in de rivier.",
+    "'s Zomers zwommen we in de rivier.",
+    "'s Zomers zwommen wij in de rivier."
+   ]
+  },
+  {
+   "id": "x56",
+   "kind": "wordOrder",
+   "skill": "grammar",
+   "tags": [
+    "omdatWant",
+    "imperfect"
+   ],
+   "prompt": "Put the words in the right order.",
+   "tiles": [
+    "Ik",
+    "was",
+    "blij",
+    "omdat",
+    "ik",
+    "mocht",
+    "logeren."
+   ],
+   "en": "I was happy because I was allowed to stay over.",
+   "answers": [
+    "Ik was blij omdat ik mocht logeren.",
+    "Ik was blij omdat ik logeren mocht."
+   ]
+  },
+  {
+   "id": "x57",
+   "kind": "shadowing",
+   "skill": "speaking",
+   "tags": [
+    "imperfect"
+   ],
+   "prompt": "Listen, then repeat aloud.",
+   "text": "Vroeger woonden we in een klein dorp.",
+   "en": "We used to live in a small village.",
+   "focus": "long oo in woonden; the final -en is soft"
+  },
+  {
+   "id": "x58",
+   "kind": "shadowing",
+   "skill": "speaking",
+   "tags": [
+    "imperfect"
+   ],
+   "prompt": "Listen, then repeat aloud.",
+   "text": "Toen ik klein was, klom ik in alle bomen.",
+   "en": "When I was little, I climbed all the trees.",
+   "focus": "the kl cluster without an extra vowel"
+  },
+  {
+   "id": "x59",
+   "kind": "shadowing",
+   "skill": "speaking",
+   "tags": [
+    "imperfect"
+   ],
+   "prompt": "Listen, then repeat aloud.",
+   "text": "Na school speelden we op straat.",
+   "en": "After school we played in the street.",
+   "focus": "sch and str clusters: no vowel in front"
+  },
+  {
+   "id": "x60",
+   "kind": "shadowing",
+   "skill": "speaking",
+   "tags": [
+    "imperfect"
+   ],
+   "prompt": "Listen, then repeat aloud.",
+   "text": "Ik kreeg elke week een beetje zakgeld.",
+   "en": "I got a little pocket money every week.",
+   "focus": "the kr cluster and long ee"
+  },
+  {
+   "id": "x61",
+   "kind": "speakAnswer",
+   "skill": "speaking",
+   "tags": [
+    "imperfect"
+   ],
+   "prompt": "Answer the question aloud.",
+   "question": "Waar woonde je toen je tien was?",
+   "questionEn": "Where did you live when you were ten?",
+   "answers": [
+    "Toen ik tien was, woonde ik in Shiraz.",
+    "Ik woonde in Teheran toen ik tien was."
+   ]
+  },
+  {
+   "id": "x62",
+   "kind": "speakAnswer",
+   "skill": "speaking",
+   "tags": [
+    "imperfect"
+   ],
+   "prompt": "Answer the question aloud.",
+   "question": "Wat deed je na school?",
+   "questionEn": "What did you do after school?",
+   "answers": [
+    "Na school speelde ik buiten.",
+    "Na school maakte ik mijn huiswerk."
+   ]
+  },
+  {
+   "id": "x63",
+   "kind": "speakAnswer",
+   "skill": "speaking",
+   "tags": [
+    "imperfect"
+   ],
+   "prompt": "Answer the question aloud.",
+   "question": "Hoe was je eerste juf of meester?",
+   "questionEn": "What was your first teacher like?",
+   "answers": [
+    "Mijn eerste juf was heel lief.",
+    "Mijn eerste meester was best streng."
+   ]
+  },
+  {
+   "id": "x64",
+   "kind": "speakAnswer",
+   "skill": "speaking",
+   "tags": [
+    "imperfect",
+    "modalInf"
+   ],
+   "prompt": "Answer the question aloud.",
+   "question": "Wat mocht je vroeger niet?",
+   "questionEn": "What were you not allowed to do?",
+   "answers": [
+    "Ik mocht niet laat opblijven.",
+    "Ik mocht niet alleen naar de stad."
+   ]
+  },
+  {
+   "id": "x65",
+   "kind": "dialogueComplete",
+   "skill": "speaking",
+   "tags": [
+    "imperfect"
+   ],
+   "prompt": "Say the missing line.",
+   "lines": [
+    {
+     "speaker": "Marieke",
+     "nl": "Had je als kind een huisdier?"
+    },
+    {
+     "speaker": "Jij",
+     "nl": "___"
+    },
+    {
+     "speaker": "Marieke",
+     "nl": "Wat leuk! Hoe heette hij?"
+    }
+   ],
+   "gapIndex": 1,
+   "answers": [
+    "Ja, ik had een hond.",
+    "Ja, ik had een kat.",
+    "Ja, we hadden een hond.",
+    "Ja, we hadden een kat."
+   ],
+   "hint": "Say yes, you had a pet."
+  },
+  {
+   "id": "x66",
+   "kind": "dialogueComplete",
+   "skill": "speaking",
+   "tags": [
+    "imperfect"
+   ],
+   "prompt": "Say the missing line.",
+   "lines": [
+    {
+     "speaker": "Ali",
+     "nl": "Hoe kwam jij vroeger op school?"
+    },
+    {
+     "speaker": "Sara",
+     "nl": "___"
+    },
+    {
+     "speaker": "Ali",
+     "nl": "Elke dag? Ook als het regende?"
+    }
+   ],
+   "gapIndex": 1,
+   "answers": [
+    "Ik fietste elke dag naar school.",
+    "Ik liep elke dag naar school.",
+    "Ik ging elke dag met de fiets.",
+    "Ik ging elke dag lopend naar school."
+   ],
+   "hint": "Say how you went, every day."
+  },
+  {
+   "id": "x67",
+   "kind": "dialogueComplete",
+   "skill": "speaking",
+   "tags": [
+    "imperfect"
+   ],
+   "prompt": "Say the missing line.",
+   "lines": [
+    {
+     "speaker": "Marieke",
+     "nl": "Speelde je vroeger vaak buiten?"
+    },
+    {
+     "speaker": "Jij",
+     "nl": "___"
+    },
+    {
+     "speaker": "Marieke",
+     "nl": "Dat deden wij ook!"
+    }
+   ],
+   "gapIndex": 1,
+   "answers": [
+    "Ja, ik speelde elke dag buiten.",
+    "Ja, we speelden elke dag buiten.",
+    "Ja, heel vaak."
+   ]
+  },
+  {
+   "id": "x68",
+   "kind": "gapFill",
+   "skill": "grammar",
+   "tags": [
+    "perfectHebben",
+    "participle"
+   ],
+   "prompt": "Fill in the gap.",
+   "text": "Ik heb vroeger veel ___ (spelen).",
+   "gaps": [
+    [
+     "gespeeld"
+    ]
+   ]
+  },
+  {
+   "id": "x69",
+   "kind": "gapFill",
+   "skill": "grammar",
+   "tags": [
+    "perfectZijn",
+    "participle"
+   ],
+   "prompt": "Fill in the gap.",
+   "text": "Sara ___ in een grote stad opgegroeid.",
+   "gaps": [
+    [
+     "is"
+    ]
+   ]
+  },
+  {
+   "id": "x70",
+   "kind": "transform",
+   "skill": "grammar",
+   "tags": [
+    "imperfect"
+   ],
+   "prompt": "Put the sentence in the simple past.",
+   "source": "Zij krijgt veel snoep van haar opa.",
+   "answers": [
+    "Zij kreeg veel snoep van haar opa.",
+    "Ze kreeg veel snoep van haar opa."
+   ]
+  },
+  {
+   "id": "x71",
+   "kind": "gapFill",
+   "skill": "grammar",
+   "tags": [
+    "omdatWant"
+   ],
+   "prompt": "Fill in the gap.",
+   "text": "Ik mis mijn oma, ___ zij kookte heel lekker.",
+   "gaps": [
+    [
+     "want"
+    ]
+   ]
+  },
+  {
+   "id": "x72",
+   "kind": "gapFill",
+   "skill": "grammar",
+   "tags": [
+    "comparative"
+   ],
+   "prompt": "Fill in the gap.",
+   "text": "Vroeger was het leven ___ (rustig) dan nu.",
+   "gaps": [
+    [
+     "rustiger"
+    ]
+   ]
+  },
+  {
+   "id": "x73",
+   "kind": "errorSpot",
+   "skill": "grammar",
+   "tags": [
+    "perfectZijn"
+   ],
+   "prompt": "One part is wrong. Write the correct sentence.",
+   "sentence": "Ik heb als kind van mijn fiets gevallen.",
+   "wrong": "heb",
+   "answers": [
+    "Ik ben als kind van mijn fiets gevallen."
+   ],
+   "why": "vallen takes zijn."
+  }
+ ],
+ "unitTest": [
+  "x01",
+  "x03",
+  "x05",
+  "x09",
+  "x11",
+  "x17",
+  "x21",
+  "x26",
+  "x28",
+  "x29",
+  "x30",
+  "x32",
+  "x34",
+  "x36",
+  "x39",
+  "x43",
+  "x49",
+  "x51",
+  "x57",
+  "x61",
+  "x72",
+  "x73"
+ ],
+ "lessons": [
+  {
+   "id": "les-1",
+   "type": "dialogue",
+   "title": "Old photos at Marieke's",
+   "estMinutes": 12,
+   "steps": [
+    "d-main",
+    "x01",
+    "x02",
+    "x03",
+    "x04",
+    "x05",
+    "x06",
+    "x07"
+   ]
+  },
+  {
+   "id": "les-2",
+   "type": "words",
+   "title": "Childhood words",
+   "estMinutes": 12,
+   "steps": [
+    "x08",
+    "x09",
+    "x10",
+    "x11",
+    "x12",
+    "x13",
+    "x14",
+    "x15",
+    "x16"
+   ]
+  },
+  {
+   "id": "les-3",
+   "type": "grammar",
+   "title": "The simple past",
+   "estMinutes": 15,
+   "steps": [
+    "g-regular",
+    "g-irregular",
+    "x17",
+    "x18",
+    "x19",
+    "x20",
+    "x21",
+    "x22",
+    "x23",
+    "x24",
+    "x25",
+    "x26",
+    "x27",
+    "x28",
+    "x29",
+    "x30",
+    "x31",
+    "x32",
+    "x33",
+    "x34",
+    "x35",
+    "x36",
+    "x37",
+    "x38",
+    "x39",
+    "x40",
+    "x41",
+    "x42"
+   ]
+  },
+  {
+   "id": "les-4",
+   "type": "readListen",
+   "title": "A story about then",
+   "estMinutes": 12,
+   "steps": [
+    "r-blog",
+    "x43",
+    "x44",
+    "x45",
+    "x46",
+    "x47",
+    "x48",
+    "x49"
+   ]
+  },
+  {
+   "id": "les-5",
+   "type": "write",
+   "title": "Write about your youth",
+   "estMinutes": 10,
+   "steps": [
+    "w-jeugd",
+    "x50",
+    "x51",
+    "x52",
+    "x53",
+    "x54",
+    "x55",
+    "x56"
+   ]
+  },
+  {
+   "id": "les-6",
+   "type": "speak",
+   "title": "Tell your memories",
+   "estMinutes": 12,
+   "steps": [
+    "x57",
+    "x58",
+    "x59",
+    "x60",
+    "x61",
+    "x62",
+    "x63",
+    "x64",
+    "x65",
+    "x66",
+    "x67",
+    "rp-jeugd"
+   ]
+  },
+  {
+   "id": "les-7",
+   "type": "review",
+   "title": "Review and mix",
+   "estMinutes": 8,
+   "steps": [
+    "x68",
+    "x69",
+    "x70",
+    "x71",
+    "x72",
+    "x73"
+   ]
+  }
+ ],
+ "faNotes": [
+  {
+   "topic": "Past habits",
+   "note": "Persian می‌رفتم (I used to go) usually becomes the Dutch simple past: ik ging. A separate word for 'used to' is not needed; vroeger does that job."
+  },
+  {
+   "topic": "Clusters",
+   "note": "In school, straat and klom, start straight on the consonants. Avoid adding a vowel (es-chool)."
+  }
+ ]
+}

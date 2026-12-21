@@ -1,0 +1,2659 @@
+{
+ "id": "u08",
+ "number": 8,
+ "level": "A2.1",
+ "title": "At the GP",
+ "titleNl": "Bij de huisarts",
+ "scenario": "Explaining symptoms to the GP, following advice and calling in sick.",
+ "canDo": [
+  {
+   "id": "cd-1",
+   "skill": "speaking",
+   "text": "Can say where it hurts, since when, and how you feel."
+  },
+  {
+   "id": "cd-2",
+   "skill": "listening",
+   "text": "Can follow a doctor’s questions and simple instructions."
+  },
+  {
+   "id": "cd-3",
+   "skill": "reading",
+   "text": "Can understand a GP website about when to call."
+  },
+  {
+   "id": "cd-4",
+   "skill": "writing",
+   "text": "Can report sick by email."
+  },
+  {
+   "id": "cd-5",
+   "skill": "grammar",
+   "text": "Can use reflexive verbs, moeten and niet hoeven te."
+  }
+ ],
+ "lexicon": [
+  {
+   "id": "l-huisarts",
+   "lemma": "huisarts",
+   "pos": "noun",
+   "article": "de",
+   "plural": "huisartsen",
+   "en": "GP, family doctor",
+   "example": {
+    "nl": "De huisarts stuurt u door naar het ziekenhuis.",
+    "en": "The GP refers you to the hospital."
+   },
+   "fa": "پزشک خانواده"
+  },
+  {
+   "id": "l-klacht",
+   "lemma": "klacht",
+   "pos": "noun",
+   "article": "de",
+   "plural": "klachten",
+   "en": "complaint, symptom",
+   "example": {
+    "nl": "Wat zijn uw klachten?",
+    "en": "What are your symptoms?"
+   },
+   "fa": "ناراحتی"
+  },
+  {
+   "id": "l-pijn",
+   "lemma": "pijn",
+   "pos": "noun",
+   "article": "de",
+   "plural": "pijnen",
+   "en": "pain",
+   "example": {
+    "nl": "Waar heeft u pijn?",
+    "en": "Where does it hurt?"
+   },
+   "fa": "درد"
+  },
+  {
+   "id": "l-koorts",
+   "lemma": "koorts",
+   "pos": "noun",
+   "article": "de",
+   "en": "fever",
+   "example": {
+    "nl": "Ik heb sinds gisteren koorts.",
+    "en": "I have had a fever since yesterday."
+   },
+   "fa": "تب"
+  },
+  {
+   "id": "l-hoofdpijn",
+   "lemma": "hoofdpijn",
+   "pos": "noun",
+   "article": "de",
+   "en": "headache",
+   "example": {
+    "nl": "Ik heb veel hoofdpijn.",
+    "en": "I have a bad headache."
+   },
+   "fa": "سردرد"
+  },
+  {
+   "id": "l-keel",
+   "lemma": "keel",
+   "pos": "noun",
+   "article": "de",
+   "plural": "kelen",
+   "en": "throat",
+   "example": {
+    "nl": "Mijn keel doet pijn.",
+    "en": "My throat hurts."
+   },
+   "fa": "گلو"
+  },
+  {
+   "id": "l-buik",
+   "lemma": "buik",
+   "pos": "noun",
+   "article": "de",
+   "plural": "buiken",
+   "en": "belly, stomach",
+   "example": {
+    "nl": "Ik heb pijn in mijn buik.",
+    "en": "I have a stomach ache."
+   },
+   "fa": "شکم"
+  },
+  {
+   "id": "l-rug",
+   "lemma": "rug",
+   "pos": "noun",
+   "article": "de",
+   "plural": "ruggen",
+   "en": "back",
+   "example": {
+    "nl": "Zijn rug doet pijn.",
+    "en": "His back hurts."
+   },
+   "fa": "کمر"
+  },
+  {
+   "id": "l-hoofd",
+   "lemma": "hoofd",
+   "pos": "noun",
+   "article": "het",
+   "plural": "hoofden",
+   "en": "head",
+   "example": {
+    "nl": "Mijn hoofd is warm.",
+    "en": "My head is warm."
+   },
+   "fa": "سر"
+  },
+  {
+   "id": "l-neus",
+   "lemma": "neus",
+   "pos": "noun",
+   "article": "de",
+   "plural": "neuzen",
+   "en": "nose",
+   "example": {
+    "nl": "Mijn neus zit dicht.",
+    "en": "My nose is blocked."
+   },
+   "fa": "بینی"
+  },
+  {
+   "id": "l-oor",
+   "lemma": "oor",
+   "pos": "noun",
+   "article": "het",
+   "plural": "oren",
+   "en": "ear",
+   "example": {
+    "nl": "Het kind heeft pijn aan zijn oor.",
+    "en": "The child has an earache."
+   },
+   "fa": "گوش"
+  },
+  {
+   "id": "l-borst",
+   "lemma": "borst",
+   "pos": "noun",
+   "article": "de",
+   "plural": "borsten",
+   "en": "chest",
+   "example": {
+    "nl": "Ik voel een druk op mijn borst.",
+    "en": "I feel pressure on my chest."
+   },
+   "fa": "سینه"
+  },
+  {
+   "id": "l-griep",
+   "lemma": "griep",
+   "pos": "noun",
+   "article": "de",
+   "en": "flu",
+   "example": {
+    "nl": "Ik denk dat het griep is.",
+    "en": "I think it is the flu."
+   },
+   "fa": "آنفولانزا"
+  },
+  {
+   "id": "l-verkoudheid",
+   "lemma": "verkoudheid",
+   "pos": "noun",
+   "article": "de",
+   "plural": "verkoudheden",
+   "en": "a cold",
+   "example": {
+    "nl": "Een verkoudheid gaat vanzelf over.",
+    "en": "A cold goes away by itself."
+   },
+   "fa": "سرماخوردگی"
+  },
+  {
+   "id": "l-hoest",
+   "lemma": "hoest",
+   "pos": "noun",
+   "article": "de",
+   "en": "cough",
+   "example": {
+    "nl": "Die hoest heb ik al een week.",
+    "en": "I have had that cough for a week."
+   },
+   "fa": "سرفه"
+  },
+  {
+   "id": "l-recept",
+   "lemma": "recept",
+   "pos": "noun",
+   "article": "het",
+   "plural": "recepten",
+   "en": "prescription (also: recipe)",
+   "example": {
+    "nl": "De dokter schrijft een recept.",
+    "en": "The doctor writes a prescription."
+   },
+   "fa": "نسخه"
+  },
+  {
+   "id": "l-medicijn",
+   "lemma": "medicijn",
+   "pos": "noun",
+   "article": "het",
+   "plural": "medicijnen",
+   "en": "medicine",
+   "example": {
+    "nl": "Gebruikt u medicijnen?",
+    "en": "Do you use any medication?"
+   },
+   "fa": "دارو"
+  },
+  {
+   "id": "l-paracetamol",
+   "lemma": "paracetamol",
+   "pos": "noun",
+   "article": "de",
+   "en": "paracetamol",
+   "example": {
+    "nl": "Neem twee keer per dag een paracetamol.",
+    "en": "Take a paracetamol twice a day."
+   }
+  },
+  {
+   "id": "l-onderzoek",
+   "lemma": "onderzoek",
+   "pos": "noun",
+   "article": "het",
+   "plural": "onderzoeken",
+   "en": "examination; test",
+   "example": {
+    "nl": "Het onderzoek duurt niet lang.",
+    "en": "The examination does not take long."
+   },
+   "fa": "معاینه"
+  },
+  {
+   "id": "l-verwijzing",
+   "lemma": "verwijzing",
+   "pos": "noun",
+   "article": "de",
+   "plural": "verwijzingen",
+   "en": "referral",
+   "example": {
+    "nl": "Voor de specialist heeft u een verwijzing nodig.",
+    "en": "You need a referral for the specialist."
+   },
+   "fa": "ارجاع"
+  },
+  {
+   "id": "l-voelen",
+   "lemma": "zich voelen",
+   "pos": "verb",
+   "verb": {
+    "present3": "voelt zich",
+    "pastSg": "voelde zich",
+    "pastPl": "voelden zich",
+    "participle": "gevoeld",
+    "aux": "hebben",
+    "irregular": false,
+    "reflexive": true
+   },
+   "en": "to feel",
+   "example": {
+    "nl": "Ik voel me niet lekker.",
+    "en": "I do not feel well."
+   },
+   "fa": "احساس کردن"
+  },
+  {
+   "id": "l-ziekmelden",
+   "lemma": "zich ziek melden",
+   "pos": "verb",
+   "verb": {
+    "present3": "meldt zich ziek",
+    "pastSg": "meldde zich ziek",
+    "pastPl": "meldden zich ziek",
+    "participle": "ziek gemeld",
+    "aux": "hebben",
+    "irregular": false,
+    "reflexive": true
+   },
+   "en": "to report sick",
+   "example": {
+    "nl": "Ik moet me ziek melden.",
+    "en": "I have to call in sick."
+   }
+  },
+  {
+   "id": "l-wassen",
+   "lemma": "zich wassen",
+   "pos": "verb",
+   "verb": {
+    "present3": "wast zich",
+    "pastSg": "waste zich",
+    "pastPl": "wasten zich",
+    "participle": "gewassen",
+    "aux": "hebben",
+    "irregular": true,
+    "reflexive": true
+   },
+   "en": "to wash (oneself)",
+   "example": {
+    "nl": "Was je handen en was je goed.",
+    "en": "Wash your hands and wash well."
+   }
+  },
+  {
+   "id": "l-aankleden",
+   "lemma": "zich aankleden",
+   "pos": "verb",
+   "verb": {
+    "present3": "kleedt zich aan",
+    "pastSg": "kleedde zich aan",
+    "pastPl": "kleedden zich aan",
+    "participle": "aangekleed",
+    "aux": "hebben",
+    "irregular": false,
+    "separablePrefix": "aan",
+    "reflexive": true
+   },
+   "en": "to get dressed",
+   "example": {
+    "nl": "U kunt zich weer aankleden.",
+    "en": "You can get dressed again."
+   },
+   "fa": "لباس پوشیدن"
+  },
+  {
+   "id": "l-uitkleden",
+   "lemma": "zich uitkleden",
+   "pos": "verb",
+   "verb": {
+    "present3": "kleedt zich uit",
+    "pastSg": "kleedde zich uit",
+    "pastPl": "kleedden zich uit",
+    "participle": "uitgekleed",
+    "aux": "hebben",
+    "irregular": false,
+    "separablePrefix": "uit",
+    "reflexive": true
+   },
+   "en": "to get undressed",
+   "example": {
+    "nl": "U hoeft zich niet helemaal uit te kleden.",
+    "en": "You do not have to undress completely."
+   }
+  },
+  {
+   "id": "l-vergissen",
+   "lemma": "zich vergissen",
+   "pos": "verb",
+   "verb": {
+    "present3": "vergist zich",
+    "pastSg": "vergiste zich",
+    "pastPl": "vergisten zich",
+    "participle": "vergist",
+    "aux": "hebben",
+    "irregular": false,
+    "reflexive": true
+   },
+   "en": "to be mistaken",
+   "example": {
+    "nl": "Sorry, ik vergis me.",
+    "en": "Sorry, I am mistaken."
+   },
+   "fa": "اشتباه کردن"
+  },
+  {
+   "id": "l-hoesten",
+   "lemma": "hoesten",
+   "pos": "verb",
+   "verb": {
+    "present3": "hoest",
+    "pastSg": "hoestte",
+    "pastPl": "hoestten",
+    "participle": "gehoest",
+    "aux": "hebben",
+    "irregular": false
+   },
+   "en": "to cough",
+   "example": {
+    "nl": "Ik moet de hele nacht hoesten.",
+    "en": "I have to cough all night."
+   },
+   "fa": "سرفه کردن"
+  },
+  {
+   "id": "l-niezen",
+   "lemma": "niezen",
+   "pos": "verb",
+   "verb": {
+    "present3": "niest",
+    "pastSg": "niesde",
+    "pastPl": "niesden",
+    "participle": "geniesd",
+    "aux": "hebben",
+    "irregular": false
+   },
+   "en": "to sneeze",
+   "example": {
+    "nl": "Hij niest veel.",
+    "en": "He sneezes a lot."
+   },
+   "fa": "عطسه کردن"
+  },
+  {
+   "id": "l-slikken",
+   "lemma": "slikken",
+   "pos": "verb",
+   "verb": {
+    "present3": "slikt",
+    "pastSg": "slikte",
+    "pastPl": "slikten",
+    "participle": "geslikt",
+    "aux": "hebben",
+    "irregular": false
+   },
+   "en": "to swallow; to take (medicine)",
+   "example": {
+    "nl": "Het slikken doet pijn.",
+    "en": "Swallowing hurts."
+   },
+   "fa": "قورت دادن"
+  },
+  {
+   "id": "l-rusten",
+   "lemma": "rusten",
+   "pos": "verb",
+   "verb": {
+    "present3": "rust",
+    "pastSg": "rustte",
+    "pastPl": "rustten",
+    "participle": "gerust",
+    "aux": "hebben",
+    "irregular": false
+   },
+   "en": "to rest",
+   "example": {
+    "nl": "U moet een paar dagen rusten.",
+    "en": "You have to rest for a few days."
+   },
+   "fa": "استراحت کردن"
+  },
+  {
+   "id": "l-ademen",
+   "lemma": "ademen",
+   "pos": "verb",
+   "verb": {
+    "present3": "ademt",
+    "pastSg": "ademde",
+    "pastPl": "ademden",
+    "participle": "geademd",
+    "aux": "hebben",
+    "irregular": false
+   },
+   "en": "to breathe",
+   "example": {
+    "nl": "Adem rustig in en uit.",
+    "en": "Breathe calmly in and out."
+   },
+   "fa": "نفس کشیدن"
+  },
+  {
+   "id": "l-onderzoeken",
+   "lemma": "onderzoeken",
+   "pos": "verb",
+   "verb": {
+    "present3": "onderzoekt",
+    "pastSg": "onderzocht",
+    "pastPl": "onderzochten",
+    "participle": "onderzocht",
+    "aux": "hebben",
+    "irregular": true
+   },
+   "en": "to examine",
+   "example": {
+    "nl": "Ik ga even uw keel onderzoeken.",
+    "en": "I am going to examine your throat."
+   },
+   "fa": "معاینه کردن"
+  },
+  {
+   "id": "l-voorschrijven",
+   "lemma": "voorschrijven",
+   "pos": "verb",
+   "verb": {
+    "present3": "schrijft voor",
+    "pastSg": "schreef voor",
+    "pastPl": "schreven voor",
+    "participle": "voorgeschreven",
+    "aux": "hebben",
+    "irregular": true,
+    "separablePrefix": "voor"
+   },
+   "en": "to prescribe",
+   "example": {
+    "nl": "De dokter schrijft antibiotica voor.",
+    "en": "The doctor prescribes antibiotics."
+   },
+   "fa": "تجویز کردن"
+  },
+  {
+   "id": "l-hoeven",
+   "lemma": "hoeven",
+   "pos": "verb",
+   "verb": {
+    "present3": "hoeft",
+    "pastSg": "hoefde",
+    "pastPl": "hoefden",
+    "participle": "gehoefd",
+    "aux": "hebben",
+    "irregular": false
+   },
+   "en": "to need to (with niet or geen)",
+   "example": {
+    "nl": "U hoeft niet te komen.",
+    "en": "You do not need to come."
+   },
+   "note": "Negative of moeten: niet hoeven te."
+  },
+  {
+   "id": "l-ziek",
+   "lemma": "ziek",
+   "pos": "adj",
+   "en": "ill, sick",
+   "example": {
+    "nl": "Mijn vrouw is ziek.",
+    "en": "My wife is ill."
+   },
+   "fa": "بیمار"
+  },
+  {
+   "id": "l-verkouden",
+   "lemma": "verkouden",
+   "pos": "adj",
+   "en": "having a cold",
+   "example": {
+    "nl": "Ik ben verkouden.",
+    "en": "I have a cold."
+   }
+  },
+  {
+   "id": "l-duizelig",
+   "lemma": "duizelig",
+   "pos": "adj",
+   "en": "dizzy",
+   "example": {
+    "nl": "Ik voel me duizelig.",
+    "en": "I feel dizzy."
+   },
+   "fa": "سرگیجه‌دار"
+  },
+  {
+   "id": "l-misselijk",
+   "lemma": "misselijk",
+   "pos": "adj",
+   "en": "nauseous",
+   "example": {
+    "nl": "Zij is misselijk.",
+    "en": "She feels sick."
+   }
+  },
+  {
+   "id": "l-benauwd",
+   "lemma": "benauwd",
+   "pos": "adj",
+   "en": "short of breath",
+   "example": {
+    "nl": "Ik ben soms benauwd.",
+    "en": "I am sometimes short of breath."
+   }
+  },
+  {
+   "id": "l-vanzelf",
+   "lemma": "vanzelf",
+   "pos": "adv",
+   "en": "by itself",
+   "example": {
+    "nl": "De pijn gaat vanzelf weg.",
+    "en": "The pain goes away by itself."
+   },
+   "fa": "خودبه‌خود"
+  },
+  {
+   "id": "l-beterschap",
+   "lemma": "beterschap",
+   "pos": "interj",
+   "en": "get well soon",
+   "example": {
+    "nl": "Beterschap en tot ziens!",
+    "en": "Get well soon and goodbye!"
+   }
+  },
+  {
+   "id": "l-specialist",
+   "lemma": "specialist",
+   "pos": "noun",
+   "article": "de",
+   "plural": "specialisten",
+   "en": "specialist",
+   "example": {
+    "nl": "De specialist werkt in het ziekenhuis.",
+    "en": "The specialist works at the hospital."
+   },
+   "fa": "متخصص"
+  },
+  {
+   "id": "l-ziekenhuis",
+   "lemma": "ziekenhuis",
+   "pos": "noun",
+   "article": "het",
+   "plural": "ziekenhuizen",
+   "en": "hospital",
+   "example": {
+    "nl": "Het ziekenhuis is in Utrecht.",
+    "en": "The hospital is in Utrecht."
+   },
+   "fa": "بیمارستان"
+  }
+ ],
+ "grammar": [
+  {
+   "id": "g-reflexive",
+   "tag": "reflexive",
+   "title": "Reflexive verbs: me, je, zich",
+   "explanation": "Some Dutch verbs need a **reflexive pronoun** that points back to the subject: *zich voelen, zich aankleden, zich wassen, zich vergissen, zich ziek melden*.\n\nThe forms are: *ik voel me*, *jij voelt je*, *u voelt zich* (also *u*), *hij/zij voelt zich*, *wij voelen ons*, *jullie voelen je*, *zij voelen zich*.\n\nThe pronoun usually comes right after the conjugated verb: *Ik voel me niet goed.* With a question or inversion it follows the subject: *Hoe voelt u zich? Vandaag voel ik me beter.* With a modal verb it stays near the front, and the infinitive goes to the end: *Ik moet me ziek melden.*\n\nDo not confuse it with object pronouns (*me, je, hem, haar, ons, jullie, hen/ze*): *De dokter onderzoekt hem.* Here the doctor examines another person; *Hij wast zich* means he washes himself.",
+   "examples": [
+    {
+     "nl": "Ik voel me niet lekker.",
+     "en": "I do not feel well."
+    },
+    {
+     "nl": "Hoe voelt u zich?",
+     "en": "How do you feel?"
+    },
+    {
+     "nl": "Zij meldt zich ziek.",
+     "en": "She calls in sick."
+    },
+    {
+     "nl": "U kunt zich weer aankleden.",
+     "en": "You can get dressed again."
+    },
+    {
+     "nl": "We vergissen ons soms.",
+     "en": "We are sometimes mistaken."
+    },
+    {
+     "nl": "De dokter onderzoekt haar.",
+     "en": "The doctor examines her."
+    }
+   ],
+   "commonErrors": [
+    {
+     "wrong": "Ik voel niet goed.",
+     "right": "Ik voel me niet goed.",
+     "why": "zich voelen needs the pronoun."
+    },
+    {
+     "wrong": "Hij voelt hem ziek.",
+     "right": "Hij voelt zich ziek.",
+     "why": "After hij, the reflexive is zich."
+    },
+    {
+     "wrong": "Ik moet ziek me melden.",
+     "right": "Ik moet me ziek melden.",
+     "why": "The pronoun follows the conjugated verb."
+    }
+   ],
+   "fa": "Persian uses verbs like احساس کردن without a reflexive word, so me/zich is easy to forget."
+  },
+  {
+   "id": "g-moeten",
+   "tag": "modalInf",
+   "title": "moeten and niet hoeven te",
+   "explanation": "*Moeten* means *must* or *have to*. It works like the other modals: conjugated in position 2 (or first in a question), infinitive at the **end**: *U moet veel water drinken.* Forms: *ik moet, jij moet, u moet, hij moet, wij moeten*.\n\nThe opposite *do not have to* is usually not *niet moeten* but **niet hoeven te**: *U hoeft niet te komen.* With a noun and no article use *geen*: *U hoeft geen medicijnen te gebruiken.* Note that *hoeven* needs *te*, unlike *moeten*.\n\n*Niet mogen* means *must not*: *U mag niet werken met koorts.*\n\nDoctors often give advice with *u moet* or with a soft imperative: *Neem maar een paracetamol.*",
+   "examples": [
+    {
+     "nl": "U moet een paar dagen rusten.",
+     "en": "You must rest for a few days."
+    },
+    {
+     "nl": "Moet ik een recept halen?",
+     "en": "Do I need to get a prescription?"
+    },
+    {
+     "nl": "U hoeft niet te komen.",
+     "en": "You do not have to come."
+    },
+    {
+     "nl": "Ik hoef geen medicijnen te gebruiken.",
+     "en": "I do not need to take medicine."
+    },
+    {
+     "nl": "Je mag niet werken met koorts.",
+     "en": "You must not work with a fever."
+    }
+   ],
+   "commonErrors": [
+    {
+     "wrong": "Ik moet te rusten.",
+     "right": "Ik moet rusten.",
+     "why": "No te after moeten."
+    },
+    {
+     "wrong": "U hoeft niet komen.",
+     "right": "U hoeft niet te komen.",
+     "why": "hoeven takes te."
+    },
+    {
+     "wrong": "Ik moet rusten twee dagen.",
+     "right": "Ik moet twee dagen rusten.",
+     "why": "The infinitive goes to the end."
+    }
+   ]
+  }
+ ],
+ "dialogue": {
+  "id": "d-main",
+  "title": "Bij de huisarts",
+  "setting": "Sara visits dokter Jansen because she has had a cough and a fever for a week.",
+  "speakers": [
+   {
+    "name": "Dokter Jansen",
+    "role": "GP",
+    "voice": "male"
+   },
+   {
+    "name": "Sara",
+    "role": "patient",
+    "voice": "female"
+   }
+  ],
+  "lines": [
+   {
+    "speaker": "Dokter Jansen",
+    "nl": "Goedemorgen, mevrouw Karimi. Gaat u zitten.",
+    "en": "Good morning, Mrs Karimi. Please take a seat."
+   },
+   {
+    "speaker": "Sara",
+    "nl": "Goedemorgen, dokter.",
+    "en": "Good morning, doctor."
+   },
+   {
+    "speaker": "Dokter Jansen",
+    "nl": "Wat kan ik voor u doen?",
+    "en": "What can I do for you?"
+   },
+   {
+    "speaker": "Sara",
+    "nl": "Ik voel me al een week niet goed. Ik moet veel hoesten.",
+    "en": "I have not felt well for a week. I have to cough a lot."
+   },
+   {
+    "speaker": "Dokter Jansen",
+    "nl": "Heeft u ook koorts?",
+    "en": "Do you also have a fever?"
+   },
+   {
+    "speaker": "Sara",
+    "nl": "Ja, gisteren was het negenendertig graden.",
+    "en": "Yes, yesterday it was thirty-nine degrees."
+   },
+   {
+    "speaker": "Dokter Jansen",
+    "nl": "En heeft u pijn? In uw keel of op uw borst?",
+    "en": "And do you have pain? In your throat or on your chest?"
+   },
+   {
+    "speaker": "Sara",
+    "nl": "Mijn keel doet pijn. Slikken is lastig.",
+    "en": "My throat hurts. Swallowing is difficult."
+   },
+   {
+    "speaker": "Dokter Jansen",
+    "nl": "Bent u ook benauwd?",
+    "en": "Are you also short of breath?"
+   },
+   {
+    "speaker": "Sara",
+    "nl": "Alleen als ik de trap op loop.",
+    "en": "Only when I climb the stairs."
+   },
+   {
+    "speaker": "Dokter Jansen",
+    "nl": "Ik ga u even onderzoeken. Wilt u uw trui uitdoen?",
+    "en": "I am going to examine you. Could you take off your sweater?"
+   },
+   {
+    "speaker": "Dokter Jansen",
+    "nl": "Adem maar rustig in en uit. Goed. U kunt zich weer aankleden.",
+    "en": "Breathe calmly in and out. Good. You can get dressed again."
+   },
+   {
+    "speaker": "Sara",
+    "nl": "Wat denkt u? Is het ernstig?",
+    "en": "What do you think? Is it serious?"
+   },
+   {
+    "speaker": "Dokter Jansen",
+    "nl": "Nee, uw longen klinken goed. Het is waarschijnlijk griep.",
+    "en": "No, your lungs sound fine. It is probably the flu."
+   },
+   {
+    "speaker": "Sara",
+    "nl": "Moet ik antibiotica nemen?",
+    "en": "Do I have to take antibiotics?"
+   },
+   {
+    "speaker": "Dokter Jansen",
+    "nl": "Nee, dat hoeft niet. U moet veel drinken en goed rusten.",
+    "en": "No, that is not necessary. You must drink a lot and rest well."
+   },
+   {
+    "speaker": "Sara",
+    "nl": "Mag ik morgen werken?",
+    "en": "May I work tomorrow?"
+   },
+   {
+    "speaker": "Dokter Jansen",
+    "nl": "Liever niet. Meld u ziek en blijf een paar dagen thuis.",
+    "en": "Rather not. Call in sick and stay at home for a few days."
+   },
+   {
+    "speaker": "Dokter Jansen",
+    "nl": "Heeft u volgende week nog koorts? Dan moet u terugkomen.",
+    "en": "Still a fever next week? Then you must come back."
+   },
+   {
+    "speaker": "Sara",
+    "nl": "Dank u wel, dokter.",
+    "en": "Thank you, doctor."
+   }
+  ],
+  "questions": [
+   {
+    "id": "dq1",
+    "question": "How long has Sara felt ill?",
+    "options": [
+     "A week",
+     "Since yesterday",
+     "A month"
+    ],
+    "correct": 0
+   },
+   {
+    "id": "dq2",
+    "question": "When is she short of breath?",
+    "options": [
+     "All the time",
+     "At night",
+     "When climbing stairs"
+    ],
+    "correct": 2
+   },
+   {
+    "id": "dq3",
+    "question": "What is the diagnosis?",
+    "options": [
+     "A lung infection",
+     "An allergy",
+     "Probably the flu"
+    ],
+    "correct": 2
+   },
+   {
+    "id": "dq4",
+    "question": "What must she do?",
+    "options": [
+     "Drink a lot and rest",
+     "Go to the hospital",
+     "Take antibiotics"
+    ],
+    "correct": 0
+   }
+  ]
+ },
+ "readings": [
+  {
+   "id": "r-site",
+   "title": "Website van de huisartsenpraktijk",
+   "genre": "notice",
+   "text": "Huisartsenpraktijk Jansen: wanneer moet u komen?\n\nVerkoudheid en griep gaan meestal vanzelf over. U hoeft dan niet naar de huisarts. Neem rust, drink veel water of thee en neem eventueel paracetamol.\n\nBel ons wel als:\n• u langer dan drie dagen koorts boven 39 graden heeft;\n• u erg benauwd bent of moeilijk kunt ademen;\n• u langer dan drie weken hoest;\n• u zich steeds zieker voelt.\n\nU belt voor een afspraak tussen acht en tien uur. De assistente stelt u een paar vragen over uw klachten. Zo weet zij hoe dringend het is.\n\nIn de avond en in het weekend is onze praktijk gesloten. Is het dringend en kunt u niet wachten? Bel dan de huisartsenpost. Bij levensgevaar belt u direct 112.\n\nNeem altijd uw identiteitsbewijs mee en een lijst met de medicijnen die u gebruikt.\n\nHeeft u een recept nodig voor een medicijn dat u al gebruikt? Dan hoeft u niet te komen. U kunt het online vragen. Na twee werkdagen kunt u het medicijn bij de apotheek halen.\n\nKunt u niet op uw afspraak komen? Zeg dan op tijd af. Dan kan een andere patiënt komen. Wilt u met de dokter over meer dan één klacht praten? Maak dan een lange afspraak van twintig minuten.",
+   "questions": [
+    {
+     "id": "r-site-q1",
+     "question": "Do you have to see the GP with a normal cold?",
+     "options": [
+      "Only on weekends",
+      "Yes, always",
+      "No, it usually passes by itself"
+     ],
+     "correct": 2
+    },
+    {
+     "id": "r-site-q2",
+     "question": "When should you call about a cough?",
+     "options": [
+      "After three weeks",
+      "Immediately",
+      "After three days"
+     ],
+     "correct": 0
+    },
+    {
+     "id": "r-site-q3",
+     "question": "What do you do in the evening if it is urgent?",
+     "options": [
+      "Wait until morning",
+      "Call the huisartsenpost",
+      "Send an email"
+     ],
+     "correct": 1
+    },
+    {
+     "id": "r-site-q4",
+     "question": "What should you bring?",
+     "options": [
+      "ID and a list of your medicines",
+      "A photo",
+      "A referral"
+     ],
+     "correct": 0
+    }
+   ],
+   "glossary": [
+    {
+     "nl": "meestal",
+     "en": "usually"
+    },
+    {
+     "nl": "gaan vanzelf over",
+     "en": "pass by themselves"
+    },
+    {
+     "nl": "eventueel",
+     "en": "if needed"
+    },
+    {
+     "nl": "langer dan",
+     "en": "longer than"
+    },
+    {
+     "nl": "steeds zieker",
+     "en": "more and more ill"
+    },
+    {
+     "nl": "huisartsenpost",
+     "en": "out-of-hours GP service"
+    },
+    {
+     "nl": "levensgevaar",
+     "en": "life-threatening danger"
+    },
+    {
+     "nl": "direct",
+     "en": "immediately"
+    },
+    {
+     "nl": "lijst",
+     "en": "list"
+    },
+    {
+     "nl": "nodig",
+     "en": "needed"
+    },
+    {
+     "nl": "werkdagen",
+     "en": "working days"
+    },
+    {
+     "nl": "op tijd",
+     "en": "in time"
+    }
+   ]
+  },
+  {
+   "id": "r-sick",
+   "title": "Sara meldt zich ziek",
+   "genre": "email",
+   "text": "Beste Daan,\n\nIk wil me even ziek melden. Gisteren was ik bij de huisarts. Ik heb griep. Ik voel me heel moe, ik heb koorts en mijn keel doet pijn.\n\nVan de dokter moet ik rusten en veel drinken. Ik mag deze week niet naar kantoor komen. Ik hoef geen medicijnen te gebruiken, alleen paracetamol tegen de koorts.\n\nKun jij de vergadering van woensdag voor mij doen? De papieren liggen op mijn bureau. Heb je vragen? Stuur me een bericht, maar bel liever niet. Ik slaap veel.\n\nIk denk dat ik maandag weer kan werken. Ik laat het je vrijdag weten. Dan kunnen we de planning maken.\n\nIk heb ook een e-mail aan mevrouw De Vries gestuurd. Zij weet dus dat ik thuis ben. Ali zorgt goed voor mij: hij maakt soep en haalt paracetamol bij de apotheek. Onze buurvrouw Marieke komt vanmiddag ook even kijken.\n\nVrijdag moet ik de dokter bellen als ik nog koorts heb. Ik hoop dat dat niet nodig is. Volgende week wil ik weer gewoon werken, want thuis zitten is saai!\n\nAlvast bedankt voor je hulp!\n\nGroetjes,\nSara",
+   "questions": [
+    {
+     "id": "r-sick-q1",
+     "question": "Why does Sara write?",
+     "options": [
+      "To cancel a dentist appointment",
+      "To ask for holiday",
+      "To report that she is ill"
+     ],
+     "correct": 2
+    },
+    {
+     "id": "r-sick-q2",
+     "question": "What must she not do this week?",
+     "options": [
+      "Drink tea",
+      "Go to the office",
+      "Sleep"
+     ],
+     "correct": 1
+    },
+    {
+     "id": "r-sick-q3",
+     "question": "What does she ask Daan to do?",
+     "options": [
+      "Call the doctor",
+      "Bring her medicine",
+      "Run Wednesday’s meeting"
+     ],
+     "correct": 2
+    }
+   ],
+   "glossary": [
+    {
+     "nl": "kantoor",
+     "en": "office"
+    },
+    {
+     "nl": "tegen",
+     "en": "against"
+    },
+    {
+     "nl": "vergadering",
+     "en": "meeting"
+    },
+    {
+     "nl": "papieren",
+     "en": "papers"
+    },
+    {
+     "nl": "bureau",
+     "en": "desk"
+    },
+    {
+     "nl": "Alvast bedankt",
+     "en": "thanks in advance"
+    },
+    {
+     "nl": "laat het je weten",
+     "en": "will let you know"
+    },
+    {
+     "nl": "gestuurd",
+     "en": "sent"
+    },
+    {
+     "nl": "zorgt voor",
+     "en": "takes care of"
+    },
+    {
+     "nl": "hoop",
+     "en": "hope"
+    },
+    {
+     "nl": "saai",
+     "en": "boring"
+    }
+   ]
+  }
+ ],
+ "writing": [
+  {
+   "id": "w-sick",
+   "prompt": "You are ill. Write an email to your manager, mevrouw De Vries, to report sick.",
+   "promptNl": "Schrijf een e-mail om je ziek te melden.",
+   "register": "formal",
+   "minWords": 40,
+   "maxWords": 90,
+   "contentPoints": [
+    "Say that you are ill and what is wrong",
+    "Say what the doctor told you to do",
+    "Say when you expect to come back",
+    "Ask a colleague to take over one task"
+   ],
+   "modelAnswer": "Geachte mevrouw De Vries,\n\nIk moet me helaas ziek melden. Ik heb griep en koorts en ik voel me erg moe. Van de dokter moet ik thuis blijven en goed rusten. Ik denk dat ik maandag weer kan werken. Kan Daan mijn afspraak van morgen doen?\n\nMet vriendelijke groet,\nAli Karimi",
+   "targetTags": [
+    "reflexive",
+    "modalInf",
+    "politeRegister"
+   ]
+  },
+  {
+   "id": "w-advice",
+   "prompt": "Your friend has a bad cold. Send a message with advice.",
+   "promptNl": "Stuur een bericht met advies.",
+   "register": "informal",
+   "minWords": 25,
+   "maxWords": 70,
+   "contentPoints": [
+    "Ask how your friend feels",
+    "Give two pieces of advice with moeten",
+    "Say one thing your friend does not have to do",
+    "Wish them well"
+   ],
+   "modelAnswer": "Hoi Marieke,\n\nHoe voel je je nu? Je moet veel thee drinken en vroeg naar bed gaan. Je hoeft zaterdag niet te koken, ik breng soep. Beterschap!\n\nGroetjes,\nSara",
+   "targetTags": [
+    "reflexive",
+    "modalInf"
+   ]
+  }
+ ],
+ "roleplay": {
+  "id": "rp-doctor",
+  "setting": "You visit the GP because you have a sore back.",
+  "learnerRole": "A patient",
+  "partnerRole": "The GP, dokter Jansen",
+  "goals": [
+   "Say what is wrong",
+   "Say since when",
+   "Answer questions about symptoms",
+   "Ask what you have to do"
+  ],
+  "script": [
+   {
+    "partner": "Goedemiddag. Wat kan ik voor u doen?",
+    "partnerEn": "Good afternoon. What can I do for you?",
+    "expected": [
+     "Ik heb pijn in mijn rug.",
+     "Mijn rug doet erg pijn."
+    ],
+    "hintEn": "Name your problem."
+   },
+   {
+    "partner": "Hoe lang heeft u die pijn al?",
+    "partnerEn": "How long have you had the pain?",
+    "expected": [
+     "Al een week.",
+     "Sinds maandag."
+    ],
+    "hintEn": "Say since when."
+   },
+   {
+    "partner": "Hoe voelt u zich verder?",
+    "partnerEn": "How do you feel otherwise?",
+    "expected": [
+     "Ik voel me goed, alleen mijn rug doet pijn.",
+     "Ik ben moe en ik kan niet goed slapen."
+    ],
+    "hintEn": "Use ik voel me."
+   },
+   {
+    "partner": "Gebruikt u medicijnen?",
+    "partnerEn": "Do you use medication?",
+    "expected": [
+     "Nee, ik gebruik geen medicijnen.",
+     "Ja, soms paracetamol."
+    ],
+    "hintEn": "Say yes or no."
+   },
+   {
+    "partner": "Ik ga u even onderzoeken. Kunt u gaan staan?",
+    "partnerEn": "I am going to examine you. Can you stand up?",
+    "expected": [
+     "Ja, natuurlijk.",
+     "Ja, maar langzaam."
+    ],
+    "hintEn": "Agree."
+   },
+   {
+    "partner": "Het is niet ernstig. U moet wel bewegen.",
+    "partnerEn": "It is not serious. You do need to move.",
+    "expected": [
+     "Moet ik ook medicijnen nemen?",
+     "Mag ik wel sporten?"
+    ],
+    "hintEn": "Ask what you may or must do."
+   },
+   {
+    "partner": "Alleen paracetamol. Komt u over twee weken terug als het niet beter is.",
+    "partnerEn": "Only paracetamol. Come back in two weeks if it is not better.",
+    "expected": [
+     "Goed, dank u wel, dokter.",
+     "Dat is goed. Tot ziens."
+    ],
+    "hintEn": "Thank the doctor."
+   }
+  ]
+ },
+ "exercises": [
+  {
+   "id": "x01",
+   "kind": "gapFill",
+   "skill": "grammar",
+   "tags": [
+    "reflexive"
+   ],
+   "prompt": "Fill in the gap.",
+   "text": "Ik voel ___ niet goed.",
+   "gaps": [
+    [
+     "me",
+     "mij"
+    ]
+   ],
+   "en": "I do not feel well."
+  },
+  {
+   "id": "x02",
+   "kind": "gapFill",
+   "skill": "grammar",
+   "tags": [
+    "reflexive"
+   ],
+   "prompt": "Fill in the gap.",
+   "text": "Hoe voelt u ___ vandaag?",
+   "gaps": [
+    [
+     "zich",
+     "u"
+    ]
+   ],
+   "en": "How do you feel today?"
+  },
+  {
+   "id": "x03",
+   "kind": "gapFill",
+   "skill": "grammar",
+   "tags": [
+    "reflexive"
+   ],
+   "prompt": "Fill in the gap.",
+   "text": "Hij moet ___ ziek melden.",
+   "gaps": [
+    [
+     "zich"
+    ]
+   ],
+   "en": "He has to call in sick."
+  },
+  {
+   "id": "x04",
+   "kind": "gapFill",
+   "skill": "grammar",
+   "tags": [
+    "reflexive"
+   ],
+   "prompt": "Fill in the gap.",
+   "text": "Jij vergist ___.",
+   "gaps": [
+    [
+     "je"
+    ]
+   ],
+   "en": "You are mistaken."
+  },
+  {
+   "id": "x05",
+   "kind": "gapFill",
+   "skill": "grammar",
+   "tags": [
+    "reflexive"
+   ],
+   "prompt": "Fill in the gap.",
+   "text": "Wij kleden ___ snel aan.",
+   "gaps": [
+    [
+     "ons"
+    ]
+   ],
+   "en": "We get dressed quickly."
+  },
+  {
+   "id": "x06",
+   "kind": "gapFill",
+   "skill": "grammar",
+   "tags": [
+    "modalInf"
+   ],
+   "prompt": "Fill in the gap.",
+   "text": "U ___ veel water drinken.",
+   "gaps": [
+    [
+     "moet"
+    ]
+   ],
+   "en": "You must drink a lot of water.",
+   "hint": "moeten"
+  },
+  {
+   "id": "x07",
+   "kind": "gapFill",
+   "skill": "grammar",
+   "tags": [
+    "modalInf"
+   ],
+   "prompt": "Fill in the gap.",
+   "text": "Je hoeft niet ___ komen.",
+   "gaps": [
+    [
+     "te"
+    ]
+   ],
+   "en": "You do not have to come."
+  },
+  {
+   "id": "x08",
+   "kind": "gapFill",
+   "skill": "grammar",
+   "tags": [
+    "modalInf",
+    "nietGeen"
+   ],
+   "prompt": "Fill in the gap.",
+   "text": "U hoeft ___ medicijnen te gebruiken.",
+   "gaps": [
+    [
+     "geen"
+    ]
+   ],
+   "en": "You do not need to use any medicine."
+  },
+  {
+   "id": "x09",
+   "kind": "gapFill",
+   "skill": "grammar",
+   "tags": [
+    "pronouns"
+   ],
+   "prompt": "Fill in the gap.",
+   "text": "Mijn dochter is ziek. De dokter onderzoekt ___.",
+   "gaps": [
+    [
+     "haar"
+    ]
+   ],
+   "en": "My daughter is ill. The doctor examines her."
+  },
+  {
+   "id": "x10",
+   "kind": "gapFill",
+   "skill": "grammar",
+   "tags": [
+    "pronouns"
+   ],
+   "prompt": "Fill in the gap.",
+   "text": "Ali heeft koorts. Sara belt de dokter voor ___.",
+   "gaps": [
+    [
+     "hem"
+    ]
+   ],
+   "en": "Ali has a fever. Sara calls the doctor for him."
+  },
+  {
+   "id": "x11",
+   "kind": "gapFill",
+   "skill": "grammar",
+   "tags": [
+    "wordChoice"
+   ],
+   "prompt": "Fill in the gap.",
+   "text": "Ik heb koorts en mijn keel ___ pijn.",
+   "gaps": [
+    [
+     "doet"
+    ]
+   ],
+   "en": "I have a fever and my throat hurts.",
+   "hint": "doen"
+  },
+  {
+   "id": "x12",
+   "kind": "gapFill",
+   "skill": "grammar",
+   "tags": [
+    "article",
+    "wordChoice"
+   ],
+   "prompt": "Fill in the gap.",
+   "text": "De dokter geeft ___ recept voor de apotheek.",
+   "gaps": [
+    [
+     "een"
+    ]
+   ],
+   "en": "The doctor gives a prescription for the pharmacy.",
+   "hint": "not de or het"
+  },
+  {
+   "id": "x13",
+   "kind": "wordOrder",
+   "skill": "grammar",
+   "tags": [
+    "reflexive"
+   ],
+   "prompt": "Put the words in the right order.",
+   "tiles": [
+    "Ik",
+    "voel",
+    "me",
+    "niet",
+    "lekker."
+   ],
+   "en": "I do not feel well.",
+   "answers": [
+    "Ik voel me niet lekker."
+   ]
+  },
+  {
+   "id": "x14",
+   "kind": "wordOrder",
+   "skill": "grammar",
+   "tags": [
+    "reflexive",
+    "inversion"
+   ],
+   "prompt": "Put the words in the right order.",
+   "tiles": [
+    "Vandaag",
+    "voelt",
+    "zij",
+    "zich",
+    "beter."
+   ],
+   "en": "Today she feels better.",
+   "answers": [
+    "Vandaag voelt zij zich beter.",
+    "Zij voelt zich vandaag beter."
+   ]
+  },
+  {
+   "id": "x15",
+   "kind": "wordOrder",
+   "skill": "grammar",
+   "tags": [
+    "reflexive",
+    "modalInf"
+   ],
+   "prompt": "Put the words in the right order.",
+   "tiles": [
+    "Ik",
+    "moet",
+    "me",
+    "vandaag",
+    "ziek",
+    "melden."
+   ],
+   "en": "I have to report sick today.",
+   "answers": [
+    "Ik moet me vandaag ziek melden.",
+    "Vandaag moet ik me ziek melden."
+   ]
+  },
+  {
+   "id": "x16",
+   "kind": "wordOrder",
+   "skill": "grammar",
+   "tags": [
+    "modalInf"
+   ],
+   "prompt": "Put the words in the right order.",
+   "tiles": [
+    "U",
+    "moet",
+    "een",
+    "paar",
+    "dagen",
+    "rusten."
+   ],
+   "en": "You must rest for a few days.",
+   "answers": [
+    "U moet een paar dagen rusten."
+   ]
+  },
+  {
+   "id": "x17",
+   "kind": "wordOrder",
+   "skill": "grammar",
+   "tags": [
+    "modalInf"
+   ],
+   "prompt": "Put the words in the right order.",
+   "tiles": [
+    "Moet",
+    "ik",
+    "bij",
+    "de",
+    "apotheek",
+    "wachten?"
+   ],
+   "en": "Do I have to wait at the pharmacy?",
+   "answers": [
+    "Moet ik bij de apotheek wachten?"
+   ]
+  },
+  {
+   "id": "x18",
+   "kind": "wordOrder",
+   "skill": "grammar",
+   "tags": [
+    "modalInf"
+   ],
+   "prompt": "Put the words in the right order.",
+   "tiles": [
+    "Je",
+    "hoeft",
+    "niet",
+    "te",
+    "werken."
+   ],
+   "en": "You do not have to work.",
+   "answers": [
+    "Je hoeft niet te werken."
+   ]
+  },
+  {
+   "id": "x19",
+   "kind": "wordOrder",
+   "skill": "grammar",
+   "tags": [
+    "reflexive",
+    "questions"
+   ],
+   "prompt": "Put the words in the right order.",
+   "tiles": [
+    "Hoe",
+    "voelt",
+    "u",
+    "zich",
+    "nu?"
+   ],
+   "en": "How do you feel now?",
+   "answers": [
+    "Hoe voelt u zich nu?"
+   ]
+  },
+  {
+   "id": "x20",
+   "kind": "wordOrder",
+   "skill": "grammar",
+   "tags": [
+    "pronouns"
+   ],
+   "prompt": "Put the words in the right order.",
+   "tiles": [
+    "De",
+    "dokter",
+    "gaat",
+    "hem",
+    "onderzoeken."
+   ],
+   "en": "The doctor is going to examine him.",
+   "answers": [
+    "De dokter gaat hem onderzoeken."
+   ]
+  },
+  {
+   "id": "x21",
+   "kind": "wordOrder",
+   "skill": "grammar",
+   "tags": [
+    "separable",
+    "modalInf"
+   ],
+   "prompt": "Put the words in the right order.",
+   "tiles": [
+    "U",
+    "kunt",
+    "zich",
+    "weer",
+    "aankleden."
+   ],
+   "en": "You can get dressed again.",
+   "answers": [
+    "U kunt zich weer aankleden."
+   ]
+  },
+  {
+   "id": "x22",
+   "kind": "wordOrder",
+   "skill": "grammar",
+   "tags": [
+    "v2",
+    "inversion"
+   ],
+   "prompt": "Put the words in the right order.",
+   "tiles": [
+    "Sinds",
+    "gisteren",
+    "heb",
+    "ik",
+    "koorts."
+   ],
+   "en": "I have had a fever since yesterday.",
+   "answers": [
+    "Sinds gisteren heb ik koorts.",
+    "Ik heb sinds gisteren koorts."
+   ]
+  },
+  {
+   "id": "x23",
+   "kind": "conjugate",
+   "skill": "grammar",
+   "tags": [
+    "reflexive"
+   ],
+   "prompt": "Write the correct form of the verb.",
+   "verb": "zich voelen",
+   "subject": "ik",
+   "tense": "present",
+   "sentence": "Ik ___ niet goed. (verb + pronoun)",
+   "answers": [
+    "voel me",
+    "voel mij"
+   ]
+  },
+  {
+   "id": "x24",
+   "kind": "conjugate",
+   "skill": "grammar",
+   "tags": [
+    "reflexive"
+   ],
+   "prompt": "Write the correct form of the verb.",
+   "verb": "zich aankleden",
+   "subject": "hij",
+   "tense": "present",
+   "sentence": "Hij ___ snel aan. (verb + pronoun)",
+   "answers": [
+    "kleedt zich"
+   ]
+  },
+  {
+   "id": "x25",
+   "kind": "conjugate",
+   "skill": "grammar",
+   "tags": [
+    "reflexive"
+   ],
+   "prompt": "Write the correct form of the verb.",
+   "verb": "zich vergissen",
+   "subject": "wij",
+   "tense": "present",
+   "sentence": "Wij ___. (verb + pronoun)",
+   "answers": [
+    "vergissen ons"
+   ]
+  },
+  {
+   "id": "x26",
+   "kind": "conjugate",
+   "skill": "grammar",
+   "tags": [
+    "modalInf"
+   ],
+   "prompt": "Write the correct form of the verb.",
+   "verb": "moeten",
+   "subject": "jij",
+   "tense": "present",
+   "sentence": "___ je morgen werken?",
+   "answers": [
+    "Moet"
+   ]
+  },
+  {
+   "id": "x27",
+   "kind": "conjugate",
+   "skill": "grammar",
+   "tags": [
+    "modalInf"
+   ],
+   "prompt": "Write the correct form of the verb.",
+   "verb": "hoeven",
+   "subject": "u",
+   "tense": "present",
+   "sentence": "U ___ niet te komen.",
+   "answers": [
+    "hoeft"
+   ]
+  },
+  {
+   "id": "x28",
+   "kind": "conjugate",
+   "skill": "grammar",
+   "tags": [
+    "presentTense"
+   ],
+   "prompt": "Write the correct form of the verb.",
+   "verb": "slapen",
+   "subject": "zij (she)",
+   "tense": "present",
+   "sentence": "Zij ___ al.",
+   "answers": [
+    "slaapt"
+   ]
+  },
+  {
+   "id": "x29",
+   "kind": "translate",
+   "skill": "writing",
+   "tags": [
+    "reflexive"
+   ],
+   "prompt": "Translate into Dutch.",
+   "en": "I do not feel well.",
+   "answers": [
+    "Ik voel me niet goed.",
+    "Ik voel me niet lekker.",
+    "Ik voel mij niet goed.",
+    "Ik voel mij niet lekker."
+   ]
+  },
+  {
+   "id": "x30",
+   "kind": "translate",
+   "skill": "writing",
+   "tags": [
+    "reflexive",
+    "questions"
+   ],
+   "prompt": "Translate into Dutch.",
+   "en": "How do you feel? (formal)",
+   "answers": [
+    "Hoe voelt u zich?",
+    "Hoe voelt u zich nu?"
+   ]
+  },
+  {
+   "id": "x31",
+   "kind": "translate",
+   "skill": "writing",
+   "tags": [
+    "wordChoice"
+   ],
+   "prompt": "Translate into Dutch.",
+   "en": "I have a headache.",
+   "answers": [
+    "Ik heb hoofdpijn.",
+    "Ik heb pijn in mijn hoofd."
+   ]
+  },
+  {
+   "id": "x32",
+   "kind": "translate",
+   "skill": "writing",
+   "tags": [
+    "modalInf"
+   ],
+   "prompt": "Translate into Dutch.",
+   "en": "You must rest. (formal)",
+   "answers": [
+    "U moet rusten.",
+    "U moet uitrusten."
+   ]
+  },
+  {
+   "id": "x33",
+   "kind": "translate",
+   "skill": "writing",
+   "tags": [
+    "modalInf",
+    "nietGeen"
+   ],
+   "prompt": "Translate into Dutch.",
+   "en": "You do not have to take any medicine. (formal)",
+   "answers": [
+    "U hoeft geen medicijnen te gebruiken.",
+    "U hoeft geen medicijnen te nemen.",
+    "U hoeft geen medicijnen te slikken.",
+    "U hoeft geen medicijn te gebruiken.",
+    "U hoeft geen medicijn te nemen.",
+    "U hoeft geen medicijnen in te nemen."
+   ]
+  },
+  {
+   "id": "x34",
+   "kind": "translate",
+   "skill": "writing",
+   "tags": [
+    "modalInf"
+   ],
+   "prompt": "Translate into Dutch.",
+   "en": "I have to cough a lot.",
+   "answers": [
+    "Ik moet veel hoesten."
+   ]
+  },
+  {
+   "id": "x35",
+   "kind": "translate",
+   "skill": "writing",
+   "tags": [
+    "pronouns"
+   ],
+   "prompt": "Translate into Dutch.",
+   "en": "The doctor examines her.",
+   "answers": [
+    "De dokter onderzoekt haar.",
+    "De huisarts onderzoekt haar.",
+    "De arts onderzoekt haar."
+   ]
+  },
+  {
+   "id": "x36",
+   "kind": "translate",
+   "skill": "writing",
+   "tags": [
+    "reflexive",
+    "modalInf"
+   ],
+   "prompt": "Translate into Dutch.",
+   "en": "I have to call in sick.",
+   "answers": [
+    "Ik moet me ziek melden.",
+    "Ik moet mij ziek melden."
+   ]
+  },
+  {
+   "id": "x37",
+   "kind": "transform",
+   "skill": "grammar",
+   "tags": [
+    "modalInf"
+   ],
+   "prompt": "Add \"moeten\".",
+   "source": "U drinkt veel thee.",
+   "answers": [
+    "U moet veel thee drinken."
+   ]
+  },
+  {
+   "id": "x38",
+   "kind": "transform",
+   "skill": "grammar",
+   "tags": [
+    "modalInf"
+   ],
+   "prompt": "Say the opposite: you do not have to (use \"hoeven\").",
+   "source": "U moet komen.",
+   "answers": [
+    "U hoeft niet te komen."
+   ]
+  },
+  {
+   "id": "x39",
+   "kind": "transform",
+   "skill": "grammar",
+   "tags": [
+    "reflexive"
+   ],
+   "prompt": "Change \"ik\" into \"hij\".",
+   "source": "Ik was me elke ochtend.",
+   "answers": [
+    "Hij wast zich elke ochtend."
+   ]
+  },
+  {
+   "id": "x40",
+   "kind": "transform",
+   "skill": "grammar",
+   "tags": [
+    "pronouns"
+   ],
+   "prompt": "Replace \"mijn man\" with a pronoun.",
+   "source": "De dokter onderzoekt mijn man.",
+   "answers": [
+    "De dokter onderzoekt hem."
+   ]
+  },
+  {
+   "id": "x41",
+   "kind": "transform",
+   "skill": "grammar",
+   "tags": [
+    "reflexive",
+    "inversion"
+   ],
+   "prompt": "Start the sentence with \"Vandaag\".",
+   "source": "Ik voel me beter.",
+   "answers": [
+    "Vandaag voel ik me beter.",
+    "Vandaag voel ik mij beter."
+   ]
+  },
+  {
+   "id": "x42",
+   "kind": "errorSpot",
+   "skill": "grammar",
+   "tags": [
+    "reflexive"
+   ],
+   "prompt": "One part is wrong. Correct the sentence.",
+   "sentence": "Ik voel niet goed.",
+   "wrong": "voel niet",
+   "why": "zich voelen needs a pronoun.",
+   "answers": [
+    "Ik voel me niet goed.",
+    "Ik voel mij niet goed."
+   ]
+  },
+  {
+   "id": "x43",
+   "kind": "errorSpot",
+   "skill": "grammar",
+   "tags": [
+    "reflexive"
+   ],
+   "prompt": "One part is wrong. Correct the sentence.",
+   "sentence": "Sara voelt haar ziek.",
+   "wrong": "haar",
+   "why": "After a third person subject use zich.",
+   "answers": [
+    "Sara voelt zich ziek."
+   ]
+  },
+  {
+   "id": "x44",
+   "kind": "errorSpot",
+   "skill": "grammar",
+   "tags": [
+    "modalInf"
+   ],
+   "prompt": "One part is wrong. Correct the sentence.",
+   "sentence": "U moet te rusten.",
+   "wrong": "te rusten",
+   "why": "No te after moeten.",
+   "answers": [
+    "U moet rusten."
+   ]
+  },
+  {
+   "id": "x45",
+   "kind": "errorSpot",
+   "skill": "grammar",
+   "tags": [
+    "modalInf"
+   ],
+   "prompt": "One part is wrong. Correct the sentence.",
+   "sentence": "U hoeft niet komen.",
+   "wrong": "komen",
+   "why": "hoeven needs te.",
+   "answers": [
+    "U hoeft niet te komen."
+   ]
+  },
+  {
+   "id": "x46",
+   "kind": "errorSpot",
+   "skill": "grammar",
+   "tags": [
+    "pronouns"
+   ],
+   "prompt": "One part is wrong. Correct the sentence.",
+   "sentence": "Ik ken meneer Bakker niet. Ik zie zij morgen.",
+   "wrong": "zij",
+   "why": "Use an object pronoun: hem.",
+   "answers": [
+    "Ik ken meneer Bakker niet. Ik zie hem morgen."
+   ]
+  },
+  {
+   "id": "x47",
+   "kind": "multipleChoice",
+   "skill": "reading",
+   "tags": [
+    "wordChoice"
+   ],
+   "prompt": "Choose the best answer.",
+   "question": "You need medicine that the doctor has prescribed. Where do you go?",
+   "options": [
+    "de supermarkt",
+    "de apotheek",
+    "de kapper"
+   ],
+   "correct": 1
+  },
+  {
+   "id": "x48",
+   "kind": "multipleChoice",
+   "skill": "reading",
+   "tags": [
+    "modalInf"
+   ],
+   "prompt": "Choose the best answer.",
+   "question": "\"U hoeft geen antibiotica te nemen.\" means:",
+   "options": [
+    "You do not need to take antibiotics.",
+    "You may take antibiotics.",
+    "You must not take antibiotics."
+   ],
+   "correct": 0
+  },
+  {
+   "id": "x49",
+   "kind": "multipleChoice",
+   "skill": "reading",
+   "tags": [
+    "wordChoice"
+   ],
+   "prompt": "Choose the best answer.",
+   "question": "Someone is ill. What do you say when you say goodbye?",
+   "options": [
+    "Proost!",
+    "Beterschap!",
+    "Eet smakelijk!"
+   ],
+   "correct": 1
+  },
+  {
+   "id": "x50",
+   "kind": "multipleChoice",
+   "skill": "reading",
+   "tags": [
+    "wordChoice"
+   ],
+   "prompt": "Choose the best answer.",
+   "question": "\"Mijn neus zit dicht.\" means:",
+   "options": [
+    "My nose is cold.",
+    "My nose is bleeding.",
+    "My nose is blocked."
+   ],
+   "correct": 2
+  },
+  {
+   "id": "x51",
+   "kind": "multipleChoice",
+   "skill": "reading",
+   "tags": [
+    "reflexive"
+   ],
+   "prompt": "Choose the best answer.",
+   "question": "\"Ik meld me ziek\" means:",
+   "options": [
+    "I pretend to be ill.",
+    "I report that I am ill.",
+    "I visit a sick person."
+   ],
+   "correct": 1
+  },
+  {
+   "id": "x52",
+   "kind": "dictation",
+   "skill": "listening",
+   "tags": [
+    "reflexive"
+   ],
+   "prompt": "Listen and type what you hear.",
+   "audioText": "Ik voel me niet lekker.",
+   "answers": [
+    "Ik voel me niet lekker.",
+    "Ik voel mij niet lekker."
+   ]
+  },
+  {
+   "id": "x53",
+   "kind": "dictation",
+   "skill": "listening",
+   "tags": [
+    "wordChoice"
+   ],
+   "prompt": "Listen and type what you hear.",
+   "audioText": "Mijn keel doet pijn.",
+   "answers": [
+    "Mijn keel doet pijn."
+   ]
+  },
+  {
+   "id": "x54",
+   "kind": "dictation",
+   "skill": "listening",
+   "tags": [
+    "modalInf"
+   ],
+   "prompt": "Listen and type what you hear.",
+   "audioText": "U moet goed rusten.",
+   "answers": [
+    "U moet goed rusten."
+   ]
+  },
+  {
+   "id": "x55",
+   "kind": "dictation",
+   "skill": "listening",
+   "tags": [
+    "questions"
+   ],
+   "prompt": "Listen and type what you hear.",
+   "audioText": "Heeft u ook koorts?",
+   "answers": [
+    "Heeft u ook koorts?"
+   ]
+  },
+  {
+   "id": "x56",
+   "kind": "dictation",
+   "skill": "listening",
+   "tags": [
+    "reflexive"
+   ],
+   "prompt": "Listen and type what you hear.",
+   "audioText": "U kunt zich weer aankleden.",
+   "answers": [
+    "U kunt zich weer aankleden."
+   ]
+  },
+  {
+   "id": "x57",
+   "kind": "listenChoose",
+   "skill": "listening",
+   "tags": [
+    "modalInf"
+   ],
+   "prompt": "Listen and answer the question.",
+   "audioText": "Neemt u drie keer per dag twee tabletten, na het eten.",
+   "question": "When do you take the tablets?",
+   "options": [
+    "At night only",
+    "After meals",
+    "Before meals"
+   ],
+   "correct": 1
+  },
+  {
+   "id": "x58",
+   "kind": "listenChoose",
+   "skill": "listening",
+   "tags": [
+    "wordChoice"
+   ],
+   "prompt": "Listen and answer the question.",
+   "audioText": "Ik heb al drie dagen hoofdpijn en ik ben misselijk.",
+   "question": "What does the patient have?",
+   "options": [
+    "A sore back",
+    "A headache and a cough",
+    "A headache and nausea"
+   ],
+   "correct": 2
+  },
+  {
+   "id": "x59",
+   "kind": "listenChoose",
+   "skill": "listening",
+   "tags": [
+    "numbersTime"
+   ],
+   "prompt": "Listen and answer the question.",
+   "audioText": "Mijn zoon heeft negenendertig graden koorts.",
+   "question": "What is the temperature?",
+   "options": [
+    "38 degrees",
+    "39 degrees",
+    "40 degrees"
+   ],
+   "correct": 1
+  },
+  {
+   "id": "x60",
+   "kind": "listenChoose",
+   "skill": "listening",
+   "tags": [
+    "modalInf"
+   ],
+   "prompt": "Listen and answer the question.",
+   "audioText": "U hoeft niet te komen. Belt u maar als het niet beter gaat.",
+   "question": "What should the patient do?",
+   "options": [
+    "Call if it does not get better",
+    "Come tomorrow",
+    "Go to the hospital"
+   ],
+   "correct": 0
+  },
+  {
+   "id": "x61",
+   "kind": "listenChoose",
+   "skill": "listening",
+   "tags": [
+    "pronouns"
+   ],
+   "prompt": "Listen and answer the question.",
+   "audioText": "De dokter heeft nu geen tijd. Zij belt u vanmiddag.",
+   "question": "Who will call?",
+   "options": [
+    "The doctor, this afternoon",
+    "The assistant, tomorrow",
+    "The pharmacy"
+   ],
+   "correct": 0
+  },
+  {
+   "id": "x62",
+   "kind": "dialogueComplete",
+   "skill": "speaking",
+   "tags": [
+    "reflexive"
+   ],
+   "prompt": "Complete the conversation.",
+   "lines": [
+    {
+     "speaker": "Dokter",
+     "nl": "Hoe voelt u zich?"
+    },
+    {
+     "speaker": "Patiënt",
+     "nl": "___"
+    }
+   ],
+   "gapIndex": 1,
+   "answers": [
+    "Ik voel me niet goed.",
+    "Ik voel me heel moe.",
+    "Niet zo goed, dokter."
+   ]
+  },
+  {
+   "id": "x63",
+   "kind": "dialogueComplete",
+   "skill": "speaking",
+   "tags": [
+    "modalInf"
+   ],
+   "prompt": "Complete the conversation.",
+   "lines": [
+    {
+     "speaker": "Sara",
+     "nl": "Moet ik thuis blijven?"
+    },
+    {
+     "speaker": "Dokter",
+     "nl": "___"
+    }
+   ],
+   "gapIndex": 1,
+   "answers": [
+    "Ja, u moet een paar dagen rusten.",
+    "Ja, blijf maar thuis.",
+    "Nee, dat hoeft niet."
+   ]
+  },
+  {
+   "id": "x64",
+   "kind": "dialogueComplete",
+   "skill": "speaking",
+   "tags": [
+    "questions"
+   ],
+   "prompt": "Complete the conversation.",
+   "lines": [
+    {
+     "speaker": "Dokter",
+     "nl": "___"
+    },
+    {
+     "speaker": "Sara",
+     "nl": "Sinds maandag."
+    }
+   ],
+   "gapIndex": 0,
+   "answers": [
+    "Hoe lang heeft u die klachten al?",
+    "Sinds wanneer heeft u koorts?",
+    "Hoe lang hoest u al?"
+   ]
+  },
+  {
+   "id": "x65",
+   "kind": "dialogueComplete",
+   "skill": "speaking",
+   "tags": [
+    "wordChoice"
+   ],
+   "prompt": "Complete the conversation.",
+   "lines": [
+    {
+     "speaker": "Ali",
+     "nl": "Ik heb griep."
+    },
+    {
+     "speaker": "Marieke",
+     "nl": "___"
+    }
+   ],
+   "gapIndex": 1,
+   "answers": [
+    "Wat vervelend. Beterschap!",
+    "Ach, beterschap!",
+    "Beterschap! Rust maar goed uit."
+   ]
+  },
+  {
+   "id": "x66",
+   "kind": "shadowing",
+   "skill": "speaking",
+   "tags": [
+    "reflexive"
+   ],
+   "prompt": "Listen, then say it aloud.",
+   "text": "Ik voel me al een week niet goed.",
+   "en": "I have not felt well for a week.",
+   "focus": "oe in voel; long ee in week."
+  },
+  {
+   "id": "x67",
+   "kind": "shadowing",
+   "skill": "speaking",
+   "tags": [
+    "modalInf"
+   ],
+   "prompt": "Listen, then say it aloud.",
+   "text": "U moet veel drinken en goed rusten.",
+   "en": "You must drink a lot and rest well.",
+   "focus": "g in goed; short u in rusten."
+  },
+  {
+   "id": "x68",
+   "kind": "shadowing",
+   "skill": "speaking",
+   "tags": [
+    "wordChoice"
+   ],
+   "prompt": "Listen, then say it aloud.",
+   "text": "Mijn keel en mijn buik doen pijn.",
+   "en": "My throat and stomach hurt.",
+   "focus": "ui in buik and ij in pijn: no Persian equivalent for ui."
+  },
+  {
+   "id": "x69",
+   "kind": "shadowing",
+   "skill": "speaking",
+   "tags": [
+    "reflexive"
+   ],
+   "prompt": "Listen, then say it aloud.",
+   "text": "Hoe voelt u zich vandaag?",
+   "en": "How are you feeling today?",
+   "focus": "Sound ch in zich like Persian خ."
+  },
+  {
+   "id": "x70",
+   "kind": "minimalPair",
+   "skill": "listening",
+   "tags": [
+    "pronunciation"
+   ],
+   "prompt": "Which word do you hear?",
+   "pair": [
+    "keel",
+    "kiel"
+   ],
+   "say": 0,
+   "focus": "ee against ie"
+  },
+  {
+   "id": "x71",
+   "kind": "minimalPair",
+   "skill": "listening",
+   "tags": [
+    "pronunciation"
+   ],
+   "prompt": "Which word do you hear?",
+   "pair": [
+    "been",
+    "ben"
+   ],
+   "say": 1,
+   "focus": "long ee against short e"
+  },
+  {
+   "id": "x72",
+   "kind": "minimalPair",
+   "skill": "listening",
+   "tags": [
+    "pronunciation"
+   ],
+   "prompt": "Which word do you hear?",
+   "pair": [
+    "buik",
+    "beuk"
+   ],
+   "say": 0,
+   "focus": "ui against eu"
+  },
+  {
+   "id": "x73",
+   "kind": "speakAnswer",
+   "skill": "speaking",
+   "tags": [
+    "reflexive"
+   ],
+   "prompt": "Answer the question aloud.",
+   "question": "Hoe voelt u zich vandaag?",
+   "questionEn": "How do you feel today?",
+   "answers": [
+    "Ik voel me goed, dank u.",
+    "Ik voel me niet lekker.",
+    "Ik voel me een beetje moe."
+   ]
+  },
+  {
+   "id": "x74",
+   "kind": "speakAnswer",
+   "skill": "speaking",
+   "tags": [
+    "wordChoice"
+   ],
+   "prompt": "Answer the question aloud.",
+   "question": "Wat zijn uw klachten?",
+   "questionEn": "What are your symptoms?",
+   "answers": [
+    "Ik heb koorts en ik moet hoesten.",
+    "Ik heb hoofdpijn.",
+    "Mijn keel doet pijn."
+   ]
+  },
+  {
+   "id": "x75",
+   "kind": "speakAnswer",
+   "skill": "speaking",
+   "tags": [
+    "modalInf"
+   ],
+   "prompt": "Answer the question aloud.",
+   "question": "U bent verkouden. Wat moet u doen?",
+   "questionEn": "You have a cold. What should you do?",
+   "answers": [
+    "Ik moet rusten en veel drinken.",
+    "Ik moet thuis blijven.",
+    "Ik moet veel thee drinken."
+   ]
+  },
+  {
+   "id": "x76",
+   "kind": "speakAnswer",
+   "skill": "speaking",
+   "tags": [
+    "modalInf"
+   ],
+   "prompt": "Answer the question aloud.",
+   "question": "Moet u vandaag naar de dokter?",
+   "questionEn": "Do you have to see the doctor today?",
+   "answers": [
+    "Nee, ik hoef niet naar de dokter.",
+    "Ja, ik moet om tien uur naar de dokter."
+   ]
+  }
+ ],
+ "unitTest": [
+  "x09",
+  "x10",
+  "x11",
+  "x12",
+  "x20",
+  "x21",
+  "x22",
+  "x27",
+  "x28",
+  "x35",
+  "x36",
+  "x40",
+  "x41",
+  "x45",
+  "x46",
+  "x50",
+  "x51",
+  "x55",
+  "x56",
+  "x60",
+  "x61",
+  "x65",
+  "x76"
+ ],
+ "lessons": [
+  {
+   "id": "les-1",
+   "type": "dialogue",
+   "title": "A visit to dokter Jansen",
+   "estMinutes": 12,
+   "steps": [
+    "d-main",
+    "x57",
+    "x58",
+    "x59",
+    "x62",
+    "x63",
+    "x18",
+    "x19"
+   ]
+  },
+  {
+   "id": "les-2",
+   "type": "words",
+   "title": "Body and symptoms",
+   "estMinutes": 10,
+   "steps": [
+    "x47",
+    "x48",
+    "x49",
+    "x01",
+    "x02",
+    "x03",
+    "x04",
+    "x05",
+    "x06",
+    "x70",
+    "x71",
+    "x72"
+   ]
+  },
+  {
+   "id": "les-3",
+   "type": "grammar",
+   "title": "Reflexive verbs and moeten",
+   "estMinutes": 15,
+   "steps": [
+    "g-reflexive",
+    "g-moeten",
+    "x07",
+    "x08",
+    "x09",
+    "x10",
+    "x11",
+    "x12",
+    "x23",
+    "x24",
+    "x25",
+    "x26",
+    "x27",
+    "x28",
+    "x13",
+    "x14",
+    "x15",
+    "x16",
+    "x17"
+   ]
+  },
+  {
+   "id": "les-4",
+   "type": "readListen",
+   "title": "When to call the GP",
+   "estMinutes": 15,
+   "steps": [
+    "r-site",
+    "r-sick",
+    "x50",
+    "x51",
+    "x52",
+    "x53",
+    "x54",
+    "x55",
+    "x56",
+    "x60",
+    "x61"
+   ]
+  },
+  {
+   "id": "les-5",
+   "type": "write",
+   "title": "Calling in sick",
+   "estMinutes": 15,
+   "steps": [
+    "w-sick",
+    "w-advice",
+    "x29",
+    "x30",
+    "x31",
+    "x32",
+    "x33",
+    "x34",
+    "x35",
+    "x36",
+    "x37",
+    "x38",
+    "x39",
+    "x40",
+    "x41"
+   ]
+  },
+  {
+   "id": "les-6",
+   "type": "speak",
+   "title": "Talk to the doctor",
+   "estMinutes": 12,
+   "steps": [
+    "rp-doctor",
+    "x66",
+    "x67",
+    "x68",
+    "x69",
+    "x73",
+    "x74",
+    "x75",
+    "x76",
+    "x64",
+    "x65"
+   ]
+  },
+  {
+   "id": "les-7",
+   "type": "review",
+   "title": "Check yourself",
+   "estMinutes": 8,
+   "steps": [
+    "x42",
+    "x43",
+    "x44",
+    "x45",
+    "x46",
+    "x20",
+    "x21",
+    "x22"
+   ]
+  }
+ ],
+ "faNotes": [
+  {
+   "topic": "No reflexive in Persian",
+   "note": "Where Persian says احساس خوبی ندارم, Dutch needs a pronoun: Ik voel me niet goed."
+  },
+  {
+   "topic": "ui",
+   "note": "The ui in buik and huisarts has no Persian equivalent. Start with a rounded eu-like sound and glide forward."
+  }
+ ]
+}

@@ -1,0 +1,2569 @@
+{
+  "id": "u09",
+  "number": 9,
+  "level": "A2.1",
+  "title": "Telling about your weekend",
+  "titleNl": "Hoe was je weekend?",
+  "scenario": "Monday morning talk at work and a message to a neighbour about what you did at the weekend.",
+  "canDo": [
+    {
+      "id": "cd-1",
+      "skill": "speaking",
+      "text": "Can tell a colleague what they did at the weekend in simple perfect-tense sentences"
+    },
+    {
+      "id": "cd-2",
+      "skill": "speaking",
+      "text": "Can ask others about their weekend and react to the answer"
+    },
+    {
+      "id": "cd-3",
+      "skill": "listening",
+      "text": "Can follow a short conversation about past weekend activities"
+    },
+    {
+      "id": "cd-4",
+      "skill": "reading",
+      "text": "Can understand a personal message describing a party or a day at home"
+    },
+    {
+      "id": "cd-5",
+      "skill": "writing",
+      "text": "Can write a short informal message about what they did"
+    },
+    {
+      "id": "cd-6",
+      "skill": "grammar",
+      "text": "Can form the perfect tense with hebben and place the participle at the end"
+    }
+  ],
+  "lexicon": [
+    {
+      "id": "l-weekend",
+      "lemma": "weekend",
+      "pos": "noun",
+      "article": "het",
+      "en": "weekend",
+      "example": {
+        "nl": "Ik heb een rustig weekend gehad.",
+        "en": "I had a quiet weekend."
+      },
+      "plural": "weekenden",
+      "fa": "آخر هفته"
+    },
+    {
+      "id": "l-taart",
+      "lemma": "taart",
+      "pos": "noun",
+      "article": "de",
+      "en": "cake, tart",
+      "example": {
+        "nl": "Ik heb een taart met appel gebakken.",
+        "en": "I baked an apple tart."
+      },
+      "plural": "taarten",
+      "fa": "کیک"
+    },
+    {
+      "id": "l-wandeling",
+      "lemma": "wandeling",
+      "pos": "noun",
+      "article": "de",
+      "en": "walk",
+      "example": {
+        "nl": "Na het eten hebben we een wandeling gemaakt.",
+        "en": "After dinner we went for a walk."
+      },
+      "plural": "wandelingen",
+      "fa": "پیاده‌روی"
+    },
+    {
+      "id": "l-bos",
+      "lemma": "bos",
+      "pos": "noun",
+      "article": "het",
+      "en": "forest, woods",
+      "example": {
+        "nl": "We hebben in het bos gewandeld.",
+        "en": "We walked in the woods."
+      },
+      "plural": "bossen",
+      "fa": "جنگل"
+    },
+    {
+      "id": "l-museum",
+      "lemma": "museum",
+      "pos": "noun",
+      "article": "het",
+      "en": "museum",
+      "example": {
+        "nl": "Heb je het museum al bezocht?",
+        "en": "Have you visited the museum yet?"
+      },
+      "plural": "musea",
+      "fa": "موزه"
+    },
+    {
+      "id": "l-bioscoop",
+      "lemma": "bioscoop",
+      "pos": "noun",
+      "article": "de",
+      "en": "cinema",
+      "example": {
+        "nl": "We hebben in de bioscoop een film gezien.",
+        "en": "We saw a film at the cinema."
+      },
+      "plural": "bioscopen",
+      "fa": "سینما"
+    },
+    {
+      "id": "l-film",
+      "lemma": "film",
+      "pos": "noun",
+      "article": "de",
+      "en": "film",
+      "example": {
+        "nl": "De film heeft twee uur geduurd.",
+        "en": "The film lasted two hours."
+      },
+      "plural": "films",
+      "fa": "فیلم"
+    },
+    {
+      "id": "l-wedstrijd",
+      "lemma": "wedstrijd",
+      "pos": "noun",
+      "article": "de",
+      "en": "match, competition",
+      "example": {
+        "nl": "Daan heeft zaterdag een wedstrijd gespeeld.",
+        "en": "Daan played a match on Saturday."
+      },
+      "plural": "wedstrijden",
+      "fa": "مسابقه"
+    },
+    {
+      "id": "l-boodschappen",
+      "lemma": "boodschappen",
+      "pos": "noun",
+      "article": "de",
+      "en": "groceries (plural word)",
+      "example": {
+        "nl": "Ik heb de boodschappen al gedaan.",
+        "en": "I have already done the shopping."
+      },
+      "note": "Plural only in this meaning: boodschappen doen."
+    },
+    {
+      "id": "l-was",
+      "lemma": "was",
+      "pos": "noun",
+      "article": "de",
+      "en": "laundry",
+      "example": {
+        "nl": "Heb jij de was gedaan?",
+        "en": "Have you done the laundry?"
+      },
+      "fa": "لباس‌های شستنی"
+    },
+    {
+      "id": "l-afwas",
+      "lemma": "afwas",
+      "pos": "noun",
+      "article": "de",
+      "en": "washing-up, dishes",
+      "example": {
+        "nl": "Na het eten heeft Ali de afwas gedaan.",
+        "en": "After dinner Ali did the dishes."
+      }
+    },
+    {
+      "id": "l-bakken",
+      "lemma": "bakken",
+      "pos": "verb",
+      "verb": {
+        "present3": "bakt",
+        "pastSg": "bakte",
+        "pastPl": "bakten",
+        "participle": "gebakken",
+        "aux": "hebben",
+        "irregular": false
+      },
+      "en": "to bake, fry",
+      "example": {
+        "nl": "Sara heeft een taart gebakken.",
+        "en": "Sara baked a cake."
+      },
+      "fa": "پختن"
+    },
+    {
+      "id": "l-wandelen",
+      "lemma": "wandelen",
+      "pos": "verb",
+      "verb": {
+        "present3": "wandelt",
+        "pastSg": "wandelde",
+        "pastPl": "wandelden",
+        "participle": "gewandeld",
+        "aux": "hebben",
+        "irregular": false
+      },
+      "en": "to walk, stroll",
+      "example": {
+        "nl": "We hebben langs de gracht gewandeld.",
+        "en": "We walked along the canal."
+      }
+    },
+    {
+      "id": "l-spelen",
+      "lemma": "spelen",
+      "pos": "verb",
+      "verb": {
+        "present3": "speelt",
+        "pastSg": "speelde",
+        "pastPl": "speelden",
+        "participle": "gespeeld",
+        "aux": "hebben",
+        "irregular": false
+      },
+      "en": "to play",
+      "example": {
+        "nl": "De kinderen hebben buiten gespeeld.",
+        "en": "The children played outside."
+      },
+      "fa": "بازی کردن"
+    },
+    {
+      "id": "l-uitslapen",
+      "lemma": "uitslapen",
+      "pos": "verb",
+      "verb": {
+        "present3": "slaapt uit",
+        "pastSg": "sliep uit",
+        "pastPl": "sliepen uit",
+        "participle": "uitgeslapen",
+        "aux": "hebben",
+        "irregular": true,
+        "separablePrefix": "uit"
+      },
+      "en": "to sleep in",
+      "example": {
+        "nl": "Zondag hebben we lekker uitgeslapen.",
+        "en": "On Sunday we had a nice lie-in."
+      }
+    },
+    {
+      "id": "l-kijken",
+      "lemma": "kijken",
+      "pos": "verb",
+      "verb": {
+        "present3": "kijkt",
+        "pastSg": "keek",
+        "pastPl": "keken",
+        "participle": "gekeken",
+        "aux": "hebben",
+        "irregular": true
+      },
+      "en": "to look, watch",
+      "example": {
+        "nl": "We hebben een serie gekeken.",
+        "en": "We watched a series."
+      },
+      "fa": "نگاه کردن"
+    },
+    {
+      "id": "l-schoonmaken",
+      "lemma": "schoonmaken",
+      "pos": "verb",
+      "verb": {
+        "present3": "maakt schoon",
+        "pastSg": "maakte schoon",
+        "pastPl": "maakten schoon",
+        "participle": "schoongemaakt",
+        "aux": "hebben",
+        "irregular": false,
+        "separablePrefix": "schoon"
+      },
+      "en": "to clean",
+      "example": {
+        "nl": "We hebben de keuken schoongemaakt.",
+        "en": "We cleaned the kitchen."
+      },
+      "fa": "تمیز کردن"
+    },
+    {
+      "id": "l-helpen",
+      "lemma": "helpen",
+      "pos": "verb",
+      "verb": {
+        "present3": "helpt",
+        "pastSg": "hielp",
+        "pastPl": "hielpen",
+        "participle": "geholpen",
+        "aux": "hebben",
+        "irregular": true
+      },
+      "en": "to help",
+      "example": {
+        "nl": "Ali heeft de buurvrouw geholpen.",
+        "en": "Ali helped the neighbour."
+      },
+      "fa": "کمک کردن"
+    },
+    {
+      "id": "l-ontmoeten",
+      "lemma": "ontmoeten",
+      "pos": "verb",
+      "verb": {
+        "present3": "ontmoet",
+        "pastSg": "ontmoette",
+        "pastPl": "ontmoetten",
+        "participle": "ontmoet",
+        "aux": "hebben",
+        "irregular": false
+      },
+      "en": "to meet",
+      "example": {
+        "nl": "Op het feest heb ik leuke mensen ontmoet.",
+        "en": "At the party I met nice people."
+      },
+      "note": "No ge-: ont- verbs take none."
+    },
+    {
+      "id": "l-vertellen",
+      "lemma": "vertellen",
+      "pos": "verb",
+      "verb": {
+        "present3": "vertelt",
+        "pastSg": "vertelde",
+        "pastPl": "vertelden",
+        "participle": "verteld",
+        "aux": "hebben",
+        "irregular": false
+      },
+      "en": "to tell",
+      "example": {
+        "nl": "Marieke heeft over vroeger verteld.",
+        "en": "Marieke talked about the old days."
+      },
+      "fa": "تعریف کردن"
+    },
+    {
+      "id": "l-lachen",
+      "lemma": "lachen",
+      "pos": "verb",
+      "verb": {
+        "present3": "lacht",
+        "pastSg": "lachte",
+        "pastPl": "lachten",
+        "participle": "gelachen",
+        "aux": "hebben",
+        "irregular": true
+      },
+      "en": "to laugh",
+      "example": {
+        "nl": "We hebben veel gelachen.",
+        "en": "We laughed a lot."
+      },
+      "fa": "خندیدن"
+    },
+    {
+      "id": "l-regenen",
+      "lemma": "regenen",
+      "pos": "verb",
+      "verb": {
+        "present3": "regent",
+        "pastSg": "regende",
+        "pastPl": "regenden",
+        "participle": "geregend",
+        "aux": "hebben",
+        "irregular": false
+      },
+      "en": "to rain",
+      "example": {
+        "nl": "Het heeft de hele zaterdag geregend.",
+        "en": "It rained all Saturday."
+      },
+      "fa": "باران آمدن"
+    },
+    {
+      "id": "l-eten",
+      "lemma": "eten",
+      "pos": "verb",
+      "verb": {
+        "present3": "eet",
+        "pastSg": "at",
+        "pastPl": "aten",
+        "participle": "gegeten",
+        "aux": "hebben",
+        "irregular": true
+      },
+      "en": "to eat",
+      "example": {
+        "nl": "We hebben bij Marieke gegeten.",
+        "en": "We ate at Marieke's."
+      }
+    },
+    {
+      "id": "l-gezellig",
+      "lemma": "gezellig",
+      "pos": "adj",
+      "en": "cosy, sociable, pleasant",
+      "example": {
+        "nl": "Het was een gezellige avond.",
+        "en": "It was a lovely, cosy evening."
+      },
+      "note": "No exact English or Persian word: warm, pleasant company."
+    },
+    {
+      "id": "l-saai",
+      "lemma": "saai",
+      "pos": "adj",
+      "en": "boring",
+      "example": {
+        "nl": "De wedstrijd was een beetje saai.",
+        "en": "The match was a bit boring."
+      },
+      "fa": "کسل‌کننده"
+    },
+    {
+      "id": "l-afgelopen",
+      "lemma": "afgelopen",
+      "pos": "adj",
+      "en": "past, last",
+      "example": {
+        "nl": "Wat heb je afgelopen weekend gedaan?",
+        "en": "What did you do last weekend?"
+      }
+    },
+    {
+      "id": "l-buiten",
+      "lemma": "buiten",
+      "pos": "adv",
+      "en": "outside",
+      "example": {
+        "nl": "We hebben buiten koffie gedronken.",
+        "en": "We drank coffee outside."
+      },
+      "fa": "بیرون"
+    },
+    {
+      "id": "l-eigenlijk",
+      "lemma": "eigenlijk",
+      "pos": "adv",
+      "en": "actually, really",
+      "example": {
+        "nl": "Ik heb eigenlijk niets gedaan.",
+        "en": "I actually did nothing."
+      }
+    },
+    {
+      "id": "l-dansen",
+      "lemma": "dansen",
+      "pos": "verb",
+      "verb": {
+        "present3": "danst",
+        "pastSg": "danste",
+        "pastPl": "dansten",
+        "participle": "gedanst",
+        "aux": "hebben",
+        "irregular": false
+      },
+      "en": "to dance",
+      "example": {
+        "nl": "We hebben tot twaalf uur gedanst.",
+        "en": "We danced until twelve."
+      },
+      "fa": "رقصیدن"
+    },
+    {
+      "id": "l-winnen",
+      "lemma": "winnen",
+      "pos": "verb",
+      "verb": {
+        "present3": "wint",
+        "pastSg": "won",
+        "pastPl": "wonnen",
+        "participle": "gewonnen",
+        "aux": "hebben",
+        "irregular": true
+      },
+      "en": "to win",
+      "example": {
+        "nl": "Hebben jullie gewonnen?",
+        "en": "Did you win?"
+      },
+      "fa": "برنده شدن"
+    },
+    {
+      "id": "l-verliezen",
+      "lemma": "verliezen",
+      "pos": "verb",
+      "verb": {
+        "present3": "verliest",
+        "pastSg": "verloor",
+        "pastPl": "verloren",
+        "participle": "verloren",
+        "aux": "hebben",
+        "irregular": true
+      },
+      "en": "to lose",
+      "example": {
+        "nl": "We hebben met drie-nul verloren.",
+        "en": "We lost three-nil."
+      },
+      "fa": "باختن"
+    },
+    {
+      "id": "l-sporten",
+      "lemma": "sporten",
+      "pos": "verb",
+      "verb": {
+        "present3": "sport",
+        "pastSg": "sportte",
+        "pastPl": "sportten",
+        "participle": "gesport",
+        "aux": "hebben",
+        "irregular": false
+      },
+      "en": "to do sport, exercise",
+      "example": {
+        "nl": "Heb je dit weekend nog gesport?",
+        "en": "Did you do any sport this weekend?"
+      },
+      "fa": "ورزش کردن"
+    },
+    {
+      "id": "l-gracht",
+      "lemma": "gracht",
+      "pos": "noun",
+      "article": "de",
+      "en": "canal",
+      "example": {
+        "nl": "We hebben langs de gracht gewandeld.",
+        "en": "We walked along the canal."
+      },
+      "plural": "grachten"
+    },
+    {
+      "id": "l-spannend",
+      "lemma": "spannend",
+      "pos": "adj",
+      "en": "exciting, thrilling",
+      "example": {
+        "nl": "De wedstrijd was heel spannend.",
+        "en": "The match was very exciting."
+      },
+      "fa": "هیجان‌انگیز"
+    },
+    {
+      "id": "l-concert",
+      "lemma": "concert",
+      "pos": "noun",
+      "article": "het",
+      "en": "concert",
+      "example": {
+        "nl": "Vrijdagavond zijn we naar een concert geweest.",
+        "en": "On Friday evening we went to a concert."
+      },
+      "plural": "concerten",
+      "fa": "کنسرت"
+    },
+    {
+      "id": "l-tentoonstelling",
+      "lemma": "tentoonstelling",
+      "pos": "noun",
+      "article": "de",
+      "en": "exhibition",
+      "example": {
+        "nl": "We hebben een mooie tentoonstelling gezien.",
+        "en": "We saw a beautiful exhibition."
+      },
+      "plural": "tentoonstellingen",
+      "fa": "نمایشگاه"
+    },
+    {
+      "id": "l-uitje",
+      "lemma": "uitje",
+      "pos": "noun",
+      "article": "het",
+      "en": "outing, trip",
+      "example": {
+        "nl": "Zondag hebben we een leuk uitje gemaakt.",
+        "en": "On Sunday we had a nice outing."
+      },
+      "plural": "uitjes"
+    },
+    {
+      "id": "l-genieten",
+      "lemma": "genieten",
+      "pos": "verb",
+      "verb": {
+        "present3": "geniet",
+        "pastSg": "genoot",
+        "pastPl": "genoten",
+        "participle": "genoten",
+        "aux": "hebben",
+        "irregular": true
+      },
+      "en": "to enjoy",
+      "example": {
+        "nl": "We hebben erg van het weekend genoten.",
+        "en": "We really enjoyed the weekend."
+      },
+      "fa": "لذت بردن"
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g-perfect",
+      "tag": "perfectHebben",
+      "title": "The perfect tense with hebben",
+      "explanation": "To talk about what you did, spoken Dutch mostly uses the perfect: a form of *hebben* (or *zijn*, see the next unit) plus a past participle. Most verbs take *hebben*: *ik heb gewerkt, jij hebt gekookt, zij heeft geslapen, wij hebben gelezen*.\n\nWord order matters. The form of *hebben* is the finite verb, so it takes the second position. The participle goes to the very end of the clause. Everything else sits between them: *Ik **heb** gisteren met Marieke koffie **gedronken**.* If you start with a time, the subject moves behind the verb: *Gisteren **heb ik** koffie **gedronken**.*\n\nIn a question the finite verb comes first: *Heb je goed geslapen?* With a question word: *Wat heb je gedaan?*\n\nEnglish keeps *I have cooked* together; Dutch pulls the two parts apart. Think of them as a bracket around the rest of the sentence. Also note that Dutch uses the perfect where English uses the simple past: *Ik heb gisteren gewerkt* = I worked yesterday.",
+      "examples": [
+        {
+          "nl": "Ik heb zaterdag de hele dag gewerkt.",
+          "en": "I worked all day on Saturday."
+        },
+        {
+          "nl": "Gisteren heeft Ali Perzisch gekookt.",
+          "en": "Yesterday Ali cooked Persian food."
+        },
+        {
+          "nl": "Wat heb je in het weekend gedaan?",
+          "en": "What did you do at the weekend?"
+        },
+        {
+          "nl": "We hebben een film in de bioscoop gezien.",
+          "en": "We saw a film at the cinema."
+        },
+        {
+          "nl": "Hebben jullie goed geslapen?",
+          "en": "Did you sleep well?"
+        },
+        {
+          "nl": "Het heeft zondag niet geregend.",
+          "en": "It did not rain on Sunday."
+        }
+      ],
+      "commonErrors": [
+        {
+          "wrong": "Ik heb gewerkt gisteren in de tuin.",
+          "right": "Ik heb gisteren in de tuin gewerkt.",
+          "why": "The participle goes to the end of the clause."
+        },
+        {
+          "wrong": "Gisteren ik heb gekookt.",
+          "right": "Gisteren heb ik gekookt.",
+          "why": "After a fronted time word the finite verb stays second, so the subject follows it."
+        },
+        {
+          "wrong": "Ik ben de hele dag gewerkt.",
+          "right": "Ik heb de hele dag gewerkt.",
+          "why": "werken takes hebben."
+        }
+      ],
+      "fa": "Persian also forms the past perfect-like tense with a participle + auxiliary (کرده‌ام), but Dutch splits the two parts: auxiliary second, participle last."
+    },
+    {
+      "id": "g-participle",
+      "tag": "participle",
+      "title": "Making the past participle",
+      "explanation": "Regular verbs make the participle with *ge-* + stem + *-t* or *-d*. Take the infinitive minus *-en* to find the sound before the ending. If that letter is one of the consonants in *'t kofschip* (t, k, f, s, ch, p), add *-t*: *werken → gewerkt, koken → gekookt*. Otherwise add *-d*: *spelen → gespeeld, wandelen → gewandeld*. Look at the infinitive, not the spelling of the stem: *leven → geleefd*, *verhuizen → verhuisd*.\n\nA participle never ends in a double letter: *praten → gepraat*, not *gepraatt*.\n\nSeparable verbs put *ge* in the middle: *opruimen → opgeruimd, schoonmaken → schoongemaakt, uitslapen → uitgeslapen*. Verbs that start with *be-, ge-, her-, ont-, ver-* get no *ge-*: *bezoeken → bezocht, vertellen → verteld, ontmoeten → ontmoet*.\n\nMany common verbs are irregular and often end in *-en*: *lezen → gelezen, slapen → geslapen, kijken → gekeken, eten → gegeten, drinken → gedronken, zien → gezien, doen → gedaan, kopen → gekocht*. Learn these as fixed forms.",
+      "examples": [
+        {
+          "nl": "Ik heb thuis gewerkt.",
+          "en": "I worked at home."
+        },
+        {
+          "nl": "De kinderen hebben in de tuin gespeeld.",
+          "en": "The children played in the garden."
+        },
+        {
+          "nl": "We hebben de keuken schoongemaakt.",
+          "en": "We cleaned the kitchen."
+        },
+        {
+          "nl": "Sara heeft haar moeder gebeld.",
+          "en": "Sara rang her mother."
+        },
+        {
+          "nl": "Ze hebben een museum bezocht.",
+          "en": "They visited a museum."
+        },
+        {
+          "nl": "Daan heeft veel gegeten.",
+          "en": "Daan ate a lot."
+        }
+      ],
+      "commonErrors": [
+        {
+          "wrong": "Ik heb de kamer geopruimd.",
+          "right": "Ik heb de kamer opgeruimd.",
+          "why": "With separable verbs ge goes between the prefix and the stem."
+        },
+        {
+          "wrong": "We hebben het museum gebezocht.",
+          "right": "We hebben het museum bezocht.",
+          "why": "No ge- after the prefix be-."
+        },
+        {
+          "wrong": "Ik heb een boek geleesd.",
+          "right": "Ik heb een boek gelezen.",
+          "why": "lezen is irregular."
+        },
+        {
+          "wrong": "Ik heb gewerkd.",
+          "right": "Ik heb gewerkt.",
+          "why": "k is in 't kofschip, so the ending is -t."
+        }
+      ]
+    }
+  ],
+  "dialogue": {
+    "id": "d-main",
+    "title": "Maandagochtend op het werk",
+    "setting": "Monday morning: Sara and their colleague Daan talk about the weekend over coffee.",
+    "speakers": [
+      {
+        "name": "Daan",
+        "role": "Sara's colleague",
+        "voice": "male"
+      },
+      {
+        "name": "Sara",
+        "role": "office worker",
+        "voice": "female"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "Daan",
+        "nl": "Goedemorgen Sara! Heb je een leuk weekend gehad?",
+        "en": "Good morning, Sara! Did you have a nice weekend?"
+      },
+      {
+        "speaker": "Sara",
+        "nl": "Ja, heel gezellig. En jij?",
+        "en": "Yes, really nice. And you?"
+      },
+      {
+        "speaker": "Daan",
+        "nl": "Druk. Ik heb zaterdag een wedstrijd gespeeld.",
+        "en": "Busy. I played a match on Saturday."
+      },
+      {
+        "speaker": "Sara",
+        "nl": "O, voetbal? Hebben jullie gewonnen?",
+        "en": "Oh, football? Did you win?"
+      },
+      {
+        "speaker": "Daan",
+        "nl": "Nee, we hebben met drie-nul verloren.",
+        "en": "No, we lost three-nil."
+      },
+      {
+        "speaker": "Sara",
+        "nl": "Wat jammer! En zondag?",
+        "en": "What a shame! And Sunday?"
+      },
+      {
+        "speaker": "Daan",
+        "nl": "Zondag heb ik lang uitgeslapen. Daarna heb ik mijn huis schoongemaakt.",
+        "en": "On Sunday I slept in for a long time. After that I cleaned my house."
+      },
+      {
+        "speaker": "Sara",
+        "nl": "Dat klinkt niet spannend.",
+        "en": "That doesn't sound exciting."
+      },
+      {
+        "speaker": "Daan",
+        "nl": "Nee, maar nu is alles weer netjes. Wat heb jij gedaan?",
+        "en": "No, but now everything is tidy again. What did you do?"
+      },
+      {
+        "speaker": "Sara",
+        "nl": "Zaterdag heeft onze buurvrouw Marieke haar verjaardag gevierd.",
+        "en": "On Saturday our neighbour Marieke celebrated her birthday."
+      },
+      {
+        "speaker": "Daan",
+        "nl": "Heb je een cadeau gekocht?",
+        "en": "Did you buy a present?"
+      },
+      {
+        "speaker": "Sara",
+        "nl": "Ik heb een taart gebakken. Ali heeft bloemen op de markt gekocht.",
+        "en": "I baked a tart. Ali bought flowers at the market."
+      },
+      {
+        "speaker": "Daan",
+        "nl": "Lekker! Wie waren er nog meer?",
+        "en": "Lovely! Who else was there?"
+      },
+      {
+        "speaker": "Sara",
+        "nl": "Haar zus en een paar buren. Ik heb veel nieuwe mensen ontmoet.",
+        "en": "Her sister and a few neighbours. I met lots of new people."
+      },
+      {
+        "speaker": "Daan",
+        "nl": "Hebben jullie Nederlands gesproken?",
+        "en": "Did you speak Dutch?"
+      },
+      {
+        "speaker": "Sara",
+        "nl": "De hele avond! Marieke heeft over vroeger verteld en we hebben veel gelachen.",
+        "en": "All evening! Marieke told stories about the old days and we laughed a lot."
+      },
+      {
+        "speaker": "Daan",
+        "nl": "Knap, hoor. En zondag?",
+        "en": "Well done. And Sunday?"
+      },
+      {
+        "speaker": "Sara",
+        "nl": "Zondag heeft het geregend. We hebben niets gedaan, alleen een film gekeken.",
+        "en": "It rained on Sunday. We did nothing, only watched a film."
+      },
+      {
+        "speaker": "Daan",
+        "nl": "Dat is ook belangrijk. Zullen we weer aan het werk gaan?",
+        "en": "That's important too. Shall we get back to work?"
+      }
+    ],
+    "questions": [
+      {
+        "id": "dq1",
+        "question": "What did Daan do on Saturday?",
+        "options": [
+          "Played a match",
+          "Cleaned the house",
+          "Went to a birthday"
+        ],
+        "correct": 0
+      },
+      {
+        "id": "dq2",
+        "question": "Who bought flowers?",
+        "options": [
+          "Daan",
+          "Sara",
+          "Ali"
+        ],
+        "correct": 2
+      },
+      {
+        "id": "dq3",
+        "question": "What did Sara bring to the party?",
+        "options": [
+          "Persian food",
+          "A book",
+          "A tart she had baked"
+        ],
+        "correct": 2
+      },
+      {
+        "id": "dq4",
+        "question": "What was the weather like on Sunday?",
+        "options": [
+          "Sunny",
+          "Snowy",
+          "Rainy"
+        ],
+        "correct": 2
+      }
+    ]
+  },
+  "readings": [
+    {
+      "id": "r-app",
+      "title": "Een berichtje aan Mariekes zus",
+      "genre": "message",
+      "text": "Hoi Els,\n\nWat jammer dat je zaterdag vroeg naar huis bent gegaan! Je hebt nog wat gemist. Na het eten hebben we in de tuin koffie gedronken. Sara heeft een heerlijke taart gebakken met appel en noten. Ik heb het recept gevraagd, maar ik heb het nog niet geprobeerd.\n\nAli heeft de hele avond in de keuken geholpen. Hij heeft zelfs de afwas gedaan! Dat heeft mijn man vroeger nooit gedaan. Daarna heeft Ali over hun land verteld. Ik heb veel vragen gesteld en veel geleerd.\n\nZondag heb ik lekker uitgeslapen en daarna de tuin opgeruimd. Het heeft een beetje geregend, maar dat vond ik niet erg. 's Avonds heb ik een boek gelezen.\n\nEn jij? Heb je goed geslapen na het feest? Heb je je sjaal al gevonden? Ik heb hem niet gezien.\n\nGroetjes,\nMarieke",
+      "questions": [
+        {
+          "id": "rq1",
+          "question": "Where did they drink coffee?",
+          "options": [
+            "At a café",
+            "In the garden",
+            "In the kitchen"
+          ],
+          "correct": 1
+        },
+        {
+          "id": "rq2",
+          "question": "What did Ali do in the kitchen?",
+          "options": [
+            "He cooked dinner for Els",
+            "He baked the tart",
+            "He helped and did the washing-up"
+          ],
+          "correct": 2
+        },
+        {
+          "id": "rq3",
+          "question": "What did Marieke do on Sunday evening?",
+          "options": [
+            "Tidied the garden",
+            "Read a book",
+            "Watched a film"
+          ],
+          "correct": 1
+        },
+        {
+          "id": "rq4",
+          "question": "What is Els missing?",
+          "options": [
+            "A book",
+            "A recipe",
+            "A scarf"
+          ],
+          "correct": 2
+        }
+      ],
+      "glossary": [
+        {
+          "nl": "vroeg",
+          "en": "early"
+        },
+        {
+          "nl": "gemist",
+          "en": "missed"
+        },
+        {
+          "nl": "noten",
+          "en": "nuts"
+        },
+        {
+          "nl": "recept",
+          "en": "recipe"
+        },
+        {
+          "nl": "gevraagd",
+          "en": "asked (for)"
+        },
+        {
+          "nl": "geprobeerd",
+          "en": "tried"
+        },
+        {
+          "nl": "zelfs",
+          "en": "even"
+        },
+        {
+          "nl": "nooit",
+          "en": "never"
+        },
+        {
+          "nl": "vragen gesteld",
+          "en": "asked questions"
+        },
+        {
+          "nl": "geleerd",
+          "en": "learned"
+        },
+        {
+          "nl": "sjaal",
+          "en": "scarf"
+        },
+        {
+          "nl": "gevonden",
+          "en": "found"
+        },
+        {
+          "nl": "vroeger",
+          "en": "in the past"
+        }
+      ]
+    }
+  ],
+  "writing": [
+    {
+      "id": "w-weekend",
+      "prompt": "Write a message to a Dutch friend about your last weekend.",
+      "promptNl": "Schrijf een bericht aan een vriend over je weekend.",
+      "register": "informal",
+      "minWords": 50,
+      "maxWords": 100,
+      "contentPoints": [
+        "Say how your weekend was",
+        "Say what you did on Saturday",
+        "Say what you did on Sunday",
+        "Ask your friend a question"
+      ],
+      "modelAnswer": "Hoi Daan,\n\nHoe gaat het? Ik heb een gezellig weekend gehad. Zaterdag heb ik boodschappen gedaan en daarna heb ik samen met mijn vrouw gekookt. 's Avonds hebben we een film gekeken. Zondag hebben we lang uitgeslapen. In de middag hebben we in het bos gewandeld. Het heeft gelukkig niet geregend.\n\nEn jij? Wat heb jij gedaan?\n\nGroetjes,\nAli",
+      "targetTags": [
+        "perfectHebben",
+        "participle",
+        "inversion"
+      ]
+    }
+  ],
+  "roleplay": {
+    "id": "rp-weekend",
+    "setting": "Monday at the coffee machine: a colleague asks about your weekend.",
+    "learnerRole": "You tell what you did and ask your colleague too.",
+    "partnerRole": "Daan, a friendly colleague.",
+    "goals": [
+      "Say how your weekend was",
+      "Tell at least three things you did in the perfect tense",
+      "Ask a question back"
+    ],
+    "script": [
+      {
+        "partner": "Hoi! Heb je een leuk weekend gehad?",
+        "partnerEn": "Hi! Did you have a nice weekend?",
+        "expected": [
+          "Ja, ik heb een leuk weekend gehad.",
+          "Ja, het was heel gezellig."
+        ],
+        "hintEn": "Say yes, it was nice."
+      },
+      {
+        "partner": "Wat heb je zaterdag gedaan?",
+        "partnerEn": "What did you do on Saturday?",
+        "expected": [
+          "Zaterdag heb ik boodschappen gedaan.",
+          "Ik heb zaterdag mijn huis schoongemaakt."
+        ],
+        "hintEn": "Say you did the shopping or cleaned."
+      },
+      {
+        "partner": "En heb je nog iets leuks gedaan?",
+        "partnerEn": "And did you do anything fun?",
+        "expected": [
+          "Ja, ik heb in het bos gewandeld.",
+          "Ja, we hebben een film gezien."
+        ],
+        "hintEn": "Mention a walk or a film."
+      },
+      {
+        "partner": "Met wie heb je dat gedaan?",
+        "partnerEn": "Who did you do that with?",
+        "expected": [
+          "Ik heb dat met mijn man gedaan.",
+          "Ik heb dat met mijn vrouw gedaan.",
+          "Met een vriend."
+        ],
+        "hintEn": "Say who you were with."
+      },
+      {
+        "partner": "Heb je zondag ook gekookt?",
+        "partnerEn": "Did you cook on Sunday too?",
+        "expected": [
+          "Ja, ik heb soep gekookt.",
+          "Nee, ik heb niet gekookt."
+        ],
+        "hintEn": "Answer yes or no with a full sentence."
+      },
+      {
+        "partner": "Lekker rustig dus.",
+        "partnerEn": "Nice and quiet, then.",
+        "expected": [
+          "Ja, en wat heb jij gedaan?",
+          "Ja. En jij, wat heb jij gedaan?"
+        ],
+        "hintEn": "Ask what Daan did."
+      },
+      {
+        "partner": "Ik heb gevoetbald en veel geslapen.",
+        "partnerEn": "I played football and slept a lot.",
+        "expected": [
+          "Hebben jullie gewonnen?",
+          "Heb je gewonnen?"
+        ],
+        "hintEn": "Ask whether they won."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "x01",
+      "kind": "listenChoose",
+      "skill": "listening",
+      "tags": [
+        "perfectHebben"
+      ],
+      "prompt": "Listen and answer the question.",
+      "audioText": "Ik heb zaterdag een wedstrijd gespeeld, maar we hebben verloren.",
+      "question": "What happened on Saturday?",
+      "options": [
+        "The speaker watched a match on TV",
+        "The speaker won a match",
+        "The speaker played a match and lost"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "x02",
+      "kind": "dialogueComplete",
+      "skill": "speaking",
+      "tags": [
+        "perfectHebben"
+      ],
+      "prompt": "Say the missing line.",
+      "lines": [
+        {
+          "speaker": "Daan",
+          "nl": "Heb je een leuk weekend gehad?"
+        },
+        {
+          "speaker": "Sara",
+          "nl": "___"
+        },
+        {
+          "speaker": "Daan",
+          "nl": "Wat heb je gedaan?"
+        }
+      ],
+      "gapIndex": 1,
+      "answers": [
+        "Ja, ik heb een heel leuk weekend gehad.",
+        "Ja, ik heb een leuk weekend gehad.",
+        "Ja, heel gezellig."
+      ]
+    },
+    {
+      "id": "x03",
+      "kind": "multipleChoice",
+      "skill": "reading",
+      "tags": [
+        "perfectHebben"
+      ],
+      "prompt": "Choose the best answer.",
+      "question": "Daan says: \"Nu is alles weer netjes.\" What did they probably do?",
+      "options": [
+        "Daan played football.",
+        "Daan cleaned the house.",
+        "Daan slept all day."
+      ],
+      "correct": 1
+    },
+    {
+      "id": "x04",
+      "kind": "gapFill",
+      "skill": "grammar",
+      "tags": [
+        "perfectHebben"
+      ],
+      "prompt": "Fill in the gap.",
+      "hint": "hebben",
+      "text": "___ je een leuk weekend ___?",
+      "gaps": [
+        [
+          "Heb"
+        ],
+        [
+          "gehad"
+        ]
+      ],
+      "en": "Did you have a nice weekend?"
+    },
+    {
+      "id": "x05",
+      "kind": "dictation",
+      "skill": "listening",
+      "tags": [
+        "perfectHebben"
+      ],
+      "prompt": "Listen and type what you hear.",
+      "audioText": "Wat heb jij gedaan?",
+      "answers": [
+        "Wat heb jij gedaan?"
+      ]
+    },
+    {
+      "id": "x06",
+      "kind": "shadowing",
+      "skill": "speaking",
+      "tags": [
+        "perfectHebben"
+      ],
+      "prompt": "Listen, then repeat the sentence aloud.",
+      "text": "Ik heb zondag lang uitgeslapen.",
+      "en": "I slept in for a long time on Sunday.",
+      "focus": "ui in \"uit\"; the g in \"geslapen\""
+    },
+    {
+      "id": "x07",
+      "kind": "gapFill",
+      "skill": "grammar",
+      "tags": [
+        "wordChoice"
+      ],
+      "prompt": "Fill in the gap.",
+      "hint": "rain",
+      "text": "Zondag heeft het de hele dag ___. We zijn thuis gebleven.",
+      "gaps": [
+        [
+          "geregend"
+        ]
+      ]
+    },
+    {
+      "id": "x08",
+      "kind": "gapFill",
+      "skill": "reading",
+      "tags": [
+        "wordChoice",
+        "perfectHebben"
+      ],
+      "prompt": "Fill in the right word.",
+      "text": "Na het eten heeft Ali de ___ gedaan. Nu zijn alle borden schoon.",
+      "gaps": [
+        [
+          "afwas"
+        ]
+      ]
+    },
+    {
+      "id": "x09",
+      "kind": "multipleChoice",
+      "skill": "reading",
+      "tags": [
+        "wordChoice"
+      ],
+      "prompt": "Choose the best answer.",
+      "question": "Which sentence means \"I slept in\"?",
+      "options": [
+        "Ik heb niet geslapen.",
+        "Ik heb uitgeslapen.",
+        "Ik heb slecht geslapen."
+      ],
+      "correct": 1
+    },
+    {
+      "id": "x10",
+      "kind": "multipleChoice",
+      "skill": "reading",
+      "tags": [
+        "wordChoice"
+      ],
+      "prompt": "Choose the best answer.",
+      "question": "What do you do with \"de was\"?",
+      "options": [
+        "You wash the car.",
+        "You wash clothes.",
+        "You buy groceries."
+      ],
+      "correct": 1
+    },
+    {
+      "id": "x11",
+      "kind": "translate",
+      "skill": "writing",
+      "tags": [
+        "wordChoice",
+        "perfectHebben"
+      ],
+      "prompt": "Translate into Dutch.",
+      "en": "We cooked together.",
+      "answers": [
+        "We hebben samen gekookt.",
+        "Wij hebben samen gekookt."
+      ]
+    },
+    {
+      "id": "x12",
+      "kind": "listenChoose",
+      "skill": "listening",
+      "tags": [
+        "perfectHebben"
+      ],
+      "prompt": "Listen and answer the question.",
+      "audioText": "We hebben buiten een appeltaart gegeten en koffie gedronken.",
+      "question": "Where were they?",
+      "options": [
+        "In the kitchen",
+        "Outside",
+        "In a cinema"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "x13",
+      "kind": "dictation",
+      "skill": "listening",
+      "tags": [
+        "wordChoice"
+      ],
+      "prompt": "Listen and type what you hear.",
+      "audioText": "Het was een gezellige avond.",
+      "answers": [
+        "Het was een gezellige avond."
+      ]
+    },
+    {
+      "id": "x14",
+      "kind": "minimalPair",
+      "skill": "listening",
+      "tags": [
+        "pronunciation"
+      ],
+      "prompt": "Which word do you hear?",
+      "pair": [
+        "bos",
+        "boos"
+      ],
+      "say": 0,
+      "focus": "short o versus long oo"
+    },
+    {
+      "id": "x15",
+      "kind": "minimalPair",
+      "skill": "listening",
+      "tags": [
+        "pronunciation"
+      ],
+      "prompt": "Which word do you hear?",
+      "pair": [
+        "man",
+        "maan"
+      ],
+      "say": 1,
+      "focus": "short a versus long aa"
+    },
+    {
+      "id": "x16",
+      "kind": "minimalPair",
+      "skill": "listening",
+      "tags": [
+        "pronunciation"
+      ],
+      "prompt": "Which word do you hear?",
+      "pair": [
+        "tuin",
+        "tien"
+      ],
+      "say": 0,
+      "focus": "ui versus ie"
+    },
+    {
+      "id": "x17",
+      "kind": "shadowing",
+      "skill": "speaking",
+      "tags": [
+        "wordChoice"
+      ],
+      "prompt": "Listen, then repeat the sentence aloud.",
+      "text": "We hebben een gezellige avond gehad.",
+      "en": "We had a lovely evening.",
+      "focus": "g and the ll in \"gezellige\""
+    },
+    {
+      "id": "x18",
+      "kind": "conjugate",
+      "skill": "grammar",
+      "tags": [
+        "perfectHebben",
+        "participle"
+      ],
+      "prompt": "Give the perfect form of \"werken\" for \"ik\".",
+      "verb": "werken",
+      "subject": "ik",
+      "tense": "perfect",
+      "answers": [
+        "heb gewerkt",
+        "ik heb gewerkt"
+      ]
+    },
+    {
+      "id": "x19",
+      "kind": "conjugate",
+      "skill": "grammar",
+      "tags": [
+        "perfectHebben",
+        "participle"
+      ],
+      "prompt": "Give the perfect form of \"spelen\" for \"de kinderen\".",
+      "verb": "spelen",
+      "subject": "de kinderen",
+      "tense": "perfect",
+      "answers": [
+        "hebben gespeeld",
+        "de kinderen hebben gespeeld"
+      ]
+    },
+    {
+      "id": "x20",
+      "kind": "conjugate",
+      "skill": "grammar",
+      "tags": [
+        "perfectHebben",
+        "participle"
+      ],
+      "prompt": "Give the perfect form of \"opruimen\" for \"Sara\".",
+      "verb": "opruimen",
+      "subject": "Sara",
+      "tense": "perfect",
+      "answers": [
+        "heeft opgeruimd",
+        "Sara heeft opgeruimd"
+      ]
+    },
+    {
+      "id": "x21",
+      "kind": "conjugate",
+      "skill": "grammar",
+      "tags": [
+        "perfectHebben",
+        "participle"
+      ],
+      "prompt": "Give the perfect form of \"bezoeken\" for \"wij\".",
+      "verb": "bezoeken",
+      "subject": "wij",
+      "tense": "perfect",
+      "answers": [
+        "hebben bezocht",
+        "wij hebben bezocht"
+      ]
+    },
+    {
+      "id": "x22",
+      "kind": "conjugate",
+      "skill": "grammar",
+      "tags": [
+        "perfectHebben",
+        "participle"
+      ],
+      "prompt": "Give the perfect form of \"lezen\" for \"jij\".",
+      "verb": "lezen",
+      "subject": "jij",
+      "tense": "perfect",
+      "answers": [
+        "hebt gelezen",
+        "jij hebt gelezen",
+        "je hebt gelezen"
+      ]
+    },
+    {
+      "id": "x23",
+      "kind": "conjugate",
+      "skill": "grammar",
+      "tags": [
+        "perfectHebben",
+        "participle"
+      ],
+      "prompt": "Give the perfect form of \"slapen\" for \"hij\".",
+      "verb": "slapen",
+      "subject": "hij",
+      "tense": "perfect",
+      "answers": [
+        "heeft geslapen",
+        "hij heeft geslapen"
+      ]
+    },
+    {
+      "id": "x24",
+      "kind": "conjugate",
+      "skill": "grammar",
+      "tags": [
+        "perfectHebben",
+        "participle"
+      ],
+      "prompt": "Give the perfect form of \"vertellen\" for \"Marieke\".",
+      "verb": "vertellen",
+      "subject": "Marieke",
+      "tense": "perfect",
+      "answers": [
+        "heeft verteld",
+        "Marieke heeft verteld"
+      ]
+    },
+    {
+      "id": "x25",
+      "kind": "gapFill",
+      "skill": "grammar",
+      "tags": [
+        "participle"
+      ],
+      "prompt": "Fill in the gap.",
+      "text": "Ali heeft gisteren heerlijk ___. (koken)",
+      "gaps": [
+        [
+          "gekookt"
+        ]
+      ]
+    },
+    {
+      "id": "x26",
+      "kind": "gapFill",
+      "skill": "grammar",
+      "tags": [
+        "participle"
+      ],
+      "prompt": "Fill in the gap.",
+      "text": "We hebben zaterdag de keuken ___. (schoonmaken)",
+      "gaps": [
+        [
+          "schoongemaakt"
+        ]
+      ]
+    },
+    {
+      "id": "x27",
+      "kind": "gapFill",
+      "skill": "grammar",
+      "tags": [
+        "participle"
+      ],
+      "prompt": "Fill in the gap.",
+      "text": "Ik heb op het feest veel mensen ___. (ontmoeten)",
+      "gaps": [
+        [
+          "ontmoet"
+        ]
+      ]
+    },
+    {
+      "id": "x28",
+      "kind": "gapFill",
+      "skill": "grammar",
+      "tags": [
+        "participle"
+      ],
+      "prompt": "Fill in the gap.",
+      "text": "Heb je de krant al ___? (lezen)",
+      "gaps": [
+        [
+          "gelezen"
+        ]
+      ]
+    },
+    {
+      "id": "x29",
+      "kind": "gapFill",
+      "skill": "grammar",
+      "tags": [
+        "participle"
+      ],
+      "prompt": "Fill in the gap.",
+      "text": "Sara heeft een taart ___. (bakken)",
+      "gaps": [
+        [
+          "gebakken"
+        ]
+      ]
+    },
+    {
+      "id": "x30",
+      "kind": "gapFill",
+      "skill": "grammar",
+      "tags": [
+        "participle"
+      ],
+      "prompt": "Fill in the gap.",
+      "text": "Wie heeft jou ___? (helpen)",
+      "gaps": [
+        [
+          "geholpen"
+        ]
+      ]
+    },
+    {
+      "id": "x31",
+      "kind": "gapFill",
+      "skill": "grammar",
+      "tags": [
+        "perfectHebben"
+      ],
+      "prompt": "Fill in the gap.",
+      "text": "Daan ___ zondag zijn huis schoongemaakt.",
+      "gaps": [
+        [
+          "heeft"
+        ]
+      ]
+    },
+    {
+      "id": "x32",
+      "kind": "gapFill",
+      "skill": "grammar",
+      "tags": [
+        "perfectHebben"
+      ],
+      "prompt": "Fill in the gap.",
+      "text": "___ jullie de film al gezien?",
+      "gaps": [
+        [
+          "Hebben"
+        ]
+      ]
+    },
+    {
+      "id": "x33",
+      "kind": "gapFill",
+      "skill": "grammar",
+      "tags": [
+        "participle"
+      ],
+      "prompt": "Fill in the gap.",
+      "text": "Wat heb je in het weekend ___? (doen)",
+      "gaps": [
+        [
+          "gedaan"
+        ]
+      ]
+    },
+    {
+      "id": "x34",
+      "kind": "wordOrder",
+      "skill": "grammar",
+      "tags": [
+        "perfectHebben"
+      ],
+      "prompt": "Put the words in the right order.",
+      "tiles": [
+        "heb",
+        "gisteren",
+        "tuin",
+        "de",
+        "ik",
+        "in",
+        "gewerkt."
+      ],
+      "en": "Yesterday I worked in the garden.",
+      "answers": [
+        "Gisteren heb ik in de tuin gewerkt.",
+        "Ik heb gisteren in de tuin gewerkt.",
+        "In de tuin heb ik gisteren gewerkt."
+      ]
+    },
+    {
+      "id": "x35",
+      "kind": "wordOrder",
+      "skill": "grammar",
+      "tags": [
+        "perfectHebben",
+        "questions"
+      ],
+      "prompt": "Put the words in the right order.",
+      "tiles": [
+        "Wat",
+        "zaterdag",
+        "heb",
+        "gedaan?",
+        "je"
+      ],
+      "en": "What did you do on Saturday?",
+      "answers": [
+        "Wat heb je zaterdag gedaan?"
+      ]
+    },
+    {
+      "id": "x36",
+      "kind": "wordOrder",
+      "skill": "grammar",
+      "tags": [
+        "perfectHebben"
+      ],
+      "prompt": "Put the words in the right order.",
+      "tiles": [
+        "gekeken.",
+        "hebben",
+        "een",
+        "film",
+        "we",
+        "thuis"
+      ],
+      "en": "We watched a film at home.",
+      "answers": [
+        "We hebben thuis een film gekeken.",
+        "Thuis hebben we een film gekeken."
+      ]
+    },
+    {
+      "id": "x37",
+      "kind": "wordOrder",
+      "skill": "grammar",
+      "tags": [
+        "perfectHebben",
+        "inversion"
+      ],
+      "prompt": "Put the words in the right order.",
+      "tiles": [
+        "niet",
+        "geregend.",
+        "het",
+        "zondag",
+        "heeft"
+      ],
+      "en": "On Sunday it did not rain.",
+      "answers": [
+        "Zondag heeft het niet geregend.",
+        "Het heeft zondag niet geregend."
+      ]
+    },
+    {
+      "id": "x38",
+      "kind": "wordOrder",
+      "skill": "grammar",
+      "tags": [
+        "perfectHebben",
+        "questions"
+      ],
+      "prompt": "Put the words in the right order.",
+      "tiles": [
+        "je",
+        "Heb",
+        "goed",
+        "geslapen?"
+      ],
+      "en": "Did you sleep well?",
+      "answers": [
+        "Heb je goed geslapen?"
+      ]
+    },
+    {
+      "id": "x39",
+      "kind": "wordOrder",
+      "skill": "grammar",
+      "tags": [
+        "perfectHebben"
+      ],
+      "prompt": "Put the words in the right order.",
+      "tiles": [
+        "voor",
+        "gekocht.",
+        "een",
+        "heeft",
+        "Sara",
+        "Marieke",
+        "cadeau"
+      ],
+      "en": "Sara bought a present for Marieke.",
+      "answers": [
+        "Sara heeft een cadeau voor Marieke gekocht.",
+        "Sara heeft voor Marieke een cadeau gekocht.",
+        "Voor Marieke heeft Sara een cadeau gekocht."
+      ]
+    },
+    {
+      "id": "x40",
+      "kind": "wordOrder",
+      "skill": "grammar",
+      "tags": [
+        "perfectHebben",
+        "inversion"
+      ],
+      "prompt": "Put the words in the right order.",
+      "tiles": [
+        "we",
+        "hebben",
+        "eten",
+        "na",
+        "wandeling",
+        "het",
+        "gemaakt.",
+        "een"
+      ],
+      "en": "After dinner we went for a walk.",
+      "answers": [
+        "Na het eten hebben we een wandeling gemaakt.",
+        "We hebben na het eten een wandeling gemaakt."
+      ]
+    },
+    {
+      "id": "x41",
+      "kind": "wordOrder",
+      "skill": "grammar",
+      "tags": [
+        "perfectHebben"
+      ],
+      "prompt": "Put the words in the right order.",
+      "tiles": [
+        "heeft",
+        "geholpen.",
+        "in",
+        "tuin",
+        "de",
+        "de",
+        "Ali",
+        "buurvrouw"
+      ],
+      "en": "Ali helped the neighbour in the garden.",
+      "answers": [
+        "Ali heeft de buurvrouw in de tuin geholpen.",
+        "Ali heeft in de tuin de buurvrouw geholpen.",
+        "In de tuin heeft Ali de buurvrouw geholpen."
+      ]
+    },
+    {
+      "id": "x42",
+      "kind": "transform",
+      "skill": "grammar",
+      "tags": [
+        "perfectHebben",
+        "inversion"
+      ],
+      "prompt": "Start the sentence with \"Zaterdag\".",
+      "source": "Ik heb zaterdag boodschappen gedaan.",
+      "answers": [
+        "Zaterdag heb ik boodschappen gedaan."
+      ]
+    },
+    {
+      "id": "x43",
+      "kind": "transform",
+      "skill": "grammar",
+      "tags": [
+        "perfectHebben",
+        "participle"
+      ],
+      "prompt": "Put the sentence in the perfect tense.",
+      "source": "Ali kookt soep.",
+      "answers": [
+        "Ali heeft soep gekookt."
+      ]
+    },
+    {
+      "id": "x44",
+      "kind": "transform",
+      "skill": "grammar",
+      "tags": [
+        "perfectHebben",
+        "participle"
+      ],
+      "prompt": "Put the sentence in the perfect tense.",
+      "source": "Wij ruimen de kamer op.",
+      "answers": [
+        "Wij hebben de kamer opgeruimd.",
+        "We hebben de kamer opgeruimd."
+      ]
+    },
+    {
+      "id": "x45",
+      "kind": "transform",
+      "skill": "grammar",
+      "tags": [
+        "perfectHebben",
+        "questions"
+      ],
+      "prompt": "Make it a yes/no question.",
+      "source": "Je hebt de was gedaan.",
+      "answers": [
+        "Heb je de was gedaan?",
+        "Heb jij de was gedaan?"
+      ]
+    },
+    {
+      "id": "x46",
+      "kind": "transform",
+      "skill": "grammar",
+      "tags": [
+        "perfectHebben",
+        "participle"
+      ],
+      "prompt": "Put the sentence in the perfect tense.",
+      "source": "Ik lees een boek in de tuin.",
+      "answers": [
+        "Ik heb een boek in de tuin gelezen.",
+        "Ik heb in de tuin een boek gelezen."
+      ]
+    },
+    {
+      "id": "x47",
+      "kind": "errorSpot",
+      "skill": "grammar",
+      "tags": [
+        "perfectHebben",
+        "inversion"
+      ],
+      "prompt": "One part of this sentence is wrong. Type the correct sentence.",
+      "sentence": "Gisteren ik heb een museum bezocht.",
+      "wrong": "ik heb",
+      "why": "The finite verb must be second, before the subject.",
+      "answers": [
+        "Gisteren heb ik een museum bezocht."
+      ]
+    },
+    {
+      "id": "x48",
+      "kind": "errorSpot",
+      "skill": "grammar",
+      "tags": [
+        "participle"
+      ],
+      "prompt": "One part of this sentence is wrong. Type the correct sentence.",
+      "sentence": "We hebben de hele kamer geopruimd.",
+      "wrong": "geopruimd",
+      "why": "ge goes between prefix and stem.",
+      "answers": [
+        "We hebben de hele kamer opgeruimd."
+      ]
+    },
+    {
+      "id": "x49",
+      "kind": "errorSpot",
+      "skill": "grammar",
+      "tags": [
+        "participle"
+      ],
+      "prompt": "One part of this sentence is wrong. Type the correct sentence.",
+      "sentence": "Zij heeft een leuk verhaal geverteld.",
+      "wrong": "geverteld",
+      "why": "Verbs with ver- get no ge-.",
+      "answers": [
+        "Zij heeft een leuk verhaal verteld."
+      ]
+    },
+    {
+      "id": "x50",
+      "kind": "errorSpot",
+      "skill": "grammar",
+      "tags": [
+        "perfectHebben"
+      ],
+      "prompt": "One part of this sentence is wrong. Type the correct sentence.",
+      "sentence": "Ik ben gisteren de hele dag gewerkt.",
+      "wrong": "ben",
+      "why": "werken takes hebben.",
+      "answers": [
+        "Ik heb gisteren de hele dag gewerkt."
+      ]
+    },
+    {
+      "id": "x51",
+      "kind": "errorSpot",
+      "skill": "grammar",
+      "tags": [
+        "participle"
+      ],
+      "prompt": "One part of this sentence is wrong. Type the correct sentence.",
+      "sentence": "Heb je dat boek al geleesd?",
+      "wrong": "geleesd",
+      "why": "lezen is irregular: gelezen.",
+      "answers": [
+        "Heb je dat boek al gelezen?"
+      ]
+    },
+    {
+      "id": "x52",
+      "kind": "errorSpot",
+      "skill": "grammar",
+      "tags": [
+        "plural",
+        "perfectHebben"
+      ],
+      "prompt": "One part of this sentence is wrong. Type the correct sentence.",
+      "sentence": "We hebben twee musea en drie filmen gezien.",
+      "wrong": "filmen",
+      "why": "Earlier grammar: the plural of film is films.",
+      "answers": [
+        "We hebben twee musea en drie films gezien."
+      ]
+    },
+    {
+      "id": "x53",
+      "kind": "listenChoose",
+      "skill": "listening",
+      "tags": [
+        "perfectHebben",
+        "participle"
+      ],
+      "prompt": "Listen and answer the question.",
+      "audioText": "Zaterdag heb ik gewerkt, maar zondag heb ik niets gedaan. Ik heb alleen geslapen en gelezen.",
+      "question": "What did the speaker do on Sunday?",
+      "options": [
+        "Worked",
+        "Slept and read",
+        "Cooked for friends"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "x54",
+      "kind": "listenChoose",
+      "skill": "listening",
+      "tags": [
+        "perfectHebben"
+      ],
+      "prompt": "Listen and answer the question.",
+      "audioText": "Ik heb de boodschappen gedaan, maar ik heb de was nog niet gedaan.",
+      "question": "What still needs doing?",
+      "options": [
+        "The washing-up",
+        "The shopping",
+        "The laundry"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "x55",
+      "kind": "listenChoose",
+      "skill": "listening",
+      "tags": [
+        "perfectHebben"
+      ],
+      "prompt": "Listen and answer the question.",
+      "audioText": "Het feest was leuk. We hebben tot twaalf uur gedanst en daarna heeft Daan ons naar huis gebracht.",
+      "question": "Who took them home?",
+      "options": [
+        "Marieke",
+        "Daan",
+        "Nobody"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "x56",
+      "kind": "dictation",
+      "skill": "listening",
+      "tags": [
+        "perfectHebben"
+      ],
+      "prompt": "Listen and type what you hear.",
+      "audioText": "Gisteren heb ik mijn moeder gebeld.",
+      "answers": [
+        "Gisteren heb ik mijn moeder gebeld."
+      ]
+    },
+    {
+      "id": "x57",
+      "kind": "dictation",
+      "skill": "listening",
+      "tags": [
+        "perfectHebben",
+        "participle"
+      ],
+      "prompt": "Listen and type what you hear.",
+      "audioText": "We hebben samen de keuken schoongemaakt.",
+      "answers": [
+        "We hebben samen de keuken schoongemaakt."
+      ]
+    },
+    {
+      "id": "x58",
+      "kind": "multipleChoice",
+      "skill": "reading",
+      "tags": [
+        "perfectHebben"
+      ],
+      "prompt": "Choose the best answer.",
+      "question": "Els reads: \"Je hebt nog wat gemist.\" What does Marieke mean?",
+      "options": [
+        "Els arrived too late.",
+        "Good things happened after Els left.",
+        "Els forgot to bring something."
+      ],
+      "correct": 1
+    },
+    {
+      "id": "x59",
+      "kind": "translate",
+      "skill": "writing",
+      "tags": [
+        "perfectHebben"
+      ],
+      "prompt": "Translate into Dutch.",
+      "en": "What did you do at the weekend?",
+      "answers": [
+        "Wat heb je in het weekend gedaan?",
+        "Wat heb jij in het weekend gedaan?",
+        "Wat heb je dit weekend gedaan?",
+        "Wat heb je het weekend gedaan?",
+        "Wat heeft u in het weekend gedaan?"
+      ]
+    },
+    {
+      "id": "x60",
+      "kind": "translate",
+      "skill": "writing",
+      "tags": [
+        "perfectHebben",
+        "inversion"
+      ],
+      "prompt": "Translate into Dutch.",
+      "en": "Yesterday we visited a museum.",
+      "answers": [
+        "Gisteren hebben we een museum bezocht.",
+        "We hebben gisteren een museum bezocht.",
+        "Gisteren hebben wij een museum bezocht.",
+        "Wij hebben gisteren een museum bezocht."
+      ]
+    },
+    {
+      "id": "x61",
+      "kind": "translate",
+      "skill": "writing",
+      "tags": [
+        "perfectHebben"
+      ],
+      "prompt": "Translate into Dutch.",
+      "en": "I did not work on Saturday.",
+      "answers": [
+        "Ik heb zaterdag niet gewerkt.",
+        "Zaterdag heb ik niet gewerkt.",
+        "Ik heb op zaterdag niet gewerkt.",
+        "Op zaterdag heb ik niet gewerkt."
+      ]
+    },
+    {
+      "id": "x62",
+      "kind": "translate",
+      "skill": "writing",
+      "tags": [
+        "perfectHebben",
+        "participle"
+      ],
+      "prompt": "Translate into Dutch.",
+      "en": "She baked a cake.",
+      "answers": [
+        "Ze heeft een taart gebakken.",
+        "Zij heeft een taart gebakken.",
+        "Ze heeft een cake gebakken.",
+        "Zij heeft een cake gebakken."
+      ]
+    },
+    {
+      "id": "x63",
+      "kind": "translate",
+      "skill": "writing",
+      "tags": [
+        "perfectHebben"
+      ],
+      "prompt": "Translate into Dutch.",
+      "en": "It rained all day.",
+      "answers": [
+        "Het heeft de hele dag geregend.",
+        "De hele dag heeft het geregend."
+      ]
+    },
+    {
+      "id": "x64",
+      "kind": "translate",
+      "skill": "writing",
+      "tags": [
+        "perfectHebben",
+        "participle"
+      ],
+      "prompt": "Translate into Dutch.",
+      "en": "Have you tidied your room?",
+      "answers": [
+        "Heb je je kamer opgeruimd?",
+        "Heb jij je kamer opgeruimd?",
+        "Heeft u uw kamer opgeruimd?",
+        "Hebt u uw kamer opgeruimd?"
+      ]
+    },
+    {
+      "id": "x65",
+      "kind": "speakAnswer",
+      "skill": "speaking",
+      "tags": [
+        "perfectHebben"
+      ],
+      "prompt": "Answer the question aloud in a full sentence.",
+      "question": "Wat heb je gisteren gegeten?",
+      "questionEn": "What did you eat yesterday?",
+      "answers": [
+        "Ik heb gisteren rijst met kip gegeten.",
+        "Gisteren heb ik soep gegeten."
+      ]
+    },
+    {
+      "id": "x66",
+      "kind": "speakAnswer",
+      "skill": "speaking",
+      "tags": [
+        "perfectHebben"
+      ],
+      "prompt": "Answer the question aloud in a full sentence.",
+      "question": "Wat heb je afgelopen weekend gedaan?",
+      "questionEn": "What did you do last weekend?",
+      "answers": [
+        "Ik heb gewandeld en een film gekeken.",
+        "Ik heb vrienden bezocht en samen gekookt."
+      ]
+    },
+    {
+      "id": "x67",
+      "kind": "speakAnswer",
+      "skill": "speaking",
+      "tags": [
+        "perfectHebben"
+      ],
+      "prompt": "Answer the question aloud in a full sentence.",
+      "question": "Heb je goed geslapen?",
+      "questionEn": "Did you sleep well?",
+      "answers": [
+        "Ja, ik heb goed geslapen.",
+        "Nee, ik heb niet goed geslapen."
+      ]
+    },
+    {
+      "id": "x68",
+      "kind": "speakAnswer",
+      "skill": "speaking",
+      "tags": [
+        "perfectHebben"
+      ],
+      "prompt": "Answer the question aloud in a full sentence.",
+      "question": "Wie heeft bij jou thuis de boodschappen gedaan?",
+      "questionEn": "Who did the shopping at your home?",
+      "answers": [
+        "Ik heb de boodschappen gedaan.",
+        "Mijn man heeft de boodschappen gedaan.",
+        "Mijn vrouw heeft de boodschappen gedaan."
+      ]
+    },
+    {
+      "id": "x69",
+      "kind": "dialogueComplete",
+      "skill": "speaking",
+      "tags": [
+        "perfectHebben",
+        "questions"
+      ],
+      "prompt": "Say the missing line.",
+      "lines": [
+        {
+          "speaker": "Daan",
+          "nl": "Ik heb zaterdag gevoetbald."
+        },
+        {
+          "speaker": "Sara",
+          "nl": "___"
+        },
+        {
+          "speaker": "Daan",
+          "nl": "Nee, we hebben verloren."
+        }
+      ],
+      "gapIndex": 1,
+      "answers": [
+        "Hebben jullie gewonnen?",
+        "Heb je gewonnen?",
+        "Heb je de wedstrijd gewonnen?",
+        "Hebben jullie de wedstrijd gewonnen?"
+      ]
+    },
+    {
+      "id": "x70",
+      "kind": "dialogueComplete",
+      "skill": "speaking",
+      "tags": [
+        "perfectHebben"
+      ],
+      "prompt": "Say the missing line.",
+      "lines": [
+        {
+          "speaker": "Marieke",
+          "nl": "Wat heb jij zondag gedaan?"
+        },
+        {
+          "speaker": "Ali",
+          "nl": "___"
+        },
+        {
+          "speaker": "Marieke",
+          "nl": "Lekker rustig!"
+        }
+      ],
+      "gapIndex": 1,
+      "answers": [
+        "Ik heb uitgeslapen en een boek gelezen.",
+        "Ik heb niets gedaan.",
+        "Ik heb alleen een boek gelezen."
+      ]
+    },
+    {
+      "id": "x71",
+      "kind": "shadowing",
+      "skill": "speaking",
+      "tags": [
+        "perfectHebben"
+      ],
+      "prompt": "Listen, then repeat the sentence aloud.",
+      "text": "Wat heb je in het weekend gedaan?",
+      "en": "What did you do at the weekend?",
+      "focus": "w in \"wat\" and \"weekend\"; stress on \"gedaan\""
+    },
+    {
+      "id": "x72",
+      "kind": "shadowing",
+      "skill": "speaking",
+      "tags": [
+        "perfectHebben",
+        "participle"
+      ],
+      "prompt": "Listen, then repeat the sentence aloud.",
+      "text": "Zaterdag hebben we de hele keuken schoongemaakt.",
+      "en": "On Saturday we cleaned the whole kitchen.",
+      "focus": "sch cluster without an extra vowel"
+    },
+    {
+      "id": "x73",
+      "kind": "gapFill",
+      "skill": "grammar",
+      "tags": [
+        "presentTense",
+        "v2"
+      ],
+      "prompt": "Fill in the gap.",
+      "text": "Meestal ___ Ali op zaterdag, maar deze week heeft Sara gekookt. (koken)",
+      "gaps": [
+        [
+          "kookt"
+        ]
+      ]
+    },
+    {
+      "id": "x74",
+      "kind": "gapFill",
+      "skill": "grammar",
+      "tags": [
+        "modalInf"
+      ],
+      "prompt": "Fill in the gap.",
+      "text": "Volgend weekend wil ik lang ___. (uitslapen)",
+      "gaps": [
+        [
+          "uitslapen"
+        ]
+      ]
+    },
+    {
+      "id": "x75",
+      "kind": "wordOrder",
+      "skill": "grammar",
+      "tags": [
+        "modalInf",
+        "perfectHebben"
+      ],
+      "prompt": "Put the words in the right order.",
+      "tiles": [
+        "Ik",
+        "schoonmaken.",
+        "moet",
+        "mijn",
+        "huis"
+      ],
+      "en": "I have to clean my house.",
+      "answers": [
+        "Ik moet mijn huis schoonmaken."
+      ]
+    },
+    {
+      "id": "x76",
+      "kind": "transform",
+      "skill": "grammar",
+      "tags": [
+        "nietGeen",
+        "perfectHebben"
+      ],
+      "prompt": "Make the sentence negative with \"geen\".",
+      "source": "Ik heb een cadeau gekocht.",
+      "answers": [
+        "Ik heb geen cadeau gekocht."
+      ]
+    },
+    {
+      "id": "x77",
+      "kind": "errorSpot",
+      "skill": "grammar",
+      "tags": [
+        "reflexive"
+      ],
+      "prompt": "One part of this sentence is wrong. Type the correct sentence.",
+      "sentence": "Daan en Sara hebben zich goed vermaakt, maar ik heb zich verveeld.",
+      "wrong": "heb zich",
+      "why": "Earlier grammar: the reflexive pronoun that goes with ik is me.",
+      "answers": [
+        "Daan en Sara hebben zich goed vermaakt, maar ik heb me verveeld.",
+        "Daan en Sara hebben zich goed vermaakt, maar ik heb mij verveeld."
+      ]
+    },
+    {
+      "id": "x78",
+      "kind": "multipleChoice",
+      "skill": "reading",
+      "tags": [
+        "perfectHebben"
+      ],
+      "prompt": "Choose the best answer.",
+      "question": "Which sentence is correct?",
+      "options": [
+        "Ik heb gesproken gisteren met Ali.",
+        "Gisteren ik heb met Ali gesproken.",
+        "Ik heb gisteren met Ali gesproken."
+      ],
+      "correct": 2
+    }
+  ],
+  "unitTest": [
+    "x01",
+    "x11",
+    "x18",
+    "x20",
+    "x25",
+    "x26",
+    "x29",
+    "x34",
+    "x35",
+    "x42",
+    "x43",
+    "x47",
+    "x49",
+    "x53",
+    "x56",
+    "x59",
+    "x65",
+    "x78"
+  ],
+  "lessons": [
+    {
+      "id": "les-1",
+      "type": "dialogue",
+      "title": "Koffie op maandag",
+      "estMinutes": 10,
+      "steps": [
+        "d-main",
+        "x01",
+        "x02",
+        "x03",
+        "x04",
+        "x05",
+        "x06"
+      ]
+    },
+    {
+      "id": "les-2",
+      "type": "words",
+      "title": "Weekend words",
+      "estMinutes": 10,
+      "steps": [
+        "x07",
+        "x08",
+        "x09",
+        "x10",
+        "x11",
+        "x12",
+        "x13",
+        "x14",
+        "x15",
+        "x16",
+        "x17"
+      ]
+    },
+    {
+      "id": "les-3",
+      "type": "grammar",
+      "title": "The perfect tense",
+      "estMinutes": 15,
+      "steps": [
+        "g-perfect",
+        "g-participle",
+        "x18",
+        "x19",
+        "x20",
+        "x21",
+        "x22",
+        "x23",
+        "x24",
+        "x25",
+        "x26",
+        "x27",
+        "x28",
+        "x29",
+        "x30",
+        "x31",
+        "x32",
+        "x33",
+        "x34",
+        "x35",
+        "x36",
+        "x37",
+        "x38",
+        "x39",
+        "x40",
+        "x41",
+        "x42",
+        "x43",
+        "x44",
+        "x45",
+        "x46",
+        "x47",
+        "x48",
+        "x49",
+        "x50",
+        "x51",
+        "x52"
+      ]
+    },
+    {
+      "id": "les-4",
+      "type": "readListen",
+      "title": "Marieke's message",
+      "estMinutes": 12,
+      "steps": [
+        "r-app",
+        "x53",
+        "x54",
+        "x55",
+        "x56",
+        "x57",
+        "x58"
+      ]
+    },
+    {
+      "id": "les-5",
+      "type": "write",
+      "title": "Write about your weekend",
+      "estMinutes": 12,
+      "steps": [
+        "w-weekend",
+        "x59",
+        "x60",
+        "x61",
+        "x62",
+        "x63",
+        "x64"
+      ]
+    },
+    {
+      "id": "les-6",
+      "type": "speak",
+      "title": "Tell your weekend",
+      "estMinutes": 12,
+      "steps": [
+        "rp-weekend",
+        "x65",
+        "x66",
+        "x67",
+        "x68",
+        "x69",
+        "x70",
+        "x71",
+        "x72"
+      ]
+    },
+    {
+      "id": "les-7",
+      "type": "review",
+      "title": "Review",
+      "estMinutes": 8,
+      "steps": [
+        "x73",
+        "x74",
+        "x75",
+        "x76",
+        "x77",
+        "x78"
+      ]
+    }
+  ],
+  "faNotes": [
+    {
+      "topic": "Simple past in English, perfect in Dutch",
+      "note": "\"Yesterday I cooked\" is normally \"Gisteren heb ik gekookt\". Persian would use the simple past (پختم), but everyday Dutch prefers the perfect."
+    },
+    {
+      "topic": "sch in schoonmaken",
+      "note": "Say s and then خ with no vowel before or between them: not \"es-khoon\"."
+    }
+  ]
+}

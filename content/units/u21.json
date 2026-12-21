@@ -1,0 +1,2274 @@
+{
+ "id": "u21",
+ "number": 21,
+ "level": "A2.2",
+ "title": "News and media",
+ "titleNl": "Nieuws en media",
+ "scenario": "Following the news: a strike, a storm warning and telling others what you heard.",
+ "canDo": [
+  {
+   "id": "cd-1",
+   "skill": "listening",
+   "text": "Can get the main facts from a short radio or TV news item about transport or weather."
+  },
+  {
+   "id": "cd-2",
+   "skill": "reading",
+   "text": "Can understand a short local news article and find who says what."
+  },
+  {
+   "id": "cd-3",
+   "skill": "speaking",
+   "text": "Can pass on news to a neighbour or colleague and name the source."
+  },
+  {
+   "id": "cd-4",
+   "skill": "speaking",
+   "text": "Can ask politely whether something is true or still happening."
+  },
+  {
+   "id": "cd-5",
+   "skill": "writing",
+   "text": "Can write a short message that reports what was in the news."
+  },
+  {
+   "id": "cd-6",
+   "skill": "grammar",
+   "text": "Can use dat-, of- and question-word clauses with the verb at the end."
+  }
+ ],
+ "lexicon": [
+  {
+   "id": "l-nieuws",
+   "lemma": "nieuws",
+   "pos": "noun",
+   "article": "het",
+   "en": "news",
+   "fa": "خبر، اخبار",
+   "example": {
+    "nl": "Heb je het nieuws van vanavond gezien?",
+    "en": "Did you see tonight’s news?"
+   }
+  },
+  {
+   "id": "l-nieuwsbericht",
+   "lemma": "nieuwsbericht",
+   "pos": "noun",
+   "article": "het",
+   "plural": "nieuwsberichten",
+   "en": "news item",
+   "example": {
+    "nl": "Ik las een kort nieuwsbericht over de storm.",
+    "en": "I read a short news item about the storm."
+   }
+  },
+  {
+   "id": "l-artikel",
+   "lemma": "artikel",
+   "pos": "noun",
+   "article": "het",
+   "plural": "artikelen",
+   "en": "article",
+   "fa": "مقاله",
+   "example": {
+    "nl": "Dit artikel gaat over de treinen.",
+    "en": "This article is about the trains."
+   }
+  },
+  {
+   "id": "l-kop",
+   "lemma": "kop",
+   "pos": "noun",
+   "article": "de",
+   "plural": "koppen",
+   "en": "headline; cup; head (of an animal)",
+   "example": {
+    "nl": "Ik lees vaak alleen de koppen.",
+    "en": "I often only read the headlines."
+   }
+  },
+  {
+   "id": "l-journalist",
+   "lemma": "journalist",
+   "pos": "noun",
+   "article": "de",
+   "plural": "journalisten",
+   "en": "journalist",
+   "fa": "روزنامه‌نگار",
+   "example": {
+    "nl": "De journalist stelde veel vragen.",
+    "en": "The journalist asked many questions."
+   }
+  },
+  {
+   "id": "l-uitzending",
+   "lemma": "uitzending",
+   "pos": "noun",
+   "article": "de",
+   "plural": "uitzendingen",
+   "en": "broadcast, programme",
+   "example": {
+    "nl": "De uitzending begint om acht uur.",
+    "en": "The broadcast starts at eight."
+   }
+  },
+  {
+   "id": "l-zender",
+   "lemma": "zender",
+   "pos": "noun",
+   "article": "de",
+   "plural": "zenders",
+   "en": "channel, station",
+   "example": {
+    "nl": "Op welke zender is het journaal?",
+    "en": "On which channel is the news programme?"
+   }
+  },
+  {
+   "id": "l-journaal",
+   "lemma": "journaal",
+   "pos": "noun",
+   "article": "het",
+   "plural": "journaals",
+   "en": "TV/radio news programme",
+   "example": {
+    "nl": "Wij kijken elke avond naar het journaal.",
+    "en": "We watch the news every evening."
+   }
+  },
+  {
+   "id": "l-radio",
+   "lemma": "radio",
+   "pos": "noun",
+   "article": "de",
+   "plural": "radio's",
+   "en": "radio",
+   "fa": "رادیو",
+   "example": {
+    "nl": "Ik hoorde het op de radio.",
+    "en": "I heard it on the radio."
+   }
+  },
+  {
+   "id": "l-bron",
+   "lemma": "bron",
+   "pos": "noun",
+   "article": "de",
+   "plural": "bronnen",
+   "en": "source",
+   "fa": "منبع",
+   "example": {
+    "nl": "Wat is de bron van dit bericht?",
+    "en": "What is the source of this message?"
+   }
+  },
+  {
+   "id": "l-staking",
+   "lemma": "staking",
+   "pos": "noun",
+   "article": "de",
+   "plural": "stakingen",
+   "en": "strike",
+   "fa": "اعتصاب",
+   "example": {
+    "nl": "Door de staking rijden er geen treinen.",
+    "en": "Because of the strike no trains are running."
+   }
+  },
+  {
+   "id": "l-waarschuwing",
+   "lemma": "waarschuwing",
+   "pos": "noun",
+   "article": "de",
+   "plural": "waarschuwingen",
+   "en": "warning",
+   "fa": "هشدار",
+   "example": {
+    "nl": "Er is een waarschuwing voor zware wind.",
+    "en": "There is a warning for strong wind."
+   }
+  },
+  {
+   "id": "l-inwoner",
+   "lemma": "inwoner",
+   "pos": "noun",
+   "article": "de",
+   "plural": "inwoners",
+   "en": "resident",
+   "example": {
+    "nl": "Alle inwoners krijgen een brief.",
+    "en": "All residents get a letter."
+   }
+  },
+  {
+   "id": "l-nepnieuws",
+   "lemma": "nepnieuws",
+   "pos": "noun",
+   "article": "het",
+   "en": "fake news",
+   "example": {
+    "nl": "Op internet staat veel nepnieuws.",
+    "en": "There is a lot of fake news on the internet."
+   }
+  },
+  {
+   "id": "l-melding",
+   "lemma": "melding",
+   "pos": "noun",
+   "article": "de",
+   "plural": "meldingen",
+   "en": "notification, alert",
+   "example": {
+    "nl": "Ik kreeg een melding op mijn telefoon.",
+    "en": "I got a notification on my phone."
+   }
+  },
+  {
+   "id": "l-afvragen",
+   "lemma": "zich afvragen",
+   "pos": "verb",
+   "verb": {
+    "present3": "vraagt zich af",
+    "pastSg": "vroeg zich af",
+    "pastPl": "vroegen zich af",
+    "participle": "zich afgevraagd",
+    "aux": "hebben",
+    "separablePrefix": "af",
+    "reflexive": true,
+    "irregular": true
+   },
+   "en": "to wonder",
+   "example": {
+    "nl": "Ik vraag me af of de bus wel rijdt.",
+    "en": "I wonder whether the bus is running."
+   }
+  },
+  {
+   "id": "l-geloven",
+   "lemma": "geloven",
+   "pos": "verb",
+   "verb": {
+    "present3": "gelooft",
+    "pastSg": "geloofde",
+    "pastPl": "geloofden",
+    "participle": "geloofd",
+    "aux": "hebben",
+    "irregular": false
+   },
+   "en": "to believe",
+   "fa": "باور کردن",
+   "example": {
+    "nl": "Ik geloof niet dat het waar is.",
+    "en": "I don’t believe it is true."
+   }
+  },
+  {
+   "id": "l-kloppen",
+   "lemma": "kloppen",
+   "pos": "verb",
+   "verb": {
+    "present3": "klopt",
+    "pastSg": "klopte",
+    "pastPl": "klopten",
+    "participle": "geklopt",
+    "aux": "hebben",
+    "irregular": false
+   },
+   "en": "to be correct; to knock",
+   "example": {
+    "nl": "Klopt het dat de school dicht is?",
+    "en": "Is it true that the school is closed?"
+   }
+  },
+  {
+   "id": "l-verwachten",
+   "lemma": "verwachten",
+   "pos": "verb",
+   "verb": {
+    "present3": "verwacht",
+    "pastSg": "verwachtte",
+    "pastPl": "verwachtten",
+    "participle": "verwacht",
+    "aux": "hebben",
+    "irregular": false
+   },
+   "en": "to expect",
+   "example": {
+    "nl": "Ze verwachten veel regen.",
+    "en": "They expect a lot of rain."
+   }
+  },
+  {
+   "id": "l-waarschuwen",
+   "lemma": "waarschuwen",
+   "pos": "verb",
+   "verb": {
+    "present3": "waarschuwt",
+    "pastSg": "waarschuwde",
+    "pastPl": "waarschuwden",
+    "participle": "gewaarschuwd",
+    "aux": "hebben",
+    "irregular": false
+   },
+   "en": "to warn",
+   "example": {
+    "nl": "De politie waarschuwt voor gladde wegen.",
+    "en": "The police warn about slippery roads."
+   }
+  },
+  {
+   "id": "l-staken",
+   "lemma": "staken",
+   "pos": "verb",
+   "verb": {
+    "present3": "staakt",
+    "pastSg": "staakte",
+    "pastPl": "staakten",
+    "participle": "gestaakt",
+    "aux": "hebben",
+    "irregular": false
+   },
+   "en": "to go on strike",
+   "example": {
+    "nl": "Het personeel staakt op donderdag.",
+    "en": "The staff are striking on Thursday."
+   }
+  },
+  {
+   "id": "l-volgens",
+   "lemma": "volgens",
+   "pos": "prep",
+   "en": "according to",
+   "fa": "به گفتهٔ، طبقِ",
+   "example": {
+    "nl": "Volgens de krant wordt het koud.",
+    "en": "According to the newspaper it will be cold."
+   }
+  },
+  {
+   "id": "l-of",
+   "lemma": "of",
+   "pos": "conj",
+   "en": "whether, if; or",
+   "example": {
+    "nl": "Ik weet niet of hij komt.",
+    "en": "I don’t know whether he is coming."
+   },
+   "note": "In an indirect yes/no question, of sends the verb to the end."
+  },
+  {
+   "id": "l-betrouwbaar",
+   "lemma": "betrouwbaar",
+   "pos": "adj",
+   "en": "reliable",
+   "fa": "قابل اعتماد",
+   "example": {
+    "nl": "Is deze website betrouwbaar?",
+    "en": "Is this website reliable?"
+   }
+  },
+  {
+   "id": "l-zogenaamd",
+   "lemma": "zogenaamd",
+   "pos": "adv",
+   "en": "supposedly, so-called",
+   "example": {
+    "nl": "Het was zogenaamd gratis.",
+    "en": "It was supposedly free."
+   }
+  },
+  {
+   "id": "l-landelijk",
+   "lemma": "landelijk",
+   "pos": "adj",
+   "en": "national, nationwide",
+   "example": {
+    "nl": "Er komt een landelijke staking.",
+    "en": "There will be a national strike."
+   }
+  },
+  {
+   "id": "l-vakbond",
+   "lemma": "vakbond",
+   "pos": "noun",
+   "article": "de",
+   "plural": "vakbonden",
+   "en": "trade union",
+   "example": {
+    "nl": "De vakbond wil een hoger loon voor het personeel.",
+    "en": "The union wants higher pay for the staff."
+   }
+  },
+  {
+   "id": "l-woordvoerder",
+   "lemma": "woordvoerder",
+   "pos": "noun",
+   "article": "de",
+   "plural": "woordvoerders",
+   "en": "spokesperson",
+   "example": {
+    "nl": "Een woordvoerder van de politie gaf uitleg.",
+    "en": "A police spokesperson gave an explanation."
+   }
+  },
+  {
+   "id": "l-omroep",
+   "lemma": "omroep",
+   "pos": "noun",
+   "article": "de",
+   "plural": "omroepen",
+   "en": "broadcaster",
+   "example": {
+    "nl": "De regionale omroep doet verslag van de staking.",
+    "en": "The regional broadcaster is reporting on the strike."
+   }
+  },
+  {
+   "id": "l-verslaggever",
+   "lemma": "verslaggever",
+   "pos": "noun",
+   "article": "de",
+   "plural": "verslaggevers",
+   "en": "reporter",
+   "example": {
+    "nl": "De verslaggever staat op het station.",
+    "en": "The reporter is at the station."
+   }
+  },
+  {
+   "id": "l-lezer",
+   "lemma": "lezer",
+   "pos": "noun",
+   "article": "de",
+   "plural": "lezers",
+   "en": "reader",
+   "example": {
+    "nl": "Veel lezers reageerden op het artikel.",
+    "en": "Many readers responded to the article."
+   }
+  },
+  {
+   "id": "l-regering",
+   "lemma": "regering",
+   "pos": "noun",
+   "article": "de",
+   "plural": "regeringen",
+   "en": "government",
+   "fa": "دولت",
+   "example": {
+    "nl": "De regering neemt een nieuwe maatregel.",
+    "en": "The government is taking a new measure."
+   }
+  },
+  {
+   "id": "l-minister",
+   "lemma": "minister",
+   "pos": "noun",
+   "article": "de",
+   "plural": "ministers",
+   "en": "minister",
+   "example": {
+    "nl": "De minister geeft vanavond uitleg.",
+    "en": "The minister will explain tonight."
+   }
+  },
+  {
+   "id": "l-ongeluk",
+   "lemma": "ongeluk",
+   "pos": "noun",
+   "article": "het",
+   "plural": "ongelukken",
+   "en": "accident",
+   "fa": "تصادف",
+   "example": {
+    "nl": "Op de snelweg is een ongeluk gebeurd.",
+    "en": "There has been an accident on the motorway."
+   }
+  },
+  {
+   "id": "l-brand",
+   "lemma": "brand",
+   "pos": "noun",
+   "article": "de",
+   "plural": "branden",
+   "en": "fire",
+   "fa": "آتش‌سوزی",
+   "example": {
+    "nl": "Er was een grote brand in het centrum.",
+    "en": "There was a big fire in the centre."
+   }
+  },
+  {
+   "id": "l-aankondigen",
+   "lemma": "aankondigen",
+   "pos": "verb",
+   "verb": {
+    "present3": "kondigt aan",
+    "pastSg": "kondigde aan",
+    "pastPl": "kondigden aan",
+    "participle": "aangekondigd",
+    "aux": "hebben",
+    "separablePrefix": "aan",
+    "irregular": false
+   },
+   "en": "to announce",
+   "example": {
+    "nl": "De vakbond heeft een staking aangekondigd.",
+    "en": "The union has announced a strike."
+   }
+  },
+  {
+   "id": "l-personeel",
+   "lemma": "personeel",
+   "pos": "noun",
+   "article": "het",
+   "en": "staff",
+   "example": {
+    "nl": "Het personeel wil meer salaris.",
+    "en": "The staff want a higher salary."
+   }
+  },
+  {
+   "id": "l-actueel",
+   "lemma": "actueel",
+   "pos": "adj",
+   "en": "current, up to date",
+   "example": {
+    "nl": "Op de website staat actuele informatie.",
+    "en": "The website has up-to-date information."
+   }
+  }
+ ],
+ "grammar": [
+  {
+   "id": "g-indirect",
+   "tag": "indirectSpeech",
+   "title": "Reporting what someone said",
+   "explanation": "When you pass on what someone said, Dutch uses a subordinate clause with *dat*. The conjugated verb moves to the very end. Direct: *Marieke zegt: ‘De bus rijdt niet.’* Indirect: *Marieke zegt **dat** de bus niet **rijdt**.* With two verbs, both sit at the end: *dat de bus niet kan rijden*.\n\nChange the pronouns to your own point of view: *‘Ik ben ziek’* becomes *Hij zegt dat **hij** ziek is.* Reflexives change too: *dat hij **zich** vergist heeft*.\n\nAfter a past verb (*zei*, *vertelde*) Dutch often moves the reported verb into the past: *Ze zei dat ze geen tijd **had**.* The present is also fine if the fact is still true.\n\nIf the *dat*-clause comes after the main clause, the main clause keeps normal word order. After *Volgens …* there is no *dat*: it is one element, so the verb comes next: *Volgens de krant **staakt** het personeel.*",
+   "examples": [
+    {
+     "nl": "De krant meldt dat de brug dicht is.",
+     "en": "The newspaper reports that the bridge is closed."
+    },
+    {
+     "nl": "Hij zegt dat hij morgen niet kan komen.",
+     "en": "He says he can’t come tomorrow."
+    },
+    {
+     "nl": "Ze zei dat ze het nieuws niet had gezien.",
+     "en": "She said she hadn’t seen the news."
+    },
+    {
+     "nl": "Volgens Marieke rijden er geen treinen.",
+     "en": "According to Marieke there are no trains."
+    },
+    {
+     "nl": "Ik hoorde dat er veel treinen uitvallen.",
+     "en": "I heard that many trains are being cancelled."
+    }
+   ],
+   "commonErrors": [
+    {
+     "wrong": "Hij zegt dat de bus rijdt niet.",
+     "right": "Hij zegt dat de bus niet rijdt.",
+     "why": "In a dat-clause the verb goes to the end."
+    },
+    {
+     "wrong": "Volgens de krant het wordt koud.",
+     "right": "Volgens de krant wordt het koud.",
+     "why": "Volgens de krant is the first element, so the verb must be second."
+    },
+    {
+     "wrong": "Ze zei dat ik ben ziek.",
+     "right": "Ze zei dat ze ziek was.",
+     "why": "Change the pronoun to the speaker’s and put the verb at the end."
+    }
+   ],
+   "fa": "Persian also reports speech with که, but in Dutch the verb of the dat-clause must go to the end."
+  },
+  {
+   "id": "g-of",
+   "tag": "subordinators",
+   "title": "Indirect questions with of and question words",
+   "explanation": "A question inside another sentence is a subordinate clause, so the verb goes to the end and there is no inversion.\n\n**Yes/no questions** get *of* (‘whether’): *Rijdt de trein?* → *Ik weet niet **of** de trein **rijdt**.* English ‘if’ in this sense is *of*, never *als*. *Als* means ‘if’ for a condition: *Als de trein niet rijdt, werk ik thuis.*\n\n**Questions with a question word** keep that word as the link, without *of*: *Waarom staken ze?* → *Weet jij **waarom** ze **staken**?* The same goes for *wat, wie, waar, wanneer, hoe, hoeveel, welke*.\n\nUseful openings: *Ik vraag me af of …*, *Weet u of …?*, *Kunt u mij vertellen wanneer …?*, *Hij vroeg of …*\n\nA separable verb is written as one word at the end: *Ze vraagt of de trein **uitvalt**.*",
+   "examples": [
+    {
+     "nl": "Weet jij of de bus vandaag rijdt?",
+     "en": "Do you know whether the bus is running today?"
+    },
+    {
+     "nl": "Ik vraag me af of dat bericht klopt.",
+     "en": "I wonder whether that message is correct."
+    },
+    {
+     "nl": "Hij vroeg wanneer de uitzending begint.",
+     "en": "He asked when the broadcast starts."
+    },
+    {
+     "nl": "Kunt u mij vertellen waarom de trein uitvalt?",
+     "en": "Can you tell me why the train is cancelled?"
+    }
+   ],
+   "commonErrors": [
+    {
+     "wrong": "Ik weet niet als hij komt.",
+     "right": "Ik weet niet of hij komt.",
+     "why": "Use of for ‘whether’; als is only for conditions and time."
+    },
+    {
+     "wrong": "Weet je waar is de krant?",
+     "right": "Weet je waar de krant is?",
+     "why": "No question order inside an indirect question: the verb goes last."
+    },
+    {
+     "wrong": "Ze vraagt of de trein valt uit.",
+     "right": "Ze vraagt of de trein uitvalt.",
+     "why": "At the end of the clause the separable verb stays together."
+    }
+   ]
+  }
+ ],
+ "dialogue": {
+  "id": "d-main",
+  "title": "Rijdt de trein morgen?",
+  "setting": "Wednesday evening at home. Sara reads a news alert about a strike; their neighbour Marieke drops by.",
+  "speakers": [
+   {
+    "name": "Sara",
+    "role": "Ali’s wife",
+    "voice": "female"
+   },
+   {
+    "name": "Ali",
+    "role": "Sara’s husband",
+    "voice": "male"
+   },
+   {
+    "name": "Marieke",
+    "role": "neighbour",
+    "voice": "female"
+   }
+  ],
+  "lines": [
+   {
+    "speaker": "Sara",
+    "nl": "Ali, heb je het nieuws al gezien?",
+    "en": "Ali, have you seen the news yet?"
+   },
+   {
+    "speaker": "Ali",
+    "nl": "Nee, ik heb vandaag alleen de koppen gelezen. Wat is er gebeurd?",
+    "en": "No, I only read the headlines today. What happened?"
+   },
+   {
+    "speaker": "Sara",
+    "nl": "Ik krijg net een melding dat de treinen morgen staken.",
+    "en": "I just got an alert that the trains are on strike tomorrow."
+   },
+   {
+    "speaker": "Ali",
+    "nl": "Echt? Weet je of alle treinen uitvallen?",
+    "en": "Really? Do you know whether all trains are cancelled?"
+   },
+   {
+    "speaker": "Sara",
+    "nl": "Dat staat er niet. Er staat alleen dat het personeel in Utrecht staakt.",
+    "en": "It doesn’t say. It only says that the staff in Utrecht are striking."
+   },
+   {
+    "speaker": "Ali",
+    "nl": "Ik moet om negen uur in Amsterdam zijn. Ik vraag me af hoe ik daar kom.",
+    "en": "I have to be in Amsterdam at nine. I wonder how I’ll get there."
+   },
+   {
+    "speaker": "Marieke",
+    "nl": "Goedenavond! Sorry dat ik zo laat kom. Ik breng je pakje.",
+    "en": "Good evening! Sorry to come so late. I’m bringing your parcel."
+   },
+   {
+    "speaker": "Sara",
+    "nl": "Dank je wel, Marieke. Heb jij iets gehoord over de staking?",
+    "en": "Thank you, Marieke. Have you heard anything about the strike?"
+   },
+   {
+    "speaker": "Marieke",
+    "nl": "Ja, op de radio zeiden ze dat de bussen wel gewoon rijden.",
+    "en": "Yes, on the radio they said the buses are running as usual."
+   },
+   {
+    "speaker": "Ali",
+    "nl": "En de trein naar Amsterdam?",
+    "en": "And the train to Amsterdam?"
+   },
+   {
+    "speaker": "Marieke",
+    "nl": "Een journalist vertelde dat er tot twaalf uur geen treinen rijden.",
+    "en": "A journalist said there are no trains until twelve."
+   },
+   {
+    "speaker": "Sara",
+    "nl": "Is dat wel zeker? Op internet staat zo veel nepnieuws.",
+    "en": "Is that certain? There’s so much fake news on the internet."
+   },
+   {
+    "speaker": "Marieke",
+    "nl": "Het was het journaal, hoor. Volgens mij is dat een betrouwbare bron.",
+    "en": "It was the news programme. I think that’s a reliable source."
+   },
+   {
+    "speaker": "Ali",
+    "nl": "Dan vraag ik mevrouw De Vries of ik morgen thuis mag werken.",
+    "en": "Then I’ll ask mevrouw De Vries if I may work from home tomorrow."
+   },
+   {
+    "speaker": "Sara",
+    "nl": "Goed idee. En kijk ook even hoe laat de eerste trein gaat.",
+    "en": "Good idea. And also check what time the first train leaves."
+   },
+   {
+    "speaker": "Marieke",
+    "nl": "Er is ook een waarschuwing voor storm, dus neem vrijdag geen paraplu mee. Die gaat meteen kapot!",
+    "en": "There’s also a storm warning, so don’t take an umbrella on Friday. It’ll break straight away!"
+   }
+  ],
+  "questions": [
+   {
+    "id": "q1",
+    "question": "What is the news?",
+    "options": [
+     "There is a train strike tomorrow",
+     "The buses are on strike",
+     "The station is closed for a week"
+    ],
+    "correct": 0
+   },
+   {
+    "id": "q2",
+    "question": "What did Marieke hear about the buses?",
+    "options": [
+     "They are cancelled",
+     "They run as usual",
+     "They run only until twelve"
+    ],
+    "correct": 1
+   },
+   {
+    "id": "q3",
+    "question": "What will Ali do?",
+    "options": [
+     "Take the bus to Amsterdam",
+     "Ask whether he may work from home",
+     "Stay in bed"
+    ],
+    "correct": 1
+   },
+   {
+    "id": "q4",
+    "question": "Why does Sara doubt the information at first?",
+    "options": [
+     "There is a lot of fake news online",
+     "Marieke often jokes",
+     "The radio was broken"
+    ],
+    "correct": 0
+   }
+  ]
+ },
+ "readings": [
+  {
+   "id": "r-artikel",
+   "title": "Staking bij het openbaar vervoer",
+   "genre": "news article",
+   "text": "Utrecht – Morgen rijden er in de regio Utrecht tot twaalf uur geen treinen. Het personeel van de spoorwegen staakt, omdat het meer salaris en minder werkdruk wil. Dat heeft de vakbond vanmiddag laten weten.\n\nDe directie zegt dat zij de staking erg vervelend vindt voor de reizigers. Volgens een woordvoerder is het nog niet duidelijk of de treinen na twaalf uur weer op tijd rijden. „Wij verwachten de hele dag vertraging”, zegt hij.\n\nDe bussen en trams rijden wel. De gemeente waarschuwt dat het druk wordt op de weg. Zij adviseert inwoners om thuis te werken als dat mogelijk is. Ook de fiets is een goede keuze, maar let op: voor vrijdag wordt er een storm verwacht.\n\nOp de stations hangen borden met informatie. Medewerkers helpen reizigers die niet weten hoe ze verder moeten. Ook staan er extra bussen klaar voor mensen die naar het ziekenhuis moeten.\n\nReiziger Daan de Wit (34) begrijpt de staking wel. „Ik vraag me alleen af waarom ze niet op zaterdag staken”, vertelt hij.\n\nWilt u weten of uw trein rijdt? Kijk dan vlak voor vertrek in de app van de vervoerder. Daar ziet u ook welke treinen uitvallen.",
+   "questions": [
+    {
+     "id": "q1",
+     "question": "Why are the staff striking?",
+     "options": [
+      "They want more pay and less work pressure",
+      "The trains are too old",
+      "They want to work on Saturday"
+     ],
+     "correct": 0
+    },
+    {
+     "id": "q2",
+     "question": "What is still unclear?",
+     "options": [
+      "Whether buses will run",
+      "Whether trains will be on time after twelve",
+      "Who organised the strike"
+     ],
+     "correct": 1
+    },
+    {
+     "id": "q3",
+     "question": "What does the municipality advise?",
+     "options": [
+      "Work from home if possible",
+      "Take the car",
+      "Travel after six"
+     ],
+     "correct": 0
+    },
+    {
+     "id": "q4",
+     "question": "What does Daan wonder?",
+     "options": [
+      "Why they don’t strike on Saturday",
+      "Whether the bus runs",
+      "When the storm comes"
+     ],
+     "correct": 0
+    }
+   ],
+   "glossary": [
+    {
+     "nl": "de vakbond",
+     "en": "trade union"
+    },
+    {
+     "nl": "de spoorwegen",
+     "en": "the railways"
+    },
+    {
+     "nl": "de werkdruk",
+     "en": "work pressure"
+    },
+    {
+     "nl": "de directie",
+     "en": "management"
+    },
+    {
+     "nl": "de woordvoerder",
+     "en": "spokesperson"
+    },
+    {
+     "nl": "adviseren",
+     "en": "to advise"
+    },
+    {
+     "nl": "vlak voor",
+     "en": "just before"
+    },
+    {
+     "nl": "het vertrek",
+     "en": "departure"
+    }
+   ]
+  }
+ ],
+ "writing": [
+  {
+   "id": "w-bericht",
+   "prompt": "A friend has not heard the news. Send a message that reports what you read about the strike and ask one indirect question.",
+   "promptNl": "Vertel een vriend wat je in het nieuws hebt gelezen.",
+   "register": "informal",
+   "minWords": 40,
+   "maxWords": 90,
+   "contentPoints": [
+    "Say where you read or heard the news",
+    "Report what will happen (use dat)",
+    "Say what you don’t know yet (use of)",
+    "Say what you will do tomorrow"
+   ],
+   "modelAnswer": "Hoi Daan, heb je het al gehoord? Ik las net in de krant dat de treinen morgen tot twaalf uur niet rijden. Volgens het artikel staakt het personeel omdat ze meer salaris willen. Ik weet nog niet of de treinen ’s middags wel op tijd rijden. Ik vraag me ook af hoe druk het op de weg wordt. Ik denk dat ik morgen thuis werk. Wat ga jij doen? Groetjes, Sara",
+   "targetTags": [
+    "indirectSpeech",
+    "subordinators"
+   ]
+  }
+ ],
+ "roleplay": {
+  "id": "rp-buur",
+  "setting": "On the stairs, your neighbour Marieke asks what was on the news.",
+  "learnerRole": "Yourself, telling the news",
+  "partnerRole": "Marieke, a curious neighbour",
+  "goals": [
+   "Report a news item with dat",
+   "Say what you are not sure about with of",
+   "Mention your source"
+  ],
+  "script": [
+   {
+    "partner": "Hallo! Heb jij vanavond het journaal gezien?",
+    "partnerEn": "Hi! Did you watch the news tonight?",
+    "expected": [
+     "Ja, ik heb het gezien.",
+     "Nee, maar ik heb een artikel in de krant gelezen."
+    ],
+    "hintEn": "Say yes, or say where else you read the news."
+   },
+   {
+    "partner": "Ik heb het gemist. Wat was er aan de hand?",
+    "partnerEn": "I missed it. What was going on?",
+    "expected": [
+     "Ze zeiden dat de treinen morgen niet rijden.",
+     "Ze zeiden dat er vrijdag een storm komt."
+    ],
+    "hintEn": "Report with: Ze zeiden dat …"
+   },
+   {
+    "partner": "Echt waar? En de bussen?",
+    "partnerEn": "Really? And the buses?",
+    "expected": [
+     "Volgens het journaal rijden de bussen wel.",
+     "Ik weet niet of de bussen rijden."
+    ],
+    "hintEn": "Use Volgens … or Ik weet niet of …"
+   },
+   {
+    "partner": "Weet je waarom ze staken?",
+    "partnerEn": "Do you know why they are striking?",
+    "expected": [
+     "Ik denk dat ze meer salaris willen.",
+     "Nee, ik weet niet waarom ze staken."
+    ],
+    "hintEn": "Answer with dat or with waarom … at the end."
+   },
+   {
+    "partner": "Is dat wel een betrouwbare bron?",
+    "partnerEn": "Is that a reliable source?",
+    "expected": [
+     "Ja, ik denk dat het journaal betrouwbaar is.",
+     "Dat weet ik niet, ik ga het controleren."
+    ],
+    "hintEn": "Give your opinion with Ik denk dat …"
+   },
+   {
+    "partner": "Wat ga je morgen doen?",
+    "partnerEn": "What are you going to do tomorrow?",
+    "expected": [
+     "Ik ga vragen of ik thuis mag werken.",
+     "Ik ga met de bus."
+    ],
+    "hintEn": "Say what you will ask or do."
+   },
+   {
+    "partner": "Goed. Laat je het weten als er nieuws is?",
+    "partnerEn": "Good. Will you let me know if there is news?",
+    "expected": [
+     "Ja, natuurlijk. Ik stuur je een bericht.",
+     "Ja hoor, dat doe ik."
+    ],
+    "hintEn": "Agree and say goodbye."
+   }
+  ]
+ },
+ "exercises": [
+  {
+   "id": "x01",
+   "kind": "listenChoose",
+   "skill": "listening",
+   "tags": [
+    "indirectSpeech"
+   ],
+   "prompt": "Listen and choose the answer.",
+   "audioText": "Op de radio zeiden ze dat de bussen gewoon rijden.",
+   "question": "What did they say on the radio?",
+   "options": [
+    "The buses are running",
+    "The buses are on strike",
+    "The trains are running"
+   ],
+   "correct": 0
+  },
+  {
+   "id": "x02",
+   "kind": "gapFill",
+   "skill": "grammar",
+   "tags": [
+    "indirectSpeech",
+    "verbFinal"
+   ],
+   "prompt": "Fill in the verb \"staken\".",
+   "text": "Ik krijg net een melding dat de treinen morgen ___.",
+   "gaps": [
+    [
+     "staken"
+    ]
+   ],
+   "en": "I just got an alert that the trains are striking tomorrow."
+  },
+  {
+   "id": "x03",
+   "kind": "gapFill",
+   "skill": "grammar",
+   "tags": [
+    "subordinators"
+   ],
+   "prompt": "Fill the gap.",
+   "text": "Weet je ___ alle treinen uitvallen?",
+   "gaps": [
+    [
+     "of"
+    ]
+   ],
+   "en": "Do you know whether all trains are cancelled?"
+  },
+  {
+   "id": "x04",
+   "kind": "wordOrder",
+   "skill": "grammar",
+   "tags": [
+    "subordinators",
+    "verbFinal"
+   ],
+   "prompt": "Put the words in the right order.",
+   "tiles": [
+    "Ik",
+    "vraag",
+    "me",
+    "af",
+    "hoe",
+    "ik",
+    "daar",
+    "kom."
+   ],
+   "en": "I wonder how I will get there.",
+   "answers": [
+    "Ik vraag me af hoe ik daar kom."
+   ]
+  },
+  {
+   "id": "x05",
+   "kind": "dialogueComplete",
+   "skill": "speaking",
+   "tags": [
+    "indirectSpeech"
+   ],
+   "prompt": "Answer that you heard the buses are running.",
+   "lines": [
+    {
+     "speaker": "Sara",
+     "nl": "Heb je iets gehoord over de staking?"
+    },
+    {
+     "speaker": "Marieke",
+     "nl": "___"
+    },
+    {
+     "speaker": "Sara",
+     "nl": "Gelukkig!"
+    }
+   ],
+   "gapIndex": 1,
+   "answers": [
+    "Ja, ik hoorde dat de bussen wel rijden.",
+    "Ja, ze zeiden dat de bussen wel rijden.",
+    "Ja, ik heb gehoord dat de bussen wel rijden.",
+    "Ja, op de radio zeiden ze dat de bussen wel rijden.",
+    "Ja, ik hoorde dat de bussen gewoon rijden.",
+    "Ja, ze zeiden dat de bussen gewoon rijden."
+   ]
+  },
+  {
+   "id": "x06",
+   "kind": "dictation",
+   "skill": "listening",
+   "tags": [
+    "indirectSpeech"
+   ],
+   "prompt": "Listen and type what you hear.",
+   "audioText": "Heb je het nieuws al gezien?",
+   "answers": [
+    "Heb je het nieuws al gezien?"
+   ]
+  },
+  {
+   "id": "x07",
+   "kind": "multipleChoice",
+   "skill": "reading",
+   "tags": [
+    "wordChoice"
+   ],
+   "prompt": "Choose the best answer.",
+   "question": "Which word means \"source\"?",
+   "options": [
+    "de bron",
+    "de brug",
+    "de kop",
+    "de zender"
+   ],
+   "correct": 0
+  },
+  {
+   "id": "x08",
+   "kind": "multipleChoice",
+   "skill": "reading",
+   "tags": [
+    "wordChoice"
+   ],
+   "prompt": "Choose the best answer.",
+   "question": "„Veel treinen vallen uit.” What does this mean?",
+   "options": [
+    "Many trains are cancelled",
+    "Many trains are full",
+    "Many trains leave early"
+   ],
+   "correct": 0
+  },
+  {
+   "id": "x09",
+   "kind": "gapFill",
+   "skill": "grammar",
+   "tags": [
+    "wordChoice",
+    "article"
+   ],
+   "prompt": "de or het?",
+   "text": "Ik lees elke ochtend ___ krant.",
+   "gaps": [
+    [
+     "de"
+    ]
+   ],
+   "en": "I read the newspaper every morning."
+  },
+  {
+   "id": "x10",
+   "kind": "gapFill",
+   "skill": "grammar",
+   "tags": [
+    "article"
+   ],
+   "prompt": "de or het?",
+   "text": "Wij kijken elke avond naar ___ journaal.",
+   "gaps": [
+    [
+     "het"
+    ]
+   ],
+   "en": "We watch the news every evening."
+  },
+  {
+   "id": "x11",
+   "kind": "gapFill",
+   "skill": "grammar",
+   "tags": [
+    "wordChoice"
+   ],
+   "prompt": "Fill the gap.",
+   "hint": "delay",
+   "text": "Door de storm heeft mijn trein veel ___.",
+   "gaps": [
+    [
+     "vertraging"
+    ]
+   ],
+   "en": "Because of the storm my train has a big delay."
+  },
+  {
+   "id": "x12",
+   "kind": "gapFill",
+   "skill": "grammar",
+   "tags": [
+    "plural"
+   ],
+   "prompt": "Fill in the plural of \"melding\".",
+   "text": "Er staan veel ___ op mijn telefoon.",
+   "gaps": [
+    [
+     "meldingen"
+    ]
+   ],
+   "en": "There are many notifications on my phone."
+  },
+  {
+   "id": "x13",
+   "kind": "translate",
+   "skill": "writing",
+   "tags": [
+    "wordChoice",
+    "article"
+   ],
+   "prompt": "Translate into Dutch.",
+   "en": "The newspaper is reliable.",
+   "answers": [
+    "De krant is betrouwbaar."
+   ]
+  },
+  {
+   "id": "x14",
+   "kind": "conjugate",
+   "skill": "grammar",
+   "tags": [
+    "perfectZijn",
+    "participle"
+   ],
+   "prompt": "Give the right form of the verb.",
+   "verb": "gebeuren",
+   "subject": "het",
+   "tense": "perfect",
+   "sentence": "Wat ___ er ___?",
+   "answers": [
+    "is gebeurd"
+   ]
+  },
+  {
+   "id": "x15",
+   "kind": "conjugate",
+   "skill": "grammar",
+   "tags": [
+    "presentTense",
+    "separable"
+   ],
+   "prompt": "Give the right form of the verb.",
+   "verb": "uitvallen",
+   "subject": "de trein",
+   "tense": "present",
+   "sentence": "De trein ___ vandaag ___.",
+   "answers": [
+    "valt uit"
+   ]
+  },
+  {
+   "id": "x16",
+   "kind": "minimalPair",
+   "skill": "listening",
+   "tags": [
+    "pronunciation"
+   ],
+   "prompt": "Which word do you hear?",
+   "pair": [
+    "kop",
+    "koop"
+   ],
+   "say": 0,
+   "focus": "Short o versus long oo."
+  },
+  {
+   "id": "x17",
+   "kind": "minimalPair",
+   "skill": "listening",
+   "tags": [
+    "pronunciation"
+   ],
+   "prompt": "Which word do you hear?",
+   "pair": [
+    "bon",
+    "boon"
+   ],
+   "say": 1,
+   "focus": "Short o versus long oo."
+  },
+  {
+   "id": "x18",
+   "kind": "transform",
+   "skill": "grammar",
+   "tags": [
+    "indirectSpeech"
+   ],
+   "prompt": "Start with \"Marieke zegt dat\".",
+   "source": "De bussen rijden gewoon.",
+   "answers": [
+    "Marieke zegt dat de bussen gewoon rijden."
+   ]
+  },
+  {
+   "id": "x19",
+   "kind": "transform",
+   "skill": "grammar",
+   "tags": [
+    "indirectSpeech"
+   ],
+   "prompt": "Start with \"Hij zegt dat\".",
+   "source": "Ik kan morgen niet komen.",
+   "answers": [
+    "Hij zegt dat hij morgen niet kan komen.",
+    "Hij zegt dat hij morgen niet komen kan."
+   ]
+  },
+  {
+   "id": "x20",
+   "kind": "transform",
+   "skill": "grammar",
+   "tags": [
+    "subordinators"
+   ],
+   "prompt": "Start with \"Ik weet niet of\".",
+   "source": "Rijdt de tram vandaag?",
+   "answers": [
+    "Ik weet niet of de tram vandaag rijdt.",
+    "Ik weet niet of vandaag de tram rijdt."
+   ]
+  },
+  {
+   "id": "x21",
+   "kind": "transform",
+   "skill": "grammar",
+   "tags": [
+    "subordinators",
+    "questions"
+   ],
+   "prompt": "Start with \"Weet jij\".",
+   "source": "Waarom staken ze?",
+   "answers": [
+    "Weet jij waarom ze staken?"
+   ]
+  },
+  {
+   "id": "x22",
+   "kind": "transform",
+   "skill": "grammar",
+   "tags": [
+    "indirectSpeech",
+    "inversion"
+   ],
+   "prompt": "Start with \"Volgens de krant\".",
+   "source": "Het wordt morgen koud.",
+   "answers": [
+    "Volgens de krant wordt het morgen koud."
+   ]
+  },
+  {
+   "id": "x23",
+   "kind": "wordOrder",
+   "skill": "grammar",
+   "tags": [
+    "indirectSpeech",
+    "verbFinal"
+   ],
+   "prompt": "Put the words in the right order.",
+   "tiles": [
+    "De",
+    "krant",
+    "meldt",
+    "dat",
+    "de",
+    "brug",
+    "dicht",
+    "is."
+   ],
+   "en": "The newspaper reports that the bridge is closed.",
+   "answers": [
+    "De krant meldt dat de brug dicht is."
+   ]
+  },
+  {
+   "id": "x24",
+   "kind": "wordOrder",
+   "skill": "grammar",
+   "tags": [
+    "subordinators",
+    "verbFinal"
+   ],
+   "prompt": "Put the words in the right order.",
+   "tiles": [
+    "Weet",
+    "u",
+    "of",
+    "de",
+    "trein",
+    "op",
+    "tijd",
+    "rijdt?"
+   ],
+   "en": "Do you know whether the train is on time?",
+   "answers": [
+    "Weet u of de trein op tijd rijdt?"
+   ]
+  },
+  {
+   "id": "x25",
+   "kind": "wordOrder",
+   "skill": "grammar",
+   "tags": [
+    "indirectSpeech",
+    "verbFinal"
+   ],
+   "prompt": "Put the words in the right order.",
+   "hint": "Start with \"Ze zei\".",
+   "tiles": [
+    "Ze",
+    "zei",
+    "dat",
+    "ze",
+    "het",
+    "nieuws",
+    "niet",
+    "had",
+    "gezien."
+   ],
+   "en": "She said she hadn’t seen the news.",
+   "answers": [
+    "Ze zei dat ze het nieuws niet had gezien.",
+    "Ze zei dat ze het nieuws niet gezien had."
+   ]
+  },
+  {
+   "id": "x26",
+   "kind": "wordOrder",
+   "skill": "grammar",
+   "tags": [
+    "subordinators",
+    "verbFinal"
+   ],
+   "prompt": "Put the words in the right order.",
+   "tiles": [
+    "Hij",
+    "vroeg",
+    "wanneer",
+    "de",
+    "uitzending",
+    "begint."
+   ],
+   "en": "He asked when the broadcast starts.",
+   "answers": [
+    "Hij vroeg wanneer de uitzending begint."
+   ]
+  },
+  {
+   "id": "x27",
+   "kind": "gapFill",
+   "skill": "grammar",
+   "tags": [
+    "subordinators"
+   ],
+   "prompt": "of or als?",
+   "text": "Ik weet niet ___ dat bericht klopt.",
+   "gaps": [
+    [
+     "of"
+    ]
+   ],
+   "en": "I don’t know whether that message is correct."
+  },
+  {
+   "id": "x28",
+   "kind": "gapFill",
+   "skill": "grammar",
+   "tags": [
+    "subordinators",
+    "timeClauses"
+   ],
+   "prompt": "of or als?",
+   "text": "___ de trein niet rijdt, werk ik thuis.",
+   "gaps": [
+    [
+     "Als"
+    ]
+   ],
+   "en": "If the train isn’t running, I’ll work at home."
+  },
+  {
+   "id": "x29",
+   "kind": "gapFill",
+   "skill": "grammar",
+   "tags": [
+    "indirectSpeech",
+    "verbFinal"
+   ],
+   "prompt": "Fill the gap.",
+   "text": "De politie zegt dat de weg morgen weer open ___.",
+   "gaps": [
+    [
+     "is",
+     "gaat"
+    ]
+   ],
+   "en": "The police say the road will be open again tomorrow."
+  },
+  {
+   "id": "x30",
+   "kind": "errorSpot",
+   "skill": "grammar",
+   "tags": [
+    "subordinators"
+   ],
+   "prompt": "One thing is wrong. Write the sentence correctly.",
+   "sentence": "Ik weet niet als Daan vanavond komt.",
+   "wrong": "als",
+   "answers": [
+    "Ik weet niet of Daan vanavond komt."
+   ],
+   "why": "‘Whether’ is of."
+  },
+  {
+   "id": "x31",
+   "kind": "errorSpot",
+   "skill": "grammar",
+   "tags": [
+    "indirectSpeech",
+    "verbFinal"
+   ],
+   "prompt": "One thing is wrong. Write the sentence correctly.",
+   "sentence": "Hij zegt dat de bus rijdt niet.",
+   "wrong": "rijdt niet",
+   "answers": [
+    "Hij zegt dat de bus niet rijdt."
+   ],
+   "why": "The verb goes to the end of the dat-clause."
+  },
+  {
+   "id": "x32",
+   "kind": "errorSpot",
+   "skill": "grammar",
+   "tags": [
+    "indirectSpeech",
+    "inversion"
+   ],
+   "prompt": "One thing is wrong. Write the sentence correctly.",
+   "sentence": "Volgens Marieke het journaal is betrouwbaar.",
+   "wrong": "het journaal is",
+   "answers": [
+    "Volgens Marieke is het journaal betrouwbaar."
+   ],
+   "why": "After the first element comes the verb."
+  },
+  {
+   "id": "x33",
+   "kind": "errorSpot",
+   "skill": "grammar",
+   "tags": [
+    "subordinators",
+    "verbFinal"
+   ],
+   "prompt": "One thing is wrong. Write the sentence correctly.",
+   "sentence": "Weet je waar is mijn krant?",
+   "wrong": "is mijn krant",
+   "answers": [
+    "Weet je waar mijn krant is?"
+   ],
+   "why": "No question order inside an indirect question."
+  },
+  {
+   "id": "x34",
+   "kind": "errorSpot",
+   "skill": "grammar",
+   "tags": [
+    "subordinators",
+    "separable"
+   ],
+   "prompt": "One thing is wrong. Write the sentence correctly.",
+   "sentence": "Ze vraagt of de trein valt uit.",
+   "wrong": "valt uit",
+   "answers": [
+    "Ze vraagt of de trein uitvalt."
+   ],
+   "why": "At the end, a separable verb is one word."
+  },
+  {
+   "id": "x35",
+   "kind": "multipleChoice",
+   "skill": "reading",
+   "tags": [
+    "wordChoice"
+   ],
+   "prompt": "Choose the best answer.",
+   "question": "The article says: „Volgens een woordvoerder is het nog niet duidelijk …”. What is a woordvoerder?",
+   "options": [
+    "Someone who speaks for an organisation",
+    "A news reader",
+    "A train driver"
+   ],
+   "correct": 0
+  },
+  {
+   "id": "x36",
+   "kind": "listenChoose",
+   "skill": "listening",
+   "tags": [
+    "subordinators"
+   ],
+   "prompt": "Listen and choose the answer.",
+   "audioText": "Wij weten nog niet of de treinen na twaalf uur weer op tijd rijden.",
+   "question": "What is not yet known?",
+   "options": [
+    "Whether trains will be on time after twelve",
+    "Whether there is a strike",
+    "When the strike starts"
+   ],
+   "correct": 0
+  },
+  {
+   "id": "x37",
+   "kind": "listenChoose",
+   "skill": "listening",
+   "tags": [
+    "indirectSpeech"
+   ],
+   "prompt": "Listen and choose the answer.",
+   "audioText": "Volgens de krant komt er vrijdag een zware storm. De gemeente waarschuwt dat u binnen moet blijven.",
+   "question": "What does the municipality say?",
+   "options": [
+    "Stay indoors",
+    "Take an umbrella",
+    "Go by bike"
+   ],
+   "correct": 0
+  },
+  {
+   "id": "x38",
+   "kind": "listenChoose",
+   "skill": "listening",
+   "tags": [
+    "indirectSpeech"
+   ],
+   "prompt": "Listen and choose the answer.",
+   "audioText": "Sara vraagt of Ali het journaal wil opnemen, omdat zij laat thuis is.",
+   "question": "What does Sara ask?",
+   "options": [
+    "Whether Ali will record the news",
+    "Whether Ali is home late",
+    "Whether the news is on"
+   ],
+   "correct": 0
+  },
+  {
+   "id": "x39",
+   "kind": "dictation",
+   "skill": "listening",
+   "tags": [
+    "subordinators"
+   ],
+   "prompt": "Listen and type what you hear.",
+   "audioText": "Ik vraag me af of dat wel klopt.",
+   "answers": [
+    "Ik vraag me af of dat wel klopt."
+   ]
+  },
+  {
+   "id": "x40",
+   "kind": "dictation",
+   "skill": "listening",
+   "tags": [
+    "indirectSpeech"
+   ],
+   "prompt": "Listen and type what you hear.",
+   "audioText": "De krant meldt dat er geen treinen rijden.",
+   "answers": [
+    "De krant meldt dat er geen treinen rijden."
+   ]
+  },
+  {
+   "id": "x41",
+   "kind": "dictation",
+   "skill": "listening",
+   "tags": [
+    "wordChoice"
+   ],
+   "prompt": "Listen and type what you hear.",
+   "audioText": "Er is een waarschuwing voor storm.",
+   "answers": [
+    "Er is een waarschuwing voor storm."
+   ]
+  },
+  {
+   "id": "x42",
+   "kind": "gapFill",
+   "skill": "grammar",
+   "tags": [
+    "indirectSpeech"
+   ],
+   "prompt": "Fill the gap.",
+   "text": "___ de vakbond wil het personeel meer salaris.",
+   "gaps": [
+    [
+     "Volgens"
+    ]
+   ],
+   "en": "According to the union the staff want more pay."
+  },
+  {
+   "id": "x43",
+   "kind": "gapFill",
+   "skill": "grammar",
+   "tags": [
+    "subordinators"
+   ],
+   "prompt": "Fill the gap.",
+   "text": "Wilt u weten ___ laat de eerste bus gaat?",
+   "gaps": [
+    [
+     "hoe"
+    ]
+   ],
+   "en": "Do you want to know what time the first bus leaves?"
+  },
+  {
+   "id": "x44",
+   "kind": "multipleChoice",
+   "skill": "reading",
+   "tags": [
+    "wordChoice"
+   ],
+   "prompt": "Choose the best answer.",
+   "question": "The article says: „Zij adviseert inwoners om thuis te werken als dat mogelijk is.” Who is „zij”?",
+   "options": [
+    "The municipality",
+    "The union",
+    "A traveller"
+   ],
+   "correct": 0
+  },
+  {
+   "id": "x45",
+   "kind": "wordOrder",
+   "skill": "grammar",
+   "tags": [
+    "indirectSpeech",
+    "verbFinal"
+   ],
+   "prompt": "Put the words in the right order.",
+   "tiles": [
+    "Hij",
+    "zegt",
+    "dat",
+    "de",
+    "bussen",
+    "gewoon",
+    "rijden."
+   ],
+   "en": "He says the buses are running as usual.",
+   "answers": [
+    "Hij zegt dat de bussen gewoon rijden."
+   ]
+  },
+  {
+   "id": "x46",
+   "kind": "wordOrder",
+   "skill": "grammar",
+   "tags": [
+    "subordinators",
+    "separable"
+   ],
+   "prompt": "Put the words in the right order.",
+   "tiles": [
+    "Ik",
+    "weet",
+    "niet",
+    "of",
+    "de",
+    "trein",
+    "uitvalt."
+   ],
+   "en": "I don’t know whether the train is cancelled.",
+   "answers": [
+    "Ik weet niet of de trein uitvalt."
+   ]
+  },
+  {
+   "id": "x47",
+   "kind": "dialogueComplete",
+   "skill": "speaking",
+   "tags": [
+    "indirectSpeech"
+   ],
+   "prompt": "Tell Sara what the newspaper says about the weather on Friday.",
+   "lines": [
+    {
+     "speaker": "Sara",
+     "nl": "Wat staat er in de krant over vrijdag?"
+    },
+    {
+     "speaker": "Ali",
+     "nl": "___"
+    },
+    {
+     "speaker": "Sara",
+     "nl": "Dan blijf ik thuis."
+    }
+   ],
+   "gapIndex": 1,
+   "answers": [
+    "Er staat dat het gaat stormen.",
+    "Er staat dat er een storm komt.",
+    "Volgens de krant gaat het stormen.",
+    "Volgens de krant komt er een storm.",
+    "In de krant staat dat er een storm komt.",
+    "In de krant staat dat het gaat stormen."
+   ]
+  },
+  {
+   "id": "x48",
+   "kind": "translate",
+   "skill": "writing",
+   "tags": [
+    "indirectSpeech"
+   ],
+   "prompt": "Translate into Dutch.",
+   "en": "She says that the train is late.",
+   "answers": [
+    "Ze zegt dat de trein te laat is.",
+    "Zij zegt dat de trein te laat is.",
+    "Ze zegt dat de trein vertraging heeft.",
+    "Zij zegt dat de trein vertraging heeft.",
+    "Ze zegt dat de trein vertraagd is.",
+    "Zij zegt dat de trein vertraagd is.",
+    "Ze zegt dat de trein laat is.",
+    "Zij zegt dat de trein laat is.",
+    "Ze zegt dat de trein is vertraagd.",
+    "Zij zegt dat de trein is vertraagd."
+   ]
+  },
+  {
+   "id": "x49",
+   "kind": "translate",
+   "skill": "writing",
+   "tags": [
+    "subordinators"
+   ],
+   "prompt": "Translate into Dutch.",
+   "en": "I don’t know whether he is coming.",
+   "answers": [
+    "Ik weet niet of hij komt."
+   ]
+  },
+  {
+   "id": "x50",
+   "kind": "translate",
+   "skill": "writing",
+   "tags": [
+    "indirectSpeech",
+    "inversion"
+   ],
+   "prompt": "Translate into Dutch.",
+   "en": "According to the radio, it is going to rain.",
+   "answers": [
+    "Volgens de radio gaat het regenen."
+   ]
+  },
+  {
+   "id": "x51",
+   "kind": "translate",
+   "skill": "writing",
+   "tags": [
+    "subordinators"
+   ],
+   "prompt": "Translate into Dutch.",
+   "en": "Do you know when the broadcast starts?",
+   "answers": [
+    "Weet je wanneer de uitzending begint?",
+    "Weet jij wanneer de uitzending begint?",
+    "Weet u wanneer de uitzending begint?"
+   ]
+  },
+  {
+   "id": "x52",
+   "kind": "translate",
+   "skill": "writing",
+   "tags": [
+    "indirectSpeech",
+    "perfectHebben"
+   ],
+   "prompt": "Translate into Dutch.",
+   "en": "I heard that the school is closed.",
+   "answers": [
+    "Ik heb gehoord dat de school dicht is.",
+    "Ik hoorde dat de school dicht is.",
+    "Ik heb gehoord dat de school gesloten is.",
+    "Ik hoorde dat de school gesloten is."
+   ]
+  },
+  {
+   "id": "x53",
+   "kind": "translate",
+   "skill": "writing",
+   "tags": [
+    "questions",
+    "perfectZijn"
+   ],
+   "prompt": "Translate into Dutch.",
+   "en": "What happened?",
+   "answers": [
+    "Wat is er gebeurd?",
+    "Wat gebeurde er?"
+   ]
+  },
+  {
+   "id": "x54",
+   "kind": "shadowing",
+   "skill": "speaking",
+   "tags": [
+    "indirectSpeech"
+   ],
+   "prompt": "Listen, repeat aloud and compare.",
+   "text": "Ik hoorde op de radio dat er morgen geen treinen rijden.",
+   "en": "I heard on the radio that there are no trains tomorrow.",
+   "focus": "Keep the pace steady and stress geen treinen."
+  },
+  {
+   "id": "x55",
+   "kind": "shadowing",
+   "skill": "speaking",
+   "tags": [
+    "subordinators"
+   ],
+   "prompt": "Listen, repeat aloud and compare.",
+   "text": "Weet jij of de bussen wel gewoon rijden?",
+   "en": "Do you know whether the buses are running as usual?",
+   "focus": "Rising intonation; soft Dutch w in wel."
+  },
+  {
+   "id": "x56",
+   "kind": "shadowing",
+   "skill": "speaking",
+   "tags": [
+    "pronunciation"
+   ],
+   "prompt": "Listen, repeat aloud and compare.",
+   "text": "Volgens mij is dat geen betrouwbare bron.",
+   "en": "I don’t think that is a reliable source.",
+   "focus": "ou in betrouwbare and the Dutch g."
+  },
+  {
+   "id": "x57",
+   "kind": "speakAnswer",
+   "skill": "speaking",
+   "tags": [
+    "indirectSpeech"
+   ],
+   "prompt": "Answer aloud in Dutch.",
+   "hint": "Start with: Ik heb gehoord dat …",
+   "question": "Wat heb je deze week in het nieuws gehoord?",
+   "questionEn": "What did you hear in the news this week?",
+   "answers": [
+    "Ik heb gehoord dat de treinen staken.",
+    "Ik heb gehoord dat het gaat stormen.",
+    "Op de radio zeiden ze dat het koud wordt."
+   ]
+  },
+  {
+   "id": "x58",
+   "kind": "speakAnswer",
+   "skill": "speaking",
+   "tags": [
+    "indirectSpeech"
+   ],
+   "prompt": "Answer aloud in Dutch.",
+   "question": "Hoe volg je het nieuws?",
+   "questionEn": "How do you follow the news?",
+   "answers": [
+    "Ik volg het nieuws via een app.",
+    "Ik kijk elke avond naar het journaal.",
+    "Ik lees de krant op mijn telefoon."
+   ]
+  },
+  {
+   "id": "x59",
+   "kind": "speakAnswer",
+   "skill": "speaking",
+   "tags": [
+    "subordinators"
+   ],
+   "prompt": "Answer aloud in Dutch.",
+   "question": "Geloof je alles wat je online leest? Waarom niet?",
+   "questionEn": "Do you believe everything you read online? Why not?",
+   "answers": [
+    "Nee, omdat er veel nepnieuws is.",
+    "Nee, ik controleer eerst of de bron betrouwbaar is."
+   ]
+  },
+  {
+   "id": "x60",
+   "kind": "dialogueComplete",
+   "skill": "speaking",
+   "tags": [
+    "subordinators"
+   ],
+   "prompt": "Ask politely whether the train to Amsterdam is running.",
+   "lines": [
+    {
+     "speaker": "Ali",
+     "nl": "___"
+    },
+    {
+     "speaker": "Medewerker",
+     "nl": "Ja, maar hij heeft tien minuten vertraging."
+    }
+   ],
+   "gapIndex": 0,
+   "answers": [
+    "Weet u of de trein naar Amsterdam rijdt?",
+    "Kunt u mij vertellen of de trein naar Amsterdam rijdt?",
+    "Mag ik vragen of de trein naar Amsterdam rijdt?"
+   ]
+  },
+  {
+   "id": "x61",
+   "kind": "gapFill",
+   "skill": "grammar",
+   "tags": [
+    "perfectHebben",
+    "participle"
+   ],
+   "prompt": "Fill in the participle of \"horen\".",
+   "text": "Marieke heeft het op de radio ___.",
+   "gaps": [
+    [
+     "gehoord"
+    ]
+   ],
+   "en": "Marieke heard it on the radio."
+  },
+  {
+   "id": "x62",
+   "kind": "gapFill",
+   "skill": "grammar",
+   "tags": [
+    "zullen"
+   ],
+   "prompt": "Fill in the form of \"zullen\".",
+   "text": "Het ___ morgen wel druk worden op de weg.",
+   "gaps": [
+    [
+     "zal"
+    ]
+   ],
+   "en": "It will probably be busy on the road tomorrow."
+  },
+  {
+   "id": "x63",
+   "kind": "conjugate",
+   "skill": "grammar",
+   "tags": [
+    "imperfect",
+    "indirectSpeech"
+   ],
+   "prompt": "Give the right form of the verb.",
+   "verb": "zeggen",
+   "subject": "zij (ze, singular)",
+   "tense": "imperfect",
+   "sentence": "Ze ___ dat ze geen tijd had.",
+   "answers": [
+    "zei"
+   ]
+  },
+  {
+   "id": "x64",
+   "kind": "conjugate",
+   "skill": "grammar",
+   "tags": [
+    "perfectHebben",
+    "participle"
+   ],
+   "prompt": "Give the right form of the verb.",
+   "verb": "uitleggen",
+   "subject": "hij",
+   "tense": "perfect",
+   "sentence": "Hij ___ het goed ___.",
+   "answers": [
+    "heeft uitgelegd"
+   ]
+  },
+  {
+   "id": "x65",
+   "kind": "conjugate",
+   "skill": "grammar",
+   "tags": [
+    "imperfect"
+   ],
+   "prompt": "Give the right form of the verb.",
+   "verb": "vragen",
+   "subject": "ik",
+   "tense": "imperfect",
+   "sentence": "Ik ___ of hij het nieuws had gezien.",
+   "answers": [
+    "vroeg"
+   ]
+  },
+  {
+   "id": "x66",
+   "kind": "transform",
+   "skill": "grammar",
+   "tags": [
+    "omdatWant",
+    "verbFinal"
+   ],
+   "prompt": "Join with \"omdat\".",
+   "source": "Ik werk thuis. De treinen staken.",
+   "answers": [
+    "Ik werk thuis omdat de treinen staken.",
+    "Omdat de treinen staken, werk ik thuis."
+   ]
+  },
+  {
+   "id": "x67",
+   "kind": "wordOrder",
+   "skill": "grammar",
+   "tags": [
+    "relativeClause"
+   ],
+   "prompt": "Put the words in the right order.",
+   "tiles": [
+    "Dat",
+    "is",
+    "de",
+    "journalist",
+    "die",
+    "het",
+    "artikel",
+    "schreef."
+   ],
+   "en": "That is the journalist who wrote the article.",
+   "answers": [
+    "Dat is de journalist die het artikel schreef."
+   ]
+  }
+ ],
+ "unitTest": [
+  "x01",
+  "x03",
+  "x07",
+  "x18",
+  "x19",
+  "x22",
+  "x23",
+  "x27",
+  "x28",
+  "x30",
+  "x31",
+  "x35",
+  "x36",
+  "x39",
+  "x44",
+  "x48",
+  "x49",
+  "x55",
+  "x57",
+  "x60",
+  "x66"
+ ],
+ "lessons": [
+  {
+   "id": "les-1",
+   "type": "dialogue",
+   "title": "Is there a train tomorrow?",
+   "estMinutes": 10,
+   "steps": [
+    "d-main",
+    "x01",
+    "x02",
+    "x03",
+    "x04",
+    "x05",
+    "x06"
+   ]
+  },
+  {
+   "id": "les-2",
+   "type": "words",
+   "title": "Words for news and media",
+   "estMinutes": 12,
+   "steps": [
+    "x07",
+    "x08",
+    "x09",
+    "x10",
+    "x11",
+    "x12",
+    "x13",
+    "x14",
+    "x15",
+    "x16",
+    "x17"
+   ]
+  },
+  {
+   "id": "les-3",
+   "type": "grammar",
+   "title": "He says that… and whether…",
+   "estMinutes": 14,
+   "steps": [
+    "g-indirect",
+    "g-of",
+    "x18",
+    "x19",
+    "x20",
+    "x21",
+    "x22",
+    "x23",
+    "x24",
+    "x25",
+    "x26",
+    "x27",
+    "x28",
+    "x29",
+    "x30",
+    "x31",
+    "x32",
+    "x33",
+    "x34"
+   ]
+  },
+  {
+   "id": "les-4",
+   "type": "readListen",
+   "title": "Read and listen to the news",
+   "estMinutes": 12,
+   "steps": [
+    "r-artikel",
+    "x35",
+    "x36",
+    "x37",
+    "x38",
+    "x39",
+    "x40",
+    "x41",
+    "x42",
+    "x43",
+    "x44",
+    "x45",
+    "x46",
+    "x47"
+   ]
+  },
+  {
+   "id": "les-5",
+   "type": "write",
+   "title": "Report the news",
+   "estMinutes": 10,
+   "steps": [
+    "x48",
+    "x49",
+    "x50",
+    "x51",
+    "x52",
+    "x53",
+    "w-bericht"
+   ]
+  },
+  {
+   "id": "les-6",
+   "type": "speak",
+   "title": "Tell your neighbour",
+   "estMinutes": 10,
+   "steps": [
+    "rp-buur",
+    "x54",
+    "x55",
+    "x56",
+    "x57",
+    "x58",
+    "x59",
+    "x60"
+   ]
+  },
+  {
+   "id": "les-7",
+   "type": "review",
+   "title": "Review",
+   "estMinutes": 10,
+   "steps": [
+    "x61",
+    "x62",
+    "x63",
+    "x64",
+    "x65",
+    "x66",
+    "x67"
+   ]
+  }
+ ],
+ "faNotes": [
+  {
+   "topic": "dat-clauses",
+   "note": "Like Persian, the verb of a Dutch subordinate clause goes to the end: ...dat de trein niet rijdt. Main clauses keep the verb second."
+  },
+  {
+   "topic": "of vs als",
+   "note": "Persian اگر covers conditions, while آیا ... یا نه is Dutch of. Do not use als after ik weet niet."
+  }
+ ]
+}

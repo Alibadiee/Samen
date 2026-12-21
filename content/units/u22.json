@@ -1,0 +1,2343 @@
+{
+ "id": "u22",
+ "number": 22,
+ "level": "A2.2",
+ "title": "Invitations and social life",
+ "titleNl": "Uitnodigingen en gezelligheid",
+ "scenario": "Invitations, birthdays and neighbourhood parties: accepting, declining and sounding friendly.",
+ "canDo": [
+  {
+   "id": "cd-1",
+   "skill": "listening",
+   "text": "Can understand a friendly invitation with time, place and what to bring."
+  },
+  {
+   "id": "cd-2",
+   "skill": "reading",
+   "text": "Can understand an informal invitation message and respond to its requests."
+  },
+  {
+   "id": "cd-3",
+   "skill": "speaking",
+   "text": "Can accept or politely decline an invitation and suggest another time."
+  },
+  {
+   "id": "cd-4",
+   "skill": "writing",
+   "text": "Can write a short, warm reply to an invitation."
+  },
+  {
+   "id": "cd-5",
+   "skill": "grammar",
+   "text": "Can use common reflexive verbs with the right pronoun."
+  },
+  {
+   "id": "cd-6",
+   "skill": "speaking",
+   "text": "Can soften requests with particles such as even, maar and toch."
+  }
+ ],
+ "lexicon": [
+  {
+   "id": "l-uitnodiging",
+   "lemma": "uitnodiging",
+   "pos": "noun",
+   "article": "de",
+   "plural": "uitnodigingen",
+   "en": "invitation",
+   "fa": "دعوت‌نامه",
+   "example": {
+    "nl": "Bedankt voor de uitnodiging!",
+    "en": "Thanks for the invitation!"
+   }
+  },
+  {
+   "id": "l-uitnodigen",
+   "lemma": "uitnodigen",
+   "pos": "verb",
+   "verb": {
+    "present3": "nodigt uit",
+    "pastSg": "nodigde uit",
+    "pastPl": "nodigden uit",
+    "participle": "uitgenodigd",
+    "aux": "hebben",
+    "separablePrefix": "uit",
+    "irregular": false
+   },
+   "en": "to invite",
+   "fa": "دعوت کردن",
+   "example": {
+    "nl": "We nodigen de buren uit voor een borrel.",
+    "en": "We are inviting the neighbours for drinks."
+   }
+  },
+  {
+   "id": "l-jarig",
+   "lemma": "jarig",
+   "pos": "adj",
+   "en": "having a birthday",
+   "example": {
+    "nl": "Morgen ben ik jarig.",
+    "en": "Tomorrow is my birthday."
+   }
+  },
+  {
+   "id": "l-feliciteren",
+   "lemma": "feliciteren",
+   "pos": "verb",
+   "verb": {
+    "present3": "feliciteert",
+    "pastSg": "feliciteerde",
+    "pastPl": "feliciteerden",
+    "participle": "gefeliciteerd",
+    "aux": "hebben",
+    "irregular": false
+   },
+   "en": "to congratulate",
+   "fa": "تبریک گفتن",
+   "example": {
+    "nl": "Ik wil je feliciteren met je nieuwe huis.",
+    "en": "I want to congratulate you on your new house."
+   }
+  },
+  {
+   "id": "l-gast",
+   "lemma": "gast",
+   "pos": "noun",
+   "article": "de",
+   "plural": "gasten",
+   "en": "guest",
+   "fa": "مهمان",
+   "example": {
+    "nl": "Er komen ongeveer twintig gasten.",
+    "en": "About twenty guests are coming."
+   }
+  },
+  {
+   "id": "l-hapje",
+   "lemma": "hapje",
+   "pos": "noun",
+   "article": "het",
+   "plural": "hapjes",
+   "en": "snack, nibble",
+   "example": {
+    "nl": "Ik maak een paar Perzische hapjes.",
+    "en": "I’m making a few Persian snacks."
+   }
+  },
+  {
+   "id": "l-langskomen",
+   "lemma": "langskomen",
+   "pos": "verb",
+   "verb": {
+    "present3": "komt langs",
+    "pastSg": "kwam langs",
+    "pastPl": "kwamen langs",
+    "participle": "langsgekomen",
+    "aux": "zijn",
+    "separablePrefix": "langs",
+    "irregular": true
+   },
+   "en": "to drop by",
+   "example": {
+    "nl": "Kom gerust even langs.",
+    "en": "Feel free to drop by."
+   }
+  },
+  {
+   "id": "l-afspreken",
+   "lemma": "afspreken",
+   "pos": "verb",
+   "verb": {
+    "present3": "spreekt af",
+    "pastSg": "sprak af",
+    "pastPl": "spraken af",
+    "participle": "afgesproken",
+    "aux": "hebben",
+    "separablePrefix": "af",
+    "irregular": true
+   },
+   "en": "to agree, to arrange to meet",
+   "fa": "قرار گذاشتن",
+   "example": {
+    "nl": "Zullen we om acht uur afspreken?",
+    "en": "Shall we arrange to meet at eight?"
+   }
+  },
+  {
+   "id": "l-verheugen",
+   "lemma": "zich verheugen",
+   "pos": "verb",
+   "verb": {
+    "present3": "verheugt zich",
+    "pastSg": "verheugde zich",
+    "pastPl": "verheugden zich",
+    "participle": "zich verheugd",
+    "aux": "hebben",
+    "reflexive": true,
+    "irregular": false
+   },
+   "en": "to look forward to (+ op)",
+   "example": {
+    "nl": "Ik verheug me op het feest.",
+    "en": "I’m looking forward to the party."
+   },
+   "note": "zich verheugen op + thing"
+  },
+  {
+   "id": "l-herinneren",
+   "lemma": "zich herinneren",
+   "pos": "verb",
+   "verb": {
+    "present3": "herinnert zich",
+    "pastSg": "herinnerde zich",
+    "pastPl": "herinnerden zich",
+    "participle": "zich herinnerd",
+    "aux": "hebben",
+    "reflexive": true,
+    "irregular": false
+   },
+   "en": "to remember",
+   "fa": "به یاد آوردن",
+   "example": {
+    "nl": "Ik herinner me haar naam niet.",
+    "en": "I don’t remember her name."
+   }
+  },
+  {
+   "id": "l-vermaken",
+   "lemma": "zich vermaken",
+   "pos": "verb",
+   "verb": {
+    "present3": "vermaakt zich",
+    "pastSg": "vermaakte zich",
+    "pastPl": "vermaakten zich",
+    "participle": "zich vermaakt",
+    "aux": "hebben",
+    "reflexive": true,
+    "irregular": false
+   },
+   "en": "to have a good time, to enjoy oneself",
+   "fa": "خوش گذراندن",
+   "example": {
+    "nl": "De kinderen vermaken zich in de tuin.",
+    "en": "The children are enjoying themselves in the garden."
+   }
+  },
+  {
+   "id": "l-vervelen",
+   "lemma": "zich vervelen",
+   "pos": "verb",
+   "verb": {
+    "present3": "verveelt zich",
+    "pastSg": "verveelde zich",
+    "pastPl": "verveelden zich",
+    "participle": "zich verveeld",
+    "aux": "hebben",
+    "reflexive": true,
+    "irregular": false
+   },
+   "en": "to be bored",
+   "example": {
+    "nl": "Op dat feest heb ik me niet verveeld.",
+    "en": "I wasn’t bored at that party."
+   }
+  },
+  {
+   "id": "l-voorstellen",
+   "lemma": "zich voorstellen",
+   "pos": "verb",
+   "verb": {
+    "present3": "stelt zich voor",
+    "pastSg": "stelde zich voor",
+    "pastPl": "stelden zich voor",
+    "participle": "zich voorgesteld",
+    "aux": "hebben",
+    "separablePrefix": "voor",
+    "reflexive": true,
+    "irregular": false
+   },
+   "en": "to introduce oneself",
+   "example": {
+    "nl": "Mag ik me even voorstellen?",
+    "en": "May I introduce myself?"
+   },
+   "note": "zich iets voorstellen also means to imagine something."
+  },
+  {
+   "id": "l-aanmelden",
+   "lemma": "zich aanmelden",
+   "pos": "verb",
+   "verb": {
+    "present3": "meldt zich aan",
+    "pastSg": "meldde zich aan",
+    "pastPl": "meldden zich aan",
+    "participle": "zich aangemeld",
+    "aux": "hebben",
+    "separablePrefix": "aan",
+    "reflexive": true,
+    "irregular": false
+   },
+   "en": "to sign up, to register",
+   "example": {
+    "nl": "Je kunt je aanmelden voor het buurtfeest.",
+    "en": "You can sign up for the neighbourhood party."
+   }
+  },
+  {
+   "id": "l-haasten",
+   "lemma": "zich haasten",
+   "pos": "verb",
+   "verb": {
+    "present3": "haast zich",
+    "pastSg": "haastte zich",
+    "pastPl": "haastten zich",
+    "participle": "zich gehaast",
+    "aux": "hebben",
+    "reflexive": true,
+    "irregular": false
+   },
+   "en": "to hurry",
+   "fa": "عجله کردن",
+   "example": {
+    "nl": "We hoeven ons niet te haasten.",
+    "en": "We don’t need to hurry."
+   }
+  },
+  {
+   "id": "l-proosten",
+   "lemma": "proosten",
+   "pos": "verb",
+   "verb": {
+    "present3": "proost",
+    "pastSg": "proostte",
+    "pastPl": "proostten",
+    "participle": "geproost",
+    "aux": "hebben",
+    "irregular": false
+   },
+   "en": "to toast, to say cheers",
+   "example": {
+    "nl": "Laten we proosten op Marieke!",
+    "en": "Let’s toast to Marieke!"
+   }
+  },
+  {
+   "id": "l-aanwezigheid",
+   "lemma": "aanwezigheid",
+   "pos": "noun",
+   "article": "de",
+   "en": "presence, attendance",
+   "example": {
+    "nl": "Bevestig je aanwezigheid voor vrijdag.",
+    "en": "Confirm your attendance before Friday."
+   }
+  },
+  {
+   "id": "l-natuurlijk",
+   "lemma": "natuurlijk",
+   "pos": "adv",
+   "en": "of course",
+   "example": {
+    "nl": "Natuurlijk kom ik!",
+    "en": "Of course I’m coming!"
+   }
+  },
+  {
+   "id": "l-even",
+   "lemma": "even",
+   "pos": "adv",
+   "en": "just, for a moment (softens requests)",
+   "example": {
+    "nl": "Wacht je even?",
+    "en": "Will you wait a moment?"
+   },
+   "note": "Modal particle: makes a request sound friendly and small."
+  },
+  {
+   "id": "l-wel",
+   "lemma": "wel",
+   "pos": "adv",
+   "en": "indeed, actually; (softener or contrast with niet)",
+   "example": {
+    "nl": "Ik kom wel, maar later.",
+    "en": "I am coming, but later."
+   },
+   "note": "Contrasts with niet, or reassures."
+  },
+  {
+   "id": "l-slinger",
+   "lemma": "slinger",
+   "pos": "noun",
+   "article": "de",
+   "plural": "slingers",
+   "en": "party garland",
+   "example": {
+    "nl": "We hangen slingers op in de kamer.",
+    "en": "We are hanging garlands in the room."
+   }
+  },
+  {
+   "id": "l-gastvrouw",
+   "lemma": "gastvrouw",
+   "pos": "noun",
+   "article": "de",
+   "plural": "gastvrouwen",
+   "en": "hostess",
+   "example": {
+    "nl": "De gastvrouw bedankte iedereen.",
+    "en": "The hostess thanked everyone."
+   }
+  },
+  {
+   "id": "l-buurtfeest",
+   "lemma": "buurtfeest",
+   "pos": "noun",
+   "article": "het",
+   "plural": "buurtfeesten",
+   "en": "neighbourhood party",
+   "example": {
+    "nl": "Elk jaar is er een buurtfeest.",
+    "en": "There is a neighbourhood party every year."
+   }
+  },
+  {
+   "id": "l-spelletje",
+   "lemma": "spelletje",
+   "pos": "noun",
+   "article": "het",
+   "plural": "spelletjes",
+   "en": "(little) game",
+   "example": {
+    "nl": "Na het eten doen we een spelletje.",
+    "en": "After dinner we play a game."
+   }
+  },
+  {
+   "id": "l-verrassing",
+   "lemma": "verrassing",
+   "pos": "noun",
+   "article": "de",
+   "plural": "verrassingen",
+   "en": "surprise",
+   "fa": "سورپرایز، غافلگیری",
+   "example": {
+    "nl": "Het feest is een verrassing.",
+    "en": "The party is a surprise."
+   }
+  },
+  {
+   "id": "l-jammer",
+   "lemma": "jammer",
+   "pos": "adj",
+   "en": "a pity, a shame",
+   "fa": "حیف",
+   "example": {
+    "nl": "Wat jammer dat je niet kunt komen!",
+    "en": "What a shame you can’t come!"
+   }
+  },
+  {
+   "id": "l-gezamenlijk",
+   "lemma": "gezamenlijk",
+   "pos": "adj",
+   "en": "joint, together",
+   "example": {
+    "nl": "We doen een gezamenlijk cadeau.",
+    "en": "We are giving a joint present."
+   }
+  },
+  {
+   "id": "l-bijdrage",
+   "lemma": "bijdrage",
+   "pos": "noun",
+   "article": "de",
+   "plural": "bijdragen",
+   "en": "contribution",
+   "example": {
+    "nl": "Een kleine bijdrage is welkom.",
+    "en": "A small contribution is welcome."
+   }
+  },
+  {
+   "id": "l-speeltuin",
+   "lemma": "speeltuin",
+   "pos": "noun",
+   "article": "de",
+   "plural": "speeltuinen",
+   "en": "playground",
+   "example": {
+    "nl": "De kinderen spelen in de speeltuin.",
+    "en": "The children are playing in the playground."
+   }
+  },
+  {
+   "id": "l-springkussen",
+   "lemma": "springkussen",
+   "pos": "noun",
+   "article": "het",
+   "plural": "springkussens",
+   "en": "bouncy castle",
+   "example": {
+    "nl": "Er is een springkussen voor de kinderen.",
+    "en": "There is a bouncy castle for the children."
+   }
+  },
+  {
+   "id": "l-buurtcommissie",
+   "lemma": "buurtcommissie",
+   "pos": "noun",
+   "article": "de",
+   "plural": "buurtcommissies",
+   "en": "neighbourhood committee",
+   "example": {
+    "nl": "De buurtcommissie organiseert het feest.",
+    "en": "The neighbourhood committee organises the party."
+   }
+  },
+  {
+   "id": "l-gymzaal",
+   "lemma": "gymzaal",
+   "pos": "noun",
+   "article": "de",
+   "plural": "gymzalen",
+   "en": "school gym",
+   "example": {
+    "nl": "Als het regent, vieren we het in de gymzaal.",
+    "en": "If it rains we celebrate in the school gym."
+   }
+  },
+  {
+   "id": "l-jaarlijks",
+   "lemma": "jaarlijks",
+   "pos": "adj",
+   "en": "annual, yearly",
+   "example": {
+    "nl": "Het buurtfeest is een jaarlijks feest.",
+    "en": "The neighbourhood party is an annual party."
+   }
+  },
+  {
+   "id": "l-na-afloop",
+   "lemma": "na afloop",
+   "pos": "phrase",
+   "en": "afterwards",
+   "example": {
+    "nl": "Na afloop helpt iedereen mee.",
+    "en": "Afterwards everyone helps."
+   }
+  },
+  {
+   "id": "l-om-de-hoek",
+   "lemma": "om de hoek",
+   "pos": "phrase",
+   "en": "round the corner",
+   "example": {
+    "nl": "De school is om de hoek.",
+    "en": "The school is round the corner."
+   }
+  }
+ ],
+ "grammar": [
+  {
+   "id": "g-particles",
+   "tag": "modalParticles",
+   "title": "Small words that change the tone",
+   "explanation": "Dutch people add small unstressed words to make a sentence friendlier, softer or more convincing. Without them you can sound bossy. They usually stand after the verb (and after short pronouns).\n\n**even**: ‘just a moment’, makes a request small: *Kun je **even** helpen?*\n\n**maar**: gives permission or encouragement: *Kom **maar** binnen. Neem **maar** een koekje.*\n\n**eens**: a friendly suggestion: *Kom **eens** langs.* Often together: *Kom **maar eens** langs.*\n\n**toch**: asks for agreement or shows surprise: *Je komt **toch**?* (‘You are coming, aren’t you?’)\n\n**wel**: reassures, or contradicts a ‘not’: *Het komt **wel** goed. Ik ben **wel** uitgenodigd!*\n\n**hoor**: at the end of a sentence, friendly emphasis: *Geen probleem, **hoor**.*\n\nThey have no exact translation. Listen for them and copy them. Don’t overuse *hoor* in formal letters: particles belong mostly to spoken and informal Dutch.",
+   "examples": [
+    {
+     "nl": "Kom maar binnen!",
+     "en": "Do come in!"
+    },
+    {
+     "nl": "Kun je even de deur openen?",
+     "en": "Could you just open the door?"
+    },
+    {
+     "nl": "Je komt toch zaterdag?",
+     "en": "You’re coming on Saturday, aren’t you?"
+    },
+    {
+     "nl": "Kom eens een kopje koffie drinken.",
+     "en": "Come and have a coffee some time."
+    },
+    {
+     "nl": "Dat is niet erg, hoor.",
+     "en": "That’s really no problem."
+    }
+   ],
+   "commonErrors": [
+    {
+     "wrong": "Geef mij het zout.",
+     "right": "Geef je het zout even?",
+     "why": "A bare imperative sounds rude. A question with even is friendlier."
+    },
+    {
+     "wrong": "Kom binnen maar.",
+     "right": "Kom maar binnen.",
+     "why": "The particle maar stands after the verb, not at the start."
+    }
+   ],
+   "fa": "A little like the Persian ـه / دیگه / که particles: they carry attitude, not facts."
+  },
+  {
+   "id": "g-reflexive",
+   "tag": "reflexive",
+   "title": "Reflexive verbs (zich)",
+   "explanation": "Some verbs always come with a reflexive pronoun that refers back to the subject: *zich verheugen, zich vergissen, zich herinneren, zich vermaken*. The pronoun changes with the subject:\n\nik **me** · jij **je** · u **zich** (or *u*) · hij/zij/het **zich** · wij **ons** · jullie **je** · zij **zich**\n\nIn a main clause the pronoun stands directly after the conjugated verb: *Ik verheug **me** op het feest.* With inversion it comes after the subject pronoun: *Morgen meld ik **me** aan.* In a subordinate clause it comes early, right after the subject: *…omdat ik **me** vergist heb.*\n\nThe perfect uses **hebben**: *Ik heb me vergist.*\n\nLearn the fixed preposition too: *zich verheugen **op**, zich vergissen **in***. Notice that English often has no ‘myself’ here: *I remember* = *ik herinner **me***.",
+   "examples": [
+    {
+     "nl": "Ik verheug me op zaterdag.",
+     "en": "I’m looking forward to Saturday."
+    },
+    {
+     "nl": "Heb je je aangemeld?",
+     "en": "Have you signed up?"
+    },
+    {
+     "nl": "We hebben ons goed vermaakt.",
+     "en": "We had a great time."
+    },
+    {
+     "nl": "Hij vergist zich in de datum.",
+     "en": "He is getting the date wrong."
+    }
+   ],
+   "commonErrors": [
+    {
+     "wrong": "Ik verheug op het feest.",
+     "right": "Ik verheug me op het feest.",
+     "why": "This verb always needs the reflexive pronoun."
+    },
+    {
+     "wrong": "Wij vermaken zich.",
+     "right": "Wij vermaken ons.",
+     "why": "With wij the pronoun is ons."
+    },
+    {
+     "wrong": "Ik ben me vergist.",
+     "right": "Ik heb me vergist.",
+     "why": "Reflexive verbs take hebben."
+    }
+   ],
+   "fa": "Persian often uses خود for this, but many Dutch reflexive verbs have no خود in Persian. Learn zich with the verb."
+  }
+ ],
+ "dialogue": {
+  "id": "d-main",
+  "title": "Een uitnodiging van de buurvrouw",
+  "setting": "Marieke stops Sara and Ali in the street to invite them to her 65th birthday.",
+  "speakers": [
+   {
+    "name": "Marieke",
+    "role": "neighbour",
+    "voice": "female"
+   },
+   {
+    "name": "Sara",
+    "role": "guest",
+    "voice": "female"
+   },
+   {
+    "name": "Ali",
+    "role": "guest",
+    "voice": "male"
+   }
+  ],
+  "lines": [
+   {
+    "speaker": "Marieke",
+    "nl": "Hé, Sara, Ali! Hebben jullie even?",
+    "en": "Hi Sara, Ali! Have you got a moment?"
+   },
+   {
+    "speaker": "Sara",
+    "nl": "Natuurlijk. Wat is er?",
+    "en": "Of course. What is it?"
+   },
+   {
+    "speaker": "Marieke",
+    "nl": "Zaterdag word ik vijfenzestig. Ik geef een klein feest. Jullie komen toch?",
+    "en": "On Saturday I turn sixty-five. I’m throwing a small party. You’re coming, aren’t you?"
+   },
+   {
+    "speaker": "Ali",
+    "nl": "Wat leuk, gefeliciteerd alvast! Hoe laat begint het?",
+    "en": "How nice, congratulations in advance! What time does it start?"
+   },
+   {
+    "speaker": "Marieke",
+    "nl": "Om drie uur. Kom maar gewoon binnen, de deur staat open.",
+    "en": "At three o’clock. Just come in, the door will be open."
+   },
+   {
+    "speaker": "Sara",
+    "nl": "Ik verheug me erop. Zullen we iets meenemen?",
+    "en": "I’m looking forward to it. Shall we bring something?"
+   },
+   {
+    "speaker": "Marieke",
+    "nl": "Neem alleen jezelf mee, hoor. Nou ja, misschien een paar van die lekkere Perzische hapjes.",
+    "en": "Just bring yourselves. Well, maybe a few of those tasty Persian snacks."
+   },
+   {
+    "speaker": "Sara",
+    "nl": "Dat doe ik graag. Komen er veel mensen?",
+    "en": "I’d love to. Are many people coming?"
+   },
+   {
+    "speaker": "Marieke",
+    "nl": "Ongeveer twintig. De buurt, mijn zus en een paar vriendinnen van de sportschool.",
+    "en": "About twenty. The neighbours, my sister and a few friends from the gym."
+   },
+   {
+    "speaker": "Ali",
+    "nl": "Ik herinner me je zus nog. Zij heeft ons toen met de verhuizing geholpen.",
+    "en": "I still remember your sister. She helped us with the move."
+   },
+   {
+    "speaker": "Marieke",
+    "nl": "Precies! Ze verheugt zich erop jullie weer te zien.",
+    "en": "Exactly! She’s looking forward to seeing you again."
+   },
+   {
+    "speaker": "Sara",
+    "nl": "Wacht even, ik vergis me. Zaterdag heb ik tot vier uur cursus.",
+    "en": "Hold on, I’ve made a mistake. On Saturday I have a course until four."
+   },
+   {
+    "speaker": "Marieke",
+    "nl": "Dat geeft niet. Kom dan gewoon wat later.",
+    "en": "That doesn’t matter. Just come a bit later."
+   },
+   {
+    "speaker": "Ali",
+    "nl": "Dan kom ik vast om drie uur en Sara komt daarna.",
+    "en": "Then I’ll come at three and Sara will come afterwards."
+   },
+   {
+    "speaker": "Marieke",
+    "nl": "Gezellig! Ik zie jullie zaterdag.",
+    "en": "Lovely! See you on Saturday."
+   }
+  ],
+  "questions": [
+   {
+    "id": "q1",
+    "question": "Why does Marieke invite them?",
+    "options": [
+     "Her 65th birthday",
+     "Her house warming",
+     "Her sister’s wedding"
+    ],
+    "correct": 0
+   },
+   {
+    "id": "q2",
+    "question": "What may Sara bring?",
+    "options": [
+     "Drinks",
+     "Persian snacks",
+     "Flowers only"
+    ],
+    "correct": 1
+   },
+   {
+    "id": "q3",
+    "question": "Why will Sara come later?",
+    "options": [
+     "She has a course until four",
+     "She has to work late",
+     "She forgot the party"
+    ],
+    "correct": 0
+   },
+   {
+    "id": "q4",
+    "question": "Who helped them move?",
+    "options": [
+     "Marieke’s sister",
+     "Daan",
+     "A neighbour from the gym"
+    ],
+    "correct": 0
+   }
+  ]
+ },
+ "readings": [
+  {
+   "id": "r-appje",
+   "title": "Uitnodiging voor het buurtfeest",
+   "genre": "WhatsApp message",
+   "text": "Lieve buren,\n\nOp zaterdag 12 juni houden we weer ons jaarlijkse buurtfeest! We beginnen om vier uur in de speeltuin achter de Lindenstraat. Jullie komen toch?\n\nDit jaar doen we het weer samen. De gemeente leent ons tafels en stoelen, maar wij zorgen zelf voor het eten en drinken. Neem dus iets lekkers mee: een salade, hapjes of een taart. Kinderen kunnen zich vermaken met spelletjes en een springkussen.\n\nHelpen jullie even mee? We zoeken mensen die om drie uur de slingers willen ophangen en na afloop willen opruimen. Meld je maar aan bij Marieke op nummer 14.\n\nKun je niet komen? Geen probleem, hoor. Laat het ons wel even weten, dan weten we hoeveel mensen er komen. Stuur je reactie vóór vrijdag 4 juni.\n\nVoor de kinderen is er om vijf uur een kleine verrassing. Om zes uur gaan we samen eten aan lange tafels in het gras, en daarna is er muziek tot een uur of tien. Als het regent, verhuizen we naar de gymzaal van de school om de hoek.\n\nWil je iets betalen voor de drankjes? Een kleine bijdrage is welkom, maar het hoeft niet.\n\nWij verheugen ons erop om iedereen weer te zien, ook de nieuwe buren!\n\nGroetjes,\nde buurtcommissie",
+   "questions": [
+    {
+     "id": "q1",
+     "question": "Where is the party?",
+     "options": [
+      "In the playground behind Lindenstraat",
+      "At Marieke’s house",
+      "In the town hall"
+     ],
+     "correct": 0
+    },
+    {
+     "id": "q2",
+     "question": "What does the municipality provide?",
+     "options": [
+      "Food",
+      "Tables and chairs",
+      "A band"
+     ],
+     "correct": 1
+    },
+    {
+     "id": "q3",
+     "question": "What must people do if they cannot come?",
+     "options": [
+      "Nothing",
+      "Let the committee know",
+      "Pay a fee"
+     ],
+     "correct": 1
+    },
+    {
+     "id": "q4",
+     "question": "By when should you answer?",
+     "options": [
+      "Friday 4 June",
+      "Saturday 12 June",
+      "Three o’clock"
+     ],
+     "correct": 0
+    }
+   ],
+   "glossary": [
+    {
+     "nl": "jaarlijks",
+     "en": "annual"
+    },
+    {
+     "nl": "de speeltuin",
+     "en": "playground"
+    },
+    {
+     "nl": "lenen",
+     "en": "to lend; to borrow"
+    },
+    {
+     "nl": "zorgen voor",
+     "en": "to take care of"
+    },
+    {
+     "nl": "het springkussen",
+     "en": "bouncy castle"
+    },
+    {
+     "nl": "na afloop",
+     "en": "afterwards"
+    },
+    {
+     "nl": "opruimen",
+     "en": "to tidy up"
+    },
+    {
+     "nl": "de buurtcommissie",
+     "en": "neighbourhood committee"
+    },
+    {
+     "nl": "de bijdrage",
+     "en": "contribution"
+    },
+    {
+     "nl": "de gymzaal",
+     "en": "school gym"
+    },
+    {
+     "nl": "om de hoek",
+     "en": "round the corner"
+    }
+   ]
+  }
+ ],
+ "writing": [
+  {
+   "id": "w-reactie",
+   "prompt": "Reply to the neighbourhood party message: accept, say what you will bring and offer to help.",
+   "promptNl": "Reageer op de uitnodiging voor het buurtfeest.",
+   "register": "informal",
+   "minWords": 40,
+   "maxWords": 90,
+   "contentPoints": [
+    "Thank them and say you are coming (use a reflexive verb)",
+    "Say what you will bring",
+    "Offer to help or ask a question",
+    "Use at least two particles such as even, toch or wel"
+   ],
+   "modelAnswer": "Hallo allemaal, bedankt voor de uitnodiging! Wij komen heel graag en ik verheug me er echt op. Mijn man maakt een grote rijstsalade en ik neem een paar hapjes mee. We kunnen om drie uur wel even helpen met de slingers, hoor. Na afloop kunnen we ook mee opruimen. Is er eigenlijk nog iets anders nodig? Groetjes, Sara",
+   "targetTags": [
+    "reflexive",
+    "modalParticles"
+   ]
+  }
+ ],
+ "roleplay": {
+  "id": "rp-uitnodigen",
+  "setting": "A colleague, Daan, invites you to a get-together on Friday evening.",
+  "learnerRole": "Yourself, answering an invitation",
+  "partnerRole": "Daan, your friendly colleague",
+  "goals": [
+   "Accept or decline politely",
+   "Use a reflexive verb",
+   "Ask what to bring"
+  ],
+  "script": [
+   {
+    "partner": "Hé! Vrijdag geef ik een borrel bij mij thuis. Kom je ook?",
+    "partnerEn": "Hey! On Friday I’m having drinks at my place. Are you coming too?",
+    "expected": [
+     "Wat leuk! Ik kom graag.",
+     "Gezellig, ik kom zeker."
+    ],
+    "hintEn": "Accept the invitation enthusiastically."
+   },
+   {
+    "partner": "Mooi. Verheug je je erop?",
+    "partnerEn": "Great. Are you looking forward to it?",
+    "expected": [
+     "Ja, ik verheug me erop.",
+     "Ja, ik verheug me er echt op."
+    ],
+    "hintEn": "Use ik verheug me erop."
+   },
+   {
+    "partner": "Het begint om acht uur. Is dat goed?",
+    "partnerEn": "It starts at eight. Is that all right?",
+    "expected": [
+     "Ja, dat is prima.",
+     "Ik kom misschien een beetje later, is dat erg?"
+    ],
+    "hintEn": "Confirm, or say you will be later."
+   },
+   {
+    "partner": "Geen probleem, hoor. Neem je iets mee?",
+    "partnerEn": "No problem at all. Are you bringing something?",
+    "expected": [
+     "Ja, ik neem wat hapjes mee.",
+     "Zal ik een fles sap meenemen?"
+    ],
+    "hintEn": "Say what you will bring, or ask."
+   },
+   {
+    "partner": "Lekker! Weet je het adres nog?",
+    "partnerEn": "Lovely! Do you still know the address?",
+    "expected": [
+     "Nee, ik herinner het me niet. Kun je het even sturen?",
+     "Kun je het adres even sturen?"
+    ],
+    "hintEn": "Ask him to send it, using even."
+   },
+   {
+    "partner": "Doe ik. En als je toch niet kunt, meld je even af.",
+    "partnerEn": "Will do. And if you can’t make it after all, let me know.",
+    "expected": [
+     "Natuurlijk, dat doe ik.",
+     "Ja hoor, dan laat ik het je weten."
+    ],
+    "hintEn": "Promise to let him know."
+   },
+   {
+    "partner": "Top. Tot vrijdag dan!",
+    "partnerEn": "Great. See you on Friday!",
+    "expected": [
+     "Tot vrijdag!",
+     "Tot dan!"
+    ],
+    "hintEn": "Say goodbye."
+   }
+  ]
+ },
+ "exercises": [
+  {
+   "id": "x01",
+   "kind": "listenChoose",
+   "skill": "listening",
+   "tags": [
+    "reflexive"
+   ],
+   "prompt": "Listen and choose the answer.",
+   "audioText": "Wacht even, ik vergis me. Zaterdag heb ik tot vier uur cursus.",
+   "question": "What is the problem?",
+   "options": [
+    "Sara has a course on Saturday",
+    "Sara lost the address",
+    "Sara is ill"
+   ],
+   "correct": 0
+  },
+  {
+   "id": "x02",
+   "kind": "gapFill",
+   "skill": "grammar",
+   "tags": [
+    "modalParticles"
+   ],
+   "prompt": "Fill in the particle that asks for agreement.",
+   "text": "Jullie komen ___?",
+   "gaps": [
+    [
+     "toch",
+     "hè"
+    ]
+   ],
+   "en": "You’re coming, aren’t you?"
+  },
+  {
+   "id": "x03",
+   "kind": "gapFill",
+   "skill": "grammar",
+   "tags": [
+    "reflexive"
+   ],
+   "prompt": "Fill the gap.",
+   "text": "Ik verheug ___ op het feest.",
+   "gaps": [
+    [
+     "me",
+     "mij"
+    ]
+   ],
+   "en": "I’m looking forward to the party."
+  },
+  {
+   "id": "x04",
+   "kind": "wordOrder",
+   "skill": "grammar",
+   "tags": [
+    "modalParticles",
+    "imperative"
+   ],
+   "prompt": "Put the words in the right order.",
+   "tiles": [
+    "Kom",
+    "maar",
+    "gewoon",
+    "binnen."
+   ],
+   "en": "Just come in.",
+   "answers": [
+    "Kom maar gewoon binnen.",
+    "Kom gewoon maar binnen."
+   ]
+  },
+  {
+   "id": "x05",
+   "kind": "dictation",
+   "skill": "listening",
+   "tags": [
+    "reflexive"
+   ],
+   "prompt": "Listen and type what you hear.",
+   "audioText": "Ik herinner me je zus nog.",
+   "answers": [
+    "Ik herinner me je zus nog."
+   ]
+  },
+  {
+   "id": "x06",
+   "kind": "dialogueComplete",
+   "skill": "speaking",
+   "tags": [
+    "modalParticles"
+   ],
+   "prompt": "Accept the invitation and ask what time it starts.",
+   "lines": [
+    {
+     "speaker": "Marieke",
+     "nl": "Zaterdag geef ik een feestje. Kom je ook?"
+    },
+    {
+     "speaker": "Ali",
+     "nl": "___"
+    },
+    {
+     "speaker": "Marieke",
+     "nl": "Om drie uur."
+    }
+   ],
+   "gapIndex": 1,
+   "answers": [
+    "Ja, graag! Hoe laat begint het?",
+    "Ja, leuk! Hoe laat begint het?",
+    "Natuurlijk! Hoe laat begint het?",
+    "Wat leuk, ik kom graag. Hoe laat begint het?",
+    "Ja, graag. Hoe laat begint het?",
+    "Ja, natuurlijk! Hoe laat begint het?"
+   ]
+  },
+  {
+   "id": "x07",
+   "kind": "shadowing",
+   "skill": "speaking",
+   "tags": [
+    "modalParticles"
+   ],
+   "prompt": "Listen, repeat aloud and compare.",
+   "text": "Jullie komen toch zaterdag?",
+   "en": "You are coming on Saturday, aren’t you?",
+   "focus": "Toch is unstressed; the pitch rises at the end."
+  },
+  {
+   "id": "x08",
+   "kind": "multipleChoice",
+   "skill": "reading",
+   "tags": [
+    "wordChoice"
+   ],
+   "prompt": "Choose the best answer.",
+   "question": "What is a „borrel”?",
+   "options": [
+    "An informal get-together with drinks",
+    "A birthday present",
+    "A written invitation"
+   ],
+   "correct": 0
+  },
+  {
+   "id": "x09",
+   "kind": "multipleChoice",
+   "skill": "reading",
+   "tags": [
+    "wordChoice"
+   ],
+   "prompt": "Choose the best answer.",
+   "question": "Which word means \"unfortunately\"?",
+   "options": [
+    "helaas",
+    "gerust",
+    "natuurlijk",
+    "even"
+   ],
+   "correct": 0
+  },
+  {
+   "id": "x10",
+   "kind": "gapFill",
+   "skill": "grammar",
+   "tags": [
+    "wordChoice"
+   ],
+   "prompt": "Fill the gap.",
+   "text": "Morgen word ik dertig. Ik ben morgen ___.",
+   "gaps": [
+    [
+     "jarig"
+    ]
+   ],
+   "en": "Tomorrow I turn thirty. It’s my birthday tomorrow."
+  },
+  {
+   "id": "x11",
+   "kind": "gapFill",
+   "skill": "grammar",
+   "tags": [
+    "article"
+   ],
+   "prompt": "Fill in an article.",
+   "text": "We geven haar ___ cadeau.",
+   "gaps": [
+    [
+     "het",
+     "een"
+    ]
+   ],
+   "en": "We give her the present / a present."
+  },
+  {
+   "id": "x12",
+   "kind": "gapFill",
+   "skill": "grammar",
+   "tags": [
+    "wordChoice",
+    "separable"
+   ],
+   "prompt": "Fill the gap.",
+   "text": "Ik kan zaterdag niet. Ik moet helaas ___.",
+   "gaps": [
+    [
+     "afzeggen"
+    ]
+   ],
+   "en": "I can’t on Saturday. Unfortunately I have to cancel."
+  },
+  {
+   "id": "x13",
+   "kind": "gapFill",
+   "skill": "grammar",
+   "tags": [
+    "plural"
+   ],
+   "prompt": "Fill in the plural of \"gast\".",
+   "text": "Er komen twintig ___.",
+   "gaps": [
+    [
+     "gasten"
+    ]
+   ],
+   "en": "Twenty guests are coming."
+  },
+  {
+   "id": "x14",
+   "kind": "conjugate",
+   "skill": "grammar",
+   "tags": [
+    "presentTense",
+    "separable"
+   ],
+   "prompt": "Give the right form of the verb.",
+   "verb": "uitnodigen",
+   "subject": "zij (ze, plural)",
+   "tense": "present",
+   "sentence": "Ze ___ ons ___.",
+   "answers": [
+    "nodigen uit"
+   ]
+  },
+  {
+   "id": "x15",
+   "kind": "conjugate",
+   "skill": "grammar",
+   "tags": [
+    "perfectHebben",
+    "separable"
+   ],
+   "prompt": "Give the right form of the verb.",
+   "verb": "meenemen",
+   "subject": "ik",
+   "tense": "perfect",
+   "sentence": "Ik ___ een cadeau ___.",
+   "answers": [
+    "heb meegenomen"
+   ]
+  },
+  {
+   "id": "x16",
+   "kind": "translate",
+   "skill": "writing",
+   "tags": [
+    "wordChoice"
+   ],
+   "prompt": "Translate into Dutch.",
+   "en": "Happy birthday!",
+   "answers": [
+    "Gefeliciteerd met je verjaardag!",
+    "Gefeliciteerd met je verjaardag",
+    "Fijne verjaardag!",
+    "Van harte gefeliciteerd!",
+    "Van harte gefeliciteerd met je verjaardag!",
+    "Hartelijk gefeliciteerd met je verjaardag!",
+    "Gefeliciteerd met uw verjaardag!",
+    "Gefeliciteerd!"
+   ]
+  },
+  {
+   "id": "x17",
+   "kind": "minimalPair",
+   "skill": "listening",
+   "tags": [
+    "pronunciation"
+   ],
+   "prompt": "Which word do you hear?",
+   "pair": [
+    "taart",
+    "tart"
+   ],
+   "say": 0,
+   "focus": "Long aa versus short a."
+  },
+  {
+   "id": "x18",
+   "kind": "minimalPair",
+   "skill": "listening",
+   "tags": [
+    "pronunciation"
+   ],
+   "prompt": "Which word do you hear?",
+   "pair": [
+    "vier",
+    "veer"
+   ],
+   "say": 0,
+   "focus": "The ie of vier versus the ee of veer."
+  },
+  {
+   "id": "x19",
+   "kind": "gapFill",
+   "skill": "grammar",
+   "tags": [
+    "modalParticles"
+   ],
+   "prompt": "Make the request friendly and small.",
+   "text": "Kun je ___ de deur openen?",
+   "gaps": [
+    [
+     "even",
+     "eventjes"
+    ]
+   ],
+   "en": "Could you just open the door?"
+  },
+  {
+   "id": "x20",
+   "kind": "gapFill",
+   "skill": "grammar",
+   "tags": [
+    "modalParticles"
+   ],
+   "prompt": "Fill the gap.",
+   "text": "Dat is niet erg, ___.",
+   "gaps": [
+    [
+     "hoor",
+     "joh"
+    ]
+   ],
+   "en": "That’s really no problem."
+  },
+  {
+   "id": "x21",
+   "kind": "gapFill",
+   "skill": "grammar",
+   "tags": [
+    "reflexive"
+   ],
+   "prompt": "Fill the gap.",
+   "text": "Wij hebben ___ goed vermaakt.",
+   "gaps": [
+    [
+     "ons"
+    ]
+   ],
+   "en": "We had a great time."
+  },
+  {
+   "id": "x22",
+   "kind": "gapFill",
+   "skill": "grammar",
+   "tags": [
+    "reflexive"
+   ],
+   "prompt": "Fill the gap.",
+   "text": "Hebben jullie ___ al aangemeld?",
+   "gaps": [
+    [
+     "je"
+    ]
+   ],
+   "en": "Have you (plural) signed up yet?"
+  },
+  {
+   "id": "x23",
+   "kind": "gapFill",
+   "skill": "grammar",
+   "tags": [
+    "reflexive"
+   ],
+   "prompt": "Fill the gap.",
+   "text": "Hij vergist ___ in de datum.",
+   "gaps": [
+    [
+     "zich"
+    ]
+   ],
+   "en": "He is getting the date wrong."
+  },
+  {
+   "id": "x24",
+   "kind": "conjugate",
+   "skill": "grammar",
+   "tags": [
+    "reflexive",
+    "presentTense"
+   ],
+   "prompt": "Give the right form of the verb.",
+   "verb": "zich verheugen",
+   "subject": "wij",
+   "tense": "present",
+   "sentence": "Wij ___ op zaterdag.",
+   "answers": [
+    "verheugen ons"
+   ]
+  },
+  {
+   "id": "x25",
+   "kind": "conjugate",
+   "skill": "grammar",
+   "tags": [
+    "reflexive",
+    "perfectHebben"
+   ],
+   "prompt": "Give the right form of the verb.",
+   "verb": "zich vergissen",
+   "subject": "ik",
+   "tense": "perfect",
+   "sentence": "Ik ___ in de tijd.",
+   "answers": [
+    "heb me vergist",
+    "heb mij vergist"
+   ]
+  },
+  {
+   "id": "x26",
+   "kind": "conjugate",
+   "skill": "grammar",
+   "tags": [
+    "reflexive",
+    "presentTense"
+   ],
+   "prompt": "Give the right form of the verb.",
+   "verb": "zich vervelen",
+   "subject": "hij",
+   "tense": "present",
+   "sentence": "Hij ___ nooit.",
+   "answers": [
+    "verveelt zich"
+   ]
+  },
+  {
+   "id": "x27",
+   "kind": "wordOrder",
+   "skill": "grammar",
+   "tags": [
+    "reflexive"
+   ],
+   "prompt": "Put the words in the right order.",
+   "tiles": [
+    "Morgen",
+    "meld",
+    "ik",
+    "me",
+    "aan."
+   ],
+   "en": "Tomorrow I’ll sign up.",
+   "answers": [
+    "Morgen meld ik me aan.",
+    "Ik meld me morgen aan."
+   ]
+  },
+  {
+   "id": "x28",
+   "kind": "wordOrder",
+   "skill": "grammar",
+   "tags": [
+    "reflexive",
+    "verbFinal"
+   ],
+   "prompt": "Put the words in the right order.",
+   "tiles": [
+    "Ze",
+    "zegt",
+    "dat",
+    "ze",
+    "zich",
+    "vergist",
+    "heeft."
+   ],
+   "en": "She says she was mistaken.",
+   "answers": [
+    "Ze zegt dat ze zich vergist heeft.",
+    "Ze zegt dat ze zich heeft vergist."
+   ]
+  },
+  {
+   "id": "x29",
+   "kind": "wordOrder",
+   "skill": "grammar",
+   "tags": [
+    "modalParticles",
+    "questions"
+   ],
+   "prompt": "Put the words in the right order.",
+   "tiles": [
+    "Wil",
+    "je",
+    "even",
+    "helpen",
+    "met",
+    "de",
+    "slingers?"
+   ],
+   "en": "Will you just help with the garlands?",
+   "answers": [
+    "Wil je even helpen met de slingers?",
+    "Wil je even met de slingers helpen?"
+   ]
+  },
+  {
+   "id": "x30",
+   "kind": "wordOrder",
+   "skill": "grammar",
+   "tags": [
+    "reflexive",
+    "questions"
+   ],
+   "prompt": "Put the words in the right order.",
+   "tiles": [
+    "Heb",
+    "je",
+    "je",
+    "al",
+    "aangemeld?"
+   ],
+   "en": "Have you signed up yet?",
+   "answers": [
+    "Heb je je al aangemeld?"
+   ]
+  },
+  {
+   "id": "x31",
+   "kind": "transform",
+   "skill": "grammar",
+   "tags": [
+    "reflexive"
+   ],
+   "prompt": "Start with \"Wij\".",
+   "source": "Ik herinner me die dag.",
+   "answers": [
+    "Wij herinneren ons die dag."
+   ]
+  },
+  {
+   "id": "x32",
+   "kind": "transform",
+   "skill": "grammar",
+   "tags": [
+    "reflexive",
+    "perfectHebben"
+   ],
+   "prompt": "Rewrite in the perfect tense.",
+   "source": "Ik vermaak me goed.",
+   "answers": [
+    "Ik heb me goed vermaakt.",
+    "Ik heb mij goed vermaakt."
+   ]
+  },
+  {
+   "id": "x33",
+   "kind": "transform",
+   "skill": "grammar",
+   "tags": [
+    "modalParticles",
+    "imperative"
+   ],
+   "prompt": "Make the order friendlier with \"maar\".",
+   "source": "Kom binnen.",
+   "answers": [
+    "Kom maar binnen."
+   ]
+  },
+  {
+   "id": "x34",
+   "kind": "transform",
+   "skill": "grammar",
+   "tags": [
+    "reflexive",
+    "inversion"
+   ],
+   "prompt": "Start with \"Bij Marieke\".",
+   "source": "We vermaken ons altijd bij Marieke.",
+   "answers": [
+    "Bij Marieke vermaken we ons altijd.",
+    "Bij Marieke vermaken wij ons altijd."
+   ]
+  },
+  {
+   "id": "x35",
+   "kind": "errorSpot",
+   "skill": "grammar",
+   "tags": [
+    "reflexive"
+   ],
+   "prompt": "One thing is wrong. Write the sentence correctly.",
+   "sentence": "Ik verheug op het feest.",
+   "wrong": "verheug op",
+   "answers": [
+    "Ik verheug me op het feest.",
+    "Ik verheug mij op het feest."
+   ],
+   "why": "The verb needs me."
+  },
+  {
+   "id": "x36",
+   "kind": "errorSpot",
+   "skill": "grammar",
+   "tags": [
+    "reflexive"
+   ],
+   "prompt": "One thing is wrong. Write the sentence correctly.",
+   "sentence": "Wij vermaken zich altijd bij Marieke.",
+   "wrong": "zich",
+   "answers": [
+    "Wij vermaken ons altijd bij Marieke."
+   ],
+   "why": "With wij the pronoun is ons."
+  },
+  {
+   "id": "x37",
+   "kind": "errorSpot",
+   "skill": "grammar",
+   "tags": [
+    "reflexive",
+    "perfectHebben"
+   ],
+   "prompt": "One thing is wrong. Write the sentence correctly.",
+   "sentence": "Sara is zich vergist.",
+   "wrong": "is",
+   "answers": [
+    "Sara heeft zich vergist."
+   ],
+   "why": "Reflexive verbs take hebben."
+  },
+  {
+   "id": "x38",
+   "kind": "errorSpot",
+   "skill": "grammar",
+   "tags": [
+    "modalParticles"
+   ],
+   "prompt": "One thing is wrong. Write the sentence correctly.",
+   "sentence": "Kom binnen maar.",
+   "wrong": "binnen maar",
+   "answers": [
+    "Kom maar binnen."
+   ],
+   "why": "The particle maar stands after the verb."
+  },
+  {
+   "id": "x39",
+   "kind": "errorSpot",
+   "skill": "grammar",
+   "tags": [
+    "reflexive",
+    "inversion"
+   ],
+   "prompt": "One thing is wrong. Write the sentence correctly.",
+   "sentence": "Morgen ik meld me aan.",
+   "wrong": "ik meld",
+   "answers": [
+    "Morgen meld ik me aan."
+   ],
+   "why": "After Morgen the verb comes first."
+  },
+  {
+   "id": "x40",
+   "kind": "multipleChoice",
+   "skill": "reading",
+   "tags": [
+    "wordChoice"
+   ],
+   "prompt": "Choose the best answer.",
+   "question": "The message says: „Laat het ons wel even weten.” What does it ask?",
+   "options": [
+    "Tell us if you can’t come",
+    "Bring extra food",
+    "Come early"
+   ],
+   "correct": 0
+  },
+  {
+   "id": "x41",
+   "kind": "multipleChoice",
+   "skill": "reading",
+   "tags": [
+    "wordChoice"
+   ],
+   "prompt": "Choose the best answer.",
+   "question": "Who should you contact to help?",
+   "options": [
+    "Marieke at number 14",
+    "The municipality",
+    "Daan"
+   ],
+   "correct": 0
+  },
+  {
+   "id": "x42",
+   "kind": "listenChoose",
+   "skill": "listening",
+   "tags": [
+    "modalParticles"
+   ],
+   "prompt": "Listen and choose the answer.",
+   "audioText": "Neem alleen jezelf mee, hoor.",
+   "question": "What does the speaker mean?",
+   "options": [
+    "You don’t need to bring anything",
+    "Come alone",
+    "Bring your own drink"
+   ],
+   "correct": 0
+  },
+  {
+   "id": "x43",
+   "kind": "listenChoose",
+   "skill": "listening",
+   "tags": [
+    "reflexive"
+   ],
+   "prompt": "Listen and choose the answer.",
+   "audioText": "We hebben ons gisteren prima vermaakt, het was echt gezellig.",
+   "question": "How was yesterday?",
+   "options": [
+    "Great fun",
+    "Boring",
+    "Stressful"
+   ],
+   "correct": 0
+  },
+  {
+   "id": "x44",
+   "kind": "listenChoose",
+   "skill": "listening",
+   "tags": [
+    "modalParticles"
+   ],
+   "prompt": "Listen and choose the answer.",
+   "audioText": "Het buurtfeest begint om vier uur, maar kom gerust eerder om even te helpen.",
+   "question": "What may you do?",
+   "options": [
+    "Come earlier to help",
+    "Come later",
+    "Stay at home"
+   ],
+   "correct": 0
+  },
+  {
+   "id": "x45",
+   "kind": "dictation",
+   "skill": "listening",
+   "tags": [
+    "modalParticles"
+   ],
+   "prompt": "Listen and type what you hear.",
+   "audioText": "Kom maar eens een kopje koffie drinken.",
+   "answers": [
+    "Kom maar eens een kopje koffie drinken."
+   ]
+  },
+  {
+   "id": "x46",
+   "kind": "dictation",
+   "skill": "listening",
+   "tags": [
+    "reflexive"
+   ],
+   "prompt": "Listen and type what you hear.",
+   "audioText": "Wij verheugen ons erop.",
+   "answers": [
+    "Wij verheugen ons erop."
+   ]
+  },
+  {
+   "id": "x47",
+   "kind": "gapFill",
+   "skill": "grammar",
+   "tags": [
+    "reflexive"
+   ],
+   "prompt": "Fill the gap.",
+   "text": "De kinderen kunnen ___ vermaken met spelletjes.",
+   "gaps": [
+    [
+     "zich"
+    ]
+   ],
+   "en": "The children can enjoy themselves with games."
+  },
+  {
+   "id": "x48",
+   "kind": "gapFill",
+   "skill": "grammar",
+   "tags": [
+    "modalParticles"
+   ],
+   "prompt": "Fill the gap.",
+   "text": "Geen probleem, ___. Kom gewoon wat later.",
+   "gaps": [
+    [
+     "hoor",
+     "joh"
+    ]
+   ],
+   "en": "No problem at all. Just come a bit later."
+  },
+  {
+   "id": "x49",
+   "kind": "wordOrder",
+   "skill": "grammar",
+   "tags": [
+    "reflexive"
+   ],
+   "prompt": "Put the words in the right order.",
+   "tiles": [
+    "We",
+    "hebben",
+    "ons",
+    "goed",
+    "vermaakt."
+   ],
+   "en": "We had a great time.",
+   "answers": [
+    "We hebben ons goed vermaakt."
+   ]
+  },
+  {
+   "id": "x50",
+   "kind": "wordOrder",
+   "skill": "grammar",
+   "tags": [
+    "modalParticles"
+   ],
+   "prompt": "Put the words in the right order.",
+   "tiles": [
+    "Laat",
+    "het",
+    "ons",
+    "wel",
+    "even",
+    "weten."
+   ],
+   "en": "Do just let us know.",
+   "answers": [
+    "Laat het ons wel even weten."
+   ]
+  },
+  {
+   "id": "x51",
+   "kind": "wordOrder",
+   "skill": "grammar",
+   "tags": [
+    "reflexive",
+    "inversion"
+   ],
+   "prompt": "Put the words in the right order.",
+   "tiles": [
+    "Voor",
+    "zaterdag",
+    "moet",
+    "je",
+    "je",
+    "aanmelden."
+   ],
+   "en": "You have to sign up for Saturday.",
+   "answers": [
+    "Voor zaterdag moet je je aanmelden.",
+    "Je moet je voor zaterdag aanmelden.",
+    "Je moet je aanmelden voor zaterdag."
+   ]
+  },
+  {
+   "id": "x52",
+   "kind": "dictation",
+   "skill": "listening",
+   "tags": [
+    "modalParticles"
+   ],
+   "prompt": "Listen and type what you hear.",
+   "audioText": "Jullie komen toch ook?",
+   "answers": [
+    "Jullie komen toch ook?"
+   ]
+  },
+  {
+   "id": "x53",
+   "kind": "dialogueComplete",
+   "skill": "speaking",
+   "tags": [
+    "modalParticles"
+   ],
+   "prompt": "Offer to help.",
+   "lines": [
+    {
+     "speaker": "Marieke",
+     "nl": "Ik moet de slingers nog ophangen."
+    },
+    {
+     "speaker": "Ali",
+     "nl": "___"
+    },
+    {
+     "speaker": "Marieke",
+     "nl": "Graag, wat aardig!"
+    }
+   ],
+   "gapIndex": 1,
+   "answers": [
+    "Zal ik even helpen?",
+    "Zal ik je even helpen?",
+    "Zal ik u even helpen?",
+    "Kan ik even helpen?",
+    "Zal ik dat even doen?",
+    "Zal ik ze even ophangen?"
+   ]
+  },
+  {
+   "id": "x54",
+   "kind": "translate",
+   "skill": "writing",
+   "tags": [
+    "reflexive"
+   ],
+   "prompt": "Translate into Dutch.",
+   "en": "I am looking forward to the party.",
+   "answers": [
+    "Ik verheug me op het feest.",
+    "Ik verheug mij op het feest.",
+    "Ik kijk uit naar het feest.",
+    "Ik verheug me op het feestje.",
+    "Ik verheug mij op het feestje.",
+    "Ik kijk uit naar het feestje."
+   ]
+  },
+  {
+   "id": "x55",
+   "kind": "translate",
+   "skill": "writing",
+   "tags": [
+    "reflexive",
+    "perfectHebben"
+   ],
+   "prompt": "Translate into Dutch.",
+   "en": "I was mistaken.",
+   "answers": [
+    "Ik heb me vergist.",
+    "Ik heb mij vergist.",
+    "Ik vergiste me.",
+    "Ik vergiste mij."
+   ]
+  },
+  {
+   "id": "x56",
+   "kind": "translate",
+   "skill": "writing",
+   "tags": [
+    "modalInf",
+    "wordChoice"
+   ],
+   "prompt": "Translate into Dutch.",
+   "en": "Shall I bring something?",
+   "answers": [
+    "Zal ik iets meenemen?",
+    "Zal ik wat meenemen?"
+   ]
+  },
+  {
+   "id": "x57",
+   "kind": "translate",
+   "skill": "writing",
+   "tags": [
+    "modalInf"
+   ],
+   "prompt": "Translate into Dutch.",
+   "en": "Unfortunately I can’t come.",
+   "answers": [
+    "Helaas kan ik niet komen.",
+    "Ik kan helaas niet komen."
+   ]
+  },
+  {
+   "id": "x58",
+   "kind": "translate",
+   "skill": "writing",
+   "tags": [
+    "modalParticles"
+   ],
+   "prompt": "Translate into Dutch.",
+   "en": "Just come in.",
+   "answers": [
+    "Kom maar binnen.",
+    "Kom maar gewoon binnen.",
+    "Kom gewoon binnen.",
+    "Kom maar gerust binnen."
+   ]
+  },
+  {
+   "id": "x59",
+   "kind": "translate",
+   "skill": "writing",
+   "tags": [
+    "reflexive"
+   ],
+   "prompt": "Translate into Dutch.",
+   "en": "May I introduce myself?",
+   "answers": [
+    "Mag ik me even voorstellen?",
+    "Mag ik mij even voorstellen?",
+    "Mag ik me voorstellen?",
+    "Mag ik mij voorstellen?",
+    "Kan ik me even voorstellen?"
+   ]
+  },
+  {
+   "id": "x60",
+   "kind": "shadowing",
+   "skill": "speaking",
+   "tags": [
+    "reflexive"
+   ],
+   "prompt": "Listen, repeat aloud and compare.",
+   "text": "Ik verheug me er echt op.",
+   "en": "I’m really looking forward to it.",
+   "focus": "The eu in verheug; keep me light."
+  },
+  {
+   "id": "x61",
+   "kind": "shadowing",
+   "skill": "speaking",
+   "tags": [
+    "modalParticles"
+   ],
+   "prompt": "Listen, repeat aloud and compare.",
+   "text": "Kom maar eens langs, hoor.",
+   "en": "Do drop by some time.",
+   "focus": "Three particles in a row, all unstressed."
+  },
+  {
+   "id": "x62",
+   "kind": "speakAnswer",
+   "skill": "speaking",
+   "tags": [
+    "reflexive"
+   ],
+   "prompt": "Answer aloud in Dutch.",
+   "question": "Waar verheug je je op dit weekend?",
+   "questionEn": "What are you looking forward to this weekend?",
+   "answers": [
+    "Ik verheug me op een feest.",
+    "Ik verheug me op de borrel op vrijdag.",
+    "Ik verheug me erop om uit te slapen."
+   ]
+  },
+  {
+   "id": "x63",
+   "kind": "speakAnswer",
+   "skill": "speaking",
+   "tags": [
+    "modalParticles"
+   ],
+   "prompt": "Answer aloud in Dutch.",
+   "question": "Een buur vraagt of je zaterdag komt. Wat zeg je?",
+   "questionEn": "A neighbour asks if you’re coming on Saturday. What do you say?",
+   "answers": [
+    "Ja hoor, ik kom graag.",
+    "Helaas kan ik niet, maar bedankt voor de uitnodiging."
+   ]
+  },
+  {
+   "id": "x64",
+   "kind": "speakAnswer",
+   "skill": "speaking",
+   "tags": [
+    "reflexive"
+   ],
+   "prompt": "Answer aloud in Dutch.",
+   "question": "Hoe vermaak je je op een feest?",
+   "questionEn": "How do you enjoy yourself at a party?",
+   "answers": [
+    "Ik vermaak me door met mensen te praten.",
+    "Ik vermaak me goed als er lekker eten is."
+   ]
+  },
+  {
+   "id": "x65",
+   "kind": "dialogueComplete",
+   "skill": "speaking",
+   "tags": [
+    "reflexive"
+   ],
+   "prompt": "Say politely that you have to cancel because you got the date wrong.",
+   "lines": [
+    {
+     "speaker": "Daan",
+     "nl": "Dus je komt vrijdag?"
+    },
+    {
+     "speaker": "Sara",
+     "nl": "___"
+    },
+    {
+     "speaker": "Daan",
+     "nl": "O, wat jammer!"
+    }
+   ],
+   "gapIndex": 1,
+   "answers": [
+    "Helaas niet, ik heb me vergist in de datum.",
+    "Nee, sorry, ik heb me in de datum vergist.",
+    "Helaas niet, ik heb me in de datum vergist.",
+    "Nee, sorry, ik heb me vergist in de datum.",
+    "Sorry, ik moet afzeggen, want ik heb me in de datum vergist.",
+    "Sorry, ik moet afzeggen, want ik heb me vergist in de datum.",
+    "Helaas moet ik afzeggen, ik heb me in de datum vergist.",
+    "Helaas moet ik afzeggen, want ik heb me vergist in de datum."
+   ]
+  },
+  {
+   "id": "x66",
+   "kind": "transform",
+   "skill": "grammar",
+   "tags": [
+    "indirectSpeech"
+   ],
+   "prompt": "Start with \"Marieke zegt dat\".",
+   "source": "Ik word zaterdag vijfenzestig.",
+   "answers": [
+    "Marieke zegt dat ze zaterdag vijfenzestig wordt.",
+    "Marieke zegt dat zij zaterdag vijfenzestig wordt."
+   ]
+  },
+  {
+   "id": "x67",
+   "kind": "gapFill",
+   "skill": "grammar",
+   "tags": [
+    "subordinators"
+   ],
+   "prompt": "Fill the gap.",
+   "text": "Weet je ___ Daan ook komt?",
+   "gaps": [
+    [
+     "of"
+    ]
+   ],
+   "en": "Do you know whether Daan is coming too?"
+  },
+  {
+   "id": "x68",
+   "kind": "gapFill",
+   "skill": "grammar",
+   "tags": [
+    "zullen"
+   ],
+   "prompt": "Fill the gap.",
+   "text": "___ we om acht uur afspreken?",
+   "gaps": [
+    [
+     "Zullen",
+     "Kunnen"
+    ]
+   ],
+   "en": "Shall we arrange to meet at eight?"
+  },
+  {
+   "id": "x69",
+   "kind": "wordOrder",
+   "skill": "grammar",
+   "tags": [
+    "subordinators",
+    "verbFinal"
+   ],
+   "prompt": "Put the words in the right order.",
+   "tiles": [
+    "Ik",
+    "weet",
+    "niet",
+    "of",
+    "ik",
+    "kan",
+    "komen."
+   ],
+   "en": "I don’t know whether I can come.",
+   "answers": [
+    "Ik weet niet of ik kan komen.",
+    "Ik weet niet of ik komen kan."
+   ]
+  },
+  {
+   "id": "x70",
+   "kind": "gapFill",
+   "skill": "grammar",
+   "tags": [
+    "omdatWant",
+    "coordinators"
+   ],
+   "prompt": "want or omdat?",
+   "text": "Ik kom later, ___ ik heb eerst cursus.",
+   "gaps": [
+    [
+     "want"
+    ]
+   ],
+   "en": "I’ll come later, because I have a course first."
+  }
+ ],
+ "unitTest": [
+  "x01",
+  "x02",
+  "x03",
+  "x06",
+  "x08",
+  "x19",
+  "x21",
+  "x24",
+  "x29",
+  "x31",
+  "x33",
+  "x35",
+  "x37",
+  "x40",
+  "x42",
+  "x45",
+  "x54",
+  "x55",
+  "x57",
+  "x60",
+  "x62",
+  "x65",
+  "x66"
+ ],
+ "lessons": [
+  {
+   "id": "les-1",
+   "type": "dialogue",
+   "title": "Are you coming on Saturday?",
+   "estMinutes": 11,
+   "steps": [
+    "d-main",
+    "x01",
+    "x02",
+    "x03",
+    "x04",
+    "x05",
+    "x06",
+    "x07"
+   ]
+  },
+  {
+   "id": "les-2",
+   "type": "words",
+   "title": "Words for parties and visits",
+   "estMinutes": 12,
+   "steps": [
+    "x08",
+    "x09",
+    "x10",
+    "x11",
+    "x12",
+    "x13",
+    "x14",
+    "x15",
+    "x16",
+    "x17",
+    "x18"
+   ]
+  },
+  {
+   "id": "les-3",
+   "type": "grammar",
+   "title": "Friendly little words and zich",
+   "estMinutes": 14,
+   "steps": [
+    "g-particles",
+    "g-reflexive",
+    "x19",
+    "x20",
+    "x21",
+    "x22",
+    "x23",
+    "x24",
+    "x25",
+    "x26",
+    "x27",
+    "x28",
+    "x29",
+    "x30",
+    "x31",
+    "x32",
+    "x33",
+    "x34",
+    "x35",
+    "x36",
+    "x37",
+    "x38",
+    "x39"
+   ]
+  },
+  {
+   "id": "les-4",
+   "type": "readListen",
+   "title": "The neighbourhood invitation",
+   "estMinutes": 12,
+   "steps": [
+    "r-appje",
+    "x40",
+    "x41",
+    "x42",
+    "x43",
+    "x44",
+    "x45",
+    "x46",
+    "x47",
+    "x48",
+    "x49",
+    "x50",
+    "x51",
+    "x52",
+    "x53"
+   ]
+  },
+  {
+   "id": "les-5",
+   "type": "write",
+   "title": "Write your reply",
+   "estMinutes": 10,
+   "steps": [
+    "x54",
+    "x55",
+    "x56",
+    "x57",
+    "x58",
+    "x59",
+    "w-reactie"
+   ]
+  },
+  {
+   "id": "les-6",
+   "type": "speak",
+   "title": "Accept or decline",
+   "estMinutes": 10,
+   "steps": [
+    "rp-uitnodigen",
+    "x60",
+    "x61",
+    "x62",
+    "x63",
+    "x64",
+    "x65"
+   ]
+  },
+  {
+   "id": "les-7",
+   "type": "review",
+   "title": "Review",
+   "estMinutes": 10,
+   "steps": [
+    "x66",
+    "x67",
+    "x68",
+    "x69",
+    "x70"
+   ]
+  }
+ ],
+ "faNotes": [
+  {
+   "topic": "Particles",
+   "note": "Words like even, maar, toch and hoor work a bit like Persian دیگه or که: they add attitude. Without them Dutch requests can sound blunt."
+  },
+  {
+   "topic": "Social custom",
+   "note": "At a Dutch birthday people often congratulate not only the birthday person but also the family: Gefeliciteerd met je moeder."
+  }
+ ]
+}

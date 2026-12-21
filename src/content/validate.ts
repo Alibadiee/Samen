@@ -126,7 +126,7 @@ export function validateUnit(raw: unknown, opts: ValidateOptions = {}): { unit: 
   for (const l of u.lexicon) {
     const k = `${l.lemma.toLowerCase()}|${l.pos}`;
     if (lemmaSeen.has(k)) err(`lexeme ${l.lemma}`, 'lemma listed twice');
-    if (earlierLemmas.has(k)) warn(`lexeme ${l.lemma}`, 'already taught in an earlier unit');
+    if (earlierLemmas.has(k) && !l.newSense) warn(`lexeme ${l.lemma}`, 'already taught in an earlier unit');
     lemmaSeen.add(k);
   }
 
@@ -220,7 +220,7 @@ export function articleRule(l: LexemeEntry): 'de' | 'het' | null {
   if (l.pos !== 'noun') return null;
   const w = l.lemma.toLowerCase();
   if (/(je|tje|pje|kje)$/.test(w) && w.length > 4) return 'het';
-  if (/(heid|ing|teit|tie|sie|ij|nis|schap|ster|euse|ica)$/.test(w) && !/^(het)/.test(w)) {
+  if (/(heid|ing|teit|tie|sie|ij|nis|schap|euse|ica)$/.test(w) && !/^(het)/.test(w)) {
     // -nis and -schap have well-known het exceptions (het getuigenis, het landschap, het gezelschap); don't assert those.
     if (/(nis|schap)$/.test(w)) return null;
     return 'de';

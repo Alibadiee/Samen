@@ -1,0 +1,2444 @@
+{
+ "id": "u27",
+ "number": 27,
+ "level": "B1",
+ "title": "Bank, insurance and bills",
+ "titleNl": "Bank, verzekering en rekeningen",
+ "scenario": "Ali finds a double charge on his bank statement, and Sara compares health insurance and deals with bills and reminders.",
+ "canDo": [
+  {
+   "id": "cd-1",
+   "skill": "speaking",
+   "text": "Can explain a problem with a bill or payment on the phone and ask for it to be corrected."
+  },
+  {
+   "id": "cd-2",
+   "skill": "listening",
+   "text": "Can follow an employee who explains costs, terms and what will happen next."
+  },
+  {
+   "id": "cd-3",
+   "skill": "reading",
+   "text": "Can understand a payment reminder and a letter from an insurer, including amounts, dates and conditions."
+  },
+  {
+   "id": "cd-4",
+   "skill": "writing",
+   "text": "Can write a formal letter or email to object to a bill or cancel a contract."
+  },
+  {
+   "id": "cd-5",
+   "skill": "grammar",
+   "text": "Can use relative clauses with die and dat and te plus infinitive, and link steps in an explanation."
+  }
+ ],
+ "lexicon": [
+  {
+   "id": "l-rekeningnummer",
+   "lemma": "rekeningnummer",
+   "pos": "noun",
+   "article": "het",
+   "plural": "rekeningnummers",
+   "en": "account number",
+   "example": {
+    "nl": "Vul hier uw rekeningnummer in.",
+    "en": "Fill in your account number here."
+   },
+   "fa": "شماره حساب"
+  },
+  {
+   "id": "l-afschrift",
+   "lemma": "afschrift",
+   "pos": "noun",
+   "article": "het",
+   "plural": "afschriften",
+   "en": "bank statement",
+   "example": {
+    "nl": "Op mijn afschrift staat het bedrag twee keer.",
+    "en": "The amount appears twice on my statement."
+   },
+   "fa": "صورت‌حساب بانکی"
+  },
+  {
+   "id": "l-bedrag",
+   "lemma": "bedrag",
+   "pos": "noun",
+   "article": "het",
+   "plural": "bedragen",
+   "en": "amount",
+   "example": {
+    "nl": "Welk bedrag moet ik betalen?",
+    "en": "Which amount do I have to pay?"
+   },
+   "fa": "مبلغ"
+  },
+  {
+   "id": "l-betaling",
+   "lemma": "betaling",
+   "pos": "noun",
+   "article": "de",
+   "plural": "betalingen",
+   "en": "payment",
+   "example": {
+    "nl": "De betaling is nog niet binnen.",
+    "en": "The payment has not come in yet."
+   },
+   "fa": "پرداخت"
+  },
+  {
+   "id": "l-incasso",
+   "lemma": "incasso",
+   "pos": "noun",
+   "article": "de",
+   "plural": "incasso's",
+   "en": "direct debit (collection)",
+   "example": {
+    "nl": "De huur gaat per automatische incasso.",
+    "en": "The rent is paid by automatic direct debit."
+   }
+  },
+  {
+   "id": "l-aanmaning",
+   "lemma": "aanmaning",
+   "pos": "noun",
+   "article": "de",
+   "plural": "aanmaningen",
+   "en": "formal demand for payment",
+   "example": {
+    "nl": "Na de herinnering volgt een aanmaning.",
+    "en": "After the reminder comes a formal demand."
+   }
+  },
+  {
+   "id": "l-verzekering",
+   "lemma": "verzekering",
+   "pos": "noun",
+   "article": "de",
+   "plural": "verzekeringen",
+   "en": "insurance",
+   "example": {
+    "nl": "Elke inwoner moet een zorgverzekering hebben.",
+    "en": "Every resident must have health insurance."
+   },
+   "fa": "بیمه"
+  },
+  {
+   "id": "l-zorgverzekering",
+   "lemma": "zorgverzekering",
+   "pos": "noun",
+   "article": "de",
+   "plural": "zorgverzekeringen",
+   "en": "health insurance",
+   "example": {
+    "nl": "Onze zorgverzekering is dit jaar duurder.",
+    "en": "Our health insurance is more expensive this year."
+   },
+   "fa": "بیمه درمانی"
+  },
+  {
+   "id": "l-premie",
+   "lemma": "premie",
+   "pos": "noun",
+   "article": "de",
+   "plural": "premies",
+   "en": "premium",
+   "example": {
+    "nl": "De premie is honderdvijftig euro per maand.",
+    "en": "The premium is one hundred and fifty euros a month."
+   },
+   "fa": "حق بیمه"
+  },
+  {
+   "id": "l-eigen-risico",
+   "lemma": "eigen risico",
+   "pos": "noun",
+   "article": "het",
+   "en": "excess, deductible",
+   "example": {
+    "nl": "Het eigen risico is driehonderdvijfentachtig euro.",
+    "en": "The excess is three hundred and eighty-five euros."
+   },
+   "fa": "فرانشیز"
+  },
+  {
+   "id": "l-pinpas",
+   "lemma": "pinpas",
+   "pos": "noun",
+   "article": "de",
+   "plural": "pinpassen",
+   "en": "debit card",
+   "example": {
+    "nl": "Ik ben mijn pinpas kwijt.",
+    "en": "I have lost my debit card."
+   },
+   "fa": "کارت بانکی"
+  },
+  {
+   "id": "l-pincode",
+   "lemma": "pincode",
+   "pos": "noun",
+   "article": "de",
+   "plural": "pincodes",
+   "en": "PIN code",
+   "example": {
+    "nl": "Geef je pincode nooit aan iemand anders.",
+    "en": "Never give your PIN to anyone else."
+   },
+   "fa": "رمز کارت"
+  },
+  {
+   "id": "l-klantnummer",
+   "lemma": "klantnummer",
+   "pos": "noun",
+   "article": "het",
+   "plural": "klantnummers",
+   "en": "customer number",
+   "example": {
+    "nl": "Mag ik uw klantnummer?",
+    "en": "May I have your customer number?"
+   }
+  },
+  {
+   "id": "l-voorwaarde",
+   "lemma": "voorwaarde",
+   "pos": "noun",
+   "article": "de",
+   "plural": "voorwaarden",
+   "en": "condition, term",
+   "example": {
+    "nl": "Lees eerst de voorwaarden.",
+    "en": "Read the terms first."
+   },
+   "fa": "شرط"
+  },
+  {
+   "id": "l-termijn",
+   "lemma": "termijn",
+   "pos": "noun",
+   "article": "de",
+   "plural": "termijnen",
+   "en": "instalment; period",
+   "example": {
+    "nl": "U kunt in drie termijnen betalen.",
+    "en": "You can pay in three instalments."
+   },
+   "fa": "قسط؛ مهلت"
+  },
+  {
+   "id": "l-oplichter",
+   "lemma": "oplichter",
+   "pos": "noun",
+   "article": "de",
+   "plural": "oplichters",
+   "en": "scammer",
+   "example": {
+    "nl": "Oplichters sturen soms berichten die echt lijken.",
+    "en": "Scammers sometimes send messages that look real."
+   },
+   "fa": "کلاهبردار"
+  },
+  {
+   "id": "l-overmaken",
+   "lemma": "overmaken",
+   "pos": "verb",
+   "verb": {
+    "present3": "maakt over",
+    "pastSg": "maakte over",
+    "pastPl": "maakten over",
+    "participle": "overgemaakt",
+    "aux": "hebben",
+    "irregular": false,
+    "separablePrefix": "over"
+   },
+   "en": "to transfer (money)",
+   "example": {
+    "nl": "Ik maak het geld vanavond over.",
+    "en": "I will transfer the money tonight."
+   },
+   "fa": "واریز کردن"
+  },
+  {
+   "id": "l-afschrijven",
+   "lemma": "afschrijven",
+   "pos": "verb",
+   "verb": {
+    "present3": "schrijft af",
+    "pastSg": "schreef af",
+    "pastPl": "schreven af",
+    "participle": "afgeschreven",
+    "aux": "hebben",
+    "irregular": true,
+    "separablePrefix": "af"
+   },
+   "en": "to debit",
+   "example": {
+    "nl": "De premie wordt elke maand afgeschreven.",
+    "en": "The premium is debited every month."
+   },
+   "fa": "برداشت کردن از حساب"
+  },
+  {
+   "id": "l-terugstorten",
+   "lemma": "terugstorten",
+   "pos": "verb",
+   "verb": {
+    "present3": "stort terug",
+    "pastSg": "stortte terug",
+    "pastPl": "stortten terug",
+    "participle": "teruggestort",
+    "aux": "hebben",
+    "irregular": false,
+    "separablePrefix": "terug"
+   },
+   "en": "to refund, to pay back into the account",
+   "example": {
+    "nl": "We storten het bedrag binnen vijf dagen terug.",
+    "en": "We will refund the amount within five days."
+   }
+  },
+  {
+   "id": "l-vergelijken",
+   "lemma": "vergelijken",
+   "pos": "verb",
+   "verb": {
+    "present3": "vergelijkt",
+    "pastSg": "vergeleek",
+    "pastPl": "vergeleken",
+    "participle": "vergeleken",
+    "aux": "hebben",
+    "irregular": true
+   },
+   "en": "to compare",
+   "example": {
+    "nl": "Vergelijk eerst de premies.",
+    "en": "Compare the premiums first."
+   },
+   "fa": "مقایسه کردن"
+  },
+  {
+   "id": "l-vergoeden",
+   "lemma": "vergoeden",
+   "pos": "verb",
+   "verb": {
+    "present3": "vergoedt",
+    "pastSg": "vergoedde",
+    "pastPl": "vergoedden",
+    "participle": "vergoed",
+    "aux": "hebben",
+    "irregular": false
+   },
+   "en": "to reimburse",
+   "example": {
+    "nl": "De verzekering vergoedt de tandarts niet.",
+    "en": "The insurance does not reimburse the dentist."
+   }
+  },
+  {
+   "id": "l-blokkeren",
+   "lemma": "blokkeren",
+   "pos": "verb",
+   "verb": {
+    "present3": "blokkeert",
+    "pastSg": "blokkeerde",
+    "pastPl": "blokkeerden",
+    "participle": "geblokkeerd",
+    "aux": "hebben",
+    "irregular": false
+   },
+   "en": "to block",
+   "example": {
+    "nl": "De bank heeft mijn pinpas geblokkeerd.",
+    "en": "The bank has blocked my card."
+   },
+   "fa": "مسدود کردن"
+  },
+  {
+   "id": "l-spaarrekening",
+   "lemma": "spaarrekening",
+   "pos": "noun",
+   "article": "de",
+   "plural": "spaarrekeningen",
+   "en": "savings account",
+   "example": {
+    "nl": "Ik zet elke maand geld op mijn spaarrekening.",
+    "en": "I put money into my savings account every month."
+   },
+   "fa": "حساب پس‌انداز"
+  },
+  {
+   "id": "l-rente",
+   "lemma": "rente",
+   "pos": "noun",
+   "article": "de",
+   "plural": "rentes",
+   "en": "interest",
+   "example": {
+    "nl": "De rente op sparen is laag.",
+    "en": "Interest on savings is low."
+   },
+   "fa": "سود، بهره"
+  },
+  {
+   "id": "l-schuld",
+   "lemma": "schuld",
+   "pos": "noun",
+   "article": "de",
+   "plural": "schulden",
+   "en": "debt; fault",
+   "example": {
+    "nl": "Hij heeft geen schulden.",
+    "en": "He has no debts."
+   },
+   "fa": "بدهی؛ تقصیر"
+  },
+  {
+   "id": "l-verzekeraar",
+   "lemma": "verzekeraar",
+   "pos": "noun",
+   "article": "de",
+   "plural": "verzekeraars",
+   "en": "insurer",
+   "example": {
+    "nl": "De nieuwe verzekeraar regelt alles.",
+    "en": "The new insurer arranges everything."
+   }
+  },
+  {
+   "id": "l-regeling",
+   "lemma": "regeling",
+   "pos": "noun",
+   "article": "de",
+   "plural": "regelingen",
+   "en": "arrangement, scheme",
+   "example": {
+    "nl": "We kunnen een betalingsregeling of een andere regeling treffen.",
+    "en": "We can make a payment arrangement or another arrangement."
+   }
+  },
+  {
+   "id": "l-bijbetalen",
+   "lemma": "bijbetalen",
+   "pos": "verb",
+   "verb": {
+    "present3": "betaalt bij",
+    "pastSg": "betaalde bij",
+    "pastPl": "betaalden bij",
+    "participle": "bijbetaald",
+    "aux": "hebben",
+    "irregular": false,
+    "separablePrefix": "bij"
+   },
+   "en": "to pay extra",
+   "example": {
+    "nl": "Voor deze bril moet u vijftig euro bijbetalen.",
+    "en": "For these glasses you have to pay fifty euros extra."
+   }
+  },
+  {
+   "id": "l-vermelden",
+   "lemma": "vermelden",
+   "pos": "verb",
+   "verb": {
+    "present3": "vermeldt",
+    "pastSg": "vermeldde",
+    "pastPl": "vermeldden",
+    "participle": "vermeld",
+    "aux": "hebben",
+    "irregular": false
+   },
+   "en": "to state, mention",
+   "example": {
+    "nl": "Vermeld altijd het factuurnummer.",
+    "en": "Always state the invoice number."
+   }
+  },
+  {
+   "id": "l-schriftelijk",
+   "lemma": "schriftelijk",
+   "pos": "adj",
+   "en": "in writing, written",
+   "example": {
+    "nl": "U moet schriftelijk reageren.",
+    "en": "You have to respond in writing."
+   },
+   "fa": "کتبی"
+  },
+  {
+   "id": "l-dubbel",
+   "lemma": "dubbel",
+   "pos": "adj",
+   "en": "double",
+   "example": {
+    "nl": "Ik heb dubbel betaald.",
+    "en": "I have paid twice."
+   },
+   "fa": "دو برابر، دوبار"
+  },
+  {
+   "id": "l-vervolgens",
+   "lemma": "vervolgens",
+   "pos": "adv",
+   "en": "next, then",
+   "example": {
+    "nl": "Vervolgens ontvangt u een e-mail.",
+    "en": "Next you will receive an email."
+   },
+   "fa": "سپس"
+  },
+  {
+   "id": "l-in-plaats",
+   "lemma": "in plaats van",
+   "pos": "phrase",
+   "en": "instead of",
+   "example": {
+    "nl": "Ik bel in plaats van te mailen.",
+    "en": "I call instead of emailing."
+   },
+   "fa": "به جای"
+  },
+  {
+   "id": "l-betalingsregeling",
+   "lemma": "betalingsregeling",
+   "pos": "noun",
+   "article": "de",
+   "plural": "betalingsregelingen",
+   "en": "payment arrangement",
+   "example": {
+    "nl": "We kunnen een betalingsregeling treffen.",
+    "en": "We can make a payment arrangement."
+   }
+  },
+  {
+   "id": "l-incassobureau",
+   "lemma": "incassobureau",
+   "pos": "noun",
+   "article": "het",
+   "plural": "incassobureaus",
+   "en": "debt collection agency",
+   "example": {
+    "nl": "Na de aanmaning komt soms een incassobureau.",
+    "en": "After the final notice a collection agency sometimes follows."
+   }
+  },
+  {
+   "id": "l-wanbetaling",
+   "lemma": "wanbetaling",
+   "pos": "noun",
+   "article": "de",
+   "plural": "wanbetalingen",
+   "en": "non-payment",
+   "example": {
+    "nl": "Bij wanbetaling komen er extra kosten.",
+    "en": "In case of non-payment there are extra costs."
+   }
+  },
+  {
+   "id": "l-bijschrijving",
+   "lemma": "bijschrijving",
+   "pos": "noun",
+   "article": "de",
+   "plural": "bijschrijvingen",
+   "en": "credit (money coming in)",
+   "example": {
+    "nl": "Ik zie de bijschrijving van mijn salaris.",
+    "en": "I see my salary coming in."
+   },
+   "fa": "واریزی"
+  }
+ ],
+ "grammar": [
+  {
+   "id": "g-relative",
+   "tag": "relativeClause",
+   "title": "Relative clauses with die and dat",
+   "explanation": "A relative clause gives extra information about a noun. It starts with a relative pronoun and, like any subordinate clause, has the verb at the end: *de rekening **die** ik gisteren **kreeg**.*\n\nChoose the pronoun from the noun:\n- **die** for de-words and all plurals: *de brief die…*, *de premies die…*\n- **dat** for singular het-words: *het bedrag dat…*\n\nWith a diminutive use *dat*: *het kaartje dat…*.\n\nThe clause stands directly after its noun, or after the main verb phrase. When it sits in the middle, two verbs may meet: *De rekening die ik kreeg, **klopt** niet.* The comma marks the end of the clause.\n\nAfter a preposition, use **wie** for people: *de man met wie ik belde*. For things use *waar* + preposition: *het formulier waarmee je betaalt*.\n\nAfter *alles, iets, niets* use **wat**: *alles wat u nodig hebt*.",
+   "examples": [
+    {
+     "nl": "De factuur die ik gisteren ontving, klopt niet.",
+     "en": "The invoice that I received yesterday is not correct."
+    },
+    {
+     "nl": "Het bedrag dat op de rekening staat, is te hoog.",
+     "en": "The amount that is on the bill is too high."
+    },
+    {
+     "nl": "De medewerker met wie ik belde, was heel aardig.",
+     "en": "The employee I spoke to was very kind."
+    },
+    {
+     "nl": "Is er iets wat ik zelf moet doen?",
+     "en": "Is there something I have to do myself?"
+    },
+    {
+     "nl": "Dit zijn de documenten die u moet sturen.",
+     "en": "These are the documents that you have to send."
+    }
+   ],
+   "commonErrors": [
+    {
+     "wrong": "Het bedrag die ik betaalde, was te hoog.",
+     "right": "Het bedrag dat ik betaalde, was te hoog.",
+     "why": "bedrag is a het-word, so use dat."
+    },
+    {
+     "wrong": "Dit is alles dat u nodig hebt.",
+     "right": "Dit is alles wat u nodig hebt.",
+     "why": "After alles, iets and niets use wat."
+    },
+    {
+     "wrong": "De brief die ik kreeg gisteren.",
+     "right": "De brief die ik gisteren kreeg.",
+     "why": "The verb goes to the end of the relative clause."
+    }
+   ],
+   "fa": "Persian uses که for everything; Dutch must choose die or dat from the gender of the noun."
+  },
+  {
+   "id": "g-te",
+   "tag": "teInfinitive",
+   "title": "te plus infinitive",
+   "explanation": "Many verbs and expressions are followed by **te** + infinitive at the end of the sentence: *Ik probeer de rekening **te betalen**.* Common ones: *proberen, vergeten, beloven, beginnen, hopen, besluiten, het is mogelijk om*.\n\nWith a separable verb, *te* goes **between** the prefix and the verb: *over**te**maken, op**te**zeggen*: *Vergeet niet het geld over te maken.*\n\n**hoeven** + *niet/geen* + *te* means \"not have to\": *U hoeft niets te betalen.* (The positive \"have to\" is *moeten*.)\n\nAlso *zonder… te* (without doing), *in plaats van… te* (instead of doing) and *om… te* (in order to): *Hij betaalde zonder te kijken.*\n\nAfter modal verbs (*kunnen, moeten, willen, mogen, zullen, gaan*) there is **no** *te*: *Ik moet de rekening betalen.*",
+   "examples": [
+    {
+     "nl": "Ik probeer de bank te bellen.",
+     "en": "I am trying to call the bank."
+    },
+    {
+     "nl": "Vergeet niet het formulier op te sturen.",
+     "en": "Do not forget to send in the form."
+    },
+    {
+     "nl": "U hoeft het bedrag niet opnieuw te betalen.",
+     "en": "You do not have to pay the amount again."
+    },
+    {
+     "nl": "Hij zegde het abonnement op zonder te bellen.",
+     "en": "He cancelled the subscription without calling."
+    },
+    {
+     "nl": "We hopen volgend jaar minder te betalen.",
+     "en": "We hope to pay less next year."
+    }
+   ],
+   "commonErrors": [
+    {
+     "wrong": "Vergeet niet te overmaken.",
+     "right": "Vergeet niet over te maken.",
+     "why": "te goes between the prefix and the verb."
+    },
+    {
+     "wrong": "Ik moet te betalen.",
+     "right": "Ik moet betalen.",
+     "why": "After a modal verb there is no te."
+    },
+    {
+     "wrong": "U hoeft niet betalen.",
+     "right": "U hoeft niet te betalen.",
+     "why": "hoeven needs te."
+    }
+   ]
+  }
+ ],
+ "dialogue": {
+  "id": "d-main",
+  "title": "Twee keer afgeschreven",
+  "setting": "Ali calls his energy supplier because a payment has been debited twice.",
+  "speakers": [
+   {
+    "name": "Medewerker",
+    "role": "customer service employee",
+    "voice": "female"
+   },
+   {
+    "name": "Ali",
+    "role": "customer",
+    "voice": "male"
+   }
+  ],
+  "lines": [
+   {
+    "speaker": "Medewerker",
+    "nl": "Goedemiddag, u spreekt met de klantenservice. Waarmee kan ik u helpen?",
+    "en": "Good afternoon, this is customer service. How can I help you?"
+   },
+   {
+    "speaker": "Ali",
+    "nl": "Goedemiddag. Ik bel over een betaling die twee keer van mijn rekening is afgeschreven.",
+    "en": "Good afternoon. I am calling about a payment that was debited from my account twice."
+   },
+   {
+    "speaker": "Medewerker",
+    "nl": "Wat vervelend. Mag ik uw klantnummer?",
+    "en": "How annoying. May I have your customer number?"
+   },
+   {
+    "speaker": "Ali",
+    "nl": "Ja, dat is 4 7 2 8 1 5.",
+    "en": "Yes, it is 4 7 2 8 1 5."
+   },
+   {
+    "speaker": "Medewerker",
+    "nl": "Dank u. Ik zie het bedrag dat u bedoelt. Het gaat om de maand maart.",
+    "en": "Thank you. I see the amount you mean. It concerns the month of March."
+   },
+   {
+    "speaker": "Ali",
+    "nl": "Klopt. Op mijn afschrift staat twee keer honderdtwintig euro.",
+    "en": "That is right. My statement shows one hundred and twenty euros twice."
+   },
+   {
+    "speaker": "Medewerker",
+    "nl": "U heeft gelijk. Door een fout in ons systeem is de incasso dubbel uitgevoerd.",
+    "en": "You are right. Because of an error in our system, the direct debit was carried out twice."
+   },
+   {
+    "speaker": "Ali",
+    "nl": "Moet ik daar zelf iets voor doen?",
+    "en": "Do I have to do anything myself?"
+   },
+   {
+    "speaker": "Medewerker",
+    "nl": "Nee, u hoeft niets te doen. Wij storten het bedrag terug.",
+    "en": "No, you do not have to do anything. We will refund the amount."
+   },
+   {
+    "speaker": "Ali",
+    "nl": "Wanneer kan ik dat verwachten?",
+    "en": "When can I expect that?"
+   },
+   {
+    "speaker": "Medewerker",
+    "nl": "Binnen vijf werkdagen. Vervolgens krijgt u een e-mail met de bevestiging.",
+    "en": "Within five working days. Then you will receive an email with the confirmation."
+   },
+   {
+    "speaker": "Ali",
+    "nl": "Fijn. Ik heb namelijk nog een andere rekening die ik deze week moet betalen.",
+    "en": "Good. You see, I have another bill that I have to pay this week."
+   },
+   {
+    "speaker": "Medewerker",
+    "nl": "Als dat lastig is, is het mogelijk om in termijnen te betalen.",
+    "en": "If that is difficult, it is possible to pay in instalments."
+   },
+   {
+    "speaker": "Ali",
+    "nl": "Dat hoeft niet, maar bedankt voor de informatie.",
+    "en": "That is not necessary, but thanks for the information."
+   },
+   {
+    "speaker": "Medewerker",
+    "nl": "Graag gedaan. Is er verder nog iets wat ik voor u kan doen?",
+    "en": "You are welcome. Is there anything else I can do for you?"
+   },
+   {
+    "speaker": "Ali",
+    "nl": "Nee, dat was alles. Fijne dag nog.",
+    "en": "No, that was all. Have a nice day."
+   }
+  ],
+  "questions": [
+   {
+    "id": "dq1",
+    "question": "Why is Ali calling?",
+    "options": [
+     "A payment was taken twice",
+     "He cannot pay the bill",
+     "He wants to cancel"
+    ],
+    "correct": 0
+   },
+   {
+    "id": "dq2",
+    "question": "What caused the problem?",
+    "options": [
+     "Ali's bank",
+     "An error in the company's system",
+     "A scammer"
+    ],
+    "correct": 1
+   },
+   {
+    "id": "dq3",
+    "question": "What does Ali have to do?",
+    "options": [
+     "Fill in a form",
+     "Nothing",
+     "Pay again"
+    ],
+    "correct": 1
+   },
+   {
+    "id": "dq4",
+    "question": "When will the money be back?",
+    "options": [
+     "Within five working days",
+     "Today",
+     "Next month"
+    ],
+    "correct": 0
+   }
+  ]
+ },
+ "readings": [
+  {
+   "id": "r-herinnering",
+   "title": "Betalingsherinnering",
+   "genre": "letter",
+   "text": "Betreft: betalingsherinnering\nKlantnummer: 30218\nFactuurnummer: 2026-0417\n\nGeachte heer Ahmadi,\n\nOp 3 februari hebben wij u een factuur gestuurd voor uw internetabonnement. Volgens onze gegevens hebben wij het bedrag van 46,50 euro nog niet ontvangen. Misschien bent u de betaling vergeten. Dat kan gebeuren.\n\nWij vragen u vriendelijk het bedrag uiterlijk op 28 februari over te maken op het rekeningnummer dat onderaan deze brief staat. Vermeld daarbij uw klantnummer en het factuurnummer. Zonder die gegevens kunnen wij uw betaling niet verwerken.\n\nHeeft u inmiddels betaald? Dan hoeft u niets meer te doen. Uw betaling en deze brief kunnen elkaar hebben gekruist.\n\nControleer ook of uw saldo hoog genoeg is als u per automatische incasso betaalt. Is er te weinig geld op uw rekening, dan kan de bank het bedrag niet afschrijven.\n\nLukt het niet om in één keer te betalen? Neem dan zo snel mogelijk contact met ons op. In veel gevallen kunnen we een regeling treffen, zodat u in drie termijnen betaalt. Wacht daar niet te lang mee. Hoe eerder u belt, hoe meer we voor u kunnen doen.\n\nAls wij op 28 februari nog niets hebben ontvangen, sturen wij u een aanmaning. Daarvoor kunnen extra kosten worden gerekend. Ook kan uw internetverbinding tijdelijk worden afgesloten.\n\nOmdat er op dit moment veel berichten van oplichters worden verstuurd, willen wij u ook waarschuwen. Wij vragen u nooit per sms of e-mail om uw pincode of wachtwoord. Twijfelt u of een bericht echt van ons komt? Klik dan nergens op en bel ons. U vindt ons nummer op onze website. Wij helpen u graag, elke werkdag van negen tot vijf.\n\nMet vriendelijke groet,\nAfdeling Administratie\nNetlijn B.V.",
+   "questions": [
+    {
+     "id": "rq1",
+     "question": "What is the letter about?",
+     "options": [
+      "A bill that has not been paid",
+      "A new subscription",
+      "A refund"
+     ],
+     "correct": 0
+    },
+    {
+     "id": "rq2",
+     "question": "By when must the money be transferred?",
+     "options": [
+      "3 February",
+      "28 February",
+      "The end of March"
+     ],
+     "correct": 1
+    },
+    {
+     "id": "rq3",
+     "question": "What if you have already paid?",
+     "options": [
+      "You must send proof",
+      "You do not need to do anything",
+      "You must call"
+     ],
+     "correct": 1
+    },
+    {
+     "id": "rq4",
+     "question": "What will the company never do?",
+     "options": [
+      "Ask for your PIN by text or email",
+      "Send a letter",
+      "Offer instalments"
+     ],
+     "correct": 0
+    }
+   ],
+   "glossary": [
+    {
+     "nl": "betreft",
+     "en": "regarding"
+    },
+    {
+     "nl": "gegevens",
+     "en": "details, records"
+    },
+    {
+     "nl": "onderaan",
+     "en": "at the bottom"
+    },
+    {
+     "nl": "vermeld",
+     "en": "state, mention"
+    },
+    {
+     "nl": "verwerken",
+     "en": "process"
+    },
+    {
+     "nl": "inmiddels",
+     "en": "by now, meanwhile"
+    },
+    {
+     "nl": "gekruist",
+     "en": "crossed (in the post)"
+    },
+    {
+     "nl": "regeling treffen",
+     "en": "make an arrangement"
+    },
+    {
+     "nl": "gevallen",
+     "en": "cases"
+    },
+    {
+     "nl": "afgesloten",
+     "en": "disconnected"
+    },
+    {
+     "nl": "waarschuwen",
+     "en": "to warn"
+    },
+    {
+     "nl": "wachtwoord",
+     "en": "password"
+    },
+    {
+     "nl": "twijfelt",
+     "en": "doubt"
+    },
+    {
+     "nl": "tijdelijk",
+     "en": "temporarily"
+    }
+   ]
+  },
+  {
+   "id": "r-overstappen",
+   "title": "Overstappen van zorgverzekering",
+   "genre": "article",
+   "text": "Elk jaar in november worden de nieuwe premies van de zorgverzekeringen bekend. Iedereen die in Nederland woont, is verplicht een basisverzekering te hebben. De inhoud daarvan wordt door de overheid bepaald en is bij alle verzekeraars ongeveer hetzelfde. De prijs en de service verschillen wel.\n\nWie wil overstappen, heeft daarvoor tot en met 31 december de tijd. U hoeft de oude verzekering niet zelf op te zeggen: de nieuwe verzekeraar regelt dat voor u. Zorg er wel voor dat u zich op tijd aanmeldt.\n\nVergelijk niet alleen de premie. Kijk ook naar de voorwaarden. Sommige goedkope verzekeringen werken alleen samen met bepaalde ziekenhuizen. Ga je naar een ander ziekenhuis, dan krijg je niet alles vergoed.\n\nDan is er nog het eigen risico. Dat is het bedrag dat u eerst zelf betaalt voordat de verzekering betaalt. De huisarts valt daar niet onder, maar medicijnen en onderzoek in het ziekenhuis vaak wel. U kunt kiezen voor een hoger eigen risico. Dan is de premie lager. Dat is handig voor mensen die zelden ziek zijn, maar het is riskant als u weinig geld hebt om zo'n rekening te betalen.\n\nTandarts en fysiotherapeut zitten voor volwassenen meestal niet in de basisverzekering. Daarvoor kunt u een aanvullende verzekering nemen. Reken eerst uit of dat loont. Soms betaalt u per jaar meer premie dan u aan vergoeding terugkrijgt. Dan kunt u het geld beter op een spaarrekening zetten.\n\nEen laatste tip: mensen met een laag inkomen hebben soms recht op zorgtoeslag. Dat is geld van de overheid waarmee u een deel van de premie betaalt. U vraagt het aan via de website van de Belastingdienst.",
+   "questions": [
+    {
+     "id": "rr1",
+     "question": "Who must have basic insurance?",
+     "options": [
+      "Everyone who lives in the Netherlands",
+      "Only workers",
+      "Only people over 30"
+     ],
+     "correct": 0
+    },
+    {
+     "id": "rr2",
+     "question": "Until when can you switch?",
+     "options": [
+      "30 November",
+      "31 December",
+      "31 January"
+     ],
+     "correct": 1
+    },
+    {
+     "id": "rr3",
+     "question": "Who cancels the old insurance?",
+     "options": [
+      "The new insurer",
+      "You yourself",
+      "Your doctor"
+     ],
+     "correct": 0
+    },
+    {
+     "id": "rr4",
+     "question": "What is the effect of a higher excess?",
+     "options": [
+      "A lower premium",
+      "A higher premium",
+      "Free dental care"
+     ],
+     "correct": 0
+    }
+   ],
+   "glossary": [
+    {
+     "nl": "bekend",
+     "en": "known, announced"
+    },
+    {
+     "nl": "inhoud",
+     "en": "content"
+    },
+    {
+     "nl": "overheid",
+     "en": "government"
+    },
+    {
+     "nl": "bepaald",
+     "en": "decided"
+    },
+    {
+     "nl": "verzekeraar",
+     "en": "insurer"
+    },
+    {
+     "nl": "tot en met",
+     "en": "up to and including"
+    },
+    {
+     "nl": "huisarts",
+     "en": "GP"
+    },
+    {
+     "nl": "zelden",
+     "en": "rarely"
+    },
+    {
+     "nl": "riskant",
+     "en": "risky"
+    },
+    {
+     "nl": "aanvullende",
+     "en": "supplementary"
+    },
+    {
+     "nl": "loont",
+     "en": "pays off"
+    },
+    {
+     "nl": "inkomen",
+     "en": "income"
+    },
+    {
+     "nl": "Belastingdienst",
+     "en": "Tax Office"
+    },
+    {
+     "nl": "volwassenen",
+     "en": "adults"
+    }
+   ]
+  }
+ ],
+ "writing": [
+  {
+   "id": "w-brief",
+   "prompt": "You have received a bill of 90 euros for a gym subscription that you cancelled two months ago. Write a formal email to object.",
+   "promptNl": "Schrijf een e-mail: je bent het niet eens met de rekening.",
+   "register": "formal",
+   "minWords": 80,
+   "maxWords": 180,
+   "contentPoints": [
+    "Say which bill you mean, with a number or date",
+    "Explain that you cancelled and when",
+    "Say what you want to happen",
+    "Ask for a confirmation"
+   ],
+   "modelAnswer": "Geachte heer of mevrouw,\n\nVorige week heb ik een factuur van 90 euro ontvangen met nummer 5531. Volgens mij klopt die niet. Ik heb mijn abonnement namelijk op 1 maart opgezegd. De bevestiging die ik toen van u kreeg, stuur ik mee.\n\nIk ben daarom niet van plan het bedrag te betalen. Ik verzoek u de rekening te verwijderen en mij schriftelijk te bevestigen dat ik niets meer hoef te betalen. Als er al geld van mijn rekening is afgeschreven, wilt u dat dan binnen veertien dagen terugstorten?\n\nIk hoor graag van u.\n\nMet vriendelijke groet,\nAli Ahmadi",
+   "targetTags": [
+    "relativeClause",
+    "teInfinitive",
+    "politeRegister",
+    "discourse"
+   ]
+  }
+ ],
+ "roleplay": {
+  "id": "rp-bank",
+  "setting": "You call your bank because you have received a strange text message about your card.",
+  "learnerRole": "A bank customer",
+  "partnerRole": "A bank employee",
+  "goals": [
+   "Explain what happened",
+   "Answer questions about your card",
+   "Ask what you need to do now"
+  ],
+  "script": [
+   {
+    "partner": "Goedemorgen, u spreekt met de bank. Waarmee kan ik u helpen?",
+    "partnerEn": "Good morning, this is the bank. How can I help you?",
+    "expected": [
+     "Ik heb een vreemd bericht gekregen over mijn pinpas.",
+     "Ik bel over een sms die ik niet vertrouw."
+    ],
+    "hintEn": "Explain why you are calling."
+   },
+   {
+    "partner": "Heeft u op de link in het bericht geklikt?",
+    "partnerEn": "Did you click the link in the message?",
+    "expected": [
+     "Nee, ik heb nergens op geklikt.",
+     "Ja, maar ik heb niets ingevuld."
+    ],
+    "hintEn": "Say what you did."
+   },
+   {
+    "partner": "Heeft u iemand uw pincode gegeven?",
+    "partnerEn": "Have you given anyone your PIN?",
+    "expected": [
+     "Nee, aan niemand.",
+     "Nee, natuurlijk niet."
+    ],
+    "hintEn": "Answer no."
+   },
+   {
+    "partner": "Goed. Voor de zekerheid kunnen we uw pas blokkeren.",
+    "partnerEn": "Good. To be safe we can block your card.",
+    "expected": [
+     "Ja, graag. Wanneer krijg ik een nieuwe pas?",
+     "Ja, doet u dat maar."
+    ],
+    "hintEn": "Accept."
+   },
+   {
+    "partner": "U ontvangt binnen vijf werkdagen een nieuwe pas. Heeft u nog vragen?",
+    "partnerEn": "You will receive a new card within five working days. Any questions?",
+    "expected": [
+     "Moet ik zelf nog iets doen?",
+     "Kan ik intussen wel online betalen?"
+    ],
+    "hintEn": "Ask a question."
+   },
+   {
+    "partner": "U hoeft niets te doen. Controleer wel uw afschrift.",
+    "partnerEn": "You do not have to do anything. Do check your statement.",
+    "expected": [
+     "Dat zal ik doen. Bedankt voor uw hulp.",
+     "Goed, ik ga het meteen controleren."
+    ],
+    "hintEn": "End the call politely."
+   }
+  ]
+ },
+ "exercises": [
+  {
+   "id": "x01",
+   "kind": "gapFill",
+   "skill": "grammar",
+   "tags": [
+    "relativeClause"
+   ],
+   "prompt": "Fill in the gap.",
+   "text": "De factuur ___ ik gisteren kreeg, klopt niet.",
+   "gaps": [
+    [
+     "die"
+    ]
+   ],
+   "en": "The invoice I received yesterday is not correct."
+  },
+  {
+   "id": "x02",
+   "kind": "gapFill",
+   "skill": "grammar",
+   "tags": [
+    "relativeClause"
+   ],
+   "prompt": "Fill in the gap.",
+   "text": "Het bedrag ___ op de rekening staat, is te hoog.",
+   "gaps": [
+    [
+     "dat"
+    ]
+   ],
+   "en": "The amount on the bill is too high."
+  },
+  {
+   "id": "x03",
+   "kind": "gapFill",
+   "skill": "grammar",
+   "tags": [
+    "relativeClause"
+   ],
+   "prompt": "Fill in the gap.",
+   "text": "Dit zijn de documenten ___ u moet opsturen.",
+   "gaps": [
+    [
+     "die"
+    ]
+   ],
+   "en": "These are the documents that you have to send."
+  },
+  {
+   "id": "x04",
+   "kind": "gapFill",
+   "skill": "grammar",
+   "tags": [
+    "relativeClause"
+   ],
+   "prompt": "Fill in the gap.",
+   "text": "Is er nog iets ___ ik zelf moet doen?",
+   "gaps": [
+    [
+     "wat",
+     "dat"
+    ]
+   ],
+   "en": "Is there anything I have to do myself?"
+  },
+  {
+   "id": "x05",
+   "kind": "gapFill",
+   "skill": "grammar",
+   "tags": [
+    "relativeClause"
+   ],
+   "prompt": "Fill in the gap.",
+   "text": "De medewerker met ___ ik belde, was erg aardig.",
+   "gaps": [
+    [
+     "wie"
+    ]
+   ],
+   "en": "The employee I spoke to was very nice."
+  },
+  {
+   "id": "x06",
+   "kind": "gapFill",
+   "skill": "grammar",
+   "tags": [
+    "teInfinitive"
+   ],
+   "prompt": "Fill in the gap.",
+   "text": "Vergeet niet de rekening ___ betalen.",
+   "gaps": [
+    [
+     "te"
+    ]
+   ],
+   "en": "Do not forget to pay the bill."
+  },
+  {
+   "id": "x07",
+   "kind": "gapFill",
+   "skill": "grammar",
+   "tags": [
+    "teInfinitive",
+    "separable"
+   ],
+   "prompt": "Fill in the gap.",
+   "text": "Ik ben vergeten het geld over ___ maken.",
+   "gaps": [
+    [
+     "te"
+    ]
+   ],
+   "en": "I forgot to transfer the money."
+  },
+  {
+   "id": "x08",
+   "kind": "gapFill",
+   "skill": "grammar",
+   "tags": [
+    "teInfinitive"
+   ],
+   "prompt": "Fill in the gap.",
+   "text": "U ___ niets te betalen.",
+   "gaps": [
+    [
+     "hoeft"
+    ]
+   ],
+   "en": "You do not have to pay anything."
+  },
+  {
+   "id": "x09",
+   "kind": "gapFill",
+   "skill": "grammar",
+   "tags": [
+    "teInfinitive"
+   ],
+   "prompt": "Fill in the gap.",
+   "text": "Hij betaalde de rekening zonder eerst ___ kijken.",
+   "gaps": [
+    [
+     "te"
+    ]
+   ],
+   "en": "He paid the bill without looking first."
+  },
+  {
+   "id": "x10",
+   "kind": "gapFill",
+   "skill": "grammar",
+   "tags": [
+    "wordChoice"
+   ],
+   "prompt": "Fill in the gap.",
+   "text": "Mijn pinpas is weg. De bank gaat hem ___.",
+   "gaps": [
+    [
+     "blokkeren"
+    ]
+   ],
+   "en": "My card is gone. The bank is going to block it."
+  },
+  {
+   "id": "x11",
+   "kind": "gapFill",
+   "skill": "grammar",
+   "tags": [
+    "wordChoice"
+   ],
+   "prompt": "Fill in the gap.",
+   "text": "Wij storten het bedrag binnen vijf werkdagen ___.",
+   "gaps": [
+    [
+     "terug"
+    ]
+   ],
+   "en": "We will refund the amount within five working days."
+  },
+  {
+   "id": "x12",
+   "kind": "gapFill",
+   "skill": "grammar",
+   "tags": [
+    "discourse"
+   ],
+   "prompt": "Fill in the gap.",
+   "text": "Eerst krijgt u een herinnering. ___ volgt een aanmaning.",
+   "gaps": [
+    [
+     "Vervolgens",
+     "Daarna"
+    ]
+   ],
+   "en": "First you get a reminder. Then comes a formal demand."
+  },
+  {
+   "id": "x13",
+   "kind": "gapFill",
+   "skill": "grammar",
+   "tags": [
+    "passive"
+   ],
+   "prompt": "Fill in the gap.",
+   "text": "De premie wordt elke maand van mijn rekening ___.",
+   "gaps": [
+    [
+     "afgeschreven"
+    ]
+   ],
+   "en": "The premium is debited from my account every month."
+  },
+  {
+   "id": "x14",
+   "kind": "wordOrder",
+   "skill": "grammar",
+   "tags": [
+    "relativeClause"
+   ],
+   "prompt": "Put the words in the right order.",
+   "tiles": [
+    "gisteren",
+    "van",
+    "De",
+    "ik",
+    "kreeg,",
+    "bank.",
+    "is",
+    "brief",
+    "die",
+    "de"
+   ],
+   "en": "The letter I received yesterday is from the bank.",
+   "answers": [
+    "De brief die ik gisteren kreeg, is van de bank."
+   ]
+  },
+  {
+   "id": "x15",
+   "kind": "wordOrder",
+   "skill": "grammar",
+   "tags": [
+    "relativeClause"
+   ],
+   "prompt": "Put the words in the right order.",
+   "tiles": [
+    "is",
+    "moeten",
+    "wij",
+    "Dat",
+    "terugstorten.",
+    "het",
+    "dat",
+    "bedrag"
+   ],
+   "en": "That is the amount that we have to refund.",
+   "answers": [
+    "Dat is het bedrag dat wij moeten terugstorten."
+   ]
+  },
+  {
+   "id": "x16",
+   "kind": "wordOrder",
+   "skill": "grammar",
+   "tags": [
+    "relativeClause"
+   ],
+   "prompt": "Put the words in the right order.",
+   "tiles": [
+    "niet",
+    "die",
+    "Ik",
+    "tandarts",
+    "vergoedt.",
+    "verzekering",
+    "de",
+    "heb",
+    "een"
+   ],
+   "en": "I have an insurance that does not reimburse the dentist.",
+   "answers": [
+    "Ik heb een verzekering die de tandarts niet vergoedt."
+   ]
+  },
+  {
+   "id": "x17",
+   "kind": "wordOrder",
+   "skill": "grammar",
+   "tags": [
+    "teInfinitive"
+   ],
+   "prompt": "Put the words in the right order.",
+   "tiles": [
+    "te",
+    "de",
+    "probeer",
+    "een",
+    "bellen.",
+    "Ik",
+    "uur",
+    "klantenservice",
+    "al"
+   ],
+   "en": "I have been trying to call customer service for an hour.",
+   "answers": [
+    "Ik probeer de klantenservice al een uur te bellen.",
+    "Ik probeer al een uur de klantenservice te bellen."
+   ]
+  },
+  {
+   "id": "x18",
+   "kind": "wordOrder",
+   "skill": "grammar",
+   "tags": [
+    "teInfinitive",
+    "separable"
+   ],
+   "prompt": "Put the words in the right order.",
+   "tiles": [
+    "formulier",
+    "te",
+    "Vergeet",
+    "het",
+    "sturen.",
+    "niet",
+    "op"
+   ],
+   "en": "Do not forget to send in the form.",
+   "answers": [
+    "Vergeet niet het formulier op te sturen."
+   ]
+  },
+  {
+   "id": "x19",
+   "kind": "wordOrder",
+   "skill": "grammar",
+   "tags": [
+    "teInfinitive"
+   ],
+   "prompt": "Put the words in the right order.",
+   "tiles": [
+    "het",
+    "te",
+    "betalen.",
+    "hoeft",
+    "bedrag",
+    "opnieuw",
+    "U",
+    "niet"
+   ],
+   "en": "You do not have to pay the amount again.",
+   "answers": [
+    "U hoeft het bedrag niet opnieuw te betalen."
+   ]
+  },
+  {
+   "id": "x20",
+   "kind": "wordOrder",
+   "skill": "grammar",
+   "tags": [
+    "questions",
+    "politeRegister"
+   ],
+   "prompt": "Put the words in the right order.",
+   "tiles": [
+    "geven?",
+    "mij",
+    "u",
+    "Kunt",
+    "uw",
+    "klantnummer"
+   ],
+   "en": "Can you give me your customer number?",
+   "answers": [
+    "Kunt u mij uw klantnummer geven?"
+   ]
+  },
+  {
+   "id": "x21",
+   "kind": "wordOrder",
+   "skill": "grammar",
+   "tags": [
+    "discourse",
+    "inversion"
+   ],
+   "prompt": "Put the words in the right order.",
+   "tiles": [
+    "een",
+    "u",
+    "e-mail",
+    "ons.",
+    "van",
+    "Vervolgens",
+    "ontvangt"
+   ],
+   "en": "Next you will receive an email from us.",
+   "answers": [
+    "Vervolgens ontvangt u een e-mail van ons."
+   ]
+  },
+  {
+   "id": "x22",
+   "kind": "wordOrder",
+   "skill": "grammar",
+   "tags": [
+    "subordinators",
+    "inversion"
+   ],
+   "prompt": "Put the words in the right order.",
+   "tiles": [
+    "we",
+    "Hoewel",
+    "is,",
+    "premie",
+    "hier.",
+    "de",
+    "hoog",
+    "blijven"
+   ],
+   "en": "Although the premium is high, we are staying here.",
+   "answers": [
+    "Hoewel de premie hoog is, blijven we hier."
+   ]
+  },
+  {
+   "id": "x23",
+   "kind": "wordOrder",
+   "skill": "grammar",
+   "tags": [
+    "passive"
+   ],
+   "prompt": "Put the words in the right order.",
+   "tiles": [
+    "afgeschreven.",
+    "keer",
+    "mijn",
+    "is",
+    "van",
+    "Het",
+    "geld",
+    "twee",
+    "rekening"
+   ],
+   "en": "The money has been debited from my account twice.",
+   "answers": [
+    "Het geld is twee keer van mijn rekening afgeschreven.",
+    "Het geld is van mijn rekening twee keer afgeschreven."
+   ]
+  },
+  {
+   "id": "x24",
+   "kind": "conjugate",
+   "skill": "grammar",
+   "tags": [
+    "participle",
+    "separable"
+   ],
+   "prompt": "Give the perfect of \"overmaken\".",
+   "verb": "overmaken",
+   "subject": "ik",
+   "tense": "perfect",
+   "sentence": "Ik ___ het geld gisteren ___.",
+   "answers": [
+    "heb overgemaakt"
+   ]
+  },
+  {
+   "id": "x25",
+   "kind": "conjugate",
+   "skill": "grammar",
+   "tags": [
+    "perfectZijn",
+    "separable"
+   ],
+   "prompt": "Give the perfect of \"overstappen\".",
+   "verb": "overstappen",
+   "subject": "wij",
+   "tense": "perfect",
+   "sentence": "Wij ___ naar een andere verzekering ___.",
+   "answers": [
+    "zijn overgestapt"
+   ]
+  },
+  {
+   "id": "x26",
+   "kind": "conjugate",
+   "skill": "grammar",
+   "tags": [
+    "imperfect"
+   ],
+   "prompt": "Fill in the imperfect form of \"vergelijken\".",
+   "verb": "vergelijken",
+   "subject": "hij",
+   "tense": "imperfect",
+   "sentence": "Gisteren ___ hij alle premies.",
+   "answers": [
+    "vergeleek"
+   ]
+  },
+  {
+   "id": "x27",
+   "kind": "conjugate",
+   "skill": "grammar",
+   "tags": [
+    "participle"
+   ],
+   "prompt": "Give the perfect of \"ontvangen\".",
+   "verb": "ontvangen",
+   "subject": "wij",
+   "tense": "perfect",
+   "sentence": "Wij ___ de factuur nog niet ___.",
+   "answers": [
+    "hebben ontvangen"
+   ]
+  },
+  {
+   "id": "x28",
+   "kind": "conjugate",
+   "skill": "grammar",
+   "tags": [
+    "separable",
+    "presentTense"
+   ],
+   "prompt": "Give the present of \"opzeggen\" (both parts).",
+   "verb": "opzeggen",
+   "subject": "hij",
+   "tense": "present",
+   "sentence": "Hij ___ zijn abonnement volgende maand ___.",
+   "answers": [
+    "zegt op"
+   ]
+  },
+  {
+   "id": "x29",
+   "kind": "translate",
+   "skill": "writing",
+   "tags": [
+    "relativeClause"
+   ],
+   "prompt": "Translate into Dutch.",
+   "en": "The bill that I received is too high.",
+   "answers": [
+    "De rekening die ik heb gekregen, is te hoog.",
+    "De rekening die ik heb gekregen is te hoog.",
+    "De rekening die ik kreeg, is te hoog.",
+    "De rekening die ik kreeg is te hoog.",
+    "De rekening die ik heb ontvangen, is te hoog.",
+    "De rekening die ik ontving, is te hoog.",
+    "De factuur die ik heb gekregen, is te hoog.",
+    "De factuur die ik kreeg, is te hoog.",
+    "De factuur die ik heb ontvangen, is te hoog.",
+    "De factuur die ik ontving, is te hoog.",
+    "De rekening die ik gekregen heb, is te hoog.",
+    "De factuur die ik gekregen heb, is te hoog."
+   ]
+  },
+  {
+   "id": "x30",
+   "kind": "translate",
+   "skill": "writing",
+   "tags": [
+    "teInfinitive"
+   ],
+   "prompt": "Translate into Dutch.",
+   "en": "You do not have to do anything. (formal)",
+   "answers": [
+    "U hoeft niets te doen.",
+    "U hoeft niks te doen."
+   ]
+  },
+  {
+   "id": "x31",
+   "kind": "translate",
+   "skill": "writing",
+   "tags": [
+    "teInfinitive"
+   ],
+   "prompt": "Translate into Dutch.",
+   "en": "I am trying to call the bank.",
+   "answers": [
+    "Ik probeer de bank te bellen.",
+    "Ik probeer de bank op te bellen."
+   ]
+  },
+  {
+   "id": "x32",
+   "kind": "translate",
+   "skill": "writing",
+   "tags": [
+    "separable",
+    "questions"
+   ],
+   "prompt": "Translate into Dutch.",
+   "en": "When will you transfer the money back? (formal)",
+   "answers": [
+    "Wanneer stort u het geld terug?",
+    "Wanneer maakt u het geld terug?",
+    "Wanneer gaat u het geld terugstorten?",
+    "Wanneer stort u het geld weer terug?"
+   ]
+  },
+  {
+   "id": "x33",
+   "kind": "translate",
+   "skill": "writing",
+   "tags": [
+    "modalInf"
+   ],
+   "prompt": "Translate into Dutch.",
+   "en": "Can I pay in instalments?",
+   "answers": [
+    "Kan ik in termijnen betalen?",
+    "Mag ik in termijnen betalen?",
+    "Kan ik in delen betalen?",
+    "Mag ik in delen betalen?"
+   ]
+  },
+  {
+   "id": "x34",
+   "kind": "translate",
+   "skill": "writing",
+   "tags": [
+    "perfectHebben",
+    "separable"
+   ],
+   "prompt": "Translate into Dutch.",
+   "en": "I have cancelled the subscription.",
+   "answers": [
+    "Ik heb het abonnement opgezegd.",
+    "Ik heb mijn abonnement opgezegd."
+   ]
+  },
+  {
+   "id": "x35",
+   "kind": "translate",
+   "skill": "writing",
+   "tags": [
+    "wordChoice"
+   ],
+   "prompt": "Translate into Dutch.",
+   "en": "I have paid twice.",
+   "answers": [
+    "Ik heb twee keer betaald.",
+    "Ik heb dubbel betaald."
+   ]
+  },
+  {
+   "id": "x36",
+   "kind": "transform",
+   "skill": "grammar",
+   "tags": [
+    "relativeClause"
+   ],
+   "prompt": "Make one sentence with \"die\".",
+   "source": "Ik heb een rekening. De rekening klopt niet.",
+   "answers": [
+    "Ik heb een rekening die niet klopt."
+   ]
+  },
+  {
+   "id": "x37",
+   "kind": "transform",
+   "skill": "grammar",
+   "tags": [
+    "relativeClause"
+   ],
+   "prompt": "Make one sentence. Start with \"Het bedrag dat\".",
+   "source": "U noemt een bedrag. Het bedrag is te hoog.",
+   "answers": [
+    "Het bedrag dat u noemt, is te hoog.",
+    "Het bedrag dat u noemt is te hoog."
+   ]
+  },
+  {
+   "id": "x38",
+   "kind": "transform",
+   "skill": "grammar",
+   "tags": [
+    "teInfinitive"
+   ],
+   "prompt": "Rewrite with \"hoeft niet ... te\".",
+   "source": "Het is niet nodig dat u betaalt.",
+   "answers": [
+    "U hoeft niet te betalen."
+   ]
+  },
+  {
+   "id": "x39",
+   "kind": "transform",
+   "skill": "grammar",
+   "tags": [
+    "teInfinitive",
+    "separable"
+   ],
+   "prompt": "Start with \"Vergeet niet\".",
+   "source": "Maak het geld over.",
+   "answers": [
+    "Vergeet niet het geld over te maken.",
+    "Vergeet niet om het geld over te maken."
+   ]
+  },
+  {
+   "id": "x40",
+   "kind": "transform",
+   "skill": "grammar",
+   "tags": [
+    "passive"
+   ],
+   "prompt": "Rewrite in the passive without saying who.",
+   "source": "Wij schrijven de premie elke maand af.",
+   "answers": [
+    "De premie wordt elke maand afgeschreven.",
+    "Elke maand wordt de premie afgeschreven."
+   ]
+  },
+  {
+   "id": "x41",
+   "kind": "errorSpot",
+   "skill": "grammar",
+   "tags": [
+    "relativeClause"
+   ],
+   "prompt": "One thing is wrong. Write the whole sentence correctly.",
+   "sentence": "Het abonnement die ik wil opzeggen, is duur.",
+   "wrong": "die",
+   "answers": [
+    "Het abonnement dat ik wil opzeggen, is duur."
+   ],
+   "why": "abonnement is a het-word, so use dat."
+  },
+  {
+   "id": "x42",
+   "kind": "errorSpot",
+   "skill": "grammar",
+   "tags": [
+    "teInfinitive",
+    "separable"
+   ],
+   "prompt": "One thing is wrong. Write the whole sentence correctly.",
+   "sentence": "Ik ben vergeten het formulier te invullen.",
+   "wrong": "te invullen",
+   "answers": [
+    "Ik ben vergeten het formulier in te vullen."
+   ],
+   "why": "With a separable verb, te goes between the two parts."
+  },
+  {
+   "id": "x43",
+   "kind": "errorSpot",
+   "skill": "grammar",
+   "tags": [
+    "teInfinitive",
+    "modalInf"
+   ],
+   "prompt": "One thing is wrong. Write the whole sentence correctly.",
+   "sentence": "U moet de rekening voor vrijdag te betalen.",
+   "wrong": "te betalen",
+   "answers": [
+    "U moet de rekening voor vrijdag betalen."
+   ],
+   "why": "No te after a modal verb."
+  },
+  {
+   "id": "x44",
+   "kind": "errorSpot",
+   "skill": "grammar",
+   "tags": [
+    "relativeClause",
+    "verbFinal"
+   ],
+   "prompt": "One thing is wrong. Write the whole sentence correctly.",
+   "sentence": "De medewerker die belde mij gisteren, was aardig.",
+   "wrong": "die belde mij gisteren",
+   "answers": [
+    "De medewerker die mij gisteren belde, was aardig."
+   ],
+   "why": "In a relative clause the verb goes to the end."
+  },
+  {
+   "id": "x45",
+   "kind": "errorSpot",
+   "skill": "grammar",
+   "tags": [
+    "perfectHebben",
+    "participle"
+   ],
+   "prompt": "One thing is wrong. Write the whole sentence correctly.",
+   "sentence": "Ik heb het geld al overgemaken.",
+   "wrong": "overgemaken",
+   "answers": [
+    "Ik heb het geld al overgemaakt."
+   ],
+   "why": "The participle of overmaken is overgemaakt."
+  },
+  {
+   "id": "x46",
+   "kind": "multipleChoice",
+   "skill": "reading",
+   "tags": [
+    "wordChoice"
+   ],
+   "prompt": "Choose the best answer.",
+   "question": "What is the \"eigen risico\"?",
+   "options": [
+    "The part of care costs you pay yourself first",
+    "The monthly premium",
+    "A kind of tax"
+   ],
+   "correct": 0
+  },
+  {
+   "id": "x47",
+   "kind": "multipleChoice",
+   "skill": "reading",
+   "tags": [
+    "wordChoice"
+   ],
+   "prompt": "Choose the best answer.",
+   "question": "Which message is probably from a scammer?",
+   "options": [
+    "\"Stuur ons uw pincode om uw pas te houden.\"",
+    "\"Uw factuur staat klaar in uw account.\"",
+    "\"Uw premie wordt op de eerste van de maand afgeschreven.\""
+   ],
+   "correct": 0
+  },
+  {
+   "id": "x48",
+   "kind": "multipleChoice",
+   "skill": "reading",
+   "tags": [
+    "wordChoice"
+   ],
+   "prompt": "Choose the best answer.",
+   "question": "\"Betaal uiterlijk 1 mei.\" What does this mean?",
+   "options": [
+    "Pay no later than 1 May.",
+    "Pay after 1 May.",
+    "Pay exactly on 1 May only."
+   ],
+   "correct": 0
+  },
+  {
+   "id": "x49",
+   "kind": "multipleChoice",
+   "skill": "reading",
+   "tags": [
+    "discourse"
+   ],
+   "prompt": "Choose the best answer.",
+   "question": "\"Ik heb namelijk geen incasso.\" What does \"namelijk\" do here?",
+   "options": [
+    "It gives the reason or explanation",
+    "It shows a contrast",
+    "It ends the conversation"
+   ],
+   "correct": 0
+  },
+  {
+   "id": "x50",
+   "kind": "dictation",
+   "skill": "listening",
+   "tags": [
+    "relativeClause"
+   ],
+   "prompt": "Listen and type what you hear.",
+   "audioText": "Het bedrag dat u heeft betaald, klopt.",
+   "answers": [
+    "Het bedrag dat u heeft betaald, klopt.",
+    "Het bedrag dat u hebt betaald, klopt."
+   ]
+  },
+  {
+   "id": "x51",
+   "kind": "dictation",
+   "skill": "listening",
+   "tags": [
+    "teInfinitive"
+   ],
+   "prompt": "Listen and type what you hear.",
+   "audioText": "U hoeft zelf niets te doen.",
+   "answers": [
+    "U hoeft zelf niets te doen."
+   ]
+  },
+  {
+   "id": "x52",
+   "kind": "dictation",
+   "skill": "listening",
+   "tags": [
+    "separable"
+   ],
+   "prompt": "Listen and type what you hear.",
+   "audioText": "Wij storten het geld volgende week terug.",
+   "answers": [
+    "Wij storten het geld volgende week terug."
+   ]
+  },
+  {
+   "id": "x53",
+   "kind": "dictation",
+   "skill": "listening",
+   "tags": [
+    "passive"
+   ],
+   "prompt": "Listen and type what you hear.",
+   "audioText": "De premie wordt aan het begin van de maand afgeschreven.",
+   "answers": [
+    "De premie wordt aan het begin van de maand afgeschreven."
+   ]
+  },
+  {
+   "id": "x54",
+   "kind": "listenChoose",
+   "skill": "listening",
+   "tags": [
+    "numbersTime"
+   ],
+   "prompt": "Listen and answer the question.",
+   "audioText": "U kunt het bedrag in drie termijnen van vijftig euro betalen.",
+   "question": "How much is the total?",
+   "options": [
+    "50 euros",
+    "150 euros",
+    "300 euros"
+   ],
+   "correct": 1
+  },
+  {
+   "id": "x55",
+   "kind": "listenChoose",
+   "skill": "listening",
+   "tags": [
+    "numbersTime"
+   ],
+   "prompt": "Listen and answer the question.",
+   "audioText": "Uw premie gaat van honderdveertig naar honderdvijftig euro per maand.",
+   "question": "By how much does the premium rise?",
+   "options": [
+    "10 euros",
+    "5 euros",
+    "25 euros"
+   ],
+   "correct": 0
+  },
+  {
+   "id": "x56",
+   "kind": "listenChoose",
+   "skill": "listening",
+   "tags": [
+    "wordChoice"
+   ],
+   "prompt": "Listen and answer the question.",
+   "audioText": "Ik ben mijn pas kwijt. Kunt u hem blokkeren?",
+   "question": "What has happened?",
+   "options": [
+    "The speaker lost their card",
+    "The speaker forgot their PIN",
+    "The speaker received a new card"
+   ],
+   "correct": 0
+  },
+  {
+   "id": "x57",
+   "kind": "listenChoose",
+   "skill": "listening",
+   "tags": [
+    "discourse"
+   ],
+   "prompt": "Listen and answer the question.",
+   "audioText": "De rekening is al betaald. U hoeft dus niet te reageren.",
+   "question": "What should you do?",
+   "options": [
+    "Nothing",
+    "Pay today",
+    "Send a reply"
+   ],
+   "correct": 0
+  },
+  {
+   "id": "x58",
+   "kind": "dialogueComplete",
+   "skill": "speaking",
+   "tags": [
+    "politeRegister"
+   ],
+   "prompt": "Explain that you are calling about a wrong bill.",
+   "lines": [
+    {
+     "speaker": "Medewerker",
+     "nl": "Waarmee kan ik u helpen?"
+    },
+    {
+     "speaker": "U",
+     "nl": "___"
+    },
+    {
+     "speaker": "Medewerker",
+     "nl": "Mag ik uw klantnummer?"
+    }
+   ],
+   "gapIndex": 1,
+   "answers": [
+    "Ik bel over een rekening die niet klopt.",
+    "Ik heb een vraag over mijn rekening.",
+    "Ik heb een vraag over een factuur."
+   ]
+  },
+  {
+   "id": "x59",
+   "kind": "dialogueComplete",
+   "skill": "speaking",
+   "tags": [
+    "questions"
+   ],
+   "prompt": "Ask when you will get the money back.",
+   "lines": [
+    {
+     "speaker": "Medewerker",
+     "nl": "Wij storten het bedrag terug."
+    },
+    {
+     "speaker": "U",
+     "nl": "___"
+    },
+    {
+     "speaker": "Medewerker",
+     "nl": "Binnen vijf werkdagen."
+    }
+   ],
+   "gapIndex": 1,
+   "answers": [
+    "Wanneer krijg ik het geld terug?",
+    "Wanneer kan ik dat verwachten?",
+    "Wanneer ontvang ik het geld?"
+   ]
+  },
+  {
+   "id": "x60",
+   "kind": "dialogueComplete",
+   "skill": "speaking",
+   "tags": [
+    "modalInf"
+   ],
+   "prompt": "Ask to pay in instalments.",
+   "lines": [
+    {
+     "speaker": "Medewerker",
+     "nl": "Het bedrag is driehonderd euro."
+    },
+    {
+     "speaker": "U",
+     "nl": "___"
+    },
+    {
+     "speaker": "Medewerker",
+     "nl": "Ja, dat kan in drie termijnen."
+    }
+   ],
+   "gapIndex": 1,
+   "answers": [
+    "Kan ik in termijnen betalen?",
+    "Is het mogelijk om in termijnen te betalen?",
+    "Mag ik in delen betalen?",
+    "Kan ik in delen betalen?"
+   ]
+  },
+  {
+   "id": "x61",
+   "kind": "shadowing",
+   "skill": "speaking",
+   "tags": [
+    "relativeClause"
+   ],
+   "prompt": "Listen, repeat aloud and compare.",
+   "text": "Dat is de rekening die ik twee keer heb betaald.",
+   "en": "That is the bill that I paid twice.",
+   "focus": "Keep \"die ik\" together; stress on \"twee keer\"."
+  },
+  {
+   "id": "x62",
+   "kind": "shadowing",
+   "skill": "speaking",
+   "tags": [
+    "teInfinitive"
+   ],
+   "prompt": "Listen, repeat aloud and compare.",
+   "text": "Kunt u mij uitleggen waarom ik moet bijbetalen?",
+   "en": "Can you explain to me why I have to pay extra?",
+   "focus": "Stress on the first part of \"uitleggen\" and \"bijbetalen\"."
+  },
+  {
+   "id": "x63",
+   "kind": "shadowing",
+   "skill": "speaking",
+   "tags": [
+    "numbersTime"
+   ],
+   "prompt": "Listen, repeat aloud and compare.",
+   "text": "Het eigen risico is driehonderdvijfentachtig euro.",
+   "en": "The excess is three hundred and eighty-five euros.",
+   "focus": "Break the long number: drie-honderd-vijf-en-tachtig."
+  },
+  {
+   "id": "x64",
+   "kind": "minimalPair",
+   "skill": "listening",
+   "tags": [
+    "pronunciation"
+   ],
+   "prompt": "Which word do you hear?",
+   "pair": [
+    "pas",
+    "paas"
+   ],
+   "say": 0,
+   "focus": "Short a against long aa."
+  },
+  {
+   "id": "x65",
+   "kind": "minimalPair",
+   "skill": "listening",
+   "tags": [
+    "pronunciation"
+   ],
+   "prompt": "Which word do you hear?",
+   "pair": [
+    "pin",
+    "pijn"
+   ],
+   "say": 1,
+   "focus": "Short i against ij."
+  },
+  {
+   "id": "x66",
+   "kind": "minimalPair",
+   "skill": "listening",
+   "tags": [
+    "pronunciation"
+   ],
+   "prompt": "Which word do you hear?",
+   "pair": [
+    "vet",
+    "wet"
+   ],
+   "say": 1,
+   "focus": "v/f against the soft Dutch w."
+  },
+  {
+   "id": "x67",
+   "kind": "speakAnswer",
+   "skill": "speaking",
+   "tags": [
+    "relativeClause"
+   ],
+   "prompt": "Answer aloud in a full sentence.",
+   "question": "Wat voor verzekering zoek jij?",
+   "questionEn": "What kind of insurance are you looking for?",
+   "answers": [
+    "Ik zoek een verzekering die niet te duur is.",
+    "Ik zoek een verzekering die de tandarts vergoedt."
+   ]
+  },
+  {
+   "id": "x68",
+   "kind": "speakAnswer",
+   "skill": "speaking",
+   "tags": [
+    "teInfinitive"
+   ],
+   "prompt": "Answer aloud in a full sentence.",
+   "question": "Wat vergeet jij soms te doen?",
+   "questionEn": "What do you sometimes forget to do?",
+   "answers": [
+    "Ik vergeet soms de rekening te betalen.",
+    "Ik vergeet soms mijn telefoon op te laden."
+   ]
+  },
+  {
+   "id": "x69",
+   "kind": "speakAnswer",
+   "skill": "speaking",
+   "tags": [
+    "discourse"
+   ],
+   "prompt": "Answer aloud in a full sentence.",
+   "question": "Wat doe je als je een rekening krijgt die niet klopt?",
+   "questionEn": "What do you do when you get a bill that is wrong?",
+   "answers": [
+    "Eerst controleer ik mijn afschrift. Vervolgens bel ik het bedrijf.",
+    "Dan stuur ik een e-mail waarin ik uitleg wat er niet klopt."
+   ]
+  }
+ ],
+ "unitTest": [
+  "x01",
+  "x02",
+  "x07",
+  "x08",
+  "x14",
+  "x18",
+  "x24",
+  "x29",
+  "x31",
+  "x36",
+  "x39",
+  "x41",
+  "x42",
+  "x46",
+  "x48",
+  "x50",
+  "x54",
+  "x56",
+  "x58",
+  "x61",
+  "x67"
+ ],
+ "lessons": [
+  {
+   "id": "les-1",
+   "type": "dialogue",
+   "title": "Debited twice",
+   "estMinutes": 12,
+   "steps": [
+    "d-main"
+   ]
+  },
+  {
+   "id": "les-2",
+   "type": "words",
+   "title": "Money and insurance words",
+   "estMinutes": 12,
+   "steps": [
+    "x10",
+    "x11",
+    "x20",
+    "x21",
+    "x26",
+    "x27",
+    "x46",
+    "x47"
+   ]
+  },
+  {
+   "id": "les-3",
+   "type": "grammar",
+   "title": "die, dat and te",
+   "estMinutes": 15,
+   "steps": [
+    "g-relative",
+    "g-te",
+    "x01",
+    "x02",
+    "x03",
+    "x04",
+    "x05",
+    "x06",
+    "x07",
+    "x08",
+    "x09",
+    "x14",
+    "x15",
+    "x16",
+    "x17",
+    "x18",
+    "x19",
+    "x24",
+    "x25",
+    "x36",
+    "x37",
+    "x38",
+    "x39",
+    "x41",
+    "x42",
+    "x43",
+    "x44"
+   ]
+  },
+  {
+   "id": "les-4",
+   "type": "readListen",
+   "title": "Read and listen: letters and insurance",
+   "estMinutes": 15,
+   "steps": [
+    "r-herinnering",
+    "r-overstappen",
+    "x48",
+    "x49",
+    "x50",
+    "x51",
+    "x52",
+    "x54",
+    "x55",
+    "x56"
+   ]
+  },
+  {
+   "id": "les-5",
+   "type": "write",
+   "title": "Object to a bill",
+   "estMinutes": 15,
+   "steps": [
+    "w-brief",
+    "x29",
+    "x30",
+    "x31",
+    "x32",
+    "x33",
+    "x34",
+    "x35"
+   ]
+  },
+  {
+   "id": "les-6",
+   "type": "speak",
+   "title": "Call your bank",
+   "estMinutes": 12,
+   "steps": [
+    "rp-bank",
+    "x58",
+    "x59",
+    "x60",
+    "x61",
+    "x62",
+    "x63",
+    "x64",
+    "x65",
+    "x67",
+    "x68"
+   ]
+  },
+  {
+   "id": "les-7",
+   "type": "review",
+   "title": "Review",
+   "estMinutes": 12,
+   "steps": [
+    "x12",
+    "x13",
+    "x22",
+    "x23",
+    "x28",
+    "x40",
+    "x45",
+    "x53",
+    "x57",
+    "x66",
+    "x69"
+   ]
+  }
+ ],
+ "faNotes": [
+  {
+   "topic": "die or dat",
+   "note": "Persian که covers everything. In Dutch first recall de/het: die for de-words and plurals, dat for het-words."
+  }
+ ]
+}

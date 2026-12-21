@@ -1,0 +1,2529 @@
+{
+  "id": "u11",
+  "number": 11,
+  "level": "A2.1",
+  "title": "Shopping and returns",
+  "titleNl": "Winkelen en ruilen",
+  "scenario": "Exchanging clothes in a shop and returning an online order.",
+  "canDo": [
+    {
+      "id": "cd-1",
+      "skill": "speaking",
+      "text": "Can exchange or return an item and explain what is wrong with it"
+    },
+    {
+      "id": "cd-2",
+      "skill": "speaking",
+      "text": "Can ask for another size or colour and ask to try something on"
+    },
+    {
+      "id": "cd-3",
+      "skill": "listening",
+      "text": "Can understand a sales assistant talking about sizes, prices and return conditions"
+    },
+    {
+      "id": "cd-4",
+      "skill": "reading",
+      "text": "Can understand a web shop's return instructions"
+    },
+    {
+      "id": "cd-5",
+      "skill": "writing",
+      "text": "Can write a short formal email about an order that does not fit"
+    },
+    {
+      "id": "cd-6",
+      "skill": "grammar",
+      "text": "Can compare items and use deze/die/dit/dat with the correct adjective ending"
+    }
+  ],
+  "lexicon": [
+    {
+      "id": "l-winkel",
+      "lemma": "winkel",
+      "pos": "noun",
+      "article": "de",
+      "en": "shop",
+      "example": {
+        "nl": "Deze winkel is op zondag open.",
+        "en": "This shop is open on Sunday."
+      },
+      "plural": "winkels",
+      "fa": "مغازه"
+    },
+    {
+      "id": "l-trui",
+      "lemma": "trui",
+      "pos": "noun",
+      "article": "de",
+      "en": "jumper, sweater",
+      "example": {
+        "nl": "Ik wil deze trui graag ruilen.",
+        "en": "I would like to exchange this jumper."
+      },
+      "plural": "truien"
+    },
+    {
+      "id": "l-broek",
+      "lemma": "broek",
+      "pos": "noun",
+      "article": "de",
+      "en": "trousers",
+      "example": {
+        "nl": "Die broek is te lang.",
+        "en": "Those trousers are too long."
+      },
+      "plural": "broeken",
+      "fa": "شلوار"
+    },
+    {
+      "id": "l-jas",
+      "lemma": "jas",
+      "pos": "noun",
+      "article": "de",
+      "en": "coat",
+      "example": {
+        "nl": "Ik zoek een warme jas.",
+        "en": "I am looking for a warm coat."
+      },
+      "plural": "jassen",
+      "fa": "کت، پالتو"
+    },
+    {
+      "id": "l-jurk",
+      "lemma": "jurk",
+      "pos": "noun",
+      "article": "de",
+      "en": "dress",
+      "example": {
+        "nl": "Wat een mooie jurk!",
+        "en": "What a beautiful dress!"
+      },
+      "plural": "jurken",
+      "fa": "پیراهن زنانه"
+    },
+    {
+      "id": "l-overhemd",
+      "lemma": "overhemd",
+      "pos": "noun",
+      "article": "het",
+      "en": "shirt",
+      "example": {
+        "nl": "Dat witte overhemd staat je goed.",
+        "en": "That white shirt suits you."
+      },
+      "plural": "overhemden",
+      "fa": "پیراهن مردانه"
+    },
+    {
+      "id": "l-schoen",
+      "lemma": "schoen",
+      "pos": "noun",
+      "article": "de",
+      "en": "shoe",
+      "example": {
+        "nl": "Deze schoenen zitten lekker.",
+        "en": "These shoes are comfortable."
+      },
+      "plural": "schoenen",
+      "fa": "کفش"
+    },
+    {
+      "id": "l-maat",
+      "lemma": "maat",
+      "pos": "noun",
+      "article": "de",
+      "en": "size",
+      "example": {
+        "nl": "Welke maat hebt u?",
+        "en": "What size are you?"
+      },
+      "plural": "maten",
+      "fa": "سایز"
+    },
+    {
+      "id": "l-kleur",
+      "lemma": "kleur",
+      "pos": "noun",
+      "article": "de",
+      "en": "colour",
+      "example": {
+        "nl": "Hebt u deze trui in een andere kleur?",
+        "en": "Do you have this jumper in another colour?"
+      },
+      "plural": "kleuren",
+      "fa": "رنگ"
+    },
+    {
+      "id": "l-mouw",
+      "lemma": "mouw",
+      "pos": "noun",
+      "article": "de",
+      "en": "sleeve",
+      "example": {
+        "nl": "De mouwen zijn te lang.",
+        "en": "The sleeves are too long."
+      },
+      "plural": "mouwen",
+      "fa": "آستین"
+    },
+    {
+      "id": "l-paskamer",
+      "lemma": "paskamer",
+      "pos": "noun",
+      "article": "de",
+      "en": "fitting room",
+      "example": {
+        "nl": "De paskamers zijn achter in de winkel.",
+        "en": "The fitting rooms are at the back of the shop."
+      },
+      "plural": "paskamers",
+      "fa": "اتاق پرو"
+    },
+    {
+      "id": "l-verkoper",
+      "lemma": "verkoper",
+      "pos": "noun",
+      "article": "de",
+      "en": "sales assistant",
+      "example": {
+        "nl": "De verkoper heeft me goed geholpen.",
+        "en": "The sales assistant helped me well."
+      },
+      "plural": "verkopers",
+      "fa": "فروشنده"
+    },
+    {
+      "id": "l-klant",
+      "lemma": "klant",
+      "pos": "noun",
+      "article": "de",
+      "en": "customer",
+      "example": {
+        "nl": "Er zijn veel klanten in de winkel.",
+        "en": "There are many customers in the shop."
+      },
+      "plural": "klanten",
+      "fa": "مشتری"
+    },
+    {
+      "id": "l-uitverkoop",
+      "lemma": "uitverkoop",
+      "pos": "noun",
+      "article": "de",
+      "en": "sales (discount period)",
+      "example": {
+        "nl": "In de uitverkoop is alles goedkoper.",
+        "en": "In the sales everything is cheaper."
+      },
+      "fa": "حراج"
+    },
+    {
+      "id": "l-korting",
+      "lemma": "korting",
+      "pos": "noun",
+      "article": "de",
+      "en": "discount",
+      "example": {
+        "nl": "U krijgt twintig procent korting.",
+        "en": "You get twenty percent off."
+      },
+      "plural": "kortingen",
+      "fa": "تخفیف"
+    },
+    {
+      "id": "l-geld",
+      "lemma": "geld",
+      "pos": "noun",
+      "article": "het",
+      "en": "money",
+      "example": {
+        "nl": "Krijg ik mijn geld terug?",
+        "en": "Do I get my money back?"
+      },
+      "fa": "پول"
+    },
+    {
+      "id": "l-pakket",
+      "lemma": "pakket",
+      "pos": "noun",
+      "article": "het",
+      "en": "parcel",
+      "example": {
+        "nl": "Het pakket is vandaag bezorgd.",
+        "en": "The parcel was delivered today."
+      },
+      "plural": "pakketten",
+      "fa": "بسته"
+    },
+    {
+      "id": "l-webwinkel",
+      "lemma": "webwinkel",
+      "pos": "noun",
+      "article": "de",
+      "en": "online shop",
+      "example": {
+        "nl": "Ik heb deze schoenen bij een webwinkel besteld.",
+        "en": "I ordered these shoes from an online shop."
+      },
+      "plural": "webwinkels"
+    },
+    {
+      "id": "l-garantie",
+      "lemma": "garantie",
+      "pos": "noun",
+      "article": "de",
+      "en": "guarantee, warranty",
+      "example": {
+        "nl": "Op deze jas zit een jaar garantie.",
+        "en": "This coat has a one-year warranty."
+      },
+      "plural": "garanties",
+      "fa": "گارانتی"
+    },
+    {
+      "id": "l-gat",
+      "lemma": "gat",
+      "pos": "noun",
+      "article": "het",
+      "en": "hole",
+      "example": {
+        "nl": "Er zit een gat in deze trui.",
+        "en": "There is a hole in this jumper."
+      },
+      "plural": "gaten",
+      "fa": "سوراخ"
+    },
+    {
+      "id": "l-passen",
+      "lemma": "passen",
+      "pos": "verb",
+      "verb": {
+        "present3": "past",
+        "pastSg": "paste",
+        "pastPl": "pasten",
+        "participle": "gepast",
+        "aux": "hebben",
+        "irregular": false
+      },
+      "en": "to try on; to fit",
+      "example": {
+        "nl": "Mag ik deze broek even passen?",
+        "en": "May I try these trousers on?"
+      },
+      "fa": "پرو کردن",
+      "newSense": true
+    },
+    {
+      "id": "l-ruilen",
+      "lemma": "ruilen",
+      "pos": "verb",
+      "verb": {
+        "present3": "ruilt",
+        "pastSg": "ruilde",
+        "pastPl": "ruilden",
+        "participle": "geruild",
+        "aux": "hebben",
+        "irregular": false
+      },
+      "en": "to exchange",
+      "example": {
+        "nl": "Kan ik dit ruilen?",
+        "en": "Can I exchange this?"
+      },
+      "fa": "عوض کردن"
+    },
+    {
+      "id": "l-terugbrengen",
+      "lemma": "terugbrengen",
+      "pos": "verb",
+      "verb": {
+        "present3": "brengt terug",
+        "pastSg": "bracht terug",
+        "pastPl": "brachten terug",
+        "participle": "teruggebracht",
+        "aux": "hebben",
+        "irregular": true,
+        "separablePrefix": "terug"
+      },
+      "en": "to take back, return",
+      "example": {
+        "nl": "Ik heb de jurk teruggebracht.",
+        "en": "I took the dress back."
+      },
+      "fa": "پس دادن"
+    },
+    {
+      "id": "l-terugsturen",
+      "lemma": "terugsturen",
+      "pos": "verb",
+      "verb": {
+        "present3": "stuurt terug",
+        "pastSg": "stuurde terug",
+        "pastPl": "stuurden terug",
+        "participle": "teruggestuurd",
+        "aux": "hebben",
+        "irregular": false,
+        "separablePrefix": "terug"
+      },
+      "en": "to send back",
+      "example": {
+        "nl": "Je kunt het pakket gratis terugsturen.",
+        "en": "You can send the parcel back free of charge."
+      },
+      "fa": "پس فرستادن"
+    },
+    {
+      "id": "l-rits",
+      "lemma": "rits",
+      "pos": "noun",
+      "article": "de",
+      "en": "zip",
+      "example": {
+        "nl": "De rits van mijn jas is kapot.",
+        "en": "The zip of my coat is broken."
+      },
+      "plural": "ritsen",
+      "fa": "زیپ"
+    },
+    {
+      "id": "l-bezorgen",
+      "lemma": "bezorgen",
+      "pos": "verb",
+      "verb": {
+        "present3": "bezorgt",
+        "pastSg": "bezorgde",
+        "pastPl": "bezorgden",
+        "participle": "bezorgd",
+        "aux": "hebben",
+        "irregular": false
+      },
+      "en": "to deliver",
+      "example": {
+        "nl": "Ze bezorgen het pakket morgen.",
+        "en": "They will deliver the parcel tomorrow."
+      },
+      "fa": "تحویل دادن"
+    },
+    {
+      "id": "l-staan",
+      "lemma": "staan",
+      "pos": "verb",
+      "verb": {
+        "present3": "staat",
+        "pastSg": "stond",
+        "pastPl": "stonden",
+        "participle": "gestaan",
+        "aux": "hebben",
+        "irregular": true
+      },
+      "en": "to suit; to stand",
+      "example": {
+        "nl": "Die kleur staat je goed.",
+        "en": "That colour suits you."
+      },
+      "fa": "آمدن به (کسی)",
+      "newSense": true
+    },
+    {
+      "id": "l-zitten",
+      "lemma": "zitten",
+      "pos": "verb",
+      "verb": {
+        "present3": "zit",
+        "pastSg": "zat",
+        "pastPl": "zaten",
+        "participle": "gezeten",
+        "aux": "hebben",
+        "irregular": true
+      },
+      "en": "to fit; to sit",
+      "example": {
+        "nl": "Deze broek zit niet lekker.",
+        "en": "These trousers are not comfortable."
+      },
+      "newSense": true
+    },
+    {
+      "id": "l-lenen",
+      "lemma": "lenen",
+      "pos": "verb",
+      "verb": {
+        "present3": "leent",
+        "pastSg": "leende",
+        "pastPl": "leenden",
+        "participle": "geleend",
+        "aux": "hebben",
+        "irregular": false
+      },
+      "en": "to borrow; to lend",
+      "example": {
+        "nl": "Ik heb de jas van mijn zus geleend.",
+        "en": "I borrowed the coat from my sister."
+      },
+      "fa": "قرض گرفتن / دادن"
+    },
+    {
+      "id": "l-strak",
+      "lemma": "strak",
+      "pos": "adj",
+      "en": "tight",
+      "example": {
+        "nl": "Deze broek is te strak.",
+        "en": "These trousers are too tight."
+      },
+      "fa": "تنگ"
+    },
+    {
+      "id": "l-wijd",
+      "lemma": "wijd",
+      "pos": "adj",
+      "en": "loose, wide",
+      "example": {
+        "nl": "De trui is een beetje wijd.",
+        "en": "The jumper is a bit loose."
+      },
+      "fa": "گشاد"
+    },
+    {
+      "id": "l-warm",
+      "lemma": "warm",
+      "pos": "adj",
+      "en": "warm",
+      "example": {
+        "nl": "Deze jas is warmer dan die.",
+        "en": "This coat is warmer than that one."
+      },
+      "fa": "گرم"
+    },
+    {
+      "id": "l-dun",
+      "lemma": "dun",
+      "pos": "adj",
+      "en": "thin",
+      "example": {
+        "nl": "Die trui is te dun voor de winter.",
+        "en": "That jumper is too thin for winter."
+      },
+      "fa": "نازک"
+    },
+    {
+      "id": "l-dik",
+      "lemma": "dik",
+      "pos": "adj",
+      "en": "thick",
+      "example": {
+        "nl": "Ik zoek een dikke trui.",
+        "en": "I am looking for a thick jumper."
+      },
+      "fa": "ضخیم"
+    },
+    {
+      "id": "l-kapot",
+      "lemma": "kapot",
+      "pos": "adj",
+      "en": "broken, damaged",
+      "example": {
+        "nl": "De rits is kapot.",
+        "en": "The zip is broken."
+      },
+      "fa": "خراب"
+    },
+    {
+      "id": "l-gratis",
+      "lemma": "gratis",
+      "pos": "adj",
+      "en": "free of charge",
+      "example": {
+        "nl": "Het terugsturen is gratis.",
+        "en": "Returning is free."
+      },
+      "fa": "رایگان"
+    },
+    {
+      "id": "l-zwart",
+      "lemma": "zwart",
+      "pos": "adj",
+      "en": "black",
+      "example": {
+        "nl": "Ik neem de zwarte jas.",
+        "en": "I will take the black coat."
+      },
+      "fa": "سیاه"
+    },
+    {
+      "id": "l-wit",
+      "lemma": "wit",
+      "pos": "adj",
+      "en": "white",
+      "example": {
+        "nl": "Hij draagt een wit overhemd.",
+        "en": "He is wearing a white shirt."
+      },
+      "fa": "سفید"
+    },
+    {
+      "id": "l-blauw",
+      "lemma": "blauw",
+      "pos": "adj",
+      "en": "blue",
+      "example": {
+        "nl": "Heeft u deze broek in het blauw?",
+        "en": "Do you have these trousers in blue?"
+      },
+      "fa": "آبی"
+    },
+    {
+      "id": "l-rood",
+      "lemma": "rood",
+      "pos": "adj",
+      "en": "red",
+      "example": {
+        "nl": "De rode jurk is mooier.",
+        "en": "The red dress is prettier."
+      },
+      "fa": "قرمز"
+    },
+    {
+      "id": "l-voorraad",
+      "lemma": "voorraad",
+      "pos": "noun",
+      "article": "de",
+      "en": "stock",
+      "example": {
+        "nl": "De blauwe trui is niet meer op voorraad.",
+        "en": "The blue jumper is no longer in stock."
+      },
+      "plural": "voorraden",
+      "fa": "موجودی"
+    },
+    {
+      "id": "l-ander",
+      "lemma": "ander",
+      "pos": "adj",
+      "en": "other, different",
+      "example": {
+        "nl": "Hebt u een andere maat?",
+        "en": "Do you have another size?"
+      },
+      "fa": "دیگر"
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g-compare",
+      "tag": "comparative",
+      "title": "Comparing: warmer, the warmest",
+      "explanation": "To compare two things, add *-er* to the adjective and use **dan** for \"than\": *Deze jas is **warmer dan** die jas.* Dutch does not use a word like \"more\" for long adjectives: *interessant → interessanter*. After an *r* add *-der*: *duur → duurder*, *lekker → lekkerder*. Watch the spelling: *goedkoop → goedkoper*, *dik → dikker*, *lief → liever*, *vies → viezer*.\n\nThe superlative is *het* + *-st*: *Deze jas is **het warmst**.* Before a noun you add *-e*: *de **warmste** jas*.\n\nFor equality use *net zo … als* or *even … als*: *Die broek is net zo duur als deze.*\n\nLearn the irregular ones: *goed, beter, best*; *veel, meer, meest*; *weinig, minder, minst*; *graag, liever, liefst*. So \"I would rather have the red one\" is *Ik heb liever de rode*.\n\nWith a comparative you can add *veel* or *iets* to say how big the difference is: *veel goedkoper, iets groter*.",
+      "examples": [
+        {
+          "nl": "Deze trui is goedkoper dan die trui.",
+          "en": "This jumper is cheaper than that one."
+        },
+        {
+          "nl": "De blauwe jas is het duurst.",
+          "en": "The blue coat is the most expensive."
+        },
+        {
+          "nl": "Deze schoenen zitten beter.",
+          "en": "These shoes fit better."
+        },
+        {
+          "nl": "Die broek is net zo duur als deze.",
+          "en": "Those trousers are as expensive as these."
+        },
+        {
+          "nl": "Ik draag liever zwart dan wit.",
+          "en": "I prefer wearing black to white."
+        },
+        {
+          "nl": "Dit is de mooiste jurk van de winkel.",
+          "en": "This is the most beautiful dress in the shop."
+        }
+      ],
+      "commonErrors": [
+        {
+          "wrong": "Deze jas is meer warm dan die.",
+          "right": "Deze jas is warmer dan die.",
+          "why": "Dutch adds -er; it does not use meer."
+        },
+        {
+          "wrong": "Hij is groter als ik.",
+          "right": "Hij is groter dan ik.",
+          "why": "After a comparative, standard Dutch uses dan."
+        },
+        {
+          "wrong": "Deze is duurer.",
+          "right": "Deze is duurder.",
+          "why": "Adjectives ending in r take -der."
+        }
+      ],
+      "fa": "Persian -تر and -ترین work like Dutch -er and -st, so the idea is familiar. \"than\" (از) is dan."
+    },
+    {
+      "id": "g-demadj",
+      "tag": "demonstrative",
+      "title": "deze, die, dit, dat and the adjective ending",
+      "explanation": "The demonstrative depends on the article of the noun. For **de-words** and all **plurals** use *deze* (here) and *die* (there): *deze trui, die schoenen*. For **het-words** in the singular use *dit* (here) and *dat* (there): *dit overhemd, dat pakket*. You can also use them alone: *Welke jas wil je? Die.*\n\nAn adjective **before** a noun usually gets *-e*: *de warme jas, een warme jas, die warme jas, het witte overhemd, dit witte overhemd, mijn witte overhemd*.\n\nThere is one important exception: a **het-word** in the singular after *een*, *geen* or no article gets **no -e**: *een wit overhemd, geen nieuw pakket, warm water*.\n\nAfter the noun (with *zijn, worden, vinden*) the adjective never changes: *De jas is warm. Het overhemd is wit.*\n\nSo ask two questions: is it a het-word in the singular, and is there *een/geen* or nothing in front? Only then leave out the *-e*.",
+      "examples": [
+        {
+          "nl": "Deze trui is te groot.",
+          "en": "This jumper is too big."
+        },
+        {
+          "nl": "Dat overhemd is mooi.",
+          "en": "That shirt is nice."
+        },
+        {
+          "nl": "Ik zoek een zwarte broek.",
+          "en": "I am looking for black trousers."
+        },
+        {
+          "nl": "Hij draagt een wit overhemd.",
+          "en": "He is wearing a white shirt."
+        },
+        {
+          "nl": "Het witte overhemd kost dertig euro.",
+          "en": "The white shirt costs thirty euros."
+        },
+        {
+          "nl": "Die schoenen zijn nieuw.",
+          "en": "Those shoes are new."
+        }
+      ],
+      "commonErrors": [
+        {
+          "wrong": "Dit trui is mooi.",
+          "right": "Deze trui is mooi.",
+          "why": "trui is a de-word."
+        },
+        {
+          "wrong": "een witte overhemd",
+          "right": "een wit overhemd",
+          "why": "het-word after een: no -e."
+        },
+        {
+          "wrong": "De jas is warme.",
+          "right": "De jas is warm.",
+          "why": "No -e when the adjective comes after the verb."
+        }
+      ],
+      "fa": "Persian has no gender and no adjective ending, so first check de/het, then add -e."
+    }
+  ],
+  "dialogue": {
+    "id": "d-main",
+    "title": "Deze trui wil ik ruilen",
+    "setting": "Sara takes a jumper back to a clothes shop.",
+    "speakers": [
+      {
+        "name": "Verkoper",
+        "role": "sales assistant",
+        "voice": "male"
+      },
+      {
+        "name": "Sara",
+        "role": "customer",
+        "voice": "female"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "Verkoper",
+        "nl": "Goedemiddag, kan ik u helpen?",
+        "en": "Good afternoon, can I help you?"
+      },
+      {
+        "speaker": "Sara",
+        "nl": "Ja, graag. Ik wil deze trui ruilen. Hij is te groot.",
+        "en": "Yes, please. I want to exchange this jumper. It is too big."
+      },
+      {
+        "speaker": "Verkoper",
+        "nl": "Hebt u de bon nog?",
+        "en": "Do you still have the receipt?"
+      },
+      {
+        "speaker": "Sara",
+        "nl": "Ja, alstublieft. Ik heb hem vorige week gekocht.",
+        "en": "Yes, here you are. I bought it last week."
+      },
+      {
+        "speaker": "Verkoper",
+        "nl": "Prima. Welke maat wilt u?",
+        "en": "Fine. Which size would you like?"
+      },
+      {
+        "speaker": "Sara",
+        "nl": "Een maat kleiner, alstublieft.",
+        "en": "One size smaller, please."
+      },
+      {
+        "speaker": "Verkoper",
+        "nl": "Even kijken. In deze kleur heb ik geen kleinere maat meer.",
+        "en": "Let me see. In this colour I don't have a smaller size any more."
+      },
+      {
+        "speaker": "Sara",
+        "nl": "O, jammer. Hebt u een andere kleur?",
+        "en": "Oh, what a pity. Do you have another colour?"
+      },
+      {
+        "speaker": "Verkoper",
+        "nl": "Ja, deze blauwe en die rode.",
+        "en": "Yes, this blue one and that red one."
+      },
+      {
+        "speaker": "Sara",
+        "nl": "De rode is mooier. Mag ik die even passen?",
+        "en": "The red one is prettier. May I try that one on?"
+      },
+      {
+        "speaker": "Verkoper",
+        "nl": "Natuurlijk. De paskamers zijn daar achter.",
+        "en": "Of course. The fitting rooms are back there."
+      },
+      {
+        "speaker": "Sara",
+        "nl": "Deze zit veel beter dan de grote.",
+        "en": "This one fits much better than the big one."
+      },
+      {
+        "speaker": "Verkoper",
+        "nl": "Hij staat u heel goed. Wel iets duurder: vijf euro.",
+        "en": "It really suits you. It is a bit more expensive: five euros."
+      },
+      {
+        "speaker": "Sara",
+        "nl": "Dat is goed. Of kan ik ook mijn geld terugkrijgen?",
+        "en": "That's fine. Or can I also get my money back?"
+      },
+      {
+        "speaker": "Verkoper",
+        "nl": "Binnen veertien dagen wel, met de bon.",
+        "en": "Within fourteen days, yes, with the receipt."
+      },
+      {
+        "speaker": "Sara",
+        "nl": "Ik neem toch de rode. Kan ik pinnen?",
+        "en": "I'll take the red one after all. Can I pay by card?"
+      },
+      {
+        "speaker": "Verkoper",
+        "nl": "Jazeker. Wilt u er een tasje bij?",
+        "en": "Certainly. Would you like a bag with it?"
+      },
+      {
+        "speaker": "Sara",
+        "nl": "Nee, dank u. Ik heb mijn eigen tas.",
+        "en": "No, thank you. I have my own bag."
+      }
+    ],
+    "questions": [
+      {
+        "id": "dq1",
+        "question": "Why does Sara want to exchange the jumper?",
+        "options": [
+          "It has a hole",
+          "It is too big",
+          "She does not like the colour"
+        ],
+        "correct": 1
+      },
+      {
+        "id": "dq2",
+        "question": "Why can't she get the same colour?",
+        "options": [
+          "It is too expensive",
+          "The shop is closing",
+          "There is no smaller size left"
+        ],
+        "correct": 2
+      },
+      {
+        "id": "dq3",
+        "question": "Which jumper does she take?",
+        "options": [
+          "The big one",
+          "The blue one",
+          "The red one"
+        ],
+        "correct": 2
+      },
+      {
+        "id": "dq4",
+        "question": "When can she get her money back?",
+        "options": [
+          "Never",
+          "Within a month without the receipt",
+          "Within fourteen days with the receipt"
+        ],
+        "correct": 2
+      }
+    ]
+  },
+  "readings": [
+    {
+      "id": "r-retour",
+      "title": "Retourneren bij Jassenhuis",
+      "genre": "notice",
+      "text": "Retourneren bij Jassenhuis\n\nNiet tevreden? Geen probleem. U kunt uw bestelling binnen dertig dagen terugsturen. Dat is gratis in Nederland.\n\nZo werkt het:\n1. Doe de kleding in de originele doos of in een andere stevige verpakking.\n2. Vul het formulier in en stop het in het pakket.\n3. Plak het etiket op de buitenkant.\n4. Breng het pakket naar een afhaalpunt en bewaar uw verzendbewijs.\n\nLet op: de kleding moet schoon en ongedragen zijn, met het kaartje er nog aan. Ondergoed en mondkapjes kunt u niet terugsturen.\n\nNa ontvangst krijgt u binnen veertien dagen uw geld terug. Wilt u liever een andere maat? Dan bestelt u het beste eerst een nieuwe jas en stuurt u de oude terug. Zo bent u het snelst geholpen.\n\nIs uw jas kapot? Dan hebt u recht op garantie. Stuur ons een foto van het probleem, dan zoeken wij de beste oplossing.",
+      "questions": [
+        {
+          "id": "rq1",
+          "question": "How long do you have to return an order?",
+          "options": [
+            "Thirty days",
+            "One week",
+            "Fourteen days"
+          ],
+          "correct": 0
+        },
+        {
+          "id": "rq2",
+          "question": "What condition must the clothes be in?",
+          "options": [
+            "Clean and not worn, with the tag still on",
+            "Any condition",
+            "Washed and ironed"
+          ],
+          "correct": 0
+        },
+        {
+          "id": "rq3",
+          "question": "What is the quickest way to get another size?",
+          "options": [
+            "Wait for the money first",
+            "Order a new coat first and then send back the old one",
+            "Send a photo"
+          ],
+          "correct": 1
+        },
+        {
+          "id": "rq4",
+          "question": "What should you do if the coat is broken?",
+          "options": [
+            "Send a photo of the problem",
+            "Throw it away",
+            "Go to the collection point without a form"
+          ],
+          "correct": 0
+        }
+      ],
+      "glossary": [
+        {
+          "nl": "tevreden",
+          "en": "satisfied"
+        },
+        {
+          "nl": "bestelling",
+          "en": "order"
+        },
+        {
+          "nl": "stevige verpakking",
+          "en": "sturdy packaging"
+        },
+        {
+          "nl": "formulier",
+          "en": "form"
+        },
+        {
+          "nl": "etiket",
+          "en": "label"
+        },
+        {
+          "nl": "afhaalpunt",
+          "en": "collection point"
+        },
+        {
+          "nl": "verzendbewijs",
+          "en": "proof of postage"
+        },
+        {
+          "nl": "ongedragen",
+          "en": "unworn"
+        },
+        {
+          "nl": "ondergoed",
+          "en": "underwear"
+        },
+        {
+          "nl": "mondkapjes",
+          "en": "face masks"
+        },
+        {
+          "nl": "ontvangst",
+          "en": "receipt (arrival)"
+        },
+        {
+          "nl": "recht op",
+          "en": "right to"
+        },
+        {
+          "nl": "oplossing",
+          "en": "solution"
+        },
+        {
+          "nl": "bewaar",
+          "en": "keep"
+        }
+      ]
+    },
+    {
+      "id": "r-app",
+      "title": "Appje van Marieke",
+      "genre": "message",
+      "text": "Hoi Sara!\n\nIk heb gisteren een nieuwe jas gekocht in de uitverkoop. Hij is donkerblauw en veel warmer dan mijn oude. De korting was veertig procent, dus ik kon het niet laten.\n\nThuis zag ik helaas een klein gat in de linkermouw. Nu wil ik hem ruilen. Ga je zaterdag met me mee naar de winkel? Jij bent beter in moeilijke gesprekken dan ik!\n\nDaarna drinken we koffie, ik betaal. Het nieuwe café bij de markt heeft de lekkerste appeltaart van de stad.\n\nGroetjes,\nMarieke",
+      "questions": [
+        {
+          "id": "mq1",
+          "question": "What is wrong with the coat?",
+          "options": [
+            "It is too small",
+            "It is the wrong colour",
+            "There is a small hole in the sleeve"
+          ],
+          "correct": 2
+        },
+        {
+          "id": "mq2",
+          "question": "How much discount was there?",
+          "options": [
+            "Fourteen percent",
+            "Forty percent",
+            "Thirty percent"
+          ],
+          "correct": 1
+        },
+        {
+          "id": "mq3",
+          "question": "What does Marieke ask Sara?",
+          "options": [
+            "To lend her money",
+            "To come to the shop on Saturday",
+            "To bake an apple tart"
+          ],
+          "correct": 1
+        }
+      ],
+      "glossary": [
+        {
+          "nl": "donkerblauw",
+          "en": "dark blue"
+        },
+        {
+          "nl": "kon het niet laten",
+          "en": "could not resist"
+        },
+        {
+          "nl": "linkermouw",
+          "en": "left sleeve"
+        },
+        {
+          "nl": "ga je met me mee",
+          "en": "will you come with me"
+        },
+        {
+          "nl": "gesprekken",
+          "en": "conversations"
+        },
+        {
+          "nl": "moeilijke",
+          "en": "difficult"
+        }
+      ]
+    }
+  ],
+  "writing": [
+    {
+      "id": "w-return",
+      "prompt": "You ordered a coat online. It does not fit. Write an email to the web shop.",
+      "promptNl": "Schrijf een e-mail aan de webwinkel.",
+      "register": "formal",
+      "minWords": 50,
+      "maxWords": 110,
+      "contentPoints": [
+        "Say what you ordered and when",
+        "Explain what is wrong",
+        "Say what you want (another size or money back)",
+        "Ask how to send it back"
+      ],
+      "modelAnswer": "Geachte heer, mevrouw,\n\nVorige week heb ik bij u een zwarte jas besteld in maat veertig. Gisteren heb ik het pakket gekregen. Helaas is de jas te strak en zijn de mouwen te kort.\n\nIk wil graag dezelfde jas in een grotere maat. Is dat niet mogelijk, dan wil ik mijn geld terug. Hoe kan ik de jas terugsturen? Is dat gratis?\n\nMet vriendelijke groet,\nSara",
+      "targetTags": [
+        "adjEnding",
+        "comparative",
+        "politeRegister"
+      ]
+    }
+  ],
+  "roleplay": {
+    "id": "rp-return",
+    "setting": "At the service desk of a shop: you want to exchange a pair of trousers.",
+    "learnerRole": "A customer with trousers that are too tight.",
+    "partnerRole": "A sales assistant.",
+    "goals": [
+      "Say what you want to exchange and why",
+      "Ask for another size or colour",
+      "Ask to try on and settle the payment"
+    ],
+    "script": [
+      {
+        "partner": "Goedemiddag, waarmee kan ik u helpen?",
+        "partnerEn": "Good afternoon, how can I help you?",
+        "expected": [
+          "Ik wil deze broek graag ruilen.",
+          "Ik wil deze broek ruilen."
+        ],
+        "hintEn": "Say you want to exchange these trousers."
+      },
+      {
+        "partner": "Wat is er mis met de broek?",
+        "partnerEn": "What is wrong with the trousers?",
+        "expected": [
+          "Hij is te strak.",
+          "De broek is te strak."
+        ],
+        "hintEn": "Say they are too tight."
+      },
+      {
+        "partner": "Wilt u een grotere maat?",
+        "partnerEn": "Would you like a bigger size?",
+        "expected": [
+          "Ja, een maat groter, alstublieft.",
+          "Ja, graag een grotere maat."
+        ],
+        "hintEn": "Say yes, one size bigger."
+      },
+      {
+        "partner": "In deze kleur heb ik hem niet meer.",
+        "partnerEn": "I no longer have it in this colour.",
+        "expected": [
+          "Hebt u een andere kleur?",
+          "Heeft u hem in een andere kleur?"
+        ],
+        "hintEn": "Ask for another colour."
+      },
+      {
+        "partner": "Ik heb een zwarte en een blauwe.",
+        "partnerEn": "I have a black one and a blue one.",
+        "expected": [
+          "Mag ik de zwarte passen?",
+          "Mag ik de blauwe even passen?"
+        ],
+        "hintEn": "Ask to try one on."
+      },
+      {
+        "partner": "En, zit hij goed?",
+        "partnerEn": "And, does it fit?",
+        "expected": [
+          "Ja, hij zit veel beter.",
+          "Ja, deze zit beter."
+        ],
+        "hintEn": "Say it fits much better."
+      },
+      {
+        "partner": "Dan is alles geregeld.",
+        "partnerEn": "Then everything is sorted.",
+        "expected": [
+          "Fijn, dank u wel!",
+          "Dank u wel. Tot ziens!"
+        ],
+        "hintEn": "Thank them and say goodbye."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "x01",
+      "kind": "listenChoose",
+      "skill": "listening",
+      "tags": [
+        "comparative"
+      ],
+      "prompt": "Listen and answer the question.",
+      "audioText": "Deze trui zit veel beter dan de grote.",
+      "question": "What does the speaker say?",
+      "options": [
+        "The big jumper fits better",
+        "Both jumpers fit badly",
+        "This jumper fits better than the big one"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "x02",
+      "kind": "dialogueComplete",
+      "skill": "speaking",
+      "tags": [
+        "demonstrative"
+      ],
+      "prompt": "Say the missing line.",
+      "lines": [
+        {
+          "speaker": "Verkoper",
+          "nl": "Kan ik u helpen?"
+        },
+        {
+          "speaker": "Sara",
+          "nl": "___"
+        },
+        {
+          "speaker": "Verkoper",
+          "nl": "Hebt u de bon nog?"
+        }
+      ],
+      "gapIndex": 1,
+      "answers": [
+        "Ja, ik wil deze trui graag ruilen.",
+        "Ja, ik wil deze trui ruilen.",
+        "Ik wil graag deze trui ruilen."
+      ]
+    },
+    {
+      "id": "x03",
+      "kind": "multipleChoice",
+      "skill": "reading",
+      "tags": [
+        "demonstrative"
+      ],
+      "prompt": "Choose the best answer.",
+      "question": "\"Deze blauwe en die rode.\" What is missing after \"blauwe\" and \"rode\"?",
+      "options": [
+        "the word \"bon\"",
+        "the word \"trui\"",
+        "the word \"maat\""
+      ],
+      "correct": 1
+    },
+    {
+      "id": "x04",
+      "kind": "gapFill",
+      "skill": "grammar",
+      "tags": [
+        "comparative"
+      ],
+      "prompt": "Fill in the gap.",
+      "text": "De rode trui is ___ dan de blauwe. (mooi)",
+      "gaps": [
+        [
+          "mooier"
+        ]
+      ]
+    },
+    {
+      "id": "x05",
+      "kind": "dictation",
+      "skill": "listening",
+      "tags": [
+        "demonstrative"
+      ],
+      "prompt": "Listen and type what you hear.",
+      "audioText": "Mag ik die even passen?",
+      "answers": [
+        "Mag ik die even passen?"
+      ]
+    },
+    {
+      "id": "x06",
+      "kind": "shadowing",
+      "skill": "speaking",
+      "tags": [
+        "demonstrative"
+      ],
+      "prompt": "Listen, then repeat the sentence aloud.",
+      "text": "Ik wil deze trui graag ruilen.",
+      "en": "I would like to exchange this jumper.",
+      "focus": "ui in \"trui\" and \"ruilen\""
+    },
+    {
+      "id": "x07",
+      "kind": "gapFill",
+      "skill": "reading",
+      "tags": [
+        "wordChoice"
+      ],
+      "prompt": "Fill in the right word.",
+      "text": "Ik heb de ___ niet meer, dus ik kan de jas niet ruilen.",
+      "gaps": [
+        [
+          "bon"
+        ]
+      ]
+    },
+    {
+      "id": "x08",
+      "kind": "gapFill",
+      "skill": "reading",
+      "tags": [
+        "wordChoice"
+      ],
+      "prompt": "Fill in the right word.",
+      "text": "Mag ik deze schoenen even ___?",
+      "gaps": [
+        [
+          "passen"
+        ]
+      ]
+    },
+    {
+      "id": "x09",
+      "kind": "multipleChoice",
+      "skill": "reading",
+      "tags": [
+        "wordChoice"
+      ],
+      "prompt": "Choose the best answer.",
+      "question": "Trousers that are too small are probably …",
+      "options": [
+        "te strak",
+        "te dik",
+        "te wijd"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "x10",
+      "kind": "multipleChoice",
+      "skill": "reading",
+      "tags": [
+        "wordChoice",
+        "comparative"
+      ],
+      "prompt": "Choose the best answer.",
+      "question": "Which is the opposite of \"duurder\"?",
+      "options": [
+        "goedkoper",
+        "liever",
+        "dunner"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "x11",
+      "kind": "translate",
+      "skill": "writing",
+      "tags": [
+        "wordChoice"
+      ],
+      "prompt": "Translate into Dutch.",
+      "en": "Do you have another size?",
+      "answers": [
+        "Heeft u een andere maat?",
+        "Hebt u een andere maat?",
+        "Heb je een andere maat?",
+        "Heb jij een andere maat?"
+      ]
+    },
+    {
+      "id": "x12",
+      "kind": "listenChoose",
+      "skill": "listening",
+      "tags": [
+        "adjEnding"
+      ],
+      "prompt": "Listen and answer the question.",
+      "audioText": "Ik zoek een dikke, warme jas voor de winter.",
+      "question": "What is the speaker looking for?",
+      "options": [
+        "A thick warm coat",
+        "A warm jumper",
+        "A thin summer coat"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "x13",
+      "kind": "dictation",
+      "skill": "listening",
+      "tags": [
+        "wordChoice"
+      ],
+      "prompt": "Listen and type what you hear.",
+      "audioText": "De mouwen zijn te lang.",
+      "answers": [
+        "De mouwen zijn te lang."
+      ]
+    },
+    {
+      "id": "x14",
+      "kind": "minimalPair",
+      "skill": "listening",
+      "tags": [
+        "pronunciation"
+      ],
+      "prompt": "Which word do you hear?",
+      "pair": [
+        "jas",
+        "ja"
+      ],
+      "say": 0,
+      "focus": "final s"
+    },
+    {
+      "id": "x15",
+      "kind": "minimalPair",
+      "skill": "listening",
+      "tags": [
+        "pronunciation"
+      ],
+      "prompt": "Which word do you hear?",
+      "pair": [
+        "wit",
+        "vet"
+      ],
+      "say": 0,
+      "focus": "w versus v, and i versus e"
+    },
+    {
+      "id": "x16",
+      "kind": "minimalPair",
+      "skill": "listening",
+      "tags": [
+        "pronunciation"
+      ],
+      "prompt": "Which word do you hear?",
+      "pair": [
+        "rood",
+        "rot"
+      ],
+      "say": 0,
+      "focus": "long oo versus short o"
+    },
+    {
+      "id": "x17",
+      "kind": "shadowing",
+      "skill": "speaking",
+      "tags": [
+        "wordChoice"
+      ],
+      "prompt": "Listen, then repeat the sentence aloud.",
+      "text": "Krijg ik mijn geld terug als ik de bon heb?",
+      "en": "Do I get my money back if I have the receipt?",
+      "focus": "g and r; ij in \"krijg\""
+    },
+    {
+      "id": "x18",
+      "kind": "gapFill",
+      "skill": "grammar",
+      "tags": [
+        "demonstrative"
+      ],
+      "prompt": "Fill in the Dutch for \"this\".",
+      "text": "___ trui hier is te klein.",
+      "gaps": [
+        [
+          "Deze"
+        ]
+      ]
+    },
+    {
+      "id": "x19",
+      "kind": "gapFill",
+      "skill": "grammar",
+      "tags": [
+        "demonstrative"
+      ],
+      "prompt": "Fill in the Dutch for \"that\".",
+      "text": "Hoeveel kost ___ overhemd daar?",
+      "gaps": [
+        [
+          "dat"
+        ]
+      ]
+    },
+    {
+      "id": "x20",
+      "kind": "gapFill",
+      "skill": "grammar",
+      "tags": [
+        "demonstrative"
+      ],
+      "prompt": "Fill in the Dutch for \"these\".",
+      "text": "Ik neem ___ schoenen hier.",
+      "gaps": [
+        [
+          "deze"
+        ]
+      ]
+    },
+    {
+      "id": "x21",
+      "kind": "gapFill",
+      "skill": "grammar",
+      "tags": [
+        "demonstrative"
+      ],
+      "prompt": "Fill in the Dutch for \"this\".",
+      "text": "___ pakket hier is voor jou.",
+      "gaps": [
+        [
+          "Dit"
+        ]
+      ]
+    },
+    {
+      "id": "x22",
+      "kind": "gapFill",
+      "skill": "grammar",
+      "tags": [
+        "adjEnding"
+      ],
+      "prompt": "Fill in the gap.",
+      "text": "Ik zoek een ___ broek. (zwart)",
+      "gaps": [
+        [
+          "zwarte"
+        ]
+      ]
+    },
+    {
+      "id": "x23",
+      "kind": "gapFill",
+      "skill": "grammar",
+      "tags": [
+        "adjEnding"
+      ],
+      "prompt": "Fill in the gap.",
+      "text": "Hij draagt een ___ overhemd. (wit)",
+      "gaps": [
+        [
+          "wit"
+        ]
+      ]
+    },
+    {
+      "id": "x24",
+      "kind": "gapFill",
+      "skill": "grammar",
+      "tags": [
+        "adjEnding"
+      ],
+      "prompt": "Fill in the gap.",
+      "text": "Het ___ overhemd kost dertig euro. (wit)",
+      "gaps": [
+        [
+          "witte"
+        ]
+      ]
+    },
+    {
+      "id": "x25",
+      "kind": "gapFill",
+      "skill": "grammar",
+      "tags": [
+        "adjEnding"
+      ],
+      "prompt": "Fill in the gap.",
+      "text": "Die jurk is heel ___. (duur)",
+      "gaps": [
+        [
+          "duur"
+        ]
+      ]
+    },
+    {
+      "id": "x26",
+      "kind": "gapFill",
+      "skill": "grammar",
+      "tags": [
+        "comparative"
+      ],
+      "prompt": "Fill in the gap.",
+      "text": "Deze jas is ___ dan die jas. (duur)",
+      "gaps": [
+        [
+          "duurder"
+        ]
+      ]
+    },
+    {
+      "id": "x27",
+      "kind": "gapFill",
+      "skill": "grammar",
+      "tags": [
+        "comparative"
+      ],
+      "prompt": "Fill in the gap.",
+      "text": "De zwarte schoenen zijn goed, maar de blauwe zijn nog ___. (goed)",
+      "gaps": [
+        [
+          "beter"
+        ]
+      ]
+    },
+    {
+      "id": "x28",
+      "kind": "wordOrder",
+      "skill": "grammar",
+      "tags": [
+        "demonstrative"
+      ],
+      "prompt": "Put the words in the right order.",
+      "tiles": [
+        "dan",
+        "die.",
+        "trui",
+        "Deze",
+        "goedkoper",
+        "is"
+      ],
+      "en": "This jumper is cheaper than that one.",
+      "answers": [
+        "Deze trui is goedkoper dan die."
+      ]
+    },
+    {
+      "id": "x29",
+      "kind": "wordOrder",
+      "skill": "grammar",
+      "tags": [
+        "adjEnding"
+      ],
+      "prompt": "Put the words in the right order.",
+      "tiles": [
+        "Ik",
+        "zoek",
+        "rode",
+        "jurk.",
+        "een"
+      ],
+      "en": "I am looking for a red dress.",
+      "answers": [
+        "Ik zoek een rode jurk."
+      ]
+    },
+    {
+      "id": "x30",
+      "kind": "wordOrder",
+      "skill": "grammar",
+      "tags": [
+        "comparative"
+      ],
+      "prompt": "Put the words in the right order.",
+      "tiles": [
+        "Deze",
+        "die.",
+        "duur",
+        "schoenen",
+        "zijn",
+        "als",
+        "net",
+        "zo"
+      ],
+      "en": "These shoes are as expensive as those.",
+      "answers": [
+        "Deze schoenen zijn net zo duur als die."
+      ]
+    },
+    {
+      "id": "x31",
+      "kind": "wordOrder",
+      "skill": "grammar",
+      "tags": [
+        "comparative",
+        "inversion"
+      ],
+      "prompt": "Put the words in the right order.",
+      "tiles": [
+        "is",
+        "uitverkoop",
+        "in",
+        "de",
+        "goedkoper.",
+        "alles"
+      ],
+      "en": "In the sales everything is cheaper.",
+      "answers": [
+        "In de uitverkoop is alles goedkoper.",
+        "Alles is in de uitverkoop goedkoper."
+      ]
+    },
+    {
+      "id": "x32",
+      "kind": "wordOrder",
+      "skill": "grammar",
+      "tags": [
+        "adjEnding",
+        "questions"
+      ],
+      "prompt": "Put the words in the right order.",
+      "tiles": [
+        "Hebt",
+        "een",
+        "u",
+        "grotere",
+        "maat?"
+      ],
+      "en": "Do you have a bigger size?",
+      "answers": [
+        "Hebt u een grotere maat?"
+      ]
+    },
+    {
+      "id": "x33",
+      "kind": "wordOrder",
+      "skill": "grammar",
+      "tags": [
+        "demonstrative",
+        "questions"
+      ],
+      "prompt": "Put the words in the right order.",
+      "tiles": [
+        "zwarte",
+        "die",
+        "jas?",
+        "kost",
+        "Hoeveel"
+      ],
+      "en": "How much is that black coat?",
+      "answers": [
+        "Hoeveel kost die zwarte jas?"
+      ]
+    },
+    {
+      "id": "x34",
+      "kind": "wordOrder",
+      "skill": "grammar",
+      "tags": [
+        "comparative"
+      ],
+      "prompt": "Put the words in the right order.",
+      "tiles": [
+        "de",
+        "Dit",
+        "kleur.",
+        "mooiste",
+        "is"
+      ],
+      "en": "This is the prettiest colour.",
+      "answers": [
+        "Dit is de mooiste kleur."
+      ]
+    },
+    {
+      "id": "x35",
+      "kind": "wordOrder",
+      "skill": "grammar",
+      "tags": [
+        "comparative"
+      ],
+      "prompt": "Put the words in the right order.",
+      "tiles": [
+        "blauwe",
+        "broek.",
+        "liever",
+        "heb",
+        "Ik",
+        "de"
+      ],
+      "en": "I would rather have the blue trousers.",
+      "answers": [
+        "Ik heb liever de blauwe broek."
+      ]
+    },
+    {
+      "id": "x36",
+      "kind": "conjugate",
+      "skill": "grammar",
+      "tags": [
+        "perfectHebben",
+        "participle"
+      ],
+      "prompt": "Give the perfect form of \"terugsturen\" for \"ik\".",
+      "verb": "terugsturen",
+      "subject": "ik",
+      "tense": "perfect",
+      "answers": [
+        "heb teruggestuurd",
+        "ik heb teruggestuurd"
+      ]
+    },
+    {
+      "id": "x37",
+      "kind": "conjugate",
+      "skill": "grammar",
+      "tags": [
+        "perfectHebben",
+        "participle"
+      ],
+      "prompt": "Give the perfect form of \"terugbrengen\" for \"Sara\".",
+      "verb": "terugbrengen",
+      "subject": "Sara",
+      "tense": "perfect",
+      "answers": [
+        "heeft teruggebracht",
+        "Sara heeft teruggebracht"
+      ]
+    },
+    {
+      "id": "x38",
+      "kind": "conjugate",
+      "skill": "grammar",
+      "tags": [
+        "perfectHebben",
+        "participle"
+      ],
+      "prompt": "Give the perfect form of \"bestellen\" for \"wij\".",
+      "verb": "bestellen",
+      "subject": "wij",
+      "tense": "perfect",
+      "answers": [
+        "hebben besteld",
+        "wij hebben besteld"
+      ]
+    },
+    {
+      "id": "x39",
+      "kind": "conjugate",
+      "skill": "grammar",
+      "tags": [
+        "perfectHebben",
+        "participle"
+      ],
+      "prompt": "Give the perfect form of \"ruilen\" for \"jij\".",
+      "verb": "ruilen",
+      "subject": "jij",
+      "tense": "perfect",
+      "answers": [
+        "hebt geruild",
+        "jij hebt geruild",
+        "je hebt geruild"
+      ]
+    },
+    {
+      "id": "x40",
+      "kind": "transform",
+      "skill": "grammar",
+      "tags": [
+        "adjEnding"
+      ],
+      "prompt": "Put the adjective before the noun: start with \"Dat is een …\".",
+      "source": "Dat overhemd is mooi.",
+      "answers": [
+        "Dat is een mooi overhemd."
+      ]
+    },
+    {
+      "id": "x41",
+      "kind": "transform",
+      "skill": "grammar",
+      "tags": [
+        "adjEnding"
+      ],
+      "prompt": "Put the adjective before the noun: start with \"Dat is een …\".",
+      "source": "Die jas is warm.",
+      "answers": [
+        "Dat is een warme jas."
+      ]
+    },
+    {
+      "id": "x42",
+      "kind": "transform",
+      "skill": "grammar",
+      "tags": [
+        "comparative"
+      ],
+      "prompt": "Say it the other way round with the opposite adjective.",
+      "source": "De broek is goedkoper dan de jas.",
+      "answers": [
+        "De jas is duurder dan de broek."
+      ]
+    },
+    {
+      "id": "x43",
+      "kind": "transform",
+      "skill": "grammar",
+      "tags": [
+        "demonstrative"
+      ],
+      "prompt": "Change \"dit\" or \"deze\" to the \"there\" form.",
+      "source": "Deze broek past bij dit overhemd.",
+      "answers": [
+        "Die broek past bij dat overhemd."
+      ]
+    },
+    {
+      "id": "x44",
+      "kind": "transform",
+      "skill": "grammar",
+      "tags": [
+        "adjEnding",
+        "plural"
+      ],
+      "prompt": "Make the noun plural.",
+      "source": "Ik koop een blauwe trui.",
+      "answers": [
+        "Ik koop blauwe truien."
+      ]
+    },
+    {
+      "id": "x45",
+      "kind": "errorSpot",
+      "skill": "grammar",
+      "tags": [
+        "demonstrative"
+      ],
+      "prompt": "One part of this sentence is wrong. Type the correct sentence.",
+      "sentence": "Dit jas is heel warm.",
+      "wrong": "Dit",
+      "why": "jas is a de-word.",
+      "answers": [
+        "Deze jas is heel warm."
+      ]
+    },
+    {
+      "id": "x46",
+      "kind": "errorSpot",
+      "skill": "grammar",
+      "tags": [
+        "adjEnding"
+      ],
+      "prompt": "One part of this sentence is wrong. Type the correct sentence.",
+      "sentence": "Ik heb een nieuwe overhemd gekocht.",
+      "wrong": "nieuwe",
+      "why": "overhemd is a het-word after een: no -e.",
+      "answers": [
+        "Ik heb een nieuw overhemd gekocht."
+      ]
+    },
+    {
+      "id": "x47",
+      "kind": "errorSpot",
+      "skill": "grammar",
+      "tags": [
+        "comparative"
+      ],
+      "prompt": "One part of this sentence is wrong. Type the correct sentence.",
+      "sentence": "Deze schoenen zijn meer goedkoop dan die.",
+      "wrong": "meer goedkoop",
+      "why": "Use -er, not meer.",
+      "answers": [
+        "Deze schoenen zijn goedkoper dan die."
+      ]
+    },
+    {
+      "id": "x48",
+      "kind": "errorSpot",
+      "skill": "grammar",
+      "tags": [
+        "comparative"
+      ],
+      "prompt": "One part of this sentence is wrong. Type the correct sentence.",
+      "sentence": "Mijn broer is groter als ik.",
+      "wrong": "als",
+      "why": "After a comparative use dan.",
+      "answers": [
+        "Mijn broer is groter dan ik."
+      ]
+    },
+    {
+      "id": "x49",
+      "kind": "errorSpot",
+      "skill": "grammar",
+      "tags": [
+        "adjEnding"
+      ],
+      "prompt": "One part of this sentence is wrong. Type the correct sentence.",
+      "sentence": "De blauwe trui is te grote.",
+      "wrong": "grote",
+      "why": "After the verb there is no -e.",
+      "answers": [
+        "De blauwe trui is te groot."
+      ]
+    },
+    {
+      "id": "x50",
+      "kind": "errorSpot",
+      "skill": "grammar",
+      "tags": [
+        "perfectHebben",
+        "participle"
+      ],
+      "prompt": "One part of this sentence is wrong. Type the correct sentence.",
+      "sentence": "Ik heb het pakket gisteren terugsturen.",
+      "wrong": "terugsturen",
+      "why": "The perfect needs the participle.",
+      "answers": [
+        "Ik heb het pakket gisteren teruggestuurd."
+      ]
+    },
+    {
+      "id": "x51",
+      "kind": "listenChoose",
+      "skill": "listening",
+      "tags": [
+        "numbersTime",
+        "demonstrative"
+      ],
+      "prompt": "Listen and answer the question.",
+      "audioText": "Deze jas kost tachtig euro, maar vandaag krijgt u twintig euro korting.",
+      "question": "How much is the coat today?",
+      "options": [
+        "Sixty euros",
+        "Twenty euros",
+        "Eighty euros"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "x52",
+      "kind": "listenChoose",
+      "skill": "listening",
+      "tags": [
+        "comparative"
+      ],
+      "prompt": "Listen and answer the question.",
+      "audioText": "De zwarte broek is goedkoper, maar de blauwe zit beter.",
+      "question": "Which fits better?",
+      "options": [
+        "The blue trousers",
+        "Neither",
+        "The black trousers"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "x53",
+      "kind": "listenChoose",
+      "skill": "listening",
+      "tags": [
+        "adjEnding"
+      ],
+      "prompt": "Listen and answer the question.",
+      "audioText": "U kunt het pakket binnen dertig dagen gratis terugsturen.",
+      "question": "What can you do for free?",
+      "options": [
+        "Exchange in the shop only",
+        "Order a second parcel",
+        "Send the parcel back"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "x54",
+      "kind": "dictation",
+      "skill": "listening",
+      "tags": [
+        "adjEnding"
+      ],
+      "prompt": "Listen and type what you hear.",
+      "audioText": "Hebt u een andere kleur?",
+      "answers": [
+        "Hebt u een andere kleur?"
+      ]
+    },
+    {
+      "id": "x55",
+      "kind": "dictation",
+      "skill": "listening",
+      "tags": [
+        "comparative"
+      ],
+      "prompt": "Listen and type what you hear.",
+      "audioText": "Deze schoenen zitten veel beter.",
+      "answers": [
+        "Deze schoenen zitten veel beter."
+      ]
+    },
+    {
+      "id": "x56",
+      "kind": "multipleChoice",
+      "skill": "reading",
+      "tags": [
+        "comparative"
+      ],
+      "prompt": "Choose the best answer.",
+      "question": "Marieke writes: \"Jij bent beter in moeilijke gesprekken dan ik.\" What does she mean?",
+      "options": [
+        "Marieke is better than Sara.",
+        "Both of them find it easy.",
+        "Sara handles difficult conversations better than she does."
+      ],
+      "correct": 2
+    },
+    {
+      "id": "x57",
+      "kind": "translate",
+      "skill": "writing",
+      "tags": [
+        "comparative"
+      ],
+      "prompt": "Translate into Dutch.",
+      "en": "This coat is warmer than that one.",
+      "answers": [
+        "Deze jas is warmer dan die.",
+        "Deze jas is warmer dan die jas.",
+        "Die jas is minder warm dan deze."
+      ]
+    },
+    {
+      "id": "x58",
+      "kind": "translate",
+      "skill": "writing",
+      "tags": [
+        "adjEnding"
+      ],
+      "prompt": "Translate into Dutch.",
+      "en": "I have bought a white shirt.",
+      "answers": [
+        "Ik heb een wit overhemd gekocht.",
+        "Ik heb een wit shirt gekocht."
+      ]
+    },
+    {
+      "id": "x59",
+      "kind": "translate",
+      "skill": "writing",
+      "tags": [
+        "demonstrative"
+      ],
+      "prompt": "Translate into Dutch.",
+      "en": "That jumper is too big.",
+      "answers": [
+        "Die trui is te groot.",
+        "Die sweater is te groot."
+      ]
+    },
+    {
+      "id": "x60",
+      "kind": "translate",
+      "skill": "writing",
+      "tags": [
+        "modalInf"
+      ],
+      "prompt": "Translate into Dutch.",
+      "en": "I would like to exchange these trousers.",
+      "answers": [
+        "Ik wil deze broek graag ruilen.",
+        "Ik wil graag deze broek ruilen.",
+        "Ik zou deze broek graag willen ruilen.",
+        "Ik zou graag deze broek willen ruilen.",
+        "Ik wil deze broek ruilen."
+      ]
+    },
+    {
+      "id": "x61",
+      "kind": "translate",
+      "skill": "writing",
+      "tags": [
+        "perfectHebben"
+      ],
+      "prompt": "Translate into Dutch.",
+      "en": "I ordered it last week.",
+      "answers": [
+        "Ik heb het vorige week besteld.",
+        "Ik heb hem vorige week besteld.",
+        "Vorige week heb ik het besteld.",
+        "Vorige week heb ik hem besteld."
+      ]
+    },
+    {
+      "id": "x62",
+      "kind": "translate",
+      "skill": "writing",
+      "tags": [
+        "comparative"
+      ],
+      "prompt": "Translate into Dutch.",
+      "en": "I prefer the red one.",
+      "answers": [
+        "Ik heb liever de rode.",
+        "Ik wil liever de rode.",
+        "Ik neem liever de rode.",
+        "Ik vind de rode mooier."
+      ]
+    },
+    {
+      "id": "x63",
+      "kind": "speakAnswer",
+      "skill": "speaking",
+      "tags": [
+        "adjEnding"
+      ],
+      "prompt": "Answer the question aloud in a full sentence.",
+      "question": "Wat voor jas heb je?",
+      "questionEn": "What kind of coat do you have?",
+      "answers": [
+        "Ik heb een zwarte jas.",
+        "Ik heb een warme blauwe jas."
+      ]
+    },
+    {
+      "id": "x64",
+      "kind": "speakAnswer",
+      "skill": "speaking",
+      "tags": [
+        "comparative"
+      ],
+      "prompt": "Answer the question aloud in a full sentence.",
+      "question": "Wat draag je liever: een broek of een jurk?",
+      "questionEn": "What do you prefer to wear: trousers or a dress?",
+      "answers": [
+        "Ik draag liever een broek.",
+        "Ik draag liever een jurk."
+      ]
+    },
+    {
+      "id": "x65",
+      "kind": "speakAnswer",
+      "skill": "speaking",
+      "tags": [
+        "comparative"
+      ],
+      "prompt": "Answer the question aloud in a full sentence.",
+      "question": "Is de markt goedkoper dan de supermarkt?",
+      "questionEn": "Is the market cheaper than the supermarket?",
+      "answers": [
+        "Ja, de markt is goedkoper dan de supermarkt.",
+        "Nee, de markt is niet goedkoper dan de supermarkt."
+      ]
+    },
+    {
+      "id": "x66",
+      "kind": "speakAnswer",
+      "skill": "speaking",
+      "tags": [
+        "demonstrative"
+      ],
+      "prompt": "Answer the question aloud in a full sentence.",
+      "question": "Welke kleur vind je het mooist?",
+      "questionEn": "Which colour do you like best?",
+      "answers": [
+        "Ik vind blauw het mooist.",
+        "Ik vind groen het mooist."
+      ]
+    },
+    {
+      "id": "x67",
+      "kind": "dialogueComplete",
+      "skill": "speaking",
+      "tags": [
+        "comparative"
+      ],
+      "prompt": "Say the missing line.",
+      "lines": [
+        {
+          "speaker": "Sara",
+          "nl": "Deze broek is te strak."
+        },
+        {
+          "speaker": "Verkoper",
+          "nl": "___"
+        },
+        {
+          "speaker": "Sara",
+          "nl": "Ja, graag."
+        }
+      ],
+      "gapIndex": 1,
+      "answers": [
+        "Wilt u een grotere maat?",
+        "Wilt u een maat groter?",
+        "Zal ik een grotere maat halen?"
+      ]
+    },
+    {
+      "id": "x68",
+      "kind": "dialogueComplete",
+      "skill": "speaking",
+      "tags": [
+        "demonstrative"
+      ],
+      "prompt": "Say the missing line.",
+      "lines": [
+        {
+          "speaker": "Verkoper",
+          "nl": "Welke jas wilt u?"
+        },
+        {
+          "speaker": "Sara",
+          "nl": "___"
+        },
+        {
+          "speaker": "Verkoper",
+          "nl": "Goede keuze."
+        }
+      ],
+      "gapIndex": 1,
+      "answers": [
+        "Ik neem die zwarte.",
+        "Die zwarte, alstublieft.",
+        "Ik neem de zwarte."
+      ]
+    },
+    {
+      "id": "x69",
+      "kind": "shadowing",
+      "skill": "speaking",
+      "tags": [
+        "comparative"
+      ],
+      "prompt": "Listen, then repeat the sentence aloud.",
+      "text": "De rode trui is mooier, maar ook een beetje duurder.",
+      "en": "The red jumper is prettier, but also a bit more expensive.",
+      "focus": "r after uu in \"duurder\"; oo in \"rode\""
+    },
+    {
+      "id": "x70",
+      "kind": "shadowing",
+      "skill": "speaking",
+      "tags": [
+        "adjEnding"
+      ],
+      "prompt": "Listen, then repeat the sentence aloud.",
+      "text": "Ik heb een nieuw overhemd en een nieuwe broek.",
+      "en": "I have a new shirt and new trousers.",
+      "focus": "eeuw/ieu sound in \"nieuw\""
+    },
+    {
+      "id": "x71",
+      "kind": "gapFill",
+      "skill": "grammar",
+      "tags": [
+        "perfectZijn"
+      ],
+      "prompt": "Fill in the gap.",
+      "text": "Het pakket ___ vandaag aangekomen.",
+      "gaps": [
+        [
+          "is"
+        ]
+      ]
+    },
+    {
+      "id": "x72",
+      "kind": "gapFill",
+      "skill": "grammar",
+      "tags": [
+        "plural"
+      ],
+      "prompt": "Fill in the gap.",
+      "text": "Ik heb twee ___ en drie broeken gekocht. (jas)",
+      "gaps": [
+        [
+          "jassen"
+        ]
+      ]
+    },
+    {
+      "id": "x73",
+      "kind": "errorSpot",
+      "skill": "grammar",
+      "tags": [
+        "v2",
+        "inversion"
+      ],
+      "prompt": "One part of this sentence is wrong. Type the correct sentence.",
+      "sentence": "Morgen ik breng de jurk terug.",
+      "wrong": "ik breng",
+      "why": "The verb must be second.",
+      "answers": [
+        "Morgen breng ik de jurk terug."
+      ]
+    },
+    {
+      "id": "x74",
+      "kind": "wordOrder",
+      "skill": "grammar",
+      "tags": [
+        "separable",
+        "modalInf"
+      ],
+      "prompt": "Put the words in the right order.",
+      "tiles": [
+        "kunt",
+        "het",
+        "gratis",
+        "Je",
+        "terugsturen.",
+        "pakket"
+      ],
+      "en": "You can send the parcel back for free.",
+      "answers": [
+        "Je kunt het pakket gratis terugsturen."
+      ]
+    },
+    {
+      "id": "x75",
+      "kind": "multipleChoice",
+      "skill": "reading",
+      "tags": [
+        "adjEnding"
+      ],
+      "prompt": "Choose the best answer.",
+      "question": "Which is correct?",
+      "options": [
+        "een mooi huis en een mooi tuin",
+        "een mooie huis en een mooie tuin",
+        "een mooi huis en een mooie tuin"
+      ],
+      "correct": 2
+    }
+  ],
+  "unitTest": [
+    "x04",
+    "x05",
+    "x11",
+    "x18",
+    "x19",
+    "x22",
+    "x23",
+    "x25",
+    "x26",
+    "x28",
+    "x40",
+    "x45",
+    "x46",
+    "x51",
+    "x55",
+    "x57",
+    "x64",
+    "x75"
+  ],
+  "lessons": [
+    {
+      "id": "les-1",
+      "type": "dialogue",
+      "title": "Exchanging a jumper",
+      "estMinutes": 12,
+      "steps": [
+        "d-main",
+        "x01",
+        "x02",
+        "x03",
+        "x04",
+        "x05",
+        "x06"
+      ]
+    },
+    {
+      "id": "les-2",
+      "type": "words",
+      "title": "Clothes and shopping",
+      "estMinutes": 10,
+      "steps": [
+        "x07",
+        "x08",
+        "x09",
+        "x10",
+        "x11",
+        "x12",
+        "x13",
+        "x14",
+        "x15",
+        "x16",
+        "x17"
+      ]
+    },
+    {
+      "id": "les-3",
+      "type": "grammar",
+      "title": "Compare and point",
+      "estMinutes": 15,
+      "steps": [
+        "g-compare",
+        "g-demadj",
+        "x18",
+        "x19",
+        "x20",
+        "x21",
+        "x22",
+        "x23",
+        "x24",
+        "x25",
+        "x26",
+        "x27",
+        "x28",
+        "x29",
+        "x30",
+        "x31",
+        "x32",
+        "x33",
+        "x34",
+        "x35",
+        "x36",
+        "x37",
+        "x38",
+        "x39",
+        "x40",
+        "x41",
+        "x42",
+        "x43",
+        "x44",
+        "x45",
+        "x46",
+        "x47",
+        "x48",
+        "x49",
+        "x50"
+      ]
+    },
+    {
+      "id": "les-4",
+      "type": "readListen",
+      "title": "Return rules",
+      "estMinutes": 15,
+      "steps": [
+        "r-retour",
+        "r-app",
+        "x51",
+        "x52",
+        "x53",
+        "x54",
+        "x55",
+        "x56"
+      ]
+    },
+    {
+      "id": "les-5",
+      "type": "write",
+      "title": "Email the web shop",
+      "estMinutes": 12,
+      "steps": [
+        "w-return",
+        "x57",
+        "x58",
+        "x59",
+        "x60",
+        "x61",
+        "x62"
+      ]
+    },
+    {
+      "id": "les-6",
+      "type": "speak",
+      "title": "At the service desk",
+      "estMinutes": 12,
+      "steps": [
+        "rp-return",
+        "x63",
+        "x64",
+        "x65",
+        "x66",
+        "x67",
+        "x68",
+        "x69",
+        "x70"
+      ]
+    },
+    {
+      "id": "les-7",
+      "type": "review",
+      "title": "Review",
+      "estMinutes": 8,
+      "steps": [
+        "x71",
+        "x72",
+        "x73",
+        "x74",
+        "x75"
+      ]
+    }
+  ],
+  "faNotes": [
+    {
+      "topic": "ij and ui",
+      "note": "\"krijg\" (ij) and \"trui/ruilen\" (ui) have no Persian equivalent; listen and imitate rather than reading them letter by letter."
+    }
+  ]
+}

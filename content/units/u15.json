@@ -1,0 +1,2455 @@
+{
+  "id": "u15",
+  "number": 15,
+  "level": "A2.2",
+  "title": "Making a complaint",
+  "titleNl": "Een klacht indienen",
+  "scenario": "Complaining about a damaged delivery, bad service or noisy neighbours, politely but clearly.",
+  "canDo": [
+    {
+      "id": "cd-1",
+      "skill": "speaking",
+      "text": "Can explain a problem with a purchase or delivery and say what solution they want."
+    },
+    {
+      "id": "cd-2",
+      "skill": "speaking",
+      "text": "Can raise a complaint with a neighbour politely and propose a solution."
+    },
+    {
+      "id": "cd-3",
+      "skill": "listening",
+      "text": "Can understand the options a customer service employee offers on the phone."
+    },
+    {
+      "id": "cd-4",
+      "skill": "reading",
+      "text": "Can understand the main points of a formal complaint letter."
+    },
+    {
+      "id": "cd-5",
+      "skill": "writing",
+      "text": "Can write a short formal complaint with reasons and a request."
+    },
+    {
+      "id": "cd-6",
+      "skill": "grammar",
+      "text": "Can give reasons with omdat and want using the right word order."
+    }
+  ],
+  "lexicon": [
+    {
+      "lemma": "klagen",
+      "pos": "verb",
+      "verb": {
+        "present3": "klaagt",
+        "pastSg": "klaagde",
+        "pastPl": "klaagden",
+        "participle": "geklaagd",
+        "aux": "hebben",
+        "irregular": false
+      },
+      "en": "to complain",
+      "fa": "شکایت کردن",
+      "example": {
+        "nl": "De buren klagen over het lawaai.",
+        "en": "The neighbours complain about the noise."
+      },
+      "id": "l-klagen"
+    },
+    {
+      "lemma": "klantenservice",
+      "pos": "noun",
+      "article": "de",
+      "en": "customer service",
+      "example": {
+        "nl": "Ik bel de klantenservice.",
+        "en": "I’m calling customer service."
+      },
+      "id": "l-klantenservice"
+    },
+    {
+      "lemma": "medewerker",
+      "pos": "noun",
+      "article": "de",
+      "plural": "medewerkers",
+      "en": "employee, staff member",
+      "fa": "کارمند",
+      "example": {
+        "nl": "De medewerker was heel vriendelijk.",
+        "en": "The staff member was very friendly."
+      },
+      "id": "l-medewerker"
+    },
+    {
+      "lemma": "bestelling",
+      "pos": "noun",
+      "article": "de",
+      "plural": "bestellingen",
+      "en": "order",
+      "fa": "سفارش",
+      "example": {
+        "nl": "Mijn bestelling is niet aangekomen.",
+        "en": "My order has not arrived."
+      },
+      "id": "l-bestelling"
+    },
+    {
+      "lemma": "bestelnummer",
+      "pos": "noun",
+      "article": "het",
+      "plural": "bestelnummers",
+      "en": "order number",
+      "example": {
+        "nl": "Wat is uw bestelnummer?",
+        "en": "What is your order number?"
+      },
+      "id": "l-bestelnummer"
+    },
+    {
+      "lemma": "bezorging",
+      "pos": "noun",
+      "article": "de",
+      "plural": "bezorgingen",
+      "en": "delivery",
+      "example": {
+        "nl": "De bezorging is gratis.",
+        "en": "Delivery is free."
+      },
+      "id": "l-bezorging"
+    },
+    {
+      "lemma": "bezorger",
+      "pos": "noun",
+      "article": "de",
+      "plural": "bezorgers",
+      "en": "delivery person",
+      "example": {
+        "nl": "De bezorger belde niet aan.",
+        "en": "The delivery person did not ring the bell."
+      },
+      "id": "l-bezorger"
+    },
+    {
+      "lemma": "wasmachine",
+      "pos": "noun",
+      "article": "de",
+      "plural": "wasmachines",
+      "en": "washing machine",
+      "fa": "ماشین لباسشویی",
+      "example": {
+        "nl": "De wasmachine doet het niet.",
+        "en": "The washing machine doesn’t work."
+      },
+      "id": "l-wasmachine"
+    },
+    {
+      "lemma": "deuk",
+      "pos": "noun",
+      "article": "de",
+      "plural": "deuken",
+      "en": "dent",
+      "example": {
+        "nl": "Er zit een grote deuk in de zijkant.",
+        "en": "There is a big dent in the side."
+      },
+      "id": "l-deuk"
+    },
+    {
+      "lemma": "kras",
+      "pos": "noun",
+      "article": "de",
+      "plural": "krassen",
+      "en": "scratch",
+      "example": {
+        "nl": "Ik zie een kras op de deur.",
+        "en": "I see a scratch on the door."
+      },
+      "id": "l-kras"
+    },
+    {
+      "lemma": "schade",
+      "pos": "noun",
+      "article": "de",
+      "plural": "schades",
+      "en": "damage",
+      "fa": "خسارت",
+      "example": {
+        "nl": "Wie betaalt de schade?",
+        "en": "Who pays for the damage?"
+      },
+      "id": "l-schade"
+    },
+    {
+      "lemma": "beschadigd",
+      "pos": "adj",
+      "en": "damaged",
+      "fa": "آسیب‌دیده",
+      "example": {
+        "nl": "Het pakket was beschadigd.",
+        "en": "The parcel was damaged."
+      },
+      "id": "l-beschadigd"
+    },
+    {
+      "lemma": "oplossing",
+      "pos": "noun",
+      "article": "de",
+      "plural": "oplossingen",
+      "en": "solution",
+      "fa": "راه‌حل",
+      "example": {
+        "nl": "We zoeken samen een oplossing.",
+        "en": "We’ll look for a solution together."
+      },
+      "id": "l-oplossing"
+    },
+    {
+      "lemma": "oplossen",
+      "pos": "verb",
+      "verb": {
+        "present3": "lost op",
+        "pastSg": "loste op",
+        "pastPl": "losten op",
+        "participle": "opgelost",
+        "aux": "hebben",
+        "separablePrefix": "op",
+        "irregular": false
+      },
+      "en": "to solve",
+      "fa": "حل کردن",
+      "example": {
+        "nl": "Kunt u dit oplossen?",
+        "en": "Can you solve this?"
+      },
+      "id": "l-oplossen"
+    },
+    {
+      "lemma": "regelen",
+      "pos": "verb",
+      "verb": {
+        "present3": "regelt",
+        "pastSg": "regelde",
+        "pastPl": "regelden",
+        "participle": "geregeld",
+        "aux": "hebben",
+        "irregular": false
+      },
+      "en": "to arrange, sort out",
+      "example": {
+        "nl": "Ik ga het voor u regelen.",
+        "en": "I will arrange it for you."
+      },
+      "id": "l-regelen"
+    },
+    {
+      "lemma": "vervangen",
+      "pos": "verb",
+      "verb": {
+        "present3": "vervangt",
+        "pastSg": "verving",
+        "pastPl": "vervingen",
+        "participle": "vervangen",
+        "aux": "hebben",
+        "irregular": true
+      },
+      "en": "to replace",
+      "fa": "تعویض کردن",
+      "example": {
+        "nl": "Ze vervangen het apparaat.",
+        "en": "They are replacing the appliance."
+      },
+      "id": "l-vervangen"
+    },
+    {
+      "lemma": "repareren",
+      "pos": "verb",
+      "verb": {
+        "present3": "repareert",
+        "pastSg": "repareerde",
+        "pastPl": "repareerden",
+        "participle": "gerepareerd",
+        "aux": "hebben",
+        "irregular": false
+      },
+      "en": "to repair",
+      "fa": "تعمیر کردن",
+      "example": {
+        "nl": "De monteur repareert de machine.",
+        "en": "The mechanic repairs the machine."
+      },
+      "id": "l-repareren"
+    },
+    {
+      "lemma": "monteur",
+      "pos": "noun",
+      "article": "de",
+      "plural": "monteurs",
+      "en": "mechanic, service engineer",
+      "example": {
+        "nl": "De monteur komt tussen acht en twaalf.",
+        "en": "The mechanic comes between eight and twelve."
+      },
+      "id": "l-monteur"
+    },
+    {
+      "lemma": "beloven",
+      "pos": "verb",
+      "verb": {
+        "present3": "belooft",
+        "pastSg": "beloofde",
+        "pastPl": "beloofden",
+        "participle": "beloofd",
+        "aux": "hebben",
+        "irregular": false
+      },
+      "en": "to promise",
+      "fa": "قول دادن",
+      "example": {
+        "nl": "U had beloofd om te bellen.",
+        "en": "You had promised to call."
+      },
+      "id": "l-beloven"
+    },
+    {
+      "lemma": "terugbetalen",
+      "pos": "verb",
+      "verb": {
+        "present3": "betaalt terug",
+        "pastSg": "betaalde terug",
+        "pastPl": "betaalden terug",
+        "participle": "terugbetaald",
+        "aux": "hebben",
+        "separablePrefix": "terug",
+        "irregular": false
+      },
+      "en": "to refund",
+      "example": {
+        "nl": "Ze betalen het geld terug.",
+        "en": "They refund the money."
+      },
+      "id": "l-terugbetalen"
+    },
+    {
+      "lemma": "vergoeding",
+      "pos": "noun",
+      "article": "de",
+      "plural": "vergoedingen",
+      "en": "compensation",
+      "fa": "غرامت",
+      "example": {
+        "nl": "Ik wil graag een vergoeding.",
+        "en": "I would like compensation."
+      },
+      "id": "l-vergoeding"
+    },
+    {
+      "lemma": "lawaai",
+      "pos": "noun",
+      "article": "het",
+      "en": "noise",
+      "fa": "سروصدا",
+      "example": {
+        "nl": "Wat een lawaai!",
+        "en": "What a racket!"
+      },
+      "id": "l-lawaai"
+    },
+    {
+      "lemma": "overlast",
+      "pos": "noun",
+      "article": "de",
+      "en": "nuisance",
+      "example": {
+        "nl": "We hebben overlast van de muziek.",
+        "en": "We are bothered by the music."
+      },
+      "id": "l-overlast"
+    },
+    {
+      "lemma": "ontevreden",
+      "pos": "adj",
+      "en": "dissatisfied",
+      "fa": "ناراضی",
+      "example": {
+        "nl": "Ik ben ontevreden over de service.",
+        "en": "I am dissatisfied with the service."
+      },
+      "id": "l-ontevreden"
+    },
+    {
+      "lemma": "vervelend",
+      "pos": "adj",
+      "en": "annoying, unfortunate",
+      "example": {
+        "nl": "Wat vervelend voor u.",
+        "en": "How annoying for you."
+      },
+      "id": "l-vervelend"
+    },
+    {
+      "lemma": "namelijk",
+      "pos": "adv",
+      "en": "you see, namely (gives a reason)",
+      "example": {
+        "nl": "Ik kan niet, ik moet namelijk werken.",
+        "en": "I can’t; I have to work, you see."
+      },
+      "id": "l-namelijk"
+    },
+    {
+      "lemma": "daarom",
+      "pos": "adv",
+      "en": "that is why",
+      "fa": "به همین دلیل",
+      "example": {
+        "nl": "Het is kapot, daarom bel ik.",
+        "en": "It is broken, that is why I’m calling."
+      },
+      "id": "l-daarom"
+    },
+    {
+      "lemma": "omdat",
+      "pos": "conj",
+      "en": "because",
+      "fa": "چون",
+      "example": {
+        "nl": "Ik bel omdat de machine kapot is.",
+        "en": "I’m calling because the machine is broken."
+      },
+      "id": "l-omdat"
+    },
+    {
+      "lemma": "want",
+      "pos": "conj",
+      "en": "because, for",
+      "example": {
+        "nl": "Ik bel, want de machine is kapot.",
+        "en": "I’m calling, for the machine is broken."
+      },
+      "id": "l-want"
+    },
+    {
+      "lemma": "dus",
+      "pos": "conj",
+      "en": "so",
+      "fa": "پس",
+      "example": {
+        "nl": "Het is laat, dus ik bel morgen.",
+        "en": "It is late, so I’ll call tomorrow."
+      },
+      "id": "l-dus"
+    },
+    {
+      "id": "l-niet-tevreden",
+      "lemma": "niet tevreden",
+      "pos": "phrase",
+      "en": "not satisfied",
+      "example": {
+        "nl": "Ik ben niet tevreden.",
+        "en": "I am not satisfied."
+      }
+    },
+    {
+      "id": "l-zo-snel-mogelijk",
+      "lemma": "zo snel mogelijk",
+      "pos": "phrase",
+      "en": "as soon as possible",
+      "example": {
+        "nl": "Ik wil zo snel mogelijk een oplossing.",
+        "en": "I want a solution as soon as possible."
+      }
+    },
+    {
+      "lemma": "factuur",
+      "pos": "noun",
+      "article": "de",
+      "plural": "facturen",
+      "en": "invoice",
+      "example": {
+        "nl": "De factuur zit in de bijlage.",
+        "en": "The invoice is attached."
+      },
+      "id": "l-factuur"
+    },
+    {
+      "lemma": "reactie",
+      "pos": "noun",
+      "article": "de",
+      "plural": "reacties",
+      "en": "response",
+      "fa": "پاسخ",
+      "example": {
+        "nl": "Ik wacht op uw reactie.",
+        "en": "I await your response."
+      },
+      "id": "l-reactie"
+    },
+    {
+      "lemma": "terecht",
+      "pos": "adj",
+      "en": "justified, fair",
+      "example": {
+        "nl": "Uw klacht is terecht.",
+        "en": "Your complaint is justified."
+      },
+      "id": "l-terecht"
+    },
+    {
+      "lemma": "eindelijk",
+      "pos": "adv",
+      "en": "finally",
+      "fa": "بالاخره",
+      "example": {
+        "nl": "Eindelijk is het pakket er.",
+        "en": "The parcel is finally here."
+      },
+      "id": "l-eindelijk"
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g-omdat-want",
+      "tag": "omdatWant",
+      "title": "omdat and want: two ways to say because",
+      "explanation": "Both *omdat* and *want* give a reason, but they build different sentences. **want** is a coordinator: it glues two main clauses together and changes nothing. The second clause keeps the normal order with the verb in second position: *Ik ben boos, want de machine **is** kapot.* **omdat** is a subordinator: it opens a subordinate clause, and the conjugated verb goes to the **end**: *Ik ben boos omdat de machine kapot **is**.* With two verbs, both gather at the end: *omdat ik niet **kan wassen*** or *omdat de monteur niet **is gekomen*** / ***gekomen is***. A separable verb is one word there: *omdat de winkel niet **terugbelt***. You may start a sentence with *omdat*; then the whole clause is in position one, so the main verb follows immediately: *Omdat de machine kapot is, **bel** ik u.* You cannot start a sentence this way with *want*. To answer *Waarom?*, use *omdat*. *Want* is common when you add an explanation as an afterthought.",
+      "examples": [
+        {
+          "nl": "Ik bel u, want mijn pakket is niet aangekomen.",
+          "en": "I am calling you, for my parcel has not arrived."
+        },
+        {
+          "nl": "Ik bel u omdat mijn pakket niet is aangekomen.",
+          "en": "I am calling you because my parcel has not arrived."
+        },
+        {
+          "nl": "Omdat de deur beschadigd is, wil ik een nieuwe.",
+          "en": "Because the door is damaged, I want a new one."
+        },
+        {
+          "nl": "Ik ben niet tevreden omdat niemand terugbelt.",
+          "en": "I am not satisfied because nobody calls back."
+        },
+        {
+          "nl": "Waarom bent u boos? Omdat ik al een week wacht.",
+          "en": "Why are you angry? Because I have been waiting for a week."
+        }
+      ],
+      "commonErrors": [
+        {
+          "wrong": "Ik bel omdat de machine is kapot.",
+          "right": "Ik bel omdat de machine kapot is.",
+          "why": "After omdat the verb goes to the end."
+        },
+        {
+          "wrong": "Ik bel, want de machine kapot is.",
+          "right": "Ik bel, want de machine is kapot.",
+          "why": "Want keeps main-clause order."
+        },
+        {
+          "wrong": "Omdat het te laat is, ik bel morgen.",
+          "right": "Omdat het te laat is, bel ik morgen.",
+          "why": "After a fronted clause, the main verb comes first."
+        }
+      ],
+      "fa": "Persian «چون» keeps the verb at the end, like «omdat»."
+    },
+    {
+      "id": "g-coordinators",
+      "tag": "coordinators",
+      "title": "en, maar, want, dus, of",
+      "explanation": "The five basic coordinators **en** (and), **maar** (but), **want** (for, because), **dus** (so) and **of** (or) join two main clauses. They stand in an extra position before the clause, so they do not count for verb-second: *Ik heb gebeld, maar niemand **nam** op.* Each half keeps its own normal order: subject, verb, rest. If the second half starts with something else than the subject, inversion applies there as usual: *maar **gisteren was** ik thuis*. Note the difference between *dus* and *daarom*. **Dus** as a conjunction is followed by subject then verb: *Het is kapot, dus ik bel.* (*dus bel ik* also exists.) **Daarom** is an adverb that fills position one, so the verb must come next: *Het is kapot, daarom **bel ik**.* With *en* and *maar* you may leave out a repeated subject: *Ik bel en vraag om een monteur.* Put a comma before *maar*, *want* and *dus*; before *en* and *of* you usually don't.",
+      "examples": [
+        {
+          "nl": "Ik heb gebeld, maar niemand nam op.",
+          "en": "I called, but nobody answered."
+        },
+        {
+          "nl": "De deur is beschadigd, dus ik wil een nieuwe.",
+          "en": "The door is damaged, so I want a new one."
+        },
+        {
+          "nl": "U kunt wachten of u kunt uw geld terugkrijgen.",
+          "en": "You can wait or you can get your money back."
+        },
+        {
+          "nl": "Het is kapot, daarom bel ik u.",
+          "en": "It is broken, that is why I am calling you."
+        }
+      ],
+      "commonErrors": [
+        {
+          "wrong": "Ik heb gebeld, maar nam niemand op.",
+          "right": "Ik heb gebeld, maar niemand nam op.",
+          "why": "Maar does not cause inversion."
+        },
+        {
+          "wrong": "Het is kapot, daarom ik bel.",
+          "right": "Het is kapot, daarom bel ik.",
+          "why": "Daarom takes position one, so the verb follows."
+        },
+        {
+          "wrong": "Ik ben boos, maar de medewerker vriendelijk was.",
+          "right": "Ik ben boos, maar de medewerker was vriendelijk.",
+          "why": "Maar starts a main clause."
+        }
+      ]
+    }
+  ],
+  "dialogue": {
+    "id": "d-main",
+    "title": "De wasmachine met een deuk",
+    "setting": "Ali phones the customer service of a web shop because the new washing machine arrived damaged.",
+    "speakers": [
+      {
+        "name": "Medewerker",
+        "role": "customer service",
+        "voice": "female"
+      },
+      {
+        "name": "Ali",
+        "role": "customer",
+        "voice": "male"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "Medewerker",
+        "nl": "Goedemiddag, klantenservice, met Lisa. Waarmee kan ik u helpen?",
+        "en": "Good afternoon, customer service, Lisa speaking. How can I help you?"
+      },
+      {
+        "speaker": "Ali",
+        "nl": "Goedemiddag, met Ali. Ik bel omdat ik een klacht heb over mijn bestelling.",
+        "en": "Good afternoon, this is Ali. I’m calling because I have a complaint about my order."
+      },
+      {
+        "speaker": "Medewerker",
+        "nl": "Wat vervelend. Mag ik uw bestelnummer?",
+        "en": "I’m sorry to hear that. May I have your order number?"
+      },
+      {
+        "speaker": "Ali",
+        "nl": "Ja, het is 4827 619.",
+        "en": "Yes, it is 4827 619."
+      },
+      {
+        "speaker": "Medewerker",
+        "nl": "Dank u. Ik zie een wasmachine. Wat is er precies gebeurd?",
+        "en": "Thank you. I see a washing machine. What exactly happened?"
+      },
+      {
+        "speaker": "Ali",
+        "nl": "De bezorger bracht hem gisteren, maar er zit een grote deuk in de zijkant.",
+        "en": "The delivery person brought it yesterday, but there is a big dent in the side."
+      },
+      {
+        "speaker": "Medewerker",
+        "nl": "Doet de machine het wel?",
+        "en": "Does the machine work?"
+      },
+      {
+        "speaker": "Ali",
+        "nl": "Dat weet ik niet, want ik durf hem niet aan te zetten.",
+        "en": "I don’t know, because I don’t dare switch it on."
+      },
+      {
+        "speaker": "Medewerker",
+        "nl": "Dat begrijp ik. We kunnen een monteur sturen of we kunnen de machine vervangen.",
+        "en": "I understand. We can send a mechanic or we can replace the machine."
+      },
+      {
+        "speaker": "Ali",
+        "nl": "Ik wil graag een nieuwe, omdat ik voor een nieuwe machine heb betaald.",
+        "en": "I would like a new one, because I paid for a new machine."
+      },
+      {
+        "speaker": "Medewerker",
+        "nl": "Helemaal terecht. De nieuwe machine kunnen we vrijdag bezorgen.",
+        "en": "Completely fair. We can deliver the new machine on Friday."
+      },
+      {
+        "speaker": "Ali",
+        "nl": "Vrijdag moet ik werken, dus dat is lastig. Kan het ook zaterdag?",
+        "en": "I have to work on Friday, so that’s difficult. Can it be Saturday?"
+      },
+      {
+        "speaker": "Medewerker",
+        "nl": "Zaterdag kan ook. De bezorgers nemen de oude dan meteen mee.",
+        "en": "Saturday is possible too. The delivery people will take the old one along."
+      },
+      {
+        "speaker": "Ali",
+        "nl": "Fijn. En krijg ik ook een vergoeding? Ik heb een dag vrij genomen.",
+        "en": "Great. And do I also get compensation? I took a day off."
+      },
+      {
+        "speaker": "Medewerker",
+        "nl": "Ik kan u vijfentwintig euro korting geven.",
+        "en": "I can give you a twenty-five euro discount."
+      },
+      {
+        "speaker": "Ali",
+        "nl": "Oké, dat is goed. Stuurt u mij een bevestiging?",
+        "en": "Okay, that’s fine. Will you send me a confirmation?"
+      },
+      {
+        "speaker": "Medewerker",
+        "nl": "Natuurlijk. U krijgt binnen een uur een e-mail.",
+        "en": "Of course. You’ll get an email within an hour."
+      },
+      {
+        "speaker": "Ali",
+        "nl": "Dank u wel voor de hulp.",
+        "en": "Thank you for your help."
+      }
+    ],
+    "questions": [
+      {
+        "id": "dq1",
+        "question": "Why does Ali call?",
+        "options": [
+          "The machine arrived with a dent",
+          "The machine never arrived",
+          "He paid too much"
+        ],
+        "correct": 0
+      },
+      {
+        "id": "dq2",
+        "question": "Why doesn’t Ali know if it works?",
+        "options": [
+          "It has no plug",
+          "He doesn’t dare switch it on",
+          "The mechanic took it"
+        ],
+        "correct": 1
+      },
+      {
+        "id": "dq3",
+        "question": "When will the new machine come?",
+        "options": [
+          "Friday",
+          "Saturday",
+          "Monday"
+        ],
+        "correct": 1
+      },
+      {
+        "id": "dq4",
+        "question": "What compensation does Ali get?",
+        "options": [
+          "A free mechanic",
+          "A discount of 25 euros",
+          "His money back"
+        ],
+        "correct": 1
+      }
+    ]
+  },
+  "readings": [
+    {
+      "id": "r-email",
+      "title": "Klacht over de bezorging",
+      "genre": "letter",
+      "text": "Geachte heer, mevrouw,\n\nOp 3 november heb ik bij uw webwinkel een eettafel en vier stoelen besteld. Het bestelnummer is 55102. Op de website stond dat u de meubels binnen twee weken zou bezorgen.\n\nIk schrijf u omdat ik niet tevreden ben. De bezorging was pas na vier weken, en ik had twee keer voor niets een dag vrij genomen. Niemand heeft mij gebeld om te zeggen dat het later werd. Toen de meubels eindelijk kwamen, was één stoel beschadigd: er zit een lange kras op de rugleuning en een poot is los. Daarom kunnen we de stoel niet gebruiken.\n\nIk heb op 2 december de klantenservice gebeld. De medewerker beloofde dat iemand mij zou terugbellen, maar dat is niet gebeurd.\n\nIk wil graag dat u de stoel binnen veertien dagen vervangt. Ook vraag ik een vergoeding voor de late bezorging, want ik heb twee vrije dagen verloren. Als u de stoel niet kunt vervangen, wil ik mijn geld terug.\n\nIn de bijlage vindt u twee foto's van de schade en de factuur.\n\nIk wacht op uw reactie.\n\nMet vriendelijke groet,\nSara Karimi",
+      "questions": [
+        {
+          "id": "rq1",
+          "question": "What did Sara order?",
+          "options": [
+            "A washing machine",
+            "A table and four chairs",
+            "A sofa"
+          ],
+          "correct": 1
+        },
+        {
+          "id": "rq2",
+          "question": "What is wrong with one chair?",
+          "options": [
+            "It has a scratch and a loose leg",
+            "It is the wrong colour",
+            "It is missing"
+          ],
+          "correct": 0
+        },
+        {
+          "id": "rq3",
+          "question": "What does she ask for first?",
+          "options": [
+            "Money back",
+            "Replacement of the chair within fourteen days",
+            "A new table"
+          ],
+          "correct": 1
+        },
+        {
+          "id": "rq4",
+          "question": "Why does she want compensation?",
+          "options": [
+            "Because she lost two days off",
+            "Because the chair was expensive",
+            "Because of the delivery costs"
+          ],
+          "correct": 0
+        }
+      ],
+      "glossary": [
+        {
+          "nl": "geachte",
+          "en": "dear (formal)"
+        },
+        {
+          "nl": "webwinkel",
+          "en": "web shop"
+        },
+        {
+          "nl": "eettafel",
+          "en": "dining table"
+        },
+        {
+          "nl": "meubels",
+          "en": "furniture"
+        },
+        {
+          "nl": "voor niets",
+          "en": "for nothing"
+        },
+        {
+          "nl": "eindelijk",
+          "en": "finally"
+        },
+        {
+          "nl": "rugleuning",
+          "en": "back of a chair"
+        },
+        {
+          "nl": "poot",
+          "en": "leg (of furniture)"
+        },
+        {
+          "nl": "los",
+          "en": "loose"
+        },
+        {
+          "nl": "zou",
+          "en": "would"
+        },
+        {
+          "nl": "verloren",
+          "en": "lost"
+        },
+        {
+          "nl": "factuur",
+          "en": "invoice"
+        },
+        {
+          "nl": "reactie",
+          "en": "response"
+        },
+        {
+          "nl": "als",
+          "en": "if"
+        }
+      ]
+    }
+  ],
+  "writing": [
+    {
+      "id": "w-complaint",
+      "prompt": "You ordered a lamp online. It arrived broken. Write a short formal email to the shop with your complaint and what you want.",
+      "promptNl": "Schrijf een klacht over de kapotte lamp.",
+      "register": "formal",
+      "minWords": 60,
+      "maxWords": 120,
+      "contentPoints": [
+        "Say what you ordered and when",
+        "Explain the problem, using omdat or want",
+        "Say what you want the shop to do",
+        "Close politely"
+      ],
+      "modelAnswer": "Geachte heer, mevrouw, op 5 maart heb ik bij u een lamp besteld. Het bestelnummer is 12345. Gisteren is het pakket aangekomen, maar de lamp is helaas kapot. Ik ben niet tevreden, omdat de doos ook beschadigd was. Ik wil graag een nieuwe lamp, want ik heb voor een goede lamp betaald. Kunt u dit zo snel mogelijk regelen? Met vriendelijke groet, Sara Karimi",
+      "targetTags": [
+        "omdatWant",
+        "coordinators",
+        "politeRegister"
+      ]
+    }
+  ],
+  "roleplay": {
+    "id": "rp-main",
+    "setting": "You ring your upstairs neighbour because of loud music late at night.",
+    "learnerRole": "A tired neighbour who has to get up early.",
+    "partnerRole": "The upstairs neighbour.",
+    "goals": [
+      "State the complaint politely",
+      "Give a reason with omdat or want",
+      "Propose a solution",
+      "End on a friendly note"
+    ],
+    "script": [
+      {
+        "partner": "Hoi! Is er iets?",
+        "partnerEn": "Hi! Is something wrong?",
+        "expected": [
+          "Sorry dat ik stoor, maar de muziek staat erg hard.",
+          "Hoi, ik heb last van de muziek."
+        ],
+        "hintEn": "Say what bothers you."
+      },
+      {
+        "partner": "O, echt? Ik had het niet door. Is het zo erg?",
+        "partnerEn": "Oh, really? I hadn’t noticed. Is it that bad?",
+        "expected": [
+          "Ja, want ik kan niet slapen.",
+          "Ja, ik kan niet slapen omdat de muziek zo hard is."
+        ],
+        "hintEn": "Give a reason."
+      },
+      {
+        "partner": "Ik heb een feestje, want ik ben jarig.",
+        "partnerEn": "I’m having a party, because it’s my birthday.",
+        "expected": [
+          "Gefeliciteerd! Maar ik moet morgen vroeg werken.",
+          "Gefeliciteerd, maar ik moet om zes uur opstaan."
+        ],
+        "hintEn": "Congratulate, then explain your situation."
+      },
+      {
+        "partner": "Oei. Wat stelt u voor?",
+        "partnerEn": "Oh dear. What do you suggest?",
+        "expected": [
+          "Kunt u de muziek na elf uur zachter zetten?",
+          "Misschien kan de muziek om elf uur uit?"
+        ],
+        "hintEn": "Propose a solution."
+      },
+      {
+        "partner": "Goed, om elf uur zet ik de muziek zacht.",
+        "partnerEn": "Fine, at eleven I’ll turn the music down.",
+        "expected": [
+          "Heel fijn, dank u wel. Veel plezier nog!",
+          "Top, bedankt! Nog een fijne avond."
+        ],
+        "hintEn": "Thank them and wish them well."
+      }
+    ]
+  },
+  "faNotes": [
+    {
+      "topic": "omdat vs want",
+      "note": "Persian «چون» works like «omdat» (verb last); with «want» keep the order of a normal sentence."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "x01",
+      "kind": "gapFill",
+      "skill": "grammar",
+      "tags": [
+        "omdatWant"
+      ],
+      "prompt": "Fill in the gap.",
+      "hint": "omdat or want? Look at the word order.",
+      "text": "Ik bel, ___ de machine is kapot.",
+      "en": "I’m calling, because the machine is broken.",
+      "gaps": [
+        [
+          "want"
+        ]
+      ]
+    },
+    {
+      "id": "x02",
+      "kind": "gapFill",
+      "skill": "grammar",
+      "tags": [
+        "omdatWant",
+        "verbFinal"
+      ],
+      "prompt": "Fill in the gap.",
+      "hint": "omdat or want?",
+      "text": "Ik bel ___ de machine kapot is.",
+      "en": "I’m calling because the machine is broken.",
+      "gaps": [
+        [
+          "omdat"
+        ]
+      ]
+    },
+    {
+      "id": "x03",
+      "kind": "gapFill",
+      "skill": "grammar",
+      "tags": [
+        "omdatWant",
+        "verbFinal"
+      ],
+      "prompt": "Fill in the gap.",
+      "hint": "terugbellen",
+      "text": "Ik ben boos omdat niemand ___.",
+      "en": "I am angry because nobody calls back.",
+      "gaps": [
+        [
+          "terugbelt"
+        ]
+      ]
+    },
+    {
+      "id": "x04",
+      "kind": "gapFill",
+      "skill": "grammar",
+      "tags": [
+        "verbFinal",
+        "omdatWant"
+      ],
+      "prompt": "Fill in the gap.",
+      "text": "Ze wil haar geld terug omdat de stoel kapot ___.",
+      "en": "She wants her money back because the chair is broken.",
+      "gaps": [
+        [
+          "is"
+        ]
+      ]
+    },
+    {
+      "id": "x05",
+      "kind": "gapFill",
+      "skill": "grammar",
+      "tags": [
+        "omdatWant",
+        "inversion"
+      ],
+      "prompt": "Fill in the gap.",
+      "hint": "kunnen",
+      "text": "Omdat ik moet werken, ___ ik vrijdag niet thuis zijn.",
+      "en": "Because I have to work, I can’t be home on Friday.",
+      "gaps": [
+        [
+          "kan",
+          "zal"
+        ]
+      ]
+    },
+    {
+      "id": "x06",
+      "kind": "gapFill",
+      "skill": "grammar",
+      "tags": [
+        "coordinators"
+      ],
+      "prompt": "Fill in the gap.",
+      "text": "Ik heb drie keer gebeld, ___ niemand nam op.",
+      "en": "I called three times, but nobody answered.",
+      "gaps": [
+        [
+          "maar"
+        ]
+      ]
+    },
+    {
+      "id": "x07",
+      "kind": "gapFill",
+      "skill": "grammar",
+      "tags": [
+        "coordinators"
+      ],
+      "prompt": "Fill in the gap.",
+      "text": "Vrijdag moet ik werken, ___ kunt u zaterdag komen?",
+      "en": "I have to work on Friday, so can you come on Saturday?",
+      "gaps": [
+        [
+          "dus"
+        ]
+      ]
+    },
+    {
+      "id": "x08",
+      "kind": "gapFill",
+      "skill": "grammar",
+      "tags": [
+        "coordinators"
+      ],
+      "prompt": "Fill in the gap.",
+      "text": "Wilt u een monteur ___ een nieuwe machine?",
+      "en": "Do you want a mechanic or a new machine?",
+      "gaps": [
+        [
+          "of"
+        ]
+      ]
+    },
+    {
+      "id": "x09",
+      "kind": "gapFill",
+      "skill": "grammar",
+      "tags": [
+        "coordinators",
+        "inversion"
+      ],
+      "prompt": "Fill in the gap.",
+      "hint": "bellen",
+      "text": "Het pakket is beschadigd, daarom ___ ik u.",
+      "en": "The parcel is damaged, that is why I’m calling you.",
+      "gaps": [
+        [
+          "bel"
+        ]
+      ]
+    },
+    {
+      "id": "x10",
+      "kind": "gapFill",
+      "skill": "grammar",
+      "tags": [
+        "omdatWant",
+        "modalInf",
+        "verbFinal"
+      ],
+      "prompt": "Fill in the gap.",
+      "hint": "kunnen",
+      "text": "Hij is boos omdat hij niet ___ wassen.",
+      "en": "He is angry because he can’t do the laundry.",
+      "gaps": [
+        [
+          "kan"
+        ]
+      ]
+    },
+    {
+      "id": "x11",
+      "kind": "gapFill",
+      "skill": "writing",
+      "tags": [
+        "wordChoice"
+      ],
+      "prompt": "Fill in the gap.",
+      "text": "Er zit een grote ___ in de zijkant van de machine.",
+      "en": "There is a big dent in the side of the machine.",
+      "gaps": [
+        [
+          "deuk"
+        ]
+      ]
+    },
+    {
+      "id": "x12",
+      "kind": "gapFill",
+      "skill": "writing",
+      "tags": [
+        "wordChoice"
+      ],
+      "prompt": "Fill in the gap.",
+      "text": "Wij zoeken een ___ voor uw probleem.",
+      "en": "We are looking for a solution to your problem.",
+      "gaps": [
+        [
+          "oplossing"
+        ]
+      ]
+    },
+    {
+      "id": "x13",
+      "kind": "gapFill",
+      "skill": "writing",
+      "tags": [
+        "wordChoice"
+      ],
+      "prompt": "Fill in the gap.",
+      "text": "Het apparaat is nog geen twee jaar oud, dus u hebt nog ___.",
+      "en": "The appliance is not yet two years old, so you still have warranty.",
+      "gaps": [
+        [
+          "garantie"
+        ]
+      ]
+    },
+    {
+      "id": "x14",
+      "kind": "wordOrder",
+      "skill": "grammar",
+      "tags": [
+        "omdatWant",
+        "verbFinal"
+      ],
+      "prompt": "Put the words in the right order.",
+      "tiles": [
+        "omdat",
+        "de",
+        "deur",
+        "beschadigd",
+        "is,",
+        "wil",
+        "ik",
+        "een",
+        "nieuwe."
+      ],
+      "en": "Because the door is damaged, I want a new one.",
+      "answers": [
+        "Omdat de deur beschadigd is, wil ik een nieuwe."
+      ]
+    },
+    {
+      "id": "x15",
+      "kind": "wordOrder",
+      "skill": "grammar",
+      "tags": [
+        "omdatWant",
+        "verbFinal"
+      ],
+      "prompt": "Put the words in the right order.",
+      "tiles": [
+        "Ik",
+        "bel",
+        "omdat",
+        "mijn",
+        "pakket",
+        "niet",
+        "is",
+        "aangekomen."
+      ],
+      "en": "I’m calling because my parcel has not arrived.",
+      "answers": [
+        "Ik bel omdat mijn pakket niet is aangekomen.",
+        "Ik bel omdat mijn pakket niet aangekomen is."
+      ]
+    },
+    {
+      "id": "x16",
+      "kind": "wordOrder",
+      "skill": "grammar",
+      "tags": [
+        "omdatWant"
+      ],
+      "prompt": "Put the words in the right order.",
+      "tiles": [
+        "Ik",
+        "bel",
+        "want",
+        "mijn",
+        "pakket",
+        "is",
+        "niet",
+        "aangekomen."
+      ],
+      "en": "I’m calling, for my parcel has not arrived.",
+      "answers": [
+        "Ik bel want mijn pakket is niet aangekomen."
+      ]
+    },
+    {
+      "id": "x17",
+      "kind": "wordOrder",
+      "skill": "grammar",
+      "tags": [
+        "coordinators"
+      ],
+      "prompt": "Put the words in the right order.",
+      "tiles": [
+        "Ik",
+        "heb",
+        "gebeld,",
+        "maar",
+        "niemand",
+        "nam",
+        "op."
+      ],
+      "en": "I called, but nobody answered.",
+      "answers": [
+        "Ik heb gebeld, maar niemand nam op."
+      ]
+    },
+    {
+      "id": "x18",
+      "kind": "wordOrder",
+      "skill": "grammar",
+      "tags": [
+        "coordinators",
+        "inversion"
+      ],
+      "prompt": "Put the words in the right order.",
+      "tiles": [
+        "De",
+        "machine",
+        "is",
+        "kapot,",
+        "daarom",
+        "bel",
+        "ik."
+      ],
+      "en": "The machine is broken, that is why I’m calling.",
+      "answers": [
+        "De machine is kapot, daarom bel ik."
+      ]
+    },
+    {
+      "id": "x19",
+      "kind": "wordOrder",
+      "skill": "grammar",
+      "tags": [
+        "omdatWant",
+        "modalInf",
+        "verbFinal"
+      ],
+      "prompt": "Put the words in the right order.",
+      "tiles": [
+        "Ik",
+        "ben",
+        "boos",
+        "omdat",
+        "ik",
+        "niet",
+        "kan",
+        "wassen."
+      ],
+      "en": "I am angry because I can’t do the laundry.",
+      "answers": [
+        "Ik ben boos omdat ik niet kan wassen."
+      ]
+    },
+    {
+      "id": "x20",
+      "kind": "wordOrder",
+      "skill": "grammar",
+      "tags": [
+        "politeRegister",
+        "modalInf"
+      ],
+      "prompt": "Put the words in the right order.",
+      "tiles": [
+        "Kunt",
+        "u",
+        "dit",
+        "zo",
+        "snel",
+        "mogelijk",
+        "oplossen?"
+      ],
+      "en": "Can you solve this as soon as possible?",
+      "answers": [
+        "Kunt u dit zo snel mogelijk oplossen?"
+      ]
+    },
+    {
+      "id": "x21",
+      "kind": "wordOrder",
+      "skill": "grammar",
+      "tags": [
+        "perfectHebben"
+      ],
+      "prompt": "Put the words in the right order.",
+      "tiles": [
+        "Ik",
+        "heb",
+        "een",
+        "week",
+        "op",
+        "de",
+        "monteur",
+        "gewacht."
+      ],
+      "en": "I waited a week for the mechanic.",
+      "answers": [
+        "Ik heb een week op de monteur gewacht.",
+        "Ik heb een week gewacht op de monteur."
+      ]
+    },
+    {
+      "id": "x22",
+      "kind": "wordOrder",
+      "skill": "grammar",
+      "tags": [
+        "separable",
+        "gaanFuture"
+      ],
+      "prompt": "Put the words in the right order.",
+      "tiles": [
+        "Ze",
+        "gaan",
+        "het",
+        "geld",
+        "terugbetalen."
+      ],
+      "en": "They are going to refund the money.",
+      "answers": [
+        "Ze gaan het geld terugbetalen."
+      ]
+    },
+    {
+      "id": "x23",
+      "kind": "wordOrder",
+      "skill": "grammar",
+      "tags": [
+        "perfectZijn"
+      ],
+      "prompt": "Put the words in the right order.",
+      "tiles": [
+        "De",
+        "bezorger",
+        "is",
+        "niet",
+        "gekomen."
+      ],
+      "en": "The delivery person has not come.",
+      "answers": [
+        "De bezorger is niet gekomen."
+      ]
+    },
+    {
+      "id": "x24",
+      "kind": "conjugate",
+      "skill": "grammar",
+      "tags": [
+        "perfectZijn",
+        "participle"
+      ],
+      "prompt": "Give the correct perfect form of \"aankomen\".",
+      "verb": "aankomen",
+      "subject": "het pakket",
+      "tense": "perfect",
+      "sentence": "Het pakket ___ niet ___.",
+      "answers": [
+        "is aangekomen"
+      ]
+    },
+    {
+      "id": "x25",
+      "kind": "conjugate",
+      "skill": "grammar",
+      "tags": [
+        "perfectHebben",
+        "participle"
+      ],
+      "prompt": "Give the correct perfect form of \"beloven\".",
+      "verb": "beloven",
+      "subject": "u",
+      "tense": "perfect",
+      "sentence": "U ___ het ___.",
+      "answers": [
+        "hebt beloofd",
+        "heeft beloofd"
+      ]
+    },
+    {
+      "id": "x26",
+      "kind": "conjugate",
+      "skill": "grammar",
+      "tags": [
+        "separable"
+      ],
+      "prompt": "Give the correct present form of \"terugbellen\".",
+      "verb": "terugbellen",
+      "subject": "ik",
+      "tense": "present",
+      "sentence": "Ik ___ u morgen ___.",
+      "answers": [
+        "bel terug"
+      ]
+    },
+    {
+      "id": "x27",
+      "kind": "conjugate",
+      "skill": "grammar",
+      "tags": [
+        "imperfect"
+      ],
+      "prompt": "Give the correct imperfect form of \"wachten\".",
+      "verb": "wachten",
+      "subject": "wij",
+      "tense": "imperfect",
+      "sentence": "Wij ___ de hele dag.",
+      "answers": [
+        "wachtten"
+      ]
+    },
+    {
+      "id": "x28",
+      "kind": "conjugate",
+      "skill": "grammar",
+      "tags": [
+        "perfectHebben",
+        "participle"
+      ],
+      "prompt": "Give the correct perfect form of \"vervangen\".",
+      "verb": "vervangen",
+      "subject": "zij (plural)",
+      "tense": "perfect",
+      "sentence": "Zij ___ de stoel ___.",
+      "answers": [
+        "hebben vervangen"
+      ]
+    },
+    {
+      "id": "x29",
+      "kind": "translate",
+      "skill": "writing",
+      "tags": [
+        "omdatWant",
+        "verbFinal"
+      ],
+      "prompt": "Translate into Dutch.",
+      "en": "I’m calling because my order is damaged.",
+      "answers": [
+        "Ik bel omdat mijn bestelling beschadigd is.",
+        "Ik bel, omdat mijn bestelling beschadigd is.",
+        "Ik bel, want mijn bestelling is beschadigd.",
+        "Ik bel want mijn bestelling is beschadigd."
+      ]
+    },
+    {
+      "id": "x30",
+      "kind": "translate",
+      "skill": "writing",
+      "tags": [
+        "nietGeen"
+      ],
+      "prompt": "Translate into Dutch.",
+      "en": "I am not satisfied.",
+      "answers": [
+        "Ik ben niet tevreden.",
+        "Ik ben ontevreden."
+      ]
+    },
+    {
+      "id": "x31",
+      "kind": "translate",
+      "skill": "writing",
+      "tags": [
+        "politeRegister",
+        "modalInf"
+      ],
+      "prompt": "Translate into Dutch.",
+      "en": "Can you send a mechanic? (formal)",
+      "answers": [
+        "Kunt u een monteur sturen?",
+        "Kan u een monteur sturen?"
+      ]
+    },
+    {
+      "id": "x32",
+      "kind": "translate",
+      "skill": "writing",
+      "tags": [
+        "coordinators"
+      ],
+      "prompt": "Translate into Dutch.",
+      "en": "I called, but nobody answered.",
+      "answers": [
+        "Ik heb gebeld, maar niemand nam op.",
+        "Ik belde, maar niemand nam op.",
+        "Ik heb gebeld, maar niemand heeft opgenomen.",
+        "Ik heb gebeld maar niemand nam op."
+      ]
+    },
+    {
+      "id": "x33",
+      "kind": "translate",
+      "skill": "writing",
+      "tags": [
+        "perfectZijn"
+      ],
+      "prompt": "Translate into Dutch.",
+      "en": "The parcel has not arrived.",
+      "answers": [
+        "Het pakket is niet aangekomen.",
+        "Het pakketje is niet aangekomen."
+      ]
+    },
+    {
+      "id": "x34",
+      "kind": "translate",
+      "skill": "writing",
+      "tags": [
+        "politeRegister"
+      ],
+      "prompt": "Translate into Dutch.",
+      "en": "I would like my money back.",
+      "answers": [
+        "Ik wil graag mijn geld terug.",
+        "Ik zou graag mijn geld terug willen.",
+        "Ik wil graag mijn geld terugkrijgen.",
+        "Ik zou graag mijn geld terug willen krijgen."
+      ]
+    },
+    {
+      "id": "x35",
+      "kind": "translate",
+      "skill": "writing",
+      "tags": [
+        "presentTense"
+      ],
+      "prompt": "Translate into Dutch.",
+      "en": "The washing machine doesn’t work.",
+      "answers": [
+        "De wasmachine doet het niet.",
+        "De wasmachine werkt niet."
+      ]
+    },
+    {
+      "id": "x36",
+      "kind": "translate",
+      "skill": "writing",
+      "tags": [
+        "erUses"
+      ],
+      "prompt": "Translate into Dutch.",
+      "en": "There is a scratch on the door.",
+      "answers": [
+        "Er zit een kras op de deur.",
+        "Er is een kras op de deur."
+      ]
+    },
+    {
+      "id": "x37",
+      "kind": "transform",
+      "skill": "grammar",
+      "tags": [
+        "omdatWant",
+        "verbFinal"
+      ],
+      "prompt": "Join the sentences with \"omdat\".",
+      "source": "Ik ben boos. De winkel belt niet terug.",
+      "answers": [
+        "Ik ben boos omdat de winkel niet terugbelt.",
+        "Ik ben boos, omdat de winkel niet terugbelt.",
+        "Omdat de winkel niet terugbelt, ben ik boos."
+      ]
+    },
+    {
+      "id": "x38",
+      "kind": "transform",
+      "skill": "grammar",
+      "tags": [
+        "omdatWant"
+      ],
+      "prompt": "Join the sentences with \"want\".",
+      "source": "Ik wil een nieuwe. Deze is kapot.",
+      "answers": [
+        "Ik wil een nieuwe, want deze is kapot."
+      ]
+    },
+    {
+      "id": "x39",
+      "kind": "transform",
+      "skill": "grammar",
+      "tags": [
+        "omdatWant",
+        "inversion"
+      ],
+      "prompt": "Start the sentence with \"Omdat\".",
+      "source": "Ik kom later omdat de bus niet rijdt.",
+      "answers": [
+        "Omdat de bus niet rijdt, kom ik later."
+      ]
+    },
+    {
+      "id": "x40",
+      "kind": "transform",
+      "skill": "grammar",
+      "tags": [
+        "coordinators",
+        "inversion"
+      ],
+      "prompt": "Rewrite with \"daarom\".",
+      "source": "Ik bel, want de machine is kapot.",
+      "answers": [
+        "De machine is kapot, daarom bel ik."
+      ]
+    },
+    {
+      "id": "x41",
+      "kind": "transform",
+      "skill": "grammar",
+      "tags": [
+        "omdatWant",
+        "modalInf",
+        "verbFinal"
+      ],
+      "prompt": "Change \"want\" into \"omdat\".",
+      "source": "Ze belt, want ze wil een monteur.",
+      "answers": [
+        "Ze belt omdat ze een monteur wil.",
+        "Ze belt, omdat ze een monteur wil."
+      ]
+    },
+    {
+      "id": "x42",
+      "kind": "transform",
+      "skill": "grammar",
+      "tags": [
+        "politeRegister"
+      ],
+      "prompt": "Make it formal (u).",
+      "source": "Kun je dit voor mij regelen?",
+      "answers": [
+        "Kunt u dit voor mij regelen?",
+        "Kan u dit voor mij regelen?"
+      ]
+    },
+    {
+      "id": "x43",
+      "kind": "errorSpot",
+      "skill": "grammar",
+      "tags": [
+        "omdatWant",
+        "verbFinal"
+      ],
+      "prompt": "One thing is wrong. Write the correct sentence.",
+      "sentence": "Ik ben boos omdat de stoel is kapot.",
+      "wrong": "is kapot",
+      "answers": [
+        "Ik ben boos omdat de stoel kapot is."
+      ],
+      "why": "After omdat the verb goes to the end."
+    },
+    {
+      "id": "x44",
+      "kind": "errorSpot",
+      "skill": "grammar",
+      "tags": [
+        "omdatWant"
+      ],
+      "prompt": "One thing is wrong. Write the correct sentence.",
+      "sentence": "Ik kom niet, want ik ziek ben.",
+      "wrong": "ik ziek ben",
+      "answers": [
+        "Ik kom niet, want ik ben ziek."
+      ],
+      "why": "Want keeps main-clause word order."
+    },
+    {
+      "id": "x45",
+      "kind": "errorSpot",
+      "skill": "grammar",
+      "tags": [
+        "omdatWant",
+        "inversion"
+      ],
+      "prompt": "One thing is wrong. Write the correct sentence.",
+      "sentence": "Omdat het pakket te laat was, ik wil korting.",
+      "wrong": "ik wil",
+      "answers": [
+        "Omdat het pakket te laat was, wil ik korting."
+      ],
+      "why": "After the omdat-clause the verb comes first."
+    },
+    {
+      "id": "x46",
+      "kind": "errorSpot",
+      "skill": "grammar",
+      "tags": [
+        "coordinators",
+        "inversion"
+      ],
+      "prompt": "One thing is wrong. Write the correct sentence.",
+      "sentence": "De lamp is kapot, daarom ik stuur een e-mail.",
+      "wrong": "ik stuur",
+      "answers": [
+        "De lamp is kapot, daarom stuur ik een e-mail."
+      ],
+      "why": "Daarom fills position one."
+    },
+    {
+      "id": "x47",
+      "kind": "errorSpot",
+      "skill": "grammar",
+      "tags": [
+        "coordinators"
+      ],
+      "prompt": "One thing is wrong. Write the correct sentence.",
+      "sentence": "Ik heb gewacht, maar kwam niemand.",
+      "wrong": "kwam niemand",
+      "answers": [
+        "Ik heb gewacht, maar niemand kwam."
+      ],
+      "why": "Maar does not cause inversion."
+    },
+    {
+      "id": "x48",
+      "kind": "multipleChoice",
+      "skill": "reading",
+      "tags": [
+        "politeRegister"
+      ],
+      "prompt": "Choose the best answer.",
+      "question": "Which is the best start of a complaint on the phone?",
+      "options": [
+        "Jullie zijn waardeloos!",
+        "Ik bel omdat ik een probleem heb met mijn bestelling.",
+        "Geef mij nu mijn geld."
+      ],
+      "correct": 1
+    },
+    {
+      "id": "x49",
+      "kind": "multipleChoice",
+      "skill": "reading",
+      "tags": [
+        "wordChoice"
+      ],
+      "prompt": "Choose the best answer.",
+      "question": "\"Er zit twee jaar garantie op.\" This means:",
+      "options": [
+        "You have two years to pay",
+        "It is covered for two years",
+        "It takes two years to arrive"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "x50",
+      "kind": "multipleChoice",
+      "skill": "reading",
+      "tags": [
+        "wordChoice"
+      ],
+      "prompt": "Choose the best answer.",
+      "question": "The staff member says \"Wat vervelend voor u.\" They are:",
+      "options": [
+        "showing sympathy",
+        "refusing to help",
+        "making a joke"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "x51",
+      "kind": "multipleChoice",
+      "skill": "reading",
+      "tags": [
+        "wordChoice"
+      ],
+      "prompt": "Choose the best answer.",
+      "question": "\"We hebben overlast van de buren.\" Who has a problem?",
+      "options": [
+        "The neighbours",
+        "The speaker",
+        "The shop"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "x52",
+      "kind": "multipleChoice",
+      "skill": "reading",
+      "tags": [
+        "wordChoice"
+      ],
+      "prompt": "Choose the best answer.",
+      "question": "\"Ik ga het voor u regelen.\" The person will:",
+      "options": [
+        "ignore it",
+        "sort it out",
+        "complain about it"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "x53",
+      "kind": "dictation",
+      "skill": "listening",
+      "tags": [
+        "omdatWant",
+        "verbFinal"
+      ],
+      "prompt": "Listen and type what you hear.",
+      "audioText": "Ik bel omdat mijn pakket beschadigd is.",
+      "answers": [
+        "Ik bel omdat mijn pakket beschadigd is."
+      ]
+    },
+    {
+      "id": "x54",
+      "kind": "dictation",
+      "skill": "listening",
+      "tags": [
+        "coordinators"
+      ],
+      "prompt": "Listen and type what you hear.",
+      "audioText": "Ik heb gewacht, maar niemand kwam.",
+      "answers": [
+        "Ik heb gewacht, maar niemand kwam."
+      ]
+    },
+    {
+      "id": "x55",
+      "kind": "dictation",
+      "skill": "listening",
+      "tags": [
+        "politeRegister"
+      ],
+      "prompt": "Listen and type what you hear.",
+      "audioText": "Kunt u mij mijn geld terugbetalen?",
+      "answers": [
+        "Kunt u mij mijn geld terugbetalen?"
+      ]
+    },
+    {
+      "id": "x56",
+      "kind": "dictation",
+      "skill": "listening",
+      "tags": [
+        "perfectHebben"
+      ],
+      "prompt": "Listen and type what you hear.",
+      "audioText": "Ik heb een klacht over de bezorging.",
+      "answers": [
+        "Ik heb een klacht over de bezorging."
+      ]
+    },
+    {
+      "id": "x57",
+      "kind": "dictation",
+      "skill": "listening",
+      "tags": [
+        "omdatWant"
+      ],
+      "prompt": "Listen and type what you hear.",
+      "audioText": "Wat vervelend, ik ga het meteen voor u regelen.",
+      "answers": [
+        "Wat vervelend, ik ga het meteen voor u regelen."
+      ]
+    },
+    {
+      "id": "x58",
+      "kind": "listenChoose",
+      "skill": "listening",
+      "tags": [
+        "omdatWant"
+      ],
+      "prompt": "Listen and answer the question.",
+      "audioText": "Ik kom morgen niet, want de monteur komt tussen acht en twaalf.",
+      "question": "Why does the speaker not come tomorrow?",
+      "options": [
+        "A mechanic is coming",
+        "They are ill",
+        "They have to work"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "x59",
+      "kind": "listenChoose",
+      "skill": "listening",
+      "tags": [
+        "coordinators"
+      ],
+      "prompt": "Listen and answer the question.",
+      "audioText": "We kunnen de machine vrijdag bezorgen of u krijgt uw geld terug.",
+      "question": "What are the two options?",
+      "options": [
+        "Repair or discount",
+        "Delivery on Friday or a refund",
+        "Friday or Saturday delivery"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "x60",
+      "kind": "listenChoose",
+      "skill": "listening",
+      "tags": [
+        "omdatWant"
+      ],
+      "prompt": "Listen and answer the question.",
+      "audioText": "Ik ben niet tevreden omdat de bezorger niet heeft aangebeld.",
+      "question": "What did the delivery person not do?",
+      "options": [
+        "Ring the bell",
+        "Deliver the right parcel",
+        "Say goodbye"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "x61",
+      "kind": "listenChoose",
+      "skill": "listening",
+      "tags": [
+        "numbersTime"
+      ],
+      "prompt": "Listen and answer the question.",
+      "audioText": "Uw nieuwe stoel wordt binnen vijf werkdagen bezorgd.",
+      "question": "When will the chair come?",
+      "options": [
+        "In five weeks",
+        "Within five working days",
+        "On the fifth of the month"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "x62",
+      "kind": "listenChoose",
+      "skill": "listening",
+      "tags": [
+        "wordChoice"
+      ],
+      "prompt": "Listen and answer the question.",
+      "audioText": "De schade is te groot, dus we vervangen het hele apparaat.",
+      "question": "What will they do?",
+      "options": [
+        "Repair it",
+        "Replace it",
+        "Give a discount"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "x63",
+      "kind": "dialogueComplete",
+      "skill": "speaking",
+      "tags": [
+        "politeRegister"
+      ],
+      "prompt": "Complete the conversation.",
+      "hint": "Say you have a complaint about your order.",
+      "lines": [
+        {
+          "speaker": "Medewerker",
+          "nl": "Klantenservice, waarmee kan ik u helpen?"
+        },
+        {
+          "speaker": "Ali",
+          "nl": "___"
+        },
+        {
+          "speaker": "Medewerker",
+          "nl": "Wat vervelend. Wat is uw bestelnummer?"
+        }
+      ],
+      "gapIndex": 1,
+      "answers": [
+        "Ik heb een klacht over mijn bestelling.",
+        "Ik bel omdat ik een klacht heb over mijn bestelling.",
+        "Ik bel, want ik heb een probleem met mijn bestelling.",
+        "Ik heb een probleem met mijn bestelling."
+      ]
+    },
+    {
+      "id": "x64",
+      "kind": "dialogueComplete",
+      "skill": "speaking",
+      "tags": [
+        "omdatWant"
+      ],
+      "prompt": "Complete the conversation.",
+      "hint": "Answer with omdat.",
+      "lines": [
+        {
+          "speaker": "Medewerker",
+          "nl": "Waarom wilt u een nieuwe machine?"
+        },
+        {
+          "speaker": "Ali",
+          "nl": "___"
+        }
+      ],
+      "gapIndex": 1,
+      "answers": [
+        "Omdat er een grote deuk in zit.",
+        "Omdat hij beschadigd is.",
+        "Omdat de machine beschadigd is.",
+        "Omdat de machine kapot is.",
+        "Omdat er een deuk in zit."
+      ]
+    },
+    {
+      "id": "x65",
+      "kind": "dialogueComplete",
+      "skill": "speaking",
+      "tags": [
+        "politeRegister",
+        "modalInf"
+      ],
+      "prompt": "Complete the conversation.",
+      "hint": "Ask about Saturday.",
+      "lines": [
+        {
+          "speaker": "Medewerker",
+          "nl": "Vrijdag kunnen we komen."
+        },
+        {
+          "speaker": "Ali",
+          "nl": "___"
+        },
+        {
+          "speaker": "Medewerker",
+          "nl": "Ja, zaterdag kan ook."
+        }
+      ],
+      "gapIndex": 1,
+      "answers": [
+        "Kan het ook zaterdag?",
+        "Kunt u ook zaterdag komen?",
+        "Kunt u zaterdag komen?",
+        "Kan het ook op zaterdag?",
+        "Kunnen jullie ook zaterdag komen?"
+      ]
+    },
+    {
+      "id": "x66",
+      "kind": "dialogueComplete",
+      "skill": "speaking",
+      "tags": [
+        "politeRegister"
+      ],
+      "prompt": "Complete the conversation.",
+      "hint": "Ask for a confirmation.",
+      "lines": [
+        {
+          "speaker": "Ali",
+          "nl": "___"
+        },
+        {
+          "speaker": "Medewerker",
+          "nl": "Natuurlijk, u krijgt binnen een uur een e-mail."
+        }
+      ],
+      "gapIndex": 0,
+      "answers": [
+        "Stuurt u mij een bevestiging?",
+        "Kunt u mij een bevestiging sturen?",
+        "Wilt u mij een bevestiging sturen?",
+        "Kunt u een bevestiging sturen?",
+        "Krijg ik een bevestiging?"
+      ]
+    },
+    {
+      "id": "x67",
+      "kind": "shadowing",
+      "skill": "speaking",
+      "tags": [
+        "omdatWant",
+        "verbFinal"
+      ],
+      "prompt": "Listen, then say it aloud.",
+      "text": "Ik bel omdat ik niet tevreden ben.",
+      "en": "I’m calling because I am not satisfied.",
+      "focus": "Keep the final ben light; long ee in tevreden."
+    },
+    {
+      "id": "x68",
+      "kind": "shadowing",
+      "skill": "speaking",
+      "tags": [
+        "politeRegister"
+      ],
+      "prompt": "Listen, then say it aloud.",
+      "text": "Kunt u dit zo snel mogelijk oplossen?",
+      "en": "Can you solve this as soon as possible?",
+      "focus": "mogelijk ends in [lək]."
+    },
+    {
+      "id": "x69",
+      "kind": "shadowing",
+      "skill": "speaking",
+      "tags": [
+        "coordinators"
+      ],
+      "prompt": "Listen, then say it aloud.",
+      "text": "Ik heb twee keer gebeld, maar niemand belde terug.",
+      "en": "I called twice, but nobody called back.",
+      "focus": "Short pause before maar; eu has no Persian equivalent (deuk)."
+    },
+    {
+      "id": "x70",
+      "kind": "shadowing",
+      "skill": "speaking",
+      "tags": [
+        "omdatWant"
+      ],
+      "prompt": "Listen, then say it aloud.",
+      "text": "Wat vervelend, want u wacht al zo lang.",
+      "en": "How annoying, because you have been waiting so long.",
+      "focus": "v in vervelend is soft."
+    },
+    {
+      "id": "x71",
+      "kind": "minimalPair",
+      "skill": "listening",
+      "tags": [
+        "pronunciation"
+      ],
+      "prompt": "Which word do you hear?",
+      "pair": [
+        "deuk",
+        "dook"
+      ],
+      "say": 0,
+      "focus": "eu versus oo."
+    },
+    {
+      "id": "x72",
+      "kind": "minimalPair",
+      "skill": "listening",
+      "tags": [
+        "pronunciation"
+      ],
+      "prompt": "Which word do you hear?",
+      "pair": [
+        "bel",
+        "bil"
+      ],
+      "say": 0,
+      "focus": "Short e versus short i."
+    },
+    {
+      "id": "x73",
+      "kind": "minimalPair",
+      "skill": "listening",
+      "tags": [
+        "pronunciation"
+      ],
+      "prompt": "Which word do you hear?",
+      "pair": [
+        "zaak",
+        "zak"
+      ],
+      "say": 0,
+      "focus": "Long aa versus short a."
+    },
+    {
+      "id": "x74",
+      "kind": "speakAnswer",
+      "skill": "speaking",
+      "tags": [
+        "omdatWant"
+      ],
+      "prompt": "Answer the question aloud.",
+      "question": "Uw vaatwasser is kapot. Waarom belt u de klantenservice?",
+      "questionEn": "Your dishwasher is broken. Why are you calling customer service?",
+      "answers": [
+        "Omdat mijn vaatwasser kapot is.",
+        "Ik bel omdat de vaatwasser kapot is.",
+        "Ik bel, want mijn vaatwasser doet het niet."
+      ]
+    },
+    {
+      "id": "x75",
+      "kind": "speakAnswer",
+      "skill": "speaking",
+      "tags": [
+        "politeRegister"
+      ],
+      "prompt": "Answer the question aloud.",
+      "question": "Wat wilt u dat wij doen?",
+      "questionEn": "What do you want us to do?",
+      "answers": [
+        "Ik wil graag een nieuwe.",
+        "Ik wil mijn geld terug.",
+        "Kunt u een monteur sturen?"
+      ]
+    },
+    {
+      "id": "x76",
+      "kind": "speakAnswer",
+      "skill": "speaking",
+      "tags": [
+        "coordinators",
+        "perfectHebben"
+      ],
+      "prompt": "Answer the question aloud.",
+      "question": "Hebt u ons al eerder gebeld?",
+      "questionEn": "Have you called us before?",
+      "answers": [
+        "Ja, ik heb al gebeld, maar niemand belde terug.",
+        "Ja, twee keer, maar ik kreeg geen oplossing.",
+        "Nee, dit is de eerste keer."
+      ]
+    },
+    {
+      "id": "x77",
+      "kind": "speakAnswer",
+      "skill": "speaking",
+      "tags": [
+        "omdatWant",
+        "verbFinal"
+      ],
+      "prompt": "Answer the question aloud.",
+      "question": "Waarom ben je wel eens ontevreden over een winkel?",
+      "questionEn": "Why are you sometimes dissatisfied with a shop?",
+      "answers": [
+        "Omdat de bezorging te laat is.",
+        "Als de medewerker niet vriendelijk is.",
+        "Omdat ik lang moet wachten."
+      ]
+    }
+  ],
+  "unitTest": [
+    "x11",
+    "x12",
+    "x13",
+    "x22",
+    "x23",
+    "x28",
+    "x35",
+    "x36",
+    "x42",
+    "x46",
+    "x47",
+    "x51",
+    "x52",
+    "x56",
+    "x57",
+    "x61",
+    "x62",
+    "x66",
+    "x70",
+    "x76",
+    "x77",
+    "x73"
+  ],
+  "lessons": [
+    {
+      "id": "les-1",
+      "type": "dialogue",
+      "title": "A dent in the washing machine",
+      "estMinutes": 12,
+      "steps": [
+        "d-main",
+        "x58",
+        "x59",
+        "x60",
+        "x61",
+        "x62",
+        "x63",
+        "x64",
+        "x65",
+        "x66"
+      ]
+    },
+    {
+      "id": "les-2",
+      "type": "words",
+      "title": "Words for problems and solutions",
+      "estMinutes": 10,
+      "steps": [
+        "x48",
+        "x49",
+        "x50",
+        "x51",
+        "x52",
+        "x11",
+        "x12",
+        "x13",
+        "x71",
+        "x72",
+        "x73"
+      ]
+    },
+    {
+      "id": "les-3",
+      "type": "grammar",
+      "title": "omdat, want and co",
+      "estMinutes": 15,
+      "steps": [
+        "g-omdat-want",
+        "g-coordinators",
+        "x01",
+        "x02",
+        "x03",
+        "x04",
+        "x05",
+        "x06",
+        "x07",
+        "x08",
+        "x09",
+        "x10",
+        "x14",
+        "x15",
+        "x16",
+        "x17",
+        "x18",
+        "x19",
+        "x20",
+        "x21",
+        "x22",
+        "x23",
+        "x24",
+        "x25",
+        "x26",
+        "x27",
+        "x28"
+      ]
+    },
+    {
+      "id": "les-4",
+      "type": "readListen",
+      "title": "A complaint letter",
+      "estMinutes": 14,
+      "steps": [
+        "r-email",
+        "x53",
+        "x54",
+        "x55",
+        "x56",
+        "x57"
+      ]
+    },
+    {
+      "id": "les-5",
+      "type": "write",
+      "title": "Write your complaint",
+      "estMinutes": 15,
+      "steps": [
+        "w-complaint",
+        "x29",
+        "x30",
+        "x31",
+        "x32",
+        "x33",
+        "x34",
+        "x35",
+        "x36",
+        "x37",
+        "x38",
+        "x39",
+        "x40",
+        "x41",
+        "x42",
+        "x43",
+        "x44",
+        "x45",
+        "x46",
+        "x47"
+      ]
+    },
+    {
+      "id": "les-6",
+      "type": "speak",
+      "title": "Speak: stand up for yourself",
+      "estMinutes": 12,
+      "steps": [
+        "rp-main",
+        "x67",
+        "x68",
+        "x69",
+        "x70",
+        "x74",
+        "x75",
+        "x76",
+        "x77"
+      ]
+    },
+    {
+      "id": "les-7",
+      "type": "review",
+      "title": "Review",
+      "estMinutes": 8,
+      "steps": [
+        "x01",
+        "x14",
+        "x24",
+        "x29",
+        "x37",
+        "x43",
+        "x53",
+        "x58",
+        "x63",
+        "x74"
+      ]
+    }
+  ]
+}

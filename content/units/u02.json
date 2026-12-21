@@ -1,0 +1,2449 @@
+{
+ "id": "u02",
+ "number": 2,
+ "level": "A1.2",
+ "title": "Supermarket and market",
+ "titleNl": "Boodschappen doen",
+ "scenario": "Ali and Sara buy fruit and cheese at the Saturday market and then pay at the supermarket.",
+ "canDo": [
+  {
+   "id": "cd-1",
+   "skill": "speaking",
+   "text": "Can ask for products at a market stall and say how much you want."
+  },
+  {
+   "id": "cd-2",
+   "skill": "speaking",
+   "text": "Can ask what something costs and pay by card or cash."
+  },
+  {
+   "id": "cd-3",
+   "skill": "listening",
+   "text": "Can understand prices and short questions at the checkout, such as \"Wilt u de bon?\"."
+  },
+  {
+   "id": "cd-4",
+   "skill": "reading",
+   "text": "Can find products, prices and offers in a supermarket leaflet."
+  },
+  {
+   "id": "cd-5",
+   "skill": "writing",
+   "text": "Can write a shopping list and a short message asking someone to buy things."
+  },
+  {
+   "id": "cd-6",
+   "skill": "grammar",
+   "text": "Can use de and het and form common plurals."
+  }
+ ],
+ "lexicon": [
+  {
+   "id": "l-supermarkt",
+   "lemma": "supermarkt",
+   "pos": "noun",
+   "article": "de",
+   "plural": "supermarkten",
+   "en": "supermarket",
+   "fa": "سوپرمارکت",
+   "example": {
+    "nl": "De supermarkt is om acht uur open.",
+    "en": "The supermarket opens at eight."
+   }
+  },
+  {
+   "id": "l-markt",
+   "lemma": "markt",
+   "pos": "noun",
+   "article": "de",
+   "plural": "markten",
+   "en": "market",
+   "fa": "بازار",
+   "example": {
+    "nl": "Op zaterdag is er markt.",
+    "en": "There is a market on Saturday."
+   }
+  },
+  {
+   "id": "l-kraam",
+   "lemma": "kraam",
+   "pos": "noun",
+   "article": "de",
+   "plural": "kramen",
+   "en": "stall",
+   "fa": "غرفه",
+   "example": {
+    "nl": "De kaas is bij die kraam.",
+    "en": "The cheese is at that stall."
+   }
+  },
+  {
+   "id": "l-boodschap",
+   "lemma": "boodschap",
+   "pos": "noun",
+   "article": "de",
+   "plural": "boodschappen",
+   "en": "errand, item of shopping",
+   "fa": "خرید",
+   "example": {
+    "nl": "Ik doe de boodschappen.",
+    "en": "I do the shopping."
+   },
+   "note": "\"Boodschappen doen\" = to do the shopping."
+  },
+  {
+   "id": "l-winkelwagen",
+   "lemma": "winkelwagen",
+   "pos": "noun",
+   "article": "de",
+   "plural": "winkelwagens",
+   "en": "shopping trolley",
+   "fa": "چرخ خرید",
+   "example": {
+    "nl": "Neem een winkelwagen.",
+    "en": "Take a trolley."
+   }
+  },
+  {
+   "id": "l-kassa",
+   "lemma": "kassa",
+   "pos": "noun",
+   "article": "de",
+   "plural": "kassa's",
+   "en": "checkout",
+   "fa": "صندوق",
+   "example": {
+    "nl": "U kunt bij de kassa betalen.",
+    "en": "You can pay at the checkout."
+   }
+  },
+  {
+   "id": "l-bon",
+   "lemma": "bon",
+   "pos": "noun",
+   "article": "de",
+   "plural": "bonnen",
+   "en": "receipt",
+   "fa": "رسید",
+   "example": {
+    "nl": "Wilt u de bon?",
+    "en": "Would you like the receipt?"
+   }
+  },
+  {
+   "id": "l-prijs",
+   "lemma": "prijs",
+   "pos": "noun",
+   "article": "de",
+   "plural": "prijzen",
+   "en": "price",
+   "fa": "قیمت",
+   "example": {
+    "nl": "De prijzen zijn hoog.",
+    "en": "The prices are high."
+   }
+  },
+  {
+   "id": "l-aanbieding",
+   "lemma": "aanbieding",
+   "pos": "noun",
+   "article": "de",
+   "plural": "aanbiedingen",
+   "en": "special offer",
+   "fa": "تخفیف ویژه",
+   "example": {
+    "nl": "De kaas is in de aanbieding.",
+    "en": "The cheese is on offer."
+   }
+  },
+  {
+   "id": "l-tas",
+   "lemma": "tas",
+   "pos": "noun",
+   "article": "de",
+   "plural": "tassen",
+   "en": "bag",
+   "fa": "کیف، ساک",
+   "example": {
+    "nl": "Heb je een tas bij je?",
+    "en": "Do you have a bag with you?"
+   }
+  },
+  {
+   "id": "l-appel",
+   "lemma": "appel",
+   "pos": "noun",
+   "article": "de",
+   "plural": "appels",
+   "en": "apple",
+   "fa": "سیب",
+   "example": {
+    "nl": "Deze appels zijn lekker.",
+    "en": "These apples are tasty."
+   }
+  },
+  {
+   "id": "l-banaan",
+   "lemma": "banaan",
+   "pos": "noun",
+   "article": "de",
+   "plural": "bananen",
+   "en": "banana",
+   "fa": "موز",
+   "example": {
+    "nl": "Ik eet elke dag een banaan.",
+    "en": "I eat a banana every day."
+   }
+  },
+  {
+   "id": "l-sinaasappel",
+   "lemma": "sinaasappel",
+   "pos": "noun",
+   "article": "de",
+   "plural": "sinaasappels",
+   "en": "orange",
+   "fa": "پرتقال",
+   "example": {
+    "nl": "Een zak sinaasappels, alstublieft.",
+    "en": "A bag of oranges, please."
+   }
+  },
+  {
+   "id": "l-tomaat",
+   "lemma": "tomaat",
+   "pos": "noun",
+   "article": "de",
+   "plural": "tomaten",
+   "en": "tomato",
+   "fa": "گوجه‌فرنگی",
+   "example": {
+    "nl": "De tomaten zijn rijp.",
+    "en": "The tomatoes are ripe."
+   }
+  },
+  {
+   "id": "l-aardappel",
+   "lemma": "aardappel",
+   "pos": "noun",
+   "article": "de",
+   "plural": "aardappelen",
+   "en": "potato",
+   "fa": "سیب‌زمینی",
+   "example": {
+    "nl": "We eten vanavond aardappelen.",
+    "en": "We are eating potatoes tonight."
+   },
+   "note": "The plural \"aardappels\" is also used."
+  },
+  {
+   "id": "l-ui",
+   "lemma": "ui",
+   "pos": "noun",
+   "article": "de",
+   "plural": "uien",
+   "en": "onion",
+   "fa": "پیاز",
+   "example": {
+    "nl": "Snijd de ui klein.",
+    "en": "Chop the onion finely."
+   }
+  },
+  {
+   "id": "l-wortel",
+   "lemma": "wortel",
+   "pos": "noun",
+   "article": "de",
+   "plural": "wortels",
+   "en": "carrot",
+   "fa": "هویج",
+   "example": {
+    "nl": "Wortels zijn goedkoop.",
+    "en": "Carrots are cheap."
+   }
+  },
+  {
+   "id": "l-kaas",
+   "lemma": "kaas",
+   "pos": "noun",
+   "article": "de",
+   "plural": "kazen",
+   "en": "cheese",
+   "fa": "پنیر",
+   "example": {
+    "nl": "Deze kaas is jong.",
+    "en": "This cheese is young."
+   }
+  },
+  {
+   "id": "l-melk",
+   "lemma": "melk",
+   "pos": "noun",
+   "article": "de",
+   "en": "milk",
+   "fa": "شیر",
+   "example": {
+    "nl": "Er is geen melk meer.",
+    "en": "There is no milk left."
+   }
+  },
+  {
+   "id": "l-ei",
+   "lemma": "ei",
+   "pos": "noun",
+   "article": "het",
+   "plural": "eieren",
+   "en": "egg",
+   "fa": "تخم‌مرغ",
+   "example": {
+    "nl": "Ik wil zes eieren.",
+    "en": "I want six eggs."
+   }
+  },
+  {
+   "id": "l-kip",
+   "lemma": "kip",
+   "pos": "noun",
+   "article": "de",
+   "plural": "kippen",
+   "en": "chicken",
+   "fa": "مرغ",
+   "example": {
+    "nl": "Vanavond eten we kip met rijst.",
+    "en": "Tonight we are having chicken with rice."
+   }
+  },
+  {
+   "id": "l-vis",
+   "lemma": "vis",
+   "pos": "noun",
+   "article": "de",
+   "plural": "vissen",
+   "en": "fish",
+   "fa": "ماهی",
+   "example": {
+    "nl": "De vis is vers.",
+    "en": "The fish is fresh."
+   }
+  },
+  {
+   "id": "l-rijst",
+   "lemma": "rijst",
+   "pos": "noun",
+   "article": "de",
+   "en": "rice",
+   "fa": "برنج",
+   "example": {
+    "nl": "Een pak rijst kost twee euro.",
+    "en": "A packet of rice costs two euros."
+   }
+  },
+  {
+   "id": "l-broodje",
+   "lemma": "broodje",
+   "pos": "noun",
+   "article": "het",
+   "plural": "broodjes",
+   "en": "bread roll",
+   "fa": "نان کوچک، ساندویچ",
+   "example": {
+    "nl": "Ik neem een broodje kaas.",
+    "en": "I will have a cheese roll."
+   }
+  },
+  {
+   "id": "l-fles",
+   "lemma": "fles",
+   "pos": "noun",
+   "article": "de",
+   "plural": "flessen",
+   "en": "bottle",
+   "fa": "بطری",
+   "example": {
+    "nl": "Een fles sap, graag.",
+    "en": "A bottle of juice, please."
+   }
+  },
+  {
+   "id": "l-pak",
+   "lemma": "pak",
+   "pos": "noun",
+   "article": "het",
+   "plural": "pakken",
+   "en": "carton, packet",
+   "fa": "بسته، پاکت",
+   "example": {
+    "nl": "Koop twee pakken melk.",
+    "en": "Buy two cartons of milk."
+   }
+  },
+  {
+   "id": "l-zak",
+   "lemma": "zak",
+   "pos": "noun",
+   "article": "de",
+   "plural": "zakken",
+   "en": "bag, sack",
+   "fa": "کیسه",
+   "example": {
+    "nl": "De zak uien is zwaar.",
+    "en": "The bag of onions is heavy."
+   }
+  },
+  {
+   "id": "l-doos",
+   "lemma": "doos",
+   "pos": "noun",
+   "article": "de",
+   "plural": "dozen",
+   "en": "box",
+   "fa": "جعبه",
+   "example": {
+    "nl": "Een doos eieren, alstublieft.",
+    "en": "A box of eggs, please."
+   }
+  },
+  {
+   "id": "l-kilo",
+   "lemma": "kilo",
+   "pos": "noun",
+   "article": "de",
+   "plural": "kilo's",
+   "en": "kilo",
+   "fa": "کیلو",
+   "example": {
+    "nl": "Een kilo appels, graag.",
+    "en": "A kilo of apples, please."
+   },
+   "note": "After a number: \"twee kilo\"."
+  },
+  {
+   "id": "l-pond",
+   "lemma": "pond",
+   "pos": "noun",
+   "article": "het",
+   "plural": "ponden",
+   "en": "half a kilo",
+   "fa": "نیم کیلو",
+   "example": {
+    "nl": "Mag ik een pond kaas?",
+    "en": "May I have half a kilo of cheese?"
+   }
+  },
+  {
+   "id": "l-stuk",
+   "lemma": "stuk",
+   "pos": "noun",
+   "article": "het",
+   "plural": "stukken",
+   "en": "piece",
+   "fa": "تکه، دانه",
+   "example": {
+    "nl": "Een stuk kaas, graag.",
+    "en": "A piece of cheese, please."
+   }
+  },
+  {
+   "id": "l-statiegeld",
+   "lemma": "statiegeld",
+   "pos": "noun",
+   "article": "het",
+   "en": "bottle deposit",
+   "fa": "ودیعه بطری",
+   "example": {
+    "nl": "Op deze fles zit statiegeld.",
+    "en": "There is a deposit on this bottle."
+   }
+  },
+  {
+   "id": "l-kopen",
+   "lemma": "kopen",
+   "pos": "verb",
+   "verb": {
+    "present3": "koopt",
+    "pastSg": "kocht",
+    "pastPl": "kochten",
+    "participle": "gekocht",
+    "aux": "hebben",
+    "irregular": true
+   },
+   "en": "to buy",
+   "fa": "خریدن",
+   "example": {
+    "nl": "Ik koop fruit op de markt.",
+    "en": "I buy fruit at the market."
+   }
+  },
+  {
+   "id": "l-kosten",
+   "lemma": "kosten",
+   "pos": "verb",
+   "verb": {
+    "present3": "kost",
+    "pastSg": "kostte",
+    "pastPl": "kostten",
+    "participle": "gekost",
+    "aux": "hebben",
+    "irregular": false
+   },
+   "en": "to cost",
+   "fa": "قیمت داشتن",
+   "example": {
+    "nl": "Hoeveel kost een kilo tomaten?",
+    "en": "How much does a kilo of tomatoes cost?"
+   }
+  },
+  {
+   "id": "l-betalen",
+   "lemma": "betalen",
+   "pos": "verb",
+   "verb": {
+    "present3": "betaalt",
+    "pastSg": "betaalde",
+    "pastPl": "betaalden",
+    "participle": "betaald",
+    "aux": "hebben",
+    "irregular": false
+   },
+   "en": "to pay",
+   "fa": "پرداخت کردن",
+   "example": {
+    "nl": "Kan ik met pin betalen?",
+    "en": "Can I pay by card?"
+   }
+  },
+  {
+   "id": "l-pinnen",
+   "lemma": "pinnen",
+   "pos": "verb",
+   "verb": {
+    "present3": "pint",
+    "pastSg": "pinde",
+    "pastPl": "pinden",
+    "participle": "gepind",
+    "aux": "hebben",
+    "irregular": false
+   },
+   "en": "to pay by card",
+   "fa": "با کارت پرداخت کردن",
+   "example": {
+    "nl": "U kunt hier alleen pinnen.",
+    "en": "You can only pay by card here."
+   }
+  },
+  {
+   "id": "l-zoeken",
+   "lemma": "zoeken",
+   "pos": "verb",
+   "verb": {
+    "present3": "zoekt",
+    "pastSg": "zocht",
+    "pastPl": "zochten",
+    "participle": "gezocht",
+    "aux": "hebben",
+    "irregular": true
+   },
+   "en": "to look for",
+   "fa": "دنبال (چیزی) گشتن",
+   "example": {
+    "nl": "Ik zoek de rijst.",
+    "en": "I am looking for the rice."
+   }
+  },
+  {
+   "id": "l-nemen",
+   "lemma": "nemen",
+   "pos": "verb",
+   "verb": {
+    "present3": "neemt",
+    "pastSg": "nam",
+    "pastPl": "namen",
+    "participle": "genomen",
+    "aux": "hebben",
+    "irregular": true
+   },
+   "en": "to take, to have",
+   "fa": "برداشتن",
+   "example": {
+    "nl": "Ik neem een stuk kaas.",
+    "en": "I will take a piece of cheese."
+   }
+  },
+  {
+   "id": "l-proeven",
+   "lemma": "proeven",
+   "pos": "verb",
+   "verb": {
+    "present3": "proeft",
+    "pastSg": "proefde",
+    "pastPl": "proefden",
+    "participle": "geproefd",
+    "aux": "hebben",
+    "irregular": false
+   },
+   "en": "to taste",
+   "fa": "چشیدن",
+   "example": {
+    "nl": "Wilt u de kaas proeven?",
+    "en": "Would you like to taste the cheese?"
+   }
+  },
+  {
+   "id": "l-duur",
+   "lemma": "duur",
+   "pos": "adj",
+   "en": "expensive",
+   "fa": "گران",
+   "example": {
+    "nl": "Vis is duur.",
+    "en": "Fish is expensive."
+   }
+  },
+  {
+   "id": "l-goedkoop",
+   "lemma": "goedkoop",
+   "pos": "adj",
+   "en": "cheap",
+   "fa": "ارزان",
+   "example": {
+    "nl": "De uien zijn goedkoop.",
+    "en": "The onions are cheap."
+   }
+  },
+  {
+   "id": "l-vers",
+   "lemma": "vers",
+   "pos": "adj",
+   "en": "fresh",
+   "fa": "تازه",
+   "example": {
+    "nl": "Het brood is vers.",
+    "en": "The bread is fresh."
+   }
+  },
+  {
+   "id": "l-rijp",
+   "lemma": "rijp",
+   "pos": "adj",
+   "en": "ripe",
+   "fa": "رسیده",
+   "example": {
+    "nl": "Deze banaan is niet rijp.",
+    "en": "This banana is not ripe."
+   }
+  },
+  {
+   "id": "l-lekker",
+   "lemma": "lekker",
+   "pos": "adj",
+   "en": "tasty",
+   "fa": "خوشمزه",
+   "example": {
+    "nl": "Wat een lekkere kaas!",
+    "en": "What tasty cheese!"
+   }
+  },
+  {
+   "id": "l-half",
+   "lemma": "half",
+   "pos": "adj",
+   "en": "half",
+   "fa": "نیم",
+   "example": {
+    "nl": "Een half pond gehakt.",
+    "en": "Half a pound of minced meat."
+   }
+  },
+  {
+   "id": "l-contant",
+   "lemma": "contant",
+   "pos": "adv",
+   "en": "in cash",
+   "fa": "نقدی",
+   "example": {
+    "nl": "Kan ik contant betalen?",
+    "en": "Can I pay in cash?"
+   }
+  },
+  {
+   "id": "l-anders-nog",
+   "lemma": "anders nog iets",
+   "pos": "phrase",
+   "en": "anything else?",
+   "fa": "چیز دیگری؟",
+   "example": {
+    "nl": "Anders nog iets, mevrouw?",
+    "en": "Anything else, madam?"
+   }
+  },
+  {
+   "id": "l-dat-was-het",
+   "lemma": "dat was het",
+   "pos": "phrase",
+   "en": "that is all",
+   "fa": "همین",
+   "example": {
+    "nl": "Nee, dank u, dat was het.",
+    "en": "No, thank you, that is all."
+   }
+  },
+  {
+   "id": "l-elk",
+   "lemma": "elk",
+   "pos": "det",
+   "en": "each, every",
+   "fa": "هر",
+   "example": {
+    "nl": "Ik eet elke dag fruit.",
+    "en": "I eat fruit every day."
+   }
+  }
+ ],
+ "grammar": [
+  {
+   "id": "g-plural",
+   "tag": "plural",
+   "title": "Plurals and de or het",
+   "explanation": "Every Dutch noun is a **de-word** or a **het-word**. Most are de-words, but you must learn the article with each noun. Two rules help: all **plurals** take *de* (*het ei → de eieren*), and all **diminutives** (*-je*) take *het* (*het broodje*). The indefinite article is *een*; there is no plural of *een*: *een appel, appels*.\n\nThe two normal plural endings are **-en** and **-s**.\n\n- **-en** is the most common: *prijs → prijzen, markt → markten*. Spelling keeps the vowel sound: a long vowel loses a letter (*tomaat → to-ma-ten, kraam → kramen, doos → dozen*), a short vowel doubles the consonant (*fles → flessen, kip → kippen, zak → zakken*). s and f often become z and v: *doos → dozen, prijs → prijzen*.\n- **-s** follows unstressed *-el, -er, -em, -en, -je*: *appel → appels, winkelwagen → winkelwagens*. After a, i, o, u, y write **'s**: *kassa's, kilo's*.\n- A few words have **-eren**: *ei → eieren, kind → kinderen*.\n\nAfter a number, words for measures and money stay singular: *twee kilo, drie euro, vijf cent*. But containers are plural: *twee pakken, drie flessen*.",
+   "examples": [
+    {
+     "nl": "de appel – de appels",
+     "en": "the apple – the apples"
+    },
+    {
+     "nl": "de tomaat – de tomaten",
+     "en": "the tomato – the tomatoes"
+    },
+    {
+     "nl": "het ei – de eieren",
+     "en": "the egg – the eggs"
+    },
+    {
+     "nl": "de kilo – twee kilo aardappelen",
+     "en": "the kilo – two kilos of potatoes"
+    },
+    {
+     "nl": "het broodje – de broodjes",
+     "en": "the roll – the rolls"
+    }
+   ],
+   "commonErrors": [
+    {
+     "wrong": "twee tomaaten",
+     "right": "twee tomaten",
+     "why": "A long vowel in an open syllable is written once."
+    },
+    {
+     "wrong": "drie euros",
+     "right": "drie euro",
+     "why": "After a number, euro stays singular."
+    },
+    {
+     "wrong": "het appels",
+     "right": "de appels",
+     "why": "All plurals take de."
+    }
+   ],
+   "fa": "فارسی de و het ندارد؛ هر اسم را همراه حرف تعریفش یاد بگیرید."
+  },
+  {
+   "id": "g-numbers",
+   "tag": "numbersTime",
+   "title": "Numbers, prices and quantities",
+   "explanation": "Dutch numbers from 21 to 99 say the **unit first**, then *en*, then the ten, written as one word: *vijfentwintig* (25, \"five and twenty\"), *negenenveertig* (49). After *twee* and *drie* you write *ën*: *tweeëndertig, drieënzestig*.\n\nThe tens are *twintig, dertig, veertig, vijftig, zestig, zeventig, tachtig, negentig*; 100 is *honderd*.\n\n**Prices** are said as euros, then cents, and *cent* is usually left out: *€ 2,50 = twee euro vijftig*; *€ 0,80 = tachtig cent*; *€ 1,25 = een euro vijfentwintig*. Dutch writes a **comma** for decimals.\n\nTo ask a price: *Hoeveel kost een kilo appels?* or *Wat kosten de tomaten?* The verb agrees with the thing: *de kaas kost, de eieren kosten*.\n\n**Quantities** follow directly after the measure, without \"of\": *een kilo tomaten, een fles sap, een pak melk, een stuk kaas*.",
+   "examples": [
+    {
+     "nl": "Dat is drie euro vijftig.",
+     "en": "That is three euros fifty."
+    },
+    {
+     "nl": "Een pak melk kost een euro twintig.",
+     "en": "A carton of milk costs €1.20."
+    },
+    {
+     "nl": "De eieren kosten twee euro.",
+     "en": "The eggs cost two euros."
+    },
+    {
+     "nl": "Ik wil een pond kaas.",
+     "en": "I want half a kilo of cheese."
+    },
+    {
+     "nl": "Zij is vijfenzestig jaar.",
+     "en": "She is sixty-five."
+    }
+   ],
+   "commonErrors": [
+    {
+     "wrong": "twintig vijf",
+     "right": "vijfentwintig",
+     "why": "The unit comes first, joined with en."
+    },
+    {
+     "wrong": "een kilo van appels",
+     "right": "een kilo appels",
+     "why": "No word for \"of\" after a quantity."
+    },
+    {
+     "wrong": "De tomaten kost twee euro.",
+     "right": "De tomaten kosten twee euro.",
+     "why": "A plural subject needs a plural verb."
+    }
+   ],
+   "fa": "مثل «پنج و بیست»: در هلندی اول یکان گفته می‌شود: vijfentwintig."
+  }
+ ],
+ "dialogue": {
+  "id": "d-main",
+  "title": "At the Saturday market",
+  "setting": "Ali and Sara buy cheese and fruit at the market in Utrecht.",
+  "speakers": [
+   {
+    "name": "Verkoper",
+    "role": "stall holder",
+    "voice": "male"
+   },
+   {
+    "name": "Sara",
+    "role": "customer",
+    "voice": "female"
+   },
+   {
+    "name": "Ali",
+    "role": "customer",
+    "voice": "male"
+   }
+  ],
+  "lines": [
+   {
+    "speaker": "Verkoper",
+    "nl": "Goedemorgen! Wie is er aan de beurt?",
+    "en": "Good morning! Who is next?"
+   },
+   {
+    "speaker": "Sara",
+    "nl": "Ik. Mag ik een pond jonge kaas?",
+    "en": "Me. May I have half a kilo of young cheese?"
+   },
+   {
+    "speaker": "Verkoper",
+    "nl": "Natuurlijk. Wilt u eerst een stukje proeven?",
+    "en": "Of course. Would you like to taste a little piece first?"
+   },
+   {
+    "speaker": "Sara",
+    "nl": "Ja, graag. Mmm, die is lekker.",
+    "en": "Yes, please. Mmm, that is tasty."
+   },
+   {
+    "speaker": "Verkoper",
+    "nl": "Het is iets meer dan een pond. Is dat goed?",
+    "en": "It is a bit more than half a kilo. Is that all right?"
+   },
+   {
+    "speaker": "Sara",
+    "nl": "Ja, dat is goed.",
+    "en": "Yes, that is fine."
+   },
+   {
+    "speaker": "Verkoper",
+    "nl": "Anders nog iets?",
+    "en": "Anything else?"
+   },
+   {
+    "speaker": "Ali",
+    "nl": "Ja, hoeveel kosten de eieren?",
+    "en": "Yes, how much are the eggs?"
+   },
+   {
+    "speaker": "Verkoper",
+    "nl": "Twee euro vijftig voor een doos van tien.",
+    "en": "Two euros fifty for a box of ten."
+   },
+   {
+    "speaker": "Ali",
+    "nl": "Doe maar een doos.",
+    "en": "I will take a box."
+   },
+   {
+    "speaker": "Verkoper",
+    "nl": "Dat is dan negen euro vijfenzeventig.",
+    "en": "That comes to nine euros seventy-five."
+   },
+   {
+    "speaker": "Ali",
+    "nl": "Kan ik pinnen?",
+    "en": "Can I pay by card?"
+   },
+   {
+    "speaker": "Verkoper",
+    "nl": "Jazeker. Wilt u de bon?",
+    "en": "Certainly. Would you like the receipt?"
+   },
+   {
+    "speaker": "Ali",
+    "nl": "Nee, dank u.",
+    "en": "No, thank you."
+   },
+   {
+    "speaker": "Sara",
+    "nl": "Waar is de fruitkraam? We zoeken appels en bananen.",
+    "en": "Where is the fruit stall? We are looking for apples and bananas."
+   },
+   {
+    "speaker": "Verkoper",
+    "nl": "Die staat daar, naast de vis. De appels zijn deze week in de aanbieding.",
+    "en": "It is over there, next to the fish. The apples are on offer this week."
+   },
+   {
+    "speaker": "Sara",
+    "nl": "Fijn, dank u wel. Een prettige dag!",
+    "en": "Great, thank you. Have a nice day!"
+   }
+  ],
+  "questions": [
+   {
+    "id": "q1",
+    "question": "What does Sara buy first?",
+    "options": [
+     "Eggs",
+     "Young cheese",
+     "Apples"
+    ],
+    "correct": 1
+   },
+   {
+    "id": "q2",
+    "question": "How much does a box of ten eggs cost?",
+    "options": [
+     "€ 2,50",
+     "€ 9,75",
+     "€ 2,05"
+    ],
+    "correct": 0
+   },
+   {
+    "id": "q3",
+    "question": "How does Ali pay?",
+    "options": [
+     "In cash",
+     "He does not pay",
+     "By card"
+    ],
+    "correct": 2
+   },
+   {
+    "id": "q4",
+    "question": "What is on offer this week?",
+    "options": [
+     "Bananas",
+     "Fish",
+     "Apples"
+    ],
+    "correct": 2
+   }
+  ]
+ },
+ "readings": [
+  {
+   "id": "r-folder",
+   "title": "This week at Supermarkt De Linde",
+   "genre": "advert",
+   "text": "Deze week bij Supermarkt De Linde!\n\nVers fruit\nEen zak appels (1,5 kilo): van 3,29 nu voor 2,49 euro.\nBananen: 1,59 euro per kilo.\n\nGroente\nTomaten: 500 gram voor 1,29 euro.\nEen zak uien: 99 cent.\n\nZuivel en eieren\nJonge kaas, een stuk van 400 gram: 3,99 euro.\nMelk: twee pakken voor 2 euro.\nEen doos met tien eieren: 2,69 euro.\n\nBrood\nZes broodjes voor 1,50 euro. Elke ochtend vers!\n\nLet op: de aanbiedingen zijn geldig van maandag tot en met zondag. Voor flessen en blikjes betaalt u statiegeld. U krijgt dat geld terug als u ze weer inlevert.\n\nBij de kassa kunt u pinnen of contant betalen. Neem uw eigen tas mee, want een tas kost 25 cent.\n\nWij zijn van maandag tot en met zaterdag open van acht uur tot negen uur 's avonds. Op zondag zijn we open van twaalf tot zes uur.",
+   "questions": [
+    {
+     "id": "q5",
+     "question": "What does a bag of apples cost this week?",
+     "options": [
+      "€ 3,29",
+      "€ 1,59",
+      "€ 2,49"
+     ],
+     "correct": 2
+    },
+    {
+     "id": "q6",
+     "question": "How many cartons of milk do you get for 2 euros?",
+     "options": [
+      "One",
+      "Ten",
+      "Two"
+     ],
+     "correct": 2
+    },
+    {
+     "id": "q7",
+     "question": "What happens if you return bottles?",
+     "options": [
+      "You get the deposit back",
+      "You pay 25 cents",
+      "You get a free bag"
+     ],
+     "correct": 0
+    },
+    {
+     "id": "q8",
+     "question": "When is the shop open on Sunday?",
+     "options": [
+      "It is closed",
+      "From 12 to 6",
+      "From 8 to 9"
+     ],
+     "correct": 1
+    }
+   ],
+   "glossary": [
+    {
+     "nl": "de zuivel",
+     "en": "dairy"
+    },
+    {
+     "nl": "de groente",
+     "en": "vegetables"
+    },
+    {
+     "nl": "geldig",
+     "en": "valid"
+    },
+    {
+     "nl": "tot en met",
+     "en": "up to and including"
+    },
+    {
+     "nl": "het blikje",
+     "en": "can"
+    },
+    {
+     "nl": "inlevert",
+     "en": "hand in"
+    },
+    {
+     "nl": "meenemen",
+     "en": "to bring"
+    },
+    {
+     "nl": "eigen",
+     "en": "own"
+    },
+    {
+     "nl": "'s avonds",
+     "en": "in the evening"
+    },
+    {
+     "nl": "let op",
+     "en": "note"
+    }
+   ]
+  }
+ ],
+ "writing": [
+  {
+   "id": "w-lijst",
+   "prompt": "You cannot go to the supermarket. Send your partner a WhatsApp message asking them to buy things.",
+   "promptNl": "Stuur een berichtje met je boodschappen.",
+   "register": "informal",
+   "minWords": 25,
+   "maxWords": 60,
+   "contentPoints": [
+    "Greet and explain you need some shopping",
+    "Name at least four products with a quantity",
+    "Say thank you"
+   ],
+   "modelAnswer": "Hoi schat,\n\nWil jij vandaag boodschappen doen? We hebben twee pakken melk, een doos eieren, een kilo aardappelen en een stuk kaas nodig. Koop ook zes broodjes. Neem een tas mee!\n\nDank je wel en tot vanavond.",
+   "targetTags": [
+    "plural",
+    "numbersTime",
+    "article"
+   ]
+  }
+ ],
+ "roleplay": {
+  "id": "rp-kraam",
+  "setting": "You are at a fruit and vegetable stall on the market.",
+  "learnerRole": "A customer who wants fruit and vegetables.",
+  "partnerRole": "The stall holder.",
+  "goals": [
+   "Ask for a quantity of fruit",
+   "Ask a price",
+   "Say you do not need anything else",
+   "Pay"
+  ],
+  "script": [
+   {
+    "partner": "Goedemiddag! Zegt u het maar.",
+    "partnerEn": "Good afternoon! What can I get you?",
+    "expected": [
+     "Mag ik een kilo appels?",
+     "Ik wil graag een kilo appels.",
+     "Een kilo appels, alstublieft."
+    ],
+    "hintEn": "Ask for a kilo of apples."
+   },
+   {
+    "partner": "Natuurlijk. Anders nog iets?",
+    "partnerEn": "Of course. Anything else?",
+    "expected": [
+     "Hoeveel kosten de tomaten?",
+     "Wat kosten de tomaten?"
+    ],
+    "hintEn": "Ask the price of the tomatoes."
+   },
+   {
+    "partner": "Twee euro per kilo.",
+    "partnerEn": "Two euros a kilo.",
+    "expected": [
+     "Doe maar een pond, alstublieft.",
+     "Dan graag een pond.",
+     "Doe maar een kilo."
+    ],
+    "hintEn": "Say how much you want."
+   },
+   {
+    "partner": "Nog iets erbij?",
+    "partnerEn": "Anything else with that?",
+    "expected": [
+     "Nee, dank u, dat was het.",
+     "Nee, dat was het."
+    ],
+    "hintEn": "Say that is all."
+   },
+   {
+    "partner": "Dat is dan drie euro vijftig.",
+    "partnerEn": "That is three euros fifty.",
+    "expected": [
+     "Kan ik pinnen?",
+     "Kan ik met pin betalen?",
+     "Kan ik contant betalen?"
+    ],
+    "hintEn": "Ask how you can pay."
+   },
+   {
+    "partner": "Ja hoor. Wilt u een tas?",
+    "partnerEn": "Sure. Would you like a bag?",
+    "expected": [
+     "Nee, dank u, ik heb een tas.",
+     "Ja, graag."
+    ],
+    "hintEn": "Answer politely."
+   }
+  ]
+ },
+ "exercises": [
+  {
+   "id": "x01",
+   "kind": "multipleChoice",
+   "skill": "reading",
+   "tags": [
+    "article"
+   ],
+   "prompt": "Choose the right article.",
+   "question": "Which article goes with \"broodje\"?",
+   "options": [
+    "het",
+    "een de",
+    "de"
+   ],
+   "correct": 0
+  },
+  {
+   "id": "x02",
+   "kind": "multipleChoice",
+   "skill": "reading",
+   "tags": [
+    "wordChoice"
+   ],
+   "prompt": "Choose the best answer.",
+   "question": "The cashier asks: \"Wilt u de bon?\" What do they offer you?",
+   "options": [
+    "A bag",
+    "The receipt",
+    "A discount"
+   ],
+   "correct": 1
+  },
+  {
+   "id": "x03",
+   "kind": "gapFill",
+   "skill": "grammar",
+   "tags": [
+    "wordChoice"
+   ],
+   "prompt": "Fill in the gap.",
+   "text": "Ik ga naar de supermarkt. Ik moet ___ doen.",
+   "gaps": [
+    [
+     "boodschappen"
+    ]
+   ],
+   "en": "I have to do the shopping."
+  },
+  {
+   "id": "x04",
+   "kind": "gapFill",
+   "skill": "grammar",
+   "tags": [
+    "wordChoice"
+   ],
+   "prompt": "Fill in the gap.",
+   "text": "Vis is niet goedkoop, vis is ___.",
+   "gaps": [
+    [
+     "duur"
+    ]
+   ],
+   "en": "Fish is not cheap, it is expensive."
+  },
+  {
+   "id": "x05",
+   "kind": "gapFill",
+   "skill": "grammar",
+   "tags": [
+    "article"
+   ],
+   "prompt": "Fill in de or het.",
+   "text": "___ kaas is lekker, en ___ ei is vers.",
+   "gaps": [
+    [
+     "De"
+    ],
+    [
+     "het"
+    ]
+   ],
+   "en": "The cheese is tasty, and the egg is fresh."
+  },
+  {
+   "id": "x06",
+   "kind": "gapFill",
+   "skill": "grammar",
+   "tags": [
+    "wordChoice"
+   ],
+   "prompt": "Fill in the gap.",
+   "text": "U kunt bij de ___ betalen.",
+   "gaps": [
+    [
+     "kassa"
+    ]
+   ],
+   "en": "You can pay at the checkout."
+  },
+  {
+   "id": "x07",
+   "kind": "gapFill",
+   "skill": "grammar",
+   "tags": [
+    "numbersTime"
+   ],
+   "prompt": "Fill in the gap.",
+   "text": "Appels zijn nu in de ___: twee kilo voor drie euro.",
+   "gaps": [
+    [
+     "aanbieding"
+    ]
+   ],
+   "en": "Apples are on offer now."
+  },
+  {
+   "id": "x08",
+   "kind": "translate",
+   "skill": "writing",
+   "tags": [
+    "wordChoice"
+   ],
+   "prompt": "Translate into Dutch.",
+   "en": "How much does a bottle of milk cost?",
+   "answers": [
+    "Hoeveel kost een fles melk?",
+    "Wat kost een fles melk?"
+   ]
+  },
+  {
+   "id": "x09",
+   "kind": "translate",
+   "skill": "writing",
+   "tags": [
+    "wordChoice"
+   ],
+   "prompt": "Translate into Dutch.",
+   "en": "That was all, thank you.",
+   "answers": [
+    "Dat was het, dank u.",
+    "Dat was het, dank je.",
+    "Dat was het, dank u wel.",
+    "Dat was het, dank je wel.",
+    "Dat was alles, dank u.",
+    "Dat was alles, dank u wel.",
+    "Dat was alles, dank je wel.",
+    "Dat was het, bedankt."
+   ]
+  },
+  {
+   "id": "x10",
+   "kind": "listenChoose",
+   "skill": "listening",
+   "tags": [
+    "numbersTime"
+   ],
+   "prompt": "Listen and answer.",
+   "audioText": "Dat is dan vier euro vijfentachtig, alstublieft.",
+   "question": "What do you have to pay?",
+   "options": [
+    "€ 5,84",
+    "€ 4,58",
+    "€ 4,85"
+   ],
+   "correct": 2
+  },
+  {
+   "id": "x11",
+   "kind": "minimalPair",
+   "skill": "listening",
+   "tags": [
+    "pronunciation"
+   ],
+   "prompt": "Which word do you hear?",
+   "pair": [
+    "zak",
+    "zaak"
+   ],
+   "say": 0,
+   "focus": "Short a versus long aa"
+  },
+  {
+   "id": "x12",
+   "kind": "minimalPair",
+   "skill": "listening",
+   "tags": [
+    "pronunciation"
+   ],
+   "prompt": "Which word do you hear?",
+   "pair": [
+    "bon",
+    "boon"
+   ],
+   "say": 1,
+   "focus": "Short o versus long oo"
+  },
+  {
+   "id": "x13",
+   "kind": "gapFill",
+   "skill": "grammar",
+   "tags": [
+    "plural"
+   ],
+   "prompt": "Fill in the gap.",
+   "text": "Ik koop drie ___. (banaan)",
+   "gaps": [
+    [
+     "bananen"
+    ]
+   ],
+   "en": "I buy three bananas."
+  },
+  {
+   "id": "x14",
+   "kind": "gapFill",
+   "skill": "grammar",
+   "tags": [
+    "plural"
+   ],
+   "prompt": "Fill in the gap.",
+   "text": "Er staan vijf ___ op tafel. (fles)",
+   "gaps": [
+    [
+     "flessen"
+    ]
+   ],
+   "en": "There are five bottles on the table."
+  },
+  {
+   "id": "x15",
+   "kind": "gapFill",
+   "skill": "grammar",
+   "tags": [
+    "plural"
+   ],
+   "prompt": "Fill in the gap.",
+   "text": "We hebben zes ___ nodig. (ei)",
+   "gaps": [
+    [
+     "eieren"
+    ]
+   ],
+   "en": "We need six eggs."
+  },
+  {
+   "id": "x16",
+   "kind": "gapFill",
+   "skill": "grammar",
+   "tags": [
+    "plural",
+    "numbersTime"
+   ],
+   "prompt": "Fill in the gap.",
+   "text": "Dat is tien ___. (euro)",
+   "gaps": [
+    [
+     "euro"
+    ]
+   ],
+   "en": "That is ten euros."
+  },
+  {
+   "id": "x17",
+   "kind": "gapFill",
+   "skill": "grammar",
+   "tags": [
+    "plural"
+   ],
+   "prompt": "Fill in the gap.",
+   "text": "De ___ zijn niet duur. (prijs)",
+   "gaps": [
+    [
+     "prijzen"
+    ]
+   ],
+   "en": "The prices are not high."
+  },
+  {
+   "id": "x18",
+   "kind": "gapFill",
+   "skill": "grammar",
+   "tags": [
+    "plural"
+   ],
+   "prompt": "Fill in the gap.",
+   "text": "Er zijn twee ___ open. (kassa)",
+   "gaps": [
+    [
+     "kassa's"
+    ]
+   ],
+   "en": "Two checkouts are open."
+  },
+  {
+   "id": "x19",
+   "kind": "conjugate",
+   "skill": "grammar",
+   "tags": [
+    "presentTense"
+   ],
+   "prompt": "Give the present tense form of \"kosten\".",
+   "verb": "kosten",
+   "subject": "de kaas",
+   "tense": "present",
+   "sentence": "Wat ___ de kaas?",
+   "answers": [
+    "kost"
+   ]
+  },
+  {
+   "id": "x20",
+   "kind": "conjugate",
+   "skill": "grammar",
+   "tags": [
+    "presentTense"
+   ],
+   "prompt": "Give the present tense form of \"kosten\".",
+   "verb": "kosten",
+   "subject": "de tomaten",
+   "tense": "present",
+   "sentence": "Wat ___ de tomaten?",
+   "answers": [
+    "kosten"
+   ]
+  },
+  {
+   "id": "x21",
+   "kind": "conjugate",
+   "skill": "grammar",
+   "tags": [
+    "presentTense"
+   ],
+   "prompt": "Give the present tense form of \"betalen\".",
+   "verb": "betalen",
+   "subject": "jij (question)",
+   "tense": "present",
+   "sentence": "Hoe ___ jij?",
+   "answers": [
+    "betaal"
+   ]
+  },
+  {
+   "id": "x22",
+   "kind": "conjugate",
+   "skill": "grammar",
+   "tags": [
+    "presentTense"
+   ],
+   "prompt": "Give the present tense form of \"kopen\".",
+   "verb": "kopen",
+   "subject": "Sara",
+   "tense": "present",
+   "sentence": "Sara ___ appels.",
+   "answers": [
+    "koopt"
+   ]
+  },
+  {
+   "id": "x23",
+   "kind": "conjugate",
+   "skill": "grammar",
+   "tags": [
+    "presentTense"
+   ],
+   "prompt": "Give the present tense form of \"zoeken\".",
+   "verb": "zoeken",
+   "subject": "ik",
+   "tense": "present",
+   "sentence": "Ik ___ de rijst.",
+   "answers": [
+    "zoek"
+   ]
+  },
+  {
+   "id": "x24",
+   "kind": "transform",
+   "skill": "grammar",
+   "tags": [
+    "plural"
+   ],
+   "prompt": "Change \"een appel\" into \"vier\" of them.",
+   "source": "Ik neem een appel.",
+   "answers": [
+    "Ik neem vier appels.",
+    "Ik neem 4 appels."
+   ]
+  },
+  {
+   "id": "x25",
+   "kind": "transform",
+   "skill": "grammar",
+   "tags": [
+    "plural"
+   ],
+   "prompt": "Make the subject plural.",
+   "source": "De doos is zwaar.",
+   "answers": [
+    "De dozen zijn zwaar."
+   ]
+  },
+  {
+   "id": "x26",
+   "kind": "transform",
+   "skill": "grammar",
+   "tags": [
+    "plural",
+    "presentTense"
+   ],
+   "prompt": "Make the subject plural.",
+   "source": "De tomaat kost dertig cent.",
+   "answers": [
+    "De tomaten kosten dertig cent.",
+    "De tomaten kosten 30 cent."
+   ]
+  },
+  {
+   "id": "x27",
+   "kind": "transform",
+   "skill": "grammar",
+   "tags": [
+    "v2",
+    "inversion"
+   ],
+   "prompt": "Start the sentence with \"Op zaterdag\".",
+   "source": "We doen op zaterdag boodschappen.",
+   "answers": [
+    "Op zaterdag doen we boodschappen.",
+    "Op zaterdag doen wij boodschappen."
+   ]
+  },
+  {
+   "id": "x28",
+   "kind": "transform",
+   "skill": "grammar",
+   "tags": [
+    "questions",
+    "numbersTime"
+   ],
+   "prompt": "Make a question with \"Hoeveel\" about the price.",
+   "source": "Een kilo uien kost een euro.",
+   "answers": [
+    "Hoeveel kost een kilo uien?"
+   ]
+  },
+  {
+   "id": "x29",
+   "kind": "wordOrder",
+   "skill": "grammar",
+   "tags": [
+    "numbersTime",
+    "questions"
+   ],
+   "prompt": "Put the words in the right order.",
+   "tiles": [
+    "Hoeveel",
+    "kosten",
+    "de",
+    "eieren?"
+   ],
+   "en": "How much are the eggs?",
+   "answers": [
+    "Hoeveel kosten de eieren?"
+   ]
+  },
+  {
+   "id": "x30",
+   "kind": "wordOrder",
+   "skill": "grammar",
+   "tags": [
+    "v2",
+    "wordChoice"
+   ],
+   "prompt": "Put the words in the right order.",
+   "tiles": [
+    "Mag",
+    "ik",
+    "een",
+    "pond",
+    "kaas?"
+   ],
+   "en": "May I have half a kilo of cheese?",
+   "answers": [
+    "Mag ik een pond kaas?"
+   ]
+  },
+  {
+   "id": "x31",
+   "kind": "wordOrder",
+   "skill": "grammar",
+   "tags": [
+    "v2",
+    "inversion"
+   ],
+   "prompt": "Put the words in the right order.",
+   "tiles": [
+    "vandaag",
+    "koop",
+    "ik",
+    "vis",
+    "op",
+    "de",
+    "markt."
+   ],
+   "en": "Today I am buying fish at the market.",
+   "answers": [
+    "Vandaag koop ik vis op de markt.",
+    "Ik koop vandaag vis op de markt.",
+    "Ik koop vandaag op de markt vis.",
+    "Vandaag koop ik op de markt vis.",
+    "Op de markt koop ik vandaag vis."
+   ]
+  },
+  {
+   "id": "x32",
+   "kind": "wordOrder",
+   "skill": "grammar",
+   "tags": [
+    "plural",
+    "article"
+   ],
+   "prompt": "Put the words in the right order.",
+   "tiles": [
+    "de",
+    "appels",
+    "zijn",
+    "deze",
+    "week",
+    "goedkoop."
+   ],
+   "en": "The apples are cheap this week.",
+   "answers": [
+    "De appels zijn deze week goedkoop.",
+    "Deze week zijn de appels goedkoop."
+   ]
+  },
+  {
+   "id": "x33",
+   "kind": "wordOrder",
+   "skill": "grammar",
+   "tags": [
+    "questions"
+   ],
+   "prompt": "Put the words in the right order.",
+   "tiles": [
+    "Kan",
+    "ik",
+    "hier",
+    "met",
+    "pin",
+    "betalen?"
+   ],
+   "en": "Can I pay by card here?",
+   "answers": [
+    "Kan ik hier met pin betalen?"
+   ]
+  },
+  {
+   "id": "x34",
+   "kind": "wordOrder",
+   "skill": "grammar",
+   "tags": [
+    "plural",
+    "article"
+   ],
+   "prompt": "Put the words in the right order.",
+   "tiles": [
+    "de",
+    "eieren",
+    "zitten",
+    "in",
+    "een",
+    "doos."
+   ],
+   "en": "The eggs are in a box.",
+   "answers": [
+    "De eieren zitten in een doos.",
+    "In een doos zitten de eieren."
+   ]
+  },
+  {
+   "id": "x35",
+   "kind": "wordOrder",
+   "skill": "grammar",
+   "tags": [
+    "numbersTime"
+   ],
+   "prompt": "Put the words in the right order.",
+   "tiles": [
+    "Een",
+    "zak",
+    "uien",
+    "kost",
+    "twee",
+    "euro."
+   ],
+   "en": "A bag of onions costs two euros.",
+   "answers": [
+    "Een zak uien kost twee euro."
+   ]
+  },
+  {
+   "id": "x36",
+   "kind": "wordOrder",
+   "skill": "grammar",
+   "tags": [
+    "v2",
+    "inversion"
+   ],
+   "prompt": "Put the words in the right order.",
+   "tiles": [
+    "deze",
+    "week",
+    "is",
+    "de",
+    "vis",
+    "vers."
+   ],
+   "en": "This week the fish is fresh.",
+   "answers": [
+    "Deze week is de vis vers.",
+    "De vis is deze week vers.",
+    "Vers is de vis deze week."
+   ]
+  },
+  {
+   "id": "x37",
+   "kind": "wordOrder",
+   "skill": "grammar",
+   "tags": [
+    "questions",
+    "article"
+   ],
+   "prompt": "Put the words in the right order.",
+   "tiles": [
+    "Waar",
+    "staat",
+    "de",
+    "kaas?"
+   ],
+   "en": "Where is the cheese?",
+   "answers": [
+    "Waar staat de kaas?"
+   ]
+  },
+  {
+   "id": "x38",
+   "kind": "errorSpot",
+   "skill": "grammar",
+   "tags": [
+    "plural"
+   ],
+   "prompt": "One thing is wrong. Write the correct sentence.",
+   "sentence": "Ik wil twee kilos aardappelen.",
+   "wrong": "kilos",
+   "answers": [
+    "Ik wil twee kilo aardappelen."
+   ],
+   "why": "After a number, kilo stays singular."
+  },
+  {
+   "id": "x39",
+   "kind": "errorSpot",
+   "skill": "grammar",
+   "tags": [
+    "article"
+   ],
+   "prompt": "One thing is wrong. Write the correct sentence.",
+   "sentence": "Het appels zijn rijp.",
+   "wrong": "Het",
+   "answers": [
+    "De appels zijn rijp."
+   ],
+   "why": "Plural nouns always take de."
+  },
+  {
+   "id": "x40",
+   "kind": "errorSpot",
+   "skill": "grammar",
+   "tags": [
+    "numbersTime"
+   ],
+   "prompt": "One thing is wrong. Write the correct sentence.",
+   "sentence": "De eieren kost twee euro.",
+   "wrong": "kost",
+   "answers": [
+    "De eieren kosten twee euro."
+   ],
+   "why": "A plural subject needs the plural verb."
+  },
+  {
+   "id": "x41",
+   "kind": "errorSpot",
+   "skill": "grammar",
+   "tags": [
+    "plural"
+   ],
+   "prompt": "One thing is wrong. Write the correct sentence.",
+   "sentence": "Ik koop drie tomaaten.",
+   "wrong": "tomaaten",
+   "answers": [
+    "Ik koop drie tomaten."
+   ],
+   "why": "In an open syllable the long a is written with one a."
+  },
+  {
+   "id": "x42",
+   "kind": "errorSpot",
+   "skill": "grammar",
+   "tags": [
+    "numbersTime"
+   ],
+   "prompt": "One thing is wrong. Write the correct sentence.",
+   "sentence": "Mag ik een fles van melk?",
+   "wrong": "fles van melk",
+   "answers": [
+    "Mag ik een fles melk?"
+   ],
+   "why": "A quantity is followed directly by the noun, without \"van\"."
+  },
+  {
+   "id": "x43",
+   "kind": "multipleChoice",
+   "skill": "reading",
+   "tags": [
+    "numbersTime"
+   ],
+   "prompt": "Choose the best answer.",
+   "question": "In the leaflet, what does a shopping bag cost?",
+   "options": [
+    "25 cents",
+    "Nothing",
+    "99 cents"
+   ],
+   "correct": 0
+  },
+  {
+   "id": "x44",
+   "kind": "multipleChoice",
+   "skill": "reading",
+   "tags": [
+    "wordChoice"
+   ],
+   "prompt": "Choose the best answer.",
+   "question": "\"De aanbiedingen zijn geldig tot en met zondag.\" Are the offers valid on Sunday?",
+   "options": [
+    "Only on Sunday",
+    "Yes, Sunday is included",
+    "No, they end on Saturday"
+   ],
+   "correct": 1
+  },
+  {
+   "id": "x45",
+   "kind": "dictation",
+   "skill": "listening",
+   "tags": [
+    "numbersTime"
+   ],
+   "prompt": "Listen and type what you hear.",
+   "audioText": "Dat is drie euro vijftig.",
+   "answers": [
+    "Dat is drie euro vijftig.",
+    "Dat is 3 euro 50.",
+    "Dat is 3,50 euro."
+   ]
+  },
+  {
+   "id": "x46",
+   "kind": "dictation",
+   "skill": "listening",
+   "tags": [
+    "plural"
+   ],
+   "prompt": "Listen and type what you hear.",
+   "audioText": "Mag ik zes eieren?",
+   "answers": [
+    "Mag ik zes eieren?",
+    "Mag ik 6 eieren?"
+   ]
+  },
+  {
+   "id": "x47",
+   "kind": "dictation",
+   "skill": "listening",
+   "tags": [
+    "wordChoice"
+   ],
+   "prompt": "Listen and type what you hear.",
+   "audioText": "Wilt u de bon?",
+   "answers": [
+    "Wilt u de bon?"
+   ]
+  },
+  {
+   "id": "x48",
+   "kind": "dictation",
+   "skill": "listening",
+   "tags": [
+    "v2",
+    "numbersTime"
+   ],
+   "prompt": "Listen and type what you hear.",
+   "audioText": "De kaas kost negen euro per kilo.",
+   "answers": [
+    "De kaas kost negen euro per kilo.",
+    "De kaas kost 9 euro per kilo."
+   ]
+  },
+  {
+   "id": "x49",
+   "kind": "listenChoose",
+   "skill": "listening",
+   "tags": [
+    "numbersTime"
+   ],
+   "prompt": "Listen and answer.",
+   "audioText": "Een pak melk kost een euro negentien.",
+   "question": "What is the price of the milk?",
+   "options": [
+    "€ 9,10",
+    "€ 1,19",
+    "€ 1,90"
+   ],
+   "correct": 1
+  },
+  {
+   "id": "x50",
+   "kind": "listenChoose",
+   "skill": "listening",
+   "tags": [
+    "plural"
+   ],
+   "prompt": "Listen and answer.",
+   "audioText": "Ik wil graag twee broden en vijf broodjes.",
+   "question": "How many bread rolls does the customer want?",
+   "options": [
+    "Five",
+    "Seven",
+    "Two"
+   ],
+   "correct": 0
+  },
+  {
+   "id": "x51",
+   "kind": "listenChoose",
+   "skill": "listening",
+   "tags": [
+    "wordChoice"
+   ],
+   "prompt": "Listen and answer.",
+   "audioText": "U kunt hier niet contant betalen, alleen pinnen.",
+   "question": "How can you pay here?",
+   "options": [
+    "Only by card",
+    "By card or cash",
+    "Only in cash"
+   ],
+   "correct": 0
+  },
+  {
+   "id": "x52",
+   "kind": "minimalPair",
+   "skill": "listening",
+   "tags": [
+    "pronunciation"
+   ],
+   "prompt": "Which word do you hear?",
+   "pair": [
+    "kip",
+    "kiep"
+   ],
+   "say": 0,
+   "focus": "Short i versus ie"
+  },
+  {
+   "id": "x53",
+   "kind": "translate",
+   "skill": "writing",
+   "tags": [
+    "plural",
+    "numbersTime"
+   ],
+   "prompt": "Translate into Dutch.",
+   "en": "I want two kilos of potatoes.",
+   "answers": [
+    "Ik wil twee kilo aardappelen.",
+    "Ik wil twee kilo aardappels.",
+    "Ik wil graag twee kilo aardappelen.",
+    "Ik wil graag twee kilo aardappels.",
+    "Ik wil 2 kilo aardappelen.",
+    "Ik wil 2 kilo aardappels."
+   ]
+  },
+  {
+   "id": "x54",
+   "kind": "translate",
+   "skill": "writing",
+   "tags": [
+    "article",
+    "wordChoice"
+   ],
+   "prompt": "Translate into Dutch.",
+   "en": "The bread is fresh.",
+   "answers": [
+    "Het brood is vers."
+   ]
+  },
+  {
+   "id": "x55",
+   "kind": "translate",
+   "skill": "writing",
+   "tags": [
+    "v2",
+    "wordChoice"
+   ],
+   "prompt": "Translate into Dutch.",
+   "en": "Can I pay by card?",
+   "answers": [
+    "Kan ik pinnen?",
+    "Kan ik met pin betalen?",
+    "Kan ik met de pin betalen?",
+    "Kan ik met mijn pas betalen?",
+    "Mag ik pinnen?",
+    "Kan ik met de pinpas betalen?",
+    "Kan ik met pinpas betalen?"
+   ]
+  },
+  {
+   "id": "x56",
+   "kind": "translate",
+   "skill": "writing",
+   "tags": [
+    "plural"
+   ],
+   "prompt": "Translate into Dutch.",
+   "en": "We need four onions and six eggs.",
+   "answers": [
+    "We hebben vier uien en zes eieren nodig.",
+    "Wij hebben vier uien en zes eieren nodig.",
+    "We hebben 4 uien en 6 eieren nodig."
+   ]
+  },
+  {
+   "id": "x57",
+   "kind": "dialogueComplete",
+   "skill": "speaking",
+   "tags": [
+    "wordChoice"
+   ],
+   "prompt": "Sara does not want anything else. Say her line.",
+   "lines": [
+    {
+     "speaker": "Verkoper",
+     "nl": "Anders nog iets?"
+    },
+    {
+     "speaker": "Sara",
+     "nl": "___"
+    },
+    {
+     "speaker": "Verkoper",
+     "nl": "Dat is dan vijf euro."
+    }
+   ],
+   "gapIndex": 1,
+   "answers": [
+    "Nee, dank u, dat was het.",
+    "Nee, dat was het.",
+    "Nee, dank u."
+   ]
+  },
+  {
+   "id": "x58",
+   "kind": "dialogueComplete",
+   "skill": "speaking",
+   "tags": [
+    "wordChoice",
+    "politeRegister"
+   ],
+   "prompt": "Ask for a piece of cheese.",
+   "lines": [
+    {
+     "speaker": "Verkoper",
+     "nl": "Zegt u het maar."
+    },
+    {
+     "speaker": "Ali",
+     "nl": "___"
+    },
+    {
+     "speaker": "Verkoper",
+     "nl": "Jong of oud?"
+    }
+   ],
+   "gapIndex": 1,
+   "answers": [
+    "Mag ik een stuk kaas?",
+    "Ik wil graag een stuk kaas.",
+    "Een stuk kaas, alstublieft.",
+    "Mag ik een pond kaas?"
+   ]
+  },
+  {
+   "id": "x59",
+   "kind": "dialogueComplete",
+   "skill": "speaking",
+   "tags": [
+    "numbersTime",
+    "questions"
+   ],
+   "prompt": "Ask the price of a fruit or vegetable.",
+   "lines": [
+    {
+     "speaker": "Ali",
+     "nl": "___"
+    },
+    {
+     "speaker": "Verkoper",
+     "nl": "Een euro vijftig per kilo."
+    }
+   ],
+   "gapIndex": 0,
+   "answers": [
+    "Hoeveel kosten de appels?",
+    "Wat kosten de appels?",
+    "Hoeveel kosten de tomaten?",
+    "Wat kosten de tomaten?",
+    "Hoeveel kosten de uien?"
+   ]
+  },
+  {
+   "id": "x60",
+   "kind": "shadowing",
+   "skill": "speaking",
+   "tags": [
+    "pronunciation"
+   ],
+   "prompt": "Listen, then say the sentence.",
+   "text": "Mag ik een pond jonge kaas?",
+   "en": "May I have half a kilo of young cheese?",
+   "focus": "Long aa in kaas and ng in jonge"
+  },
+  {
+   "id": "x61",
+   "kind": "shadowing",
+   "skill": "speaking",
+   "tags": [
+    "pronunciation",
+    "plural"
+   ],
+   "prompt": "Listen, then say the sentence.",
+   "text": "De uien en de eieren zijn goedkoop.",
+   "en": "The onions and the eggs are cheap.",
+   "focus": "ui versus ei"
+  },
+  {
+   "id": "x62",
+   "kind": "shadowing",
+   "skill": "speaking",
+   "tags": [
+    "pronunciation",
+    "numbersTime"
+   ],
+   "prompt": "Listen, then say the sentence.",
+   "text": "Dat is negen euro vijfenzeventig.",
+   "en": "That is nine euros seventy-five.",
+   "focus": "Dutch g and the stress in numbers"
+  },
+  {
+   "id": "x63",
+   "kind": "speakAnswer",
+   "skill": "speaking",
+   "tags": [
+    "wordChoice"
+   ],
+   "prompt": "Answer the question aloud.",
+   "question": "Waar doe je boodschappen?",
+   "questionEn": "Where do you do your shopping?",
+   "answers": [
+    "Ik doe boodschappen bij de supermarkt.",
+    "Ik doe boodschappen op de markt.",
+    "Op de markt."
+   ]
+  },
+  {
+   "id": "x64",
+   "kind": "speakAnswer",
+   "skill": "speaking",
+   "tags": [
+    "plural",
+    "wordChoice"
+   ],
+   "prompt": "Answer the question aloud.",
+   "question": "Wat koop je op de markt?",
+   "questionEn": "What do you buy at the market?",
+   "answers": [
+    "Ik koop appels, tomaten en kaas.",
+    "Ik koop fruit en groente."
+   ]
+  },
+  {
+   "id": "x65",
+   "kind": "speakAnswer",
+   "skill": "speaking",
+   "tags": [
+    "numbersTime"
+   ],
+   "prompt": "Answer the question aloud.",
+   "question": "Hoeveel kost een brood in Nederland?",
+   "questionEn": "How much does a loaf cost in the Netherlands?",
+   "answers": [
+    "Een brood kost ongeveer drie euro.",
+    "Ongeveer twee euro."
+   ]
+  },
+  {
+   "id": "x66",
+   "kind": "gapFill",
+   "skill": "grammar",
+   "tags": [
+    "zijnHebben",
+    "presentTense"
+   ],
+   "prompt": "Fill in the gap.",
+   "text": "Wij ___ honger. Wat ___ jij lekker? (hebben, vinden)",
+   "gaps": [
+    [
+     "hebben"
+    ],
+    [
+     "vind"
+    ]
+   ],
+   "en": "We are hungry. What do you like?"
+  },
+  {
+   "id": "x67",
+   "kind": "translate",
+   "skill": "writing",
+   "tags": [
+    "presentTense",
+    "v2"
+   ],
+   "prompt": "Translate into Dutch.",
+   "en": "I live near the market.",
+   "answers": [
+    "Ik woon dicht bij de markt.",
+    "Ik woon bij de markt.",
+    "Ik woon in de buurt van de markt.",
+    "Ik woon vlak bij de markt.",
+    "Ik woon dichtbij de markt.",
+    "Ik woon vlakbij de markt."
+   ]
+  }
+ ],
+ "unitTest": [
+  "x02",
+  "x05",
+  "x10",
+  "x13",
+  "x14",
+  "x16",
+  "x20",
+  "x25",
+  "x29",
+  "x31",
+  "x38",
+  "x41",
+  "x43",
+  "x45",
+  "x51",
+  "x53",
+  "x54",
+  "x57",
+  "x60",
+  "x63"
+ ],
+ "lessons": [
+  {
+   "id": "les-1",
+   "type": "dialogue",
+   "title": "At the market",
+   "estMinutes": 10,
+   "steps": [
+    "d-main"
+   ]
+  },
+  {
+   "id": "les-2",
+   "type": "words",
+   "title": "Food, packaging and paying",
+   "estMinutes": 12,
+   "steps": [
+    "x01",
+    "x02",
+    "x03",
+    "x04",
+    "x05",
+    "x06",
+    "x07",
+    "x08",
+    "x09",
+    "x10",
+    "x11",
+    "x12"
+   ]
+  },
+  {
+   "id": "les-3",
+   "type": "grammar",
+   "title": "Plurals, articles and prices",
+   "estMinutes": 15,
+   "steps": [
+    "g-plural",
+    "g-numbers",
+    "x13",
+    "x14",
+    "x15",
+    "x16",
+    "x17",
+    "x18",
+    "x19",
+    "x20",
+    "x21",
+    "x22",
+    "x23",
+    "x24",
+    "x25",
+    "x26",
+    "x27",
+    "x28",
+    "x29",
+    "x30",
+    "x31",
+    "x32",
+    "x33",
+    "x34",
+    "x35",
+    "x36",
+    "x37",
+    "x38",
+    "x39",
+    "x40",
+    "x41",
+    "x42"
+   ]
+  },
+  {
+   "id": "les-4",
+   "type": "readListen",
+   "title": "The supermarket leaflet",
+   "estMinutes": 12,
+   "steps": [
+    "r-folder",
+    "x43",
+    "x44",
+    "x45",
+    "x46",
+    "x47",
+    "x48",
+    "x49",
+    "x50",
+    "x51",
+    "x52"
+   ]
+  },
+  {
+   "id": "les-5",
+   "type": "write",
+   "title": "A shopping message",
+   "estMinutes": 10,
+   "steps": [
+    "w-lijst",
+    "x53",
+    "x54",
+    "x55",
+    "x56"
+   ]
+  },
+  {
+   "id": "les-6",
+   "type": "speak",
+   "title": "Buy fruit at a stall",
+   "estMinutes": 12,
+   "steps": [
+    "rp-kraam",
+    "x57",
+    "x58",
+    "x59",
+    "x60",
+    "x61",
+    "x62",
+    "x63",
+    "x64",
+    "x65"
+   ]
+  },
+  {
+   "id": "les-7",
+   "type": "review",
+   "title": "Review",
+   "estMinutes": 8,
+   "steps": [
+    "x66",
+    "x67"
+   ]
+  }
+ ],
+ "faNotes": [
+  {
+   "topic": "ui and ei",
+   "note": "\"ui\" (uien) and \"ei\" (eieren) do not exist in Persian. Round your lips for ui; do not say \"oo-i\"."
+  },
+  {
+   "topic": "de / het",
+   "note": "Persian has no grammatical gender, so learn \"het ei\", \"het brood\" as one unit."
+  }
+ ]
+}

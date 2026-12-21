@@ -1,0 +1,2537 @@
+{
+ "id": "u04",
+ "number": 4,
+ "level": "A1.2",
+ "title": "Home and neighbourhood",
+ "titleNl": "Huis en buurt",
+ "scenario": "Ali asks neighbour Marieke the way in the new neighbourhood, and Sara describes their apartment.",
+ "canDo": [
+  {
+   "id": "cd-1",
+   "skill": "speaking",
+   "text": "Can describe the rooms and furniture in a home."
+  },
+  {
+   "id": "cd-2",
+   "skill": "speaking",
+   "text": "Can ask the way and ask whether there is a shop or service nearby."
+  },
+  {
+   "id": "cd-3",
+   "skill": "listening",
+   "text": "Can follow simple directions: straight on, left, right, at the traffic lights."
+  },
+  {
+   "id": "cd-4",
+   "skill": "reading",
+   "text": "Can understand a housing advert and a short neighbourhood notice."
+  },
+  {
+   "id": "cd-5",
+   "skill": "writing",
+   "text": "Can describe their home and explain to a visitor how to get there."
+  },
+  {
+   "id": "cd-6",
+   "skill": "grammar",
+   "text": "Can use er is and er zijn, prepositions of place and the imperative."
+  }
+ ],
+ "lexicon": [
+  {
+   "id": "l-appartement",
+   "lemma": "appartement",
+   "pos": "noun",
+   "article": "het",
+   "plural": "appartementen",
+   "en": "apartment",
+   "fa": "آپارتمان",
+   "example": {
+    "nl": "Ons appartement is klein maar gezellig.",
+    "en": "Our apartment is small but cosy."
+   }
+  },
+  {
+   "id": "l-woonkamer",
+   "lemma": "woonkamer",
+   "pos": "noun",
+   "article": "de",
+   "plural": "woonkamers",
+   "en": "living room",
+   "fa": "اتاق نشیمن",
+   "example": {
+    "nl": "De woonkamer is licht.",
+    "en": "The living room is bright."
+   }
+  },
+  {
+   "id": "l-keuken",
+   "lemma": "keuken",
+   "pos": "noun",
+   "article": "de",
+   "plural": "keukens",
+   "en": "kitchen",
+   "fa": "آشپزخانه",
+   "example": {
+    "nl": "We eten in de keuken.",
+    "en": "We eat in the kitchen."
+   }
+  },
+  {
+   "id": "l-slaapkamer",
+   "lemma": "slaapkamer",
+   "pos": "noun",
+   "article": "de",
+   "plural": "slaapkamers",
+   "en": "bedroom",
+   "fa": "اتاق خواب",
+   "example": {
+    "nl": "Er zijn twee slaapkamers.",
+    "en": "There are two bedrooms."
+   }
+  },
+  {
+   "id": "l-badkamer",
+   "lemma": "badkamer",
+   "pos": "noun",
+   "article": "de",
+   "plural": "badkamers",
+   "en": "bathroom",
+   "fa": "حمام",
+   "example": {
+    "nl": "De badkamer is boven.",
+    "en": "The bathroom is upstairs."
+   }
+  },
+  {
+   "id": "l-toilet",
+   "lemma": "toilet",
+   "pos": "noun",
+   "article": "het",
+   "plural": "toiletten",
+   "en": "toilet",
+   "fa": "توالت",
+   "example": {
+    "nl": "Waar is het toilet?",
+    "en": "Where is the toilet?"
+   }
+  },
+  {
+   "id": "l-gang",
+   "lemma": "gang",
+   "pos": "noun",
+   "article": "de",
+   "plural": "gangen",
+   "en": "hallway",
+   "fa": "راهرو",
+   "example": {
+    "nl": "Je jas hangt in de gang.",
+    "en": "Your coat is hanging in the hallway."
+   }
+  },
+  {
+   "id": "l-trap",
+   "lemma": "trap",
+   "pos": "noun",
+   "article": "de",
+   "plural": "trappen",
+   "en": "stairs",
+   "fa": "پله",
+   "example": {
+    "nl": "De trap is steil.",
+    "en": "The stairs are steep."
+   }
+  },
+  {
+   "id": "l-tuin",
+   "lemma": "tuin",
+   "pos": "noun",
+   "article": "de",
+   "plural": "tuinen",
+   "en": "garden",
+   "fa": "حیاط، باغچه",
+   "example": {
+    "nl": "Marieke heeft een mooie tuin.",
+    "en": "Marieke has a beautiful garden."
+   }
+  },
+  {
+   "id": "l-balkon",
+   "lemma": "balkon",
+   "pos": "noun",
+   "article": "het",
+   "plural": "balkons",
+   "en": "balcony",
+   "fa": "بالکن",
+   "example": {
+    "nl": "We hebben een klein balkon.",
+    "en": "We have a small balcony."
+   }
+  },
+  {
+   "id": "l-deur",
+   "lemma": "deur",
+   "pos": "noun",
+   "article": "de",
+   "plural": "deuren",
+   "en": "door",
+   "fa": "در",
+   "example": {
+    "nl": "Doe de deur dicht.",
+    "en": "Close the door."
+   }
+  },
+  {
+   "id": "l-raam",
+   "lemma": "raam",
+   "pos": "noun",
+   "article": "het",
+   "plural": "ramen",
+   "en": "window",
+   "fa": "پنجره",
+   "example": {
+    "nl": "Het raam is open.",
+    "en": "The window is open."
+   }
+  },
+  {
+   "id": "l-tafel",
+   "lemma": "tafel",
+   "pos": "noun",
+   "article": "de",
+   "plural": "tafels",
+   "en": "table",
+   "fa": "میز",
+   "example": {
+    "nl": "De sleutel ligt op tafel.",
+    "en": "The key is on the table."
+   }
+  },
+  {
+   "id": "l-stoel",
+   "lemma": "stoel",
+   "pos": "noun",
+   "article": "de",
+   "plural": "stoelen",
+   "en": "chair",
+   "fa": "صندلی",
+   "example": {
+    "nl": "Er staan vier stoelen.",
+    "en": "There are four chairs."
+   }
+  },
+  {
+   "id": "l-bank",
+   "lemma": "bank",
+   "pos": "noun",
+   "article": "de",
+   "plural": "banken",
+   "en": "sofa; bank",
+   "fa": "مبل؛ بانک",
+   "example": {
+    "nl": "Ik zit op de bank.",
+    "en": "I am sitting on the sofa."
+   },
+   "note": "Also a bank for money."
+  },
+  {
+   "id": "l-kast",
+   "lemma": "kast",
+   "pos": "noun",
+   "article": "de",
+   "plural": "kasten",
+   "en": "cupboard, wardrobe",
+   "fa": "کمد",
+   "example": {
+    "nl": "De borden staan in de kast.",
+    "en": "The plates are in the cupboard."
+   }
+  },
+  {
+   "id": "l-lamp",
+   "lemma": "lamp",
+   "pos": "noun",
+   "article": "de",
+   "plural": "lampen",
+   "en": "lamp",
+   "fa": "چراغ",
+   "example": {
+    "nl": "Boven de tafel hangt een lamp.",
+    "en": "A lamp hangs above the table."
+   }
+  },
+  {
+   "id": "l-sleutel",
+   "lemma": "sleutel",
+   "pos": "noun",
+   "article": "de",
+   "plural": "sleutels",
+   "en": "key",
+   "fa": "کلید",
+   "example": {
+    "nl": "Waar zijn mijn sleutels?",
+    "en": "Where are my keys?"
+   }
+  },
+  {
+   "id": "l-buurt",
+   "lemma": "buurt",
+   "pos": "noun",
+   "article": "de",
+   "plural": "buurten",
+   "en": "neighbourhood",
+   "fa": "محله",
+   "example": {
+    "nl": "Het is een leuke buurt.",
+    "en": "It is a nice neighbourhood."
+   },
+   "note": "\"In de buurt\" = nearby."
+  },
+  {
+   "id": "l-hoek",
+   "lemma": "hoek",
+   "pos": "noun",
+   "article": "de",
+   "plural": "hoeken",
+   "en": "corner",
+   "fa": "گوشه، نبش",
+   "example": {
+    "nl": "De bakker zit op de hoek.",
+    "en": "The bakery is on the corner."
+   }
+  },
+  {
+   "id": "l-kruispunt",
+   "lemma": "kruispunt",
+   "pos": "noun",
+   "article": "het",
+   "plural": "kruispunten",
+   "en": "junction, crossroads",
+   "fa": "چهارراه",
+   "example": {
+    "nl": "Ga links bij het kruispunt.",
+    "en": "Go left at the junction."
+   }
+  },
+  {
+   "id": "l-stoplicht",
+   "lemma": "stoplicht",
+   "pos": "noun",
+   "article": "het",
+   "plural": "stoplichten",
+   "en": "traffic light",
+   "fa": "چراغ راهنمایی",
+   "example": {
+    "nl": "Wacht bij het stoplicht.",
+    "en": "Wait at the traffic light."
+   }
+  },
+  {
+   "id": "l-brug",
+   "lemma": "brug",
+   "pos": "noun",
+   "article": "de",
+   "plural": "bruggen",
+   "en": "bridge",
+   "fa": "پل",
+   "example": {
+    "nl": "Loop over de brug.",
+    "en": "Walk across the bridge."
+   }
+  },
+  {
+   "id": "l-plein",
+   "lemma": "plein",
+   "pos": "noun",
+   "article": "het",
+   "plural": "pleinen",
+   "en": "square",
+   "fa": "میدان",
+   "example": {
+    "nl": "Het gemeentehuis staat aan het plein.",
+    "en": "The town hall is on the square."
+   }
+  },
+  {
+   "id": "l-park",
+   "lemma": "park",
+   "pos": "noun",
+   "article": "het",
+   "plural": "parken",
+   "en": "park",
+   "fa": "پارک",
+   "example": {
+    "nl": "Achter ons huis is een park.",
+    "en": "Behind our house is a park."
+   }
+  },
+  {
+   "id": "l-halte",
+   "lemma": "halte",
+   "pos": "noun",
+   "article": "de",
+   "plural": "haltes",
+   "en": "stop (bus, tram)",
+   "fa": "ایستگاه (اتوبوس)",
+   "example": {
+    "nl": "De halte is om de hoek.",
+    "en": "The stop is around the corner."
+   }
+  },
+  {
+   "id": "l-station",
+   "lemma": "station",
+   "pos": "noun",
+   "article": "het",
+   "plural": "stations",
+   "en": "station",
+   "fa": "ایستگاه قطار",
+   "example": {
+    "nl": "Hoe ver is het station?",
+    "en": "How far is the station?"
+   }
+  },
+  {
+   "id": "l-apotheek",
+   "lemma": "apotheek",
+   "pos": "noun",
+   "article": "de",
+   "plural": "apotheken",
+   "en": "pharmacy",
+   "fa": "داروخانه",
+   "example": {
+    "nl": "Is er een apotheek in de buurt?",
+    "en": "Is there a pharmacy nearby?"
+   }
+  },
+  {
+   "id": "l-bakker",
+   "lemma": "bakker",
+   "pos": "noun",
+   "article": "de",
+   "plural": "bakkers",
+   "en": "baker, bakery",
+   "fa": "نانوایی",
+   "example": {
+    "nl": "Ik koop brood bij de bakker.",
+    "en": "I buy bread at the bakery."
+   }
+  },
+  {
+   "id": "l-gemeentehuis",
+   "lemma": "gemeentehuis",
+   "pos": "noun",
+   "article": "het",
+   "plural": "gemeentehuizen",
+   "en": "town hall",
+   "fa": "شهرداری",
+   "example": {
+    "nl": "Het gemeentehuis is om negen uur open.",
+    "en": "The town hall opens at nine."
+   }
+  },
+  {
+   "id": "l-bibliotheek",
+   "lemma": "bibliotheek",
+   "pos": "noun",
+   "article": "de",
+   "plural": "bibliotheken",
+   "en": "library",
+   "fa": "کتابخانه",
+   "example": {
+    "nl": "De bibliotheek is naast de school.",
+    "en": "The library is next to the school."
+   }
+  },
+  {
+   "id": "l-weg",
+   "lemma": "weg",
+   "pos": "noun",
+   "article": "de",
+   "plural": "wegen",
+   "en": "way, road",
+   "fa": "راه",
+   "example": {
+    "nl": "Kunt u mij de weg wijzen?",
+    "en": "Can you show me the way?"
+   }
+  },
+  {
+   "id": "l-lopen",
+   "lemma": "lopen",
+   "pos": "verb",
+   "verb": {
+    "present3": "loopt",
+    "pastSg": "liep",
+    "pastPl": "liepen",
+    "participle": "gelopen",
+    "aux": "hebben/zijn",
+    "irregular": true
+   },
+   "en": "to walk",
+   "fa": "راه رفتن",
+   "example": {
+    "nl": "Loop rechtdoor.",
+    "en": "Walk straight on."
+   }
+  },
+  {
+   "id": "l-liggen",
+   "lemma": "liggen",
+   "pos": "verb",
+   "verb": {
+    "present3": "ligt",
+    "pastSg": "lag",
+    "pastPl": "lagen",
+    "participle": "gelegen",
+    "aux": "hebben",
+    "irregular": true
+   },
+   "en": "to lie, be situated (flat)",
+   "fa": "قرار داشتن (خوابیده)",
+   "example": {
+    "nl": "Het boek ligt op tafel.",
+    "en": "The book is lying on the table."
+   }
+  },
+  {
+   "id": "l-staan",
+   "lemma": "staan",
+   "pos": "verb",
+   "verb": {
+    "present3": "staat",
+    "pastSg": "stond",
+    "pastPl": "stonden",
+    "participle": "gestaan",
+    "aux": "hebben",
+    "irregular": true
+   },
+   "en": "to stand, be (upright)",
+   "fa": "ایستادن، قرار داشتن",
+   "example": {
+    "nl": "De fiets staat in de tuin.",
+    "en": "The bike is in the garden."
+   }
+  },
+  {
+   "id": "l-hangen",
+   "lemma": "hangen",
+   "pos": "verb",
+   "verb": {
+    "present3": "hangt",
+    "pastSg": "hing",
+    "pastPl": "hingen",
+    "participle": "gehangen",
+    "aux": "hebben",
+    "irregular": true
+   },
+   "en": "to hang",
+   "fa": "آویزان بودن",
+   "example": {
+    "nl": "De klok hangt aan de muur.",
+    "en": "The clock hangs on the wall."
+   }
+  },
+  {
+   "id": "l-zitten",
+   "lemma": "zitten",
+   "pos": "verb",
+   "verb": {
+    "present3": "zit",
+    "pastSg": "zat",
+    "pastPl": "zaten",
+    "participle": "gezeten",
+    "aux": "hebben",
+    "irregular": true
+   },
+   "en": "to sit, be (inside)",
+   "fa": "نشستن",
+   "example": {
+    "nl": "De sleutels zitten in mijn tas.",
+    "en": "The keys are in my bag."
+   }
+  },
+  {
+   "id": "l-oversteken",
+   "lemma": "oversteken",
+   "pos": "verb",
+   "verb": {
+    "present3": "steekt over",
+    "pastSg": "stak over",
+    "pastPl": "staken over",
+    "participle": "overgestoken",
+    "aux": "hebben/zijn",
+    "separablePrefix": "over",
+    "irregular": true
+   },
+   "en": "to cross (a road)",
+   "fa": "رد شدن از خیابان",
+   "example": {
+    "nl": "Steek hier de straat over.",
+    "en": "Cross the street here."
+   }
+  },
+  {
+   "id": "l-afslaan",
+   "lemma": "afslaan",
+   "pos": "verb",
+   "verb": {
+    "present3": "slaat af",
+    "pastSg": "sloeg af",
+    "pastPl": "sloegen af",
+    "participle": "afgeslagen",
+    "aux": "zijn",
+    "separablePrefix": "af",
+    "irregular": true
+   },
+   "en": "to turn (left, right)",
+   "fa": "پیچیدن",
+   "example": {
+    "nl": "Sla bij de kerk rechts af.",
+    "en": "Turn right at the church."
+   }
+  },
+  {
+   "id": "l-volgen",
+   "lemma": "volgen",
+   "pos": "verb",
+   "verb": {
+    "present3": "volgt",
+    "pastSg": "volgde",
+    "pastPl": "volgden",
+    "participle": "gevolgd",
+    "aux": "hebben",
+    "irregular": false
+   },
+   "en": "to follow",
+   "fa": "دنبال کردن",
+   "example": {
+    "nl": "Volg deze straat.",
+    "en": "Follow this street."
+   }
+  },
+  {
+   "id": "l-vinden",
+   "lemma": "vinden",
+   "pos": "verb",
+   "verb": {
+    "present3": "vindt",
+    "pastSg": "vond",
+    "pastPl": "vonden",
+    "participle": "gevonden",
+    "aux": "hebben",
+    "irregular": true
+   },
+   "en": "to find",
+   "fa": "پیدا کردن",
+   "example": {
+    "nl": "Ik kan het plein niet vinden.",
+    "en": "I cannot find the square."
+   }
+  },
+  {
+   "id": "l-muur",
+   "lemma": "muur",
+   "pos": "noun",
+   "article": "de",
+   "plural": "muren",
+   "en": "wall",
+   "fa": "دیوار",
+   "example": {
+    "nl": "De muur is wit.",
+    "en": "The wall is white."
+   }
+  },
+  {
+   "id": "l-kerk",
+   "lemma": "kerk",
+   "pos": "noun",
+   "article": "de",
+   "plural": "kerken",
+   "en": "church",
+   "fa": "کلیسا",
+   "example": {
+    "nl": "Naast de kerk is een parkeerplaats.",
+    "en": "Next to the church is a car park."
+   }
+  },
+  {
+   "id": "l-rechtdoor",
+   "lemma": "rechtdoor",
+   "pos": "adv",
+   "en": "straight on",
+   "fa": "مستقیم",
+   "example": {
+    "nl": "Ga rechtdoor.",
+    "en": "Go straight on."
+   }
+  },
+  {
+   "id": "l-linksaf",
+   "lemma": "linksaf",
+   "pos": "adv",
+   "en": "(turn) left",
+   "fa": "(پیچیدن) به چپ",
+   "example": {
+    "nl": "Ga bij het stoplicht linksaf.",
+    "en": "Turn left at the lights."
+   }
+  },
+  {
+   "id": "l-rechtsaf",
+   "lemma": "rechtsaf",
+   "pos": "adv",
+   "en": "(turn) right",
+   "fa": "(پیچیدن) به راست",
+   "example": {
+    "nl": "Sla rechtsaf.",
+    "en": "Turn right."
+   }
+  },
+  {
+   "id": "l-tegenover",
+   "lemma": "tegenover",
+   "pos": "prep",
+   "en": "opposite",
+   "fa": "روبه‌روی",
+   "example": {
+    "nl": "De apotheek is tegenover het park.",
+    "en": "The pharmacy is opposite the park."
+   }
+  },
+  {
+   "id": "l-dichtbij",
+   "lemma": "dichtbij",
+   "pos": "adv",
+   "en": "close by",
+   "fa": "نزدیک",
+   "example": {
+    "nl": "Het station is dichtbij.",
+    "en": "The station is close by."
+   }
+  },
+  {
+   "id": "l-ver",
+   "lemma": "ver",
+   "pos": "adj",
+   "en": "far",
+   "fa": "دور",
+   "example": {
+    "nl": "Is het ver?",
+    "en": "Is it far?"
+   }
+  },
+  {
+   "id": "l-licht",
+   "lemma": "licht",
+   "pos": "adj",
+   "en": "bright, light",
+   "fa": "روشن",
+   "example": {
+    "nl": "De kamer is licht.",
+    "en": "The room is bright."
+   }
+  },
+  {
+   "id": "l-beneden",
+   "lemma": "beneden",
+   "pos": "adv",
+   "en": "downstairs",
+   "fa": "طبقه پایین",
+   "example": {
+    "nl": "De keuken is beneden.",
+    "en": "The kitchen is downstairs."
+   }
+  }
+ ],
+ "grammar": [
+  {
+   "id": "g-er",
+   "tag": "erUses",
+   "title": "er is and er zijn",
+   "explanation": "To say that something exists or is somewhere, Dutch uses **er is** (one thing) and **er zijn** (more than one): *Er is een balkon. Er zijn twee slaapkamers.*\n\n*Er* here is an empty \"holder\": it takes first position so that the new information can come later. It is used with **new, indefinite** things: *een, twee, veel, geen* or no article. With *de, het* or *mijn* you do not use it: *Het balkon is klein.*\n\nIn questions the verb comes first: *Is er een supermarkt in de buurt? Zijn er winkels?*\n\nIf you start with a place, *er* usually stays after the verb: *In de buurt is er een park.* It can also be left out after a place: *In de tuin staat een tafel.*\n\nDutch often replaces *is/zijn* with a position verb: *Er **staat** een bank* (upright), *Er **ligt** een boek* (flat), *Er **hangt** een lamp* (hanging).\n\nNote: in Persian you simply say *هست* at the end; in Dutch you need both *er* and the verb, early in the sentence.",
+   "examples": [
+    {
+     "nl": "Er is een park achter ons huis.",
+     "en": "There is a park behind our house."
+    },
+    {
+     "nl": "Er zijn drie kamers.",
+     "en": "There are three rooms."
+    },
+    {
+     "nl": "Is er een apotheek in de buurt?",
+     "en": "Is there a pharmacy nearby?"
+    },
+    {
+     "nl": "Er staat een bank in de woonkamer.",
+     "en": "There is a sofa in the living room."
+    },
+    {
+     "nl": "In de gang hangt een lamp.",
+     "en": "A lamp hangs in the hallway."
+    }
+   ],
+   "commonErrors": [
+    {
+     "wrong": "Is een park in de buurt.",
+     "right": "Er is een park in de buurt.",
+     "why": "The sentence needs er."
+    },
+    {
+     "wrong": "Er zijn een balkon.",
+     "right": "Er is een balkon.",
+     "why": "One thing takes is."
+    },
+    {
+     "wrong": "Er is de apotheek op de hoek.",
+     "right": "De apotheek is op de hoek.",
+     "why": "Er is goes with indefinite things, not with de or het."
+    }
+   ]
+  },
+  {
+   "id": "g-prep",
+   "tag": "prepositions",
+   "title": "Prepositions of place",
+   "explanation": "The most useful prepositions for places:\n\n- *in* (in), *op* (on), *onder* (under), *boven* (above)\n- *naast* (next to), *tussen* (between), *tegenover* (opposite)\n- *voor* (in front of), *achter* (behind)\n- *aan* (on the side of, hanging on): *aan de muur, aan het plein*\n- *bij* (at, near): *bij de bakker, bij het stoplicht*\n\nMovement: *naar* (to), *uit* (out of), *over* (across, over), *langs* (past, along), *door* (through).\n\n*Op de hoek* (on the corner), *om de hoek* (around the corner), *in de buurt* (nearby), *aan de rechterkant* (on the right-hand side).\n\nPrepositions rarely translate one to one, so learn them in fixed phrases. Dutch says *op school, op het werk, in het park, aan tafel*.\n\nLonger route: *naar de bank toe*, and *tot aan het kruispunt* (as far as the junction).",
+   "examples": [
+    {
+     "nl": "De sleutels liggen op de tafel.",
+     "en": "The keys are on the table."
+    },
+    {
+     "nl": "De foto hangt aan de muur.",
+     "en": "The photo hangs on the wall."
+    },
+    {
+     "nl": "De halte is tegenover het station.",
+     "en": "The stop is opposite the station."
+    },
+    {
+     "nl": "Loop langs de kerk en over de brug.",
+     "en": "Walk past the church and over the bridge."
+    }
+   ],
+   "commonErrors": [
+    {
+     "wrong": "De lamp hangt op de muur.",
+     "right": "De lamp hangt aan de muur.",
+     "why": "Things hanging on a wall take aan."
+    },
+    {
+     "wrong": "Ik ga in de supermarkt.",
+     "right": "Ik ga naar de supermarkt.",
+     "why": "Movement to a destination takes naar."
+    },
+    {
+     "wrong": "Het park is tegenover van ons huis.",
+     "right": "Het park is tegenover ons huis.",
+     "why": "Tegenover needs no van."
+    }
+   ]
+  },
+  {
+   "id": "g-imp",
+   "tag": "imperative",
+   "title": "Giving instructions: the imperative",
+   "explanation": "To give directions or instructions, use the **stem** of the verb in first position, without a subject: *Loop rechtdoor. Wacht hier. Ga naar links.*\n\nSeparable verbs split, with the prefix at the end: *Sla rechtsaf* comes from *rechts afslaan*; *Steek de straat over* comes from *oversteken*.\n\nThe imperative of *zijn* is *wees*: *Wees voorzichtig.*\n\nPlain imperatives are normal for directions, but for requests they can sound direct. Make them friendlier with small words such as *maar* and *even*: *Kom maar binnen. Wacht even.*\n\nWith strangers you can also use the polite form with *u*: *U loopt rechtdoor* or *Gaat u maar rechtdoor.*\n\nA very common alternative for directions is a normal statement: *Je gaat bij het stoplicht linksaf.* Note the inversion after a time or order word: *Dan ga je rechts.*",
+   "examples": [
+    {
+     "nl": "Ga rechtdoor tot het plein.",
+     "en": "Go straight on as far as the square."
+    },
+    {
+     "nl": "Steek de straat over.",
+     "en": "Cross the street."
+    },
+    {
+     "nl": "Sla bij de bakker linksaf.",
+     "en": "Turn left at the bakery."
+    },
+    {
+     "nl": "Kom even binnen.",
+     "en": "Come in for a moment."
+    },
+    {
+     "nl": "Loopt u maar mee.",
+     "en": "Just walk with me. (formal)"
+    }
+   ],
+   "commonErrors": [
+    {
+     "wrong": "Gaat rechtdoor.",
+     "right": "Ga rechtdoor.",
+     "why": "The imperative is the stem without -t."
+    },
+    {
+     "wrong": "Oversteek de straat.",
+     "right": "Steek de straat over.",
+     "why": "Separable verbs split in the imperative."
+    },
+    {
+     "wrong": "Je ga links.",
+     "right": "Ga links.",
+     "why": "No subject in the imperative (or: Je gaat links)."
+    }
+   ]
+  }
+ ],
+ "dialogue": {
+  "id": "d-main",
+  "title": "Where is the pharmacy?",
+  "setting": "Ali meets Marieke in front of the house and asks for directions.",
+  "speakers": [
+   {
+    "name": "Ali",
+    "role": "new neighbour",
+    "voice": "male"
+   },
+   {
+    "name": "Marieke",
+    "role": "neighbour",
+    "voice": "female"
+   }
+  ],
+  "lines": [
+   {
+    "speaker": "Ali",
+    "nl": "Hallo, Marieke. Mag ik iets vragen?",
+    "en": "Hello, Marieke. May I ask something?"
+   },
+   {
+    "speaker": "Marieke",
+    "nl": "Natuurlijk, zeg het maar.",
+    "en": "Of course, go ahead."
+   },
+   {
+    "speaker": "Ali",
+    "nl": "Is er een apotheek in de buurt?",
+    "en": "Is there a pharmacy nearby?"
+   },
+   {
+    "speaker": "Marieke",
+    "nl": "Ja, er is een apotheek bij het plein. Het is niet ver.",
+    "en": "Yes, there is a pharmacy at the square. It is not far."
+   },
+   {
+    "speaker": "Ali",
+    "nl": "Hoe kom ik daar?",
+    "en": "How do I get there?"
+   },
+   {
+    "speaker": "Marieke",
+    "nl": "Loop eerst rechtdoor tot aan het stoplicht.",
+    "en": "First walk straight on as far as the traffic light."
+   },
+   {
+    "speaker": "Marieke",
+    "nl": "Steek daar de straat over en ga linksaf.",
+    "en": "Cross the street there and turn left."
+   },
+   {
+    "speaker": "Ali",
+    "nl": "Dus bij het stoplicht oversteken en dan naar links?",
+    "en": "So cross at the light and then left?"
+   },
+   {
+    "speaker": "Marieke",
+    "nl": "Precies. Dan loop je over een brug.",
+    "en": "Exactly. Then you walk over a bridge."
+   },
+   {
+    "speaker": "Marieke",
+    "nl": "De apotheek zit aan de rechterkant, naast de bakker.",
+    "en": "The pharmacy is on the right-hand side, next to the bakery."
+   },
+   {
+    "speaker": "Ali",
+    "nl": "Is er ook een parkeerplaats? Sara komt met de auto.",
+    "en": "Is there also a car park? Sara is coming by car."
+   },
+   {
+    "speaker": "Marieke",
+    "nl": "Ja, achter de kerk. Maar die is vaak vol.",
+    "en": "Yes, behind the church. But it is often full."
+   },
+   {
+    "speaker": "Ali",
+    "nl": "Dan gaan we maar lopen. Hoe lang is het?",
+    "en": "Then we will just walk. How long is it?"
+   },
+   {
+    "speaker": "Marieke",
+    "nl": "Ongeveer tien minuten. O, en de apotheek is om zes uur dicht.",
+    "en": "About ten minutes. Oh, and the pharmacy closes at six."
+   },
+   {
+    "speaker": "Ali",
+    "nl": "Dan ga ik nu meteen. Dank je wel!",
+    "en": "Then I will go right now. Thank you!"
+   },
+   {
+    "speaker": "Marieke",
+    "nl": "Graag gedaan. Tot straks!",
+    "en": "You are welcome. See you later!"
+   }
+  ],
+  "questions": [
+   {
+    "id": "q1",
+    "question": "Where is the pharmacy?",
+    "options": [
+     "Next to the station",
+     "Behind the church",
+     "At the square, next to the bakery"
+    ],
+    "correct": 2
+   },
+   {
+    "id": "q2",
+    "question": "What should Ali do at the traffic light?",
+    "options": [
+     "Wait for Sara",
+     "Turn right",
+     "Cross the street and turn left"
+    ],
+    "correct": 2
+   },
+   {
+    "id": "q3",
+    "question": "Where is the car park?",
+    "options": [
+     "Next to the bakery",
+     "On the bridge",
+     "Behind the church"
+    ],
+    "correct": 2
+   },
+   {
+    "id": "q4",
+    "question": "How long does the walk take?",
+    "options": [
+     "About six minutes",
+     "About ten minutes",
+     "Half an hour"
+    ],
+    "correct": 1
+   }
+  ]
+ },
+ "readings": [
+  {
+   "id": "r-huur",
+   "title": "Apartment for rent in Utrecht",
+   "genre": "advert",
+   "text": "Te huur: licht appartement in Utrecht\n\nDit appartement ligt in een rustige buurt, dicht bij het centrum. Het is op de tweede verdieping en er is geen lift.\n\nIn het appartement zijn een woonkamer, een keuken, twee slaapkamers en een badkamer met douche. Het toilet is in de gang. In de woonkamer is een groot raam. Achter de keuken is een klein balkon op het zuiden.\n\nIn de keuken staan een koelkast en een fornuis. Er is geen vaatwasser. De meubels zijn niet inbegrepen.\n\nIn de buurt zijn een supermarkt, een bakker, een apotheek en een park. De bushalte is om de hoek en het station is tien minuten fietsen.\n\nDe huur is 1.250 euro per maand, zonder gas, water en licht. Huisdieren zijn niet toegestaan.\n\nInteresse? Stuur een e-mail met uw naam, beroep en telefoonnummer.",
+   "questions": [
+    {
+     "id": "q5",
+     "question": "On which floor is the apartment?",
+     "options": [
+      "The second",
+      "The ground floor",
+      "The tenth"
+     ],
+     "correct": 0
+    },
+    {
+     "id": "q6",
+     "question": "What is not there?",
+     "options": [
+      "A fridge and a window",
+      "A balcony and a shower",
+      "A lift and a dishwasher"
+     ],
+     "correct": 2
+    },
+    {
+     "id": "q7",
+     "question": "How much is the rent without gas, water and light?",
+     "options": [
+      "€ 1,250 a month",
+      "€ 1,520 a month",
+      "€ 125 a month"
+     ],
+     "correct": 0
+    },
+    {
+     "id": "q8",
+     "question": "Which is true?",
+     "options": [
+      "The furniture is included.",
+      "The station is around the corner.",
+      "Pets are not allowed."
+     ],
+     "correct": 2
+    }
+   ],
+   "glossary": [
+    {
+     "nl": "te huur",
+     "en": "for rent"
+    },
+    {
+     "nl": "de verdieping",
+     "en": "floor, storey"
+    },
+    {
+     "nl": "de lift",
+     "en": "lift"
+    },
+    {
+     "nl": "de koelkast",
+     "en": "fridge"
+    },
+    {
+     "nl": "het fornuis",
+     "en": "cooker"
+    },
+    {
+     "nl": "de vaatwasser",
+     "en": "dishwasher"
+    },
+    {
+     "nl": "inbegrepen",
+     "en": "included"
+    },
+    {
+     "nl": "het zuiden",
+     "en": "south"
+    },
+    {
+     "nl": "de huur",
+     "en": "rent"
+    },
+    {
+     "nl": "het huisdier",
+     "en": "pet"
+    },
+    {
+     "nl": "toegestaan",
+     "en": "allowed"
+    }
+   ]
+  }
+ ],
+ "writing": [
+  {
+   "id": "w-route",
+   "prompt": "A friend is coming to visit. Write a message describing your home and how to get there from the station.",
+   "promptNl": "Beschrijf je huis en de route.",
+   "register": "informal",
+   "minWords": 40,
+   "maxWords": 90,
+   "contentPoints": [
+    "Say something about your home with er is / er zijn",
+    "Give the route from the station with imperatives",
+    "Mention a landmark",
+    "Say when they can come"
+   ],
+   "modelAnswer": "Hoi Nima,\n\nLeuk dat je komt! We hebben een klein appartement. Er zijn twee slaapkamers, dus je kunt blijven slapen.\n\nNeem bij het station bus 3. Stap uit bij het plein. Loop rechtdoor tot het stoplicht en ga daar linksaf. Ons huis is tegenover het park, naast de bakker.\n\nKom maar om zes uur. Tot zaterdag!",
+   "targetTags": [
+    "erUses",
+    "prepositions",
+    "imperative"
+   ]
+  }
+ ],
+ "roleplay": {
+  "id": "rp-weg",
+  "setting": "A passer-by stops you in your neighbourhood and asks for directions.",
+  "learnerRole": "A local resident.",
+  "partnerRole": "A passer-by looking for places.",
+  "goals": [
+   "Say whether there is a place nearby",
+   "Give directions with imperatives",
+   "Say where a building is",
+   "Wish them well"
+  ],
+  "script": [
+   {
+    "partner": "Pardon, mag ik iets vragen?",
+    "partnerEn": "Excuse me, may I ask something?",
+    "expected": [
+     "Ja, natuurlijk.",
+     "Ja, zegt u het maar."
+    ],
+    "hintEn": "Agree politely."
+   },
+   {
+    "partner": "Is er een supermarkt in de buurt?",
+    "partnerEn": "Is there a supermarket nearby?",
+    "expected": [
+     "Ja, er is een supermarkt bij het plein.",
+     "Ja, er is een supermarkt om de hoek."
+    ],
+    "hintEn": "Use er is."
+   },
+   {
+    "partner": "Hoe kom ik daar?",
+    "partnerEn": "How do I get there?",
+    "expected": [
+     "Loop rechtdoor en ga bij het stoplicht linksaf.",
+     "Ga rechtdoor tot het stoplicht en sla linksaf."
+    ],
+    "hintEn": "Give two imperatives."
+   },
+   {
+    "partner": "Is het ver?",
+    "partnerEn": "Is it far?",
+    "expected": [
+     "Nee, het is niet ver. Ongeveer vijf minuten.",
+     "Nee, het is dichtbij."
+    ],
+    "hintEn": "Say it is close."
+   },
+   {
+    "partner": "En waar is de bushalte?",
+    "partnerEn": "And where is the bus stop?",
+    "expected": [
+     "De bushalte is tegenover de supermarkt.",
+     "Die is naast de supermarkt."
+    ],
+    "hintEn": "Use tegenover or naast."
+   },
+   {
+    "partner": "Heel hartelijk bedankt!",
+    "partnerEn": "Thank you very much!",
+    "expected": [
+     "Graag gedaan. Fijne dag!",
+     "Geen dank. Tot ziens!"
+    ],
+    "hintEn": "Say you are welcome."
+   }
+  ]
+ },
+ "exercises": [
+  {
+   "id": "x01",
+   "kind": "multipleChoice",
+   "skill": "reading",
+   "tags": [
+    "wordChoice"
+   ],
+   "prompt": "Choose the best answer.",
+   "question": "Where do you usually cook?",
+   "options": [
+    "in de keuken",
+    "in de badkamer",
+    "in de gang"
+   ],
+   "correct": 0
+  },
+  {
+   "id": "x02",
+   "kind": "multipleChoice",
+   "skill": "reading",
+   "tags": [
+    "prepositions"
+   ],
+   "prompt": "Choose the best answer.",
+   "question": "The bakery is \"op de hoek\". Where is it?",
+   "options": [
+    "On the corner",
+    "Around the corner",
+    "Opposite the church"
+   ],
+   "correct": 0
+  },
+  {
+   "id": "x03",
+   "kind": "gapFill",
+   "skill": "grammar",
+   "tags": [
+    "wordChoice"
+   ],
+   "prompt": "Fill in the gap.",
+   "text": "Ik slaap in de ___.",
+   "gaps": [
+    [
+     "slaapkamer"
+    ]
+   ],
+   "en": "I sleep in the bedroom."
+  },
+  {
+   "id": "x04",
+   "kind": "gapFill",
+   "skill": "grammar",
+   "tags": [
+    "wordChoice"
+   ],
+   "prompt": "Fill in the gap.",
+   "text": "Ik ga met de ___ naar boven. Er is geen lift.",
+   "gaps": [
+    [
+     "trap"
+    ]
+   ],
+   "en": "I go upstairs using the stairs. There is no lift."
+  },
+  {
+   "id": "x05",
+   "kind": "gapFill",
+   "skill": "grammar",
+   "tags": [
+    "wordChoice"
+   ],
+   "prompt": "Fill in the gap.",
+   "text": "Bij het ___ moet je wachten: het is rood.",
+   "gaps": [
+    [
+     "stoplicht"
+    ]
+   ],
+   "en": "You have to wait at the traffic light: it is red."
+  },
+  {
+   "id": "x06",
+   "kind": "gapFill",
+   "skill": "grammar",
+   "tags": [
+    "wordChoice"
+   ],
+   "prompt": "Fill in the gap.",
+   "text": "Waar zijn mijn ___? Ik kan de deur niet openen.",
+   "gaps": [
+    [
+     "sleutels"
+    ]
+   ],
+   "en": "Where are my keys? I cannot open the door."
+  },
+  {
+   "id": "x07",
+   "kind": "gapFill",
+   "skill": "grammar",
+   "tags": [
+    "wordChoice"
+   ],
+   "prompt": "Fill in the gap.",
+   "text": "Ga niet links en niet rechts, ga ___.",
+   "gaps": [
+    [
+     "rechtdoor"
+    ]
+   ],
+   "en": "Do not go left or right, go straight on."
+  },
+  {
+   "id": "x08",
+   "kind": "translate",
+   "skill": "writing",
+   "tags": [
+    "wordChoice"
+   ],
+   "prompt": "Translate into Dutch.",
+   "en": "Is it far?",
+   "answers": [
+    "Is het ver?",
+    "Is dat ver?"
+   ]
+  },
+  {
+   "id": "x09",
+   "kind": "translate",
+   "skill": "writing",
+   "tags": [
+    "wordChoice"
+   ],
+   "prompt": "Translate into Dutch.",
+   "en": "The toilet is downstairs.",
+   "answers": [
+    "Het toilet is beneden.",
+    "De wc is beneden.",
+    "Het toilet is op de benedenverdieping.",
+    "De wc is op de benedenverdieping.",
+    "Het toilet zit beneden.",
+    "De wc zit beneden."
+   ]
+  },
+  {
+   "id": "x10",
+   "kind": "listenChoose",
+   "skill": "listening",
+   "tags": [
+    "wordChoice"
+   ],
+   "prompt": "Listen and answer.",
+   "audioText": "We hebben geen tuin, maar wel een balkon.",
+   "question": "What do they have?",
+   "options": [
+    "A balcony",
+    "A garden",
+    "A garden and a balcony"
+   ],
+   "correct": 0
+  },
+  {
+   "id": "x11",
+   "kind": "minimalPair",
+   "skill": "listening",
+   "tags": [
+    "pronunciation"
+   ],
+   "prompt": "Which word do you hear?",
+   "pair": [
+    "deur",
+    "duur"
+   ],
+   "say": 0,
+   "focus": "eu versus uu"
+  },
+  {
+   "id": "x12",
+   "kind": "minimalPair",
+   "skill": "listening",
+   "tags": [
+    "pronunciation"
+   ],
+   "prompt": "Which word do you hear?",
+   "pair": [
+    "huis",
+    "heus"
+   ],
+   "say": 0,
+   "focus": "ui versus eu"
+  },
+  {
+   "id": "x13",
+   "kind": "gapFill",
+   "skill": "grammar",
+   "tags": [
+    "erUses"
+   ],
+   "prompt": "Fill in the gap.",
+   "text": "Er ___ een park in de buurt.",
+   "gaps": [
+    [
+     "is",
+     "ligt"
+    ]
+   ],
+   "en": "There is a park nearby."
+  },
+  {
+   "id": "x14",
+   "kind": "gapFill",
+   "skill": "grammar",
+   "tags": [
+    "erUses"
+   ],
+   "prompt": "Fill in the gap.",
+   "text": "Er ___ twee slaapkamers.",
+   "gaps": [
+    [
+     "zijn"
+    ]
+   ],
+   "en": "There are two bedrooms."
+  },
+  {
+   "id": "x15",
+   "kind": "gapFill",
+   "skill": "grammar",
+   "tags": [
+    "erUses"
+   ],
+   "prompt": "Fill in the gap.",
+   "text": "Is ___ een apotheek in de buurt?",
+   "gaps": [
+    [
+     "er"
+    ]
+   ],
+   "en": "Is there a pharmacy nearby?"
+  },
+  {
+   "id": "x16",
+   "kind": "gapFill",
+   "skill": "grammar",
+   "tags": [
+    "prepositions"
+   ],
+   "prompt": "Fill in the gap.",
+   "text": "De klok hangt ___ de muur.",
+   "gaps": [
+    [
+     "aan"
+    ]
+   ],
+   "en": "The clock hangs on the wall."
+  },
+  {
+   "id": "x17",
+   "kind": "gapFill",
+   "skill": "grammar",
+   "tags": [
+    "prepositions"
+   ],
+   "prompt": "Fill in the gap.",
+   "text": "De apotheek is ___ de bakker en de supermarkt.",
+   "gaps": [
+    [
+     "tussen"
+    ]
+   ],
+   "en": "The pharmacy is between the bakery and the supermarket."
+  },
+  {
+   "id": "x18",
+   "kind": "gapFill",
+   "skill": "grammar",
+   "tags": [
+    "imperative"
+   ],
+   "prompt": "Fill in the gap.",
+   "text": "___ de straat over. (oversteken)",
+   "gaps": [
+    [
+     "Steek"
+    ]
+   ],
+   "en": "Cross the street."
+  },
+  {
+   "id": "x19",
+   "kind": "gapFill",
+   "skill": "grammar",
+   "tags": [
+    "imperative",
+    "separable"
+   ],
+   "prompt": "Fill in the gap.",
+   "text": "Sla bij de kerk rechts ___. (afslaan)",
+   "gaps": [
+    [
+     "af"
+    ]
+   ],
+   "en": "Turn right at the church."
+  },
+  {
+   "id": "x20",
+   "kind": "conjugate",
+   "skill": "grammar",
+   "tags": [
+    "imperative"
+   ],
+   "prompt": "Give the imperative form of \"lopen\".",
+   "verb": "lopen",
+   "subject": "imperative (to a friend)",
+   "tense": "present",
+   "sentence": "___ maar rechtdoor.",
+   "answers": [
+    "loop"
+   ]
+  },
+  {
+   "id": "x21",
+   "kind": "conjugate",
+   "skill": "grammar",
+   "tags": [
+    "imperative"
+   ],
+   "prompt": "Give the imperative form of \"wachten\".",
+   "verb": "wachten",
+   "subject": "imperative (to a friend)",
+   "tense": "present",
+   "sentence": "___ even hier.",
+   "answers": [
+    "wacht"
+   ]
+  },
+  {
+   "id": "x22",
+   "kind": "conjugate",
+   "skill": "grammar",
+   "tags": [
+    "presentTense"
+   ],
+   "prompt": "Give the present tense form of \"liggen\".",
+   "verb": "liggen",
+   "subject": "de sleutels",
+   "tense": "present",
+   "sentence": "De sleutels ___ op tafel.",
+   "answers": [
+    "liggen"
+   ]
+  },
+  {
+   "id": "x23",
+   "kind": "conjugate",
+   "skill": "grammar",
+   "tags": [
+    "presentTense"
+   ],
+   "prompt": "Give the present tense form of \"staan\".",
+   "verb": "staan",
+   "subject": "de fiets",
+   "tense": "present",
+   "sentence": "De fiets ___ in de gang.",
+   "answers": [
+    "staat"
+   ]
+  },
+  {
+   "id": "x24",
+   "kind": "conjugate",
+   "skill": "grammar",
+   "tags": [
+    "imperative"
+   ],
+   "prompt": "Give the imperative form of \"zijn\".",
+   "verb": "zijn",
+   "subject": "imperative",
+   "tense": "present",
+   "sentence": "___ voorzichtig!",
+   "answers": [
+    "wees"
+   ]
+  },
+  {
+   "id": "x25",
+   "kind": "wordOrder",
+   "skill": "grammar",
+   "tags": [
+    "erUses"
+   ],
+   "prompt": "Put the words in the right order.",
+   "tiles": [
+    "Er",
+    "is",
+    "een",
+    "balkon",
+    "achter",
+    "de",
+    "keuken."
+   ],
+   "en": "There is a balcony behind the kitchen.",
+   "answers": [
+    "Er is een balkon achter de keuken.",
+    "Achter de keuken is er een balkon."
+   ]
+  },
+  {
+   "id": "x26",
+   "kind": "wordOrder",
+   "skill": "grammar",
+   "tags": [
+    "erUses",
+    "questions"
+   ],
+   "prompt": "Put the words in the right order.",
+   "tiles": [
+    "Zijn",
+    "er",
+    "winkels",
+    "in",
+    "de",
+    "buurt?"
+   ],
+   "en": "Are there shops nearby?",
+   "answers": [
+    "Zijn er winkels in de buurt?",
+    "Zijn er in de buurt winkels?"
+   ]
+  },
+  {
+   "id": "x27",
+   "kind": "wordOrder",
+   "skill": "grammar",
+   "tags": [
+    "erUses"
+   ],
+   "prompt": "Put the words in the right order.",
+   "tiles": [
+    "er",
+    "staan",
+    "vier",
+    "stoelen",
+    "in",
+    "de",
+    "keuken."
+   ],
+   "en": "There are four chairs in the kitchen.",
+   "answers": [
+    "Er staan vier stoelen in de keuken.",
+    "In de keuken staan er vier stoelen.",
+    "Er staan in de keuken vier stoelen."
+   ]
+  },
+  {
+   "id": "x28",
+   "kind": "wordOrder",
+   "skill": "grammar",
+   "tags": [
+    "imperative",
+    "separable"
+   ],
+   "prompt": "Put the words in the right order.",
+   "tiles": [
+    "Steek",
+    "bij",
+    "het",
+    "stoplicht",
+    "de",
+    "straat",
+    "over."
+   ],
+   "en": "Cross the street at the traffic light.",
+   "answers": [
+    "Steek bij het stoplicht de straat over.",
+    "Steek de straat over bij het stoplicht."
+   ]
+  },
+  {
+   "id": "x29",
+   "kind": "wordOrder",
+   "skill": "grammar",
+   "tags": [
+    "imperative"
+   ],
+   "prompt": "Put the words in the right order.",
+   "tiles": [
+    "Ga",
+    "bij",
+    "de",
+    "bakker",
+    "linksaf."
+   ],
+   "en": "Turn left at the bakery.",
+   "answers": [
+    "Ga bij de bakker linksaf."
+   ]
+  },
+  {
+   "id": "x30",
+   "kind": "wordOrder",
+   "skill": "grammar",
+   "tags": [
+    "prepositions",
+    "inversion"
+   ],
+   "prompt": "Put the words in the right order.",
+   "tiles": [
+    "naast",
+    "de",
+    "school",
+    "is",
+    "de",
+    "bibliotheek."
+   ],
+   "en": "The library is next to the school.",
+   "answers": [
+    "Naast de school is de bibliotheek.",
+    "De bibliotheek is naast de school."
+   ]
+  },
+  {
+   "id": "x31",
+   "kind": "wordOrder",
+   "skill": "grammar",
+   "tags": [
+    "prepositions"
+   ],
+   "prompt": "Put the words in the right order.",
+   "tiles": [
+    "De",
+    "lamp",
+    "hangt",
+    "boven",
+    "de",
+    "tafel."
+   ],
+   "en": "The lamp hangs above the table.",
+   "answers": [
+    "De lamp hangt boven de tafel.",
+    "Boven de tafel hangt de lamp."
+   ]
+  },
+  {
+   "id": "x32",
+   "kind": "wordOrder",
+   "skill": "grammar",
+   "tags": [
+    "v2",
+    "imperative"
+   ],
+   "prompt": "Put the words in the right order.",
+   "tiles": [
+    "Kom",
+    "maar",
+    "even",
+    "binnen."
+   ],
+   "en": "Come in for a moment.",
+   "answers": [
+    "Kom maar even binnen."
+   ]
+  },
+  {
+   "id": "x33",
+   "kind": "transform",
+   "skill": "grammar",
+   "tags": [
+    "erUses"
+   ],
+   "prompt": "Change to two bedrooms.",
+   "source": "Er is een slaapkamer.",
+   "answers": [
+    "Er zijn twee slaapkamers.",
+    "Er zijn 2 slaapkamers."
+   ]
+  },
+  {
+   "id": "x34",
+   "kind": "transform",
+   "skill": "grammar",
+   "tags": [
+    "erUses",
+    "questions"
+   ],
+   "prompt": "Make it a yes/no question.",
+   "source": "Er is een lift.",
+   "answers": [
+    "Is er een lift?"
+   ]
+  },
+  {
+   "id": "x35",
+   "kind": "transform",
+   "skill": "grammar",
+   "tags": [
+    "imperative"
+   ],
+   "prompt": "Make it an imperative.",
+   "source": "Je loopt rechtdoor.",
+   "answers": [
+    "Loop rechtdoor.",
+    "Loop maar rechtdoor."
+   ]
+  },
+  {
+   "id": "x36",
+   "kind": "transform",
+   "skill": "grammar",
+   "tags": [
+    "imperative",
+    "separable"
+   ],
+   "prompt": "Make it an imperative.",
+   "source": "Je steekt de brug over.",
+   "answers": [
+    "Steek de brug over."
+   ]
+  },
+  {
+   "id": "x37",
+   "kind": "transform",
+   "skill": "grammar",
+   "tags": [
+    "inversion"
+   ],
+   "prompt": "Start with \"Daarna\".",
+   "source": "Je gaat daarna rechts.",
+   "answers": [
+    "Daarna ga je rechts."
+   ]
+  },
+  {
+   "id": "x38",
+   "kind": "errorSpot",
+   "skill": "grammar",
+   "tags": [
+    "erUses"
+   ],
+   "prompt": "One thing is wrong. Write the correct sentence.",
+   "sentence": "Er zijn een tafel in de keuken.",
+   "wrong": "zijn",
+   "answers": [
+    "Er is een tafel in de keuken.",
+    "Er staat een tafel in de keuken."
+   ],
+   "why": "One table takes a singular verb."
+  },
+  {
+   "id": "x39",
+   "kind": "errorSpot",
+   "skill": "grammar",
+   "tags": [
+    "erUses"
+   ],
+   "prompt": "One thing is wrong. Write the correct sentence.",
+   "sentence": "Is een supermarkt in de buurt?",
+   "wrong": "Is een",
+   "answers": [
+    "Is er een supermarkt in de buurt?"
+   ],
+   "why": "The question needs \"er\"."
+  },
+  {
+   "id": "x40",
+   "kind": "errorSpot",
+   "skill": "grammar",
+   "tags": [
+    "imperative"
+   ],
+   "prompt": "One thing is wrong. Write the correct sentence.",
+   "sentence": "Gaat bij het stoplicht rechtsaf.",
+   "wrong": "Gaat",
+   "answers": [
+    "Ga bij het stoplicht rechtsaf."
+   ],
+   "why": "The imperative is the stem without -t."
+  },
+  {
+   "id": "x41",
+   "kind": "errorSpot",
+   "skill": "grammar",
+   "tags": [
+    "prepositions"
+   ],
+   "prompt": "One thing is wrong. Write the correct sentence.",
+   "sentence": "De foto hangt op de muur.",
+   "wrong": "op",
+   "answers": [
+    "De foto hangt aan de muur."
+   ],
+   "why": "Something hanging on a wall takes \"aan\"."
+  },
+  {
+   "id": "x42",
+   "kind": "errorSpot",
+   "skill": "grammar",
+   "tags": [
+    "prepositions"
+   ],
+   "prompt": "One thing is wrong. Write the correct sentence.",
+   "sentence": "Het park is tegenover van ons huis.",
+   "wrong": "tegenover van",
+   "answers": [
+    "Het park is tegenover ons huis."
+   ],
+   "why": "\"Tegenover\" takes no \"van\"."
+  },
+  {
+   "id": "x43",
+   "kind": "multipleChoice",
+   "skill": "reading",
+   "tags": [
+    "erUses"
+   ],
+   "prompt": "Choose the best answer.",
+   "question": "According to the advert, what is in the neighbourhood?",
+   "options": [
+    "A station around the corner",
+    "A supermarket, a bakery, a pharmacy and a park",
+    "A supermarket and a church"
+   ],
+   "correct": 1
+  },
+  {
+   "id": "x44",
+   "kind": "multipleChoice",
+   "skill": "reading",
+   "tags": [
+    "wordChoice"
+   ],
+   "prompt": "Choose the best answer.",
+   "question": "\"De meubels zijn niet inbegrepen.\" What does this mean?",
+   "options": [
+    "Furniture is not allowed.",
+    "Furniture is part of the rent.",
+    "You need to bring your own furniture."
+   ],
+   "correct": 2
+  },
+  {
+   "id": "x45",
+   "kind": "dictation",
+   "skill": "listening",
+   "tags": [
+    "erUses"
+   ],
+   "prompt": "Listen and type what you hear.",
+   "audioText": "Er is een park in de buurt.",
+   "answers": [
+    "Er is een park in de buurt."
+   ]
+  },
+  {
+   "id": "x46",
+   "kind": "dictation",
+   "skill": "listening",
+   "tags": [
+    "imperative"
+   ],
+   "prompt": "Listen and type what you hear.",
+   "audioText": "Ga bij het stoplicht linksaf.",
+   "answers": [
+    "Ga bij het stoplicht linksaf."
+   ]
+  },
+  {
+   "id": "x47",
+   "kind": "dictation",
+   "skill": "listening",
+   "tags": [
+    "prepositions"
+   ],
+   "prompt": "Listen and type what you hear.",
+   "audioText": "De apotheek is naast de bakker.",
+   "answers": [
+    "De apotheek is naast de bakker."
+   ]
+  },
+  {
+   "id": "x48",
+   "kind": "dictation",
+   "skill": "listening",
+   "tags": [
+    "erUses"
+   ],
+   "prompt": "Listen and type what you hear.",
+   "audioText": "Zijn er ook winkels?",
+   "answers": [
+    "Zijn er ook winkels?"
+   ]
+  },
+  {
+   "id": "x49",
+   "kind": "listenChoose",
+   "skill": "listening",
+   "tags": [
+    "imperative"
+   ],
+   "prompt": "Listen and answer.",
+   "audioText": "Loop rechtdoor tot het plein en ga dan rechtsaf. De bibliotheek is aan uw linkerhand.",
+   "question": "Where is the library?",
+   "options": [
+    "On the right before the square",
+    "Opposite the station",
+    "On the left after turning right at the square"
+   ],
+   "correct": 2
+  },
+  {
+   "id": "x50",
+   "kind": "listenChoose",
+   "skill": "listening",
+   "tags": [
+    "prepositions"
+   ],
+   "prompt": "Listen and answer.",
+   "audioText": "Je sleutels liggen niet op tafel, ze zitten in je jas.",
+   "question": "Where are the keys?",
+   "options": [
+    "In the coat",
+    "On the table",
+    "Under the chair"
+   ],
+   "correct": 0
+  },
+  {
+   "id": "x51",
+   "kind": "minimalPair",
+   "skill": "listening",
+   "tags": [
+    "pronunciation"
+   ],
+   "prompt": "Which word do you hear?",
+   "pair": [
+    "man",
+    "maan"
+   ],
+   "say": 0,
+   "focus": "Short a versus long aa"
+  },
+  {
+   "id": "x52",
+   "kind": "listenChoose",
+   "skill": "listening",
+   "tags": [
+    "erUses"
+   ],
+   "prompt": "Listen and answer.",
+   "audioText": "In onze straat is geen supermarkt, maar er is wel een bakker.",
+   "question": "What is there in the street?",
+   "options": [
+    "A bakery",
+    "A supermarket",
+    "A supermarket and a bakery"
+   ],
+   "correct": 0
+  },
+  {
+   "id": "x53",
+   "kind": "translate",
+   "skill": "writing",
+   "tags": [
+    "erUses"
+   ],
+   "prompt": "Translate into Dutch.",
+   "en": "There are two bedrooms.",
+   "answers": [
+    "Er zijn twee slaapkamers.",
+    "Er zijn 2 slaapkamers."
+   ]
+  },
+  {
+   "id": "x54",
+   "kind": "translate",
+   "skill": "writing",
+   "tags": [
+    "erUses",
+    "questions"
+   ],
+   "prompt": "Translate into Dutch.",
+   "en": "Is there a pharmacy nearby?",
+   "answers": [
+    "Is er een apotheek in de buurt?",
+    "Is er in de buurt een apotheek?",
+    "Is er een apotheek dichtbij?",
+    "Is er hier een apotheek in de buurt?",
+    "Is hier een apotheek in de buurt?",
+    "Is er een apotheek vlakbij?"
+   ]
+  },
+  {
+   "id": "x55",
+   "kind": "translate",
+   "skill": "writing",
+   "tags": [
+    "imperative"
+   ],
+   "prompt": "Translate into Dutch.",
+   "en": "Go straight on and then turn right.",
+   "answers": [
+    "Ga rechtdoor en ga dan rechtsaf.",
+    "Ga rechtdoor en sla dan rechtsaf.",
+    "Loop rechtdoor en ga dan rechtsaf.",
+    "Loop rechtdoor en sla dan rechtsaf.",
+    "Ga rechtdoor en dan rechtsaf.",
+    "Ga rechtdoor en daarna rechtsaf.",
+    "Ga rechtdoor en ga daarna rechtsaf.",
+    "Loop rechtdoor en ga daarna rechtsaf.",
+    "Ga rechtdoor en sla daarna rechtsaf.",
+    "Loop rechtdoor en sla daarna rechtsaf."
+   ]
+  },
+  {
+   "id": "x56",
+   "kind": "translate",
+   "skill": "writing",
+   "tags": [
+    "prepositions"
+   ],
+   "prompt": "Translate into Dutch.",
+   "en": "The bus stop is opposite the station.",
+   "answers": [
+    "De bushalte is tegenover het station.",
+    "De halte is tegenover het station.",
+    "De bushalte ligt tegenover het station.",
+    "De halte ligt tegenover het station.",
+    "Tegenover het station is de bushalte.",
+    "De bushalte zit tegenover het station."
+   ]
+  },
+  {
+   "id": "x57",
+   "kind": "dialogueComplete",
+   "skill": "speaking",
+   "tags": [
+    "erUses"
+   ],
+   "prompt": "Marieke says yes and where it is.",
+   "lines": [
+    {
+     "speaker": "Ali",
+     "nl": "Is er een bakker in de buurt?"
+    },
+    {
+     "speaker": "Marieke",
+     "nl": "___"
+    },
+    {
+     "speaker": "Ali",
+     "nl": "Fijn, dank je."
+    }
+   ],
+   "gapIndex": 1,
+   "answers": [
+    "Ja, er is een bakker op de hoek.",
+    "Ja, op de hoek is een bakker.",
+    "Ja, er zit een bakker op de hoek.",
+    "Ja, er is een bakker bij het plein."
+   ]
+  },
+  {
+   "id": "x58",
+   "kind": "dialogueComplete",
+   "skill": "speaking",
+   "tags": [
+    "imperative",
+    "questions"
+   ],
+   "prompt": "Give a short direction.",
+   "lines": [
+    {
+     "speaker": "Passant",
+     "nl": "Hoe kom ik bij het station?"
+    },
+    {
+     "speaker": "Ali",
+     "nl": "___"
+    },
+    {
+     "speaker": "Passant",
+     "nl": "Dank u wel."
+    }
+   ],
+   "gapIndex": 1,
+   "answers": [
+    "Loop rechtdoor en ga dan linksaf.",
+    "Ga hier rechtdoor.",
+    "Ga bij het stoplicht rechtsaf.",
+    "Loop rechtdoor tot het stoplicht."
+   ]
+  },
+  {
+   "id": "x59",
+   "kind": "dialogueComplete",
+   "skill": "speaking",
+   "tags": [
+    "prepositions"
+   ],
+   "prompt": "Say where the keys are.",
+   "lines": [
+    {
+     "speaker": "Sara",
+     "nl": "Waar zijn de sleutels?"
+    },
+    {
+     "speaker": "Ali",
+     "nl": "___"
+    },
+    {
+     "speaker": "Sara",
+     "nl": "O ja, daar!"
+    }
+   ],
+   "gapIndex": 1,
+   "answers": [
+    "Ze liggen op tafel.",
+    "Ze liggen op de tafel.",
+    "Op tafel.",
+    "Ze zitten in je jas."
+   ]
+  },
+  {
+   "id": "x60",
+   "kind": "shadowing",
+   "skill": "speaking",
+   "tags": [
+    "pronunciation",
+    "erUses"
+   ],
+   "prompt": "Listen, then say the sentence.",
+   "text": "Er is een huis met een kleine tuin.",
+   "en": "There is a house with a small garden.",
+   "focus": "ui in huis and tuin"
+  },
+  {
+   "id": "x61",
+   "kind": "shadowing",
+   "skill": "speaking",
+   "tags": [
+    "pronunciation",
+    "imperative"
+   ],
+   "prompt": "Listen, then say the sentence.",
+   "text": "Sla bij het stoplicht rechtsaf.",
+   "en": "Turn right at the traffic light.",
+   "focus": "sl- and st- without an extra vowel"
+  },
+  {
+   "id": "x62",
+   "kind": "shadowing",
+   "skill": "speaking",
+   "tags": [
+    "pronunciation",
+    "prepositions"
+   ],
+   "prompt": "Listen, then say the sentence.",
+   "text": "De bibliotheek is tegenover het plein.",
+   "en": "The library is opposite the square.",
+   "focus": "ij in plein, g in tegenover"
+  },
+  {
+   "id": "x63",
+   "kind": "speakAnswer",
+   "skill": "speaking",
+   "tags": [
+    "erUses"
+   ],
+   "prompt": "Answer the question aloud.",
+   "question": "Wat is er in jouw woonkamer?",
+   "questionEn": "What is there in your living room?",
+   "answers": [
+    "Er is een bank en er staat een tafel.",
+    "In mijn woonkamer staan een bank en een tafel.",
+    "Er zijn twee stoelen en een kast."
+   ]
+  },
+  {
+   "id": "x64",
+   "kind": "speakAnswer",
+   "skill": "speaking",
+   "tags": [
+    "erUses",
+    "prepositions"
+   ],
+   "prompt": "Answer the question aloud.",
+   "question": "Zijn er winkels bij jou in de buurt?",
+   "questionEn": "Are there shops in your neighbourhood?",
+   "answers": [
+    "Ja, er zijn winkels in de buurt.",
+    "Ja, er is een supermarkt om de hoek."
+   ]
+  },
+  {
+   "id": "x65",
+   "kind": "speakAnswer",
+   "skill": "speaking",
+   "tags": [
+    "imperative"
+   ],
+   "prompt": "Answer the question aloud.",
+   "question": "Hoe kom ik van het station bij jouw huis?",
+   "questionEn": "How do I get from the station to your home?",
+   "answers": [
+    "Neem de bus en stap uit bij het plein.",
+    "Loop rechtdoor en ga dan linksaf."
+   ]
+  },
+  {
+   "id": "x66",
+   "kind": "gapFill",
+   "skill": "grammar",
+   "tags": [
+    "numbersTime",
+    "separable"
+   ],
+   "prompt": "Fill in the gap.",
+   "text": "Ik ___ om zeven uur op en ga om half negen naar de bibliotheek. (opstaan)",
+   "gaps": [
+    [
+     "sta"
+    ]
+   ],
+   "en": "I get up at seven and go to the library at half past eight."
+  },
+  {
+   "id": "x67",
+   "kind": "translate",
+   "skill": "writing",
+   "tags": [
+    "presentTense",
+    "v2"
+   ],
+   "prompt": "Translate into Dutch.",
+   "en": "We live on the second floor.",
+   "answers": [
+    "We wonen op de tweede verdieping.",
+    "Wij wonen op de tweede verdieping.",
+    "We wonen op de tweede etage.",
+    "Wij wonen op de tweede etage."
+   ]
+  },
+  {
+   "id": "x68",
+   "kind": "gapFill",
+   "skill": "grammar",
+   "tags": [
+    "plural",
+    "erUses"
+   ],
+   "prompt": "Fill in the gap.",
+   "text": "Er zijn drie ___ in de woonkamer. (raam)",
+   "gaps": [
+    [
+     "ramen"
+    ]
+   ],
+   "en": "There are three windows in the living room."
+  }
+ ],
+ "unitTest": [
+  "x02",
+  "x05",
+  "x10",
+  "x13",
+  "x14",
+  "x16",
+  "x18",
+  "x21",
+  "x25",
+  "x28",
+  "x33",
+  "x35",
+  "x38",
+  "x40",
+  "x43",
+  "x45",
+  "x48",
+  "x49",
+  "x53",
+  "x54",
+  "x57",
+  "x60",
+  "x63"
+ ],
+ "lessons": [
+  {
+   "id": "les-1",
+   "type": "dialogue",
+   "title": "Where is the pharmacy?",
+   "estMinutes": 10,
+   "steps": [
+    "d-main"
+   ]
+  },
+  {
+   "id": "les-2",
+   "type": "words",
+   "title": "Home, street and town",
+   "estMinutes": 12,
+   "steps": [
+    "x01",
+    "x02",
+    "x03",
+    "x04",
+    "x05",
+    "x06",
+    "x07",
+    "x08",
+    "x09",
+    "x10",
+    "x11",
+    "x12"
+   ]
+  },
+  {
+   "id": "les-3",
+   "type": "grammar",
+   "title": "er is, prepositions, imperative",
+   "estMinutes": 15,
+   "steps": [
+    "g-er",
+    "g-prep",
+    "g-imp",
+    "x13",
+    "x14",
+    "x15",
+    "x16",
+    "x17",
+    "x18",
+    "x19",
+    "x20",
+    "x21",
+    "x22",
+    "x23",
+    "x24",
+    "x25",
+    "x26",
+    "x27",
+    "x28",
+    "x29",
+    "x30",
+    "x31",
+    "x32",
+    "x33",
+    "x34",
+    "x35",
+    "x36",
+    "x37",
+    "x38",
+    "x39",
+    "x40",
+    "x41",
+    "x42"
+   ]
+  },
+  {
+   "id": "les-4",
+   "type": "readListen",
+   "title": "Apartment advert",
+   "estMinutes": 12,
+   "steps": [
+    "r-huur",
+    "x43",
+    "x44",
+    "x45",
+    "x46",
+    "x47",
+    "x48",
+    "x49",
+    "x50",
+    "x51",
+    "x52"
+   ]
+  },
+  {
+   "id": "les-5",
+   "type": "write",
+   "title": "Describe your home and the route",
+   "estMinutes": 10,
+   "steps": [
+    "w-route",
+    "x53",
+    "x54",
+    "x55",
+    "x56"
+   ]
+  },
+  {
+   "id": "les-6",
+   "type": "speak",
+   "title": "Help a passer-by",
+   "estMinutes": 12,
+   "steps": [
+    "rp-weg",
+    "x57",
+    "x58",
+    "x59",
+    "x60",
+    "x61",
+    "x62",
+    "x63",
+    "x64",
+    "x65"
+   ]
+  },
+  {
+   "id": "les-7",
+   "type": "review",
+   "title": "Review",
+   "estMinutes": 8,
+   "steps": [
+    "x66",
+    "x67",
+    "x68"
+   ]
+  }
+ ],
+ "faNotes": [
+  {
+   "topic": "er",
+   "note": "Persian just uses «هست» at the end. Dutch needs \"er\" plus the verb: \"Er is een park.\""
+  },
+  {
+   "topic": "sl-, st-",
+   "note": "Do not add a vowel before \"sla\" or \"steek\" (not \"esteek\")."
+  }
+ ]
+}

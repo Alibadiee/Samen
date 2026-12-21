@@ -1,0 +1,2657 @@
+{
+  "id": "u10",
+  "number": 10,
+  "level": "A2.1",
+  "title": "Trains, buses and the OV-chipkaart",
+  "titleNl": "Onderweg met het openbaar vervoer",
+  "scenario": "A cancelled train, a missed connection and tapping in and out on Dutch public transport.",
+  "canDo": [
+    {
+      "id": "cd-1",
+      "skill": "listening",
+      "text": "Can understand announcements and staff explaining delays and changes"
+    },
+    {
+      "id": "cd-2",
+      "skill": "speaking",
+      "text": "Can ask which train to take, from which track and whether to change"
+    },
+    {
+      "id": "cd-3",
+      "skill": "speaking",
+      "text": "Can explain why they are late because of transport"
+    },
+    {
+      "id": "cd-4",
+      "skill": "reading",
+      "text": "Can understand basic information about checking in, checking out and balance"
+    },
+    {
+      "id": "cd-5",
+      "skill": "writing",
+      "text": "Can write a short apology to a manager explaining a disrupted journey"
+    },
+    {
+      "id": "cd-6",
+      "skill": "grammar",
+      "text": "Can choose between hebben and zijn in the perfect and use common irregular participles"
+    }
+  ],
+  "lexicon": [
+    {
+      "id": "l-trein",
+      "lemma": "trein",
+      "pos": "noun",
+      "article": "de",
+      "en": "train",
+      "example": {
+        "nl": "De trein naar Amsterdam vertrekt van spoor vijf.",
+        "en": "The train to Amsterdam leaves from track five."
+      },
+      "plural": "treinen",
+      "fa": "قطار"
+    },
+    {
+      "id": "l-spoor",
+      "lemma": "spoor",
+      "pos": "noun",
+      "article": "het",
+      "en": "track, platform number",
+      "example": {
+        "nl": "Onze trein staat op spoor twee.",
+        "en": "Our train is at track two."
+      },
+      "plural": "sporen"
+    },
+    {
+      "id": "l-perron",
+      "lemma": "perron",
+      "pos": "noun",
+      "article": "het",
+      "en": "platform",
+      "example": {
+        "nl": "Er staan veel mensen op het perron.",
+        "en": "There are many people on the platform."
+      },
+      "plural": "perrons",
+      "fa": "سکو"
+    },
+    {
+      "id": "l-tram",
+      "lemma": "tram",
+      "pos": "noun",
+      "article": "de",
+      "en": "tram",
+      "example": {
+        "nl": "Ik ben met de tram gekomen.",
+        "en": "I came by tram."
+      },
+      "plural": "trams"
+    },
+    {
+      "id": "l-ov-chipkaart",
+      "lemma": "ov-chipkaart",
+      "pos": "noun",
+      "article": "de",
+      "en": "public transport card",
+      "example": {
+        "nl": "Mijn ov-chipkaart is leeg.",
+        "en": "My transport card is empty."
+      },
+      "plural": "ov-chipkaarten",
+      "note": "ov = openbaar vervoer (public transport)."
+    },
+    {
+      "id": "l-kaartje",
+      "lemma": "kaartje",
+      "pos": "noun",
+      "article": "het",
+      "en": "ticket",
+      "example": {
+        "nl": "Ik heb een kaartje bij de automaat gekocht.",
+        "en": "I bought a ticket at the machine."
+      },
+      "plural": "kaartjes",
+      "fa": "بلیت"
+    },
+    {
+      "id": "l-saldo",
+      "lemma": "saldo",
+      "pos": "noun",
+      "article": "het",
+      "en": "balance (money on a card)",
+      "example": {
+        "nl": "Er staat niet genoeg saldo op mijn kaart.",
+        "en": "There is not enough balance on my card."
+      },
+      "plural": "saldo's"
+    },
+    {
+      "id": "l-automaat",
+      "lemma": "automaat",
+      "pos": "noun",
+      "article": "de",
+      "en": "machine (ticket, coffee)",
+      "example": {
+        "nl": "De automaat is kapot.",
+        "en": "The machine is broken."
+      },
+      "plural": "automaten"
+    },
+    {
+      "id": "l-vertraging",
+      "lemma": "vertraging",
+      "pos": "noun",
+      "article": "de",
+      "en": "delay",
+      "example": {
+        "nl": "De trein heeft tien minuten vertraging.",
+        "en": "The train is ten minutes late."
+      },
+      "plural": "vertragingen",
+      "fa": "تأخیر"
+    },
+    {
+      "id": "l-storing",
+      "lemma": "storing",
+      "pos": "noun",
+      "article": "de",
+      "en": "breakdown, disruption",
+      "example": {
+        "nl": "Door een storing rijden er geen treinen.",
+        "en": "Because of a disruption no trains are running."
+      },
+      "plural": "storingen",
+      "fa": "خرابی"
+    },
+    {
+      "id": "l-conducteur",
+      "lemma": "conducteur",
+      "pos": "noun",
+      "article": "de",
+      "en": "conductor",
+      "example": {
+        "nl": "De conducteur heeft mijn kaart gecontroleerd.",
+        "en": "The conductor checked my card."
+      },
+      "plural": "conducteurs"
+    },
+    {
+      "id": "l-chauffeur",
+      "lemma": "chauffeur",
+      "pos": "noun",
+      "article": "de",
+      "en": "driver",
+      "example": {
+        "nl": "De chauffeur heeft even gewacht.",
+        "en": "The driver waited a moment."
+      },
+      "plural": "chauffeurs",
+      "fa": "راننده"
+    },
+    {
+      "id": "l-reiziger",
+      "lemma": "reiziger",
+      "pos": "noun",
+      "article": "de",
+      "en": "traveller, passenger",
+      "example": {
+        "nl": "Alle reizigers zijn uitgestapt.",
+        "en": "All passengers got off."
+      },
+      "plural": "reizigers",
+      "fa": "مسافر"
+    },
+    {
+      "id": "l-richting",
+      "lemma": "richting",
+      "pos": "noun",
+      "article": "de",
+      "en": "direction",
+      "example": {
+        "nl": "Neem de trein in de richting van Den Haag.",
+        "en": "Take the train towards The Hague."
+      },
+      "plural": "richtingen",
+      "fa": "جهت"
+    },
+    {
+      "id": "l-overstap",
+      "lemma": "overstap",
+      "pos": "noun",
+      "article": "de",
+      "en": "change (of train)",
+      "example": {
+        "nl": "Ik heb de overstap in Amersfoort gemist.",
+        "en": "I missed the change in Amersfoort."
+      },
+      "plural": "overstappen"
+    },
+    {
+      "id": "l-aankomen",
+      "lemma": "aankomen",
+      "pos": "verb",
+      "verb": {
+        "present3": "komt aan",
+        "pastSg": "kwam aan",
+        "pastPl": "kwamen aan",
+        "participle": "aangekomen",
+        "aux": "zijn",
+        "irregular": true,
+        "separablePrefix": "aan"
+      },
+      "en": "to arrive",
+      "example": {
+        "nl": "We zijn om negen uur aangekomen.",
+        "en": "We arrived at nine."
+      },
+      "fa": "رسیدن"
+    },
+    {
+      "id": "l-instappen",
+      "lemma": "instappen",
+      "pos": "verb",
+      "verb": {
+        "present3": "stapt in",
+        "pastSg": "stapte in",
+        "pastPl": "stapten in",
+        "participle": "ingestapt",
+        "aux": "zijn",
+        "irregular": false,
+        "separablePrefix": "in"
+      },
+      "en": "to get on",
+      "example": {
+        "nl": "Ik ben in de verkeerde trein ingestapt.",
+        "en": "I got on the wrong train."
+      },
+      "fa": "سوار شدن"
+    },
+    {
+      "id": "l-uitstappen",
+      "lemma": "uitstappen",
+      "pos": "verb",
+      "verb": {
+        "present3": "stapt uit",
+        "pastSg": "stapte uit",
+        "pastPl": "stapten uit",
+        "participle": "uitgestapt",
+        "aux": "zijn",
+        "irregular": false,
+        "separablePrefix": "uit"
+      },
+      "en": "to get off",
+      "example": {
+        "nl": "Zij is bij het centrum uitgestapt.",
+        "en": "She got off at the centre."
+      },
+      "fa": "پیاده شدن"
+    },
+    {
+      "id": "l-overstappen",
+      "lemma": "overstappen",
+      "pos": "verb",
+      "verb": {
+        "present3": "stapt over",
+        "pastSg": "stapte over",
+        "pastPl": "stapten over",
+        "participle": "overgestapt",
+        "aux": "zijn",
+        "irregular": false,
+        "separablePrefix": "over"
+      },
+      "en": "to change (trains)",
+      "example": {
+        "nl": "We zijn in Amersfoort overgestapt.",
+        "en": "We changed at Amersfoort."
+      },
+      "fa": "عوض کردن قطار"
+    },
+    {
+      "id": "l-inchecken",
+      "lemma": "inchecken",
+      "pos": "verb",
+      "verb": {
+        "present3": "checkt in",
+        "pastSg": "checkte in",
+        "pastPl": "checkten in",
+        "participle": "ingecheckt",
+        "aux": "hebben",
+        "irregular": false,
+        "separablePrefix": "in"
+      },
+      "en": "to check in (tap your card)",
+      "example": {
+        "nl": "Vergeet niet in te checken. Heb je ingecheckt?",
+        "en": "Do not forget to tap in. Have you tapped in?"
+      }
+    },
+    {
+      "id": "l-uitchecken",
+      "lemma": "uitchecken",
+      "pos": "verb",
+      "verb": {
+        "present3": "checkt uit",
+        "pastSg": "checkte uit",
+        "pastPl": "checkten uit",
+        "participle": "uitgecheckt",
+        "aux": "hebben",
+        "irregular": false,
+        "separablePrefix": "uit"
+      },
+      "en": "to check out (tap your card)",
+      "example": {
+        "nl": "Ik heb niet uitgecheckt.",
+        "en": "I did not tap out."
+      }
+    },
+    {
+      "id": "l-opladen",
+      "lemma": "opladen",
+      "pos": "verb",
+      "verb": {
+        "present3": "laadt op",
+        "pastSg": "laadde op",
+        "pastPl": "laadden op",
+        "participle": "opgeladen",
+        "aux": "hebben",
+        "irregular": true,
+        "separablePrefix": "op"
+      },
+      "en": "to top up, charge",
+      "example": {
+        "nl": "Ik heb mijn kaart opgeladen.",
+        "en": "I topped up my card."
+      },
+      "fa": "شارژ کردن"
+    },
+    {
+      "id": "l-rijden",
+      "lemma": "rijden",
+      "pos": "verb",
+      "verb": {
+        "present3": "rijdt",
+        "pastSg": "reed",
+        "pastPl": "reden",
+        "participle": "gereden",
+        "aux": "hebben/zijn",
+        "irregular": true
+      },
+      "en": "to drive, run (of trains)",
+      "example": {
+        "nl": "Vandaag rijden er minder treinen.",
+        "en": "Fewer trains are running today."
+      },
+      "fa": "راندن"
+    },
+    {
+      "id": "l-vallen",
+      "lemma": "vallen",
+      "pos": "verb",
+      "verb": {
+        "present3": "valt",
+        "pastSg": "viel",
+        "pastPl": "vielen",
+        "participle": "gevallen",
+        "aux": "zijn",
+        "irregular": true
+      },
+      "en": "to fall",
+      "example": {
+        "nl": "Er is een boom op het spoor gevallen.",
+        "en": "A tree has fallen on the track."
+      },
+      "fa": "افتادن"
+    },
+    {
+      "id": "l-uitvallen",
+      "lemma": "uitvallen",
+      "pos": "verb",
+      "verb": {
+        "present3": "valt uit",
+        "pastSg": "viel uit",
+        "pastPl": "vielen uit",
+        "participle": "uitgevallen",
+        "aux": "zijn",
+        "irregular": true,
+        "separablePrefix": "uit"
+      },
+      "en": "to be cancelled",
+      "example": {
+        "nl": "Mijn trein is uitgevallen.",
+        "en": "My train has been cancelled."
+      }
+    },
+    {
+      "id": "l-blijven",
+      "lemma": "blijven",
+      "pos": "verb",
+      "verb": {
+        "present3": "blijft",
+        "pastSg": "bleef",
+        "pastPl": "bleven",
+        "participle": "gebleven",
+        "aux": "zijn",
+        "irregular": true
+      },
+      "en": "to stay, remain",
+      "example": {
+        "nl": "Ik ben een uur op het station gebleven.",
+        "en": "I stayed at the station for an hour."
+      },
+      "fa": "ماندن"
+    },
+    {
+      "id": "l-gebeuren",
+      "lemma": "gebeuren",
+      "pos": "verb",
+      "verb": {
+        "present3": "gebeurt",
+        "pastSg": "gebeurde",
+        "pastPl": "gebeurden",
+        "participle": "gebeurd",
+        "aux": "zijn",
+        "irregular": false
+      },
+      "en": "to happen",
+      "example": {
+        "nl": "Wat is er gebeurd?",
+        "en": "What happened?"
+      },
+      "fa": "اتفاق افتادن"
+    },
+    {
+      "id": "l-vergeten",
+      "lemma": "vergeten",
+      "pos": "verb",
+      "verb": {
+        "present3": "vergeet",
+        "pastSg": "vergat",
+        "pastPl": "vergaten",
+        "participle": "vergeten",
+        "aux": "hebben/zijn",
+        "irregular": true
+      },
+      "en": "to forget",
+      "example": {
+        "nl": "Ik ben mijn kaart vergeten.",
+        "en": "I forgot my card."
+      },
+      "fa": "فراموش کردن"
+    },
+    {
+      "id": "l-te-laat",
+      "lemma": "te laat",
+      "pos": "phrase",
+      "en": "late",
+      "example": {
+        "nl": "Sorry, ik ben te laat.",
+        "en": "Sorry, I am late."
+      },
+      "fa": "دیر"
+    },
+    {
+      "id": "l-op-tijd",
+      "lemma": "op tijd",
+      "pos": "phrase",
+      "en": "on time",
+      "example": {
+        "nl": "Gelukkig was de bus op tijd.",
+        "en": "Luckily the bus was on time."
+      },
+      "fa": "به موقع"
+    },
+    {
+      "id": "l-gelukkig",
+      "lemma": "gelukkig",
+      "pos": "adv",
+      "en": "fortunately",
+      "example": {
+        "nl": "Gelukkig is er niets gebeurd.",
+        "en": "Fortunately nothing happened."
+      },
+      "fa": "خوشبختانه"
+    },
+    {
+      "id": "l-dienstregeling",
+      "lemma": "dienstregeling",
+      "pos": "noun",
+      "article": "de",
+      "en": "timetable (transport)",
+      "example": {
+        "nl": "De dienstregeling is in december veranderd.",
+        "en": "The timetable changed in December."
+      },
+      "plural": "dienstregelingen"
+    },
+    {
+      "id": "l-loket",
+      "lemma": "loket",
+      "pos": "noun",
+      "article": "het",
+      "en": "ticket window, counter",
+      "example": {
+        "nl": "Bij het loket kunt u vragen stellen.",
+        "en": "You can ask questions at the counter."
+      },
+      "plural": "loketten",
+      "fa": "باجه"
+    },
+    {
+      "id": "l-spits",
+      "lemma": "spits",
+      "pos": "noun",
+      "article": "de",
+      "en": "rush hour",
+      "example": {
+        "nl": "In de spits is de trein heel vol.",
+        "en": "In rush hour the train is very crowded."
+      },
+      "plural": "spitsen",
+      "fa": "ساعت شلوغی"
+    },
+    {
+      "id": "l-abonnement",
+      "lemma": "abonnement",
+      "pos": "noun",
+      "article": "het",
+      "en": "subscription, season ticket",
+      "example": {
+        "nl": "Met dit abonnement reis ik goedkoper.",
+        "en": "With this subscription I travel more cheaply."
+      },
+      "plural": "abonnementen",
+      "fa": "اشتراک"
+    },
+    {
+      "id": "l-file",
+      "lemma": "file",
+      "pos": "noun",
+      "article": "de",
+      "en": "traffic jam",
+      "example": {
+        "nl": "Door de file was de bus laat.",
+        "en": "The bus was late because of the traffic jam."
+      },
+      "plural": "files",
+      "fa": "ترافیک"
+    },
+    {
+      "id": "l-reizen",
+      "lemma": "reizen",
+      "pos": "verb",
+      "verb": {
+        "present3": "reist",
+        "pastSg": "reisde",
+        "pastPl": "reisden",
+        "participle": "gereisd",
+        "aux": "hebben/zijn",
+        "irregular": false
+      },
+      "en": "to travel",
+      "example": {
+        "nl": "Ik heb veel met de trein gereisd.",
+        "en": "I have travelled a lot by train."
+      },
+      "fa": "سفر کردن"
+    },
+    {
+      "id": "l-controleren",
+      "lemma": "controleren",
+      "pos": "verb",
+      "verb": {
+        "present3": "controleert",
+        "pastSg": "controleerde",
+        "pastPl": "controleerden",
+        "participle": "gecontroleerd",
+        "aux": "hebben",
+        "irregular": false
+      },
+      "en": "to check",
+      "example": {
+        "nl": "De conducteur heeft de kaartjes gecontroleerd.",
+        "en": "The conductor checked the tickets."
+      },
+      "fa": "بازرسی کردن"
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g-zijn",
+      "tag": "perfectZijn",
+      "title": "The perfect tense with zijn",
+      "explanation": "Some verbs build the perfect with *zijn* instead of *hebben*: *ik ben gekomen, zij is vertrokken*. The word order is the same as before: *zijn* stands second, the participle goes to the end. *De trein **is** om acht uur **vertrokken**.*\n\nTwo groups take *zijn*. First, verbs of **change of place**: *gaan, komen, aankomen, vertrekken, instappen, uitstappen, vallen*. Second, verbs of **change of state**: *worden, beginnen, gebeuren, groeien, stoppen*. Two verbs simply have to be learned: *zijn* (*ik ben geweest*) and *blijven* (*ik ben gebleven*).\n\nVerbs of movement such as *lopen, fietsen, rijden, reizen* take both. With a destination or starting point use *zijn*: *Ik ben naar het station gefietst.* When you mean the activity itself use *hebben*: *Ik heb twee uur gefietst.*\n\n*Vergeten* also takes both. *Ik ben mijn kaart vergeten* usually means you do not have it with you; *ik heb zijn naam vergeten* is heard too, but with things left behind *zijn* is the normal choice.",
+      "examples": [
+        {
+          "nl": "Ik ben met de bus gekomen.",
+          "en": "I came by bus."
+        },
+        {
+          "nl": "De trein is al vertrokken.",
+          "en": "The train has already left."
+        },
+        {
+          "nl": "We zijn in Amersfoort overgestapt.",
+          "en": "We changed at Amersfoort."
+        },
+        {
+          "nl": "Wat is er gebeurd?",
+          "en": "What happened?"
+        },
+        {
+          "nl": "Ze is de hele dag thuis gebleven.",
+          "en": "She stayed home all day."
+        },
+        {
+          "nl": "Ik heb een uur gefietst.",
+          "en": "I cycled for an hour."
+        }
+      ],
+      "commonErrors": [
+        {
+          "wrong": "Ik heb naar Utrecht gegaan.",
+          "right": "Ik ben naar Utrecht gegaan.",
+          "why": "gaan is a change of place, so zijn."
+        },
+        {
+          "wrong": "De les heeft begonnen.",
+          "right": "De les is begonnen.",
+          "why": "beginnen takes zijn."
+        },
+        {
+          "wrong": "Ik ben de bus gemist.",
+          "right": "Ik heb de bus gemist.",
+          "why": "missen has a direct object and takes hebben."
+        }
+      ],
+      "fa": "Persian uses one auxiliary for this; Dutch chooses between hebben and zijn verb by verb. Learn the auxiliary together with the participle."
+    },
+    {
+      "id": "g-irregular",
+      "tag": "participle",
+      "title": "Irregular participles",
+      "explanation": "Many of the most common verbs are **strong**: the vowel often changes and the participle ends in *-en*, not in *-t* or *-d*. There is no rule that predicts every form, but there are families that sound alike:\n\n- ij → e: *blijven → gebleven, rijden → gereden, kijken → gekeken*\n- ie → o: *vliegen → gevlogen, verliezen → verloren*\n- i → o or u: *beginnen → begonnen, vinden → gevonden*\n- same vowel: *komen → gekomen, lopen → gelopen, vallen → gevallen*\n\nA few are fully irregular: *zijn → geweest, gaan → gegaan, doen → gedaan, brengen → gebracht, kopen → gekocht*.\n\nThe rules for prefixes still apply. Separable verbs put *ge* in the middle: *aankomen → aangekomen, uitvallen → uitgevallen*. Verbs with *be-, ver-, ont-, ge-* get no extra *ge*: *vertrekken → vertrokken, vergeten → vergeten, gebeuren → gebeurd, beginnen → begonnen*. Learn each verb as a set of three: *komen, kwam, is gekomen*.",
+      "examples": [
+        {
+          "nl": "We zijn thuis gebleven.",
+          "en": "We stayed at home."
+        },
+        {
+          "nl": "Hij is te laat gekomen.",
+          "en": "He came too late."
+        },
+        {
+          "nl": "Ik heb mijn kaart gevonden.",
+          "en": "I have found my card."
+        },
+        {
+          "nl": "Ze heeft de conducteur niet gezien.",
+          "en": "She did not see the conductor."
+        },
+        {
+          "nl": "Ben je wel eens in Zeeland geweest?",
+          "en": "Have you ever been to Zeeland?"
+        },
+        {
+          "nl": "De trein is uitgevallen.",
+          "en": "The train has been cancelled."
+        }
+      ],
+      "commonErrors": [
+        {
+          "wrong": "Ik ben te laat gekomd.",
+          "right": "Ik ben te laat gekomen.",
+          "why": "komen is strong: gekomen."
+        },
+        {
+          "wrong": "De trein is gevertrokken.",
+          "right": "De trein is vertrokken.",
+          "why": "Verbs with ver- get no ge-."
+        },
+        {
+          "wrong": "Ik ben in Parijs gezijn.",
+          "right": "Ik ben in Parijs geweest.",
+          "why": "The participle of zijn is geweest."
+        }
+      ]
+    }
+  ],
+  "dialogue": {
+    "id": "d-main",
+    "title": "De trein is uitgevallen",
+    "setting": "Ali is at Utrecht Centraal and asks a member of station staff for help.",
+    "speakers": [
+      {
+        "name": "Medewerker",
+        "role": "station staff",
+        "voice": "female"
+      },
+      {
+        "name": "Ali",
+        "role": "traveller",
+        "voice": "male"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "Ali",
+        "nl": "Pardon, mag ik u iets vragen?",
+        "en": "Excuse me, may I ask you something?"
+      },
+      {
+        "speaker": "Medewerker",
+        "nl": "Natuurlijk. Wat is er gebeurd?",
+        "en": "Of course. What happened?"
+      },
+      {
+        "speaker": "Ali",
+        "nl": "Ik wil naar Amersfoort, maar mijn trein staat niet meer op het bord.",
+        "en": "I want to go to Amersfoort, but my train is no longer on the board."
+      },
+      {
+        "speaker": "Medewerker",
+        "nl": "De trein van kwart over negen is helaas uitgevallen.",
+        "en": "The quarter past nine train has unfortunately been cancelled."
+      },
+      {
+        "speaker": "Ali",
+        "nl": "O nee. Waarom?",
+        "en": "Oh no. Why?"
+      },
+      {
+        "speaker": "Medewerker",
+        "nl": "Er is een boom op het spoor gevallen.",
+        "en": "A tree has fallen on the track."
+      },
+      {
+        "speaker": "Ali",
+        "nl": "Ik heb om tien uur een afspraak. Kom ik nog op tijd?",
+        "en": "I have an appointment at ten. Will I still be on time?"
+      },
+      {
+        "speaker": "Medewerker",
+        "nl": "Ik denk het wel. Over vijf minuten vertrekt er een trein naar Amersfoort via Hilversum.",
+        "en": "I think so. In five minutes a train leaves for Amersfoort via Hilversum."
+      },
+      {
+        "speaker": "Ali",
+        "nl": "Moet ik overstappen?",
+        "en": "Do I have to change?"
+      },
+      {
+        "speaker": "Medewerker",
+        "nl": "Ja, in Hilversum. U stapt daar over op de trein naar Amersfoort.",
+        "en": "Yes, in Hilversum. There you change to the train to Amersfoort."
+      },
+      {
+        "speaker": "Ali",
+        "nl": "Van welk spoor vertrekt de eerste trein?",
+        "en": "Which track does the first train leave from?"
+      },
+      {
+        "speaker": "Medewerker",
+        "nl": "Van spoor vier. Hebt u al ingecheckt?",
+        "en": "Track four. Have you tapped in?"
+      },
+      {
+        "speaker": "Ali",
+        "nl": "Ja, ik ben al ingecheckt. Moet ik iets extra betalen?",
+        "en": "Yes, I'm already checked in. Do I have to pay extra?"
+      },
+      {
+        "speaker": "Medewerker",
+        "nl": "Nee hoor. U hebt een langere reis, maar u betaalt niet meer.",
+        "en": "No. Your journey is longer, but you don't pay more."
+      },
+      {
+        "speaker": "Ali",
+        "nl": "Fijn. Kan ik geld terugkrijgen voor de vertraging?",
+        "en": "Good. Can I get money back for the delay?"
+      },
+      {
+        "speaker": "Medewerker",
+        "nl": "Bij meer dan dertig minuten vertraging wel. Dat kunt u online aanvragen.",
+        "en": "For more than thirty minutes' delay, yes. You can apply for it online."
+      },
+      {
+        "speaker": "Ali",
+        "nl": "Duidelijk. Dank u wel!",
+        "en": "Clear. Thank you!"
+      },
+      {
+        "speaker": "Medewerker",
+        "nl": "Graag gedaan. Snel, uw trein komt er al aan.",
+        "en": "You're welcome. Quick, your train is arriving."
+      }
+    ],
+    "questions": [
+      {
+        "id": "dq1",
+        "question": "Why was Ali's train cancelled?",
+        "options": [
+          "The driver was ill",
+          "There was snow",
+          "A tree fell on the track"
+        ],
+        "correct": 2
+      },
+      {
+        "id": "dq2",
+        "question": "Where does Ali have to change?",
+        "options": [
+          "In Hilversum",
+          "In Utrecht",
+          "In Amersfoort"
+        ],
+        "correct": 0
+      },
+      {
+        "id": "dq3",
+        "question": "Does Ali have to pay extra?",
+        "options": [
+          "No",
+          "Only if he travels first class",
+          "Yes, a supplement"
+        ],
+        "correct": 0
+      },
+      {
+        "id": "dq4",
+        "question": "When can you get money back?",
+        "options": [
+          "With any delay",
+          "Never",
+          "With more than thirty minutes delay"
+        ],
+        "correct": 2
+      }
+    ]
+  },
+  "readings": [
+    {
+      "id": "r-mail",
+      "title": "Mail aan mevrouw De Vries",
+      "genre": "email",
+      "text": "Beste mevrouw De Vries,\n\nSorry dat ik vanochtend te laat op kantoor ben gekomen. Mijn reis is helemaal niet goed gegaan.\n\nIk ben op tijd van huis vertrokken en ik ben naar het station gefietst. Daar was de trein van kwart voor acht uitgevallen door een storing. Ik heb twintig minuten gewacht en daarna ben ik in een volle trein gestapt. In Amersfoort heb ik mijn overstap gemist. Toen ben ik met de bus verder gereisd. Helaas is de bus in de file terechtgekomen.\n\nUiteindelijk ben ik om kwart voor tien aangekomen. Ik heb u niet gebeld, omdat mijn telefoon leeg was.\n\nIk blijf vanmiddag een uur langer, zodat mijn werk toch af is. Is dat goed?\n\nMet vriendelijke groet,\nAli",
+      "questions": [
+        {
+          "id": "rq1",
+          "question": "How did Ali get to the station?",
+          "options": [
+            "By bike",
+            "By bus",
+            "On foot"
+          ],
+          "correct": 0
+        },
+        {
+          "id": "rq2",
+          "question": "What happened in Amersfoort?",
+          "options": [
+            "The train broke down",
+            "Ali missed the connection",
+            "Ali forgot the card"
+          ],
+          "correct": 1
+        },
+        {
+          "id": "rq3",
+          "question": "Why did Ali not phone?",
+          "options": [
+            "Ali forgot the number",
+            "The phone battery was empty",
+            "There was no signal"
+          ],
+          "correct": 1
+        },
+        {
+          "id": "rq4",
+          "question": "What does Ali offer?",
+          "options": [
+            "To work from home",
+            "To come earlier tomorrow",
+            "To stay an hour longer"
+          ],
+          "correct": 2
+        }
+      ],
+      "glossary": [
+        {
+          "nl": "kantoor",
+          "en": "office"
+        },
+        {
+          "nl": "helemaal niet",
+          "en": "not at all"
+        },
+        {
+          "nl": "volle",
+          "en": "full, crowded"
+        },
+        {
+          "nl": "gestapt",
+          "en": "stepped"
+        },
+        {
+          "nl": "file",
+          "en": "traffic jam"
+        },
+        {
+          "nl": "terechtgekomen",
+          "en": "ended up"
+        },
+        {
+          "nl": "uiteindelijk",
+          "en": "in the end"
+        },
+        {
+          "nl": "omdat",
+          "en": "because"
+        },
+        {
+          "nl": "leeg",
+          "en": "empty"
+        },
+        {
+          "nl": "zodat",
+          "en": "so that"
+        },
+        {
+          "nl": "af",
+          "en": "finished"
+        },
+        {
+          "nl": "vriendelijke groet",
+          "en": "kind regards"
+        },
+        {
+          "nl": "vanochtend",
+          "en": "this morning"
+        },
+        {
+          "nl": "vanmiddag",
+          "en": "this afternoon"
+        }
+      ]
+    },
+    {
+      "id": "r-ov",
+      "title": "Reizen met het openbaar vervoer",
+      "genre": "notice",
+      "text": "Reizen met de trein, bus, tram of metro\n\nIn Nederland checkt u in aan het begin van uw reis en checkt u uit aan het einde. Houd uw ov-chipkaart, bankpas of telefoon bij het paaltje of poortje. U hoort een piep en u ziet een groen lampje.\n\nBent u vergeten uit te checken? Dan betaalt u misschien te veel. U kunt dat geld later online terugvragen.\n\nGebruikt u een ov-chipkaart? Zorg dan voor genoeg saldo. In de trein hebt u minimaal twintig euro nodig. U kunt uw kaart opladen bij de automaat op het station.\n\nLet op: gebruik bij het uitchecken dezelfde kaart als bij het inchecken. Uw telefoon en uw bankpas zijn voor het systeem twee verschillende kaarten.\n\nReist u vaak buiten de spits? Met een abonnement krijgt u korting.",
+      "questions": [
+        {
+          "id": "oq1",
+          "question": "When do you check out?",
+          "options": [
+            "At the end of your journey",
+            "Only on the train",
+            "Only when you change phones"
+          ],
+          "correct": 0
+        },
+        {
+          "id": "oq2",
+          "question": "What if you forgot to check out?",
+          "options": [
+            "Your card is destroyed",
+            "You may pay too much and can ask for it back",
+            "You get a free journey"
+          ],
+          "correct": 1
+        },
+        {
+          "id": "oq3",
+          "question": "Which card must you check out with?",
+          "options": [
+            "Always your bank card",
+            "Any card you have",
+            "The same one you checked in with"
+          ],
+          "correct": 2
+        },
+        {
+          "id": "oq4",
+          "question": "How can you get a discount when travelling off-peak?",
+          "options": [
+            "With a subscription",
+            "By checking in twice",
+            "By buying at the machine"
+          ],
+          "correct": 0
+        }
+      ],
+      "glossary": [
+        {
+          "nl": "openbaar vervoer",
+          "en": "public transport"
+        },
+        {
+          "nl": "paaltje",
+          "en": "card reader post"
+        },
+        {
+          "nl": "poortje",
+          "en": "ticket gate"
+        },
+        {
+          "nl": "piep",
+          "en": "beep"
+        },
+        {
+          "nl": "bankpas",
+          "en": "bank card"
+        },
+        {
+          "nl": "terugvragen",
+          "en": "ask back"
+        },
+        {
+          "nl": "minimaal",
+          "en": "at least"
+        },
+        {
+          "nl": "nodig",
+          "en": "needed"
+        },
+        {
+          "nl": "dezelfde",
+          "en": "the same"
+        },
+        {
+          "nl": "verschillende",
+          "en": "different"
+        },
+        {
+          "nl": "spits",
+          "en": "rush hour"
+        },
+        {
+          "nl": "abonnement",
+          "en": "subscription"
+        },
+        {
+          "nl": "korting",
+          "en": "discount"
+        },
+        {
+          "nl": "zorg voor",
+          "en": "make sure you have"
+        },
+        {
+          "nl": "let op",
+          "en": "note, watch out"
+        }
+      ]
+    }
+  ],
+  "writing": [
+    {
+      "id": "w-late",
+      "prompt": "You arrived late because of public transport. Write a short message to your manager.",
+      "promptNl": "Schrijf een bericht aan je manager: je bent te laat gekomen.",
+      "register": "formal",
+      "minWords": 50,
+      "maxWords": 110,
+      "contentPoints": [
+        "Apologise for being late",
+        "Explain what happened with your journey",
+        "Say what time you arrived",
+        "Say how you will catch up"
+      ],
+      "modelAnswer": "Beste mevrouw De Vries,\n\nSorry dat ik vanochtend te laat ben gekomen. Ik ben op tijd van huis vertrokken, maar mijn trein is uitgevallen. Ik heb een halfuur op het station gewacht. Daarna ben ik met de bus gekomen. Om half tien ben ik op het werk aangekomen.\n\nIk werk vanmiddag een halfuur langer. Is dat goed?\n\nMet vriendelijke groet,\nAli",
+      "targetTags": [
+        "perfectZijn",
+        "participle",
+        "politeRegister"
+      ]
+    }
+  ],
+  "roleplay": {
+    "id": "rp-station",
+    "setting": "At the information desk of a station: your train has been cancelled.",
+    "learnerRole": "A traveller who needs to get to Amersfoort.",
+    "partnerRole": "A member of station staff.",
+    "goals": [
+      "Explain your problem politely",
+      "Ask which train to take and from which track",
+      "Ask about changing and money back"
+    ],
+    "script": [
+      {
+        "partner": "Goedemorgen. Kan ik u helpen?",
+        "partnerEn": "Good morning. Can I help you?",
+        "expected": [
+          "Ja, mijn trein is uitgevallen.",
+          "Ja, ik heb mijn trein gemist."
+        ],
+        "hintEn": "Say your train was cancelled or you missed it."
+      },
+      {
+        "partner": "Waar wilt u naartoe?",
+        "partnerEn": "Where do you want to go?",
+        "expected": [
+          "Ik wil naar Amersfoort.",
+          "Ik wil graag naar Amersfoort."
+        ],
+        "hintEn": "Say you want to go to Amersfoort."
+      },
+      {
+        "partner": "U kunt via Hilversum reizen.",
+        "partnerEn": "You can travel via Hilversum.",
+        "expected": [
+          "Moet ik overstappen?",
+          "Moet ik dan overstappen?"
+        ],
+        "hintEn": "Ask whether you have to change."
+      },
+      {
+        "partner": "Ja, in Hilversum.",
+        "partnerEn": "Yes, in Hilversum.",
+        "expected": [
+          "Van welk spoor vertrekt de trein?",
+          "Van welk spoor vertrekt hij?"
+        ],
+        "hintEn": "Ask which track."
+      },
+      {
+        "partner": "Van spoor vier. Hebt u al ingecheckt?",
+        "partnerEn": "Track four. Have you tapped in?",
+        "expected": [
+          "Ja, ik heb al ingecheckt.",
+          "Ja, ik ben al ingecheckt.",
+          "Nee, nog niet."
+        ],
+        "hintEn": "Say yes or not yet."
+      },
+      {
+        "partner": "Uw trein komt over vijf minuten.",
+        "partnerEn": "Your train arrives in five minutes.",
+        "expected": [
+          "Kom ik nog op tijd in Amersfoort?",
+          "Hoe laat kom ik aan?"
+        ],
+        "hintEn": "Ask about your arrival."
+      },
+      {
+        "partner": "U komt om tien voor tien aan.",
+        "partnerEn": "You arrive at ten to ten.",
+        "expected": [
+          "Dank u wel!",
+          "Fijn, dank u wel voor uw hulp."
+        ],
+        "hintEn": "Thank the staff member."
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "id": "x01",
+      "kind": "listenChoose",
+      "skill": "listening",
+      "tags": [
+        "perfectZijn"
+      ],
+      "prompt": "Listen and answer the question.",
+      "audioText": "De trein van kwart over negen is helaas uitgevallen.",
+      "question": "What happened to the train?",
+      "options": [
+        "It left early",
+        "It was cancelled",
+        "It was ten minutes late"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "x02",
+      "kind": "dialogueComplete",
+      "skill": "speaking",
+      "tags": [
+        "perfectZijn"
+      ],
+      "prompt": "Say the missing line.",
+      "lines": [
+        {
+          "speaker": "Medewerker",
+          "nl": "Wat is er gebeurd?"
+        },
+        {
+          "speaker": "Ali",
+          "nl": "___"
+        },
+        {
+          "speaker": "Medewerker",
+          "nl": "Dan neemt u de volgende trein."
+        }
+      ],
+      "gapIndex": 1,
+      "answers": [
+        "Mijn trein is uitgevallen.",
+        "Ik heb mijn trein gemist.",
+        "De trein is uitgevallen."
+      ]
+    },
+    {
+      "id": "x03",
+      "kind": "multipleChoice",
+      "skill": "reading",
+      "tags": [
+        "perfectZijn"
+      ],
+      "prompt": "Choose the best answer.",
+      "question": "\"Er is een boom op het spoor gevallen.\" What is the problem?",
+      "options": [
+        "Someone fell on the platform.",
+        "A tree is lying on the track.",
+        "A boat is on the track."
+      ],
+      "correct": 1
+    },
+    {
+      "id": "x04",
+      "kind": "gapFill",
+      "skill": "grammar",
+      "tags": [
+        "perfectZijn"
+      ],
+      "prompt": "Fill in the gap.",
+      "text": "Er ___ een boom op het spoor gevallen.",
+      "gaps": [
+        [
+          "is"
+        ]
+      ]
+    },
+    {
+      "id": "x05",
+      "kind": "dictation",
+      "skill": "listening",
+      "tags": [
+        "perfectZijn"
+      ],
+      "prompt": "Listen and type what you hear.",
+      "audioText": "Wat is er gebeurd?",
+      "answers": [
+        "Wat is er gebeurd?"
+      ]
+    },
+    {
+      "id": "x06",
+      "kind": "shadowing",
+      "skill": "speaking",
+      "tags": [
+        "perfectZijn"
+      ],
+      "prompt": "Listen, then repeat the sentence aloud.",
+      "text": "Van welk spoor vertrekt de trein naar Amersfoort?",
+      "en": "Which track does the train to Amersfoort leave from?",
+      "focus": "w in \"welk\"; oo in \"spoor\""
+    },
+    {
+      "id": "x07",
+      "kind": "gapFill",
+      "skill": "reading",
+      "tags": [
+        "wordChoice"
+      ],
+      "prompt": "Fill in the right word.",
+      "text": "De trein heeft tien minuten ___.",
+      "gaps": [
+        [
+          "vertraging"
+        ]
+      ]
+    },
+    {
+      "id": "x08",
+      "kind": "gapFill",
+      "skill": "reading",
+      "tags": [
+        "wordChoice"
+      ],
+      "prompt": "Fill in the right word.",
+      "text": "Ik kan niet inchecken: er staat niet genoeg ___ op mijn kaart.",
+      "gaps": [
+        [
+          "saldo",
+          "geld"
+        ]
+      ]
+    },
+    {
+      "id": "x09",
+      "kind": "multipleChoice",
+      "skill": "reading",
+      "tags": [
+        "wordChoice"
+      ],
+      "prompt": "Choose the best answer.",
+      "question": "You get off the bus. Which verb do you use?",
+      "options": [
+        "uitstappen",
+        "opladen",
+        "instappen"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "x10",
+      "kind": "multipleChoice",
+      "skill": "reading",
+      "tags": [
+        "wordChoice"
+      ],
+      "prompt": "Choose the best answer.",
+      "question": "Where do you wait for the bus?",
+      "options": [
+        "bij de halte",
+        "op het spoor",
+        "in de automaat"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "x11",
+      "kind": "translate",
+      "skill": "writing",
+      "tags": [
+        "wordChoice"
+      ],
+      "prompt": "Translate into Dutch.",
+      "en": "I missed the bus.",
+      "answers": [
+        "Ik heb de bus gemist."
+      ]
+    },
+    {
+      "id": "x12",
+      "kind": "listenChoose",
+      "skill": "listening",
+      "tags": [
+        "perfectZijn"
+      ],
+      "prompt": "Listen and answer the question.",
+      "audioText": "Ik ben in Amersfoort overgestapt op de bus.",
+      "question": "What did the speaker do in Amersfoort?",
+      "options": [
+        "Got on a tram",
+        "Missed a bus",
+        "Changed to a bus"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "x13",
+      "kind": "dictation",
+      "skill": "listening",
+      "tags": [
+        "wordChoice"
+      ],
+      "prompt": "Listen and type what you hear.",
+      "audioText": "Vergeet niet uit te checken.",
+      "answers": [
+        "Vergeet niet uit te checken."
+      ]
+    },
+    {
+      "id": "x14",
+      "kind": "minimalPair",
+      "skill": "listening",
+      "tags": [
+        "pronunciation"
+      ],
+      "prompt": "Which word do you hear?",
+      "pair": [
+        "bom",
+        "boom"
+      ],
+      "say": 1,
+      "focus": "short o versus long oo"
+    },
+    {
+      "id": "x15",
+      "kind": "minimalPair",
+      "skill": "listening",
+      "tags": [
+        "pronunciation"
+      ],
+      "prompt": "Which word do you hear?",
+      "pair": [
+        "reis",
+        "ruis"
+      ],
+      "say": 0,
+      "focus": "ei versus ui"
+    },
+    {
+      "id": "x16",
+      "kind": "minimalPair",
+      "skill": "listening",
+      "tags": [
+        "pronunciation"
+      ],
+      "prompt": "Which word do you hear?",
+      "pair": [
+        "vol",
+        "wol"
+      ],
+      "say": 0,
+      "focus": "v versus w"
+    },
+    {
+      "id": "x17",
+      "kind": "shadowing",
+      "skill": "speaking",
+      "tags": [
+        "wordChoice"
+      ],
+      "prompt": "Listen, then repeat the sentence aloud.",
+      "text": "Vergeet niet in en uit te checken met dezelfde kaart.",
+      "en": "Don't forget to tap in and out with the same card.",
+      "focus": "ui in \"uit\"; sj sound in \"checken\""
+    },
+    {
+      "id": "x18",
+      "kind": "conjugate",
+      "skill": "grammar",
+      "tags": [
+        "perfectZijn",
+        "participle"
+      ],
+      "prompt": "Give the perfect form of \"vertrekken\" for \"de trein\".",
+      "verb": "vertrekken",
+      "subject": "de trein",
+      "tense": "perfect",
+      "answers": [
+        "is vertrokken",
+        "de trein is vertrokken"
+      ]
+    },
+    {
+      "id": "x19",
+      "kind": "conjugate",
+      "skill": "grammar",
+      "tags": [
+        "perfectZijn",
+        "participle"
+      ],
+      "prompt": "Give the perfect form of \"aankomen\" for \"wij\".",
+      "verb": "aankomen",
+      "subject": "wij",
+      "tense": "perfect",
+      "answers": [
+        "zijn aangekomen",
+        "wij zijn aangekomen"
+      ]
+    },
+    {
+      "id": "x20",
+      "kind": "conjugate",
+      "skill": "grammar",
+      "tags": [
+        "perfectZijn",
+        "participle"
+      ],
+      "prompt": "Give the perfect form of \"blijven\" for \"ik\".",
+      "verb": "blijven",
+      "subject": "ik",
+      "tense": "perfect",
+      "answers": [
+        "ben gebleven",
+        "ik ben gebleven"
+      ]
+    },
+    {
+      "id": "x21",
+      "kind": "conjugate",
+      "skill": "grammar",
+      "tags": [
+        "perfectZijn",
+        "participle"
+      ],
+      "prompt": "Give the perfect form of \"uitstappen\" for \"Sara\".",
+      "verb": "uitstappen",
+      "subject": "Sara",
+      "tense": "perfect",
+      "answers": [
+        "is uitgestapt",
+        "Sara is uitgestapt"
+      ]
+    },
+    {
+      "id": "x22",
+      "kind": "conjugate",
+      "skill": "grammar",
+      "tags": [
+        "perfectHebben",
+        "participle"
+      ],
+      "prompt": "Give the perfect form of \"opladen\" for \"jij\".",
+      "verb": "opladen",
+      "subject": "jij",
+      "tense": "perfect",
+      "answers": [
+        "hebt opgeladen",
+        "jij hebt opgeladen",
+        "je hebt opgeladen"
+      ]
+    },
+    {
+      "id": "x23",
+      "kind": "conjugate",
+      "skill": "grammar",
+      "tags": [
+        "perfectZijn",
+        "participle"
+      ],
+      "prompt": "Give the perfect form of \"gaan\" for \"Ali\".",
+      "verb": "gaan",
+      "subject": "Ali",
+      "tense": "perfect",
+      "answers": [
+        "is gegaan",
+        "Ali is gegaan"
+      ]
+    },
+    {
+      "id": "x24",
+      "kind": "conjugate",
+      "skill": "grammar",
+      "tags": [
+        "perfectZijn",
+        "participle"
+      ],
+      "prompt": "Give the perfect form of \"zijn\" for \"ik\".",
+      "verb": "zijn",
+      "subject": "ik",
+      "tense": "perfect",
+      "answers": [
+        "ben geweest",
+        "ik ben geweest"
+      ]
+    },
+    {
+      "id": "x25",
+      "kind": "gapFill",
+      "skill": "grammar",
+      "tags": [
+        "perfectZijn"
+      ],
+      "prompt": "Fill in the gap.",
+      "text": "Ik ___ met de trein naar Den Haag gegaan.",
+      "gaps": [
+        [
+          "ben"
+        ]
+      ]
+    },
+    {
+      "id": "x26",
+      "kind": "gapFill",
+      "skill": "grammar",
+      "tags": [
+        "perfectHebben"
+      ],
+      "prompt": "Fill in the gap.",
+      "text": "Wij ___ een halfuur op het perron gewacht.",
+      "gaps": [
+        [
+          "hebben"
+        ]
+      ]
+    },
+    {
+      "id": "x27",
+      "kind": "gapFill",
+      "skill": "grammar",
+      "tags": [
+        "perfectZijn"
+      ],
+      "prompt": "Fill in the gap.",
+      "text": "De les ___ al begonnen.",
+      "gaps": [
+        [
+          "is"
+        ]
+      ]
+    },
+    {
+      "id": "x28",
+      "kind": "gapFill",
+      "skill": "grammar",
+      "tags": [
+        "perfectZijn",
+        "perfectHebben"
+      ],
+      "prompt": "Fill in the gap.",
+      "text": "Ik ___ mijn bus gemist en daarom ___ ik te laat gekomen.",
+      "gaps": [
+        [
+          "heb"
+        ],
+        [
+          "ben"
+        ]
+      ]
+    },
+    {
+      "id": "x29",
+      "kind": "gapFill",
+      "skill": "grammar",
+      "tags": [
+        "participle"
+      ],
+      "prompt": "Fill in the gap.",
+      "text": "Wij zijn de hele avond thuis ___. (blijven)",
+      "gaps": [
+        [
+          "gebleven"
+        ]
+      ]
+    },
+    {
+      "id": "x30",
+      "kind": "gapFill",
+      "skill": "grammar",
+      "tags": [
+        "participle"
+      ],
+      "prompt": "Fill in the gap.",
+      "text": "De conducteur heeft mijn kaart niet ___. (vinden)",
+      "gaps": [
+        [
+          "gevonden"
+        ]
+      ]
+    },
+    {
+      "id": "x31",
+      "kind": "gapFill",
+      "skill": "grammar",
+      "tags": [
+        "participle"
+      ],
+      "prompt": "Fill in the gap.",
+      "text": "Mijn man heeft me naar het station ___. (brengen)",
+      "gaps": [
+        [
+          "gebracht"
+        ]
+      ]
+    },
+    {
+      "id": "x32",
+      "kind": "gapFill",
+      "skill": "grammar",
+      "tags": [
+        "perfectZijn"
+      ],
+      "prompt": "Fill in the gap.",
+      "text": "Sara ___ naar haar werk gefietst.",
+      "gaps": [
+        [
+          "is"
+        ]
+      ]
+    },
+    {
+      "id": "x33",
+      "kind": "gapFill",
+      "skill": "grammar",
+      "tags": [
+        "perfectHebben"
+      ],
+      "prompt": "Fill in the gap.",
+      "text": "Zondag ___ we drie uur gefietst.",
+      "gaps": [
+        [
+          "hebben"
+        ]
+      ]
+    },
+    {
+      "id": "x34",
+      "kind": "wordOrder",
+      "skill": "grammar",
+      "tags": [
+        "perfectZijn"
+      ],
+      "prompt": "Put the words in the right order.",
+      "tiles": [
+        "al",
+        "is",
+        "De",
+        "trein",
+        "vertrokken."
+      ],
+      "en": "The train has already left.",
+      "answers": [
+        "De trein is al vertrokken."
+      ]
+    },
+    {
+      "id": "x35",
+      "kind": "wordOrder",
+      "skill": "grammar",
+      "tags": [
+        "perfectZijn",
+        "inversion"
+      ],
+      "prompt": "Put the words in the right order.",
+      "tiles": [
+        "zijn",
+        "uur",
+        "negen",
+        "aangekomen.",
+        "om",
+        "we"
+      ],
+      "en": "We arrived at nine o'clock.",
+      "answers": [
+        "We zijn om negen uur aangekomen.",
+        "Om negen uur zijn we aangekomen."
+      ]
+    },
+    {
+      "id": "x36",
+      "kind": "wordOrder",
+      "skill": "grammar",
+      "tags": [
+        "perfectZijn",
+        "questions"
+      ],
+      "prompt": "Put the words in the right order.",
+      "tiles": [
+        "Waar",
+        "overgestapt?",
+        "ben",
+        "je"
+      ],
+      "en": "Where did you change?",
+      "answers": [
+        "Waar ben je overgestapt?"
+      ]
+    },
+    {
+      "id": "x37",
+      "kind": "wordOrder",
+      "skill": "grammar",
+      "tags": [
+        "perfectZijn",
+        "inversion"
+      ],
+      "prompt": "Put the words in the right order.",
+      "tiles": [
+        "station",
+        "het",
+        "naar",
+        "gisteren",
+        "ben",
+        "ik",
+        "gelopen."
+      ],
+      "en": "Yesterday I walked to the station.",
+      "answers": [
+        "Gisteren ben ik naar het station gelopen.",
+        "Ik ben gisteren naar het station gelopen."
+      ]
+    },
+    {
+      "id": "x38",
+      "kind": "wordOrder",
+      "skill": "grammar",
+      "tags": [
+        "perfectHebben"
+      ],
+      "prompt": "Put the words in the right order.",
+      "tiles": [
+        "heb",
+        "mijn",
+        "op",
+        "het",
+        "kaart",
+        "opgeladen.",
+        "station",
+        "ik"
+      ],
+      "en": "I topped up my card at the station.",
+      "answers": [
+        "Ik heb mijn kaart op het station opgeladen.",
+        "Ik heb op het station mijn kaart opgeladen.",
+        "Op het station heb ik mijn kaart opgeladen."
+      ]
+    },
+    {
+      "id": "x39",
+      "kind": "wordOrder",
+      "skill": "grammar",
+      "tags": [
+        "perfectZijn",
+        "questions"
+      ],
+      "prompt": "Put the words in the right order.",
+      "tiles": [
+        "Ben",
+        "geweest?",
+        "Zeeland",
+        "eens",
+        "wel",
+        "je",
+        "in"
+      ],
+      "en": "Have you ever been to Zeeland?",
+      "answers": [
+        "Ben je wel eens in Zeeland geweest?"
+      ]
+    },
+    {
+      "id": "x40",
+      "kind": "wordOrder",
+      "skill": "grammar",
+      "tags": [
+        "perfectZijn"
+      ],
+      "prompt": "Put the words in the right order.",
+      "tiles": [
+        "in",
+        "Ze",
+        "gestapt.",
+        "trein",
+        "de",
+        "is",
+        "verkeerde"
+      ],
+      "en": "She got on the wrong train.",
+      "answers": [
+        "Ze is in de verkeerde trein gestapt."
+      ]
+    },
+    {
+      "id": "x41",
+      "kind": "wordOrder",
+      "skill": "grammar",
+      "tags": [
+        "perfectZijn"
+      ],
+      "prompt": "Put the words in the right order.",
+      "tiles": [
+        "is",
+        "gekomen.",
+        "niet",
+        "bus",
+        "helaas",
+        "de"
+      ],
+      "en": "Unfortunately the bus did not come.",
+      "answers": [
+        "Helaas is de bus niet gekomen.",
+        "De bus is helaas niet gekomen."
+      ]
+    },
+    {
+      "id": "x42",
+      "kind": "transform",
+      "skill": "grammar",
+      "tags": [
+        "perfectZijn",
+        "participle"
+      ],
+      "prompt": "Put the sentence in the perfect tense.",
+      "source": "De bus komt te laat.",
+      "answers": [
+        "De bus is te laat gekomen."
+      ]
+    },
+    {
+      "id": "x43",
+      "kind": "transform",
+      "skill": "grammar",
+      "tags": [
+        "perfectZijn",
+        "participle"
+      ],
+      "prompt": "Put the sentence in the perfect tense.",
+      "source": "Wij stappen in Utrecht uit.",
+      "answers": [
+        "Wij zijn in Utrecht uitgestapt.",
+        "We zijn in Utrecht uitgestapt."
+      ]
+    },
+    {
+      "id": "x44",
+      "kind": "transform",
+      "skill": "grammar",
+      "tags": [
+        "perfectHebben",
+        "participle"
+      ],
+      "prompt": "Put the sentence in the perfect tense.",
+      "source": "Ik mis de trein.",
+      "answers": [
+        "Ik heb de trein gemist."
+      ]
+    },
+    {
+      "id": "x45",
+      "kind": "transform",
+      "skill": "grammar",
+      "tags": [
+        "perfectZijn",
+        "inversion"
+      ],
+      "prompt": "Start the sentence with \"Vanochtend\".",
+      "source": "Er is een boom op het spoor gevallen.",
+      "answers": [
+        "Vanochtend is er een boom op het spoor gevallen."
+      ]
+    },
+    {
+      "id": "x46",
+      "kind": "transform",
+      "skill": "grammar",
+      "tags": [
+        "perfectZijn",
+        "participle"
+      ],
+      "prompt": "Put the sentence in the perfect tense.",
+      "source": "De trein valt uit.",
+      "answers": [
+        "De trein is uitgevallen."
+      ]
+    },
+    {
+      "id": "x47",
+      "kind": "errorSpot",
+      "skill": "grammar",
+      "tags": [
+        "perfectZijn"
+      ],
+      "prompt": "One part of this sentence is wrong. Type the correct sentence.",
+      "sentence": "Ik heb gisteren naar Rotterdam gegaan.",
+      "wrong": "heb",
+      "why": "gaan takes zijn.",
+      "answers": [
+        "Ik ben gisteren naar Rotterdam gegaan."
+      ]
+    },
+    {
+      "id": "x48",
+      "kind": "errorSpot",
+      "skill": "grammar",
+      "tags": [
+        "perfectHebben"
+      ],
+      "prompt": "One part of this sentence is wrong. Type the correct sentence.",
+      "sentence": "Sara is de bus gemist.",
+      "wrong": "is",
+      "why": "missen takes hebben.",
+      "answers": [
+        "Sara heeft de bus gemist."
+      ]
+    },
+    {
+      "id": "x49",
+      "kind": "errorSpot",
+      "skill": "grammar",
+      "tags": [
+        "participle"
+      ],
+      "prompt": "One part of this sentence is wrong. Type the correct sentence.",
+      "sentence": "De trein is om acht uur geaankomen.",
+      "wrong": "geaankomen",
+      "why": "The participle of aankomen is aangekomen.",
+      "answers": [
+        "De trein is om acht uur aangekomen."
+      ]
+    },
+    {
+      "id": "x50",
+      "kind": "errorSpot",
+      "skill": "grammar",
+      "tags": [
+        "perfectZijn"
+      ],
+      "prompt": "One part of this sentence is wrong. Type the correct sentence.",
+      "sentence": "De film heeft al begonnen.",
+      "wrong": "heeft",
+      "why": "beginnen takes zijn.",
+      "answers": [
+        "De film is al begonnen."
+      ]
+    },
+    {
+      "id": "x51",
+      "kind": "errorSpot",
+      "skill": "grammar",
+      "tags": [
+        "participle"
+      ],
+      "prompt": "One part of this sentence is wrong. Type the correct sentence.",
+      "sentence": "Hij is de hele dag thuis geblijven.",
+      "wrong": "geblijven",
+      "why": "blijven is strong: gebleven.",
+      "answers": [
+        "Hij is de hele dag thuis gebleven."
+      ]
+    },
+    {
+      "id": "x52",
+      "kind": "errorSpot",
+      "skill": "grammar",
+      "tags": [
+        "reflexive",
+        "perfectZijn"
+      ],
+      "prompt": "One part of this sentence is wrong. Type the correct sentence.",
+      "sentence": "We zijn laat vertrokken, dus ik moet zich haasten.",
+      "wrong": "zich",
+      "why": "Earlier grammar: the reflexive pronoun that goes with ik is me.",
+      "answers": [
+        "We zijn laat vertrokken, dus ik moet me haasten.",
+        "We zijn laat vertrokken, dus ik moet mij haasten."
+      ]
+    },
+    {
+      "id": "x53",
+      "kind": "listenChoose",
+      "skill": "listening",
+      "tags": [
+        "perfectZijn"
+      ],
+      "prompt": "Listen and answer the question.",
+      "audioText": "Dames en heren, door een storing is de trein van tien uur uitgevallen.",
+      "question": "What does the announcement say?",
+      "options": [
+        "The ten o'clock train is cancelled",
+        "The ten o'clock train is delayed",
+        "The track has changed"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "x54",
+      "kind": "listenChoose",
+      "skill": "listening",
+      "tags": [
+        "perfectZijn",
+        "perfectHebben"
+      ],
+      "prompt": "Listen and answer the question.",
+      "audioText": "Ik ben te laat vertrokken en toen heb ik de bus gemist.",
+      "question": "Why was there a problem?",
+      "options": [
+        "The bus left too early",
+        "The speaker left too late",
+        "The speaker forgot the card"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "x55",
+      "kind": "listenChoose",
+      "skill": "listening",
+      "tags": [
+        "perfectHebben"
+      ],
+      "prompt": "Listen and answer the question.",
+      "audioText": "Uw saldo is te laag. Laad uw kaart op bij de automaat.",
+      "question": "What should you do?",
+      "options": [
+        "Check out again",
+        "Top up your card",
+        "Buy a new card"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "x56",
+      "kind": "dictation",
+      "skill": "listening",
+      "tags": [
+        "perfectZijn"
+      ],
+      "prompt": "Listen and type what you hear.",
+      "audioText": "De trein is net vertrokken.",
+      "answers": [
+        "De trein is net vertrokken."
+      ]
+    },
+    {
+      "id": "x57",
+      "kind": "dictation",
+      "skill": "listening",
+      "tags": [
+        "perfectZijn"
+      ],
+      "prompt": "Listen and type what you hear.",
+      "audioText": "Ik ben met de bus gekomen.",
+      "answers": [
+        "Ik ben met de bus gekomen."
+      ]
+    },
+    {
+      "id": "x58",
+      "kind": "multipleChoice",
+      "skill": "reading",
+      "tags": [
+        "perfectZijn"
+      ],
+      "prompt": "Choose the best answer.",
+      "question": "Ali writes: \"De bus is in de file terechtgekomen.\" What happened?",
+      "options": [
+        "Ali got off the bus too early.",
+        "The bus broke down.",
+        "The bus got stuck in traffic."
+      ],
+      "correct": 2
+    },
+    {
+      "id": "x59",
+      "kind": "translate",
+      "skill": "writing",
+      "tags": [
+        "perfectZijn",
+        "participle"
+      ],
+      "prompt": "Translate into Dutch.",
+      "en": "The train has left.",
+      "answers": [
+        "De trein is vertrokken."
+      ]
+    },
+    {
+      "id": "x60",
+      "kind": "translate",
+      "skill": "writing",
+      "tags": [
+        "perfectZijn",
+        "participle"
+      ],
+      "prompt": "Translate into Dutch.",
+      "en": "What happened?",
+      "answers": [
+        "Wat is er gebeurd?"
+      ]
+    },
+    {
+      "id": "x61",
+      "kind": "translate",
+      "skill": "writing",
+      "tags": [
+        "perfectZijn",
+        "participle"
+      ],
+      "prompt": "Translate into Dutch.",
+      "en": "I came by bus.",
+      "answers": [
+        "Ik ben met de bus gekomen."
+      ]
+    },
+    {
+      "id": "x62",
+      "kind": "translate",
+      "skill": "writing",
+      "tags": [
+        "perfectZijn",
+        "perfectHebben"
+      ],
+      "prompt": "Translate into Dutch.",
+      "en": "I have forgotten my card.",
+      "answers": [
+        "Ik ben mijn kaart vergeten.",
+        "Ik ben mijn pas vergeten.",
+        "Ik heb mijn kaart vergeten."
+      ]
+    },
+    {
+      "id": "x63",
+      "kind": "translate",
+      "skill": "writing",
+      "tags": [
+        "perfectZijn",
+        "participle"
+      ],
+      "prompt": "Translate into Dutch.",
+      "en": "We changed trains in Amersfoort.",
+      "answers": [
+        "We zijn in Amersfoort overgestapt.",
+        "Wij zijn in Amersfoort overgestapt.",
+        "In Amersfoort zijn we overgestapt.",
+        "In Amersfoort zijn wij overgestapt."
+      ]
+    },
+    {
+      "id": "x64",
+      "kind": "translate",
+      "skill": "writing",
+      "tags": [
+        "perfectHebben"
+      ],
+      "prompt": "Translate into Dutch.",
+      "en": "Did you check in?",
+      "answers": [
+        "Heb je ingecheckt?",
+        "Heb jij ingecheckt?",
+        "Hebt u ingecheckt?",
+        "Heeft u ingecheckt?",
+        "Ben je ingecheckt?",
+        "Bent u ingecheckt?"
+      ]
+    },
+    {
+      "id": "x65",
+      "kind": "speakAnswer",
+      "skill": "speaking",
+      "tags": [
+        "perfectZijn"
+      ],
+      "prompt": "Answer the question aloud in a full sentence.",
+      "question": "Hoe ben je vandaag naar je werk gegaan?",
+      "questionEn": "How did you get to work today?",
+      "answers": [
+        "Ik ben met de fiets gegaan.",
+        "Ik ben met de trein gegaan."
+      ]
+    },
+    {
+      "id": "x66",
+      "kind": "speakAnswer",
+      "skill": "speaking",
+      "tags": [
+        "perfectZijn"
+      ],
+      "prompt": "Answer the question aloud in a full sentence.",
+      "question": "Hoe laat ben je thuisgekomen?",
+      "questionEn": "What time did you get home?",
+      "answers": [
+        "Ik ben om zes uur thuisgekomen.",
+        "Ik ben om half zeven thuisgekomen."
+      ]
+    },
+    {
+      "id": "x67",
+      "kind": "speakAnswer",
+      "skill": "speaking",
+      "tags": [
+        "perfectZijn"
+      ],
+      "prompt": "Answer the question aloud in a full sentence.",
+      "question": "Ben je wel eens in Maastricht geweest?",
+      "questionEn": "Have you ever been to Maastricht?",
+      "answers": [
+        "Ja, ik ben in Maastricht geweest.",
+        "Nee, ik ben nog nooit in Maastricht geweest."
+      ]
+    },
+    {
+      "id": "x68",
+      "kind": "speakAnswer",
+      "skill": "speaking",
+      "tags": [
+        "perfectHebben"
+      ],
+      "prompt": "Answer the question aloud in a full sentence.",
+      "question": "Heb je wel eens de trein gemist?",
+      "questionEn": "Have you ever missed the train?",
+      "answers": [
+        "Ja, ik heb wel eens de trein gemist.",
+        "Nee, ik heb nog nooit de trein gemist."
+      ]
+    },
+    {
+      "id": "x69",
+      "kind": "dialogueComplete",
+      "skill": "speaking",
+      "tags": [
+        "perfectZijn"
+      ],
+      "prompt": "Say the missing line.",
+      "lines": [
+        {
+          "speaker": "Sara",
+          "nl": "Waarom ben je zo laat?"
+        },
+        {
+          "speaker": "Ali",
+          "nl": "___"
+        },
+        {
+          "speaker": "Sara",
+          "nl": "Wat vervelend!"
+        }
+      ],
+      "gapIndex": 1,
+      "answers": [
+        "Mijn trein is uitgevallen.",
+        "De bus is niet gekomen.",
+        "Ik heb de trein gemist."
+      ]
+    },
+    {
+      "id": "x70",
+      "kind": "dialogueComplete",
+      "skill": "speaking",
+      "tags": [
+        "questions",
+        "perfectZijn"
+      ],
+      "prompt": "Say the missing line.",
+      "lines": [
+        {
+          "speaker": "Ali",
+          "nl": "___"
+        },
+        {
+          "speaker": "Medewerker",
+          "nl": "Van spoor vier."
+        },
+        {
+          "speaker": "Ali",
+          "nl": "Dank u wel."
+        }
+      ],
+      "gapIndex": 0,
+      "answers": [
+        "Van welk spoor vertrekt de trein?",
+        "Van welk spoor vertrekt de trein naar Amersfoort?",
+        "Van welk spoor vertrekt mijn trein?"
+      ]
+    },
+    {
+      "id": "x71",
+      "kind": "shadowing",
+      "skill": "speaking",
+      "tags": [
+        "perfectZijn"
+      ],
+      "prompt": "Listen, then repeat the sentence aloud.",
+      "text": "Ik ben op tijd vertrokken, maar ik ben toch te laat gekomen.",
+      "en": "I left on time, but I still arrived late.",
+      "focus": "ij in \"tijd\"; final -en softly"
+    },
+    {
+      "id": "x72",
+      "kind": "shadowing",
+      "skill": "speaking",
+      "tags": [
+        "perfectZijn"
+      ],
+      "prompt": "Listen, then repeat the sentence aloud.",
+      "text": "Er is een boom op het spoor gevallen.",
+      "en": "A tree has fallen on the track.",
+      "focus": "long oo in \"boom\" and \"spoor\""
+    },
+    {
+      "id": "x73",
+      "kind": "gapFill",
+      "skill": "grammar",
+      "tags": [
+        "perfectHebben"
+      ],
+      "prompt": "Fill in the gap.",
+      "text": "Zaterdag ___ we de hele dag in de tuin gewerkt.",
+      "gaps": [
+        [
+          "hebben"
+        ]
+      ]
+    },
+    {
+      "id": "x74",
+      "kind": "conjugate",
+      "skill": "grammar",
+      "tags": [
+        "perfectHebben",
+        "participle"
+      ],
+      "prompt": "Give the perfect form of \"koken\" for \"Ali\".",
+      "verb": "koken",
+      "subject": "Ali",
+      "tense": "perfect",
+      "answers": [
+        "heeft gekookt",
+        "Ali heeft gekookt"
+      ]
+    },
+    {
+      "id": "x75",
+      "kind": "transform",
+      "skill": "grammar",
+      "tags": [
+        "modalInf"
+      ],
+      "prompt": "Add \"moeten\" to the sentence.",
+      "source": "Ik stap in Hilversum over.",
+      "answers": [
+        "Ik moet in Hilversum overstappen."
+      ]
+    },
+    {
+      "id": "x76",
+      "kind": "wordOrder",
+      "skill": "grammar",
+      "tags": [
+        "modalInf"
+      ],
+      "prompt": "Put the words in the right order.",
+      "tiles": [
+        "kaart",
+        "kunt",
+        "uw",
+        "u",
+        "opladen.",
+        "hier"
+      ],
+      "en": "You can top up your card here.",
+      "answers": [
+        "U kunt hier uw kaart opladen.",
+        "Hier kunt u uw kaart opladen."
+      ]
+    },
+    {
+      "id": "x77",
+      "kind": "errorSpot",
+      "skill": "grammar",
+      "tags": [
+        "v2",
+        "inversion"
+      ],
+      "prompt": "One part of this sentence is wrong. Type the correct sentence.",
+      "sentence": "Morgen ik ga met de trein naar Leiden.",
+      "wrong": "ik ga",
+      "why": "The verb must be second.",
+      "answers": [
+        "Morgen ga ik met de trein naar Leiden."
+      ]
+    },
+    {
+      "id": "x78",
+      "kind": "multipleChoice",
+      "skill": "reading",
+      "tags": [
+        "perfectZijn"
+      ],
+      "prompt": "Choose the best answer.",
+      "question": "Which sentence is correct?",
+      "options": [
+        "Ik heb naar huis gefietst.",
+        "Ik ben gefietst naar huis heb.",
+        "Ik ben naar huis gefietst."
+      ],
+      "correct": 2
+    }
+  ],
+  "unitTest": [
+    "x01",
+    "x04",
+    "x11",
+    "x18",
+    "x19",
+    "x25",
+    "x28",
+    "x31",
+    "x34",
+    "x35",
+    "x42",
+    "x47",
+    "x50",
+    "x53",
+    "x56",
+    "x59",
+    "x65",
+    "x78"
+  ],
+  "lessons": [
+    {
+      "id": "les-1",
+      "type": "dialogue",
+      "title": "At the station",
+      "estMinutes": 12,
+      "steps": [
+        "d-main",
+        "x01",
+        "x02",
+        "x03",
+        "x04",
+        "x05",
+        "x06"
+      ]
+    },
+    {
+      "id": "les-2",
+      "type": "words",
+      "title": "Transport words",
+      "estMinutes": 10,
+      "steps": [
+        "x07",
+        "x08",
+        "x09",
+        "x10",
+        "x11",
+        "x12",
+        "x13",
+        "x14",
+        "x15",
+        "x16",
+        "x17"
+      ]
+    },
+    {
+      "id": "les-3",
+      "type": "grammar",
+      "title": "zijn or hebben?",
+      "estMinutes": 15,
+      "steps": [
+        "g-zijn",
+        "g-irregular",
+        "x18",
+        "x19",
+        "x20",
+        "x21",
+        "x22",
+        "x23",
+        "x24",
+        "x25",
+        "x26",
+        "x27",
+        "x28",
+        "x29",
+        "x30",
+        "x31",
+        "x32",
+        "x33",
+        "x34",
+        "x35",
+        "x36",
+        "x37",
+        "x38",
+        "x39",
+        "x40",
+        "x41",
+        "x42",
+        "x43",
+        "x44",
+        "x45",
+        "x46",
+        "x47",
+        "x48",
+        "x49",
+        "x50",
+        "x51",
+        "x52"
+      ]
+    },
+    {
+      "id": "les-4",
+      "type": "readListen",
+      "title": "Late for work",
+      "estMinutes": 14,
+      "steps": [
+        "r-mail",
+        "r-ov",
+        "x53",
+        "x54",
+        "x55",
+        "x56",
+        "x57",
+        "x58"
+      ]
+    },
+    {
+      "id": "les-5",
+      "type": "write",
+      "title": "Write an apology",
+      "estMinutes": 12,
+      "steps": [
+        "w-late",
+        "x59",
+        "x60",
+        "x61",
+        "x62",
+        "x63",
+        "x64"
+      ]
+    },
+    {
+      "id": "les-6",
+      "type": "speak",
+      "title": "At the desk",
+      "estMinutes": 12,
+      "steps": [
+        "rp-station",
+        "x65",
+        "x66",
+        "x67",
+        "x68",
+        "x69",
+        "x70",
+        "x71",
+        "x72"
+      ]
+    },
+    {
+      "id": "les-7",
+      "type": "review",
+      "title": "Review",
+      "estMinutes": 8,
+      "steps": [
+        "x73",
+        "x74",
+        "x75",
+        "x76",
+        "x77",
+        "x78"
+      ]
+    }
+  ],
+  "faNotes": [
+    {
+      "topic": "ui and ei/ij",
+      "note": "\"uit\" and \"reis\" have vowels that Persian lacks. For ui, start with the vowel of \"dus\" and glide towards \"u\"; do not say \"oy\" or \"u-i\"."
+    },
+    {
+      "topic": "st- at the start",
+      "note": "station, stappen, storing: start directly with s, without adding a vowel (\"es-tation\")."
+    }
+  ]
+}

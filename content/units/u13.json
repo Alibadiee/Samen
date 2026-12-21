@@ -1,0 +1,2458 @@
+{
+  "id": "u13",
+  "number": 13,
+  "level": "A2.1",
+  "title": "What does that mean?",
+  "titleNl": "Wat betekent dat?",
+  "scenario": "Asking what words and abbreviations mean, at work and in daily life.",
+  "canDo": [
+    {
+      "id": "cd-1",
+      "skill": "speaking",
+      "text": "Can ask what a word or abbreviation means and how to pronounce it."
+    },
+    {
+      "id": "cd-2",
+      "skill": "speaking",
+      "text": "Can ask someone politely to repeat, slow down or explain."
+    },
+    {
+      "id": "cd-3",
+      "skill": "listening",
+      "text": "Can follow a short, clear explanation of an unfamiliar word."
+    },
+    {
+      "id": "cd-4",
+      "skill": "reading",
+      "text": "Can understand a work email that explains office terms and rules."
+    },
+    {
+      "id": "cd-5",
+      "skill": "writing",
+      "text": "Can write a short message asking for clarification."
+    },
+    {
+      "id": "cd-6",
+      "skill": "grammar",
+      "text": "Can form direct and simple indirect questions with correct word order."
+    }
+  ],
+  "lexicon": [
+    {
+      "lemma": "betekenis",
+      "pos": "noun",
+      "article": "de",
+      "plural": "betekenissen",
+      "en": "meaning",
+      "fa": "معنی",
+      "example": {
+        "nl": "Ken je de betekenis van dit woord?",
+        "en": "Do you know the meaning of this word?"
+      },
+      "id": "l-betekenis"
+    },
+    {
+      "lemma": "betekenen",
+      "pos": "verb",
+      "verb": {
+        "present3": "betekent",
+        "pastSg": "betekende",
+        "pastPl": "betekenden",
+        "participle": "betekend",
+        "aux": "hebben",
+        "irregular": false
+      },
+      "en": "to mean",
+      "fa": "معنی دادن",
+      "example": {
+        "nl": "Wat betekent dit woord?",
+        "en": "What does this word mean?"
+      },
+      "id": "l-betekenen"
+    },
+    {
+      "lemma": "bedoelen",
+      "pos": "verb",
+      "verb": {
+        "present3": "bedoelt",
+        "pastSg": "bedoelde",
+        "pastPl": "bedoelden",
+        "participle": "bedoeld",
+        "aux": "hebben",
+        "irregular": false
+      },
+      "en": "to mean, intend (of a person)",
+      "fa": "منظور داشتن",
+      "example": {
+        "nl": "Wat bedoel je precies?",
+        "en": "What do you mean exactly?"
+      },
+      "note": "People \"bedoelen\", words \"betekenen\".",
+      "id": "l-bedoelen"
+    },
+    {
+      "lemma": "uitleg",
+      "pos": "noun",
+      "article": "de",
+      "en": "explanation",
+      "fa": "توضیح",
+      "example": {
+        "nl": "Bedankt voor de uitleg.",
+        "en": "Thanks for the explanation."
+      },
+      "id": "l-uitleg"
+    },
+    {
+      "lemma": "snappen",
+      "pos": "verb",
+      "verb": {
+        "present3": "snapt",
+        "pastSg": "snapte",
+        "pastPl": "snapten",
+        "participle": "gesnapt",
+        "aux": "hebben",
+        "irregular": false
+      },
+      "en": "to get, understand (informal)",
+      "example": {
+        "nl": "Ik snap het niet.",
+        "en": "I don’t get it."
+      },
+      "id": "l-snappen"
+    },
+    {
+      "lemma": "uitspreken",
+      "pos": "verb",
+      "verb": {
+        "present3": "spreekt uit",
+        "pastSg": "sprak uit",
+        "pastPl": "spraken uit",
+        "participle": "uitgesproken",
+        "aux": "hebben",
+        "separablePrefix": "uit",
+        "irregular": true
+      },
+      "en": "to pronounce",
+      "fa": "تلفظ کردن",
+      "example": {
+        "nl": "Hoe spreek je dit uit?",
+        "en": "How do you pronounce this?"
+      },
+      "id": "l-uitspreken"
+    },
+    {
+      "lemma": "uitspraak",
+      "pos": "noun",
+      "article": "de",
+      "plural": "uitspraken",
+      "en": "pronunciation",
+      "fa": "تلفظ",
+      "example": {
+        "nl": "Mijn uitspraak wordt steeds beter.",
+        "en": "My pronunciation is getting better."
+      },
+      "id": "l-uitspraak"
+    },
+    {
+      "lemma": "vragen",
+      "pos": "verb",
+      "verb": {
+        "present3": "vraagt",
+        "pastSg": "vroeg",
+        "pastPl": "vroegen",
+        "participle": "gevraagd",
+        "aux": "hebben",
+        "irregular": true
+      },
+      "en": "to ask",
+      "fa": "پرسیدن",
+      "example": {
+        "nl": "Mag ik iets vragen?",
+        "en": "May I ask something?"
+      },
+      "id": "l-vragen"
+    },
+    {
+      "lemma": "vraag",
+      "pos": "noun",
+      "article": "de",
+      "plural": "vragen",
+      "en": "question",
+      "fa": "سؤال",
+      "example": {
+        "nl": "Ik heb een vraag over de e-mail.",
+        "en": "I have a question about the email."
+      },
+      "id": "l-vraag"
+    },
+    {
+      "lemma": "antwoorden",
+      "pos": "verb",
+      "verb": {
+        "present3": "antwoordt",
+        "pastSg": "antwoordde",
+        "pastPl": "antwoordden",
+        "participle": "geantwoord",
+        "aux": "hebben",
+        "irregular": false
+      },
+      "en": "to answer",
+      "example": {
+        "nl": "Hij antwoordt meteen op mijn bericht.",
+        "en": "He answers my message immediately."
+      },
+      "id": "l-antwoorden"
+    },
+    {
+      "lemma": "antwoord",
+      "pos": "noun",
+      "article": "het",
+      "plural": "antwoorden",
+      "en": "answer",
+      "fa": "پاسخ",
+      "example": {
+        "nl": "Ik weet het antwoord niet.",
+        "en": "I don’t know the answer."
+      },
+      "id": "l-antwoord"
+    },
+    {
+      "lemma": "opzoeken",
+      "pos": "verb",
+      "verb": {
+        "present3": "zoekt op",
+        "pastSg": "zocht op",
+        "pastPl": "zochten op",
+        "participle": "opgezocht",
+        "aux": "hebben",
+        "separablePrefix": "op",
+        "irregular": true
+      },
+      "en": "to look up",
+      "example": {
+        "nl": "Ik zoek het woord even op.",
+        "en": "I’ll just look the word up."
+      },
+      "id": "l-opzoeken"
+    },
+    {
+      "lemma": "woordenboek",
+      "pos": "noun",
+      "article": "het",
+      "plural": "woordenboeken",
+      "en": "dictionary",
+      "fa": "فرهنگ لغت",
+      "example": {
+        "nl": "Ik gebruik een online woordenboek.",
+        "en": "I use an online dictionary."
+      },
+      "id": "l-woordenboek"
+    },
+    {
+      "lemma": "zin",
+      "pos": "noun",
+      "article": "de",
+      "plural": "zinnen",
+      "en": "sentence",
+      "fa": "جمله",
+      "example": {
+        "nl": "Kun je de hele zin lezen?",
+        "en": "Can you read the whole sentence?"
+      },
+      "id": "l-zin"
+    },
+    {
+      "lemma": "uitdrukking",
+      "pos": "noun",
+      "article": "de",
+      "plural": "uitdrukkingen",
+      "en": "expression, idiom",
+      "fa": "اصطلاح",
+      "example": {
+        "nl": "Dat is een bekende uitdrukking.",
+        "en": "That is a well-known expression."
+      },
+      "id": "l-uitdrukking"
+    },
+    {
+      "lemma": "afkorting",
+      "pos": "noun",
+      "article": "de",
+      "plural": "afkortingen",
+      "en": "abbreviation",
+      "fa": "مخفف",
+      "example": {
+        "nl": "Wat betekent deze afkorting?",
+        "en": "What does this abbreviation mean?"
+      },
+      "id": "l-afkorting"
+    },
+    {
+      "lemma": "voorbeeld",
+      "pos": "noun",
+      "article": "het",
+      "plural": "voorbeelden",
+      "en": "example",
+      "fa": "مثال",
+      "example": {
+        "nl": "Kun je een voorbeeld geven?",
+        "en": "Can you give an example?"
+      },
+      "id": "l-voorbeeld"
+    },
+    {
+      "lemma": "betaaldag",
+      "pos": "noun",
+      "article": "de",
+      "plural": "betaaldagen",
+      "en": "pay day",
+      "example": {
+        "nl": "De betaaldag is de vijfentwintigste.",
+        "en": "Pay day is the twenty-fifth."
+      },
+      "id": "l-betaaldag"
+    },
+    {
+      "lemma": "overleg",
+      "pos": "noun",
+      "article": "het",
+      "plural": "overleggen",
+      "en": "meeting, consultation",
+      "example": {
+        "nl": "Het overleg begint om tien uur.",
+        "en": "The meeting starts at ten."
+      },
+      "id": "l-overleg"
+    },
+    {
+      "lemma": "terugkoppelen",
+      "pos": "verb",
+      "verb": {
+        "present3": "koppelt terug",
+        "pastSg": "koppelde terug",
+        "pastPl": "koppelden terug",
+        "participle": "teruggekoppeld",
+        "aux": "hebben",
+        "separablePrefix": "terug",
+        "irregular": false
+      },
+      "en": "to report back, give feedback",
+      "example": {
+        "nl": "Ik koppel het morgen terug.",
+        "en": "I’ll report back tomorrow."
+      },
+      "note": "Typical office Dutch.",
+      "id": "l-terugkoppelen"
+    },
+    {
+      "lemma": "precies",
+      "pos": "adv",
+      "en": "exactly",
+      "fa": "دقیقاً",
+      "example": {
+        "nl": "Wat bedoel je precies?",
+        "en": "What exactly do you mean?"
+      },
+      "id": "l-precies"
+    },
+    {
+      "lemma": "hetzelfde",
+      "pos": "pron",
+      "en": "the same",
+      "example": {
+        "nl": "Die twee woorden betekenen hetzelfde.",
+        "en": "Those two words mean the same."
+      },
+      "id": "l-hetzelfde"
+    },
+    {
+      "lemma": "langzaam",
+      "pos": "adj",
+      "en": "slow",
+      "fa": "آهسته",
+      "example": {
+        "nl": "Kun je wat langzaam praten?",
+        "en": "Can you speak a bit slowly?"
+      },
+      "id": "l-langzaam"
+    },
+    {
+      "lemma": "lastig",
+      "pos": "adj",
+      "en": "tricky, difficult",
+      "example": {
+        "nl": "Nederlandse uitdrukkingen zijn soms lastig.",
+        "en": "Dutch expressions are sometimes tricky."
+      },
+      "id": "l-lastig"
+    },
+    {
+      "lemma": "oftewel",
+      "pos": "conj",
+      "en": "in other words",
+      "example": {
+        "nl": "Een vrijmibo, oftewel een vrijdagmiddagborrel.",
+        "en": "A vrijmibo, in other words Friday drinks."
+      },
+      "id": "l-oftewel"
+    },
+    {
+      "lemma": "borrel",
+      "pos": "noun",
+      "article": "de",
+      "plural": "borrels",
+      "en": "drinks (social gathering)",
+      "example": {
+        "nl": "Vrijdag is er een borrel.",
+        "en": "There are drinks on Friday."
+      },
+      "id": "l-borrel"
+    },
+    {
+      "id": "l-hoe-zeg-je",
+      "lemma": "hoe zeg je",
+      "pos": "phrase",
+      "en": "how do you say",
+      "example": {
+        "nl": "Hoe zeg je dit in het Nederlands?",
+        "en": "How do you say this in Dutch?"
+      }
+    },
+    {
+      "lemma": "klemtoon",
+      "pos": "noun",
+      "article": "de",
+      "plural": "klemtonen",
+      "en": "stress (in a word)",
+      "example": {
+        "nl": "De klemtoon ligt op het eerste deel.",
+        "en": "The stress is on the first part."
+      },
+      "id": "l-klemtoon"
+    },
+    {
+      "lemma": "onduidelijk",
+      "pos": "adj",
+      "en": "unclear",
+      "example": {
+        "nl": "De e-mail was een beetje onduidelijk.",
+        "en": "The email was a bit unclear."
+      },
+      "id": "l-onduidelijk"
+    },
+    {
+      "lemma": "letterlijk",
+      "pos": "adj",
+      "en": "literal(ly)",
+      "example": {
+        "nl": "Letterlijk betekent het iets anders.",
+        "en": "Literally it means something else."
+      },
+      "id": "l-letterlijk"
+    },
+    {
+      "lemma": "vertalen",
+      "pos": "verb",
+      "verb": {
+        "present3": "vertaalt",
+        "pastSg": "vertaalde",
+        "pastPl": "vertaalden",
+        "participle": "vertaald",
+        "aux": "hebben",
+        "irregular": false
+      },
+      "en": "to translate",
+      "fa": "ترجمه کردن",
+      "example": {
+        "nl": "Kun je dit voor mij vertalen?",
+        "en": "Can you translate this for me?"
+      },
+      "id": "l-vertalen"
+    },
+    {
+      "lemma": "vertaling",
+      "pos": "noun",
+      "article": "de",
+      "plural": "vertalingen",
+      "en": "translation",
+      "fa": "ترجمه",
+      "example": {
+        "nl": "Deze vertaling klopt niet.",
+        "en": "This translation is not right."
+      },
+      "id": "l-vertaling"
+    },
+    {
+      "lemma": "verschil",
+      "pos": "noun",
+      "article": "het",
+      "plural": "verschillen",
+      "en": "difference",
+      "fa": "تفاوت",
+      "example": {
+        "nl": "Wat is het verschil tussen die woorden?",
+        "en": "What is the difference between those words?"
+      },
+      "id": "l-verschil"
+    },
+    {
+      "lemma": "appje",
+      "pos": "noun",
+      "article": "het",
+      "plural": "appjes",
+      "en": "WhatsApp message",
+      "example": {
+        "nl": "Ik stuur je een appje.",
+        "en": "I’ll send you a WhatsApp message."
+      },
+      "id": "l-appje"
+    },
+    {
+      "lemma": "kantine",
+      "pos": "noun",
+      "article": "de",
+      "plural": "kantines",
+      "en": "canteen",
+      "example": {
+        "nl": "We lunchen in de kantine.",
+        "en": "We have lunch in the canteen."
+      },
+      "id": "l-kantine"
+    },
+    {
+      "lemma": "gerust",
+      "pos": "adv",
+      "en": "feel free to, without worry",
+      "example": {
+        "nl": "Vraag gerust!",
+        "en": "Feel free to ask!"
+      },
+      "id": "l-gerust"
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g-questions",
+      "tag": "questions",
+      "title": "Question word order",
+      "explanation": "Dutch has two kinds of direct questions, and in both the finite verb moves to the front part of the sentence. **Yes/no questions** start with the verb: *Begrijp je de vraag?* The subject comes right after it. **Open questions** start with a question word (*wat, wie, waar, wanneer, waarom, hoe, welke*), then the verb in second position, then the subject: *Wat betekent dit woord?* *Waarom lach je?* There is no helper word like English *do*. With two verbs, only the conjugated one goes forward; the infinitive or participle goes to the end: *Kun je dat uitleggen?* Separable verbs split: *Hoe spreek je dit uit?* One special spelling rule: when *je/jij* comes **after** the verb, the verb loses its *-t*: *je spreekt* but *spreek je?*, *je hebt* but *heb je?* This only happens with *je* as subject, not with *u* or *hij*: *Spreekt u Engels?* Also note *Wat vind je?* but *Vindt hij het moeilijk?*",
+      "examples": [
+        {
+          "nl": "Wat betekent deze afkorting?",
+          "en": "What does this abbreviation mean?"
+        },
+        {
+          "nl": "Kun je dat even uitleggen?",
+          "en": "Can you explain that for a moment?"
+        },
+        {
+          "nl": "Hoe spreek je dit woord uit?",
+          "en": "How do you pronounce this word?"
+        },
+        {
+          "nl": "Begrijpt u de vraag?",
+          "en": "Do you understand the question?"
+        },
+        {
+          "nl": "Waarom zegt Daan dat?",
+          "en": "Why does Daan say that?"
+        }
+      ],
+      "commonErrors": [
+        {
+          "wrong": "Wat dit woord betekent?",
+          "right": "Wat betekent dit woord?",
+          "why": "In a direct question the verb comes right after the question word."
+        },
+        {
+          "wrong": "Spreekt je Engels?",
+          "right": "Spreek je Engels?",
+          "why": "No -t when je follows the verb."
+        },
+        {
+          "wrong": "Doe je begrijpen dit?",
+          "right": "Begrijp je dit?",
+          "why": "Dutch has no helper \"do\" in questions."
+        }
+      ],
+      "fa": "Persian keeps statement word order in questions; Dutch moves the verb."
+    },
+    {
+      "id": "g-indirect",
+      "tag": "indirectSpeech",
+      "title": "Polite indirect questions",
+      "explanation": "To sound polite, put your question inside a short opening: *Weet u wat dit woord betekent?* *Kun je mij vertellen waar de vergadering is?* The second part is now a **subordinate clause**, so the conjugated verb moves to the **end**: *Wat betekent dit?* becomes *Weet je wat dit **betekent**?* The question word stays at the start of that clause. A yes/no question has no question word, so you add **of** (whether): *Komt Daan vandaag?* becomes *Weet je of Daan vandaag **komt**?* With two verbs, both go to the end: *Weet je hoe je dit moet uitspreken?* A separable verb is written as one word at the end: *Hoe spreek je dit uit?* becomes *Weet je hoe je dit **uitspreekt**?* Notice that the *-t* returns here, because *je* now stands before the verb. Useful openings: *Weet je…?*, *Weet u…?*, *Mag ik vragen…?*, *Ik vraag me af…*, *Kun je uitleggen…?*",
+      "examples": [
+        {
+          "nl": "Weet u wat dit betekent?",
+          "en": "Do you know what this means?"
+        },
+        {
+          "nl": "Kun je uitleggen wat je bedoelt?",
+          "en": "Can you explain what you mean?"
+        },
+        {
+          "nl": "Weet je of Daan vandaag komt?",
+          "en": "Do you know whether Daan is coming today?"
+        },
+        {
+          "nl": "Mag ik vragen hoe u dat spelt?",
+          "en": "May I ask how you spell that?"
+        },
+        {
+          "nl": "Ik weet niet wat die afkorting betekent.",
+          "en": "I don’t know what that abbreviation means."
+        }
+      ],
+      "commonErrors": [
+        {
+          "wrong": "Weet je wat betekent dit?",
+          "right": "Weet je wat dit betekent?",
+          "why": "In the embedded question the verb goes to the end."
+        },
+        {
+          "wrong": "Weet je als Daan komt?",
+          "right": "Weet je of Daan komt?",
+          "why": "\"Whether\" is \"of\", not \"als\"."
+        },
+        {
+          "wrong": "Weet je hoe spreek je dit uit?",
+          "right": "Weet je hoe je dit uitspreekt?",
+          "why": "Subject first, and the separable verb joins up at the end."
+        }
+      ],
+      "fa": "Like Persian, the verb comes last in the embedded part."
+    }
+  ],
+  "dialogue": {
+    "id": "d-main",
+    "title": "Een vreemd woord op kantoor",
+    "setting": "Sara receives an email at work with words she does not know, and asks her colleague Daan.",
+    "speakers": [
+      {
+        "name": "Sara",
+        "role": "new employee",
+        "voice": "female"
+      },
+      {
+        "name": "Daan",
+        "role": "colleague",
+        "voice": "male"
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "Sara",
+        "nl": "Daan, heb je even? Ik heb een vraag over deze e-mail.",
+        "en": "Daan, do you have a moment? I have a question about this email."
+      },
+      {
+        "speaker": "Daan",
+        "nl": "Ja hoor. Wat is er?",
+        "en": "Sure. What is it?"
+      },
+      {
+        "speaker": "Sara",
+        "nl": "Hier staat vrijmibo. Weet jij wat dat betekent?",
+        "en": "It says vrijmibo here. Do you know what that means?"
+      },
+      {
+        "speaker": "Daan",
+        "nl": "O, dat is een afkorting. Het betekent vrijdagmiddagborrel.",
+        "en": "Oh, that is an abbreviation. It means Friday afternoon drinks."
+      },
+      {
+        "speaker": "Sara",
+        "nl": "Een borrel? Wat bedoel je precies?",
+        "en": "A borrel? What exactly do you mean?"
+      },
+      {
+        "speaker": "Daan",
+        "nl": "Gewoon iets drinken met collega's na het werk. Er zijn ook hapjes.",
+        "en": "Just having a drink with colleagues after work. There are snacks too."
+      },
+      {
+        "speaker": "Sara",
+        "nl": "Ah, duidelijk. En hoe spreek je dat woord uit?",
+        "en": "Ah, clear. And how do you pronounce that word?"
+      },
+      {
+        "speaker": "Daan",
+        "nl": "Vrij-mi-bo. De klemtoon zit op vrij.",
+        "en": "Vrij-mi-bo. The stress is on vrij."
+      },
+      {
+        "speaker": "Sara",
+        "nl": "Dank je. Mag ik nog iets vragen? Wat betekent terugkoppelen?",
+        "en": "Thanks. May I ask something else? What does terugkoppelen mean?"
+      },
+      {
+        "speaker": "Daan",
+        "nl": "Dat betekent dat je later vertelt wat het resultaat is.",
+        "en": "It means that you tell later what the result is."
+      },
+      {
+        "speaker": "Sara",
+        "nl": "Dus ik moet mevrouw De Vries vertellen hoe het overleg was?",
+        "en": "So I have to tell Ms De Vries how the meeting went?"
+      },
+      {
+        "speaker": "Daan",
+        "nl": "Precies. Een kort bericht is genoeg.",
+        "en": "Exactly. A short message is enough."
+      },
+      {
+        "speaker": "Sara",
+        "nl": "Kun je dat misschien herhalen? Je praat een beetje snel.",
+        "en": "Could you maybe repeat that? You talk a bit fast."
+      },
+      {
+        "speaker": "Daan",
+        "nl": "Sorry! Ik zei: stuur haar een kort bericht.",
+        "en": "Sorry! I said: send her a short message."
+      },
+      {
+        "speaker": "Sara",
+        "nl": "Oké, nu snap ik het. Nederlands op kantoor is soms lastig.",
+        "en": "Okay, now I get it. Dutch at the office is sometimes tricky."
+      },
+      {
+        "speaker": "Daan",
+        "nl": "Dat vinden Nederlanders zelf ook, hoor. Vraag gerust!",
+        "en": "Dutch people think so too. Feel free to ask!"
+      }
+    ],
+    "questions": [
+      {
+        "id": "dq1",
+        "question": "What is a vrijmibo?",
+        "options": [
+          "Friday afternoon drinks",
+          "A Friday meeting",
+          "A day off on Friday"
+        ],
+        "correct": 0
+      },
+      {
+        "id": "dq2",
+        "question": "What does Daan mean by \"terugkoppelen\"?",
+        "options": [
+          "To call someone back",
+          "To report the result later",
+          "To cancel a meeting"
+        ],
+        "correct": 1
+      },
+      {
+        "id": "dq3",
+        "question": "Why does Sara ask Daan to repeat?",
+        "options": [
+          "The office is noisy",
+          "He speaks a bit fast",
+          "He speaks English"
+        ],
+        "correct": 1
+      },
+      {
+        "id": "dq4",
+        "question": "What should Sara send to Ms De Vries?",
+        "options": [
+          "A short message",
+          "A long report",
+          "An invitation"
+        ],
+        "correct": 0
+      }
+    ]
+  },
+  "readings": [
+    {
+      "id": "r-email",
+      "title": "Welkom in het team",
+      "genre": "email",
+      "text": "Beste Sara,\n\nFijn dat je bij ons team werkt! In deze e-mail leg ik een paar woorden uit die we op kantoor vaak gebruiken.\n\nVrijmibo: dit is de vrijdagmiddagborrel. Om vijf uur drinken we samen iets in de kantine. Je bent niet verplicht om te komen, maar het is wel gezellig.\n\nStand-up: een kort overleg van tien minuten. We staan daarbij, zodat het niet te lang duurt. Iedereen vertelt wat hij of zij die dag gaat doen.\n\nZiek melden: ben je ziek? Bel dan voor negen uur naar mevrouw De Vries. Een e-mail of een appje is niet genoeg.\n\nVrije dagen: wil je op vakantie? Vraag je vrije dagen dan minstens twee weken van tevoren aan in het systeem.\n\nWeet je niet wat iets betekent? Vraag het gerust. Niemand vindt dat raar. Ik werk hier al vier jaar en ik moet soms ook woorden opzoeken! In de bijlage vind je een lijst met afkortingen.\n\nIk zie je maandag bij de stand-up. Dan leg ik ook uit hoe het koffieapparaat werkt.\n\nGroetjes,\nDaan",
+      "questions": [
+        {
+          "id": "rq1",
+          "question": "When is the vrijmibo?",
+          "options": [
+            "Friday at five",
+            "Monday morning",
+            "Every day at five"
+          ],
+          "correct": 0
+        },
+        {
+          "id": "rq2",
+          "question": "Why do people stand during the stand-up?",
+          "options": [
+            "There are no chairs",
+            "So it does not take long",
+            "It is healthy"
+          ],
+          "correct": 1
+        },
+        {
+          "id": "rq3",
+          "question": "How should Sara report that she is ill?",
+          "options": [
+            "Send an email",
+            "Send a text",
+            "Phone before nine"
+          ],
+          "correct": 2
+        },
+        {
+          "id": "rq4",
+          "question": "What is attached to the email?",
+          "options": [
+            "A list of abbreviations",
+            "A holiday form",
+            "A dictionary"
+          ],
+          "correct": 0
+        }
+      ],
+      "glossary": [
+        {
+          "nl": "verplicht",
+          "en": "obliged, compulsory"
+        },
+        {
+          "nl": "kantine",
+          "en": "canteen"
+        },
+        {
+          "nl": "zodat",
+          "en": "so that"
+        },
+        {
+          "nl": "duurt",
+          "en": "takes (time)"
+        },
+        {
+          "nl": "appje",
+          "en": "WhatsApp message"
+        },
+        {
+          "nl": "minstens",
+          "en": "at least"
+        },
+        {
+          "nl": "van tevoren",
+          "en": "in advance"
+        },
+        {
+          "nl": "gerust",
+          "en": "feel free"
+        },
+        {
+          "nl": "raar",
+          "en": "strange"
+        },
+        {
+          "nl": "koffieapparaat",
+          "en": "coffee machine"
+        },
+        {
+          "nl": "iedereen",
+          "en": "everyone"
+        },
+        {
+          "nl": "niemand",
+          "en": "nobody"
+        }
+      ]
+    }
+  ],
+  "writing": [
+    {
+      "id": "w-message",
+      "prompt": "Your neighbour Marieke wrote a note with a word you do not know: \"oud papier wordt donderdag opgehaald – kliko aan de weg\". Send her a friendly WhatsApp message asking what it means.",
+      "promptNl": "Vraag Marieke wat het woord \"kliko\" betekent.",
+      "register": "informal",
+      "minWords": 30,
+      "maxWords": 70,
+      "contentPoints": [
+        "Greet Marieke and thank her for the note",
+        "Ask what \"kliko\" means, using an indirect question",
+        "Ask what you have to do on Thursday"
+      ],
+      "modelAnswer": "Hoi Marieke, bedankt voor je briefje! Ik heb een vraag. Weet je wat het woord kliko betekent? Ik kan het niet goed begrijpen. En kun je uitleggen wat ik donderdag moet doen? Moet ik iets buiten zetten? Alvast bedankt! Groetjes, Sara",
+      "targetTags": [
+        "questions",
+        "indirectSpeech"
+      ]
+    }
+  ],
+  "roleplay": {
+    "id": "rp-main",
+    "setting": "At the desk of the sports club, the employee uses words you do not know.",
+    "learnerRole": "A new member who asks what things mean.",
+    "partnerRole": "Friendly employee at the desk.",
+    "goals": [
+      "Ask for the meaning of a word",
+      "Ask someone to repeat or speak slowly",
+      "Ask how to spell or pronounce something"
+    ],
+    "script": [
+      {
+        "partner": "Goedemiddag! Wilt u een proefles of meteen een abonnement?",
+        "partnerEn": "Good afternoon! Would you like a trial lesson or a subscription right away?",
+        "expected": [
+          "Sorry, wat betekent proefles?",
+          "Weet u wat proefles betekent? Ik ken dat woord niet."
+        ],
+        "hintEn": "Ask what \"proefles\" means."
+      },
+      {
+        "partner": "Een proefles is één gratis les om het te proberen.",
+        "partnerEn": "A trial lesson is one free lesson to try it.",
+        "expected": [
+          "Ah, nu begrijp ik het. Ik wil graag een proefles.",
+          "Duidelijk, dank u. Dan wil ik graag een proefles."
+        ],
+        "hintEn": "Say you understand and choose the trial lesson."
+      },
+      {
+        "partner": "Prima. Dan vult u even het inschrijfformulier in.",
+        "partnerEn": "Fine. Then please fill in the registration form.",
+        "expected": [
+          "Kunt u dat herhalen, alstublieft?",
+          "Sorry, kunt u wat langzamer praten?"
+        ],
+        "hintEn": "Ask them to repeat or slow down."
+      },
+      {
+        "partner": "Natuurlijk. Vult u dit formulier in, alstublieft.",
+        "partnerEn": "Of course. Please fill in this form.",
+        "expected": [
+          "Wat moet ik hier invullen?",
+          "Kunt u uitleggen wat ik hier moet invullen?"
+        ],
+        "hintEn": "Ask what you have to fill in."
+      },
+      {
+        "partner": "Hier schrijft u uw achternaam en uw telefoonnummer.",
+        "partnerEn": "Here you write your surname and phone number.",
+        "expected": [
+          "Oké. Hoe zeg je dit in het Engels?",
+          "Dank u. En wat betekent deze afkorting?"
+        ],
+        "hintEn": "Ask about an abbreviation or a translation."
+      },
+      {
+        "partner": "Dat is de afkorting voor geboortedatum.",
+        "partnerEn": "That is the abbreviation for date of birth.",
+        "expected": [
+          "Dank u wel voor de uitleg!",
+          "Ah, duidelijk. Bedankt voor de uitleg."
+        ],
+        "hintEn": "Thank them for the explanation."
+      }
+    ]
+  },
+  "faNotes": [
+    {
+      "topic": "spr- and sp-",
+      "note": "In spreken, spellen and snappen, don’t add a vowel before the cluster (not «اسپرکن»)."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "x01",
+      "kind": "gapFill",
+      "skill": "grammar",
+      "tags": [
+        "questions"
+      ],
+      "prompt": "Fill in the gap.",
+      "hint": "betekenen",
+      "text": "Wat ___ dit woord?",
+      "en": "What does this word mean?",
+      "gaps": [
+        [
+          "betekent"
+        ]
+      ]
+    },
+    {
+      "id": "x02",
+      "kind": "gapFill",
+      "skill": "grammar",
+      "tags": [
+        "questions"
+      ],
+      "prompt": "Fill in the gap.",
+      "text": "___ je de vraag?",
+      "en": "Do you understand the question?",
+      "gaps": [
+        [
+          "Begrijp",
+          "Snap"
+        ]
+      ]
+    },
+    {
+      "id": "x03",
+      "kind": "gapFill",
+      "skill": "grammar",
+      "tags": [
+        "questions"
+      ],
+      "prompt": "Fill in the gap.",
+      "hint": "separable verb",
+      "text": "Hoe spreek je dit woord ___?",
+      "en": "How do you pronounce this word?",
+      "gaps": [
+        [
+          "uit"
+        ]
+      ]
+    },
+    {
+      "id": "x04",
+      "kind": "gapFill",
+      "skill": "grammar",
+      "tags": [
+        "questions"
+      ],
+      "prompt": "Fill in the gap.",
+      "text": "___ je dat even uitleggen?",
+      "en": "Can you explain that for a moment?",
+      "gaps": [
+        [
+          "Kun",
+          "Kan",
+          "Wil",
+          "Zou"
+        ]
+      ]
+    },
+    {
+      "id": "x05",
+      "kind": "gapFill",
+      "skill": "grammar",
+      "tags": [
+        "indirectSpeech"
+      ],
+      "prompt": "Fill in the gap.",
+      "text": "Weet u wat deze afkorting ___?",
+      "en": "Do you know what this abbreviation means?",
+      "gaps": [
+        [
+          "betekent"
+        ]
+      ]
+    },
+    {
+      "id": "x06",
+      "kind": "gapFill",
+      "skill": "grammar",
+      "tags": [
+        "indirectSpeech"
+      ],
+      "prompt": "Fill in the gap.",
+      "hint": "whether",
+      "text": "Weet je ___ Daan vandaag komt?",
+      "en": "Do you know whether Daan is coming today?",
+      "gaps": [
+        [
+          "of"
+        ]
+      ]
+    },
+    {
+      "id": "x07",
+      "kind": "gapFill",
+      "skill": "grammar",
+      "tags": [
+        "indirectSpeech"
+      ],
+      "prompt": "Fill in the gap.",
+      "hint": "bedoelen, a person",
+      "text": "Kun je uitleggen wat je ___?",
+      "en": "Can you explain what you mean?",
+      "gaps": [
+        [
+          "bedoelt"
+        ]
+      ]
+    },
+    {
+      "id": "x08",
+      "kind": "gapFill",
+      "skill": "grammar",
+      "tags": [
+        "indirectSpeech",
+        "verbFinal"
+      ],
+      "prompt": "Fill in the gap.",
+      "hint": "uitspreken, one word at the end",
+      "text": "Weet je hoe je dit woord ___?",
+      "en": "Do you know how to pronounce this word?",
+      "gaps": [
+        [
+          "uitspreekt"
+        ]
+      ]
+    },
+    {
+      "id": "x09",
+      "kind": "gapFill",
+      "skill": "grammar",
+      "tags": [
+        "questions",
+        "presentTense"
+      ],
+      "prompt": "Fill in the gap.",
+      "hint": "spreken",
+      "text": "___ u Engels?",
+      "en": "Do you speak English?",
+      "gaps": [
+        [
+          "Spreekt"
+        ]
+      ]
+    },
+    {
+      "id": "x10",
+      "kind": "gapFill",
+      "skill": "writing",
+      "tags": [
+        "wordChoice"
+      ],
+      "prompt": "Fill in the gap.",
+      "text": "Ik ken dit woord niet. Ik ga het even ___.",
+      "en": "I don’t know this word. I’ll look it up.",
+      "gaps": [
+        [
+          "opzoeken"
+        ]
+      ]
+    },
+    {
+      "id": "x11",
+      "kind": "gapFill",
+      "skill": "writing",
+      "tags": [
+        "wordChoice",
+        "separable"
+      ],
+      "prompt": "Fill in the gap.",
+      "text": "Kun je dat nog een keer ___? Ik heb het niet goed gehoord.",
+      "en": "Can you repeat that? I didn’t hear it well.",
+      "gaps": [
+        [
+          "herhalen",
+          "zeggen",
+          "uitleggen"
+        ]
+      ]
+    },
+    {
+      "id": "x12",
+      "kind": "gapFill",
+      "skill": "writing",
+      "tags": [
+        "wordChoice"
+      ],
+      "prompt": "Fill in the gap.",
+      "text": "Een vrijmibo is een ___, geen echt woord.",
+      "en": "A vrijmibo is an abbreviation, not a real word.",
+      "gaps": [
+        [
+          "afkorting"
+        ]
+      ]
+    },
+    {
+      "id": "x13",
+      "kind": "gapFill",
+      "skill": "writing",
+      "tags": [
+        "wordChoice"
+      ],
+      "prompt": "Fill in the gap.",
+      "text": "Wat ___ je met \"straks\"? Over een uur of morgen?",
+      "en": "What do you mean by \"straks\"?",
+      "gaps": [
+        [
+          "bedoel"
+        ]
+      ]
+    },
+    {
+      "id": "x14",
+      "kind": "wordOrder",
+      "skill": "grammar",
+      "tags": [
+        "questions"
+      ],
+      "prompt": "Put the words in the right order.",
+      "tiles": [
+        "Wat",
+        "betekent",
+        "dit",
+        "woord",
+        "eigenlijk?"
+      ],
+      "en": "What does this word actually mean?",
+      "answers": [
+        "Wat betekent dit woord eigenlijk?"
+      ]
+    },
+    {
+      "id": "x15",
+      "kind": "wordOrder",
+      "skill": "grammar",
+      "tags": [
+        "questions",
+        "modalInf"
+      ],
+      "prompt": "Put the words in the right order.",
+      "tiles": [
+        "Kun",
+        "je",
+        "dat",
+        "even",
+        "uitleggen?"
+      ],
+      "en": "Can you explain that for a moment?",
+      "answers": [
+        "Kun je dat even uitleggen?"
+      ]
+    },
+    {
+      "id": "x16",
+      "kind": "wordOrder",
+      "skill": "grammar",
+      "tags": [
+        "questions",
+        "separable"
+      ],
+      "prompt": "Put the words in the right order.",
+      "tiles": [
+        "Hoe",
+        "spreek",
+        "je",
+        "dat",
+        "uit?"
+      ],
+      "en": "How do you pronounce that?",
+      "answers": [
+        "Hoe spreek je dat uit?"
+      ]
+    },
+    {
+      "id": "x17",
+      "kind": "wordOrder",
+      "skill": "grammar",
+      "tags": [
+        "indirectSpeech"
+      ],
+      "prompt": "Put the words in the right order.",
+      "tiles": [
+        "Weet",
+        "u",
+        "wat",
+        "dit",
+        "betekent?"
+      ],
+      "en": "Do you know what this means?",
+      "answers": [
+        "Weet u wat dit betekent?"
+      ]
+    },
+    {
+      "id": "x18",
+      "kind": "wordOrder",
+      "skill": "grammar",
+      "tags": [
+        "indirectSpeech"
+      ],
+      "prompt": "Put the words in the right order.",
+      "tiles": [
+        "Weet",
+        "je",
+        "of",
+        "zij",
+        "morgen",
+        "komt?"
+      ],
+      "en": "Do you know whether she is coming tomorrow?",
+      "answers": [
+        "Weet je of zij morgen komt?"
+      ]
+    },
+    {
+      "id": "x19",
+      "kind": "wordOrder",
+      "skill": "grammar",
+      "tags": [
+        "indirectSpeech",
+        "verbFinal"
+      ],
+      "prompt": "Put the words in the right order.",
+      "tiles": [
+        "Ik",
+        "weet",
+        "niet",
+        "wat",
+        "hij",
+        "bedoelt."
+      ],
+      "en": "I don’t know what he means.",
+      "answers": [
+        "Ik weet niet wat hij bedoelt."
+      ]
+    },
+    {
+      "id": "x20",
+      "kind": "wordOrder",
+      "skill": "grammar",
+      "tags": [
+        "indirectSpeech",
+        "modalInf"
+      ],
+      "prompt": "Put the words in the right order.",
+      "tiles": [
+        "Weet",
+        "je",
+        "hoe",
+        "je",
+        "dat",
+        "moet",
+        "spellen?"
+      ],
+      "en": "Do you know how to spell that?",
+      "answers": [
+        "Weet je hoe je dat moet spellen?",
+        "Weet je hoe je dat spellen moet?"
+      ]
+    },
+    {
+      "id": "x21",
+      "kind": "wordOrder",
+      "skill": "grammar",
+      "tags": [
+        "questions"
+      ],
+      "prompt": "Put the words in the right order.",
+      "tiles": [
+        "Waarom",
+        "lachen",
+        "jullie",
+        "zo",
+        "hard?"
+      ],
+      "en": "Why are you laughing so loudly?",
+      "answers": [
+        "Waarom lachen jullie zo hard?"
+      ]
+    },
+    {
+      "id": "x22",
+      "kind": "wordOrder",
+      "skill": "grammar",
+      "tags": [
+        "inversion",
+        "separable"
+      ],
+      "prompt": "Put the words in the right order.",
+      "tiles": [
+        "morgen",
+        "koppel",
+        "ik",
+        "het",
+        "terug."
+      ],
+      "en": "I’ll report back tomorrow.",
+      "answers": [
+        "Morgen koppel ik het terug.",
+        "Ik koppel het morgen terug."
+      ]
+    },
+    {
+      "id": "x23",
+      "kind": "wordOrder",
+      "skill": "grammar",
+      "tags": [
+        "perfectHebben"
+      ],
+      "prompt": "Put the words in the right order.",
+      "tiles": [
+        "Ik",
+        "heb",
+        "het",
+        "woord",
+        "opgezocht."
+      ],
+      "en": "I have looked the word up.",
+      "answers": [
+        "Ik heb het woord opgezocht.",
+        "Het woord heb ik opgezocht."
+      ]
+    },
+    {
+      "id": "x24",
+      "kind": "conjugate",
+      "skill": "grammar",
+      "tags": [
+        "questions"
+      ],
+      "prompt": "Give the correct present form of \"begrijpen\".",
+      "verb": "begrijpen",
+      "subject": "je",
+      "tense": "present",
+      "sentence": "___ je mij? (begrijpen)",
+      "answers": [
+        "Begrijp"
+      ]
+    },
+    {
+      "id": "x25",
+      "kind": "conjugate",
+      "skill": "grammar",
+      "tags": [
+        "presentTense"
+      ],
+      "prompt": "Give the correct present form of \"betekenen\".",
+      "verb": "betekenen",
+      "subject": "het",
+      "tense": "present",
+      "sentence": "Het ___ niets.",
+      "answers": [
+        "betekent"
+      ]
+    },
+    {
+      "id": "x26",
+      "kind": "conjugate",
+      "skill": "grammar",
+      "tags": [
+        "separable"
+      ],
+      "prompt": "Give the correct present form of \"uitleggen\".",
+      "verb": "uitleggen",
+      "subject": "Daan",
+      "tense": "present",
+      "sentence": "Daan ___ het rustig ___. (write both parts, e.g. \"komt aan\")",
+      "answers": [
+        "legt uit"
+      ]
+    },
+    {
+      "id": "x27",
+      "kind": "conjugate",
+      "skill": "grammar",
+      "tags": [
+        "perfectHebben",
+        "participle"
+      ],
+      "prompt": "Give the correct perfect form of \"vragen\".",
+      "verb": "vragen",
+      "subject": "ik",
+      "tense": "perfect",
+      "sentence": "Ik ___ het al aan Daan ___.",
+      "answers": [
+        "heb gevraagd"
+      ]
+    },
+    {
+      "id": "x28",
+      "kind": "conjugate",
+      "skill": "grammar",
+      "tags": [
+        "perfectHebben",
+        "participle"
+      ],
+      "prompt": "Give the correct perfect form of \"uitleggen\".",
+      "verb": "uitleggen",
+      "subject": "zij",
+      "tense": "perfect",
+      "sentence": "Zij (she) ___ het al ___.",
+      "answers": [
+        "heeft uitgelegd"
+      ]
+    },
+    {
+      "id": "x29",
+      "kind": "conjugate",
+      "skill": "grammar",
+      "tags": [
+        "imperfect"
+      ],
+      "prompt": "Give the correct imperfect form of \"vragen\".",
+      "verb": "vragen",
+      "subject": "hij",
+      "tense": "imperfect",
+      "sentence": "Gisteren ___ hij iets.",
+      "answers": [
+        "vroeg"
+      ]
+    },
+    {
+      "id": "x30",
+      "kind": "translate",
+      "skill": "writing",
+      "tags": [
+        "questions"
+      ],
+      "prompt": "Translate into Dutch.",
+      "hint": "betekenen",
+      "en": "What does this mean?",
+      "answers": [
+        "Wat betekent dit?",
+        "Wat betekent dat?",
+        "Wat wil dit zeggen?"
+      ]
+    },
+    {
+      "id": "x31",
+      "kind": "translate",
+      "skill": "writing",
+      "tags": [
+        "questions"
+      ],
+      "prompt": "Translate into Dutch.",
+      "en": "Can you repeat that? (informal)",
+      "answers": [
+        "Kun je dat herhalen?",
+        "Kan je dat herhalen?",
+        "Kun je dat even herhalen?",
+        "Kan je dat even herhalen?",
+        "Kun jij dat herhalen?",
+        "Kan jij dat herhalen?"
+      ]
+    },
+    {
+      "id": "x32",
+      "kind": "translate",
+      "skill": "writing",
+      "tags": [
+        "questions",
+        "separable"
+      ],
+      "prompt": "Translate into Dutch.",
+      "en": "How do you pronounce this word? (informal)",
+      "answers": [
+        "Hoe spreek je dit woord uit?",
+        "Hoe spreek je dat woord uit?",
+        "Hoe spreek jij dit woord uit?"
+      ]
+    },
+    {
+      "id": "x33",
+      "kind": "translate",
+      "skill": "writing",
+      "tags": [
+        "indirectSpeech"
+      ],
+      "prompt": "Translate into Dutch.",
+      "en": "Do you know what this word means? (formal)",
+      "answers": [
+        "Weet u wat dit woord betekent?",
+        "Weet u wat dit woord wil zeggen?"
+      ]
+    },
+    {
+      "id": "x34",
+      "kind": "translate",
+      "skill": "writing",
+      "tags": [
+        "indirectSpeech"
+      ],
+      "prompt": "Translate into Dutch.",
+      "en": "I don’t know what you mean. (informal)",
+      "answers": [
+        "Ik weet niet wat je bedoelt.",
+        "Ik weet niet wat jij bedoelt."
+      ]
+    },
+    {
+      "id": "x35",
+      "kind": "translate",
+      "skill": "writing",
+      "tags": [
+        "questions",
+        "modalInf"
+      ],
+      "prompt": "Translate into Dutch.",
+      "en": "May I ask something?",
+      "answers": [
+        "Mag ik iets vragen?",
+        "Mag ik wat vragen?",
+        "Mag ik even iets vragen?"
+      ]
+    },
+    {
+      "id": "x36",
+      "kind": "translate",
+      "skill": "writing",
+      "tags": [
+        "nietGeen"
+      ],
+      "prompt": "Translate into Dutch.",
+      "en": "I don’t understand the question.",
+      "answers": [
+        "Ik begrijp de vraag niet.",
+        "Ik snap de vraag niet."
+      ]
+    },
+    {
+      "id": "x37",
+      "kind": "translate",
+      "skill": "writing",
+      "tags": [
+        "nietGeen"
+      ],
+      "prompt": "Translate into Dutch.",
+      "en": "I have no question.",
+      "answers": [
+        "Ik heb geen vraag."
+      ]
+    },
+    {
+      "id": "x38",
+      "kind": "transform",
+      "skill": "grammar",
+      "tags": [
+        "indirectSpeech"
+      ],
+      "prompt": "Make it polite: start with \"Weet u …?\"",
+      "source": "Wat betekent dit woord?",
+      "answers": [
+        "Weet u wat dit woord betekent?"
+      ]
+    },
+    {
+      "id": "x39",
+      "kind": "transform",
+      "skill": "grammar",
+      "tags": [
+        "indirectSpeech"
+      ],
+      "prompt": "Start with \"Weet je …?\"",
+      "source": "Komt mevrouw De Vries vandaag?",
+      "answers": [
+        "Weet je of mevrouw De Vries vandaag komt?"
+      ]
+    },
+    {
+      "id": "x40",
+      "kind": "transform",
+      "skill": "grammar",
+      "tags": [
+        "indirectSpeech",
+        "separable"
+      ],
+      "prompt": "Start with \"Kun je mij vertellen …?\"",
+      "source": "Hoe spreek je dit uit?",
+      "answers": [
+        "Kun je mij vertellen hoe je dit uitspreekt?"
+      ]
+    },
+    {
+      "id": "x41",
+      "kind": "transform",
+      "skill": "grammar",
+      "tags": [
+        "indirectSpeech"
+      ],
+      "prompt": "Start with \"Ik weet niet …\"",
+      "source": "Waar is het overleg?",
+      "answers": [
+        "Ik weet niet waar het overleg is."
+      ]
+    },
+    {
+      "id": "x42",
+      "kind": "transform",
+      "skill": "grammar",
+      "tags": [
+        "indirectSpeech",
+        "modalInf"
+      ],
+      "prompt": "Start with \"Weet je …?\"",
+      "source": "Wanneer moet ik bellen?",
+      "answers": [
+        "Weet je wanneer ik moet bellen?",
+        "Weet je wanneer ik bellen moet?"
+      ]
+    },
+    {
+      "id": "x43",
+      "kind": "transform",
+      "skill": "grammar",
+      "tags": [
+        "questions"
+      ],
+      "prompt": "Turn the statement into a yes/no question.",
+      "source": "Je begrijpt de uitleg.",
+      "answers": [
+        "Begrijp je de uitleg?"
+      ]
+    },
+    {
+      "id": "x44",
+      "kind": "errorSpot",
+      "skill": "grammar",
+      "tags": [
+        "questions"
+      ],
+      "prompt": "One thing is wrong. Write the correct sentence.",
+      "sentence": "Spreekt je een beetje Engels?",
+      "wrong": "Spreekt",
+      "answers": [
+        "Spreek je een beetje Engels?"
+      ],
+      "why": "The verb loses -t when je follows it."
+    },
+    {
+      "id": "x45",
+      "kind": "errorSpot",
+      "skill": "grammar",
+      "tags": [
+        "questions"
+      ],
+      "prompt": "One thing is wrong. Write the correct sentence.",
+      "sentence": "Wat dit woord betekent?",
+      "wrong": "dit woord betekent",
+      "answers": [
+        "Wat betekent dit woord?"
+      ],
+      "why": "In a direct question the verb comes second."
+    },
+    {
+      "id": "x46",
+      "kind": "errorSpot",
+      "skill": "grammar",
+      "tags": [
+        "indirectSpeech",
+        "verbFinal"
+      ],
+      "prompt": "One thing is wrong. Write the correct sentence.",
+      "sentence": "Weet je wat betekent dat?",
+      "wrong": "betekent dat",
+      "answers": [
+        "Weet je wat dat betekent?"
+      ],
+      "why": "In an embedded question the verb goes to the end."
+    },
+    {
+      "id": "x47",
+      "kind": "errorSpot",
+      "skill": "grammar",
+      "tags": [
+        "indirectSpeech",
+        "subordinators"
+      ],
+      "prompt": "One thing is wrong. Write the correct sentence.",
+      "sentence": "Weet u als de winkel open is?",
+      "wrong": "als",
+      "answers": [
+        "Weet u of de winkel open is?"
+      ],
+      "why": "\"Whether\" is \"of\"."
+    },
+    {
+      "id": "x48",
+      "kind": "errorSpot",
+      "skill": "grammar",
+      "tags": [
+        "article"
+      ],
+      "prompt": "One thing is wrong. Write the correct sentence.",
+      "sentence": "Wat is het betekenis van dit woord?",
+      "wrong": "het betekenis",
+      "answers": [
+        "Wat is de betekenis van dit woord?"
+      ],
+      "why": "Betekenis is a de-word."
+    },
+    {
+      "id": "x49",
+      "kind": "multipleChoice",
+      "skill": "reading",
+      "tags": [
+        "wordChoice"
+      ],
+      "prompt": "Choose the best answer.",
+      "question": "You did not hear your colleague well. What do you say?",
+      "options": [
+        "Kun je dat herhalen?",
+        "Kun je dat afzeggen?",
+        "Kun je dat spellen?"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "x50",
+      "kind": "multipleChoice",
+      "skill": "reading",
+      "tags": [
+        "wordChoice"
+      ],
+      "prompt": "Choose the best answer.",
+      "question": "\"Ik snap het niet\" means:",
+      "options": [
+        "I don’t like it.",
+        "I don’t get it.",
+        "I don’t have it."
+      ],
+      "correct": 1
+    },
+    {
+      "id": "x51",
+      "kind": "multipleChoice",
+      "skill": "reading",
+      "tags": [
+        "politeRegister"
+      ],
+      "prompt": "Choose the best answer.",
+      "question": "You ask an older stranger what a word means. Which is most polite?",
+      "options": [
+        "Wat is dat?",
+        "Weet u misschien wat dit woord betekent?",
+        "Zeg, wat betekent dit?"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "x52",
+      "kind": "multipleChoice",
+      "skill": "reading",
+      "tags": [
+        "wordChoice"
+      ],
+      "prompt": "Choose the best answer.",
+      "question": "\"Ik moet helaas afzeggen.\" The speaker:",
+      "options": [
+        "wants to cancel",
+        "wants to confirm",
+        "wants to explain"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "x53",
+      "kind": "multipleChoice",
+      "skill": "reading",
+      "tags": [
+        "wordChoice"
+      ],
+      "prompt": "Choose the best answer.",
+      "question": "Which question is about pronunciation?",
+      "options": [
+        "Hoe spel je dat?",
+        "Hoe spreek je dat uit?",
+        "Wat bedoel je daarmee?"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "x54",
+      "kind": "dictation",
+      "skill": "listening",
+      "tags": [
+        "questions"
+      ],
+      "prompt": "Listen and type what you hear.",
+      "audioText": "Wat betekent dit woord?",
+      "answers": [
+        "Wat betekent dit woord?"
+      ]
+    },
+    {
+      "id": "x55",
+      "kind": "dictation",
+      "skill": "listening",
+      "tags": [
+        "questions"
+      ],
+      "prompt": "Listen and type what you hear.",
+      "audioText": "Kun je dat nog een keer zeggen?",
+      "answers": [
+        "Kun je dat nog een keer zeggen?",
+        "Kun je dat nog één keer zeggen?"
+      ]
+    },
+    {
+      "id": "x56",
+      "kind": "dictation",
+      "skill": "listening",
+      "tags": [
+        "indirectSpeech"
+      ],
+      "prompt": "Listen and type what you hear.",
+      "audioText": "Weet u waar het overleg is?",
+      "answers": [
+        "Weet u waar het overleg is?"
+      ]
+    },
+    {
+      "id": "x57",
+      "kind": "dictation",
+      "skill": "listening",
+      "tags": [
+        "questions",
+        "separable"
+      ],
+      "prompt": "Listen and type what you hear.",
+      "audioText": "Hoe spreek je deze naam uit?",
+      "answers": [
+        "Hoe spreek je deze naam uit?"
+      ]
+    },
+    {
+      "id": "x58",
+      "kind": "dictation",
+      "skill": "listening",
+      "tags": [
+        "nietGeen"
+      ],
+      "prompt": "Listen and type what you hear.",
+      "audioText": "Ik snap die uitdrukking niet.",
+      "answers": [
+        "Ik snap die uitdrukking niet."
+      ]
+    },
+    {
+      "id": "x59",
+      "kind": "listenChoose",
+      "skill": "listening",
+      "tags": [
+        "questions"
+      ],
+      "prompt": "Listen and answer the question.",
+      "audioText": "Mag ik iets vragen? Wat betekent oftewel?",
+      "question": "What does the speaker want to know?",
+      "options": [
+        "The meaning of a word",
+        "The spelling of a name",
+        "The time of a meeting"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "x60",
+      "kind": "listenChoose",
+      "skill": "listening",
+      "tags": [
+        "indirectSpeech"
+      ],
+      "prompt": "Listen and answer the question.",
+      "audioText": "Weet jij of Daan morgen op kantoor is?",
+      "question": "What is the speaker asking?",
+      "options": [
+        "Where Daan works",
+        "Whether Daan is in the office tomorrow",
+        "When Daan leaves"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "x61",
+      "kind": "listenChoose",
+      "skill": "listening",
+      "tags": [
+        "separable"
+      ],
+      "prompt": "Listen and answer the question.",
+      "audioText": "Sorry, ik moet de afspraak van donderdag afzeggen.",
+      "question": "What does the speaker do?",
+      "options": [
+        "Makes an appointment",
+        "Cancels an appointment",
+        "Forgets an appointment"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "x62",
+      "kind": "listenChoose",
+      "skill": "listening",
+      "tags": [
+        "wordChoice"
+      ],
+      "prompt": "Listen and answer the question.",
+      "audioText": "Je spreekt dat goed uit, alleen de klemtoon is anders.",
+      "question": "What is the comment about?",
+      "options": [
+        "Spelling",
+        "Pronunciation",
+        "Grammar"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "x63",
+      "kind": "listenChoose",
+      "skill": "listening",
+      "tags": [
+        "wordChoice"
+      ],
+      "prompt": "Listen and answer the question.",
+      "audioText": "Het formulier zit in de bijlage van het bericht.",
+      "question": "Where is the form?",
+      "options": [
+        "On the desk",
+        "Attached to the message",
+        "In the dictionary"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "x64",
+      "kind": "dialogueComplete",
+      "skill": "speaking",
+      "tags": [
+        "questions"
+      ],
+      "prompt": "Complete the conversation.",
+      "hint": "May I ask something?",
+      "lines": [
+        {
+          "speaker": "Sara",
+          "nl": "___"
+        },
+        {
+          "speaker": "Daan",
+          "nl": "Natuurlijk. Wat wil je weten?"
+        }
+      ],
+      "gapIndex": 0,
+      "answers": [
+        "Mag ik iets vragen?",
+        "Mag ik je iets vragen?",
+        "Mag ik wat vragen?",
+        "Mag ik je wat vragen?",
+        "Kan ik je iets vragen?"
+      ]
+    },
+    {
+      "id": "x65",
+      "kind": "dialogueComplete",
+      "skill": "speaking",
+      "tags": [
+        "questions"
+      ],
+      "prompt": "Complete the conversation.",
+      "hint": "Daan explains a meaning.",
+      "lines": [
+        {
+          "speaker": "Sara",
+          "nl": "___"
+        },
+        {
+          "speaker": "Daan",
+          "nl": "Dat betekent vrijdagmiddagborrel."
+        }
+      ],
+      "gapIndex": 0,
+      "answers": [
+        "Wat betekent vrijmibo?",
+        "Wat betekent dat?",
+        "Wat betekent dit woord?",
+        "Weet je wat vrijmibo betekent?",
+        "Weet jij wat vrijmibo betekent?"
+      ]
+    },
+    {
+      "id": "x66",
+      "kind": "dialogueComplete",
+      "skill": "speaking",
+      "tags": [
+        "questions"
+      ],
+      "prompt": "Complete the conversation.",
+      "hint": "Ask him to say it again.",
+      "lines": [
+        {
+          "speaker": "Daan",
+          "nl": "De vergadering is om kwart voor drie in kamer twaalf."
+        },
+        {
+          "speaker": "Sara",
+          "nl": "___"
+        },
+        {
+          "speaker": "Daan",
+          "nl": "Natuurlijk: om kwart voor drie in kamer twaalf."
+        }
+      ],
+      "gapIndex": 1,
+      "answers": [
+        "Kun je dat herhalen?",
+        "Kun je dat even herhalen?",
+        "Kan je dat herhalen?",
+        "Kun je dat nog een keer zeggen?",
+        "Wil je dat herhalen?"
+      ]
+    },
+    {
+      "id": "x67",
+      "kind": "dialogueComplete",
+      "skill": "speaking",
+      "tags": [
+        "questions",
+        "separable"
+      ],
+      "prompt": "Complete the conversation.",
+      "hint": "Ask about pronunciation.",
+      "lines": [
+        {
+          "speaker": "Sara",
+          "nl": "___"
+        },
+        {
+          "speaker": "Daan",
+          "nl": "Je zegt: ge-zel-lig, met de klemtoon in het midden."
+        }
+      ],
+      "gapIndex": 0,
+      "answers": [
+        "Hoe spreek je dit woord uit?",
+        "Hoe spreek je dat uit?",
+        "Hoe spreek je dit uit?",
+        "Hoe spreek je gezellig uit?",
+        "Kun je zeggen hoe je dit uitspreekt?"
+      ]
+    },
+    {
+      "id": "x68",
+      "kind": "shadowing",
+      "skill": "speaking",
+      "tags": [
+        "questions"
+      ],
+      "prompt": "Listen, then say it aloud.",
+      "text": "Wat betekent dit eigenlijk?",
+      "en": "What does this actually mean?",
+      "focus": "Long ee in betekent; g in eigenlijk like Persian غ/خ."
+    },
+    {
+      "id": "x69",
+      "kind": "shadowing",
+      "skill": "speaking",
+      "tags": [
+        "indirectSpeech"
+      ],
+      "prompt": "Listen, then say it aloud.",
+      "text": "Weet u misschien wat dit woord betekent?",
+      "en": "Do you perhaps know what this word means?",
+      "focus": "Rising tone; final verb stays unstressed."
+    },
+    {
+      "id": "x70",
+      "kind": "shadowing",
+      "skill": "speaking",
+      "tags": [
+        "questions",
+        "separable"
+      ],
+      "prompt": "Listen, then say it aloud.",
+      "text": "Hoe spreek je dat uit?",
+      "en": "How do you pronounce that?",
+      "focus": "spr- without a vowel in front; ui in uit."
+    },
+    {
+      "id": "x71",
+      "kind": "shadowing",
+      "skill": "speaking",
+      "tags": [
+        "modalInf"
+      ],
+      "prompt": "Listen, then say it aloud.",
+      "text": "Kunt u dat alstublieft herhalen?",
+      "en": "Could you please repeat that?",
+      "focus": "Stress on -haal- in herhalen."
+    },
+    {
+      "id": "x72",
+      "kind": "minimalPair",
+      "skill": "listening",
+      "tags": [
+        "pronunciation"
+      ],
+      "prompt": "Which word do you hear?",
+      "pair": [
+        "zin",
+        "zien"
+      ],
+      "say": 0,
+      "focus": "Short i (zin) versus ie (zien)."
+    },
+    {
+      "id": "x73",
+      "kind": "minimalPair",
+      "skill": "listening",
+      "tags": [
+        "pronunciation"
+      ],
+      "prompt": "Which word do you hear?",
+      "pair": [
+        "taal",
+        "tal"
+      ],
+      "say": 0,
+      "focus": "Long aa versus short a."
+    },
+    {
+      "id": "x74",
+      "kind": "minimalPair",
+      "skill": "listening",
+      "tags": [
+        "pronunciation"
+      ],
+      "prompt": "Which word do you hear?",
+      "pair": [
+        "spellen",
+        "spelen"
+      ],
+      "say": 0,
+      "focus": "Short e versus long ee."
+    },
+    {
+      "id": "x75",
+      "kind": "speakAnswer",
+      "skill": "speaking",
+      "tags": [
+        "questions"
+      ],
+      "prompt": "Answer the question aloud.",
+      "question": "Wat vraag je als je een woord niet kent?",
+      "questionEn": "What do you ask when you don’t know a word?",
+      "answers": [
+        "Wat betekent dit woord?",
+        "Wat betekent dat?",
+        "Weet je wat dit betekent?"
+      ]
+    },
+    {
+      "id": "x76",
+      "kind": "speakAnswer",
+      "skill": "speaking",
+      "tags": [
+        "indirectSpeech"
+      ],
+      "prompt": "Answer the question aloud.",
+      "question": "Iemand praat te snel. Wat zeg je?",
+      "questionEn": "Someone speaks too fast. What do you say?",
+      "answers": [
+        "Kun je wat langzamer praten?",
+        "Kunt u dat herhalen?",
+        "Sorry, kun je dat nog een keer zeggen?"
+      ]
+    },
+    {
+      "id": "x77",
+      "kind": "speakAnswer",
+      "skill": "speaking",
+      "tags": [
+        "presentTense"
+      ],
+      "prompt": "Answer the question aloud.",
+      "question": "Welk Nederlands woord vind je lastig?",
+      "questionEn": "Which Dutch word do you find tricky?",
+      "answers": [
+        "Ik vind het woord gezellig lastig.",
+        "Ik vind uitspraak lastig.",
+        "Ik vind het woord eigenlijk lastig."
+      ]
+    },
+    {
+      "id": "x78",
+      "kind": "speakAnswer",
+      "skill": "speaking",
+      "tags": [
+        "wordChoice"
+      ],
+      "prompt": "Answer the question aloud.",
+      "question": "Wat doe je als je de betekenis van een woord niet weet?",
+      "questionEn": "What do you do when you don’t know what a word means?",
+      "answers": [
+        "Ik zoek het op in een woordenboek.",
+        "Ik vraag het aan een collega.",
+        "Dan zoek ik het woord op."
+      ]
+    }
+  ],
+  "unitTest": [
+    "x11",
+    "x12",
+    "x13",
+    "x22",
+    "x23",
+    "x29",
+    "x36",
+    "x37",
+    "x43",
+    "x47",
+    "x48",
+    "x52",
+    "x53",
+    "x57",
+    "x58",
+    "x62",
+    "x63",
+    "x67",
+    "x71",
+    "x77",
+    "x78",
+    "x74"
+  ],
+  "lessons": [
+    {
+      "id": "les-1",
+      "type": "dialogue",
+      "title": "A strange word at the office",
+      "estMinutes": 12,
+      "steps": [
+        "d-main",
+        "x59",
+        "x60",
+        "x61",
+        "x62",
+        "x63",
+        "x64",
+        "x65",
+        "x66",
+        "x67"
+      ]
+    },
+    {
+      "id": "les-2",
+      "type": "words",
+      "title": "Words for asking and explaining",
+      "estMinutes": 10,
+      "steps": [
+        "x49",
+        "x50",
+        "x51",
+        "x52",
+        "x53",
+        "x10",
+        "x11",
+        "x12",
+        "x13",
+        "x72",
+        "x73",
+        "x74"
+      ]
+    },
+    {
+      "id": "les-3",
+      "type": "grammar",
+      "title": "Questions and indirect questions",
+      "estMinutes": 15,
+      "steps": [
+        "g-questions",
+        "g-indirect",
+        "x01",
+        "x02",
+        "x03",
+        "x04",
+        "x05",
+        "x06",
+        "x07",
+        "x08",
+        "x09",
+        "x14",
+        "x15",
+        "x16",
+        "x17",
+        "x18",
+        "x19",
+        "x20",
+        "x21",
+        "x22",
+        "x23",
+        "x24",
+        "x25",
+        "x26",
+        "x27",
+        "x28",
+        "x29"
+      ]
+    },
+    {
+      "id": "les-4",
+      "type": "readListen",
+      "title": "Daan’s welcome email",
+      "estMinutes": 14,
+      "steps": [
+        "r-email",
+        "x54",
+        "x55",
+        "x56",
+        "x57",
+        "x58"
+      ]
+    },
+    {
+      "id": "les-5",
+      "type": "write",
+      "title": "Ask for clarification in writing",
+      "estMinutes": 15,
+      "steps": [
+        "w-message",
+        "x30",
+        "x31",
+        "x32",
+        "x33",
+        "x34",
+        "x35",
+        "x36",
+        "x37",
+        "x38",
+        "x39",
+        "x40",
+        "x41",
+        "x42",
+        "x43",
+        "x44",
+        "x45",
+        "x46",
+        "x47",
+        "x48"
+      ]
+    },
+    {
+      "id": "les-6",
+      "type": "speak",
+      "title": "Speak: what do you mean?",
+      "estMinutes": 12,
+      "steps": [
+        "rp-main",
+        "x68",
+        "x69",
+        "x70",
+        "x71",
+        "x75",
+        "x76",
+        "x77",
+        "x78"
+      ]
+    },
+    {
+      "id": "les-7",
+      "type": "review",
+      "title": "Review",
+      "estMinutes": 8,
+      "steps": [
+        "x01",
+        "x14",
+        "x24",
+        "x30",
+        "x38",
+        "x44",
+        "x54",
+        "x59",
+        "x64",
+        "x75"
+      ]
+    }
+  ]
+}

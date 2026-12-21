@@ -1,0 +1,2670 @@
+{
+ "id": "u29",
+ "number": 29,
+ "level": "B1",
+ "title": "Solving problems by phone",
+ "titleNl": "Problemen oplossen aan de telefoon",
+ "scenario": "Ali calls about an internet outage and Sara chases a lost parcel.",
+ "canDo": [
+  {
+   "id": "cd-1",
+   "skill": "speaking",
+   "text": "Can explain a technical or delivery problem by phone and say what has already been tried."
+  },
+  {
+   "id": "cd-2",
+   "skill": "listening",
+   "text": "Can follow a phone menu and a customer service agent's instructions."
+  },
+  {
+   "id": "cd-3",
+   "skill": "writing",
+   "text": "Can write a formal complaint that asks for a concrete solution."
+  },
+  {
+   "id": "cd-4",
+   "skill": "reading",
+   "text": "Can understand an appointment confirmation including conditions and costs."
+  },
+  {
+   "id": "cd-5",
+   "skill": "grammar",
+   "text": "Can express real and imaginary conditions with als and use the past perfect."
+  }
+ ],
+ "lexicon": [
+  {
+   "lemma": "apparaat",
+   "pos": "noun",
+   "article": "het",
+   "en": "device, appliance",
+   "example": {
+    "nl": "Zet het apparaat eerst uit.",
+    "en": "Switch the device off first."
+   },
+   "plural": "apparaten",
+   "fa": "دستگاه",
+   "id": "l-apparaat"
+  },
+  {
+   "lemma": "aansluiting",
+   "pos": "noun",
+   "article": "de",
+   "en": "connection (point)",
+   "example": {
+    "nl": "Controleer de aansluiting in de meterkast.",
+    "en": "Check the connection in the meter cupboard."
+   },
+   "plural": "aansluitingen",
+   "fa": "اتصال",
+   "id": "l-aansluiting"
+  },
+  {
+   "lemma": "glasvezel",
+   "pos": "noun",
+   "article": "de",
+   "en": "fibre-optic cable",
+   "example": {
+    "nl": "In onze straat ligt nu glasvezel.",
+    "en": "There is now fibre in our street."
+   },
+   "fa": "فیبر نوری",
+   "id": "l-glasvezel"
+  },
+  {
+   "lemma": "snelheid",
+   "pos": "noun",
+   "article": "de",
+   "en": "speed",
+   "example": {
+    "nl": "De snelheid van het internet is te laag.",
+    "en": "The internet speed is too low."
+   },
+   "plural": "snelheden",
+   "fa": "سرعت",
+   "id": "l-snelheid"
+  },
+  {
+   "lemma": "tijdvak",
+   "pos": "noun",
+   "article": "het",
+   "en": "time slot",
+   "example": {
+    "nl": "Het tijdvak is van acht tot twaalf uur.",
+    "en": "The time slot is from eight to twelve."
+   },
+   "plural": "tijdvakken",
+   "fa": "بازه زمانی",
+   "id": "l-tijdvak"
+  },
+  {
+   "lemma": "verhelpen",
+   "pos": "verb",
+   "verb": {
+    "present3": "verhelpt",
+    "pastSg": "verhielp",
+    "pastPl": "verhielpen",
+    "participle": "verholpen",
+    "aux": "hebben",
+    "irregular": true
+   },
+   "en": "to fix, to remedy",
+   "example": {
+    "nl": "De storing is inmiddels verholpen.",
+    "en": "The fault has now been fixed."
+   },
+   "fa": "برطرف کردن",
+   "id": "l-verhelpen"
+  },
+  {
+   "lemma": "doorschakelen",
+   "pos": "verb",
+   "verb": {
+    "present3": "schakelt door",
+    "pastSg": "schakelde door",
+    "pastPl": "schakelden door",
+    "participle": "doorgeschakeld",
+    "aux": "hebben",
+    "irregular": false,
+    "separablePrefix": "door"
+   },
+   "en": "to forward, to put through",
+   "example": {
+    "nl": "Ik schakel u door naar de juiste afdeling.",
+    "en": "I will forward you to the right department."
+   },
+   "fa": "وصل کردن",
+   "id": "l-doorschakelen"
+  },
+  {
+   "lemma": "nagaan",
+   "pos": "verb",
+   "verb": {
+    "present3": "gaat na",
+    "pastSg": "ging na",
+    "pastPl": "gingen na",
+    "participle": "nagegaan",
+    "aux": "hebben",
+    "irregular": true,
+    "separablePrefix": "na"
+   },
+   "en": "to check, to find out",
+   "example": {
+    "nl": "Ik zal voor u nagaan wat er is gebeurd.",
+    "en": "I will find out for you what happened."
+   },
+   "fa": "بررسی کردن",
+   "id": "l-nagaan"
+  },
+  {
+   "lemma": "kosteloos",
+   "pos": "adj",
+   "en": "free of charge",
+   "example": {
+    "nl": "Wij repareren de fout kosteloos.",
+    "en": "We repair the fault free of charge."
+   },
+   "fa": "رایگان",
+   "id": "l-kosteloos"
+  },
+  {
+   "lemma": "opnieuw",
+   "pos": "adv",
+   "en": "again, anew",
+   "example": {
+    "nl": "Start de router opnieuw op.",
+    "en": "Restart the router."
+   },
+   "fa": "دوباره",
+   "id": "l-opnieuw"
+  },
+  {
+   "lemma": "een ogenblik geduld",
+   "pos": "phrase",
+   "en": "one moment please",
+   "example": {
+    "nl": "Een ogenblik geduld, alstublieft.",
+    "en": "One moment, please."
+   },
+   "fa": "یک لحظه صبر کنید",
+   "id": "l-een-ogenblik-geduld"
+  },
+  {
+   "lemma": "op de hoogte houden",
+   "pos": "phrase",
+   "en": "to keep informed",
+   "example": {
+    "nl": "Wij houden u op de hoogte.",
+    "en": "We will keep you informed."
+   },
+   "fa": "در جریان گذاشتن",
+   "id": "l-op-de-hoogte-houden"
+  },
+  {
+   "lemma": "snoer",
+   "pos": "noun",
+   "article": "het",
+   "en": "cord, cable",
+   "example": {
+    "nl": "Het snoer van de router is beschadigd.",
+    "en": "The router cord is damaged."
+   },
+   "plural": "snoeren",
+   "fa": "سیم",
+   "id": "l-snoer"
+  },
+  {
+   "lemma": "modem",
+   "pos": "noun",
+   "article": "het",
+   "en": "modem",
+   "example": {
+    "nl": "Het modem staat in de meterkast.",
+    "en": "The modem is in the meter cupboard."
+   },
+   "plural": "modems",
+   "fa": "مودم",
+   "id": "l-modem"
+  },
+  {
+   "lemma": "terugbelverzoek",
+   "pos": "noun",
+   "article": "het",
+   "en": "callback request",
+   "example": {
+    "nl": "U kunt een terugbelverzoek achterlaten.",
+    "en": "You can leave a callback request."
+   },
+   "plural": "terugbelverzoeken",
+   "id": "l-terugbelverzoek"
+  },
+  {
+   "lemma": "wegvallen",
+   "pos": "verb",
+   "verb": {
+    "present3": "valt weg",
+    "pastSg": "viel weg",
+    "pastPl": "vielen weg",
+    "participle": "weggevallen",
+    "aux": "zijn",
+    "irregular": true,
+    "separablePrefix": "weg"
+   },
+   "en": "to drop out, to be lost",
+   "example": {
+    "nl": "Als de verbinding wegvalt, bel ik u terug.",
+    "en": "If the connection drops, I will call you back."
+   },
+   "fa": "قطع شدن",
+   "id": "l-wegvallen"
+  },
+  {
+   "lemma": "afleveren",
+   "pos": "verb",
+   "verb": {
+    "present3": "levert af",
+    "pastSg": "leverde af",
+    "pastPl": "leverden af",
+    "participle": "afgeleverd",
+    "aux": "hebben",
+    "irregular": false,
+    "separablePrefix": "af"
+   },
+   "en": "to deliver",
+   "example": {
+    "nl": "Het pakket is bij de buren afgeleverd.",
+    "en": "The parcel was delivered to the neighbours."
+   },
+   "fa": "تحویل دادن",
+   "id": "l-afleveren"
+  },
+  {
+   "lemma": "retourneren",
+   "pos": "verb",
+   "verb": {
+    "present3": "retourneert",
+    "pastSg": "retourneerde",
+    "pastPl": "retourneerden",
+    "participle": "geretourneerd",
+    "aux": "hebben",
+    "irregular": false
+   },
+   "en": "to return (goods)",
+   "example": {
+    "nl": "U kunt het apparaat gratis retourneren.",
+    "en": "You can return the device for free."
+   },
+   "fa": "پس فرستادن",
+   "id": "l-retourneren"
+  },
+  {
+   "lemma": "defect",
+   "pos": "adj",
+   "en": "faulty, broken",
+   "example": {
+    "nl": "De router blijkt defect te zijn.",
+    "en": "The router turns out to be faulty."
+   },
+   "fa": "خراب",
+   "id": "l-defect"
+  },
+  {
+   "lemma": "router",
+   "pos": "noun",
+   "article": "de",
+   "en": "router",
+   "example": {
+    "nl": "De router staat in de gang.",
+    "en": "The router is in the hall."
+   },
+   "plural": "routers",
+   "fa": "مودم",
+   "id": "l-router"
+  },
+  {
+   "lemma": "signaal",
+   "pos": "noun",
+   "article": "het",
+   "en": "signal",
+   "example": {
+    "nl": "Er komt geen signaal binnen.",
+    "en": "No signal is coming in."
+   },
+   "plural": "signalen",
+   "fa": "سیگنال",
+   "id": "l-signaal"
+  },
+  {
+   "lemma": "oplader",
+   "pos": "noun",
+   "article": "de",
+   "en": "charger",
+   "example": {
+    "nl": "Ik ben mijn oplader vergeten.",
+    "en": "I forgot my charger."
+   },
+   "plural": "opladers",
+   "fa": "شارژر",
+   "id": "l-oplader"
+  },
+  {
+   "lemma": "annuleren",
+   "pos": "verb",
+   "verb": {
+    "present3": "annuleert",
+    "pastSg": "annuleerde",
+    "pastPl": "annuleerden",
+    "participle": "geannuleerd",
+    "aux": "hebben",
+    "irregular": false
+   },
+   "en": "to cancel",
+   "example": {
+    "nl": "U kunt de afspraak gratis annuleren.",
+    "en": "You can cancel the appointment free of charge."
+   },
+   "fa": "لغو کردن",
+   "id": "l-annuleren"
+  },
+  {
+   "lemma": "aanwezig",
+   "pos": "adj",
+   "en": "present",
+   "example": {
+    "nl": "Er moet iemand aanwezig zijn.",
+    "en": "Someone has to be present."
+   },
+   "fa": "حاضر",
+   "id": "l-aanwezig"
+  },
+  {
+   "lemma": "verbinding",
+   "pos": "noun",
+   "article": "de",
+   "en": "connection",
+   "example": {
+    "nl": "De verbinding valt steeds weg.",
+    "en": "The connection keeps dropping."
+   },
+   "plural": "verbindingen",
+   "fa": "اتصال",
+   "id": "l-verbinding"
+  },
+  {
+   "lemma": "kabel",
+   "pos": "noun",
+   "article": "de",
+   "en": "cable",
+   "example": {
+    "nl": "Zit de kabel goed in de router?",
+    "en": "Is the cable properly in the router?"
+   },
+   "plural": "kabels",
+   "fa": "کابل",
+   "id": "l-kabel"
+  },
+  {
+   "lemma": "lampje",
+   "pos": "noun",
+   "article": "het",
+   "en": "small light (indicator)",
+   "example": {
+    "nl": "Het lampje op de router knippert.",
+    "en": "The light on the router is blinking."
+   },
+   "plural": "lampjes",
+   "fa": "چراغ کوچک",
+   "id": "l-lampje"
+  },
+  {
+   "lemma": "stekker",
+   "pos": "noun",
+   "article": "de",
+   "en": "plug",
+   "example": {
+    "nl": "Haal de stekker uit het stopcontact.",
+    "en": "Take the plug out of the socket."
+   },
+   "plural": "stekkers",
+   "fa": "دوشاخه",
+   "id": "l-stekker"
+  },
+  {
+   "lemma": "stopcontact",
+   "pos": "noun",
+   "article": "het",
+   "en": "power socket",
+   "example": {
+    "nl": "Naast de tv zit een stopcontact.",
+    "en": "There is a socket next to the TV."
+   },
+   "plural": "stopcontacten",
+   "fa": "پریز برق",
+   "id": "l-stopcontact"
+  },
+  {
+   "lemma": "wachttijd",
+   "pos": "noun",
+   "article": "de",
+   "en": "waiting time",
+   "example": {
+    "nl": "De wachttijd is ongeveer tien minuten.",
+    "en": "The waiting time is about ten minutes."
+   },
+   "plural": "wachttijden",
+   "fa": "زمان انتظار",
+   "id": "l-wachttijd"
+  },
+  {
+   "lemma": "keuzemenu",
+   "pos": "noun",
+   "article": "het",
+   "en": "phone menu",
+   "example": {
+    "nl": "In het keuzemenu moet u een twee kiezen.",
+    "en": "In the phone menu you have to choose two."
+   },
+   "plural": "keuzemenu's",
+   "id": "l-keuzemenu"
+  },
+  {
+   "lemma": "herstarten",
+   "pos": "verb",
+   "verb": {
+    "present3": "herstart",
+    "pastSg": "herstartte",
+    "pastPl": "herstartten",
+    "participle": "herstart",
+    "aux": "hebben",
+    "irregular": false
+   },
+   "en": "to restart",
+   "example": {
+    "nl": "Hebt u de router al herstart?",
+    "en": "Have you restarted the router yet?"
+   },
+   "fa": "راه‌اندازی دوباره",
+   "id": "l-herstarten"
+  },
+  {
+   "lemma": "knipperen",
+   "pos": "verb",
+   "verb": {
+    "present3": "knippert",
+    "pastSg": "knipperde",
+    "pastPl": "knipperden",
+    "participle": "geknipperd",
+    "aux": "hebben",
+    "irregular": false
+   },
+   "en": "to blink",
+   "example": {
+    "nl": "Als het lampje rood knippert, is er iets mis.",
+    "en": "If the light blinks red, something is wrong."
+   },
+   "fa": "چشمک زدن",
+   "id": "l-knipperen"
+  },
+  {
+   "lemma": "verzoeken",
+   "pos": "verb",
+   "verb": {
+    "present3": "verzoekt",
+    "pastSg": "verzocht",
+    "pastPl": "verzochten",
+    "participle": "verzocht",
+    "aux": "hebben",
+    "irregular": true
+   },
+   "en": "to request (formal)",
+   "example": {
+    "nl": "Wij verzoeken u thuis te zijn.",
+    "en": "We request that you be at home."
+   },
+   "fa": "درخواست کردن",
+   "id": "l-verzoeken"
+  },
+  {
+   "lemma": "geduldig",
+   "pos": "adj",
+   "en": "patient",
+   "example": {
+    "nl": "Blijf alstublieft geduldig aan de lijn.",
+    "en": "Please stay on the line patiently."
+   },
+   "fa": "صبور",
+   "id": "l-geduldig"
+  },
+  {
+   "lemma": "steeds",
+   "pos": "adv",
+   "en": "all the time, repeatedly",
+   "example": {
+    "nl": "Het valt steeds uit.",
+    "en": "It cuts out all the time."
+   },
+   "fa": "مرتب، مدام",
+   "id": "l-steeds"
+  },
+  {
+   "lemma": "intussen",
+   "pos": "adv",
+   "en": "meanwhile",
+   "example": {
+    "nl": "Ik kijk intussen in het systeem.",
+    "en": "Meanwhile I will look in the system."
+   },
+   "fa": "در این فاصله",
+   "id": "l-intussen"
+  },
+  {
+   "lemma": "anders",
+   "pos": "adv",
+   "en": "otherwise",
+   "example": {
+    "nl": "Bel voor tien uur, anders is het te druk.",
+    "en": "Call before ten, otherwise it is too busy."
+   },
+   "fa": "وگرنه",
+   "id": "l-anders"
+  },
+  {
+   "lemma": "nogmaals",
+   "pos": "adv",
+   "en": "once again",
+   "example": {
+    "nl": "Kunt u dat nogmaals zeggen?",
+    "en": "Could you say that once again?"
+   },
+   "fa": "دوباره",
+   "id": "l-nogmaals"
+  },
+  {
+   "lemma": "aan de lijn blijven",
+   "pos": "phrase",
+   "en": "to hold the line",
+   "example": {
+    "nl": "Wilt u even aan de lijn blijven?",
+    "en": "Would you hold the line for a moment?"
+   },
+   "fa": "پشت خط ماندن",
+   "id": "l-aan-de-lijn-blijven"
+  },
+  {
+   "lemma": "van dienst zijn",
+   "pos": "phrase",
+   "en": "to be of service",
+   "example": {
+    "nl": "Waarmee kan ik u van dienst zijn?",
+    "en": "How can I help you?"
+   },
+   "id": "l-van-dienst-zijn"
+  }
+ ],
+ "grammar": [
+  {
+   "id": "g-als-dan",
+   "tag": "conditional",
+   "title": "als … (dan): real and imaginary conditions",
+   "explanation": "A condition starts with *als* and is a subordinate clause, so its verb goes to the end. If the *als*-clause comes first, it fills position 1 of the whole sentence, so the main clause starts with its verb: *Als het lampje knippert, **herstart** u de router.* The word *dan* is optional: *…, dan herstart u de router.*\n\nThere are three levels. **Real** (it may well happen): present tense in both parts, or *zal/moet/kunt* in the main clause. **Imaginary now** (it is not true): simple past or *zou(den) + infinitive*: *Als ik thuis was, zou ik zelf kijken.* **Imaginary past** (it did not happen): *had/was + participle* in both parts: *Als ik dat had geweten, had ik eerder gebeld.* You may also say *zou ik eerder gebeld hebben*.\n\nOn the phone, *zou* also makes requests polite: *Zou u mij kunnen terugbellen?*",
+   "examples": [
+    {
+     "nl": "Als de verbinding wegvalt, bel ik u terug.",
+     "en": "If the connection drops, I will call you back."
+    },
+    {
+     "nl": "Als u de stekker eruit haalt, moet u dertig seconden wachten.",
+     "en": "If you take the plug out, you have to wait thirty seconds."
+    },
+    {
+     "nl": "Als ik meer tijd had, zou ik nu wachten.",
+     "en": "If I had more time, I would wait now."
+    },
+    {
+     "nl": "Als u had gebeld, hadden we u kunnen helpen.",
+     "en": "If you had called, we could have helped you."
+    },
+    {
+     "nl": "Zou u dat nogmaals kunnen zeggen?",
+     "en": "Could you say that again?"
+    }
+   ],
+   "commonErrors": [
+    {
+     "wrong": "Als het lampje knippert, u moet bellen.",
+     "right": "Als het lampje knippert, moet u bellen.",
+     "why": "The als-clause takes position 1, so the verb of the main clause comes next."
+    },
+    {
+     "wrong": "Als ik zal thuis zijn, bel ik.",
+     "right": "Als ik thuis ben, bel ik.",
+     "why": "After als, Dutch uses the present tense for the future."
+    },
+    {
+     "wrong": "Als ik dat wist, had ik gebeld.",
+     "right": "Als ik dat had geweten, had ik gebeld.",
+     "why": "For something that did not happen in the past, use the past perfect in both parts."
+    }
+   ],
+   "fa": "Persian \"اگر\" also starts a condition. The difference: when the als-part comes first, Dutch then needs the verb immediately after the comma."
+  },
+  {
+   "id": "g-pluperfect",
+   "tag": "pluperfect",
+   "title": "The past perfect: had gebeld, was gegaan",
+   "explanation": "Use the past perfect (*voltooid verleden tijd*) for something that had already happened **before** another moment in the past: *Toen de monteur kwam, **had** ik de router al **herstart**.*\n\nForm it like the perfect, but put the helper verb in the past: *had/hadden* or *was/waren* + past participle. The choice between *hebben* and *zijn* is the same as in the perfect: *ik heb gebeld → ik had gebeld*; *het is uitgevallen → het was uitgevallen*.\n\nIn a main clause the helper is in position 2 and the participle goes to the end: *Ik **had** het al **doorgegeven**.* In a subordinate clause both move to the end, and both orders are correct: *…omdat ik het al **had doorgegeven** / **doorgegeven had**.*\n\nOn the phone you need this to explain what you had already tried: *Ik had de kabels al gecontroleerd.*",
+   "examples": [
+    {
+     "nl": "Ik had de stekker er al uit gehaald.",
+     "en": "I had already taken the plug out."
+    },
+    {
+     "nl": "Toen ik thuiskwam, was het internet al uitgevallen.",
+     "en": "When I got home, the internet had already cut out."
+    },
+    {
+     "nl": "De bezorger was al vertrokken toen ik opendeed.",
+     "en": "The delivery person had already left when I opened the door."
+    },
+    {
+     "nl": "Ze zei dat ze twee keer had gebeld.",
+     "en": "She said she had called twice."
+    }
+   ],
+   "commonErrors": [
+    {
+     "wrong": "Ik had al naar huis gegaan.",
+     "right": "Ik was al naar huis gegaan.",
+     "why": "gaan takes zijn, also in the past perfect."
+    },
+    {
+     "wrong": "Ik had gebeld de klantenservice.",
+     "right": "Ik had de klantenservice gebeld.",
+     "why": "The participle goes to the end of the clause."
+    }
+   ],
+   "fa": "It works like the Persian ماضی بعید (زنگ زده بودم)."
+  }
+ ],
+ "dialogue": {
+  "id": "d-main",
+  "title": "No internet",
+  "setting": "Ali calls his internet provider because the connection at home has been down since last night.",
+  "speakers": [
+   {
+    "name": "Noor",
+    "role": "customer service agent",
+    "voice": "female"
+   },
+   {
+    "name": "Ali",
+    "role": "customer",
+    "voice": "male"
+   }
+  ],
+  "lines": [
+   {
+    "speaker": "Noor",
+    "nl": "Goedemorgen, klantenservice, u spreekt met Noor. Waarmee kan ik u van dienst zijn?",
+    "en": "Good morning, customer service, this is Noor. How can I help you?"
+   },
+   {
+    "speaker": "Ali",
+    "nl": "Goedemorgen, met Ali. Ons internet is gisteravond uitgevallen en het doet het nog steeds niet.",
+    "en": "Good morning, this is Ali. Our internet cut out last night and it still does not work."
+   },
+   {
+    "speaker": "Noor",
+    "nl": "Wat vervelend. Mag ik uw klantnummer en postcode?",
+    "en": "How annoying. May I have your customer number and postcode?"
+   },
+   {
+    "speaker": "Ali",
+    "nl": "Natuurlijk. Het klantnummer staat op de rekening. Ik lees het even voor.",
+    "en": "Of course. The customer number is on the bill. I will read it out."
+   },
+   {
+    "speaker": "Noor",
+    "nl": "Dank u wel. Ik zie geen storing in uw wijk. Hebt u de router al herstart?",
+    "en": "Thank you. I see no outage in your neighbourhood. Have you restarted the router yet?"
+   },
+   {
+    "speaker": "Ali",
+    "nl": "Ja, voordat ik belde, had ik de stekker al twee keer uit het stopcontact gehaald.",
+    "en": "Yes, before I called, I had already taken the plug out of the socket twice."
+   },
+   {
+    "speaker": "Noor",
+    "nl": "Goed. En wat doen de lampjes nu?",
+    "en": "Good. And what are the lights doing now?"
+   },
+   {
+    "speaker": "Ali",
+    "nl": "Het eerste lampje is groen, maar het tweede knippert rood.",
+    "en": "The first light is green, but the second one is blinking red."
+   },
+   {
+    "speaker": "Noor",
+    "nl": "Als het tweede lampje rood knippert, komt er geen signaal binnen. Zit de kabel goed vast?",
+    "en": "If the second light blinks red, no signal is coming in. Is the cable firmly connected?"
+   },
+   {
+    "speaker": "Ali",
+    "nl": "Dat heb ik gecontroleerd. Alles zit goed.",
+    "en": "I have checked that. Everything is fine."
+   },
+   {
+    "speaker": "Noor",
+    "nl": "Dan ga ik de lijn testen. Wilt u even aan de lijn blijven?",
+    "en": "Then I am going to test the line. Would you hold the line for a moment?"
+   },
+   {
+    "speaker": "Ali",
+    "nl": "Prima. Maar als de verbinding wegvalt, kunt u mij dan terugbellen?",
+    "en": "Fine. But if the connection drops, could you call me back then?"
+   },
+   {
+    "speaker": "Noor",
+    "nl": "Zeker. … Bent u daar nog? Ik zie dat de fout buiten uw huis zit. Er moet een monteur komen.",
+    "en": "Certainly. … Are you still there? I see the fault is outside your house. A technician has to come."
+   },
+   {
+    "speaker": "Ali",
+    "nl": "Wanneer kan dat? Ik werk thuis, dus zonder internet heb ik een probleem.",
+    "en": "When is that possible? I work from home, so without internet I have a problem."
+   },
+   {
+    "speaker": "Noor",
+    "nl": "Ik kan hem morgen tussen acht en twaalf inplannen.",
+    "en": "I can schedule them tomorrow between eight and twelve."
+   },
+   {
+    "speaker": "Ali",
+    "nl": "Dat is goed. Krijgen wij ook een vergoeding?",
+    "en": "That is fine. Do we also get compensation?"
+   },
+   {
+    "speaker": "Noor",
+    "nl": "Als de storing langer dan twaalf uur duurt, krijgt u automatisch een vergoeding.",
+    "en": "If the outage lasts longer than twelve hours, you automatically get compensation."
+   },
+   {
+    "speaker": "Ali",
+    "nl": "Als ik dat had geweten, had ik gisteravond meteen gebeld.",
+    "en": "If I had known that, I would have called last night straight away."
+   }
+  ],
+  "questions": [
+   {
+    "id": "qd1",
+    "question": "What had Ali already done before he called?",
+    "options": [
+     "He had visited the shop",
+     "He had sent an email",
+     "He had restarted the router by unplugging it",
+     "He had bought a new cable"
+    ],
+    "correct": 2
+   },
+   {
+    "id": "qd2",
+    "question": "What is wrong according to the lights?",
+    "options": [
+     "The router has no power",
+     "The router is too hot",
+     "The wifi password is wrong",
+     "No signal is coming into the router"
+    ],
+    "correct": 3
+   },
+   {
+    "id": "qd3",
+    "question": "Why does a technician have to come?",
+    "options": [
+     "The router is broken",
+     "Ali cannot find the cable",
+     "The fault is outside the house",
+     "There is an outage in the whole city"
+    ],
+    "correct": 2
+   },
+   {
+    "id": "qd4",
+    "question": "When do they get compensation?",
+    "options": [
+     "If the outage lasts more than twelve hours",
+     "Only if they ask within a week",
+     "If the technician is late",
+     "Never"
+    ],
+    "correct": 0
+   }
+  ]
+ },
+ "readings": [
+  {
+   "id": "r-email",
+   "title": "Bevestiging van uw afspraak",
+   "genre": "email",
+   "text": "Onderwerp: Bevestiging van uw afspraak met de monteur\n\nGeachte klant,\n\nU hebt vanmorgen gebeld omdat uw internetverbinding was uitgevallen. Onze medewerker heeft de lijn getest en gezien dat de fout buiten uw woning zit. Daarom hebben we een afspraak voor u ingepland.\n\nDe monteur komt donderdag tussen 8.00 en 12.00 uur. Wij verzoeken u in die periode thuis te zijn. Er moet iemand van achttien jaar of ouder aanwezig zijn. Zorg ervoor dat de monteur bij de meterkast en de router kan.\n\nWat kunt u zelf nog doen? Als de lampjes op de router weer groen zijn, is de storing waarschijnlijk al opgelost. In dat geval kunt u de afspraak gratis annuleren. Doe dat wel voor woensdag 18.00 uur. Als u later annuleert of niet thuis bent, betaalt u 30 euro.\n\nVergoeding\nDuurt een storing langer dan twaalf uur, dan ontvangt u een vergoeding. U hoeft daarvoor niets te doen. Het bedrag wordt automatisch van uw volgende rekening afgehaald. Als u thuis werkt en extra kosten hebt gemaakt, kunt u ons een brief sturen. Wij kunnen niet beloven dat wij die kosten betalen.\n\nHebt u nog vragen? Dan kunt u ons bellen. Houd uw klantnummer bij de hand. De wachttijd is 's ochtends meestal het kortst.\n\nMet vriendelijke groet,\nde klantenservice",
+   "questions": [
+    {
+     "id": "qa1",
+     "question": "Who has to be at home on Thursday?",
+     "options": [
+      "Someone who is at least eighteen",
+      "Only Ali himself",
+      "Nobody, the technician can get in",
+      "Someone who has the customer number"
+     ],
+     "correct": 0
+    },
+    {
+     "id": "qa2",
+     "question": "What happens if Ali cancels on Wednesday evening at 20:00?",
+     "options": [
+      "Nothing, it is free",
+      "He pays 30 euros",
+      "He gets compensation",
+      "The technician comes anyway"
+     ],
+     "correct": 1
+    },
+    {
+     "id": "qa3",
+     "question": "What does Ali need to do to get the standard compensation?",
+     "options": [
+      "Nothing",
+      "Send a letter",
+      "Call before Wednesday",
+      "Fill in a form"
+     ],
+     "correct": 0
+    },
+    {
+     "id": "qa4",
+     "question": "When is the waiting time usually shortest?",
+     "options": [
+      "In the evening",
+      "In the morning",
+      "On Thursdays",
+      "At lunchtime"
+     ],
+     "correct": 1
+    }
+   ],
+   "glossary": [
+    {
+     "nl": "de woning",
+     "en": "home, dwelling"
+    },
+    {
+     "nl": "de meterkast",
+     "en": "meter cupboard"
+    },
+    {
+     "nl": "aanwezig",
+     "en": "present"
+    },
+    {
+     "nl": "annuleren",
+     "en": "to cancel"
+    },
+    {
+     "nl": "waarschijnlijk",
+     "en": "probably"
+    },
+    {
+     "nl": "afhalen van",
+     "en": "to deduct from"
+    },
+    {
+     "nl": "het bedrag",
+     "en": "amount"
+    },
+    {
+     "nl": "beloven",
+     "en": "to promise"
+    },
+    {
+     "nl": "bij de hand",
+     "en": "at hand"
+    }
+   ]
+  },
+  {
+   "id": "r-app",
+   "title": "Het pakket dat er niet was",
+   "genre": "message",
+   "text": "Hoi Marieke,\n\nMag ik je iets vragen? Gisteren zou er een pakket voor me komen. In de app stond dat de bezorger om half drie had aangebeld en dat niemand had opengedaan. Maar ik was de hele middag thuis! Ik had zelfs speciaal vrij genomen.\n\nVanmorgen heb ik de winkel gebeld. Eerst kreeg ik een keuzemenu en daarna moest ik een kwartier wachten. De medewerker was wel aardig. Ze zei dat het pakket waarschijnlijk bij een buurman of buurvrouw was afgegeven, maar de bezorger had geen huisnummer genoteerd. Heel handig …\n\nHeb jij misschien iets voor mij aangenomen? Het is een klein doosje met een oplader voor mijn laptop. Als ik die vrijdag niet heb, kan ik niet werken. De winkel wil een nieuwe sturen, maar dat duurt vijf werkdagen.\n\nAls je het niet hebt, ga ik vanavond even langs de andere buren. Laat je het me weten?\n\nGroetjes,\nSara",
+   "questions": [
+    {
+     "id": "qb1",
+     "question": "What did the app say?",
+     "options": [
+      "The parcel had been delayed",
+      "The parcel was at the shop",
+      "The parcel had been returned",
+      "The delivery person had rung but nobody had opened the door"
+     ],
+     "correct": 3
+    },
+    {
+     "id": "qb2",
+     "question": "Why does Sara find the app message strange?",
+     "options": [
+      "She had not ordered anything",
+      "She was at home all afternoon",
+      "Her doorbell is broken",
+      "She had already received the parcel"
+     ],
+     "correct": 1
+    },
+    {
+     "id": "qb3",
+     "question": "Why does Sara need the parcel by Friday?",
+     "options": [
+      "Without the charger she cannot work",
+      "It is a birthday present",
+      "She is going on holiday",
+      "The shop will charge her"
+     ],
+     "correct": 0
+    }
+   ],
+   "glossary": [
+    {
+     "nl": "vrij nemen",
+     "en": "to take time off"
+    },
+    {
+     "nl": "afgeven",
+     "en": "to drop off"
+    },
+    {
+     "nl": "aannemen",
+     "en": "to accept (a parcel)"
+    },
+    {
+     "nl": "de oplader",
+     "en": "charger"
+    },
+    {
+     "nl": "de werkdag",
+     "en": "working day"
+    },
+    {
+     "nl": "handig",
+     "en": "handy (here ironic)"
+    }
+   ]
+  }
+ ],
+ "writing": [
+  {
+   "id": "w-klacht",
+   "prompt": "Write a formal email to your internet provider. The technician did not show up.",
+   "promptNl": "De monteur is niet gekomen. Schrijf een e-mail aan de klantenservice.",
+   "register": "formal",
+   "minWords": 80,
+   "maxWords": 140,
+   "contentPoints": [
+    "Say what appointment you had",
+    "Say what happened and what you had done (past perfect)",
+    "Say what it would mean if the problem is not solved",
+    "Ask for a new appointment and compensation"
+   ],
+   "modelAnswer": "Geachte heer, mevrouw,\n\nDonderdag zou er tussen 8.00 en 12.00 uur een monteur komen, omdat onze internetverbinding was uitgevallen. Ik had speciaal vrij genomen en ik was de hele ochtend thuis. Toch is er niemand gekomen en niemand heeft mij gebeld.\n\nIk werk drie dagen per week thuis. Als het probleem niet snel wordt opgelost, kan ik mijn werk niet doen. Zou u zo snel mogelijk een nieuwe afspraak kunnen inplannen? Verder verzoek ik u om een vergoeding, want de storing duurt nu al vier dagen.\n\nIk ontvang graag een bevestiging per e-mail.\n\nMet vriendelijke groet,\nAli",
+   "targetTags": [
+    "conditional",
+    "pluperfect",
+    "politeRegister"
+   ]
+  },
+  {
+   "id": "w-buur",
+   "prompt": "Send your neighbour a message: your internet is down and you want to use theirs for a day.",
+   "register": "informal",
+   "minWords": 40,
+   "maxWords": 80,
+   "contentPoints": [
+    "Explain the problem and what you had already tried",
+    "Ask whether you could use their wifi",
+    "Say what you would do in return"
+   ],
+   "modelAnswer": "Hoi Marieke,\n\nOns internet doet het niet. Ik had de router al een paar keer herstart, maar dat hielp niet. De monteur komt pas vrijdag. Zou ik morgen jullie wifi mogen gebruiken? Als dat kan, zet ik op zaterdag een lekkere Perzische maaltijd voor je klaar!\n\nGroetjes,\nSara",
+   "targetTags": [
+    "conditional",
+    "pluperfect"
+   ]
+  }
+ ],
+ "roleplay": {
+  "id": "rp-call",
+  "setting": "You call a web shop: you received the wrong item.",
+  "learnerRole": "A customer who ordered a kettle but received a toaster.",
+  "partnerRole": "A customer service agent.",
+  "goals": [
+   "Explain the problem",
+   "Give your order number",
+   "Say what you had already done",
+   "Agree on a solution"
+  ],
+  "script": [
+   {
+    "partner": "Goedemiddag, met de klantenservice. Waarmee kan ik u helpen?",
+    "partnerEn": "Good afternoon, customer service. How can I help you?",
+    "expected": [
+     "Goedemiddag, ik heb een probleem met mijn bestelling.",
+     "Goedemiddag, ik heb een verkeerd product ontvangen."
+    ],
+    "hintEn": "Say there is a problem with your order."
+   },
+   {
+    "partner": "Wat vervelend. Wat hebt u precies ontvangen?",
+    "partnerEn": "How annoying. What exactly did you receive?",
+    "expected": [
+     "Ik had een waterkoker besteld, maar ik heb een broodrooster gekregen.",
+     "Ik heb een broodrooster ontvangen, maar ik had een waterkoker besteld."
+    ],
+    "hintEn": "You had ordered a kettle (waterkoker) but got a toaster (broodrooster)."
+   },
+   {
+    "partner": "Mag ik uw bestelnummer?",
+    "partnerEn": "May I have your order number?",
+    "expected": [
+     "Natuurlijk, het bestelnummer is 45820.",
+     "Ja, een moment. Het is 45820."
+    ],
+    "hintEn": "Give the number 45820."
+   },
+   {
+    "partner": "Hebt u de doos al teruggestuurd?",
+    "partnerEn": "Have you already sent the box back?",
+    "expected": [
+     "Nee, nog niet. Ik wilde eerst even bellen.",
+     "Nee, ik heb de doos nog niet teruggestuurd."
+    ],
+    "hintEn": "Not yet: you wanted to call first."
+   },
+   {
+    "partner": "Wilt u uw geld terug of een nieuwe waterkoker?",
+    "partnerEn": "Do you want your money back or a new kettle?",
+    "expected": [
+     "Ik wil graag een nieuwe waterkoker.",
+     "Als u hem deze week kunt sturen, wil ik graag een nieuwe."
+    ],
+    "hintEn": "Ask for a new one."
+   },
+   {
+    "partner": "Dan sturen wij die morgen op. Kan ik verder nog iets voor u doen?",
+    "partnerEn": "Then we will send it tomorrow. Anything else I can do?",
+    "expected": [
+     "Zou u mij een bevestiging kunnen sturen?",
+     "Nee, dat was het. Bedankt voor uw hulp."
+    ],
+    "hintEn": "Ask for a confirmation or say goodbye."
+   }
+  ]
+ },
+ "exercises": [
+  {
+   "id": "x01",
+   "kind": "gapFill",
+   "skill": "grammar",
+   "tags": [
+    "wordChoice"
+   ],
+   "prompt": "Choose the right word for the gap.",
+   "text": "Er is een ___ in onze wijk: niemand heeft internet.",
+   "gaps": [
+    [
+     "storing"
+    ]
+   ],
+   "en": "There is an outage in our neighbourhood: nobody has internet."
+  },
+  {
+   "id": "x02",
+   "kind": "gapFill",
+   "skill": "grammar",
+   "tags": [
+    "wordChoice"
+   ],
+   "prompt": "Choose the right word for the gap.",
+   "text": "Haal de ___ uit het stopcontact en wacht dertig seconden.",
+   "gaps": [
+    [
+     "stekker"
+    ]
+   ]
+  },
+  {
+   "id": "x03",
+   "kind": "gapFill",
+   "skill": "grammar",
+   "tags": [
+    "wordChoice"
+   ],
+   "prompt": "Choose the right word for the gap.",
+   "text": "Ik kan u niet helpen, maar ik verbind u ___ met een collega.",
+   "gaps": [
+    [
+     "door"
+    ]
+   ]
+  },
+  {
+   "id": "x04",
+   "kind": "gapFill",
+   "skill": "grammar",
+   "tags": [
+    "wordChoice",
+    "separable"
+   ],
+   "prompt": "Choose the right word for the gap.",
+   "text": "Ik heb nu een vergadering. Kunt u mij om drie uur ___?",
+   "gaps": [
+    [
+     "terugbellen"
+    ]
+   ],
+   "en": "Can you call me back at three?"
+  },
+  {
+   "id": "x05",
+   "kind": "gapFill",
+   "skill": "grammar",
+   "tags": [
+    "wordChoice"
+   ],
+   "prompt": "Choose the right word for the gap.",
+   "text": "Wilt u even aan de ___ blijven?",
+   "gaps": [
+    [
+     "lijn"
+    ]
+   ]
+  },
+  {
+   "id": "x06",
+   "kind": "gapFill",
+   "skill": "grammar",
+   "tags": [
+    "wordChoice"
+   ],
+   "prompt": "Choose the right word for the gap.",
+   "text": "De ___ komt morgen om de kabel buiten te repareren.",
+   "gaps": [
+    [
+     "monteur"
+    ]
+   ],
+   "hint": "A person who repairs things."
+  },
+  {
+   "id": "x07",
+   "kind": "gapFill",
+   "skill": "grammar",
+   "tags": [
+    "wordChoice"
+   ],
+   "prompt": "Choose the right word for the gap.",
+   "text": "Ik kan niet inloggen. Het ___ me gewoon niet.",
+   "gaps": [
+    [
+     "lukt"
+    ]
+   ],
+   "en": "I can't log in. I just can't manage it."
+  },
+  {
+   "id": "x08",
+   "kind": "gapFill",
+   "skill": "grammar",
+   "tags": [
+    "conditional"
+   ],
+   "prompt": "Fill in the gap.",
+   "text": "Als het lampje rood knippert, ___ u de router herstarten. (moeten)",
+   "gaps": [
+    [
+     "moet"
+    ]
+   ]
+  },
+  {
+   "id": "x09",
+   "kind": "gapFill",
+   "skill": "grammar",
+   "tags": [
+    "conditional",
+    "v2"
+   ],
+   "prompt": "Fill in the gap.",
+   "text": "Als u geen bevestiging krijgt, ___ u ons het beste even bellen. (kunnen)",
+   "gaps": [
+    [
+     "kunt",
+     "kan"
+    ]
+   ]
+  },
+  {
+   "id": "x10",
+   "kind": "gapFill",
+   "skill": "grammar",
+   "tags": [
+    "pluperfect"
+   ],
+   "prompt": "Fill in the gap.",
+   "text": "Toen ik belde, ___ ik de kabels al gecontroleerd.",
+   "gaps": [
+    [
+     "had"
+    ]
+   ],
+   "hint": "hebben or zijn in the past"
+  },
+  {
+   "id": "x11",
+   "kind": "gapFill",
+   "skill": "grammar",
+   "tags": [
+    "pluperfect"
+   ],
+   "prompt": "Fill in the gap.",
+   "text": "Toen ik opendeed, ___ de bezorger al vertrokken.",
+   "gaps": [
+    [
+     "was"
+    ]
+   ]
+  },
+  {
+   "id": "x12",
+   "kind": "gapFill",
+   "skill": "grammar",
+   "tags": [
+    "pluperfect"
+   ],
+   "prompt": "Fill in the gap.",
+   "text": "Voordat de monteur kwam, was de storing al ___. (oplossen)",
+   "gaps": [
+    [
+     "opgelost"
+    ]
+   ]
+  },
+  {
+   "id": "x13",
+   "kind": "gapFill",
+   "skill": "grammar",
+   "tags": [
+    "conditional",
+    "pluperfect"
+   ],
+   "prompt": "Fill in the gap.",
+   "text": "Als ik het nummer had ___, had ik eerder gebeld. (weten)",
+   "gaps": [
+    [
+     "geweten"
+    ]
+   ]
+  },
+  {
+   "id": "x14",
+   "kind": "gapFill",
+   "skill": "grammar",
+   "tags": [
+    "conditional"
+   ],
+   "prompt": "Fill in the gap.",
+   "text": "Als ik meer tijd ___, zou ik nu aan de lijn blijven. (hebben)",
+   "gaps": [
+    [
+     "had"
+    ]
+   ],
+   "hint": "Imaginary situation"
+  },
+  {
+   "id": "x15",
+   "kind": "gapFill",
+   "skill": "grammar",
+   "tags": [
+    "politeRegister",
+    "conditional"
+   ],
+   "prompt": "Fill in the gap.",
+   "text": "___ u mij morgen kunnen terugbellen?",
+   "gaps": [
+    [
+     "Zou"
+    ]
+   ],
+   "hint": "Make the request polite."
+  },
+  {
+   "id": "x16",
+   "kind": "gapFill",
+   "skill": "grammar",
+   "tags": [
+    "erUses",
+    "v2"
+   ],
+   "prompt": "Fill in the gap.",
+   "text": "Is ___ een storing in mijn wijk?",
+   "gaps": [
+    [
+     "er"
+    ]
+   ]
+  },
+  {
+   "id": "x17",
+   "kind": "wordOrder",
+   "skill": "grammar",
+   "tags": [
+    "conditional",
+    "v2"
+   ],
+   "prompt": "Put the words in the right order.",
+   "tiles": [
+    "Als",
+    "de verbinding",
+    "wegvalt,",
+    "bel",
+    "ik",
+    "u",
+    "terug."
+   ],
+   "en": "If the connection drops, I will call you back.",
+   "answers": [
+    "Als de verbinding wegvalt, bel ik u terug."
+   ]
+  },
+  {
+   "id": "x18",
+   "kind": "wordOrder",
+   "skill": "grammar",
+   "tags": [
+    "pluperfect"
+   ],
+   "prompt": "Put the words in the right order.",
+   "tiles": [
+    "Ik",
+    "had",
+    "de router",
+    "al",
+    "twee keer",
+    "herstart."
+   ],
+   "en": "I had already restarted the router twice.",
+   "answers": [
+    "Ik had de router al twee keer herstart."
+   ]
+  },
+  {
+   "id": "x19",
+   "kind": "wordOrder",
+   "skill": "grammar",
+   "tags": [
+    "conditional",
+    "politeRegister"
+   ],
+   "prompt": "Put the words in the right order.",
+   "tiles": [
+    "Zou",
+    "u",
+    "mij",
+    "morgen",
+    "kunnen",
+    "terugbellen?"
+   ],
+   "en": "Could you call me back tomorrow?",
+   "answers": [
+    "Zou u mij morgen kunnen terugbellen?"
+   ]
+  },
+  {
+   "id": "x20",
+   "kind": "wordOrder",
+   "skill": "grammar",
+   "tags": [
+    "pluperfect"
+   ],
+   "prompt": "Put the words in the right order.",
+   "tiles": [
+    "Het internet",
+    "was",
+    "gisteravond",
+    "al",
+    "uitgevallen."
+   ],
+   "en": "The internet had already cut out last night.",
+   "answers": [
+    "Het internet was gisteravond al uitgevallen.",
+    "Gisteravond was het internet al uitgevallen."
+   ]
+  },
+  {
+   "id": "x21",
+   "kind": "wordOrder",
+   "skill": "grammar",
+   "tags": [
+    "conditional",
+    "verbFinal"
+   ],
+   "prompt": "Put the words in the right order.",
+   "tiles": [
+    "Als",
+    "u",
+    "niet",
+    "thuis",
+    "bent,",
+    "moet",
+    "u",
+    "betalen."
+   ],
+   "en": "If you are not at home, you have to pay.",
+   "answers": [
+    "Als u niet thuis bent, moet u betalen."
+   ]
+  },
+  {
+   "id": "x22",
+   "kind": "wordOrder",
+   "skill": "grammar",
+   "tags": [
+    "verbFinal",
+    "pluperfect"
+   ],
+   "prompt": "Put the words in the right order.",
+   "tiles": [
+    "Ze",
+    "zei",
+    "dat",
+    "ze",
+    "twee keer",
+    "had",
+    "gebeld."
+   ],
+   "en": "She said she had called twice.",
+   "answers": [
+    "Ze zei dat ze twee keer had gebeld.",
+    "Ze zei dat ze twee keer gebeld had."
+   ]
+  },
+  {
+   "id": "x23",
+   "kind": "wordOrder",
+   "skill": "grammar",
+   "tags": [
+    "modalInf",
+    "v2"
+   ],
+   "prompt": "Put the words in the right order.",
+   "tiles": [
+    "morgen",
+    "kan",
+    "de monteur",
+    "bij u",
+    "langskomen."
+   ],
+   "en": "The technician can come to your place tomorrow.",
+   "answers": [
+    "Morgen kan de monteur bij u langskomen.",
+    "De monteur kan morgen bij u langskomen."
+   ]
+  },
+  {
+   "id": "x24",
+   "kind": "wordOrder",
+   "skill": "grammar",
+   "tags": [
+    "questions",
+    "perfectHebben"
+   ],
+   "prompt": "Put the words in the right order.",
+   "tiles": [
+    "Hebt",
+    "u",
+    "de stekker",
+    "al",
+    "uit",
+    "het stopcontact",
+    "gehaald?"
+   ],
+   "en": "Have you already taken the plug out of the socket?",
+   "answers": [
+    "Hebt u de stekker al uit het stopcontact gehaald?"
+   ]
+  },
+  {
+   "id": "x25",
+   "kind": "wordOrder",
+   "skill": "grammar",
+   "tags": [
+    "conditional",
+    "pluperfect"
+   ],
+   "prompt": "Put the words in the right order.",
+   "tiles": [
+    "Als",
+    "ik",
+    "dat",
+    "had",
+    "geweten,",
+    "had",
+    "ik",
+    "gebeld."
+   ],
+   "en": "If I had known that, I would have called.",
+   "answers": [
+    "Als ik dat had geweten, had ik gebeld."
+   ]
+  },
+  {
+   "id": "x26",
+   "kind": "conjugate",
+   "skill": "grammar",
+   "tags": [
+    "pluperfect"
+   ],
+   "prompt": "Give the past perfect form of the verb.",
+   "verb": "bellen",
+   "subject": "ik",
+   "tense": "pluperfect",
+   "sentence": "Ik was boos, omdat ik al drie keer ___.",
+   "answers": [
+    "had gebeld",
+    "gebeld had"
+   ]
+  },
+  {
+   "id": "x27",
+   "kind": "conjugate",
+   "skill": "grammar",
+   "tags": [
+    "pluperfect"
+   ],
+   "prompt": "Give the past perfect form of the verb.",
+   "verb": "vertrekken",
+   "subject": "de bezorger",
+   "tense": "pluperfect",
+   "sentence": "Toen ik beneden kwam, zag ik dat de bezorger al ___.",
+   "answers": [
+    "was vertrokken",
+    "vertrokken was"
+   ]
+  },
+  {
+   "id": "x28",
+   "kind": "conjugate",
+   "skill": "grammar",
+   "tags": [
+    "pluperfect"
+   ],
+   "prompt": "Give the past perfect form of the verb.",
+   "verb": "ontvangen",
+   "subject": "wij",
+   "tense": "pluperfect",
+   "sentence": "We betaalden niet, omdat we niets ___.",
+   "answers": [
+    "hadden ontvangen",
+    "ontvangen hadden"
+   ]
+  },
+  {
+   "id": "x29",
+   "kind": "conjugate",
+   "skill": "grammar",
+   "tags": [
+    "pluperfect"
+   ],
+   "prompt": "Give the past perfect form of the verb.",
+   "verb": "uitvallen",
+   "subject": "het internet",
+   "tense": "pluperfect",
+   "sentence": "Ik kon niet werken, omdat het internet ___.",
+   "answers": [
+    "was uitgevallen",
+    "uitgevallen was"
+   ]
+  },
+  {
+   "id": "x30",
+   "kind": "conjugate",
+   "skill": "grammar",
+   "tags": [
+    "conditional"
+   ],
+   "prompt": "Give the conditional (zou) form of the verb.",
+   "verb": "helpen",
+   "subject": "ik",
+   "tense": "conditional",
+   "sentence": "Ik ___ u graag ___, maar ons systeem doet het niet.",
+   "answers": [
+    "zou helpen"
+   ],
+   "hint": "Type both words: zou + infinitive."
+  },
+  {
+   "id": "x31",
+   "kind": "conjugate",
+   "skill": "grammar",
+   "tags": [
+    "separable",
+    "pluperfect"
+   ],
+   "prompt": "Give the past perfect form of the verb.",
+   "verb": "ophangen",
+   "subject": "zij",
+   "tense": "pluperfect",
+   "sentence": "Toen ik bij de telefoon kwam, ___ (zij, plural) al ___.",
+   "answers": [
+    "hadden opgehangen"
+   ]
+  },
+  {
+   "id": "x32",
+   "kind": "translate",
+   "skill": "writing",
+   "tags": [
+    "conditional"
+   ],
+   "prompt": "Translate into Dutch.",
+   "en": "If the problem is not solved, I will call back.",
+   "answers": [
+    "Als het probleem niet wordt opgelost, bel ik terug.",
+    "Als het probleem niet opgelost wordt, bel ik terug.",
+    "Als het probleem niet wordt opgelost, dan bel ik terug.",
+    "Als het probleem niet opgelost wordt, dan bel ik terug.",
+    "Als het probleem niet is opgelost, bel ik terug.",
+    "Als het probleem niet opgelost is, bel ik terug.",
+    "Ik bel terug als het probleem niet wordt opgelost.",
+    "Ik bel terug als het probleem niet opgelost wordt.",
+    "Ik bel terug als het probleem niet is opgelost."
+   ]
+  },
+  {
+   "id": "x33",
+   "kind": "translate",
+   "skill": "writing",
+   "tags": [
+    "pluperfect"
+   ],
+   "prompt": "Translate into Dutch.",
+   "en": "I had already restarted the router.",
+   "answers": [
+    "Ik had de router al herstart."
+   ]
+  },
+  {
+   "id": "x34",
+   "kind": "translate",
+   "skill": "writing",
+   "tags": [
+    "conditional",
+    "politeRegister"
+   ],
+   "prompt": "Translate into Dutch.",
+   "en": "Could you say that once again? (formal)",
+   "answers": [
+    "Zou u dat nogmaals kunnen zeggen?",
+    "Kunt u dat nogmaals zeggen?",
+    "Zou u dat nog een keer kunnen zeggen?",
+    "Kunt u dat nog een keer zeggen?",
+    "Kunt u dat nog eens zeggen?",
+    "Zou u dat nog eens kunnen zeggen?",
+    "Kunt u dat nog eens herhalen?",
+    "Zou u dat nog eens kunnen herhalen?",
+    "Kunt u dat herhalen?"
+   ]
+  },
+  {
+   "id": "x35",
+   "kind": "translate",
+   "skill": "writing",
+   "tags": [
+    "separable",
+    "politeRegister"
+   ],
+   "prompt": "Translate into Dutch.",
+   "en": "I will put you through to a colleague. (formal)",
+   "answers": [
+    "Ik verbind u door met een collega.",
+    "Ik verbind u door met mijn collega.",
+    "Ik zal u doorverbinden met een collega.",
+    "Ik zal u met een collega doorverbinden.",
+    "Ik ga u doorverbinden met een collega."
+   ]
+  },
+  {
+   "id": "x36",
+   "kind": "translate",
+   "skill": "writing",
+   "tags": [
+    "conditional"
+   ],
+   "prompt": "Translate into Dutch.",
+   "en": "If I were at home, I would open the door.",
+   "answers": [
+    "Als ik thuis was, zou ik de deur opendoen.",
+    "Als ik thuis was, zou ik de deur open doen.",
+    "Als ik thuis was, dan zou ik de deur opendoen.",
+    "Als ik thuis was, deed ik de deur open.",
+    "Als ik thuis zou zijn, zou ik de deur opendoen.",
+    "Ik zou de deur opendoen als ik thuis was."
+   ]
+  },
+  {
+   "id": "x37",
+   "kind": "translate",
+   "skill": "writing",
+   "tags": [
+    "perfectZijn",
+    "separable"
+   ],
+   "prompt": "Translate into Dutch.",
+   "en": "The internet cut out last night. (use the perfect)",
+   "answers": [
+    "Het internet is gisteravond uitgevallen.",
+    "Gisteravond is het internet uitgevallen.",
+    "Het internet is gisterenavond uitgevallen.",
+    "Gisterenavond is het internet uitgevallen."
+   ]
+  },
+  {
+   "id": "x38",
+   "kind": "translate",
+   "skill": "writing",
+   "tags": [
+    "modalInf",
+    "questions"
+   ],
+   "prompt": "Translate into Dutch.",
+   "en": "Can you call me back this afternoon? (formal)",
+   "answers": [
+    "Kunt u mij vanmiddag terugbellen?",
+    "Kunt u me vanmiddag terugbellen?",
+    "Kan u mij vanmiddag terugbellen?",
+    "Kunt u mij vanmiddag terug bellen?",
+    "Kunt u mij vanmiddag even terugbellen?",
+    "Zou u mij vanmiddag kunnen terugbellen?",
+    "Zou u me vanmiddag kunnen terugbellen?"
+   ]
+  },
+  {
+   "id": "x39",
+   "kind": "transform",
+   "skill": "grammar",
+   "tags": [
+    "pluperfect"
+   ],
+   "prompt": "Put the sentence in the past perfect.",
+   "source": "Ik heb de klantenservice gebeld.",
+   "answers": [
+    "Ik had de klantenservice gebeld."
+   ]
+  },
+  {
+   "id": "x40",
+   "kind": "transform",
+   "skill": "grammar",
+   "tags": [
+    "pluperfect"
+   ],
+   "prompt": "Put the sentence in the past perfect.",
+   "source": "De monteur is al vertrokken.",
+   "answers": [
+    "De monteur was al vertrokken."
+   ]
+  },
+  {
+   "id": "x41",
+   "kind": "transform",
+   "skill": "grammar",
+   "tags": [
+    "conditional",
+    "v2"
+   ],
+   "prompt": "Join the sentences. Start with \"Als\".",
+   "source": "De storing duurt lang. U krijgt een vergoeding.",
+   "answers": [
+    "Als de storing lang duurt, krijgt u een vergoeding.",
+    "Als de storing lang duurt, dan krijgt u een vergoeding."
+   ]
+  },
+  {
+   "id": "x42",
+   "kind": "transform",
+   "skill": "grammar",
+   "tags": [
+    "conditional",
+    "pluperfect"
+   ],
+   "prompt": "Make it an imaginary past. Start with \"Als\".",
+   "source": "Ik wist het niet, dus ik belde niet. (Als ik het wel …)",
+   "answers": [
+    "Als ik het wel had geweten, had ik gebeld.",
+    "Als ik het wel had geweten, had ik wel gebeld.",
+    "Als ik het had geweten, had ik gebeld.",
+    "Als ik het wel had geweten, dan had ik gebeld.",
+    "Als ik het wel geweten had, had ik gebeld.",
+    "Als ik het wel geweten had, dan had ik gebeld.",
+    "Als ik het wel had geweten, zou ik hebben gebeld.",
+    "Als ik het wel had geweten, zou ik gebeld hebben."
+   ]
+  },
+  {
+   "id": "x43",
+   "kind": "transform",
+   "skill": "grammar",
+   "tags": [
+    "conditional",
+    "politeRegister"
+   ],
+   "prompt": "Make the request more polite with \"Zou u … kunnen …?\"",
+   "source": "Stuur mij een bevestiging.",
+   "answers": [
+    "Zou u mij een bevestiging kunnen sturen?",
+    "Zou u me een bevestiging kunnen sturen?"
+   ]
+  },
+  {
+   "id": "x44",
+   "kind": "errorSpot",
+   "skill": "grammar",
+   "tags": [
+    "conditional",
+    "v2"
+   ],
+   "prompt": "One thing is wrong. Write the corrected sentence.",
+   "sentence": "Als u niet thuis bent, u moet 30 euro betalen.",
+   "wrong": "u moet",
+   "answers": [
+    "Als u niet thuis bent, moet u 30 euro betalen."
+   ],
+   "why": "After the als-clause the verb comes first."
+  },
+  {
+   "id": "x45",
+   "kind": "errorSpot",
+   "skill": "grammar",
+   "tags": [
+    "pluperfect"
+   ],
+   "prompt": "One thing is wrong. Write the corrected sentence.",
+   "sentence": "Ik had al naar mijn werk gegaan toen de monteur belde.",
+   "wrong": "had",
+   "answers": [
+    "Ik was al naar mijn werk gegaan toen de monteur belde."
+   ],
+   "why": "gaan takes zijn."
+  },
+  {
+   "id": "x46",
+   "kind": "errorSpot",
+   "skill": "grammar",
+   "tags": [
+    "conditional"
+   ],
+   "prompt": "One thing is wrong. Write the corrected sentence.",
+   "sentence": "Als de monteur morgen zal komen, werk ik thuis.",
+   "wrong": "zal komen",
+   "answers": [
+    "Als de monteur morgen komt, werk ik thuis."
+   ],
+   "why": "After als, use the present tense for the future."
+  },
+  {
+   "id": "x47",
+   "kind": "errorSpot",
+   "skill": "grammar",
+   "tags": [
+    "separable",
+    "pluperfect"
+   ],
+   "prompt": "One thing is wrong. Write the corrected sentence.",
+   "sentence": "Ze had al ophangen toen ik opnam.",
+   "wrong": "ophangen",
+   "answers": [
+    "Ze had al opgehangen toen ik opnam."
+   ],
+   "why": "After had you need the participle."
+  },
+  {
+   "id": "x48",
+   "kind": "errorSpot",
+   "skill": "grammar",
+   "tags": [
+    "verbFinal",
+    "omdatWant"
+   ],
+   "prompt": "One thing is wrong. Write the corrected sentence.",
+   "sentence": "Ik bel u omdat ik heb geen internet.",
+   "wrong": "heb geen internet",
+   "answers": [
+    "Ik bel u omdat ik geen internet heb."
+   ],
+   "why": "In an omdat-clause the verb goes to the end."
+  },
+  {
+   "id": "x49",
+   "kind": "errorSpot",
+   "skill": "grammar",
+   "tags": [
+    "participle"
+   ],
+   "prompt": "One thing is wrong. Write the corrected sentence.",
+   "sentence": "Hebt u de router al geherstart?",
+   "wrong": "geherstart",
+   "answers": [
+    "Hebt u de router al herstart?"
+   ],
+   "why": "Verbs starting with her- get no ge-."
+  },
+  {
+   "id": "x50",
+   "kind": "multipleChoice",
+   "skill": "reading",
+   "tags": [
+    "wordChoice"
+   ],
+   "prompt": "Choose the best answer.",
+   "question": "On the phone you hear: \"Waarmee kan ik u van dienst zijn?\" What does the person mean?",
+   "options": [
+    "How can I help you?",
+    "When are you on duty?",
+    "Which service do you pay for?",
+    "Who is calling?"
+   ],
+   "correct": 0
+  },
+  {
+   "id": "x51",
+   "kind": "multipleChoice",
+   "skill": "reading",
+   "tags": [
+    "conditional"
+   ],
+   "prompt": "Choose the best answer.",
+   "question": "\"Als ik had geweten dat er een storing was, was ik niet thuisgebleven.\" Did the speaker stay at home?",
+   "options": [
+    "No",
+    "Yes",
+    "We do not know",
+    "Only in the morning"
+   ],
+   "correct": 1
+  },
+  {
+   "id": "x52",
+   "kind": "multipleChoice",
+   "skill": "reading",
+   "tags": [
+    "pluperfect"
+   ],
+   "prompt": "Choose the best answer.",
+   "question": "\"Toen ik belde, had Sara de klantenservice al gemaild.\" What happened first?",
+   "options": [
+    "I called",
+    "Both at the same time",
+    "Customer service called Sara",
+    "Sara sent the email"
+   ],
+   "correct": 3
+  },
+  {
+   "id": "x53",
+   "kind": "multipleChoice",
+   "skill": "reading",
+   "tags": [
+    "conditional"
+   ],
+   "prompt": "Choose the best answer.",
+   "question": "\"De monteur komt morgen, tenzij u vandaag afbelt.\" When does the technician not come?",
+   "options": [
+    "If you cancel today",
+    "If you do nothing",
+    "If you are at home",
+    "If it rains"
+   ],
+   "correct": 0
+  },
+  {
+   "id": "x54",
+   "kind": "multipleChoice",
+   "skill": "reading",
+   "tags": [
+    "politeRegister"
+   ],
+   "prompt": "Choose the best answer.",
+   "question": "Which sentence is most suitable on the phone with a company?",
+   "options": [
+    "Verbind me door.",
+    "Hé, doe even die andere.",
+    "Zou u mij kunnen doorverbinden?",
+    "Ik moet nu iemand anders."
+   ],
+   "correct": 2
+  },
+  {
+   "id": "x55",
+   "kind": "dictation",
+   "skill": "listening",
+   "tags": [
+    "conditional"
+   ],
+   "prompt": "Listen and type the sentence.",
+   "audioText": "Als de verbinding wegvalt, bel ik u terug.",
+   "answers": [
+    "Als de verbinding wegvalt, bel ik u terug."
+   ]
+  },
+  {
+   "id": "x56",
+   "kind": "dictation",
+   "skill": "listening",
+   "tags": [
+    "pluperfect"
+   ],
+   "prompt": "Listen and type the sentence.",
+   "audioText": "Ik had de stekker al uit het stopcontact gehaald.",
+   "answers": [
+    "Ik had de stekker al uit het stopcontact gehaald."
+   ]
+  },
+  {
+   "id": "x57",
+   "kind": "dictation",
+   "skill": "listening",
+   "tags": [
+    "politeRegister"
+   ],
+   "prompt": "Listen and type the sentence.",
+   "audioText": "Mag ik uw klantnummer en postcode?",
+   "answers": [
+    "Mag ik uw klantnummer en postcode?"
+   ]
+  },
+  {
+   "id": "x58",
+   "kind": "dictation",
+   "skill": "listening",
+   "tags": [
+    "separable"
+   ],
+   "prompt": "Listen and type the sentence.",
+   "audioText": "Ik verbind u even door met een collega.",
+   "answers": [
+    "Ik verbind u even door met een collega."
+   ]
+  },
+  {
+   "id": "x59",
+   "kind": "dictation",
+   "skill": "listening",
+   "tags": [
+    "pluperfect"
+   ],
+   "prompt": "Listen and type the sentence.",
+   "audioText": "De bezorger was al vertrokken.",
+   "answers": [
+    "De bezorger was al vertrokken."
+   ]
+  },
+  {
+   "id": "x60",
+   "kind": "listenChoose",
+   "skill": "listening",
+   "tags": [
+    "numbersTime"
+   ],
+   "prompt": "Listen and answer the question.",
+   "audioText": "Welkom bij de klantenservice. Voor vragen over uw rekening, toets een. Voor storingen, toets twee. Voor een verhuizing, toets drie.",
+   "question": "Your internet is down. Which number do you press?",
+   "options": [
+    "One",
+    "Three",
+    "Four",
+    "Two"
+   ],
+   "correct": 3
+  },
+  {
+   "id": "x61",
+   "kind": "listenChoose",
+   "skill": "listening",
+   "tags": [
+    "numbersTime"
+   ],
+   "prompt": "Listen and answer the question.",
+   "audioText": "De wachttijd is op dit moment twaalf minuten. U kunt ook een terugbelverzoek achterlaten.",
+   "question": "How long is the wait at the moment?",
+   "options": [
+    "Two minutes",
+    "Twelve minutes",
+    "Twenty minutes",
+    "Half an hour"
+   ],
+   "correct": 1
+  },
+  {
+   "id": "x62",
+   "kind": "listenChoose",
+   "skill": "listening",
+   "tags": [
+    "pluperfect"
+   ],
+   "prompt": "Listen and answer the question.",
+   "audioText": "Ik had speciaal vrij genomen, maar de monteur was niet komen opdagen.",
+   "question": "What happened?",
+   "options": [
+    "The technician did not show up",
+    "The speaker had to work",
+    "The technician came too early",
+    "The speaker forgot the appointment"
+   ],
+   "correct": 0
+  },
+  {
+   "id": "x63",
+   "kind": "listenChoose",
+   "skill": "listening",
+   "tags": [
+    "conditional"
+   ],
+   "prompt": "Listen and answer the question.",
+   "audioText": "Als u vóór zes uur belt, kunnen we morgen nog iemand sturen.",
+   "question": "What has to happen for someone to come tomorrow?",
+   "options": [
+    "You have to call after six",
+    "You have to call tomorrow",
+    "You have to send an email",
+    "You have to call before six"
+   ],
+   "correct": 3
+  },
+  {
+   "id": "x64",
+   "kind": "listenChoose",
+   "skill": "listening",
+   "tags": [
+    "conditional"
+   ],
+   "prompt": "Listen and answer the question.",
+   "audioText": "Ik zou u graag helpen, maar daarvoor moet u bij de afdeling betalingen zijn. Ik verbind u door.",
+   "question": "What will the agent do?",
+   "options": [
+    "Solve the payment problem directly",
+    "Put the caller through to another department",
+    "Call back tomorrow",
+    "Send a bill"
+   ],
+   "correct": 1
+  },
+  {
+   "id": "x65",
+   "kind": "dialogueComplete",
+   "skill": "speaking",
+   "tags": [
+    "conditional",
+    "politeRegister"
+   ],
+   "prompt": "Complete the conversation.",
+   "lines": [
+    {
+     "speaker": "Medewerker",
+     "nl": "Ik kan de monteur alleen op vrijdag sturen."
+    },
+    {
+     "speaker": "U",
+     "nl": "___"
+    },
+    {
+     "speaker": "Medewerker",
+     "nl": "Ja hoor, ik kijk even of donderdag nog kan."
+    }
+   ],
+   "gapIndex": 1,
+   "answers": [
+    "Zou het ook op donderdag kunnen?",
+    "Kan het ook op donderdag?",
+    "Zou het ook donderdag kunnen?",
+    "Kan het ook donderdag?"
+   ],
+   "hint": "Ask whether Thursday is also possible."
+  },
+  {
+   "id": "x66",
+   "kind": "dialogueComplete",
+   "skill": "speaking",
+   "tags": [
+    "pluperfect"
+   ],
+   "prompt": "Complete the conversation.",
+   "lines": [
+    {
+     "speaker": "Medewerker",
+     "nl": "Hebt u de router al herstart?"
+    },
+    {
+     "speaker": "Ali",
+     "nl": "___"
+    },
+    {
+     "speaker": "Medewerker",
+     "nl": "Heel goed, dan hoeft dat niet meer."
+    }
+   ],
+   "gapIndex": 1,
+   "answers": [
+    "Ja, dat had ik al gedaan voordat ik belde.",
+    "Ja, dat heb ik al gedaan.",
+    "Ja, dat had ik al gedaan.",
+    "Ja, ik had de router al herstart.",
+    "Ja, ik heb de router al herstart."
+   ]
+  },
+  {
+   "id": "x67",
+   "kind": "dialogueComplete",
+   "skill": "speaking",
+   "tags": [
+    "politeRegister",
+    "separable"
+   ],
+   "prompt": "You are the agent. Say you will put Sara through.",
+   "lines": [
+    {
+     "speaker": "Sara",
+     "nl": "Kunt u mij doorverbinden met de afdeling bezorging?"
+    },
+    {
+     "speaker": "Medewerker",
+     "nl": "___"
+    },
+    {
+     "speaker": "Sara",
+     "nl": "Prima, dank u wel."
+    }
+   ],
+   "gapIndex": 1,
+   "answers": [
+    "Natuurlijk, een moment, ik verbind u door.",
+    "Natuurlijk, ik verbind u door.",
+    "Zeker, ik verbind u even door.",
+    "Ja hoor, ik verbind u door."
+   ]
+  },
+  {
+   "id": "x68",
+   "kind": "dialogueComplete",
+   "skill": "speaking",
+   "tags": [
+    "conditional"
+   ],
+   "prompt": "Answer as the agent: it costs 30 euro.",
+   "lines": [
+    {
+     "speaker": "Medewerker",
+     "nl": "Morgen tussen acht en twaalf komt de monteur."
+    },
+    {
+     "speaker": "Ali",
+     "nl": "En als ik dan niet thuis ben?"
+    },
+    {
+     "speaker": "Medewerker",
+     "nl": "___"
+    }
+   ],
+   "gapIndex": 2,
+   "answers": [
+    "Als u niet thuis bent, moet u 30 euro betalen.",
+    "Als u niet thuis bent, betaalt u 30 euro.",
+    "Dan moet u 30 euro betalen.",
+    "Dan betaalt u 30 euro."
+   ]
+  },
+  {
+   "id": "x69",
+   "kind": "shadowing",
+   "skill": "speaking",
+   "tags": [
+    "conditional"
+   ],
+   "prompt": "Listen, then repeat aloud.",
+   "text": "Als het lampje blijft knipperen, moet u ons terugbellen.",
+   "en": "If the light keeps blinking, you have to call us back.",
+   "focus": "Stress on TErugbellen; keep the comma pause short."
+  },
+  {
+   "id": "x70",
+   "kind": "shadowing",
+   "skill": "speaking",
+   "tags": [
+    "politeRegister",
+    "conditional"
+   ],
+   "prompt": "Listen, then repeat aloud.",
+   "text": "Zou u dat misschien nog een keer kunnen herhalen?",
+   "en": "Could you perhaps repeat that once more?",
+   "focus": "Rising intonation; the u in \"zou u\" links smoothly."
+  },
+  {
+   "id": "x71",
+   "kind": "shadowing",
+   "skill": "speaking",
+   "tags": [
+    "pluperfect"
+   ],
+   "prompt": "Listen, then repeat aloud.",
+   "text": "Ik had het al drie keer geprobeerd, maar het was niet gelukt.",
+   "en": "I had already tried three times, but it had not worked.",
+   "focus": "The g in geprobeerd and gelukt."
+  },
+  {
+   "id": "x72",
+   "kind": "shadowing",
+   "skill": "speaking",
+   "tags": [
+    "politeRegister"
+   ],
+   "prompt": "Listen, then repeat aloud.",
+   "text": "Een ogenblik geduld, alstublieft. Ik verbind u door.",
+   "en": "One moment please. I am putting you through.",
+   "focus": "The ui/ij sounds and the final -d in geduld (sounds like t)."
+  },
+  {
+   "id": "x73",
+   "kind": "minimalPair",
+   "skill": "listening",
+   "tags": [
+    "pronunciation"
+   ],
+   "prompt": "Which word do you hear?",
+   "pair": [
+    "bel",
+    "bil"
+   ],
+   "say": 0,
+   "focus": "short e versus short i"
+  },
+  {
+   "id": "x74",
+   "kind": "minimalPair",
+   "skill": "listening",
+   "tags": [
+    "pronunciation"
+   ],
+   "prompt": "Which word do you hear?",
+   "pair": [
+    "lijn",
+    "leen"
+   ],
+   "say": 0,
+   "focus": "ij versus long ee"
+  },
+  {
+   "id": "x75",
+   "kind": "minimalPair",
+   "skill": "listening",
+   "tags": [
+    "pronunciation"
+   ],
+   "prompt": "Which word do you hear?",
+   "pair": [
+    "huur",
+    "uur"
+   ],
+   "say": 1,
+   "focus": "initial h"
+  },
+  {
+   "id": "x76",
+   "kind": "speakAnswer",
+   "skill": "speaking",
+   "tags": [
+    "pluperfect"
+   ],
+   "prompt": "Answer aloud in Dutch.",
+   "question": "Wat had u al gedaan voordat u de klantenservice belde?",
+   "questionEn": "What had you already done before you called customer service?",
+   "answers": [
+    "Ik had de router al herstart en de kabels gecontroleerd.",
+    "Ik had de stekker al uit het stopcontact gehaald.",
+    "Ik had de router al een paar keer herstart."
+   ]
+  },
+  {
+   "id": "x77",
+   "kind": "speakAnswer",
+   "skill": "speaking",
+   "tags": [
+    "conditional"
+   ],
+   "prompt": "Answer aloud in Dutch.",
+   "question": "Wat doet u als het internet thuis uitvalt?",
+   "questionEn": "What do you do if the internet cuts out at home?",
+   "answers": [
+    "Als het internet uitvalt, herstart ik eerst de router.",
+    "Als het internet uitvalt, bel ik de klantenservice.",
+    "Eerst controleer ik de kabels en daarna bel ik de klantenservice."
+   ]
+  },
+  {
+   "id": "x78",
+   "kind": "speakAnswer",
+   "skill": "speaking",
+   "tags": [
+    "conditional"
+   ],
+   "prompt": "Answer aloud in Dutch.",
+   "question": "Wat zou u doen als de monteur niet kwam opdagen?",
+   "questionEn": "What would you do if the technician did not show up?",
+   "answers": [
+    "Als de monteur niet kwam, zou ik meteen bellen en om een vergoeding vragen.",
+    "Dan zou ik een e-mail sturen naar de klantenservice.",
+    "Ik zou de klantenservice bellen en een nieuwe afspraak maken."
+   ]
+  },
+  {
+   "id": "x79",
+   "kind": "speakAnswer",
+   "skill": "speaking",
+   "tags": [
+    "politeRegister"
+   ],
+   "prompt": "Answer aloud in Dutch.",
+   "question": "U belt een bedrijf. Zeg wie u bent en waarom u belt.",
+   "questionEn": "You call a company. Say who you are and why you are calling.",
+   "answers": [
+    "Goedemorgen, u spreekt met Sara. Ik bel omdat mijn pakket niet is aangekomen.",
+    "Goedemiddag, met Ali. Ik bel over een storing."
+   ],
+   "hint": "Start with: Goedemorgen, u spreekt met …"
+  }
+ ],
+ "unitTest": [
+  "x08",
+  "x10",
+  "x11",
+  "x13",
+  "x17",
+  "x18",
+  "x21",
+  "x25",
+  "x30",
+  "x32",
+  "x33",
+  "x37",
+  "x41",
+  "x45",
+  "x49",
+  "x52",
+  "x55",
+  "x59",
+  "x62",
+  "x71",
+  "x73"
+ ],
+ "lessons": [
+  {
+   "id": "les-1",
+   "type": "dialogue",
+   "title": "Calling about an outage",
+   "estMinutes": 10,
+   "steps": [
+    "d-main",
+    "x55",
+    "x57",
+    "x59",
+    "x61",
+    "x63"
+   ]
+  },
+  {
+   "id": "les-2",
+   "type": "words",
+   "title": "Phone and fault words",
+   "estMinutes": 10,
+   "steps": [
+    "x01",
+    "x02",
+    "x03",
+    "x04",
+    "x05",
+    "x06",
+    "x07",
+    "x73",
+    "x74",
+    "x75"
+   ]
+  },
+  {
+   "id": "les-3",
+   "type": "grammar",
+   "title": "Als … dan and the past perfect",
+   "estMinutes": 15,
+   "steps": [
+    "g-als-dan",
+    "g-pluperfect",
+    "x08",
+    "x09",
+    "x10",
+    "x11",
+    "x12",
+    "x13",
+    "x14",
+    "x15",
+    "x16",
+    "x17",
+    "x18",
+    "x19",
+    "x20",
+    "x21",
+    "x22",
+    "x23",
+    "x24",
+    "x25",
+    "x26",
+    "x27",
+    "x28"
+   ]
+  },
+  {
+   "id": "les-4",
+   "type": "readListen",
+   "title": "Confirmation and lost parcel",
+   "estMinutes": 14,
+   "steps": [
+    "r-email",
+    "r-app",
+    "x50",
+    "x51",
+    "x52",
+    "x53",
+    "x54",
+    "x56",
+    "x58",
+    "x60",
+    "x62",
+    "x64"
+   ]
+  },
+  {
+   "id": "les-5",
+   "type": "write",
+   "title": "Complaint and message",
+   "estMinutes": 15,
+   "steps": [
+    "w-klacht",
+    "w-buur",
+    "x32",
+    "x33",
+    "x34",
+    "x35",
+    "x36",
+    "x37",
+    "x38"
+   ]
+  },
+  {
+   "id": "les-6",
+   "type": "speak",
+   "title": "On the phone yourself",
+   "estMinutes": 12,
+   "steps": [
+    "rp-call",
+    "x65",
+    "x66",
+    "x67",
+    "x68",
+    "x69",
+    "x70",
+    "x71",
+    "x72",
+    "x76",
+    "x77",
+    "x78",
+    "x79"
+   ]
+  },
+  {
+   "id": "les-7",
+   "type": "review",
+   "title": "Review",
+   "estMinutes": 12,
+   "steps": [
+    "x29",
+    "x30",
+    "x31",
+    "x39",
+    "x40",
+    "x41",
+    "x42",
+    "x43",
+    "x44",
+    "x45",
+    "x46",
+    "x47",
+    "x48",
+    "x49"
+   ]
+  }
+ ],
+ "faNotes": [
+  {
+   "topic": "Pronouncing schrijven, storing",
+   "note": "Consonant clusters at the start (st- in storing, sto-pcontact) tempt Persian speakers to say es-toring. Start directly on the s."
+  },
+  {
+   "topic": "اگر and als",
+   "note": "After an als-clause at the start, the Dutch main clause begins with the verb: Als ik tijd heb, bel ik. Persian keeps the subject first, so practise this pattern."
+  }
+ ]
+}

@@ -1,0 +1,2580 @@
+{
+ "id": "u06",
+ "number": 6,
+ "level": "A1.2",
+ "title": "Family and friends",
+ "titleNl": "Familie en vrienden",
+ "scenario": "Talking about your family, friends and neighbours with photos.",
+ "canDo": [
+  {
+   "id": "cd-1",
+   "skill": "speaking",
+   "text": "Can say who is in your family and where they live."
+  },
+  {
+   "id": "cd-2",
+   "skill": "speaking",
+   "text": "Can briefly describe a person’s character and looks."
+  },
+  {
+   "id": "cd-3",
+   "skill": "listening",
+   "text": "Can follow simple talk about relatives and ages."
+  },
+  {
+   "id": "cd-4",
+   "skill": "reading",
+   "text": "Can understand a personal email or invitation about family."
+  },
+  {
+   "id": "cd-5",
+   "skill": "writing",
+   "text": "Can write a short message about your family."
+  },
+  {
+   "id": "cd-6",
+   "skill": "grammar",
+   "text": "Can use possessives, niet or geen and the adjective -e."
+  }
+ ],
+ "lexicon": [
+  {
+   "id": "l-gezin",
+   "lemma": "gezin",
+   "pos": "noun",
+   "article": "het",
+   "plural": "gezinnen",
+   "en": "family (household)",
+   "example": {
+    "nl": "Ons gezin is klein.",
+    "en": "Our family is small."
+   },
+   "fa": "خانواده"
+  },
+  {
+   "id": "l-ouder",
+   "lemma": "ouder",
+   "pos": "noun",
+   "article": "de",
+   "plural": "ouders",
+   "en": "parent",
+   "example": {
+    "nl": "Mijn ouders zijn in Iran.",
+    "en": "My parents are in Iran."
+   },
+   "fa": "والدین"
+  },
+  {
+   "id": "l-zoon",
+   "lemma": "zoon",
+   "pos": "noun",
+   "article": "de",
+   "plural": "zonen",
+   "en": "son",
+   "example": {
+    "nl": "Hun zoon is acht jaar.",
+    "en": "Their son is eight years old."
+   },
+   "fa": "پسر"
+  },
+  {
+   "id": "l-dochter",
+   "lemma": "dochter",
+   "pos": "noun",
+   "article": "de",
+   "plural": "dochters",
+   "en": "daughter",
+   "example": {
+    "nl": "Onze dochter heet Lina.",
+    "en": "Our daughter is called Lina."
+   },
+   "fa": "دختر"
+  },
+  {
+   "id": "l-opa",
+   "lemma": "opa",
+   "pos": "noun",
+   "article": "de",
+   "plural": "opa's",
+   "en": "grandpa",
+   "example": {
+    "nl": "Mijn opa is tachtig.",
+    "en": "My grandpa is eighty."
+   },
+   "fa": "پدربزرگ"
+  },
+  {
+   "id": "l-oma",
+   "lemma": "oma",
+   "pos": "noun",
+   "article": "de",
+   "plural": "oma's",
+   "en": "grandma",
+   "example": {
+    "nl": "Mijn oma kan heel goed koken.",
+    "en": "My grandma can cook very well."
+   },
+   "fa": "مادربزرگ"
+  },
+  {
+   "id": "l-kleinkind",
+   "lemma": "kleinkind",
+   "pos": "noun",
+   "article": "het",
+   "plural": "kleinkinderen",
+   "en": "grandchild",
+   "example": {
+    "nl": "Marieke heeft vier kleinkinderen.",
+    "en": "Marieke has four grandchildren."
+   },
+   "fa": "نوه"
+  },
+  {
+   "id": "l-oom",
+   "lemma": "oom",
+   "pos": "noun",
+   "article": "de",
+   "plural": "ooms",
+   "en": "uncle",
+   "example": {
+    "nl": "Mijn oom woont in Teheran.",
+    "en": "My uncle lives in Tehran."
+   },
+   "note": "Persian distinguishes عمو and دایی; Dutch uses oom for both."
+  },
+  {
+   "id": "l-tante",
+   "lemma": "tante",
+   "pos": "noun",
+   "article": "de",
+   "plural": "tantes",
+   "en": "aunt",
+   "example": {
+    "nl": "Mijn tante belt elke week.",
+    "en": "My aunt calls every week."
+   },
+   "note": "Both عمه and خاله are tante."
+  },
+  {
+   "id": "l-neef",
+   "lemma": "neef",
+   "pos": "noun",
+   "article": "de",
+   "plural": "neven",
+   "en": "male cousin; nephew",
+   "example": {
+    "nl": "Mijn neef studeert in Delft.",
+    "en": "My cousin studies in Delft."
+   }
+  },
+  {
+   "id": "l-nicht",
+   "lemma": "nicht",
+   "pos": "noun",
+   "article": "de",
+   "plural": "nichten",
+   "en": "female cousin; niece",
+   "example": {
+    "nl": "Mijn nicht is een lieve meid.",
+    "en": "My niece is a sweet girl."
+   }
+  },
+  {
+   "id": "l-broertje",
+   "lemma": "broertje",
+   "pos": "noun",
+   "article": "het",
+   "plural": "broertjes",
+   "en": "little brother",
+   "example": {
+    "nl": "Mijn broertje is nog jong.",
+    "en": "My little brother is still young."
+   }
+  },
+  {
+   "id": "l-zusje",
+   "lemma": "zusje",
+   "pos": "noun",
+   "article": "het",
+   "plural": "zusjes",
+   "en": "little sister",
+   "example": {
+    "nl": "Haar zusje is heel grappig.",
+    "en": "Her little sister is very funny."
+   }
+  },
+  {
+   "id": "l-schoonmoeder",
+   "lemma": "schoonmoeder",
+   "pos": "noun",
+   "article": "de",
+   "plural": "schoonmoeders",
+   "en": "mother-in-law",
+   "example": {
+    "nl": "Mijn schoonmoeder komt in mei.",
+    "en": "My mother-in-law is coming in May."
+   }
+  },
+  {
+   "id": "l-schoonvader",
+   "lemma": "schoonvader",
+   "pos": "noun",
+   "article": "de",
+   "plural": "schoonvaders",
+   "en": "father-in-law",
+   "example": {
+    "nl": "Mijn schoonvader is met pensioen.",
+    "en": "My father-in-law is retired."
+   }
+  },
+  {
+   "id": "l-buur",
+   "lemma": "buur",
+   "pos": "noun",
+   "article": "de",
+   "plural": "buren",
+   "en": "neighbour",
+   "example": {
+    "nl": "Onze buren zijn heel aardig.",
+    "en": "Our neighbours are very kind."
+   },
+   "fa": "همسایه"
+  },
+  {
+   "id": "l-hond",
+   "lemma": "hond",
+   "pos": "noun",
+   "article": "de",
+   "plural": "honden",
+   "en": "dog",
+   "example": {
+    "nl": "De hond van Marieke is oud.",
+    "en": "Marieke’s dog is old."
+   },
+   "fa": "سگ"
+  },
+  {
+   "id": "l-kat",
+   "lemma": "kat",
+   "pos": "noun",
+   "article": "de",
+   "plural": "katten",
+   "en": "cat",
+   "example": {
+    "nl": "Wij hebben geen kat.",
+    "en": "We do not have a cat."
+   },
+   "fa": "گربه"
+  },
+  {
+   "id": "l-foto",
+   "lemma": "foto",
+   "pos": "noun",
+   "article": "de",
+   "plural": "foto's",
+   "en": "photo",
+   "example": {
+    "nl": "Dit is een foto van mijn ouders.",
+    "en": "This is a photo of my parents."
+   },
+   "fa": "عکس"
+  },
+  {
+   "id": "l-verjaardag",
+   "lemma": "verjaardag",
+   "pos": "noun",
+   "article": "de",
+   "plural": "verjaardagen",
+   "en": "birthday",
+   "example": {
+    "nl": "Wanneer is je verjaardag?",
+    "en": "When is your birthday?"
+   },
+   "fa": "تولد"
+  },
+  {
+   "id": "l-feest",
+   "lemma": "feest",
+   "pos": "noun",
+   "article": "het",
+   "plural": "feesten",
+   "en": "party",
+   "example": {
+    "nl": "Het feest is bij Marieke thuis.",
+    "en": "The party is at Marieke’s home."
+   },
+   "fa": "جشن"
+  },
+  {
+   "id": "l-cadeau",
+   "lemma": "cadeau",
+   "pos": "noun",
+   "article": "het",
+   "plural": "cadeaus",
+   "en": "present",
+   "example": {
+    "nl": "We kopen een cadeau voor haar.",
+    "en": "We are buying a present for her."
+   },
+   "fa": "هدیه"
+  },
+  {
+   "id": "l-pensioen",
+   "lemma": "pensioen",
+   "pos": "noun",
+   "article": "het",
+   "plural": "pensioenen",
+   "en": "pension; retirement",
+   "example": {
+    "nl": "Mijn vader is met pensioen.",
+    "en": "My father is retired."
+   },
+   "fa": "بازنشستگی"
+  },
+  {
+   "id": "l-missen",
+   "lemma": "missen",
+   "pos": "verb",
+   "verb": {
+    "present3": "mist",
+    "pastSg": "miste",
+    "pastPl": "misten",
+    "participle": "gemist",
+    "aux": "hebben",
+    "irregular": false
+   },
+   "en": "to miss",
+   "example": {
+    "nl": "Ik mis mijn familie.",
+    "en": "I miss my family."
+   },
+   "fa": "دلتنگ بودن"
+  },
+  {
+   "id": "l-bellen",
+   "lemma": "bellen",
+   "pos": "verb",
+   "verb": {
+    "present3": "belt",
+    "pastSg": "belde",
+    "pastPl": "belden",
+    "participle": "gebeld",
+    "aux": "hebben",
+    "irregular": false
+   },
+   "en": "to call, phone",
+   "example": {
+    "nl": "Ik bel mijn moeder elke zondag.",
+    "en": "I call my mother every Sunday."
+   },
+   "fa": "زنگ زدن"
+  },
+  {
+   "id": "l-bezoeken",
+   "lemma": "bezoeken",
+   "pos": "verb",
+   "verb": {
+    "present3": "bezoekt",
+    "pastSg": "bezocht",
+    "pastPl": "bezochten",
+    "participle": "bezocht",
+    "aux": "hebben",
+    "irregular": true
+   },
+   "en": "to visit",
+   "example": {
+    "nl": "We bezoeken mijn ouders in de zomer.",
+    "en": "We visit my parents in the summer."
+   },
+   "fa": "دیدن کردن"
+  },
+  {
+   "id": "l-vieren",
+   "lemma": "vieren",
+   "pos": "verb",
+   "verb": {
+    "present3": "viert",
+    "pastSg": "vierde",
+    "pastPl": "vierden",
+    "participle": "gevierd",
+    "aux": "hebben",
+    "irregular": false
+   },
+   "en": "to celebrate",
+   "example": {
+    "nl": "Wij vieren Norooz in maart.",
+    "en": "We celebrate Nowruz in March."
+   },
+   "fa": "جشن گرفتن"
+  },
+  {
+   "id": "l-lijken",
+   "lemma": "lijken",
+   "pos": "verb",
+   "verb": {
+    "present3": "lijkt",
+    "pastSg": "leek",
+    "pastPl": "leken",
+    "participle": "geleken",
+    "aux": "hebben",
+    "irregular": true
+   },
+   "en": "to resemble (lijken op); to seem",
+   "example": {
+    "nl": "Je lijkt op je vader.",
+    "en": "You look like your father."
+   },
+   "fa": "شبیه بودن"
+  },
+  {
+   "id": "l-logeren",
+   "lemma": "logeren",
+   "pos": "verb",
+   "verb": {
+    "present3": "logeert",
+    "pastSg": "logeerde",
+    "pastPl": "logeerden",
+    "participle": "gelogeerd",
+    "aux": "hebben",
+    "irregular": false
+   },
+   "en": "to stay over (as a guest)",
+   "example": {
+    "nl": "Mijn ouders logeren bij ons.",
+    "en": "My parents are staying with us."
+   }
+  },
+  {
+   "id": "l-gescheiden",
+   "lemma": "gescheiden",
+   "pos": "adj",
+   "en": "divorced",
+   "example": {
+    "nl": "Haar ouders zijn gescheiden.",
+    "en": "Her parents are divorced."
+   }
+  },
+  {
+   "id": "l-alleen",
+   "lemma": "alleen",
+   "pos": "adv",
+   "en": "alone; only",
+   "example": {
+    "nl": "Marieke woont alleen.",
+    "en": "Marieke lives alone."
+   },
+   "fa": "تنها"
+  },
+  {
+   "id": "l-lief",
+   "lemma": "lief",
+   "pos": "adj",
+   "en": "sweet, dear",
+   "example": {
+    "nl": "Wat een lief kind!",
+    "en": "What a sweet child!"
+   },
+   "fa": "دوست‌داشتنی"
+  },
+  {
+   "id": "l-jong",
+   "lemma": "jong",
+   "pos": "adj",
+   "en": "young",
+   "example": {
+    "nl": "Zijn moeder is nog jong.",
+    "en": "His mother is still young."
+   },
+   "fa": "جوان"
+  },
+  {
+   "id": "l-grappig",
+   "lemma": "grappig",
+   "pos": "adj",
+   "en": "funny",
+   "example": {
+    "nl": "Mijn opa is een grappige man.",
+    "en": "My grandpa is a funny man."
+   },
+   "fa": "بامزه"
+  },
+  {
+   "id": "l-streng",
+   "lemma": "streng",
+   "pos": "adj",
+   "en": "strict",
+   "example": {
+    "nl": "Mijn vader was niet streng.",
+    "en": "My father was not strict."
+   },
+   "fa": "سخت‌گیر"
+  },
+  {
+   "id": "l-donker",
+   "lemma": "donker",
+   "pos": "adj",
+   "en": "dark",
+   "example": {
+    "nl": "Ze heeft donker haar.",
+    "en": "She has dark hair."
+   },
+   "fa": "تیره"
+  },
+  {
+   "id": "l-haar",
+   "lemma": "haar",
+   "pos": "noun",
+   "article": "het",
+   "plural": "haren",
+   "en": "hair",
+   "example": {
+    "nl": "Hij heeft kort haar.",
+    "en": "He has short hair."
+   },
+   "fa": "مو"
+  },
+  {
+   "id": "l-oog",
+   "lemma": "oog",
+   "pos": "noun",
+   "article": "het",
+   "plural": "ogen",
+   "en": "eye",
+   "example": {
+    "nl": "Mijn zoon heeft bruine ogen.",
+    "en": "My son has brown eyes."
+   },
+   "fa": "چشم"
+  },
+  {
+   "id": "l-bruin",
+   "lemma": "bruin",
+   "pos": "adj",
+   "en": "brown",
+   "example": {
+    "nl": "Onze hond is bruin.",
+    "en": "Our dog is brown."
+   },
+   "fa": "قهوه‌ای"
+  }
+ ],
+ "grammar": [
+  {
+   "id": "g-possessive",
+   "tag": "possessive",
+   "title": "My, your, his, her, our",
+   "explanation": "A possessive stands before a noun and says whose it is: *mijn* (my), *jouw/je* (your), *uw* (your, formal), *zijn* (his), *haar* (her), *ons/onze* (our), *jullie/je* (your, plural), *hun* (their).\n\nUse *je* when nothing is stressed: *Hoe gaat het met je moeder?* Use *jouw* for contrast: *Is dit jouw jas of mijn jas?*\n\nOnly *our* changes with the noun. Use *ons* before a singular *het*-word (*ons huis, ons kind*) and *onze* before *de*-words and all plurals (*onze dochter, onze ouders, onze huizen*).\n\nWith a name, Dutch can add -s (*Sara's broer, Mariekes hond*), but *van* is very common: *de broer van Sara*. Dutch has no suffix like Persian *-am/-at/-ash*; the possessive is a separate word in front.",
+   "examples": [
+    {
+     "nl": "Mijn ouders wonen in Iran.",
+     "en": "My parents live in Iran."
+    },
+    {
+     "nl": "Is dat je broer?",
+     "en": "Is that your brother?"
+    },
+    {
+     "nl": "Zijn dochter is zes.",
+     "en": "His daughter is six."
+    },
+    {
+     "nl": "Haar man werkt in een ziekenhuis.",
+     "en": "Her husband works in a hospital."
+    },
+    {
+     "nl": "Ons huis is niet groot.",
+     "en": "Our house is not big."
+    },
+    {
+     "nl": "Onze buren hebben een hond.",
+     "en": "Our neighbours have a dog."
+    },
+    {
+     "nl": "De moeder van Ali belt elke week.",
+     "en": "Ali’s mother calls every week."
+    }
+   ],
+   "commonErrors": [
+    {
+     "wrong": "Onze huis is klein.",
+     "right": "Ons huis is klein.",
+     "why": "Huis is a singular het-word, so ons."
+    },
+    {
+     "wrong": "Ons ouders komen.",
+     "right": "Onze ouders komen.",
+     "why": "Plurals always take onze."
+    },
+    {
+     "wrong": "Marieke en zijn hond.",
+     "right": "Marieke en haar hond.",
+     "why": "Marieke is a woman: haar."
+    }
+   ]
+  },
+  {
+   "id": "g-nietgeen",
+   "tag": "nietGeen",
+   "title": "niet or geen?",
+   "explanation": "*Geen* means *not a / no*. Use it to negate a noun with *een* or with no article: *Ik heb een hond* becomes *Ik heb geen hond*. *Wij hebben kinderen* becomes *Wij hebben geen kinderen*.\n\nUse *niet* for everything else: verbs (*Ik rook niet*), adjectives (*Hij is niet streng*), places and nouns with *de, het* or a possessive (*Ik bel mijn broer niet*, *Dat is niet de buurman*).\n\nPosition: *niet* usually goes before the part it negates (before an adjective or a preposition group: *Ze woont niet in Utrecht*) but after a definite object (*Ik ken die man niet*). Never combine *niet een* when you mean *no*.",
+   "examples": [
+    {
+     "nl": "Ik heb geen broer.",
+     "en": "I have no brother."
+    },
+    {
+     "nl": "Wij hebben geen huisdieren.",
+     "en": "We have no pets."
+    },
+    {
+     "nl": "Mijn opa is niet streng.",
+     "en": "My grandpa is not strict."
+    },
+    {
+     "nl": "Ik bel mijn zus niet.",
+     "en": "I do not call my sister."
+    },
+    {
+     "nl": "Ze woont niet in Nederland.",
+     "en": "She does not live in the Netherlands."
+    }
+   ],
+   "commonErrors": [
+    {
+     "wrong": "Ik heb niet een zus.",
+     "right": "Ik heb geen zus.",
+     "why": "een + not becomes geen."
+    },
+    {
+     "wrong": "Hij is geen aardig.",
+     "right": "Hij is niet aardig.",
+     "why": "An adjective alone takes niet."
+    },
+    {
+     "wrong": "Ik ken niet die vrouw.",
+     "right": "Ik ken die vrouw niet.",
+     "why": "Niet follows a definite object."
+    }
+   ]
+  },
+  {
+   "id": "g-adj",
+   "tag": "adjEnding",
+   "title": "The -e on adjectives",
+   "explanation": "An adjective **after** the noun never gets an ending: *De hond is lief. Het kind is lief.*\n\nAn adjective **before** the noun usually gets -e: *de lieve hond, het lieve kind, een lieve hond, lieve kinderen, mijn lieve oma*.\n\nThere is one important exception: a singular *het*-word after *een*, *geen* or no article gets **no -e**: *een lief kind, een groot gezin, geen nieuw huis*. So the article of the noun matters.\n\nSpelling changes: a long vowel loses one letter (*groot, grote*), a short vowel doubles the consonant (*druk, drukke*), and f/s often become v/z (*lief, lieve; grijs, grijze*).",
+   "examples": [
+    {
+     "nl": "een grote familie",
+     "en": "a big family"
+    },
+    {
+     "nl": "een klein gezin",
+     "en": "a small family"
+    },
+    {
+     "nl": "het kleine meisje",
+     "en": "the little girl"
+    },
+    {
+     "nl": "mijn lieve oma",
+     "en": "my dear grandma"
+    },
+    {
+     "nl": "Mijn oma is lief.",
+     "en": "My grandma is sweet."
+    }
+   ],
+   "commonErrors": [
+    {
+     "wrong": "een groote familie",
+     "right": "een grote familie",
+     "why": "Drop one o when you add -e."
+    },
+    {
+     "wrong": "een kleine gezin",
+     "right": "een klein gezin",
+     "why": "een + singular het-word takes no -e."
+    },
+    {
+     "wrong": "De man is aardige.",
+     "right": "De man is aardig.",
+     "why": "No ending after the noun."
+    }
+   ]
+  }
+ ],
+ "dialogue": {
+  "id": "d-main",
+  "title": "Foto’s bij de koffie",
+  "setting": "Marieke visits Ali and Sara and they look at family photos.",
+  "speakers": [
+   {
+    "name": "Marieke",
+    "role": "neighbour",
+    "voice": "female"
+   },
+   {
+    "name": "Sara",
+    "role": "Marieke’s neighbour",
+    "voice": "female"
+   },
+   {
+    "name": "Ali",
+    "role": "Sara’s husband",
+    "voice": "male"
+   }
+  ],
+  "lines": [
+   {
+    "speaker": "Marieke",
+    "nl": "Wat een mooie foto! Is dat jullie familie?",
+    "en": "What a nice photo! Is that your family?"
+   },
+   {
+    "speaker": "Sara",
+    "nl": "Ja, dat zijn mijn ouders en mijn broer.",
+    "en": "Yes, those are my parents and my brother."
+   },
+   {
+    "speaker": "Marieke",
+    "nl": "Wonen ze in Nederland?",
+    "en": "Do they live in the Netherlands?"
+   },
+   {
+    "speaker": "Sara",
+    "nl": "Nee, helaas niet. Ze wonen in Iran.",
+    "en": "No, unfortunately not. They live in Iran."
+   },
+   {
+    "speaker": "Marieke",
+    "nl": "Dat is ver. Mis je ze?",
+    "en": "That is far. Do you miss them?"
+   },
+   {
+    "speaker": "Sara",
+    "nl": "Ja, heel erg. Ik bel mijn moeder elke zondag.",
+    "en": "Yes, very much. I call my mother every Sunday."
+   },
+   {
+    "speaker": "Marieke",
+    "nl": "En wie is die man met de bril?",
+    "en": "And who is that man with the glasses?"
+   },
+   {
+    "speaker": "Sara",
+    "nl": "Dat is mijn broer. Hij is niet getrouwd.",
+    "en": "That is my brother. He is not married."
+   },
+   {
+    "speaker": "Ali",
+    "nl": "Dit is mijn zus. Zij heeft een klein dochtertje.",
+    "en": "This is my sister. She has a little daughter."
+   },
+   {
+    "speaker": "Marieke",
+    "nl": "Wat een lief kind! Ze lijkt op jou, Ali.",
+    "en": "What a sweet child! She looks like you, Ali."
+   },
+   {
+    "speaker": "Ali",
+    "nl": "Ja, ze heeft onze donkere ogen.",
+    "en": "Yes, she has our dark eyes."
+   },
+   {
+    "speaker": "Marieke",
+    "nl": "Hebben jullie zelf kinderen?",
+    "en": "Do you have children yourselves?"
+   },
+   {
+    "speaker": "Sara",
+    "nl": "Nee, wij hebben nog geen kinderen.",
+    "en": "No, we do not have children yet."
+   },
+   {
+    "speaker": "Ali",
+    "nl": "En u? Heeft u een grote familie?",
+    "en": "And you? Do you have a big family?"
+   },
+   {
+    "speaker": "Marieke",
+    "nl": "Zeg maar je, hoor! Ik heb twee zoons en vier kleinkinderen.",
+    "en": "Do say je! I have two sons and four grandchildren."
+   },
+   {
+    "speaker": "Sara",
+    "nl": "Wonen jouw zoons in Utrecht?",
+    "en": "Do your sons live in Utrecht?"
+   },
+   {
+    "speaker": "Marieke",
+    "nl": "De ene zoon wel, de andere woont in Groningen.",
+    "en": "One son does, the other lives in Groningen."
+   },
+   {
+    "speaker": "Marieke",
+    "nl": "Kom zaterdag op mijn feest. Dan kunnen jullie hen zien.",
+    "en": "Come to my party on Saturday. Then you can see them."
+   },
+   {
+    "speaker": "Sara",
+    "nl": "Graag! Dat lijkt me heel gezellig.",
+    "en": "With pleasure! That sounds lovely."
+   }
+  ],
+  "questions": [
+   {
+    "id": "dq1",
+    "question": "Where do Sara’s parents live?",
+    "options": [
+     "In Utrecht",
+     "In Iran",
+     "In Groningen"
+    ],
+    "correct": 1
+   },
+   {
+    "id": "dq2",
+    "question": "Who is the man with the glasses?",
+    "options": [
+     "Ali’s father",
+     "Sara’s brother",
+     "Marieke’s son"
+    ],
+    "correct": 1
+   },
+   {
+    "id": "dq3",
+    "question": "How many grandchildren does Marieke have?",
+    "options": [
+     "Three",
+     "Four",
+     "Two"
+    ],
+    "correct": 1
+   },
+   {
+    "id": "dq4",
+    "question": "Who does the little girl look like?",
+    "options": [
+     "Ali",
+     "Sara",
+     "Marieke"
+    ],
+    "correct": 0
+   }
+  ]
+ },
+ "readings": [
+  {
+   "id": "r-email",
+   "title": "Mijn familie",
+   "genre": "email",
+   "text": "Beste Daan,\n\nJe vroeg naar mijn familie. Ik stuur je een foto. Wij zijn een groot gezin. Mijn vader heet Reza en hij is met pensioen. Mijn moeder, Mina, is nog niet met pensioen. Zij werkt op een school en ze is heel druk.\n\nIk heb een broer en een zus. Mijn broer is achtentwintig en hij is niet getrouwd. Hij studeert nog. Mijn zus is getrouwd en ze heeft een klein dochtertje. Het meisje heet Lina. Ze is twee jaar en ze is erg grappig.\n\nMijn oma woont bij mijn ouders in huis. Zij is al vijfentachtig, maar ze kan nog heel goed koken. Ik mis haar eten! Mijn opa is er niet meer.\n\nIn de zomer komen mijn ouders naar Nederland. Ze logeren drie weken bij ons. Dan kun je ze misschien zien. Heb jij ook broers of zussen?\n\nGroeten,\nSara",
+   "questions": [
+    {
+     "id": "r-email-q1",
+     "question": "Who is retired?",
+     "options": [
+      "Both parents",
+      "Sara’s mother",
+      "Sara’s father"
+     ],
+     "correct": 2
+    },
+    {
+     "id": "r-email-q2",
+     "question": "Where does Sara’s grandmother live?",
+     "options": [
+      "Alone",
+      "With Sara",
+      "With Sara’s parents"
+     ],
+     "correct": 2
+    },
+    {
+     "id": "r-email-q3",
+     "question": "What will happen in summer?",
+     "options": [
+      "Her sister gets married",
+      "Sara flies to Iran",
+      "Her parents visit the Netherlands"
+     ],
+     "correct": 2
+    },
+    {
+     "id": "r-email-q4",
+     "question": "Which sentence is true?",
+     "options": [
+      "Daan is Sara’s brother.",
+      "Sara’s brother is married.",
+      "Sara’s sister has a daughter."
+     ],
+     "correct": 2
+    }
+   ],
+   "glossary": [
+    {
+     "nl": "vroeg naar",
+     "en": "asked about"
+    },
+    {
+     "nl": "stuur",
+     "en": "send"
+    },
+    {
+     "nl": "studeert",
+     "en": "studies"
+    },
+    {
+     "nl": "erg",
+     "en": "very"
+    },
+    {
+     "nl": "er niet meer",
+     "en": "has passed away"
+    },
+    {
+     "nl": "zomer",
+     "en": "summer"
+    },
+    {
+     "nl": "misschien",
+     "en": "maybe"
+    }
+   ]
+  },
+  {
+   "id": "r-invite",
+   "title": "Uitnodiging van Marieke",
+   "genre": "invitation",
+   "text": "Lieve buren,\n\nIk word vijfenzestig! Dat wil ik graag vieren met mijn familie, mijn vrienden en mijn buren.\n\nHet feest is zaterdag 14 juni, vanaf drie uur 's middags, in mijn tuin. Mijn zoons komen ook, met hun vrouwen en de kinderen. Mijn kleinkinderen zijn druk maar heel lief. Onze hond is er natuurlijk ook. Hij is oud en rustig, maar hij houdt niet van harde muziek. Daarom is er geen harde muziek.\n\nJe hoeft geen groot cadeau te kopen. Een kleine plant of een lekker gerecht uit jouw land is genoeg.\n\nMijn oudste zoon woont in Groningen. Hij komt met de trein en blijft een nacht bij mij slapen. Mijn andere zoon woont hier in de buurt.\n\nLaat je even weten of je komt? Bel me of kom aan de deur.\n\nMarieke",
+   "questions": [
+    {
+     "id": "r-invite-q1",
+     "question": "When does the party start?",
+     "options": [
+      "At three in the afternoon",
+      "At fourteen o’clock",
+      "At five in the evening"
+     ],
+     "correct": 0
+    },
+    {
+     "id": "r-invite-q2",
+     "question": "Why is there no loud music?",
+     "options": [
+      "The neighbours complain",
+      "The dog does not like it",
+      "The children are sleeping"
+     ],
+     "correct": 1
+    },
+    {
+     "id": "r-invite-q3",
+     "question": "What present does Marieke suggest?",
+     "options": [
+      "A small plant or a dish",
+      "Money",
+      "A big present"
+     ],
+     "correct": 0
+    }
+   ],
+   "glossary": [
+    {
+     "nl": "uitnodiging",
+     "en": "invitation"
+    },
+    {
+     "nl": "vanaf",
+     "en": "from"
+    },
+    {
+     "nl": "tuin",
+     "en": "garden"
+    },
+    {
+     "nl": "houdt niet van",
+     "en": "does not like"
+    },
+    {
+     "nl": "harde muziek",
+     "en": "loud music"
+    },
+    {
+     "nl": "daarom",
+     "en": "that is why"
+    },
+    {
+     "nl": "plant",
+     "en": "plant"
+    },
+    {
+     "nl": "deur",
+     "en": "door"
+    },
+    {
+     "nl": "hoeft",
+     "en": "need to"
+    }
+   ]
+  }
+ ],
+ "writing": [
+  {
+   "id": "w-family",
+   "prompt": "Write to Daan about your own family.",
+   "promptNl": "Schrijf een e-mail over je familie.",
+   "register": "informal",
+   "minWords": 40,
+   "maxWords": 90,
+   "contentPoints": [
+    "Say how big your family is and where they live",
+    "Describe two family members with adjectives",
+    "Say one thing someone does not do or have",
+    "Ask Daan about his family"
+   ],
+   "modelAnswer": "Beste Daan,\n\nMijn familie is niet zo groot. Mijn ouders wonen in Iran. Mijn vader is een rustige man en mijn moeder is heel lief. Ik heb een jonge zus, maar geen broer. Mijn zus is nog niet getrouwd. Ik bel haar elke week, want ik mis haar. Heb jij een groot gezin?\n\nGroeten,\nAli",
+   "targetTags": [
+    "possessive",
+    "adjEnding",
+    "nietGeen"
+   ]
+  },
+  {
+   "id": "w-party",
+   "prompt": "Reply to Marieke’s invitation. Say you are coming and what you will bring.",
+   "promptNl": "Schrijf een berichtje aan Marieke.",
+   "register": "informal",
+   "minWords": 25,
+   "maxWords": 60,
+   "contentPoints": [
+    "Say thank you and that you are coming",
+    "Say what you will bring",
+    "Ask one question about the party"
+   ],
+   "modelAnswer": "Lieve Marieke,\n\nDank je wel voor je uitnodiging! Wij komen heel graag. Ik maak een lekker Iraans gerecht voor je feest. Komt je zoon uit Groningen ook? Tot zaterdag!\n\nGroetjes,\nSara",
+   "targetTags": [
+    "possessive",
+    "adjEnding"
+   ]
+  }
+ ],
+ "roleplay": {
+  "id": "rp-family",
+  "setting": "At Marieke’s party, one of her sons asks about your family.",
+  "learnerRole": "A neighbour of Marieke",
+  "partnerRole": "Marieke’s son",
+  "goals": [
+   "Say who is in your family",
+   "Describe one person",
+   "Use niet or geen",
+   "Ask about his family"
+  ],
+  "script": [
+   {
+    "partner": "Hallo! Ben jij de buurvrouw of buurman van mijn moeder?",
+    "partnerEn": "Hello! Are you my mother’s neighbour?",
+    "expected": [
+     "Ja, wij zijn haar buren.",
+     "Ja, ons huis is naast haar huis."
+    ],
+    "hintEn": "Confirm with haar or ons."
+   },
+   {
+    "partner": "Wonen jouw ouders ook in Nederland?",
+    "partnerEn": "Do your parents live in the Netherlands too?",
+    "expected": [
+     "Nee, mijn ouders wonen in Iran.",
+     "Nee, mijn ouders wonen niet in Nederland."
+    ],
+    "hintEn": "Use mijn and niet."
+   },
+   {
+    "partner": "Heb je broers of zussen?",
+    "partnerEn": "Do you have brothers or sisters?",
+    "expected": [
+     "Ja, ik heb een broer en een zus.",
+     "Nee, ik heb geen broers of zussen."
+    ],
+    "hintEn": "Use geen if you have none."
+   },
+   {
+    "partner": "Hoe is je moeder?",
+    "partnerEn": "What is your mother like?",
+    "expected": [
+     "Mijn moeder is heel lief.",
+     "Ze is een lieve en drukke vrouw."
+    ],
+    "hintEn": "Use one or two adjectives."
+   },
+   {
+    "partner": "Heb je zelf kinderen?",
+    "partnerEn": "Do you have children yourself?",
+    "expected": [
+     "Nee, ik heb geen kinderen.",
+     "Ja, ik heb een kleine dochter."
+    ],
+    "hintEn": "Use geen, or an adjective with -e."
+   },
+   {
+    "partner": "Wil je nog iets over mij weten?",
+    "partnerEn": "Would you like to know something about me?",
+    "expected": [
+     "Ja, heb je een groot gezin?",
+     "Ja, wonen je kinderen in Groningen?"
+    ],
+    "hintEn": "Ask a question."
+   }
+  ]
+ },
+ "exercises": [
+  {
+   "id": "x01",
+   "kind": "gapFill",
+   "skill": "grammar",
+   "tags": [
+    "possessive"
+   ],
+   "prompt": "Fill in the gap.",
+   "text": "Ik heb een zus. ___ naam is Nika.",
+   "gaps": [
+    [
+     "Haar"
+    ]
+   ],
+   "en": "I have a sister. Her name is Nika."
+  },
+  {
+   "id": "x02",
+   "kind": "gapFill",
+   "skill": "grammar",
+   "tags": [
+    "possessive"
+   ],
+   "prompt": "Fill in the gap.",
+   "text": "Ali belt ___ moeder elke week.",
+   "gaps": [
+    [
+     "zijn"
+    ]
+   ],
+   "en": "Ali calls his mother every week.",
+   "hint": "his"
+  },
+  {
+   "id": "x03",
+   "kind": "gapFill",
+   "skill": "grammar",
+   "tags": [
+    "possessive"
+   ],
+   "prompt": "Fill in the gap.",
+   "text": "Wij hebben een huis. ___ huis is klein.",
+   "gaps": [
+    [
+     "Ons"
+    ]
+   ],
+   "en": "We have a house. Our house is small.",
+   "hint": "huis is a het-word"
+  },
+  {
+   "id": "x04",
+   "kind": "gapFill",
+   "skill": "grammar",
+   "tags": [
+    "possessive"
+   ],
+   "prompt": "Fill in the gap.",
+   "text": "___ ouders wonen in Iran.",
+   "gaps": [
+    [
+     "Onze"
+    ]
+   ],
+   "en": "Our parents live in Iran.",
+   "hint": "our"
+  },
+  {
+   "id": "x05",
+   "kind": "gapFill",
+   "skill": "grammar",
+   "tags": [
+    "possessive"
+   ],
+   "prompt": "Fill in the gap.",
+   "text": "Mijn buren hebben een hond. ___ hond is oud.",
+   "gaps": [
+    [
+     "Hun"
+    ]
+   ],
+   "en": "My neighbours have a dog. Their dog is old."
+  },
+  {
+   "id": "x06",
+   "kind": "gapFill",
+   "skill": "grammar",
+   "tags": [
+    "possessive",
+    "politeRegister"
+   ],
+   "prompt": "Fill in the gap.",
+   "text": "Mevrouw, is dit ___ tas?",
+   "gaps": [
+    [
+     "uw"
+    ]
+   ],
+   "en": "Madam, is this your bag?",
+   "hint": "formal your"
+  },
+  {
+   "id": "x07",
+   "kind": "gapFill",
+   "skill": "grammar",
+   "tags": [
+    "nietGeen"
+   ],
+   "prompt": "Fill in the gap.",
+   "text": "Ik heb ___ broer, alleen een zus.",
+   "gaps": [
+    [
+     "geen"
+    ]
+   ],
+   "en": "I have no brother, only a sister."
+  },
+  {
+   "id": "x08",
+   "kind": "gapFill",
+   "skill": "grammar",
+   "tags": [
+    "nietGeen"
+   ],
+   "prompt": "Fill in the gap.",
+   "text": "Mijn oma is ___ streng. Ze is heel lief.",
+   "gaps": [
+    [
+     "niet"
+    ]
+   ],
+   "en": "My grandma is not strict."
+  },
+  {
+   "id": "x09",
+   "kind": "gapFill",
+   "skill": "grammar",
+   "tags": [
+    "nietGeen"
+   ],
+   "prompt": "Fill in the gap.",
+   "text": "Wij hebben ___ huisdieren.",
+   "gaps": [
+    [
+     "geen"
+    ]
+   ],
+   "en": "We have no pets."
+  },
+  {
+   "id": "x10",
+   "kind": "gapFill",
+   "skill": "grammar",
+   "tags": [
+    "adjEnding"
+   ],
+   "prompt": "Fill in the gap.",
+   "text": "Zij heeft een ___ dochtertje. (lief)",
+   "gaps": [
+    [
+     "lief"
+    ]
+   ],
+   "en": "She has a sweet little daughter.",
+   "hint": "het-word after een"
+  },
+  {
+   "id": "x11",
+   "kind": "gapFill",
+   "skill": "grammar",
+   "tags": [
+    "adjEnding"
+   ],
+   "prompt": "Fill in the gap.",
+   "text": "Mijn vader is een ___ man. (rustig)",
+   "gaps": [
+    [
+     "rustige"
+    ]
+   ],
+   "en": "My father is a calm man."
+  },
+  {
+   "id": "x12",
+   "kind": "gapFill",
+   "skill": "grammar",
+   "tags": [
+    "adjEnding"
+   ],
+   "prompt": "Fill in the gap.",
+   "text": "We zijn een ___ gezin. (groot)",
+   "gaps": [
+    [
+     "groot"
+    ]
+   ],
+   "en": "We are a big family.",
+   "hint": "gezin is a het-word"
+  },
+  {
+   "id": "x13",
+   "kind": "wordOrder",
+   "skill": "grammar",
+   "tags": [
+    "possessive"
+   ],
+   "prompt": "Put the words in the right order.",
+   "tiles": [
+    "Mijn",
+    "ouders",
+    "komen",
+    "in",
+    "de",
+    "zomer"
+   ],
+   "en": "My parents are coming in the summer.",
+   "answers": [
+    "Mijn ouders komen in de zomer.",
+    "In de zomer komen mijn ouders."
+   ]
+  },
+  {
+   "id": "x14",
+   "kind": "wordOrder",
+   "skill": "grammar",
+   "tags": [
+    "possessive",
+    "inversion"
+   ],
+   "prompt": "Put the words in the right order.",
+   "tiles": [
+    "In",
+    "de",
+    "zomer",
+    "komen",
+    "onze",
+    "ouders"
+   ],
+   "en": "In summer our parents are coming.",
+   "answers": [
+    "In de zomer komen onze ouders.",
+    "Onze ouders komen in de zomer."
+   ]
+  },
+  {
+   "id": "x15",
+   "kind": "wordOrder",
+   "skill": "grammar",
+   "tags": [
+    "nietGeen"
+   ],
+   "prompt": "Put the words in the right order.",
+   "tiles": [
+    "Ik",
+    "heb",
+    "geen",
+    "broers",
+    "of",
+    "zussen."
+   ],
+   "en": "I have no brothers or sisters.",
+   "answers": [
+    "Ik heb geen broers of zussen."
+   ]
+  },
+  {
+   "id": "x16",
+   "kind": "wordOrder",
+   "skill": "grammar",
+   "tags": [
+    "nietGeen"
+   ],
+   "prompt": "Put the words in the right order.",
+   "tiles": [
+    "Mijn",
+    "broer",
+    "is",
+    "niet",
+    "getrouwd."
+   ],
+   "en": "My brother is not married.",
+   "answers": [
+    "Mijn broer is niet getrouwd."
+   ]
+  },
+  {
+   "id": "x17",
+   "kind": "wordOrder",
+   "skill": "grammar",
+   "tags": [
+    "nietGeen"
+   ],
+   "prompt": "Put the words in the right order.",
+   "tiles": [
+    "Ik",
+    "ken",
+    "haar",
+    "zoon",
+    "niet."
+   ],
+   "en": "I do not know her son.",
+   "answers": [
+    "Ik ken haar zoon niet.",
+    "Haar zoon ken ik niet."
+   ]
+  },
+  {
+   "id": "x18",
+   "kind": "wordOrder",
+   "skill": "grammar",
+   "tags": [
+    "adjEnding"
+   ],
+   "prompt": "Put the words in the right order.",
+   "tiles": [
+    "Daan",
+    "is",
+    "een",
+    "heel",
+    "aardige",
+    "collega."
+   ],
+   "en": "Daan is a very kind colleague.",
+   "answers": [
+    "Daan is een heel aardige collega."
+   ]
+  },
+  {
+   "id": "x19",
+   "kind": "wordOrder",
+   "skill": "grammar",
+   "tags": [
+    "v2",
+    "possessive"
+   ],
+   "prompt": "Put the words in the right order.",
+   "tiles": [
+    "Zijn",
+    "zus",
+    "heeft",
+    "een",
+    "klein",
+    "kind."
+   ],
+   "en": "His sister has a small child.",
+   "answers": [
+    "Zijn zus heeft een klein kind."
+   ]
+  },
+  {
+   "id": "x20",
+   "kind": "wordOrder",
+   "skill": "grammar",
+   "tags": [
+    "questions"
+   ],
+   "prompt": "Put the words in the right order.",
+   "tiles": [
+    "Woont",
+    "jouw",
+    "familie",
+    "in",
+    "Iran?"
+   ],
+   "en": "Does your family live in Iran?",
+   "answers": [
+    "Woont jouw familie in Iran?"
+   ]
+  },
+  {
+   "id": "x21",
+   "kind": "wordOrder",
+   "skill": "grammar",
+   "tags": [
+    "modalInf",
+    "possessive"
+   ],
+   "prompt": "Put the words in the right order.",
+   "tiles": [
+    "Ik",
+    "wil",
+    "mijn",
+    "ouders",
+    "bezoeken."
+   ],
+   "en": "I want to visit my parents.",
+   "answers": [
+    "Ik wil mijn ouders bezoeken.",
+    "Mijn ouders wil ik bezoeken."
+   ]
+  },
+  {
+   "id": "x22",
+   "kind": "wordOrder",
+   "skill": "grammar",
+   "tags": [
+    "erUses"
+   ],
+   "prompt": "Put the words in the right order.",
+   "tiles": [
+    "Er",
+    "zijn",
+    "veel",
+    "kinderen",
+    "op",
+    "het",
+    "feest"
+   ],
+   "en": "There are many children at the party.",
+   "answers": [
+    "Er zijn veel kinderen op het feest.",
+    "Op het feest zijn er veel kinderen."
+   ]
+  },
+  {
+   "id": "x23",
+   "kind": "conjugate",
+   "skill": "grammar",
+   "tags": [
+    "presentTense"
+   ],
+   "prompt": "Write the correct form of the verb.",
+   "verb": "lijken",
+   "subject": "jij",
+   "tense": "present",
+   "sentence": "Je ___ op je vader.",
+   "answers": [
+    "lijkt"
+   ]
+  },
+  {
+   "id": "x24",
+   "kind": "conjugate",
+   "skill": "grammar",
+   "tags": [
+    "presentTense"
+   ],
+   "prompt": "Write the correct form of the verb.",
+   "verb": "missen",
+   "subject": "ik",
+   "tense": "present",
+   "sentence": "Ik ___ mijn familie.",
+   "answers": [
+    "mis"
+   ]
+  },
+  {
+   "id": "x25",
+   "kind": "conjugate",
+   "skill": "grammar",
+   "tags": [
+    "presentTense"
+   ],
+   "prompt": "Write the correct form of the verb.",
+   "verb": "bezoeken",
+   "subject": "zij (she)",
+   "tense": "present",
+   "sentence": "Zij ___ haar oma.",
+   "answers": [
+    "bezoekt"
+   ]
+  },
+  {
+   "id": "x26",
+   "kind": "conjugate",
+   "skill": "grammar",
+   "tags": [
+    "presentTense"
+   ],
+   "prompt": "Write the correct form of the verb.",
+   "verb": "vieren",
+   "subject": "wij",
+   "tense": "present",
+   "sentence": "Wij ___ morgen mijn verjaardag.",
+   "answers": [
+    "vieren"
+   ]
+  },
+  {
+   "id": "x27",
+   "kind": "conjugate",
+   "skill": "grammar",
+   "tags": [
+    "presentTense"
+   ],
+   "prompt": "Write the correct form of the verb.",
+   "verb": "logeren",
+   "subject": "mijn ouders",
+   "tense": "present",
+   "sentence": "Mijn ouders ___ bij ons.",
+   "answers": [
+    "logeren"
+   ]
+  },
+  {
+   "id": "x28",
+   "kind": "conjugate",
+   "skill": "grammar",
+   "tags": [
+    "presentTense",
+    "inversion"
+   ],
+   "prompt": "Write the correct form of the verb.",
+   "verb": "bellen",
+   "subject": "jij",
+   "tense": "present",
+   "sentence": "Wanneer ___ jij je moeder?",
+   "answers": [
+    "bel"
+   ]
+  },
+  {
+   "id": "x29",
+   "kind": "translate",
+   "skill": "writing",
+   "tags": [
+    "possessive"
+   ],
+   "prompt": "Translate into Dutch.",
+   "en": "My parents live in Iran.",
+   "answers": [
+    "Mijn ouders wonen in Iran."
+   ]
+  },
+  {
+   "id": "x30",
+   "kind": "translate",
+   "skill": "writing",
+   "tags": [
+    "possessive"
+   ],
+   "prompt": "Translate into Dutch.",
+   "en": "Is that your brother? (informal)",
+   "answers": [
+    "Is dat je broer?",
+    "Is dat jouw broer?",
+    "Is dit je broer?",
+    "Is dit jouw broer?"
+   ]
+  },
+  {
+   "id": "x31",
+   "kind": "translate",
+   "skill": "writing",
+   "tags": [
+    "nietGeen"
+   ],
+   "prompt": "Translate into Dutch.",
+   "en": "We do not have children.",
+   "answers": [
+    "Wij hebben geen kinderen.",
+    "We hebben geen kinderen."
+   ]
+  },
+  {
+   "id": "x32",
+   "kind": "translate",
+   "skill": "writing",
+   "tags": [
+    "nietGeen"
+   ],
+   "prompt": "Translate into Dutch.",
+   "en": "My grandfather is not strict.",
+   "answers": [
+    "Mijn opa is niet streng.",
+    "Mijn grootvader is niet streng."
+   ]
+  },
+  {
+   "id": "x33",
+   "kind": "translate",
+   "skill": "writing",
+   "tags": [
+    "adjEnding"
+   ],
+   "prompt": "Translate into Dutch.",
+   "en": "She has a big family.",
+   "answers": [
+    "Zij heeft een grote familie.",
+    "Ze heeft een grote familie.",
+    "Zij heeft een groot gezin.",
+    "Ze heeft een groot gezin."
+   ]
+  },
+  {
+   "id": "x34",
+   "kind": "translate",
+   "skill": "writing",
+   "tags": [
+    "possessive",
+    "adjEnding"
+   ],
+   "prompt": "Translate into Dutch.",
+   "en": "Our dog is old.",
+   "answers": [
+    "Onze hond is oud."
+   ]
+  },
+  {
+   "id": "x35",
+   "kind": "translate",
+   "skill": "writing",
+   "tags": [
+    "possessive",
+    "v2"
+   ],
+   "prompt": "Translate into Dutch.",
+   "en": "I call my mother every Sunday.",
+   "answers": [
+    "Ik bel mijn moeder elke zondag.",
+    "Elke zondag bel ik mijn moeder.",
+    "Ik bel elke zondag mijn moeder.",
+    "Ik bel mijn moeder iedere zondag.",
+    "Iedere zondag bel ik mijn moeder.",
+    "Ik bel iedere zondag mijn moeder.",
+    "Ik bel mijn moeder elke zondag op.",
+    "Elke zondag bel ik mijn moeder op."
+   ]
+  },
+  {
+   "id": "x36",
+   "kind": "translate",
+   "skill": "writing",
+   "tags": [
+    "possessive",
+    "adjEnding"
+   ],
+   "prompt": "Translate into Dutch.",
+   "en": "This is a photo of my little sister.",
+   "answers": [
+    "Dit is een foto van mijn zusje.",
+    "Dit is een foto van mijn kleine zus.",
+    "Dit is een foto van mijn kleine zusje.",
+    "Dat is een foto van mijn zusje.",
+    "Dat is een foto van mijn kleine zus."
+   ]
+  },
+  {
+   "id": "x37",
+   "kind": "transform",
+   "skill": "grammar",
+   "tags": [
+    "nietGeen"
+   ],
+   "prompt": "Make the sentence negative.",
+   "source": "Ik heb een kat.",
+   "answers": [
+    "Ik heb geen kat."
+   ]
+  },
+  {
+   "id": "x38",
+   "kind": "transform",
+   "skill": "grammar",
+   "tags": [
+    "nietGeen"
+   ],
+   "prompt": "Make the sentence negative.",
+   "source": "Haar ouders zijn gescheiden.",
+   "answers": [
+    "Haar ouders zijn niet gescheiden."
+   ]
+  },
+  {
+   "id": "x39",
+   "kind": "transform",
+   "skill": "grammar",
+   "tags": [
+    "possessive"
+   ],
+   "prompt": "Replace \"van Sara\" with a possessive.",
+   "source": "De broer van Sara is jong.",
+   "answers": [
+    "Haar broer is jong.",
+    "Sara's broer is jong."
+   ]
+  },
+  {
+   "id": "x40",
+   "kind": "transform",
+   "skill": "grammar",
+   "tags": [
+    "adjEnding"
+   ],
+   "prompt": "Put the adjective before the noun: start with \"Het is een …\".",
+   "source": "Het gezin is druk.",
+   "answers": [
+    "Het is een druk gezin."
+   ]
+  },
+  {
+   "id": "x41",
+   "kind": "transform",
+   "skill": "grammar",
+   "tags": [
+    "possessive"
+   ],
+   "prompt": "Change \"ik\" into \"wij\" and \"mijn\" into the right form.",
+   "source": "Ik bezoek mijn oma.",
+   "answers": [
+    "Wij bezoeken onze oma.",
+    "We bezoeken onze oma."
+   ]
+  },
+  {
+   "id": "x42",
+   "kind": "errorSpot",
+   "skill": "grammar",
+   "tags": [
+    "possessive"
+   ],
+   "prompt": "One part is wrong. Correct the sentence.",
+   "sentence": "Onze huis is niet groot.",
+   "wrong": "Onze",
+   "why": "Huis is a singular het-word: ons.",
+   "answers": [
+    "Ons huis is niet groot."
+   ]
+  },
+  {
+   "id": "x43",
+   "kind": "errorSpot",
+   "skill": "grammar",
+   "tags": [
+    "nietGeen"
+   ],
+   "prompt": "One part is wrong. Correct the sentence.",
+   "sentence": "Ik heb niet een zus.",
+   "wrong": "niet een",
+   "why": "Use geen instead of niet een.",
+   "answers": [
+    "Ik heb geen zus."
+   ]
+  },
+  {
+   "id": "x44",
+   "kind": "errorSpot",
+   "skill": "grammar",
+   "tags": [
+    "adjEnding"
+   ],
+   "prompt": "One part is wrong. Correct the sentence.",
+   "sentence": "Lina is een lieve meisje.",
+   "wrong": "lieve",
+   "why": "Meisje is a het-word: no -e after een.",
+   "answers": [
+    "Lina is een lief meisje."
+   ]
+  },
+  {
+   "id": "x45",
+   "kind": "errorSpot",
+   "skill": "grammar",
+   "tags": [
+    "adjEnding"
+   ],
+   "prompt": "One part is wrong. Correct the sentence.",
+   "sentence": "Mijn opa is een grappig man.",
+   "wrong": "grappig",
+   "why": "Man is a de-word, so the adjective gets -e.",
+   "answers": [
+    "Mijn opa is een grappige man."
+   ]
+  },
+  {
+   "id": "x46",
+   "kind": "errorSpot",
+   "skill": "grammar",
+   "tags": [
+    "v2"
+   ],
+   "prompt": "One part is wrong. Correct the sentence.",
+   "sentence": "In juni mijn ouders komen naar Utrecht.",
+   "wrong": "mijn ouders komen",
+   "why": "The verb must be second.",
+   "answers": [
+    "In juni komen mijn ouders naar Utrecht.",
+    "Mijn ouders komen in juni naar Utrecht."
+   ]
+  },
+  {
+   "id": "x47",
+   "kind": "multipleChoice",
+   "skill": "reading",
+   "tags": [
+    "wordChoice"
+   ],
+   "prompt": "Choose the best answer.",
+   "question": "Your aunt’s son is your …",
+   "options": [
+    "nicht",
+    "neef",
+    "oom"
+   ],
+   "correct": 1
+  },
+  {
+   "id": "x48",
+   "kind": "multipleChoice",
+   "skill": "reading",
+   "tags": [
+    "wordChoice"
+   ],
+   "prompt": "Choose the best answer.",
+   "question": "\"Mijn vader is met pensioen.\" What does it mean?",
+   "options": [
+    "He is in a hotel.",
+    "He is on holiday.",
+    "He is retired."
+   ],
+   "correct": 2
+  },
+  {
+   "id": "x49",
+   "kind": "multipleChoice",
+   "skill": "reading",
+   "tags": [
+    "possessive"
+   ],
+   "prompt": "Choose the best answer.",
+   "question": "Marieke says: \"Mijn zoon en zijn vrouw komen.\" Whose wife is coming?",
+   "options": [
+    "Marieke’s wife",
+    "Sara’s wife",
+    "The son’s wife"
+   ],
+   "correct": 2
+  },
+  {
+   "id": "x50",
+   "kind": "multipleChoice",
+   "skill": "reading",
+   "tags": [
+    "nietGeen"
+   ],
+   "prompt": "Choose the best answer.",
+   "question": "Which sentence means \"I have no pets\"?",
+   "options": [
+    "Ik heb geen huisdieren.",
+    "Ik heb niet huisdieren.",
+    "Ik ben geen huisdieren."
+   ],
+   "correct": 0
+  },
+  {
+   "id": "x51",
+   "kind": "multipleChoice",
+   "skill": "reading",
+   "tags": [
+    "wordChoice"
+   ],
+   "prompt": "Choose the best answer.",
+   "question": "\"Ze lijkt op haar moeder.\" means:",
+   "options": [
+    "She is waiting for her mother.",
+    "She likes her mother.",
+    "She looks like her mother."
+   ],
+   "correct": 2
+  },
+  {
+   "id": "x52",
+   "kind": "dictation",
+   "skill": "listening",
+   "tags": [
+    "possessive"
+   ],
+   "prompt": "Listen and type what you hear.",
+   "audioText": "Mijn ouders wonen heel ver weg.",
+   "answers": [
+    "Mijn ouders wonen heel ver weg."
+   ]
+  },
+  {
+   "id": "x53",
+   "kind": "dictation",
+   "skill": "listening",
+   "tags": [
+    "nietGeen"
+   ],
+   "prompt": "Listen and type what you hear.",
+   "audioText": "Ik heb geen broer.",
+   "answers": [
+    "Ik heb geen broer."
+   ]
+  },
+  {
+   "id": "x54",
+   "kind": "dictation",
+   "skill": "listening",
+   "tags": [
+    "adjEnding"
+   ],
+   "prompt": "Listen and type what you hear.",
+   "audioText": "Wat een lief kind!",
+   "answers": [
+    "Wat een lief kind!"
+   ]
+  },
+  {
+   "id": "x55",
+   "kind": "dictation",
+   "skill": "listening",
+   "tags": [
+    "possessive"
+   ],
+   "prompt": "Listen and type what you hear.",
+   "audioText": "Onze buren zijn heel aardig.",
+   "answers": [
+    "Onze buren zijn heel aardig."
+   ]
+  },
+  {
+   "id": "x56",
+   "kind": "dictation",
+   "skill": "listening",
+   "tags": [
+    "presentTense"
+   ],
+   "prompt": "Listen and type what you hear.",
+   "audioText": "Wanneer is je verjaardag?",
+   "answers": [
+    "Wanneer is je verjaardag?",
+    "Wanneer is jouw verjaardag?"
+   ]
+  },
+  {
+   "id": "x57",
+   "kind": "listenChoose",
+   "skill": "listening",
+   "tags": [
+    "possessive"
+   ],
+   "prompt": "Listen and answer the question.",
+   "audioText": "Mijn zus heeft twee zoons en één dochter.",
+   "question": "How many children does the sister have?",
+   "options": [
+    "Three",
+    "Four",
+    "Two"
+   ],
+   "correct": 0
+  },
+  {
+   "id": "x58",
+   "kind": "listenChoose",
+   "skill": "listening",
+   "tags": [
+    "nietGeen"
+   ],
+   "prompt": "Listen and answer the question.",
+   "audioText": "Mijn broer is niet getrouwd, maar hij heeft wel een vriendin.",
+   "question": "What is true about the brother?",
+   "options": [
+    "He is divorced.",
+    "He is married.",
+    "He has a girlfriend but is not married."
+   ],
+   "correct": 2
+  },
+  {
+   "id": "x59",
+   "kind": "listenChoose",
+   "skill": "listening",
+   "tags": [
+    "wordChoice"
+   ],
+   "prompt": "Listen and answer the question.",
+   "audioText": "Mijn oma woont alleen, maar mijn oom belt haar elke dag.",
+   "question": "Who calls grandma?",
+   "options": [
+    "The speaker’s uncle",
+    "Her grandson",
+    "Her uncle"
+   ],
+   "correct": 0
+  },
+  {
+   "id": "x60",
+   "kind": "listenChoose",
+   "skill": "listening",
+   "tags": [
+    "adjEnding"
+   ],
+   "prompt": "Listen and answer the question.",
+   "audioText": "Onze hond is klein en bruin, en hij is heel rustig.",
+   "question": "Which dog is it?",
+   "options": [
+    "A small brown calm dog",
+    "A big black dog",
+    "A small brown busy dog"
+   ],
+   "correct": 0
+  },
+  {
+   "id": "x61",
+   "kind": "listenChoose",
+   "skill": "listening",
+   "tags": [
+    "numbersTime"
+   ],
+   "prompt": "Listen and answer the question.",
+   "audioText": "Mijn dochter is in mei jarig. Ze wordt zes.",
+   "question": "How old will she be?",
+   "options": [
+    "Six",
+    "Seven",
+    "Sixteen"
+   ],
+   "correct": 0
+  },
+  {
+   "id": "x62",
+   "kind": "dialogueComplete",
+   "skill": "speaking",
+   "tags": [
+    "possessive"
+   ],
+   "prompt": "Complete the conversation.",
+   "lines": [
+    {
+     "speaker": "Marieke",
+     "nl": "Is dat jouw moeder op de foto?"
+    },
+    {
+     "speaker": "Sara",
+     "nl": "___"
+    }
+   ],
+   "gapIndex": 1,
+   "answers": [
+    "Ja, dat is mijn moeder.",
+    "Nee, dat is mijn tante.",
+    "Nee, dat is mijn zus."
+   ]
+  },
+  {
+   "id": "x63",
+   "kind": "dialogueComplete",
+   "skill": "speaking",
+   "tags": [
+    "nietGeen"
+   ],
+   "prompt": "Complete the conversation.",
+   "lines": [
+    {
+     "speaker": "Daan",
+     "nl": "Heb jij kinderen?"
+    },
+    {
+     "speaker": "Ali",
+     "nl": "___"
+    }
+   ],
+   "gapIndex": 1,
+   "answers": [
+    "Nee, ik heb geen kinderen.",
+    "Nee, wij hebben nog geen kinderen.",
+    "Ja, ik heb een dochter."
+   ]
+  },
+  {
+   "id": "x64",
+   "kind": "dialogueComplete",
+   "skill": "speaking",
+   "tags": [
+    "questions",
+    "possessive"
+   ],
+   "prompt": "Complete the conversation.",
+   "lines": [
+    {
+     "speaker": "Ali",
+     "nl": "___"
+    },
+    {
+     "speaker": "Marieke",
+     "nl": "Ik heb twee zoons en vier kleinkinderen."
+    }
+   ],
+   "gapIndex": 0,
+   "answers": [
+    "Heb je een grote familie?",
+    "Heeft u een grote familie?",
+    "Hoe groot is je familie?"
+   ]
+  },
+  {
+   "id": "x65",
+   "kind": "dialogueComplete",
+   "skill": "speaking",
+   "tags": [
+    "adjEnding"
+   ],
+   "prompt": "Complete the conversation.",
+   "lines": [
+    {
+     "speaker": "Marieke",
+     "nl": "Hoe is je broer?"
+    },
+    {
+     "speaker": "Sara",
+     "nl": "___"
+    }
+   ],
+   "gapIndex": 1,
+   "answers": [
+    "Hij is heel grappig.",
+    "Hij is een grappige jongen.",
+    "Hij is aardig en rustig."
+   ]
+  },
+  {
+   "id": "x66",
+   "kind": "shadowing",
+   "skill": "speaking",
+   "tags": [
+    "possessive"
+   ],
+   "prompt": "Listen, then say it aloud.",
+   "text": "Mijn ouders logeren drie weken bij ons.",
+   "en": "My parents are staying with us for three weeks.",
+   "focus": "ou in ouders; ij in bij."
+  },
+  {
+   "id": "x67",
+   "kind": "shadowing",
+   "skill": "speaking",
+   "tags": [
+    "nietGeen"
+   ],
+   "prompt": "Listen, then say it aloud.",
+   "text": "Nee, wij hebben nog geen kinderen.",
+   "en": "No, we do not have children yet.",
+   "focus": "g in geen; ee in geen."
+  },
+  {
+   "id": "x68",
+   "kind": "shadowing",
+   "skill": "speaking",
+   "tags": [
+    "adjEnding"
+   ],
+   "prompt": "Listen, then say it aloud.",
+   "text": "Wat een lieve kleine meid!",
+   "en": "What a sweet little girl!",
+   "focus": "Long ie in lieve, ei in kleine."
+  },
+  {
+   "id": "x69",
+   "kind": "shadowing",
+   "skill": "speaking",
+   "tags": [
+    "possessive"
+   ],
+   "prompt": "Listen, then say it aloud.",
+   "text": "Hun zoon woont in Groningen.",
+   "en": "Their son lives in Groningen.",
+   "focus": "Short u in hun; long oo in zoon."
+  },
+  {
+   "id": "x70",
+   "kind": "minimalPair",
+   "skill": "listening",
+   "tags": [
+    "pronunciation"
+   ],
+   "prompt": "Which word do you hear?",
+   "pair": [
+    "zoon",
+    "zon"
+   ],
+   "say": 0,
+   "focus": "long oo against short o"
+  },
+  {
+   "id": "x71",
+   "kind": "minimalPair",
+   "skill": "listening",
+   "tags": [
+    "pronunciation"
+   ],
+   "prompt": "Which word do you hear?",
+   "pair": [
+    "man",
+    "maan"
+   ],
+   "say": 1,
+   "focus": "short a against long aa"
+  },
+  {
+   "id": "x72",
+   "kind": "minimalPair",
+   "skill": "listening",
+   "tags": [
+    "pronunciation"
+   ],
+   "prompt": "Which word do you hear?",
+   "pair": [
+    "nicht",
+    "licht"
+   ],
+   "say": 0,
+   "focus": "n against l at the start"
+  },
+  {
+   "id": "x73",
+   "kind": "speakAnswer",
+   "skill": "speaking",
+   "tags": [
+    "possessive"
+   ],
+   "prompt": "Answer the question aloud.",
+   "question": "Waar wonen jouw ouders?",
+   "questionEn": "Where do your parents live?",
+   "answers": [
+    "Mijn ouders wonen in Iran.",
+    "Ze wonen in Iran.",
+    "Mijn ouders wonen in Nederland."
+   ]
+  },
+  {
+   "id": "x74",
+   "kind": "speakAnswer",
+   "skill": "speaking",
+   "tags": [
+    "nietGeen"
+   ],
+   "prompt": "Answer the question aloud.",
+   "question": "Heb je een hond of een kat?",
+   "questionEn": "Do you have a dog or a cat?",
+   "answers": [
+    "Nee, ik heb geen huisdieren.",
+    "Nee, ik heb geen hond en geen kat.",
+    "Ja, ik heb een kat."
+   ]
+  },
+  {
+   "id": "x75",
+   "kind": "speakAnswer",
+   "skill": "speaking",
+   "tags": [
+    "adjEnding"
+   ],
+   "prompt": "Answer the question aloud.",
+   "question": "Hoe is je beste vriend of vriendin?",
+   "questionEn": "What is your best friend like?",
+   "answers": [
+    "Mijn vriend is heel aardig en grappig.",
+    "Mijn vriendin is een lieve vrouw."
+   ]
+  },
+  {
+   "id": "x76",
+   "kind": "speakAnswer",
+   "skill": "speaking",
+   "tags": [
+    "numbersTime",
+    "possessive"
+   ],
+   "prompt": "Answer the question aloud.",
+   "question": "Wanneer is je verjaardag?",
+   "questionEn": "When is your birthday?",
+   "answers": [
+    "Mijn verjaardag is in mei.",
+    "Ik ben in maart jarig.",
+    "Mijn verjaardag is op tien juni."
+   ]
+  }
+ ],
+ "unitTest": [
+  "x09",
+  "x10",
+  "x11",
+  "x12",
+  "x20",
+  "x21",
+  "x22",
+  "x27",
+  "x28",
+  "x35",
+  "x36",
+  "x40",
+  "x41",
+  "x45",
+  "x46",
+  "x50",
+  "x51",
+  "x55",
+  "x56",
+  "x60",
+  "x61",
+  "x65",
+  "x76"
+ ],
+ "lessons": [
+  {
+   "id": "les-1",
+   "type": "dialogue",
+   "title": "Photos and coffee",
+   "estMinutes": 12,
+   "steps": [
+    "d-main",
+    "x57",
+    "x58",
+    "x59",
+    "x62",
+    "x63",
+    "x18",
+    "x19"
+   ]
+  },
+  {
+   "id": "les-2",
+   "type": "words",
+   "title": "Family words",
+   "estMinutes": 10,
+   "steps": [
+    "x47",
+    "x48",
+    "x49",
+    "x01",
+    "x02",
+    "x03",
+    "x04",
+    "x05",
+    "x06",
+    "x70",
+    "x71",
+    "x72"
+   ]
+  },
+  {
+   "id": "les-3",
+   "type": "grammar",
+   "title": "Possessives, niet/geen and -e",
+   "estMinutes": 15,
+   "steps": [
+    "g-possessive",
+    "g-nietgeen",
+    "g-adj",
+    "x07",
+    "x08",
+    "x09",
+    "x10",
+    "x11",
+    "x12",
+    "x23",
+    "x24",
+    "x25",
+    "x26",
+    "x27",
+    "x28",
+    "x13",
+    "x14",
+    "x15",
+    "x16",
+    "x17"
+   ]
+  },
+  {
+   "id": "les-4",
+   "type": "readListen",
+   "title": "An email and an invitation",
+   "estMinutes": 15,
+   "steps": [
+    "r-email",
+    "r-invite",
+    "x50",
+    "x51",
+    "x52",
+    "x53",
+    "x54",
+    "x55",
+    "x56",
+    "x60",
+    "x61"
+   ]
+  },
+  {
+   "id": "les-5",
+   "type": "write",
+   "title": "Write about your family",
+   "estMinutes": 15,
+   "steps": [
+    "w-family",
+    "w-party",
+    "x29",
+    "x30",
+    "x31",
+    "x32",
+    "x33",
+    "x34",
+    "x35",
+    "x36",
+    "x37",
+    "x38",
+    "x39",
+    "x40",
+    "x41"
+   ]
+  },
+  {
+   "id": "les-6",
+   "type": "speak",
+   "title": "Talk about people",
+   "estMinutes": 12,
+   "steps": [
+    "rp-family",
+    "x66",
+    "x67",
+    "x68",
+    "x69",
+    "x73",
+    "x74",
+    "x75",
+    "x76",
+    "x64",
+    "x65"
+   ]
+  },
+  {
+   "id": "les-7",
+   "type": "review",
+   "title": "Check yourself",
+   "estMinutes": 8,
+   "steps": [
+    "x42",
+    "x43",
+    "x44",
+    "x45",
+    "x46",
+    "x20",
+    "x21",
+    "x22"
+   ]
+  }
+ ],
+ "faNotes": [
+  {
+   "topic": "oom, tante, neef",
+   "note": "Persian separates عمو/دایی and عمه/خاله; Dutch just says oom and tante. Neef and nicht cover both cousin and nephew/niece."
+  },
+  {
+   "topic": "No gender, but de/het",
+   "note": "Persian has no grammatical gender, so learn each noun with de or het: it decides ons/onze and the -e on adjectives."
+  }
+ ]
+}

@@ -1,0 +1,2533 @@
+{
+ "id": "u03",
+ "number": 3,
+ "level": "A1.2",
+ "title": "My day and the time",
+ "titleNl": "Mijn dag",
+ "scenario": "Sara and Daan talk at work about their daily routines; Ali writes about an ordinary day.",
+ "canDo": [
+  {
+   "id": "cd-1",
+   "skill": "speaking",
+   "text": "Can describe a normal day from getting up to going to bed."
+  },
+  {
+   "id": "cd-2",
+   "skill": "listening",
+   "text": "Can understand clock times, including half, kwart voor and kwart over."
+  },
+  {
+   "id": "cd-3",
+   "skill": "speaking",
+   "text": "Can ask what time it is and what time something starts."
+  },
+  {
+   "id": "cd-4",
+   "skill": "reading",
+   "text": "Can read opening hours, a lesson timetable and a message about a daily routine."
+  },
+  {
+   "id": "cd-5",
+   "skill": "writing",
+   "text": "Can write a short text about a daily routine using time words."
+  },
+  {
+   "id": "cd-6",
+   "skill": "grammar",
+   "text": "Can use inversion after a time expression and split common separable verbs."
+  }
+ ],
+ "lexicon": [
+  {
+   "id": "l-ochtend",
+   "lemma": "ochtend",
+   "pos": "noun",
+   "article": "de",
+   "plural": "ochtenden",
+   "en": "morning",
+   "fa": "صبح",
+   "example": {
+    "nl": "In de ochtend drink ik thee.",
+    "en": "In the morning I drink tea."
+   }
+  },
+  {
+   "id": "l-middag",
+   "lemma": "middag",
+   "pos": "noun",
+   "article": "de",
+   "plural": "middagen",
+   "en": "afternoon, midday",
+   "fa": "بعدازظهر",
+   "example": {
+    "nl": "In de middag werk ik thuis.",
+    "en": "In the afternoon I work from home."
+   }
+  },
+  {
+   "id": "l-avond",
+   "lemma": "avond",
+   "pos": "noun",
+   "article": "de",
+   "plural": "avonden",
+   "en": "evening",
+   "fa": "عصر، شب",
+   "example": {
+    "nl": "In de avond leren we Nederlands.",
+    "en": "In the evening we study Dutch."
+   }
+  },
+  {
+   "id": "l-nacht",
+   "lemma": "nacht",
+   "pos": "noun",
+   "article": "de",
+   "plural": "nachten",
+   "en": "night",
+   "fa": "شب",
+   "example": {
+    "nl": "Ik werk niet in de nacht.",
+    "en": "I do not work at night."
+   }
+  },
+  {
+   "id": "l-klok",
+   "lemma": "klok",
+   "pos": "noun",
+   "article": "de",
+   "plural": "klokken",
+   "en": "clock",
+   "fa": "ساعت (دیواری)",
+   "example": {
+    "nl": "De klok loopt goed.",
+    "en": "The clock is right."
+   }
+  },
+  {
+   "id": "l-wekker",
+   "lemma": "wekker",
+   "pos": "noun",
+   "article": "de",
+   "plural": "wekkers",
+   "en": "alarm clock",
+   "fa": "ساعت زنگ‌دار",
+   "example": {
+    "nl": "Mijn wekker gaat om zeven uur.",
+    "en": "My alarm goes off at seven."
+   }
+  },
+  {
+   "id": "l-kwartier",
+   "lemma": "kwartier",
+   "pos": "noun",
+   "article": "het",
+   "plural": "kwartieren",
+   "en": "quarter of an hour",
+   "fa": "ربع ساعت",
+   "example": {
+    "nl": "Het is een kwartier fietsen.",
+    "en": "It is a quarter of an hour by bike."
+   }
+  },
+  {
+   "id": "l-ontbijt",
+   "lemma": "ontbijt",
+   "pos": "noun",
+   "article": "het",
+   "plural": "ontbijten",
+   "en": "breakfast",
+   "fa": "صبحانه",
+   "example": {
+    "nl": "Het ontbijt staat op tafel.",
+    "en": "Breakfast is on the table."
+   }
+  },
+  {
+   "id": "l-lunch",
+   "lemma": "lunch",
+   "pos": "noun",
+   "article": "de",
+   "plural": "lunches",
+   "en": "lunch",
+   "fa": "ناهار",
+   "example": {
+    "nl": "De lunch is om half een.",
+    "en": "Lunch is at half past twelve."
+   }
+  },
+  {
+   "id": "l-avondeten",
+   "lemma": "avondeten",
+   "pos": "noun",
+   "article": "het",
+   "en": "dinner, evening meal",
+   "fa": "شام",
+   "example": {
+    "nl": "Het avondeten is klaar.",
+    "en": "Dinner is ready."
+   }
+  },
+  {
+   "id": "l-douche",
+   "lemma": "douche",
+   "pos": "noun",
+   "article": "de",
+   "plural": "douches",
+   "en": "shower",
+   "fa": "دوش",
+   "example": {
+    "nl": "Ik neem een warme douche.",
+    "en": "I take a warm shower."
+   }
+  },
+  {
+   "id": "l-fiets",
+   "lemma": "fiets",
+   "pos": "noun",
+   "article": "de",
+   "plural": "fietsen",
+   "en": "bicycle",
+   "fa": "دوچرخه",
+   "example": {
+    "nl": "Ik ga op de fiets naar mijn werk.",
+    "en": "I go to work by bike."
+   }
+  },
+  {
+   "id": "l-bus",
+   "lemma": "bus",
+   "pos": "noun",
+   "article": "de",
+   "plural": "bussen",
+   "en": "bus",
+   "fa": "اتوبوس",
+   "example": {
+    "nl": "De bus vertrekt om acht uur.",
+    "en": "The bus leaves at eight."
+   }
+  },
+  {
+   "id": "l-pauze",
+   "lemma": "pauze",
+   "pos": "noun",
+   "article": "de",
+   "plural": "pauzes",
+   "en": "break",
+   "fa": "استراحت",
+   "example": {
+    "nl": "We hebben om tien uur pauze.",
+    "en": "We have a break at ten."
+   }
+  },
+  {
+   "id": "l-les",
+   "lemma": "les",
+   "pos": "noun",
+   "article": "de",
+   "plural": "lessen",
+   "en": "lesson",
+   "fa": "درس، کلاس",
+   "example": {
+    "nl": "De les begint om zeven uur.",
+    "en": "The lesson starts at seven."
+   }
+  },
+  {
+   "id": "l-sportschool",
+   "lemma": "sportschool",
+   "pos": "noun",
+   "article": "de",
+   "plural": "sportscholen",
+   "en": "gym",
+   "fa": "باشگاه ورزشی",
+   "example": {
+    "nl": "Daan gaat naar de sportschool.",
+    "en": "Daan goes to the gym."
+   }
+  },
+  {
+   "id": "l-krant",
+   "lemma": "krant",
+   "pos": "noun",
+   "article": "de",
+   "plural": "kranten",
+   "en": "newspaper",
+   "fa": "روزنامه",
+   "example": {
+    "nl": "Ik lees de krant.",
+    "en": "I read the newspaper."
+   }
+  },
+  {
+   "id": "l-bed",
+   "lemma": "bed",
+   "pos": "noun",
+   "article": "het",
+   "plural": "bedden",
+   "en": "bed",
+   "fa": "تخت",
+   "example": {
+    "nl": "Om elf uur ga ik naar bed.",
+    "en": "At eleven I go to bed."
+   }
+  },
+  {
+   "id": "l-opstaan",
+   "lemma": "opstaan",
+   "pos": "verb",
+   "verb": {
+    "present3": "staat op",
+    "pastSg": "stond op",
+    "pastPl": "stonden op",
+    "participle": "opgestaan",
+    "aux": "zijn",
+    "separablePrefix": "op",
+    "irregular": true
+   },
+   "en": "to get up",
+   "fa": "بیدار شدن (از تخت بلند شدن)",
+   "example": {
+    "nl": "Ik sta om zeven uur op.",
+    "en": "I get up at seven."
+   }
+  },
+  {
+   "id": "l-douchen",
+   "lemma": "douchen",
+   "pos": "verb",
+   "verb": {
+    "present3": "doucht",
+    "pastSg": "douchte",
+    "pastPl": "douchten",
+    "participle": "gedoucht",
+    "aux": "hebben",
+    "irregular": false
+   },
+   "en": "to shower",
+   "fa": "دوش گرفتن",
+   "example": {
+    "nl": "Ik douche elke ochtend.",
+    "en": "I shower every morning."
+   }
+  },
+  {
+   "id": "l-aankleden",
+   "lemma": "aankleden",
+   "pos": "verb",
+   "verb": {
+    "present3": "kleedt aan",
+    "pastSg": "kleedde aan",
+    "pastPl": "kleedden aan",
+    "participle": "aangekleed",
+    "aux": "hebben",
+    "separablePrefix": "aan",
+    "reflexive": true,
+    "irregular": false
+   },
+   "en": "to get dressed",
+   "fa": "لباس پوشیدن",
+   "example": {
+    "nl": "Ik kleed me snel aan.",
+    "en": "I get dressed quickly."
+   }
+  },
+  {
+   "id": "l-ontbijten",
+   "lemma": "ontbijten",
+   "pos": "verb",
+   "verb": {
+    "present3": "ontbijt",
+    "pastSg": "ontbeet",
+    "pastPl": "ontbeten",
+    "participle": "ontbeten",
+    "aux": "hebben",
+    "irregular": true
+   },
+   "en": "to have breakfast",
+   "fa": "صبحانه خوردن",
+   "example": {
+    "nl": "We ontbijten om half acht.",
+    "en": "We have breakfast at half past seven."
+   }
+  },
+  {
+   "id": "l-vertrekken",
+   "lemma": "vertrekken",
+   "pos": "verb",
+   "verb": {
+    "present3": "vertrekt",
+    "pastSg": "vertrok",
+    "pastPl": "vertrokken",
+    "participle": "vertrokken",
+    "aux": "zijn",
+    "irregular": true
+   },
+   "en": "to leave, to depart",
+   "fa": "حرکت کردن",
+   "example": {
+    "nl": "Ali vertrekt om kwart over acht.",
+    "en": "Ali leaves at quarter past eight."
+   }
+  },
+  {
+   "id": "l-fietsen",
+   "lemma": "fietsen",
+   "pos": "verb",
+   "verb": {
+    "present3": "fietst",
+    "pastSg": "fietste",
+    "pastPl": "fietsten",
+    "participle": "gefietst",
+    "aux": "hebben/zijn",
+    "irregular": false
+   },
+   "en": "to cycle",
+   "fa": "دوچرخه‌سواری کردن",
+   "example": {
+    "nl": "Sara fietst naar haar werk.",
+    "en": "Sara cycles to work."
+   }
+  },
+  {
+   "id": "l-beginnen",
+   "lemma": "beginnen",
+   "pos": "verb",
+   "verb": {
+    "present3": "begint",
+    "pastSg": "begon",
+    "pastPl": "begonnen",
+    "participle": "begonnen",
+    "aux": "zijn",
+    "irregular": true
+   },
+   "en": "to begin",
+   "fa": "شروع شدن",
+   "example": {
+    "nl": "De film begint om acht uur.",
+    "en": "The film starts at eight."
+   }
+  },
+  {
+   "id": "l-lunchen",
+   "lemma": "lunchen",
+   "pos": "verb",
+   "verb": {
+    "present3": "luncht",
+    "pastSg": "lunchte",
+    "pastPl": "lunchten",
+    "participle": "geluncht",
+    "aux": "hebben",
+    "irregular": false
+   },
+   "en": "to have lunch",
+   "fa": "ناهار خوردن",
+   "example": {
+    "nl": "Ik lunch met mijn collega.",
+    "en": "I have lunch with my colleague."
+   }
+  },
+  {
+   "id": "l-thuiskomen",
+   "lemma": "thuiskomen",
+   "pos": "verb",
+   "verb": {
+    "present3": "komt thuis",
+    "pastSg": "kwam thuis",
+    "pastPl": "kwamen thuis",
+    "participle": "thuisgekomen",
+    "aux": "zijn",
+    "separablePrefix": "thuis",
+    "irregular": true
+   },
+   "en": "to come home",
+   "fa": "به خانه رسیدن",
+   "example": {
+    "nl": "Ik kom om zes uur thuis.",
+    "en": "I come home at six."
+   }
+  },
+  {
+   "id": "l-koken",
+   "lemma": "koken",
+   "pos": "verb",
+   "verb": {
+    "present3": "kookt",
+    "pastSg": "kookte",
+    "pastPl": "kookten",
+    "participle": "gekookt",
+    "aux": "hebben",
+    "irregular": false
+   },
+   "en": "to cook",
+   "fa": "آشپزی کردن",
+   "example": {
+    "nl": "Vanavond kook ik.",
+    "en": "I am cooking tonight."
+   }
+  },
+  {
+   "id": "l-afwassen",
+   "lemma": "afwassen",
+   "pos": "verb",
+   "verb": {
+    "present3": "wast af",
+    "pastSg": "waste af",
+    "pastPl": "wasten af",
+    "participle": "afgewassen",
+    "aux": "hebben",
+    "separablePrefix": "af",
+    "irregular": false
+   },
+   "en": "to do the dishes",
+   "fa": "ظرف شستن",
+   "example": {
+    "nl": "Ali wast na het eten af.",
+    "en": "Ali washes up after the meal."
+   }
+  },
+  {
+   "id": "l-opruimen",
+   "lemma": "opruimen",
+   "pos": "verb",
+   "verb": {
+    "present3": "ruimt op",
+    "pastSg": "ruimde op",
+    "pastPl": "ruimden op",
+    "participle": "opgeruimd",
+    "aux": "hebben",
+    "separablePrefix": "op",
+    "irregular": false
+   },
+   "en": "to tidy up",
+   "fa": "مرتب کردن",
+   "example": {
+    "nl": "Zaterdag ruim ik het huis op.",
+    "en": "On Saturday I tidy the house."
+   }
+  },
+  {
+   "id": "l-uitrusten",
+   "lemma": "uitrusten",
+   "pos": "verb",
+   "verb": {
+    "present3": "rust uit",
+    "pastSg": "rustte uit",
+    "pastPl": "rustten uit",
+    "participle": "uitgerust",
+    "aux": "hebben",
+    "separablePrefix": "uit",
+    "irregular": false
+   },
+   "en": "to rest",
+   "fa": "استراحت کردن",
+   "example": {
+    "nl": "Op zondag rust ik uit.",
+    "en": "On Sunday I rest."
+   }
+  },
+  {
+   "id": "l-slapen",
+   "lemma": "slapen",
+   "pos": "verb",
+   "verb": {
+    "present3": "slaapt",
+    "pastSg": "sliep",
+    "pastPl": "sliepen",
+    "participle": "geslapen",
+    "aux": "hebben",
+    "irregular": true
+   },
+   "en": "to sleep",
+   "fa": "خوابیدن",
+   "example": {
+    "nl": "Ik slaap zeven uur per nacht.",
+    "en": "I sleep seven hours a night."
+   }
+  },
+  {
+   "id": "l-lezen",
+   "lemma": "lezen",
+   "pos": "verb",
+   "verb": {
+    "present3": "leest",
+    "pastSg": "las",
+    "pastPl": "lazen",
+    "participle": "gelezen",
+    "aux": "hebben",
+    "irregular": true
+   },
+   "en": "to read",
+   "fa": "خواندن",
+   "example": {
+    "nl": "Voor het slapen lees ik een boek.",
+    "en": "Before sleeping I read a book."
+   }
+  },
+  {
+   "id": "l-vroeg",
+   "lemma": "vroeg",
+   "pos": "adj",
+   "en": "early",
+   "fa": "زود",
+   "example": {
+    "nl": "Ik sta vroeg op.",
+    "en": "I get up early."
+   }
+  },
+  {
+   "id": "l-laat",
+   "lemma": "laat",
+   "pos": "adj",
+   "en": "late",
+   "fa": "دیر",
+   "example": {
+    "nl": "Het is al laat.",
+    "en": "It is already late."
+   },
+   "note": "\"Hoe laat is het?\" = What time is it?"
+  },
+  {
+   "id": "l-moe",
+   "lemma": "moe",
+   "pos": "adj",
+   "en": "tired",
+   "fa": "خسته",
+   "example": {
+    "nl": "Na het werk ben ik moe.",
+    "en": "After work I am tired."
+   }
+  },
+  {
+   "id": "l-klaar",
+   "lemma": "klaar",
+   "pos": "adj",
+   "en": "ready, finished",
+   "fa": "آماده، تمام",
+   "example": {
+    "nl": "Ik ben klaar met werken.",
+    "en": "I have finished working."
+   }
+  },
+  {
+   "id": "l-altijd",
+   "lemma": "altijd",
+   "pos": "adv",
+   "en": "always",
+   "fa": "همیشه",
+   "example": {
+    "nl": "Ik ontbijt altijd thuis.",
+    "en": "I always have breakfast at home."
+   }
+  },
+  {
+   "id": "l-vaak",
+   "lemma": "vaak",
+   "pos": "adv",
+   "en": "often",
+   "fa": "اغلب",
+   "example": {
+    "nl": "We fietsen vaak.",
+    "en": "We often cycle."
+   }
+  },
+  {
+   "id": "l-soms",
+   "lemma": "soms",
+   "pos": "adv",
+   "en": "sometimes",
+   "fa": "گاهی",
+   "example": {
+    "nl": "Soms werk ik thuis.",
+    "en": "Sometimes I work from home."
+   }
+  },
+  {
+   "id": "l-nooit",
+   "lemma": "nooit",
+   "pos": "adv",
+   "en": "never",
+   "fa": "هرگز",
+   "example": {
+    "nl": "Ik ben nooit te laat.",
+    "en": "I am never late."
+   }
+  },
+  {
+   "id": "l-meestal",
+   "lemma": "meestal",
+   "pos": "adv",
+   "en": "usually",
+   "fa": "معمولاً",
+   "example": {
+    "nl": "Meestal ga ik met de bus.",
+    "en": "I usually go by bus."
+   }
+  },
+  {
+   "id": "l-eerst",
+   "lemma": "eerst",
+   "pos": "adv",
+   "en": "first",
+   "fa": "اول",
+   "example": {
+    "nl": "Eerst ga ik douchen.",
+    "en": "First I take a shower."
+   }
+  },
+  {
+   "id": "l-daarna",
+   "lemma": "daarna",
+   "pos": "adv",
+   "en": "after that",
+   "fa": "بعد از آن",
+   "example": {
+    "nl": "Daarna ontbijt ik.",
+    "en": "After that I have breakfast."
+   }
+  },
+  {
+   "id": "l-ongeveer",
+   "lemma": "ongeveer",
+   "pos": "adv",
+   "en": "about, roughly",
+   "fa": "تقریباً",
+   "example": {
+    "nl": "Ik kom ongeveer om zes uur.",
+    "en": "I will come around six."
+   }
+  },
+  {
+   "id": "l-kwart",
+   "lemma": "kwart",
+   "pos": "num",
+   "en": "quarter",
+   "fa": "ربع",
+   "example": {
+    "nl": "Het is kwart over drie.",
+    "en": "It is quarter past three."
+   }
+  },
+  {
+   "id": "l-hoe-laat",
+   "lemma": "hoe laat",
+   "pos": "phrase",
+   "en": "what time",
+   "fa": "چه ساعتی",
+   "example": {
+    "nl": "Hoe laat begint de les?",
+    "en": "What time does the lesson start?"
+   }
+  },
+  {
+   "id": "l-van-tot",
+   "lemma": "van ... tot",
+   "pos": "phrase",
+   "en": "from ... until",
+   "fa": "از ... تا",
+   "example": {
+    "nl": "Ik werk van negen tot vijf.",
+    "en": "I work from nine to five."
+   }
+  }
+ ],
+ "grammar": [
+  {
+   "id": "g-time",
+   "tag": "numbersTime",
+   "title": "Telling the time",
+   "explanation": "Ask *Hoe laat is het?* and answer *Het is …*. Use *om* for the time something happens: *om acht uur*.\n\n- full hour: *drie uur* (3:00)\n- quarter past: *kwart over drie* (3:15)\n- quarter to: *kwart voor vier* (3:45)\n- **half**: *half vier* means **3:30**, halfway **to** four. This is the classic mistake.\n\nMinutes are counted from the hour or from the half hour:\n\n- *tien over drie* (3:10)\n- *tien voor half vier* (3:20)\n- *vijf over half vier* (3:35)\n- *tien voor vier* (3:50)\n\nAdd the part of the day when needed: *zeven uur 's ochtends, drie uur 's middags, acht uur 's avonds*. In timetables you will also see the 24-hour clock: *19.00 uur*, said *negentien uur* or simply *zeven uur*.\n\n*Uur* stays singular after a number: *om twee uur, acht uur per dag*.",
+   "examples": [
+    {
+     "nl": "Het is half negen.",
+     "en": "It is 8:30."
+    },
+    {
+     "nl": "Ik sta om kwart voor zeven op.",
+     "en": "I get up at 6:45."
+    },
+    {
+     "nl": "De trein vertrekt om vijf over half tien.",
+     "en": "The train leaves at 9:35."
+    },
+    {
+     "nl": "Het is tien voor half twee.",
+     "en": "It is 1:20."
+    }
+   ],
+   "commonErrors": [
+    {
+     "wrong": "half negen = 9:30",
+     "right": "half negen = 8:30",
+     "why": "Half points forward to the next hour."
+    },
+    {
+     "wrong": "Op acht uur begint de les.",
+     "right": "Om acht uur begint de les.",
+     "why": "Clock times take om."
+    },
+    {
+     "wrong": "Hoe laat is?",
+     "right": "Hoe laat is het?",
+     "why": "The sentence needs the subject het."
+    }
+   ],
+   "fa": "در فارسی «نه و نیم» یعنی ۹:۳۰، اما در هلندی half negen یعنی ۸:۳۰."
+  },
+  {
+   "id": "g-inversion",
+   "tag": "inversion",
+   "title": "Inversion after a time word",
+   "explanation": "A Dutch main clause keeps the verb in **second position**. Daily routines often start with a time expression, and then the subject has to move behind the verb.\n\n| 1 | 2 (verb) | subject | rest |\n| *Ik* | *ontbijt* | | *om acht uur.* |\n| *Om acht uur* | *ontbijt* | *ik.* | |\n| *Daarna* | *ga* | *ik* | *naar mijn werk.* |\n| *'s Avonds* | *koken* | *we* | *samen.* |\n\nThe whole time phrase counts as **one** position, even when it is long: *Elke dag na het werk ga ik fietsen.*\n\nTime words like *eerst, daarna, dan, vandaag, soms, meestal* very often open a sentence. Always check: what is my first block, and is the verb directly after it?\n\nWith *jij/je* behind the verb, the -t disappears: *Om hoe laat sta je op?*\n\nWhen time and place are both in the middle of a sentence, Dutch usually gives **time before place**: *Ik ga om acht uur naar mijn werk.*",
+   "examples": [
+    {
+     "nl": "Om zeven uur sta ik op.",
+     "en": "At seven I get up."
+    },
+    {
+     "nl": "Daarna neem ik een douche.",
+     "en": "After that I take a shower."
+    },
+    {
+     "nl": "Meestal ga ik op de fiets.",
+     "en": "Usually I go by bike."
+    },
+    {
+     "nl": "Na het eten wast Ali af.",
+     "en": "After dinner Ali does the dishes."
+    }
+   ],
+   "commonErrors": [
+    {
+     "wrong": "Daarna ik ga naar bed.",
+     "right": "Daarna ga ik naar bed.",
+     "why": "The verb must follow the first element directly."
+    },
+    {
+     "wrong": "Om acht uur ik begin.",
+     "right": "Om acht uur begin ik.",
+     "why": "Subject and verb swap places."
+    },
+    {
+     "wrong": "Vandaag werkt je thuis?",
+     "right": "Werk je vandaag thuis?",
+     "why": "A question starts with the verb, and before je there is no -t."
+    }
+   ]
+  },
+  {
+   "id": "g-separable",
+   "tag": "separable",
+   "title": "Separable verbs: a first look",
+   "explanation": "Some verbs consist of a small word plus a verb: *op + staan = opstaan*, *af + wassen = afwassen*, *aan + kleden = aankleden*, *thuis + komen = thuiskomen*.\n\nIn a main clause in the present tense the two parts **separate**. The verb takes second position and the prefix goes to the **very end**:\n\n- *opstaan*: *Ik **sta** om zeven uur **op**.*\n- *thuiskomen*: *Hoe laat **kom** je **thuis**?*\n- *opruimen*: *Zaterdag **ruimen** we het huis **op**.*\n\nEverything else (time, object, place) goes between the two parts. This frame is very typical of Dutch.\n\nAfter another verb such as *willen, moeten, kunnen, gaan*, the separable verb stays **together** as an infinitive at the end: *Ik wil vroeg opstaan. Ali gaat nu afwassen.*\n\nIn the dictionary, look up the whole verb (*opstaan*). The stress falls on the prefix: *ÓPstaan, ÁFwassen*.\n\nNot every prefix separates: *beginnen, vertrekken, betalen* and *ontbijten* stay together: *Ik ontbijt om acht uur.*",
+   "examples": [
+    {
+     "nl": "Ik sta vroeg op.",
+     "en": "I get up early."
+    },
+    {
+     "nl": "Sara komt om zes uur thuis.",
+     "en": "Sara comes home at six."
+    },
+    {
+     "nl": "Ali wast na het eten af.",
+     "en": "Ali washes up after dinner."
+    },
+    {
+     "nl": "Ik moet morgen vroeg opstaan.",
+     "en": "I have to get up early tomorrow."
+    }
+   ],
+   "commonErrors": [
+    {
+     "wrong": "Ik opsta om zeven uur.",
+     "right": "Ik sta om zeven uur op.",
+     "why": "In a main clause the prefix moves to the end."
+    },
+    {
+     "wrong": "Ik sta op om zeven uur.",
+     "right": "Ik sta om zeven uur op.",
+     "why": "The time phrase belongs between verb and prefix."
+    },
+    {
+     "wrong": "Ik wil vroeg sta op.",
+     "right": "Ik wil vroeg opstaan.",
+     "why": "After a modal, use the whole infinitive."
+    }
+   ]
+  }
+ ],
+ "dialogue": {
+  "id": "d-main",
+  "title": "A long day",
+  "setting": "Sara and Daan have a coffee break at the office on Monday morning.",
+  "speakers": [
+   {
+    "name": "Daan",
+    "role": "colleague",
+    "voice": "male"
+   },
+   {
+    "name": "Sara",
+    "role": "colleague",
+    "voice": "female"
+   }
+  ],
+  "lines": [
+   {
+    "speaker": "Daan",
+    "nl": "Goedemorgen, Sara. Je ziet er moe uit.",
+    "en": "Good morning, Sara. You look tired."
+   },
+   {
+    "speaker": "Sara",
+    "nl": "Ja, ik ben ook moe. Ik ben vandaag al vanaf zes uur wakker.",
+    "en": "Yes, I am tired. I have been awake since six today."
+   },
+   {
+    "speaker": "Daan",
+    "nl": "Vanaf zes uur? Hoe laat sta je meestal op?",
+    "en": "Since six? What time do you usually get up?"
+   },
+   {
+    "speaker": "Sara",
+    "nl": "Meestal sta ik om zeven uur op. En jij?",
+    "en": "I usually get up at seven. And you?"
+   },
+   {
+    "speaker": "Daan",
+    "nl": "Ik sta om half acht op. Ik ontbijt niet thuis.",
+    "en": "I get up at half past seven. I do not have breakfast at home."
+   },
+   {
+    "speaker": "Sara",
+    "nl": "Echt niet? Ik ontbijt altijd met Ali.",
+    "en": "Really not? I always have breakfast with Ali."
+   },
+   {
+    "speaker": "Daan",
+    "nl": "Hoe ga je naar je werk?",
+    "en": "How do you get to work?"
+   },
+   {
+    "speaker": "Sara",
+    "nl": "Op de fiets. Ik vertrek om kwart over acht.",
+    "en": "By bike. I leave at quarter past eight."
+   },
+   {
+    "speaker": "Daan",
+    "nl": "En wat doe je na het werk?",
+    "en": "And what do you do after work?"
+   },
+   {
+    "speaker": "Sara",
+    "nl": "Eerst doe ik boodschappen. Daarna koken we samen.",
+    "en": "First I do the shopping. Then we cook together."
+   },
+   {
+    "speaker": "Daan",
+    "nl": "Wie wast er af?",
+    "en": "Who does the dishes?"
+   },
+   {
+    "speaker": "Sara",
+    "nl": "Meestal wast Ali af. En jij? Kook je zelf?",
+    "en": "Ali usually does the dishes. And you? Do you cook yourself?"
+   },
+   {
+    "speaker": "Daan",
+    "nl": "Soms. Op maandag en woensdag ga ik naar de sportschool.",
+    "en": "Sometimes. On Monday and Wednesday I go to the gym."
+   },
+   {
+    "speaker": "Sara",
+    "nl": "Van hoe laat tot hoe laat?",
+    "en": "From what time to what time?"
+   },
+   {
+    "speaker": "Daan",
+    "nl": "Van zeven uur tot half negen.",
+    "en": "From seven to half past eight."
+   },
+   {
+    "speaker": "Sara",
+    "nl": "En hoe laat ga je naar bed?",
+    "en": "And what time do you go to bed?"
+   },
+   {
+    "speaker": "Daan",
+    "nl": "Vaak pas om twaalf uur.",
+    "en": "Often not until twelve."
+   },
+   {
+    "speaker": "Sara",
+    "nl": "Dan slaap jij te weinig! Kom, de pauze is voorbij.",
+    "en": "Then you sleep too little! Come on, the break is over."
+   }
+  ],
+  "questions": [
+   {
+    "id": "q1",
+    "question": "Since what time has Sara been awake today?",
+    "options": [
+     "6:00",
+     "7:00",
+     "7:30"
+    ],
+    "correct": 0
+   },
+   {
+    "id": "q2",
+    "question": "What time does Daan usually get up?",
+    "options": [
+     "8:30",
+     "7:30",
+     "7:00"
+    ],
+    "correct": 1
+   },
+   {
+    "id": "q3",
+    "question": "When does Sara leave for work?",
+    "options": [
+     "8:45",
+     "7:45",
+     "8:15"
+    ],
+    "correct": 2
+   },
+   {
+    "id": "q4",
+    "question": "Who usually does the dishes?",
+    "options": [
+     "Sara",
+     "Ali",
+     "Daan"
+    ],
+    "correct": 1
+   },
+   {
+    "id": "q5",
+    "question": "Until what time is Daan at the gym?",
+    "options": [
+     "8:30",
+     "7:00",
+     "9:30"
+    ],
+    "correct": 0
+   }
+  ]
+ },
+ "readings": [
+  {
+   "id": "r-mail",
+   "title": "My day in Utrecht",
+   "genre": "email",
+   "text": "Beste oom Reza,\n\nU vraagt hoe mijn dag eruitziet. Ik schrijf in het Nederlands, want ik wil veel oefenen!\n\nOm kwart voor zeven gaat mijn wekker. Ik sta meestal direct op. Eerst neem ik een douche en daarna kleed ik me aan. Om half acht ontbijten Sara en ik samen. We eten brood met kaas en drinken thee.\n\nOm acht uur ga ik met de fiets naar het station. De trein vertrekt om tien over acht. In Amersfoort begin ik om negen uur met werken. Om half een heb ik pauze. Dan lunch ik met mijn collega's en wandelen we een kwartier.\n\nOm half zes ben ik klaar. Ik kom ongeveer om half zeven thuis. 's Avonds koken we, en na het eten was ik af. Op dinsdag en donderdag hebben we Nederlandse les, van acht tot half tien. Daarna ben ik heel moe.\n\nOm elf uur ga ik naar bed. Hoe laat is het nu bij u?\n\nGroetjes,\nAli",
+   "questions": [
+    {
+     "id": "q6",
+     "question": "What does Ali do first after getting up?",
+     "options": [
+      "He takes a shower",
+      "He gets dressed",
+      "He has breakfast"
+     ],
+     "correct": 0
+    },
+    {
+     "id": "q7",
+     "question": "What time does the train leave?",
+     "options": [
+      "8:10",
+      "7:50",
+      "8:00"
+     ],
+     "correct": 0
+    },
+    {
+     "id": "q8",
+     "question": "When do Ali and Sara have Dutch lessons?",
+     "options": [
+      "Every evening",
+      "Tuesday and Thursday",
+      "Monday and Wednesday"
+     ],
+     "correct": 1
+    },
+    {
+     "id": "q9",
+     "question": "What does Ali do in the lunch break besides eating?",
+     "options": [
+      "He studies Dutch",
+      "He walks for a quarter of an hour",
+      "He calls his uncle"
+     ],
+     "correct": 1
+    }
+   ],
+   "glossary": [
+    {
+     "nl": "eruitziet",
+     "en": "looks like"
+    },
+    {
+     "nl": "oefenen",
+     "en": "to practise"
+    },
+    {
+     "nl": "direct",
+     "en": "immediately"
+    },
+    {
+     "nl": "het station",
+     "en": "station"
+    },
+    {
+     "nl": "de trein",
+     "en": "train"
+    },
+    {
+     "nl": "wandelen",
+     "en": "to walk"
+    },
+    {
+     "nl": "de oom",
+     "en": "uncle"
+    },
+    {
+     "nl": "'s avonds",
+     "en": "in the evening"
+    },
+    {
+     "nl": "zelf",
+     "en": "oneself"
+    }
+   ]
+  }
+ ],
+ "writing": [
+  {
+   "id": "w-dag",
+   "prompt": "Describe your normal working day for your Dutch teacher.",
+   "promptNl": "Beschrijf een gewone dag.",
+   "register": "informal",
+   "minWords": 40,
+   "maxWords": 90,
+   "contentPoints": [
+    "When you get up and what you do first",
+    "How and when you go to work or study",
+    "What you do in the evening",
+    "When you go to bed"
+   ],
+   "modelAnswer": "Ik sta om zeven uur op. Eerst neem ik een douche en daarna ontbijt ik. Om kwart over acht ga ik op de fiets naar mijn werk. Ik werk van negen tot vijf. Na het werk doe ik boodschappen. 's Avonds koken we samen en na het eten was ik af. Om elf uur ga ik naar bed.",
+   "targetTags": [
+    "inversion",
+    "separable",
+    "numbersTime",
+    "v2"
+   ]
+  }
+ ],
+ "roleplay": {
+  "id": "rp-dag",
+  "setting": "A new classmate asks about your daily routine during the break at your Dutch course.",
+  "learnerRole": "A course participant.",
+  "partnerRole": "A curious classmate.",
+  "goals": [
+   "Say when you get up",
+   "Say how you travel",
+   "Describe your evening",
+   "Ask the classmate a question back"
+  ],
+  "script": [
+   {
+    "partner": "Hoe laat sta je op?",
+    "partnerEn": "What time do you get up?",
+    "expected": [
+     "Ik sta om zeven uur op.",
+     "Meestal sta ik om zeven uur op."
+    ],
+    "hintEn": "Say you get up at seven."
+   },
+   {
+    "partner": "En hoe ga je naar je werk?",
+    "partnerEn": "And how do you get to work?",
+    "expected": [
+     "Ik ga op de fiets.",
+     "Meestal ga ik met de bus.",
+     "Ik ga met de fiets naar mijn werk."
+    ],
+    "hintEn": "By bike or by bus."
+   },
+   {
+    "partner": "Hoe laat kom je thuis?",
+    "partnerEn": "What time do you come home?",
+    "expected": [
+     "Ik kom om zes uur thuis.",
+     "Om half zeven kom ik thuis."
+    ],
+    "hintEn": "Use thuiskomen."
+   },
+   {
+    "partner": "Wat doe je dan?",
+    "partnerEn": "What do you do then?",
+    "expected": [
+     "Eerst kook ik en daarna was ik af.",
+     "Dan koken we samen."
+    ],
+    "hintEn": "Start with eerst or dan."
+   },
+   {
+    "partner": "Ik ga altijd heel laat naar bed, om één uur.",
+    "partnerEn": "I always go to bed very late, at one.",
+    "expected": [
+     "Echt? Ik ga om elf uur naar bed.",
+     "Dat is laat! Hoe laat sta je op?"
+    ],
+    "hintEn": "React and ask a question back."
+   },
+   {
+    "partner": "Om negen uur. De les begint weer!",
+    "partnerEn": "At nine. The lesson is starting again!",
+    "expected": [
+     "Oké, we gaan.",
+     "Kom, we gaan naar de les."
+    ],
+    "hintEn": "Close the conversation."
+   }
+  ]
+ },
+ "exercises": [
+  {
+   "id": "x01",
+   "kind": "multipleChoice",
+   "skill": "reading",
+   "tags": [
+    "numbersTime"
+   ],
+   "prompt": "Choose the best answer.",
+   "question": "What time is \"half vier\"?",
+   "options": [
+    "4:30",
+    "3:30",
+    "4:00"
+   ],
+   "correct": 1
+  },
+  {
+   "id": "x02",
+   "kind": "multipleChoice",
+   "skill": "reading",
+   "tags": [
+    "numbersTime"
+   ],
+   "prompt": "Choose the right time.",
+   "question": "What time is \"kwart voor negen\"?",
+   "options": [
+    "9:15",
+    "9:45",
+    "8:45"
+   ],
+   "correct": 2
+  },
+  {
+   "id": "x03",
+   "kind": "gapFill",
+   "skill": "grammar",
+   "tags": [
+    "wordChoice"
+   ],
+   "prompt": "Fill in the gap.",
+   "text": "Hoe ___ is het? — Het is drie uur.",
+   "gaps": [
+    [
+     "laat"
+    ]
+   ],
+   "en": "What time is it? — It is three o'clock."
+  },
+  {
+   "id": "x04",
+   "kind": "gapFill",
+   "skill": "grammar",
+   "tags": [
+    "wordChoice"
+   ],
+   "prompt": "Fill in the gap.",
+   "text": "Om zeven uur gaat mijn ___.",
+   "gaps": [
+    [
+     "wekker"
+    ]
+   ],
+   "en": "My alarm goes off at seven."
+  },
+  {
+   "id": "x05",
+   "kind": "gapFill",
+   "skill": "grammar",
+   "tags": [
+    "wordChoice"
+   ],
+   "prompt": "Fill in the gap.",
+   "text": "Ik ben niet altijd moe, maar ___ wel.",
+   "gaps": [
+    [
+     "soms"
+    ]
+   ],
+   "en": "I am not always tired, but sometimes I am."
+  },
+  {
+   "id": "x06",
+   "kind": "gapFill",
+   "skill": "grammar",
+   "tags": [
+    "numbersTime"
+   ],
+   "prompt": "Fill in the gap.",
+   "text": "Ik werk van negen ___ vijf.",
+   "gaps": [
+    [
+     "tot"
+    ]
+   ],
+   "en": "I work from nine to five."
+  },
+  {
+   "id": "x07",
+   "kind": "translate",
+   "skill": "writing",
+   "tags": [
+    "numbersTime"
+   ],
+   "prompt": "Translate into Dutch.",
+   "en": "What time does the lesson start?",
+   "answers": [
+    "Hoe laat begint de les?",
+    "Om hoe laat begint de les?"
+   ]
+  },
+  {
+   "id": "x08",
+   "kind": "translate",
+   "skill": "writing",
+   "tags": [
+    "wordChoice",
+    "v2"
+   ],
+   "prompt": "Translate into Dutch.",
+   "en": "I am often tired after work.",
+   "answers": [
+    "Ik ben vaak moe na het werk.",
+    "Na het werk ben ik vaak moe.",
+    "Ik ben na het werk vaak moe.",
+    "Vaak ben ik moe na het werk.",
+    "Ik ben vaak moe na mijn werk.",
+    "Na mijn werk ben ik vaak moe.",
+    "Ik ben na mijn werk vaak moe."
+   ]
+  },
+  {
+   "id": "x09",
+   "kind": "listenChoose",
+   "skill": "listening",
+   "tags": [
+    "numbersTime"
+   ],
+   "prompt": "Listen and answer.",
+   "audioText": "Het is half elf.",
+   "question": "What time is it?",
+   "options": [
+    "10:30",
+    "11:00",
+    "11:30"
+   ],
+   "correct": 0
+  },
+  {
+   "id": "x10",
+   "kind": "listenChoose",
+   "skill": "listening",
+   "tags": [
+    "numbersTime"
+   ],
+   "prompt": "Listen and answer.",
+   "audioText": "De bus vertrekt om tien voor half negen.",
+   "question": "When does the bus leave?",
+   "options": [
+    "8:40",
+    "9:20",
+    "8:20"
+   ],
+   "correct": 2
+  },
+  {
+   "id": "x11",
+   "kind": "minimalPair",
+   "skill": "listening",
+   "tags": [
+    "pronunciation"
+   ],
+   "prompt": "Which word do you hear?",
+   "pair": [
+    "laat",
+    "lat"
+   ],
+   "say": 0,
+   "focus": "Long aa versus short a"
+  },
+  {
+   "id": "x12",
+   "kind": "minimalPair",
+   "skill": "listening",
+   "tags": [
+    "pronunciation"
+   ],
+   "prompt": "Which word do you hear?",
+   "pair": [
+    "vier",
+    "veer"
+   ],
+   "say": 0,
+   "focus": "ie versus long ee"
+  },
+  {
+   "id": "x13",
+   "kind": "gapFill",
+   "skill": "grammar",
+   "tags": [
+    "separable"
+   ],
+   "prompt": "Fill in the gap.",
+   "text": "Ik sta om zeven uur ___. (opstaan)",
+   "gaps": [
+    [
+     "op"
+    ]
+   ],
+   "en": "I get up at seven."
+  },
+  {
+   "id": "x14",
+   "kind": "gapFill",
+   "skill": "grammar",
+   "tags": [
+    "separable"
+   ],
+   "prompt": "Fill in the gap.",
+   "text": "Ali ___ na het eten af. (afwassen)",
+   "gaps": [
+    [
+     "wast"
+    ]
+   ],
+   "en": "Ali washes up after dinner."
+  },
+  {
+   "id": "x15",
+   "kind": "gapFill",
+   "skill": "grammar",
+   "tags": [
+    "separable"
+   ],
+   "prompt": "Fill in the gap.",
+   "text": "Hoe laat ___ je thuis? (thuiskomen)",
+   "gaps": [
+    [
+     "kom"
+    ]
+   ],
+   "en": "What time do you get home?"
+  },
+  {
+   "id": "x16",
+   "kind": "gapFill",
+   "skill": "grammar",
+   "tags": [
+    "separable"
+   ],
+   "prompt": "Fill in the gap.",
+   "text": "Zaterdag ruimen we het huis ___.",
+   "gaps": [
+    [
+     "op"
+    ]
+   ],
+   "en": "On Saturday we tidy the house."
+  },
+  {
+   "id": "x17",
+   "kind": "gapFill",
+   "skill": "grammar",
+   "tags": [
+    "separable"
+   ],
+   "prompt": "Fill in the gap.",
+   "text": "Sara ___ zich snel ___. (aankleden)",
+   "gaps": [
+    [
+     "kleedt"
+    ],
+    [
+     "aan"
+    ]
+   ],
+   "en": "Sara gets dressed quickly."
+  },
+  {
+   "id": "x18",
+   "kind": "gapFill",
+   "skill": "grammar",
+   "tags": [
+    "inversion"
+   ],
+   "prompt": "Fill in the gap.",
+   "text": "Daarna ___ ik naar mijn werk. (gaan)",
+   "gaps": [
+    [
+     "ga"
+    ]
+   ],
+   "en": "After that I go to work."
+  },
+  {
+   "id": "x19",
+   "kind": "gapFill",
+   "skill": "grammar",
+   "tags": [
+    "presentTense"
+   ],
+   "prompt": "Fill in the gap.",
+   "text": "Daan ___ niet thuis. (ontbijten)",
+   "gaps": [
+    [
+     "ontbijt"
+    ]
+   ],
+   "en": "Daan does not have breakfast at home."
+  },
+  {
+   "id": "x20",
+   "kind": "conjugate",
+   "skill": "grammar",
+   "tags": [
+    "separable"
+   ],
+   "prompt": "Give the present tense with \"jij\" (separated).",
+   "verb": "opstaan",
+   "subject": "jij",
+   "tense": "present",
+   "sentence": "Jij ___ vroeg ___.",
+   "answers": [
+    "staat op"
+   ]
+  },
+  {
+   "id": "x21",
+   "kind": "conjugate",
+   "skill": "grammar",
+   "tags": [
+    "separable"
+   ],
+   "prompt": "Give the present tense form of \"uitrusten\".",
+   "verb": "uitrusten",
+   "subject": "ik",
+   "tense": "present",
+   "sentence": "Op zondag ___ ik ___.",
+   "answers": [
+    "rust uit"
+   ]
+  },
+  {
+   "id": "x22",
+   "kind": "conjugate",
+   "skill": "grammar",
+   "tags": [
+    "presentTense"
+   ],
+   "prompt": "Give the present tense form of \"lezen\".",
+   "verb": "lezen",
+   "subject": "zij (Sara)",
+   "tense": "present",
+   "sentence": "Zij ___ de krant.",
+   "answers": [
+    "leest"
+   ]
+  },
+  {
+   "id": "x23",
+   "kind": "conjugate",
+   "skill": "grammar",
+   "tags": [
+    "presentTense"
+   ],
+   "prompt": "Give the present tense form of \"slapen\".",
+   "verb": "slapen",
+   "subject": "wij",
+   "tense": "present",
+   "sentence": "Wij ___ acht uur.",
+   "answers": [
+    "slapen"
+   ]
+  },
+  {
+   "id": "x24",
+   "kind": "conjugate",
+   "skill": "grammar",
+   "tags": [
+    "presentTense"
+   ],
+   "prompt": "Give the present tense form of \"vertrekken\".",
+   "verb": "vertrekken",
+   "subject": "de bus",
+   "tense": "present",
+   "sentence": "De bus ___ om acht uur.",
+   "answers": [
+    "vertrekt"
+   ]
+  },
+  {
+   "id": "x25",
+   "kind": "wordOrder",
+   "skill": "grammar",
+   "tags": [
+    "separable"
+   ],
+   "prompt": "Put the words in the right order.",
+   "tiles": [
+    "Ik",
+    "sta",
+    "om",
+    "zeven",
+    "uur",
+    "op."
+   ],
+   "en": "I get up at seven.",
+   "answers": [
+    "Ik sta om zeven uur op."
+   ]
+  },
+  {
+   "id": "x26",
+   "kind": "wordOrder",
+   "skill": "grammar",
+   "tags": [
+    "separable",
+    "inversion"
+   ],
+   "prompt": "Put the words in the right order.",
+   "tiles": [
+    "om",
+    "zes",
+    "uur",
+    "kom",
+    "ik",
+    "thuis."
+   ],
+   "en": "I come home at six.",
+   "answers": [
+    "Om zes uur kom ik thuis.",
+    "Ik kom om zes uur thuis."
+   ]
+  },
+  {
+   "id": "x27",
+   "kind": "wordOrder",
+   "skill": "grammar",
+   "tags": [
+    "inversion"
+   ],
+   "prompt": "Put the words in the right order.",
+   "tiles": [
+    "daarna",
+    "neem",
+    "ik",
+    "een",
+    "douche."
+   ],
+   "en": "After that I take a shower.",
+   "answers": [
+    "Daarna neem ik een douche.",
+    "Ik neem daarna een douche."
+   ]
+  },
+  {
+   "id": "x28",
+   "kind": "wordOrder",
+   "skill": "grammar",
+   "tags": [
+    "separable",
+    "questions"
+   ],
+   "prompt": "Put the words in the right order.",
+   "tiles": [
+    "Hoe",
+    "laat",
+    "sta",
+    "je",
+    "meestal",
+    "op?"
+   ],
+   "en": "What time do you usually get up?",
+   "answers": [
+    "Hoe laat sta je meestal op?"
+   ]
+  },
+  {
+   "id": "x29",
+   "kind": "wordOrder",
+   "skill": "grammar",
+   "tags": [
+    "separable",
+    "inversion"
+   ],
+   "prompt": "Put the words in the right order.",
+   "tiles": [
+    "na",
+    "het",
+    "eten",
+    "wast",
+    "Ali",
+    "af."
+   ],
+   "en": "After dinner Ali does the dishes.",
+   "answers": [
+    "Na het eten wast Ali af.",
+    "Ali wast na het eten af.",
+    "Ali wast af na het eten."
+   ]
+  },
+  {
+   "id": "x30",
+   "kind": "wordOrder",
+   "skill": "grammar",
+   "tags": [
+    "separable",
+    "modalInf"
+   ],
+   "prompt": "Put the words in the right order.",
+   "tiles": [
+    "Ik",
+    "wil",
+    "morgen",
+    "vroeg",
+    "opstaan."
+   ],
+   "en": "I want to get up early tomorrow.",
+   "answers": [
+    "Ik wil morgen vroeg opstaan.",
+    "Morgen wil ik vroeg opstaan."
+   ]
+  },
+  {
+   "id": "x31",
+   "kind": "wordOrder",
+   "skill": "grammar",
+   "tags": [
+    "inversion",
+    "numbersTime"
+   ],
+   "prompt": "Put the words in the right order.",
+   "tiles": [
+    "van",
+    "negen",
+    "tot",
+    "vijf",
+    "werk",
+    "ik."
+   ],
+   "en": "I work from nine to five.",
+   "answers": [
+    "Van negen tot vijf werk ik.",
+    "Ik werk van negen tot vijf."
+   ]
+  },
+  {
+   "id": "x32",
+   "kind": "wordOrder",
+   "skill": "grammar",
+   "tags": [
+    "inversion"
+   ],
+   "prompt": "Put the words in the right order.",
+   "tiles": [
+    "op",
+    "dinsdag",
+    "hebben",
+    "we",
+    "Nederlandse",
+    "les."
+   ],
+   "en": "On Tuesday we have a Dutch lesson.",
+   "answers": [
+    "Op dinsdag hebben we Nederlandse les.",
+    "We hebben op dinsdag Nederlandse les."
+   ]
+  },
+  {
+   "id": "x33",
+   "kind": "wordOrder",
+   "skill": "grammar",
+   "tags": [
+    "separable",
+    "questions"
+   ],
+   "prompt": "Put the words in the right order.",
+   "tiles": [
+    "Ruim",
+    "je",
+    "vandaag",
+    "de",
+    "keuken",
+    "op?"
+   ],
+   "en": "Are you tidying the kitchen today?",
+   "answers": [
+    "Ruim je vandaag de keuken op?"
+   ]
+  },
+  {
+   "id": "x34",
+   "kind": "transform",
+   "skill": "grammar",
+   "tags": [
+    "inversion"
+   ],
+   "prompt": "Start with \"Om half acht\".",
+   "source": "Ik ontbijt om half acht.",
+   "answers": [
+    "Om half acht ontbijt ik."
+   ]
+  },
+  {
+   "id": "x35",
+   "kind": "transform",
+   "skill": "grammar",
+   "tags": [
+    "separable"
+   ],
+   "prompt": "Remove \"moet\" and keep the meaning of the routine.",
+   "source": "Ik moet om zes uur opstaan.",
+   "answers": [
+    "Ik sta om zes uur op.",
+    "Om zes uur sta ik op."
+   ]
+  },
+  {
+   "id": "x36",
+   "kind": "transform",
+   "skill": "grammar",
+   "tags": [
+    "separable",
+    "inversion"
+   ],
+   "prompt": "Start with \"Vandaag\".",
+   "source": "Sara komt laat thuis.",
+   "answers": [
+    "Vandaag komt Sara laat thuis."
+   ]
+  },
+  {
+   "id": "x37",
+   "kind": "transform",
+   "skill": "grammar",
+   "tags": [
+    "separable",
+    "questions"
+   ],
+   "prompt": "Make it a yes/no question.",
+   "source": "Je wast vanavond af.",
+   "answers": [
+    "Was je vanavond af?",
+    "Was jij vanavond af?"
+   ]
+  },
+  {
+   "id": "x38",
+   "kind": "transform",
+   "skill": "grammar",
+   "tags": [
+    "separable",
+    "modalInf"
+   ],
+   "prompt": "Add \"moet\".",
+   "source": "Ali ruimt het huis op.",
+   "answers": [
+    "Ali moet het huis opruimen."
+   ]
+  },
+  {
+   "id": "x39",
+   "kind": "errorSpot",
+   "skill": "grammar",
+   "tags": [
+    "separable"
+   ],
+   "prompt": "One thing is wrong. Write the correct sentence.",
+   "sentence": "Ik opsta om zeven uur.",
+   "wrong": "opsta",
+   "answers": [
+    "Ik sta om zeven uur op."
+   ],
+   "why": "The verb splits: sta ... op."
+  },
+  {
+   "id": "x40",
+   "kind": "errorSpot",
+   "skill": "grammar",
+   "tags": [
+    "inversion"
+   ],
+   "prompt": "One thing is wrong. Write the correct sentence.",
+   "sentence": "Daarna ik ga naar bed.",
+   "wrong": "ik ga",
+   "answers": [
+    "Daarna ga ik naar bed.",
+    "Ik ga daarna naar bed."
+   ],
+   "why": "After \"daarna\" the verb comes before the subject."
+  },
+  {
+   "id": "x41",
+   "kind": "errorSpot",
+   "skill": "grammar",
+   "tags": [
+    "numbersTime"
+   ],
+   "prompt": "One thing is wrong. Write the correct sentence.",
+   "sentence": "De les begint op acht uur.",
+   "wrong": "op",
+   "answers": [
+    "De les begint om acht uur."
+   ],
+   "why": "Clock times take \"om\"."
+  },
+  {
+   "id": "x42",
+   "kind": "errorSpot",
+   "skill": "grammar",
+   "tags": [
+    "separable"
+   ],
+   "prompt": "One thing is wrong. Write the correct sentence.",
+   "sentence": "Hoe laat kom je aan thuis?",
+   "wrong": "aan",
+   "answers": [
+    "Hoe laat kom je thuis?"
+   ],
+   "why": "The verb is thuiskomen; there is no \"aan\"."
+  },
+  {
+   "id": "x43",
+   "kind": "errorSpot",
+   "skill": "grammar",
+   "tags": [
+    "inversion",
+    "presentTense"
+   ],
+   "prompt": "One thing is wrong. Write the correct sentence.",
+   "sentence": "Om hoe laat staat je op?",
+   "wrong": "staat",
+   "answers": [
+    "Om hoe laat sta je op?"
+   ],
+   "why": "Before je the verb has no -t."
+  },
+  {
+   "id": "x44",
+   "kind": "multipleChoice",
+   "skill": "reading",
+   "tags": [
+    "numbersTime"
+   ],
+   "prompt": "Choose the best answer.",
+   "question": "In Ali's email, what time does his alarm go off?",
+   "options": [
+    "7:15",
+    "6:45",
+    "7:30"
+   ],
+   "correct": 1
+  },
+  {
+   "id": "x45",
+   "kind": "multipleChoice",
+   "skill": "reading",
+   "tags": [
+    "separable"
+   ],
+   "prompt": "Choose the best answer.",
+   "question": "\"Sara kleedt zich aan.\" What is Sara doing?",
+   "options": [
+    "Getting up",
+    "Getting dressed",
+    "Going to bed"
+   ],
+   "correct": 1
+  },
+  {
+   "id": "x46",
+   "kind": "dictation",
+   "skill": "listening",
+   "tags": [
+    "separable"
+   ],
+   "prompt": "Listen and type what you hear.",
+   "audioText": "Ik sta vroeg op.",
+   "answers": [
+    "Ik sta vroeg op."
+   ]
+  },
+  {
+   "id": "x47",
+   "kind": "dictation",
+   "skill": "listening",
+   "tags": [
+    "numbersTime"
+   ],
+   "prompt": "Listen and type what you hear.",
+   "audioText": "Het is kwart over twee.",
+   "answers": [
+    "Het is kwart over twee."
+   ]
+  },
+  {
+   "id": "x48",
+   "kind": "dictation",
+   "skill": "listening",
+   "tags": [
+    "inversion"
+   ],
+   "prompt": "Listen and type what you hear.",
+   "audioText": "Daarna ga ik naar huis.",
+   "answers": [
+    "Daarna ga ik naar huis."
+   ]
+  },
+  {
+   "id": "x49",
+   "kind": "dictation",
+   "skill": "listening",
+   "tags": [
+    "separable"
+   ],
+   "prompt": "Listen and type what you hear.",
+   "audioText": "Hoe laat kom je thuis?",
+   "answers": [
+    "Hoe laat kom je thuis?",
+    "Hoe laat kom jij thuis?"
+   ]
+  },
+  {
+   "id": "x50",
+   "kind": "listenChoose",
+   "skill": "listening",
+   "tags": [
+    "numbersTime"
+   ],
+   "prompt": "Listen and answer.",
+   "audioText": "Ik begin om kwart over negen en ik ben om kwart voor zes klaar.",
+   "question": "What time is the speaker finished?",
+   "options": [
+    "5:45",
+    "9:15",
+    "6:15"
+   ],
+   "correct": 0
+  },
+  {
+   "id": "x51",
+   "kind": "listenChoose",
+   "skill": "listening",
+   "tags": [
+    "inversion"
+   ],
+   "prompt": "Listen and answer.",
+   "audioText": "Op woensdag werk ik thuis, maar op vrijdag ben ik vrij.",
+   "question": "What happens on Wednesday?",
+   "options": [
+    "The speaker works from home",
+    "The speaker goes to the gym",
+    "The speaker is off"
+   ],
+   "correct": 0
+  },
+  {
+   "id": "x52",
+   "kind": "minimalPair",
+   "skill": "listening",
+   "tags": [
+    "pronunciation"
+   ],
+   "prompt": "Which word do you hear?",
+   "pair": [
+    "uur",
+    "oor"
+   ],
+   "say": 0,
+   "focus": "uu versus long oo"
+  },
+  {
+   "id": "x53",
+   "kind": "translate",
+   "skill": "writing",
+   "tags": [
+    "separable",
+    "numbersTime"
+   ],
+   "prompt": "Translate into Dutch.",
+   "en": "I get up at half past six.",
+   "answers": [
+    "Ik sta om half zeven op.",
+    "Om half zeven sta ik op."
+   ]
+  },
+  {
+   "id": "x54",
+   "kind": "translate",
+   "skill": "writing",
+   "tags": [
+    "inversion"
+   ],
+   "prompt": "Translate into Dutch.",
+   "en": "Usually I go by bike.",
+   "answers": [
+    "Meestal ga ik op de fiets.",
+    "Meestal ga ik met de fiets.",
+    "Ik ga meestal op de fiets.",
+    "Ik ga meestal met de fiets."
+   ]
+  },
+  {
+   "id": "x55",
+   "kind": "translate",
+   "skill": "writing",
+   "tags": [
+    "separable"
+   ],
+   "prompt": "Translate into Dutch.",
+   "en": "My husband comes home late.",
+   "answers": [
+    "Mijn man komt laat thuis."
+   ]
+  },
+  {
+   "id": "x56",
+   "kind": "translate",
+   "skill": "writing",
+   "tags": [
+    "inversion"
+   ],
+   "prompt": "Translate into Dutch.",
+   "en": "First I cook and after that we eat.",
+   "answers": [
+    "Eerst kook ik en daarna eten we.",
+    "Eerst kook ik en daarna eten wij.",
+    "Eerst kook ik en dan eten we.",
+    "Eerst kook ik, daarna eten we.",
+    "Eerst kook ik en daarna gaan we eten."
+   ]
+  },
+  {
+   "id": "x57",
+   "kind": "dialogueComplete",
+   "skill": "speaking",
+   "tags": [
+    "numbersTime"
+   ],
+   "prompt": "Tell Daan the time.",
+   "lines": [
+    {
+     "speaker": "Daan",
+     "nl": "Hoe laat is het?"
+    },
+    {
+     "speaker": "Sara",
+     "nl": "___"
+    },
+    {
+     "speaker": "Daan",
+     "nl": "Dan moet ik gaan!"
+    }
+   ],
+   "gapIndex": 1,
+   "answers": [
+    "Het is half negen.",
+    "Het is kwart voor negen.",
+    "Het is negen uur.",
+    "Half negen."
+   ]
+  },
+  {
+   "id": "x58",
+   "kind": "dialogueComplete",
+   "skill": "speaking",
+   "tags": [
+    "separable"
+   ],
+   "prompt": "Sara gets up very early. Say her line.",
+   "lines": [
+    {
+     "speaker": "Daan",
+     "nl": "Hoe laat sta je op?"
+    },
+    {
+     "speaker": "Sara",
+     "nl": "___"
+    },
+    {
+     "speaker": "Daan",
+     "nl": "Dat is vroeg!"
+    }
+   ],
+   "gapIndex": 1,
+   "answers": [
+    "Ik sta om zes uur op.",
+    "Om zes uur sta ik op.",
+    "Om zes uur.",
+    "Ik sta om half zes op."
+   ]
+  },
+  {
+   "id": "x59",
+   "kind": "dialogueComplete",
+   "skill": "speaking",
+   "tags": [
+    "inversion"
+   ],
+   "prompt": "Say what Daan does after work. Start with a time word.",
+   "lines": [
+    {
+     "speaker": "Ali",
+     "nl": "Wat doe je na het werk?"
+    },
+    {
+     "speaker": "Daan",
+     "nl": "___"
+    },
+    {
+     "speaker": "Ali",
+     "nl": "Gezellig."
+    }
+   ],
+   "gapIndex": 1,
+   "answers": [
+    "Dan ga ik naar de sportschool.",
+    "Na het werk ga ik naar de sportschool.",
+    "Meestal kook ik met vrienden."
+   ]
+  },
+  {
+   "id": "x60",
+   "kind": "shadowing",
+   "skill": "speaking",
+   "tags": [
+    "separable"
+   ],
+   "prompt": "Listen, then say the sentence.",
+   "text": "Ik sta elke ochtend om zeven uur op.",
+   "en": "I get up every morning at seven.",
+   "focus": "Stress on op; long aa in staan and sta"
+  },
+  {
+   "id": "x61",
+   "kind": "shadowing",
+   "skill": "speaking",
+   "tags": [
+    "pronunciation",
+    "numbersTime"
+   ],
+   "prompt": "Listen, then say the sentence.",
+   "text": "Het is vijf voor half acht.",
+   "en": "It is 7:25.",
+   "focus": "vijf, voor, half: v is soft"
+  },
+  {
+   "id": "x62",
+   "kind": "shadowing",
+   "skill": "speaking",
+   "tags": [
+    "pronunciation",
+    "inversion"
+   ],
+   "prompt": "Listen, then say the sentence.",
+   "text": "'s Avonds koken we samen.",
+   "en": "In the evening we cook together.",
+   "focus": "sa sound of 's attached to avonds"
+  },
+  {
+   "id": "x63",
+   "kind": "speakAnswer",
+   "skill": "speaking",
+   "tags": [
+    "separable",
+    "numbersTime"
+   ],
+   "prompt": "Answer the question aloud.",
+   "question": "Hoe laat sta je op?",
+   "questionEn": "What time do you get up?",
+   "answers": [
+    "Ik sta om zeven uur op.",
+    "Om zeven uur."
+   ]
+  },
+  {
+   "id": "x64",
+   "kind": "speakAnswer",
+   "skill": "speaking",
+   "tags": [
+    "inversion"
+   ],
+   "prompt": "Answer the question aloud.",
+   "question": "Wat doe je na het avondeten?",
+   "questionEn": "What do you do after dinner?",
+   "answers": [
+    "Na het avondeten lees ik een boek.",
+    "Ik was af en daarna kijk ik tv."
+   ]
+  },
+  {
+   "id": "x65",
+   "kind": "speakAnswer",
+   "skill": "speaking",
+   "tags": [
+    "numbersTime"
+   ],
+   "prompt": "Answer the question aloud.",
+   "question": "Hoe laat begint jouw werk?",
+   "questionEn": "What time does your work start?",
+   "answers": [
+    "Mijn werk begint om negen uur.",
+    "Ik begin om negen uur.",
+    "Om negen uur."
+   ]
+  },
+  {
+   "id": "x66",
+   "kind": "gapFill",
+   "skill": "grammar",
+   "tags": [
+    "plural",
+    "article"
+   ],
+   "prompt": "Fill in the gap.",
+   "text": "Ik koop twee ___ melk en ___ brood. (pak)",
+   "gaps": [
+    [
+     "pakken"
+    ],
+    [
+     "een"
+    ]
+   ],
+   "en": "I buy two cartons of milk and a loaf of bread."
+  },
+  {
+   "id": "x67",
+   "kind": "translate",
+   "skill": "writing",
+   "tags": [
+    "zijnHebben",
+    "v2"
+   ],
+   "prompt": "Translate into Dutch.",
+   "en": "Today I am very tired.",
+   "answers": [
+    "Vandaag ben ik heel moe.",
+    "Vandaag ben ik erg moe.",
+    "Ik ben vandaag heel moe.",
+    "Ik ben vandaag erg moe.",
+    "Vandaag ben ik zeer moe.",
+    "Ik ben vandaag zeer moe."
+   ]
+  },
+  {
+   "id": "x68",
+   "kind": "wordOrder",
+   "skill": "grammar",
+   "tags": [
+    "v2",
+    "questions"
+   ],
+   "prompt": "Put the words in the right order.",
+   "tiles": [
+    "Woont",
+    "Daan",
+    "ook",
+    "in",
+    "Utrecht?"
+   ],
+   "en": "Does Daan live in Utrecht too?",
+   "answers": [
+    "Woont Daan ook in Utrecht?"
+   ]
+  }
+ ],
+ "unitTest": [
+  "x01",
+  "x06",
+  "x09",
+  "x13",
+  "x14",
+  "x20",
+  "x22",
+  "x25",
+  "x27",
+  "x34",
+  "x36",
+  "x39",
+  "x40",
+  "x44",
+  "x46",
+  "x49",
+  "x53",
+  "x54",
+  "x57",
+  "x60",
+  "x63"
+ ],
+ "lessons": [
+  {
+   "id": "les-1",
+   "type": "dialogue",
+   "title": "A long day",
+   "estMinutes": 10,
+   "steps": [
+    "d-main"
+   ]
+  },
+  {
+   "id": "les-2",
+   "type": "words",
+   "title": "Routines and clock times",
+   "estMinutes": 12,
+   "steps": [
+    "g-time",
+    "x01",
+    "x02",
+    "x03",
+    "x04",
+    "x05",
+    "x06",
+    "x07",
+    "x08",
+    "x09",
+    "x10",
+    "x11",
+    "x12"
+   ]
+  },
+  {
+   "id": "les-3",
+   "type": "grammar",
+   "title": "Inversion and separable verbs",
+   "estMinutes": 15,
+   "steps": [
+    "g-inversion",
+    "g-separable",
+    "x13",
+    "x14",
+    "x15",
+    "x16",
+    "x17",
+    "x18",
+    "x19",
+    "x20",
+    "x21",
+    "x22",
+    "x23",
+    "x24",
+    "x25",
+    "x26",
+    "x27",
+    "x28",
+    "x29",
+    "x30",
+    "x31",
+    "x32",
+    "x33",
+    "x34",
+    "x35",
+    "x36",
+    "x37",
+    "x38",
+    "x39",
+    "x40",
+    "x41",
+    "x42",
+    "x43"
+   ]
+  },
+  {
+   "id": "les-4",
+   "type": "readListen",
+   "title": "Ali writes about his day",
+   "estMinutes": 12,
+   "steps": [
+    "r-mail",
+    "x44",
+    "x45",
+    "x46",
+    "x47",
+    "x48",
+    "x49",
+    "x50",
+    "x51",
+    "x52"
+   ]
+  },
+  {
+   "id": "les-5",
+   "type": "write",
+   "title": "Describe your day",
+   "estMinutes": 10,
+   "steps": [
+    "w-dag",
+    "x53",
+    "x54",
+    "x55",
+    "x56"
+   ]
+  },
+  {
+   "id": "les-6",
+   "type": "speak",
+   "title": "Talk about your routine",
+   "estMinutes": 12,
+   "steps": [
+    "rp-dag",
+    "x57",
+    "x58",
+    "x59",
+    "x60",
+    "x61",
+    "x62",
+    "x63",
+    "x64",
+    "x65"
+   ]
+  },
+  {
+   "id": "les-7",
+   "type": "review",
+   "title": "Review",
+   "estMinutes": 8,
+   "steps": [
+    "x66",
+    "x67",
+    "x68"
+   ]
+  }
+ ],
+ "faNotes": [
+  {
+   "topic": "half",
+   "note": "\"half negen\" is 8:30, not 9:30. Read it as \"halfway to nine\"."
+  },
+  {
+   "topic": "Separable verbs",
+   "note": "A bit like Persian compound verbs, but the two Dutch parts move apart: \"Ik sta ... op\"."
+  }
+ ]
+}
