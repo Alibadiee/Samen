@@ -1280,7 +1280,8 @@
    "en": "There is still room at the campsite.",
    "answers": [
     "Er is nog plaats op de camping.",
-    "Op de camping is er nog plaats."
+    "Op de camping is er nog plaats.",
+    "Er is op de camping nog plaats."
    ]
   },
   {
@@ -1546,7 +1547,9 @@
    "en": "We had a lot of rain.",
    "answers": [
     "We hadden veel regen.",
-    "Wij hadden veel regen."
+    "Wij hadden veel regen.",
+    "We hebben veel regen gehad.",
+    "Wij hebben veel regen gehad."
    ]
   },
   {
@@ -2145,7 +2148,8 @@
     "Vanmiddag gaat het regenen.",
     "Het gaat vandaag regenen.",
     "Er komen buien.",
-    "Er komt een bui."
+    "Er komt een bui.",
+    "Het gaat straks regenen."
    ]
   },
   {

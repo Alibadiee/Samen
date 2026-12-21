@@ -511,7 +511,7 @@
    "en": "to taste (good)",
    "example": {
     "nl": "Smaakt het?",
-    "en": "Is it tasting good?"
+    "en": "Does it taste good?"
    }
   },
   {
@@ -678,9 +678,9 @@
    ],
    "commonErrors": [
     {
-     "wrong": "Wil u een toetje?",
-     "right": "Wilt u een toetje?",
-     "why": "After u the verb keeps its -t, also in questions."
+     "wrong": "Heb u een reservering?",
+     "right": "Heeft u een reservering?",
+     "why": "With u the verb is hebt or heeft, never heb."
     },
     {
      "wrong": "Breng mij koffie.",
@@ -1238,7 +1238,8 @@
    "text": "Ik wil een tafel voor twee ___.",
    "gaps": [
     [
-     "reserveren"
+     "reserveren",
+     "boeken"
     ]
    ],
    "en": "I want to book a table for two.",
@@ -1428,7 +1429,8 @@
    "en": "Tonight we can eat in a restaurant.",
    "answers": [
     "Vanavond kunnen we in een restaurant eten.",
-    "We kunnen vanavond in een restaurant eten."
+    "We kunnen vanavond in een restaurant eten.",
+    "In een restaurant kunnen we vanavond eten."
    ]
   },
   {
@@ -1450,7 +1452,8 @@
    ],
    "en": "What would you like to eat with your coffee?",
    "answers": [
-    "Wat wilt u bij de koffie eten?"
+    "Wat wilt u bij de koffie eten?",
+    "Wat wilt u eten bij de koffie?"
    ]
   },
   {
@@ -1643,7 +1646,8 @@
    "tense": "present",
    "sentence": "___ u melk in de koffie?",
    "answers": [
-    "Wilt"
+    "Wilt",
+    "Wil"
    ]
   },
   {
@@ -1679,7 +1683,8 @@
     "Mag ik de kaart alstublieft?",
     "Mag ik de menukaart alstublieft?",
     "Mag ik het menu, alstublieft?",
-    "Mag ik het menu alstublieft?"
+    "Mag ik het menu alstublieft?",
+    "Mag ik de kaart zien, alstublieft?"
    ]
   },
   {
@@ -1714,7 +1719,8 @@
     "Kan ik hier met de pin betalen?",
     "Kan ik hier met mijn pinpas betalen?",
     "Kan ik hier met de kaart betalen?",
-    "Kan ik hier met mijn kaart betalen?"
+    "Kan ik hier met mijn kaart betalen?",
+    "Kan ik hier met kaart betalen?"
    ]
   },
   {
@@ -1749,7 +1755,8 @@
     "Wil je wat drinken?",
     "Wil jij wat drinken?",
     "Wil je iets te drinken?",
-    "Wil jij iets te drinken?"
+    "Wil jij iets te drinken?",
+    "Wil je wat te drinken?"
    ]
   },
   {
@@ -1762,7 +1769,10 @@
    "prompt": "Translate into Dutch.",
    "en": "I will have the soup. (ordering)",
    "answers": [
-    "Ik neem de soep."
+    "Ik neem de soep.",
+    "Ik neem de soep, alstublieft.",
+    "Ik wil graag de soep.",
+    "Voor mij de soep."
    ]
   },
   {
@@ -1900,10 +1910,12 @@
     "politeRegister"
    ],
    "prompt": "One part is wrong. Correct the sentence.",
-   "sentence": "Wil u ook een toetje?",
-   "wrong": "Wil",
-   "why": "With u the form is wilt.",
+   "sentence": "Wilt je ook een toetje?",
+   "wrong": "Wilt",
+   "why": "With je after the verb there is no -t. (With u you would say \"Wilt u\".)",
    "answers": [
+    "Wil je ook een toetje?",
+    "Wil jij ook een toetje?",
     "Wilt u ook een toetje?"
    ]
   },
@@ -2009,7 +2021,7 @@
     "wordChoice"
    ],
    "prompt": "Choose the best answer.",
-   "question": "The ober says \"Komt eraan.\" What does he mean?",
+   "question": "The waiter says \"Komt eraan.\" What does he mean?",
    "options": [
     "Please come with me.",
     "It is sold out.",
@@ -2191,7 +2203,9 @@
    "answers": [
     "Ja, mag ik een glas water?",
     "Ja, ik wil graag een glas water.",
-    "Ja graag, een koffie, alstublieft."
+    "Ja graag, een koffie, alstublieft.",
+    "Ja, mag ik een koffie, alstublieft?",
+    "Nee, dank u."
    ]
   },
   {
@@ -2245,7 +2259,8 @@
    "answers": [
     "Ja, het was heel lekker, dank u.",
     "Ja, het was heerlijk.",
-    "Ja, heel lekker."
+    "Ja, heel lekker.",
+    "Ja, het was heel lekker."
    ]
   },
   {

@@ -1144,7 +1144,8 @@
     [
      "hadden"
     ]
-   ]
+   ],
+   "hint": "simple past"
   },
   {
    "id": "x04",
@@ -1520,7 +1521,8 @@
     [
      "mocht"
     ]
-   ]
+   ],
+   "hint": "simple past"
   },
   {
    "id": "x27",
@@ -1606,7 +1608,8 @@
    ],
    "en": "When I was young, I lived in Iran.",
    "answers": [
-    "Toen ik jong was, woonde ik in Iran."
+    "Toen ik jong was, woonde ik in Iran.",
+    "Ik woonde in Iran toen ik jong was."
    ]
   },
   {
@@ -1796,7 +1799,8 @@
     [
      "geen"
     ]
-   ]
+   ],
+   "hint": "a negative: no television"
   },
   {
    "id": "x43",
@@ -1925,7 +1929,8 @@
    "en": "We only got sweets at the weekend.",
    "answers": [
     "Wij kregen alleen in het weekend snoep.",
-    "Alleen in het weekend kregen wij snoep."
+    "Alleen in het weekend kregen wij snoep.",
+    "Wij kregen snoep alleen in het weekend."
    ]
   },
   {
@@ -1993,7 +1998,9 @@
    "en": "I was not allowed to watch TV.",
    "answers": [
     "Ik mocht geen tv kijken.",
-    "Ik mocht geen televisie kijken."
+    "Ik mocht geen televisie kijken.",
+    "Ik mocht niet tv kijken.",
+    "Ik mocht niet televisie kijken."
    ]
   },
   {
@@ -2012,7 +2019,9 @@
     "We zwommen in de zomer in de rivier.",
     "Wij zwommen in de zomer in de rivier.",
     "'s Zomers zwommen we in de rivier.",
-    "'s Zomers zwommen wij in de rivier."
+    "'s Zomers zwommen wij in de rivier.",
+    "In de zomer hebben we in de rivier gezwommen.",
+    "In de zomer hebben wij in de rivier gezwommen."
    ]
   },
   {
@@ -2036,7 +2045,9 @@
    "en": "I was happy because I was allowed to stay over.",
    "answers": [
     "Ik was blij omdat ik mocht logeren.",
-    "Ik was blij omdat ik logeren mocht."
+    "Ik was blij omdat ik logeren mocht.",
+    "Omdat ik mocht logeren, was ik blij.",
+    "Omdat ik logeren mocht, was ik blij."
    ]
   },
   {
@@ -2206,7 +2217,8 @@
     "Ik fietste elke dag naar school.",
     "Ik liep elke dag naar school.",
     "Ik ging elke dag met de fiets.",
-    "Ik ging elke dag lopend naar school."
+    "Ik ging elke dag lopend naar school.",
+    "Ik ging elke dag op de fiets."
    ],
    "hint": "Say how you went, every day."
   },

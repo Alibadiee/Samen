@@ -1,2438 +1,2448 @@
 {
- "id": "u25",
- "number": 25,
- "level": "B1",
- "title": "Giving opinions and debating",
- "titleNl": "Je mening geven en discussiëren",
- "scenario": "Sara, Daan and Ali discuss a plan to ban cars from the city centre and the pros and cons of working from home.",
- "canDo": [
-  {
-   "id": "cd-1",
-   "skill": "speaking",
-   "text": "Can give an opinion, support it with reasons and react politely to someone else's view."
-  },
-  {
-   "id": "cd-2",
-   "skill": "listening",
-   "text": "Can follow a discussion about a local issue and recognise who is for and who is against."
-  },
-  {
-   "id": "cd-3",
-   "skill": "reading",
-   "text": "Can understand a short opinion article and a reaction to it, including the main arguments."
-  },
-  {
-   "id": "cd-4",
-   "skill": "writing",
-   "text": "Can write a reaction of about 150 words that weighs advantages and disadvantages and ends with a conclusion."
-  },
-  {
-   "id": "cd-5",
-   "skill": "grammar",
-   "text": "Can build sentences with hoewel, terwijl and zodat and link ideas with words such as bovendien, daarom and toch."
-  }
- ],
- "lexicon": [
-  {
-   "id": "l-mening",
-   "lemma": "mening",
-   "pos": "noun",
-   "article": "de",
-   "plural": "meningen",
-   "en": "opinion",
-   "example": {
-    "nl": "Ik ben benieuwd naar jouw mening.",
-    "en": "I am curious about your opinion."
-   },
-   "fa": "نظر، عقیده"
-  },
-  {
-   "id": "l-standpunt",
-   "lemma": "standpunt",
-   "pos": "noun",
-   "article": "het",
-   "plural": "standpunten",
-   "en": "point of view, position",
-   "example": {
-    "nl": "De wethouder legt haar standpunt uit.",
-    "en": "The alderman explains her position."
-   },
-   "fa": "موضع، دیدگاه"
-  },
-  {
-   "id": "l-argument",
-   "lemma": "argument",
-   "pos": "noun",
-   "article": "het",
-   "plural": "argumenten",
-   "en": "argument (a reason)",
-   "example": {
-    "nl": "Dat is een sterk argument.",
-    "en": "That is a strong argument."
-   },
-   "fa": "دلیل، استدلال",
-   "note": "An argument is a reason, not a quarrel. A quarrel is een ruzie."
-  },
-  {
-   "id": "l-voordeel",
-   "lemma": "voordeel",
-   "pos": "noun",
-   "article": "het",
-   "plural": "voordelen",
-   "en": "advantage",
-   "example": {
-    "nl": "Het voordeel is dat je geen reistijd hebt.",
-    "en": "The advantage is that you have no travel time."
-   },
-   "fa": "مزیت"
-  },
-  {
-   "id": "l-nadeel",
-   "lemma": "nadeel",
-   "pos": "noun",
-   "article": "het",
-   "plural": "nadelen",
-   "en": "disadvantage",
-   "example": {
-    "nl": "Het nadeel is dat je je collega's weinig ziet.",
-    "en": "The disadvantage is that you rarely see your colleagues."
-   },
-   "fa": "عیب، ضرر"
-  },
-  {
-   "id": "l-discussie",
-   "lemma": "discussie",
-   "pos": "noun",
-   "article": "de",
-   "plural": "discussies",
-   "en": "discussion",
-   "example": {
-    "nl": "We hadden een lange discussie over het plan.",
-    "en": "We had a long discussion about the plan."
-   },
-   "fa": "بحث"
-  },
-  {
-   "id": "l-voorstander",
-   "lemma": "voorstander",
-   "pos": "noun",
-   "article": "de",
-   "plural": "voorstanders",
-   "en": "supporter, person in favour",
-   "example": {
-    "nl": "Ik ben een voorstander van gratis openbaar vervoer.",
-    "en": "I am in favour of free public transport."
-   },
-   "fa": "موافق، طرفدار"
-  },
-  {
-   "id": "l-tegenstander",
-   "lemma": "tegenstander",
-   "pos": "noun",
-   "article": "de",
-   "plural": "tegenstanders",
-   "en": "opponent, person against",
-   "example": {
-    "nl": "Er zijn ook veel tegenstanders van het plan.",
-    "en": "There are also many opponents of the plan."
-   },
-   "fa": "مخالف"
-  },
-  {
-   "id": "l-binnenstad",
-   "lemma": "binnenstad",
-   "pos": "noun",
-   "article": "de",
-   "plural": "binnensteden",
-   "en": "city centre",
-   "example": {
-    "nl": "In de binnenstad mag je niet overal parkeren.",
-    "en": "You may not park everywhere in the city centre."
-   }
-  },
-  {
-   "id": "l-bewoner",
-   "lemma": "bewoner",
-   "pos": "noun",
-   "article": "de",
-   "plural": "bewoners",
-   "en": "resident",
-   "example": {
-    "nl": "De bewoners klagen over het lawaai.",
-    "en": "The residents complain about the noise."
-   },
-   "fa": "ساکن"
-  },
-  {
-   "id": "l-ondernemer",
-   "lemma": "ondernemer",
-   "pos": "noun",
-   "article": "de",
-   "plural": "ondernemers",
-   "en": "business owner, entrepreneur",
-   "example": {
-    "nl": "De ondernemers zijn bang dat er minder klanten komen.",
-    "en": "The business owners are afraid there will be fewer customers."
-   }
-  },
-  {
-   "id": "l-uitstoot",
-   "lemma": "uitstoot",
-   "pos": "noun",
-   "article": "de",
-   "en": "emissions",
-   "example": {
-    "nl": "Minder auto's betekent minder uitstoot.",
-    "en": "Fewer cars means fewer emissions."
-   },
-   "fa": "آلایندگی، انتشار گازها"
-  },
-  {
-   "id": "l-maatregel",
-   "lemma": "maatregel",
-   "pos": "noun",
-   "article": "de",
-   "plural": "maatregelen",
-   "en": "measure (step taken)",
-   "example": {
-    "nl": "De gemeente neemt nieuwe maatregelen.",
-    "en": "The municipality is taking new measures."
-   },
-   "fa": "اقدام"
-  },
-  {
-   "id": "l-gevolg",
-   "lemma": "gevolg",
-   "pos": "noun",
-   "article": "het",
-   "plural": "gevolgen",
-   "en": "consequence",
-   "example": {
-    "nl": "Wat zijn de gevolgen voor de winkels?",
-    "en": "What are the consequences for the shops?"
-   },
-   "fa": "پیامد"
-  },
-  {
-   "id": "l-parkeergarage",
-   "lemma": "parkeergarage",
-   "pos": "noun",
-   "article": "de",
-   "plural": "parkeergarages",
-   "en": "car park, parking garage",
-   "example": {
-    "nl": "De parkeergarage is bijna vol.",
-    "en": "The car park is almost full."
-   }
-  },
-  {
-   "id": "l-overtuigen",
-   "lemma": "overtuigen",
-   "pos": "verb",
-   "verb": {
-    "present3": "overtuigt",
-    "pastSg": "overtuigde",
-    "pastPl": "overtuigden",
-    "participle": "overtuigd",
-    "aux": "hebben",
-    "irregular": false
-   },
-   "en": "to convince",
-   "example": {
-    "nl": "Je hebt mij niet overtuigd.",
-    "en": "You have not convinced me."
-   },
-   "fa": "قانع کردن"
-  },
-  {
-   "id": "l-toegeven",
-   "lemma": "toegeven",
-   "pos": "verb",
-   "verb": {
-    "present3": "geeft toe",
-    "pastSg": "gaf toe",
-    "pastPl": "gaven toe",
-    "participle": "toegegeven",
-    "aux": "hebben",
-    "irregular": true,
-    "separablePrefix": "toe"
-   },
-   "en": "to admit",
-   "example": {
-    "nl": "Ik moet toegeven dat je gelijk hebt.",
-    "en": "I have to admit that you are right."
-   }
-  },
-  {
-   "id": "l-verbieden",
-   "lemma": "verbieden",
-   "pos": "verb",
-   "verb": {
-    "present3": "verbiedt",
-    "pastSg": "verbood",
-    "pastPl": "verboden",
-    "participle": "verboden",
-    "aux": "hebben",
-    "irregular": true
-   },
-   "en": "to forbid, to ban",
-   "example": {
-    "nl": "De gemeente wil vuurwerk verbieden.",
-    "en": "The municipality wants to ban fireworks."
-   },
-   "fa": "ممنوع کردن"
-  },
-  {
-   "id": "l-invoeren",
-   "lemma": "invoeren",
-   "pos": "verb",
-   "verb": {
-    "present3": "voert in",
-    "pastSg": "voerde in",
-    "pastPl": "voerden in",
-    "participle": "ingevoerd",
-    "aux": "hebben",
-    "irregular": false,
-    "separablePrefix": "in"
-   },
-   "en": "to introduce (a rule)",
-   "example": {
-    "nl": "Volgend jaar voeren ze de maatregel in.",
-    "en": "Next year they will introduce the measure."
-   }
-  },
-  {
-   "id": "l-toenemen",
-   "lemma": "toenemen",
-   "pos": "verb",
-   "verb": {
-    "present3": "neemt toe",
-    "pastSg": "nam toe",
-    "pastPl": "namen toe",
-    "participle": "toegenomen",
-    "aux": "zijn",
-    "irregular": true,
-    "separablePrefix": "toe"
-   },
-   "en": "to increase",
-   "example": {
-    "nl": "Het aantal fietsers is sterk toegenomen.",
-    "en": "The number of cyclists has increased strongly."
-   }
-  },
-  {
-   "id": "l-verminderen",
-   "lemma": "verminderen",
-   "pos": "verb",
-   "verb": {
-    "present3": "vermindert",
-    "pastSg": "verminderde",
-    "pastPl": "verminderden",
-    "participle": "verminderd",
-    "aux": "hebben/zijn",
-    "irregular": false
-   },
-   "en": "to reduce, to decrease",
-   "example": {
-    "nl": "Deze maatregel vermindert de overlast.",
-    "en": "This measure reduces the nuisance."
-   },
-   "fa": "کاهش دادن"
-  },
-  {
-   "id": "l-bereiken",
-   "lemma": "bereiken",
-   "pos": "verb",
-   "verb": {
-    "present3": "bereikt",
-    "pastSg": "bereikte",
-    "pastPl": "bereikten",
-    "participle": "bereikt",
-    "aux": "hebben",
-    "irregular": false
-   },
-   "en": "to reach",
-   "example": {
-    "nl": "Je kunt het centrum goed met de bus bereiken.",
-    "en": "You can reach the centre easily by bus."
-   }
-  },
-  {
-   "id": "l-bereikbaar",
-   "lemma": "bereikbaar",
-   "pos": "adj",
-   "en": "accessible, reachable",
-   "example": {
-    "nl": "De winkels moeten bereikbaar blijven.",
-    "en": "The shops must remain accessible."
-   }
-  },
-  {
-   "id": "l-eerlijk",
-   "lemma": "eerlijk",
-   "pos": "adj",
-   "en": "honest, fair",
-   "example": {
-    "nl": "Eerlijk gezegd ben ik er niet zo blij mee.",
-    "en": "Honestly, I am not so happy with it."
-   },
-   "fa": "صادق، منصفانه"
-  },
-  {
-   "id": "l-redelijk",
-   "lemma": "redelijk",
-   "pos": "adj",
-   "en": "reasonable",
-   "example": {
-    "nl": "Dat lijkt me een redelijk voorstel.",
-    "en": "That seems a reasonable proposal to me."
-   }
-  },
-  {
-   "id": "l-hoewel",
-   "lemma": "hoewel",
-   "pos": "conj",
-   "en": "although",
-   "example": {
-    "nl": "Hoewel het regent, ga ik fietsen.",
-    "en": "Although it is raining, I am going to cycle."
-   },
-   "fa": "اگرچه"
-  },
-  {
-   "id": "l-terwijl",
-   "lemma": "terwijl",
-   "pos": "conj",
-   "en": "while, whereas",
-   "example": {
-    "nl": "Ik werk thuis, terwijl mijn man op kantoor zit.",
-    "en": "I work at home, while my husband is at the office."
-   },
-   "fa": "در حالی که"
-  },
-  {
-   "id": "l-zodat",
-   "lemma": "zodat",
-   "pos": "conj",
-   "en": "so that (result)",
-   "example": {
-    "nl": "Ik vertrek vroeg, zodat ik op tijd ben.",
-    "en": "I leave early, so that I am on time."
-   },
-   "fa": "تا، به‌طوری که"
-  },
-  {
-   "id": "l-tenzij",
-   "lemma": "tenzij",
-   "pos": "conj",
-   "en": "unless",
-   "example": {
-    "nl": "We gaan lopen, tenzij het hard regent.",
-    "en": "We will walk, unless it rains hard."
-   },
-   "fa": "مگر اینکه"
-  },
-  {
-   "id": "l-bovendien",
-   "lemma": "bovendien",
-   "pos": "adv",
-   "en": "moreover, besides",
-   "example": {
-    "nl": "Het is duur. Bovendien duurt het lang.",
-    "en": "It is expensive. Moreover, it takes long."
-   },
-   "fa": "علاوه بر این"
-  },
-  {
-   "id": "l-daarentegen",
-   "lemma": "daarentegen",
-   "pos": "adv",
-   "en": "on the other hand",
-   "example": {
-    "nl": "Mijn man daarentegen werkt liever op kantoor.",
-    "en": "My husband, on the other hand, prefers working at the office."
-   }
-  },
-  {
-   "id": "l-echter",
-   "lemma": "echter",
-   "pos": "adv",
-   "en": "however (formal)",
-   "example": {
-    "nl": "Het plan is goed. Het is echter erg duur.",
-    "en": "The plan is good. It is, however, very expensive."
-   },
-   "note": "Mostly written Dutch; in speech people say maar."
-  },
-  {
-   "id": "l-kortom",
-   "lemma": "kortom",
-   "pos": "adv",
-   "en": "in short",
-   "example": {
-    "nl": "Kortom, ik ben voor het plan.",
-    "en": "In short, I am in favour of the plan."
-   },
-   "fa": "خلاصه"
-  },
-  {
-   "id": "l-enerzijds",
-   "lemma": "enerzijds",
-   "pos": "adv",
-   "en": "on the one hand",
-   "example": {
-    "nl": "Enerzijds is het rustig, anderzijds is het saai.",
-    "en": "On the one hand it is quiet, on the other hand it is boring."
-   }
-  },
-  {
-   "id": "l-anderzijds",
-   "lemma": "anderzijds",
-   "pos": "adv",
-   "en": "on the other hand",
-   "example": {
-    "nl": "Anderzijds begrijp ik de ondernemers wel.",
-    "en": "On the other hand I do understand the business owners."
-   }
-  },
-  {
-   "id": "l-volgens-mij",
-   "lemma": "volgens mij",
-   "pos": "phrase",
-   "en": "in my opinion, I think",
-   "example": {
-    "nl": "Volgens mij is dat geen goed idee.",
-    "en": "I think that is not a good idea."
-   },
-   "fa": "به نظر من"
-  },
-  {
-   "id": "l-eens-zijn",
-   "lemma": "het eens zijn met",
-   "pos": "phrase",
-   "en": "to agree with",
-   "example": {
-    "nl": "Ik ben het helemaal met je eens.",
-    "en": "I completely agree with you."
-   },
-   "fa": "موافق بودن با"
-  },
-  {
-   "id": "l-gelijk",
-   "lemma": "gelijk hebben",
-   "pos": "phrase",
-   "en": "to be right",
-   "example": {
-    "nl": "Daar heb je gelijk in.",
-    "en": "You are right about that."
-   },
-   "fa": "حق داشتن"
-  },
-  {
-   "id": "l-hangt-af",
-   "lemma": "dat hangt ervan af",
-   "pos": "phrase",
-   "en": "that depends",
-   "example": {
-    "nl": "Dat hangt ervan af hoeveel het kost.",
-    "en": "That depends on how much it costs."
-   },
-   "fa": "بستگی دارد"
-  }
- ],
- "grammar": [
-  {
-   "id": "g-subord",
-   "tag": "subordinators",
-   "title": "hoewel, terwijl, zodat and tenzij",
-   "explanation": "These words start a subordinate clause, so the conjugated verb goes to the **end** of that clause: *Ik fiets, hoewel het **regent**.* \n\n*hoewel* = although (a contrast you accept). *terwijl* = while (at the same time) or whereas (two different situations). *zodat* = so that (the result). *tenzij* = unless, so no extra *niet* is needed.\n\nA subordinate clause can come first. Then the whole clause fills position 1 of the main sentence, so the main verb comes immediately after the comma: *Hoewel het regent, **fiets** ik.* You see two verbs side by side: *regent, fiets*.\n\nWith two verbs at the end, both orders are often possible: *…omdat ik moet werken*. Separable verbs stay together at the end: *…zodat ik op tijd **aankom**.* Do not confuse *zodat* with *zo dat* or with *dus*: *dus* keeps main-clause order (*Het regent, dus ik neem de bus.*).",
-   "examples": [
+  "id": "u25",
+  "number": 25,
+  "level": "B1",
+  "title": "Giving opinions and debating",
+  "titleNl": "Je mening geven en discussiëren",
+  "scenario": "Sara, Daan and Ali discuss a plan to ban cars from the city centre and the pros and cons of working from home.",
+  "canDo": [
     {
-     "nl": "Hoewel de bus duur is, neem ik hem vaak.",
-     "en": "Although the bus is expensive, I often take it."
+      "id": "cd-1",
+      "skill": "speaking",
+      "text": "Can give an opinion, support it with reasons and react politely to someone else's view."
     },
     {
-     "nl": "Zij is voor het plan, terwijl haar man tegen is.",
-     "en": "She is for the plan, whereas her husband is against it."
+      "id": "cd-2",
+      "skill": "listening",
+      "text": "Can follow a discussion about a local issue and recognise who is for and who is against."
     },
     {
-     "nl": "De gemeente bouwt een garage, zodat klanten kunnen parkeren.",
-     "en": "The municipality is building a car park so that customers can park."
+      "id": "cd-3",
+      "skill": "reading",
+      "text": "Can understand a short opinion article and a reaction to it, including the main arguments."
     },
     {
-     "nl": "Ik kom met de fiets, tenzij het hard regent.",
-     "en": "I will come by bike, unless it rains hard."
+      "id": "cd-4",
+      "skill": "writing",
+      "text": "Can write a reaction of about 150 words that weighs advantages and disadvantages and ends with a conclusion."
     },
     {
-     "nl": "Terwijl ik kook, kijkt Ali naar het nieuws.",
-     "en": "While I cook, Ali watches the news."
+      "id": "cd-5",
+      "skill": "grammar",
+      "text": "Can build sentences with hoewel, terwijl and zodat and link ideas with words such as bovendien, daarom and toch."
     }
-   ],
-   "commonErrors": [
-    {
-     "wrong": "Hoewel het is duur, koop ik het.",
-     "right": "Hoewel het duur is, koop ik het.",
-     "why": "After hoewel the verb goes to the end."
-    },
-    {
-     "wrong": "Hoewel het regent, ik fiets.",
-     "right": "Hoewel het regent, fiets ik.",
-     "why": "The first clause takes position 1, so the main verb must come next."
-    },
-    {
-     "wrong": "Ik ga vroeg weg, zodat ik ben op tijd.",
-     "right": "Ik ga vroeg weg, zodat ik op tijd ben.",
-     "why": "zodat also sends the verb to the end."
-    }
-   ],
-   "fa": "Persian اگرچه is often followed by ولی. In Dutch never add maar after a hoewel clause."
-  },
-  {
-   "id": "g-discourse",
-   "tag": "discourse",
-   "title": "Linking ideas in an argument",
-   "explanation": "Good arguments need signposts. Dutch has two kinds, and they build the sentence differently.\n\n**Linking adverbs** such as *bovendien* (moreover), *daarom* (that is why), *toch* (still) and *kortom* (in short) are part of the sentence. At the start they fill position 1, so the verb follows at once and the subject comes after it: *Bovendien **is** het duur.* They can also stand after the verb: *Het is bovendien duur.*\n\n**Coordinating conjunctions** such as *maar*, *want* and *dus* stand before position 1 and do not count: *maar het **is** duur.*\n\n*echter* (however) is formal and usually comes after the verb: *Het plan is echter duur.* *daarentegen* contrasts two things: *Ik daarentegen werk graag thuis.*\n\nA simple structure for an opinion: *Volgens mij…* (opinion), *Ten eerste… Bovendien…* (reasons), *Aan de andere kant…* (the other side), *Toch vind ik…* and *Kortom…* (conclusion). Note *Volgens mij **is** dat…*: *volgens mij* also fills position 1.",
-   "examples": [
-    {
-     "nl": "Bovendien is de binnenstad dan veel rustiger.",
-     "en": "Moreover, the city centre will then be much quieter."
-    },
-    {
-     "nl": "Daarom ben ik voor het plan.",
-     "en": "That is why I am in favour of the plan."
-    },
-    {
-     "nl": "Toch begrijp ik de tegenstanders.",
-     "en": "Still, I understand the opponents."
-    },
-    {
-     "nl": "Volgens mij is dat niet eerlijk.",
-     "en": "I think that is not fair."
-    },
-    {
-     "nl": "Het is een goed idee, maar het kost veel geld.",
-     "en": "It is a good idea, but it costs a lot of money."
-    }
-   ],
-   "commonErrors": [
-    {
-     "wrong": "Daarom ik ben tegen.",
-     "right": "Daarom ben ik tegen.",
-     "why": "daarom fills position 1, so the verb comes second."
-    },
-    {
-     "wrong": "Volgens mij, het is te duur.",
-     "right": "Volgens mij is het te duur.",
-     "why": "No comma and no new subject first: volgens mij is position 1."
-    },
-    {
-     "wrong": "Maar is het wel duur.",
-     "right": "Maar het is wel duur.",
-     "why": "maar does not count as position 1."
-    }
-   ]
-  }
- ],
- "dialogue": {
-  "id": "d-main",
-  "title": "Geen auto's meer in het centrum?",
-  "setting": "In the lunch break Sara and Daan talk about a plan to close the city centre to cars. Ali joins them.",
-  "speakers": [
-   {
-    "name": "Sara",
-    "role": "colleague",
-    "voice": "female"
-   },
-   {
-    "name": "Daan",
-    "role": "colleague",
-    "voice": "male"
-   },
-   {
-    "name": "Ali",
-    "role": "Sara's husband",
-    "voice": "male"
-   }
   ],
-  "lines": [
-   {
-    "speaker": "Sara",
-    "nl": "Heb je het gelezen? De gemeente wil auto's in de binnenstad verbieden.",
-    "en": "Have you read it? The municipality wants to ban cars in the city centre."
-   },
-   {
-    "speaker": "Daan",
-    "nl": "Ja, ik heb het gezien. Eerlijk gezegd vind ik het geen goed idee.",
-    "en": "Yes, I saw it. Honestly, I don't think it's a good idea."
-   },
-   {
-    "speaker": "Sara",
-    "nl": "Waarom niet? Volgens mij wordt het centrum dan veel rustiger.",
-    "en": "Why not? I think the centre will become much quieter."
-   },
-   {
-    "speaker": "Daan",
-    "nl": "Misschien, maar de ondernemers verliezen dan klanten.",
-    "en": "Maybe, but the business owners will lose customers then."
-   },
-   {
-    "speaker": "Sara",
-    "nl": "Dat hangt ervan af. Als het centrum gezellig is, komen mensen graag met de fiets.",
-    "en": "That depends. If the centre is pleasant, people like to come by bike."
-   },
-   {
-    "speaker": "Daan",
-    "nl": "Niet iedereen kan fietsen. Mijn moeder is tachtig en ze gaat altijd met de auto.",
-    "en": "Not everyone can cycle. My mother is eighty and always goes by car."
-   },
-   {
-    "speaker": "Sara",
-    "nl": "Daar heb je gelijk in. Daarom moet er een goede bus komen.",
-    "en": "You're right about that. That's why there should be a good bus."
-   },
-   {
-    "speaker": "Ali",
-    "nl": "Waar hebben jullie het over?",
-    "en": "What are you talking about?"
-   },
-   {
-    "speaker": "Sara",
-    "nl": "Over de auto's in het centrum. Daan is tegen, terwijl ik juist voor ben.",
-    "en": "About the cars in the centre. Daan is against, whereas I am actually in favour."
-   },
-   {
-    "speaker": "Ali",
-    "nl": "Ik ben het met Sara eens. Er is nu veel overlast en de uitstoot is hoog.",
-    "en": "I agree with Sara. There is a lot of nuisance now and emissions are high."
-   },
-   {
-    "speaker": "Daan",
-    "nl": "Dat geef ik toe. Toch vind ik een totaal verbod te veel.",
-    "en": "I admit that. Still, I find a total ban too much."
-   },
-   {
-    "speaker": "Ali",
-    "nl": "Wat stel jij dan voor?",
-    "en": "What do you suggest then?"
-   },
-   {
-    "speaker": "Daan",
-    "nl": "Auto's alleen op zondag verbieden, zodat de winkels door de week bereikbaar blijven.",
-    "en": "Ban cars only on Sundays, so that the shops stay accessible during the week."
-   },
-   {
-    "speaker": "Sara",
-    "nl": "Dat lijkt me redelijk. Bovendien kun je het eerst een jaar proberen.",
-    "en": "That seems reasonable to me. Besides, you can try it for a year first."
-   },
-   {
-    "speaker": "Ali",
-    "nl": "Hoewel ik liever elke dag geen auto's zie, is dat een goed begin.",
-    "en": "Although I would rather see no cars every day, that is a good start."
-   },
-   {
-    "speaker": "Daan",
-    "nl": "Kijk, zo worden we het toch nog eens.",
-    "en": "Look, this way we end up agreeing after all."
-   }
+  "lexicon": [
+    {
+      "id": "l-mening",
+      "lemma": "mening",
+      "pos": "noun",
+      "article": "de",
+      "plural": "meningen",
+      "en": "opinion",
+      "example": {
+        "nl": "Ik ben benieuwd naar jouw mening.",
+        "en": "I am curious about your opinion."
+      },
+      "fa": "نظر، عقیده"
+    },
+    {
+      "id": "l-standpunt",
+      "lemma": "standpunt",
+      "pos": "noun",
+      "article": "het",
+      "plural": "standpunten",
+      "en": "point of view, position",
+      "example": {
+        "nl": "De wethouder legt haar standpunt uit.",
+        "en": "The alderman explains her position."
+      },
+      "fa": "موضع، دیدگاه"
+    },
+    {
+      "id": "l-argument",
+      "lemma": "argument",
+      "pos": "noun",
+      "article": "het",
+      "plural": "argumenten",
+      "en": "argument (a reason)",
+      "example": {
+        "nl": "Dat is een sterk argument.",
+        "en": "That is a strong argument."
+      },
+      "fa": "دلیل، استدلال",
+      "note": "An argument is a reason, not a quarrel. A quarrel is een ruzie."
+    },
+    {
+      "id": "l-voordeel",
+      "lemma": "voordeel",
+      "pos": "noun",
+      "article": "het",
+      "plural": "voordelen",
+      "en": "advantage",
+      "example": {
+        "nl": "Het voordeel is dat je geen reistijd hebt.",
+        "en": "The advantage is that you have no travel time."
+      },
+      "fa": "مزیت"
+    },
+    {
+      "id": "l-nadeel",
+      "lemma": "nadeel",
+      "pos": "noun",
+      "article": "het",
+      "plural": "nadelen",
+      "en": "disadvantage",
+      "example": {
+        "nl": "Het nadeel is dat je je collega's weinig ziet.",
+        "en": "The disadvantage is that you rarely see your colleagues."
+      },
+      "fa": "عیب، ضرر"
+    },
+    {
+      "id": "l-discussie",
+      "lemma": "discussie",
+      "pos": "noun",
+      "article": "de",
+      "plural": "discussies",
+      "en": "discussion",
+      "example": {
+        "nl": "We hadden een lange discussie over het plan.",
+        "en": "We had a long discussion about the plan."
+      },
+      "fa": "بحث"
+    },
+    {
+      "id": "l-voorstander",
+      "lemma": "voorstander",
+      "pos": "noun",
+      "article": "de",
+      "plural": "voorstanders",
+      "en": "supporter, person in favour",
+      "example": {
+        "nl": "Ik ben een voorstander van gratis openbaar vervoer.",
+        "en": "I am in favour of free public transport."
+      },
+      "fa": "موافق، طرفدار"
+    },
+    {
+      "id": "l-tegenstander",
+      "lemma": "tegenstander",
+      "pos": "noun",
+      "article": "de",
+      "plural": "tegenstanders",
+      "en": "opponent, person against",
+      "example": {
+        "nl": "Er zijn ook veel tegenstanders van het plan.",
+        "en": "There are also many opponents of the plan."
+      },
+      "fa": "مخالف"
+    },
+    {
+      "id": "l-binnenstad",
+      "lemma": "binnenstad",
+      "pos": "noun",
+      "article": "de",
+      "plural": "binnensteden",
+      "en": "city centre",
+      "example": {
+        "nl": "In de binnenstad mag je niet overal parkeren.",
+        "en": "You may not park everywhere in the city centre."
+      }
+    },
+    {
+      "id": "l-bewoner",
+      "lemma": "bewoner",
+      "pos": "noun",
+      "article": "de",
+      "plural": "bewoners",
+      "en": "resident",
+      "example": {
+        "nl": "De bewoners klagen over het lawaai.",
+        "en": "The residents complain about the noise."
+      },
+      "fa": "ساکن"
+    },
+    {
+      "id": "l-ondernemer",
+      "lemma": "ondernemer",
+      "pos": "noun",
+      "article": "de",
+      "plural": "ondernemers",
+      "en": "business owner, entrepreneur",
+      "example": {
+        "nl": "De ondernemers zijn bang dat er minder klanten komen.",
+        "en": "The business owners are afraid there will be fewer customers."
+      }
+    },
+    {
+      "id": "l-uitstoot",
+      "lemma": "uitstoot",
+      "pos": "noun",
+      "article": "de",
+      "en": "emissions",
+      "example": {
+        "nl": "Minder auto's betekent minder uitstoot.",
+        "en": "Fewer cars means fewer emissions."
+      },
+      "fa": "آلایندگی، انتشار گازها"
+    },
+    {
+      "id": "l-maatregel",
+      "lemma": "maatregel",
+      "pos": "noun",
+      "article": "de",
+      "plural": "maatregelen",
+      "en": "measure (step taken)",
+      "example": {
+        "nl": "De gemeente neemt nieuwe maatregelen.",
+        "en": "The municipality is taking new measures."
+      },
+      "fa": "اقدام"
+    },
+    {
+      "id": "l-gevolg",
+      "lemma": "gevolg",
+      "pos": "noun",
+      "article": "het",
+      "plural": "gevolgen",
+      "en": "consequence",
+      "example": {
+        "nl": "Wat zijn de gevolgen voor de winkels?",
+        "en": "What are the consequences for the shops?"
+      },
+      "fa": "پیامد"
+    },
+    {
+      "id": "l-parkeergarage",
+      "lemma": "parkeergarage",
+      "pos": "noun",
+      "article": "de",
+      "plural": "parkeergarages",
+      "en": "car park, parking garage",
+      "example": {
+        "nl": "De parkeergarage is bijna vol.",
+        "en": "The car park is almost full."
+      }
+    },
+    {
+      "id": "l-overtuigen",
+      "lemma": "overtuigen",
+      "pos": "verb",
+      "verb": {
+        "present3": "overtuigt",
+        "pastSg": "overtuigde",
+        "pastPl": "overtuigden",
+        "participle": "overtuigd",
+        "aux": "hebben",
+        "irregular": false
+      },
+      "en": "to convince",
+      "example": {
+        "nl": "Je hebt mij niet overtuigd.",
+        "en": "You have not convinced me."
+      },
+      "fa": "قانع کردن"
+    },
+    {
+      "id": "l-toegeven",
+      "lemma": "toegeven",
+      "pos": "verb",
+      "verb": {
+        "present3": "geeft toe",
+        "pastSg": "gaf toe",
+        "pastPl": "gaven toe",
+        "participle": "toegegeven",
+        "aux": "hebben",
+        "irregular": true,
+        "separablePrefix": "toe"
+      },
+      "en": "to admit",
+      "example": {
+        "nl": "Ik moet toegeven dat je gelijk hebt.",
+        "en": "I have to admit that you are right."
+      }
+    },
+    {
+      "id": "l-verbieden",
+      "lemma": "verbieden",
+      "pos": "verb",
+      "verb": {
+        "present3": "verbiedt",
+        "pastSg": "verbood",
+        "pastPl": "verboden",
+        "participle": "verboden",
+        "aux": "hebben",
+        "irregular": true
+      },
+      "en": "to forbid, to ban",
+      "example": {
+        "nl": "De gemeente wil vuurwerk verbieden.",
+        "en": "The municipality wants to ban fireworks."
+      },
+      "fa": "ممنوع کردن"
+    },
+    {
+      "id": "l-invoeren",
+      "lemma": "invoeren",
+      "pos": "verb",
+      "verb": {
+        "present3": "voert in",
+        "pastSg": "voerde in",
+        "pastPl": "voerden in",
+        "participle": "ingevoerd",
+        "aux": "hebben",
+        "irregular": false,
+        "separablePrefix": "in"
+      },
+      "en": "to introduce (a rule)",
+      "example": {
+        "nl": "Volgend jaar voeren ze de maatregel in.",
+        "en": "Next year they will introduce the measure."
+      }
+    },
+    {
+      "id": "l-toenemen",
+      "lemma": "toenemen",
+      "pos": "verb",
+      "verb": {
+        "present3": "neemt toe",
+        "pastSg": "nam toe",
+        "pastPl": "namen toe",
+        "participle": "toegenomen",
+        "aux": "zijn",
+        "irregular": true,
+        "separablePrefix": "toe"
+      },
+      "en": "to increase",
+      "example": {
+        "nl": "Het aantal fietsers is sterk toegenomen.",
+        "en": "The number of cyclists has increased strongly."
+      }
+    },
+    {
+      "id": "l-verminderen",
+      "lemma": "verminderen",
+      "pos": "verb",
+      "verb": {
+        "present3": "vermindert",
+        "pastSg": "verminderde",
+        "pastPl": "verminderden",
+        "participle": "verminderd",
+        "aux": "hebben/zijn",
+        "irregular": false
+      },
+      "en": "to reduce, to decrease",
+      "example": {
+        "nl": "Deze maatregel vermindert de overlast.",
+        "en": "This measure reduces the nuisance."
+      },
+      "fa": "کاهش دادن"
+    },
+    {
+      "id": "l-bereiken",
+      "lemma": "bereiken",
+      "pos": "verb",
+      "verb": {
+        "present3": "bereikt",
+        "pastSg": "bereikte",
+        "pastPl": "bereikten",
+        "participle": "bereikt",
+        "aux": "hebben",
+        "irregular": false
+      },
+      "en": "to reach",
+      "example": {
+        "nl": "Je kunt het centrum goed met de bus bereiken.",
+        "en": "You can reach the centre easily by bus."
+      }
+    },
+    {
+      "id": "l-bereikbaar",
+      "lemma": "bereikbaar",
+      "pos": "adj",
+      "en": "accessible, reachable",
+      "example": {
+        "nl": "De winkels moeten bereikbaar blijven.",
+        "en": "The shops must remain accessible."
+      }
+    },
+    {
+      "id": "l-eerlijk",
+      "lemma": "eerlijk",
+      "pos": "adj",
+      "en": "honest, fair",
+      "example": {
+        "nl": "Eerlijk gezegd ben ik er niet zo blij mee.",
+        "en": "Honestly, I am not so happy with it."
+      },
+      "fa": "صادق، منصفانه"
+    },
+    {
+      "id": "l-redelijk",
+      "lemma": "redelijk",
+      "pos": "adj",
+      "en": "reasonable",
+      "example": {
+        "nl": "Dat lijkt me een redelijk voorstel.",
+        "en": "That seems a reasonable proposal to me."
+      }
+    },
+    {
+      "id": "l-hoewel",
+      "lemma": "hoewel",
+      "pos": "conj",
+      "en": "although",
+      "example": {
+        "nl": "Hoewel het regent, ga ik fietsen.",
+        "en": "Although it is raining, I am going to cycle."
+      },
+      "fa": "اگرچه"
+    },
+    {
+      "id": "l-terwijl",
+      "lemma": "terwijl",
+      "pos": "conj",
+      "en": "while, whereas",
+      "example": {
+        "nl": "Ik werk thuis, terwijl mijn man op kantoor zit.",
+        "en": "I work at home, while my husband is at the office."
+      },
+      "fa": "در حالی که"
+    },
+    {
+      "id": "l-zodat",
+      "lemma": "zodat",
+      "pos": "conj",
+      "en": "so that (result)",
+      "example": {
+        "nl": "Ik vertrek vroeg, zodat ik op tijd ben.",
+        "en": "I leave early, so that I am on time."
+      },
+      "fa": "تا، به‌طوری که"
+    },
+    {
+      "id": "l-tenzij",
+      "lemma": "tenzij",
+      "pos": "conj",
+      "en": "unless",
+      "example": {
+        "nl": "We gaan lopen, tenzij het hard regent.",
+        "en": "We will walk, unless it rains hard."
+      },
+      "fa": "مگر اینکه"
+    },
+    {
+      "id": "l-bovendien",
+      "lemma": "bovendien",
+      "pos": "adv",
+      "en": "moreover, besides",
+      "example": {
+        "nl": "Het is duur. Bovendien duurt het lang.",
+        "en": "It is expensive. Moreover, it takes long."
+      },
+      "fa": "علاوه بر این"
+    },
+    {
+      "id": "l-daarentegen",
+      "lemma": "daarentegen",
+      "pos": "adv",
+      "en": "on the other hand",
+      "example": {
+        "nl": "Mijn man daarentegen werkt liever op kantoor.",
+        "en": "My husband, on the other hand, prefers working at the office."
+      }
+    },
+    {
+      "id": "l-echter",
+      "lemma": "echter",
+      "pos": "adv",
+      "en": "however (formal)",
+      "example": {
+        "nl": "Het plan is goed. Het is echter erg duur.",
+        "en": "The plan is good. It is, however, very expensive."
+      },
+      "note": "Mostly written Dutch; in speech people say maar."
+    },
+    {
+      "id": "l-kortom",
+      "lemma": "kortom",
+      "pos": "adv",
+      "en": "in short",
+      "example": {
+        "nl": "Kortom, ik ben voor het plan.",
+        "en": "In short, I am in favour of the plan."
+      },
+      "fa": "خلاصه"
+    },
+    {
+      "id": "l-enerzijds",
+      "lemma": "enerzijds",
+      "pos": "adv",
+      "en": "on the one hand",
+      "example": {
+        "nl": "Enerzijds is het rustig, anderzijds is het saai.",
+        "en": "On the one hand it is quiet, on the other hand it is boring."
+      }
+    },
+    {
+      "id": "l-anderzijds",
+      "lemma": "anderzijds",
+      "pos": "adv",
+      "en": "on the other hand",
+      "example": {
+        "nl": "Anderzijds begrijp ik de ondernemers wel.",
+        "en": "On the other hand I do understand the business owners."
+      }
+    },
+    {
+      "id": "l-volgens-mij",
+      "lemma": "volgens mij",
+      "pos": "phrase",
+      "en": "in my opinion, I think",
+      "example": {
+        "nl": "Volgens mij is dat geen goed idee.",
+        "en": "I think that is not a good idea."
+      },
+      "fa": "به نظر من"
+    },
+    {
+      "id": "l-eens-zijn",
+      "lemma": "het eens zijn met",
+      "pos": "phrase",
+      "en": "to agree with",
+      "example": {
+        "nl": "Ik ben het helemaal met je eens.",
+        "en": "I completely agree with you."
+      },
+      "fa": "موافق بودن با"
+    },
+    {
+      "id": "l-gelijk",
+      "lemma": "gelijk hebben",
+      "pos": "phrase",
+      "en": "to be right",
+      "example": {
+        "nl": "Daar heb je gelijk in.",
+        "en": "You are right about that."
+      },
+      "fa": "حق داشتن"
+    },
+    {
+      "id": "l-hangt-af",
+      "lemma": "dat hangt ervan af",
+      "pos": "phrase",
+      "en": "that depends",
+      "example": {
+        "nl": "Dat hangt ervan af hoeveel het kost.",
+        "en": "That depends on how much it costs."
+      },
+      "fa": "بستگی دارد"
+    }
   ],
-  "questions": [
-   {
-    "id": "dq1",
-    "question": "What does the municipality want to do?",
-    "options": [
-     "Ban cars in the city centre",
-     "Build more shops",
-     "Make buses free"
-    ],
-    "correct": 0
-   },
-   {
-    "id": "dq2",
-    "question": "Why is Daan against the plan at first?",
-    "options": [
-     "It costs too much",
-     "Business owners may lose customers",
-     "He sells cars"
-    ],
-    "correct": 1
-   },
-   {
-    "id": "dq3",
-    "question": "What is Ali's opinion?",
-    "options": [
-     "He agrees with Daan",
-     "He agrees with Sara",
-     "He has no opinion"
-    ],
-    "correct": 1
-   },
-   {
-    "id": "dq4",
-    "question": "What does Daan propose?",
-    "options": [
-     "A ban only on Sundays",
-     "A ban only at night",
-     "Free parking"
-    ],
-    "correct": 0
-   }
-  ]
- },
- "readings": [
-  {
-   "id": "r-column",
-   "title": "Opinie: Laat de auto thuis",
-   "genre": "opinion article",
-   "text": "Elke ochtend hetzelfde beeld: lange rijen auto's in smalle straten, boze fietsers en kinderen die bijna niet kunnen oversteken. De gemeente wil daarom vanaf volgend jaar de auto's uit de binnenstad houden. Ik ben een groot voorstander van dat plan.\n\nTen eerste wordt de lucht schoner. Uit onderzoek in andere steden blijkt dat de uitstoot sterk afneemt als er minder verkeer is. Bovendien is er minder lawaai, zodat bewoners weer met het raam open kunnen slapen. Dat klinkt misschien klein, maar wie naast een drukke weg woont, weet hoe belangrijk dat is.\n\nTen derde wordt de binnenstad veiliger. Nu moeten ouders hun kinderen de hele tijd in de gaten houden, terwijl de straat eigenlijk van iedereen zou moeten zijn. Zonder auto's is er ook meer ruimte voor bomen en bankjes.\n\nDe ondernemers zijn bang dat er minder klanten komen. Die zorg begrijp ik. Toch is het niet altijd waar. In veel steden gaan mensen juist vaker naar het centrum, omdat ze daar rustig kunnen wandelen en op een terras kunnen zitten. Wie lekker rondloopt, koopt ook sneller iets.\n\nAan de andere kant moet de gemeente wel goed nadenken over mensen die slecht ter been zijn. Hoewel veel Nederlanders graag fietsen, kan niet iedereen dat. Er moeten kleine bussen rijden en bij de parkeergarages aan de rand van het centrum moeten liften zijn.\n\nKortom: een centrum zonder auto's is goed voor onze gezondheid en voor de sfeer in de stad, tenzij we de oudere en zieke inwoners vergeten.\n\nMarieke de Boer, bewoner van de binnenstad",
-   "questions": [
+  "grammar": [
     {
-     "id": "rq1",
-     "question": "What is the writer's opinion?",
-     "options": [
-      "In favour of the plan",
-      "Against the plan",
-      "Undecided"
-     ],
-     "correct": 0
+      "id": "g-subord",
+      "tag": "subordinators",
+      "title": "hoewel, terwijl, zodat and tenzij",
+      "explanation": "These words start a subordinate clause, so the conjugated verb goes to the **end** of that clause: *Ik fiets, hoewel het **regent**.* \n\n*hoewel* = although (a contrast you accept). *terwijl* = while (at the same time) or whereas (two different situations). *zodat* = so that (the result). *tenzij* = unless, so no extra *niet* is needed.\n\nA subordinate clause can come first. Then the whole clause fills position 1 of the main sentence, so the main verb comes immediately after the comma: *Hoewel het regent, **fiets** ik.* You see two verbs side by side: *regent, fiets*.\n\nWith two verbs at the end, both orders are often possible: *…omdat ik moet werken*. Separable verbs stay together at the end: *…zodat ik op tijd **aankom**.* Do not confuse *zodat* with *zo dat* or with *dus*: *dus* keeps main-clause order (*Het regent, dus ik neem de bus.*).",
+      "examples": [
+        {
+          "nl": "Hoewel de bus duur is, neem ik hem vaak.",
+          "en": "Although the bus is expensive, I often take it."
+        },
+        {
+          "nl": "Zij is voor het plan, terwijl haar man tegen is.",
+          "en": "She is for the plan, whereas her husband is against it."
+        },
+        {
+          "nl": "De gemeente bouwt een garage, zodat klanten kunnen parkeren.",
+          "en": "The municipality is building a car park so that customers can park."
+        },
+        {
+          "nl": "Ik kom met de fiets, tenzij het hard regent.",
+          "en": "I will come by bike, unless it rains hard."
+        },
+        {
+          "nl": "Terwijl ik kook, kijkt Ali naar het nieuws.",
+          "en": "While I cook, Ali watches the news."
+        }
+      ],
+      "commonErrors": [
+        {
+          "wrong": "Hoewel het is duur, koop ik het.",
+          "right": "Hoewel het duur is, koop ik het.",
+          "why": "After hoewel the verb goes to the end."
+        },
+        {
+          "wrong": "Hoewel het regent, ik fiets.",
+          "right": "Hoewel het regent, fiets ik.",
+          "why": "The first clause takes position 1, so the main verb must come next."
+        },
+        {
+          "wrong": "Ik ga vroeg weg, zodat ik ben op tijd.",
+          "right": "Ik ga vroeg weg, zodat ik op tijd ben.",
+          "why": "zodat also sends the verb to the end."
+        }
+      ],
+      "fa": "Persian اگرچه is often followed by ولی. In Dutch never add maar after a hoewel clause."
     },
     {
-     "id": "rq2",
-     "question": "What happens to emissions with less traffic?",
-     "options": [
-      "They increase",
-      "They drop strongly",
-      "Nothing"
-     ],
-     "correct": 1
-    },
-    {
-     "id": "rq3",
-     "question": "What does the writer think about the business owners' worry?",
-     "options": [
-      "It is always true",
-      "She understands it, but it is not always true",
-      "It is nonsense"
-     ],
-     "correct": 1
-    },
-    {
-     "id": "rq4",
-     "question": "What does the municipality need to arrange?",
-     "options": [
-      "Small buses and lifts",
-      "More bike shops",
-      "Cheaper terraces"
-     ],
-     "correct": 0
+      "id": "g-discourse",
+      "tag": "discourse",
+      "title": "Linking ideas in an argument",
+      "explanation": "Good arguments need signposts. Dutch has two kinds, and they build the sentence differently.\n\n**Linking adverbs** such as *bovendien* (moreover), *daarom* (that is why), *toch* (still) and *kortom* (in short) are part of the sentence. At the start they fill position 1, so the verb follows at once and the subject comes after it: *Bovendien **is** het duur.* They can also stand after the verb: *Het is bovendien duur.*\n\n**Coordinating conjunctions** such as *maar*, *want* and *dus* stand before position 1 and do not count: *maar het **is** duur.*\n\n*echter* (however) is formal and usually comes after the verb: *Het plan is echter duur.* *daarentegen* contrasts two things: *Ik daarentegen werk graag thuis.*\n\nA simple structure for an opinion: *Volgens mij…* (opinion), *Ten eerste… Bovendien…* (reasons), *Aan de andere kant…* (the other side), *Toch vind ik…* and *Kortom…* (conclusion). Note *Volgens mij **is** dat…*: *volgens mij* also fills position 1.",
+      "examples": [
+        {
+          "nl": "Bovendien is de binnenstad dan veel rustiger.",
+          "en": "Moreover, the city centre will then be much quieter."
+        },
+        {
+          "nl": "Daarom ben ik voor het plan.",
+          "en": "That is why I am in favour of the plan."
+        },
+        {
+          "nl": "Toch begrijp ik de tegenstanders.",
+          "en": "Still, I understand the opponents."
+        },
+        {
+          "nl": "Volgens mij is dat niet eerlijk.",
+          "en": "I think that is not fair."
+        },
+        {
+          "nl": "Het is een goed idee, maar het kost veel geld.",
+          "en": "It is a good idea, but it costs a lot of money."
+        }
+      ],
+      "commonErrors": [
+        {
+          "wrong": "Daarom ik ben tegen.",
+          "right": "Daarom ben ik tegen.",
+          "why": "daarom fills position 1, so the verb comes second."
+        },
+        {
+          "wrong": "Volgens mij, het is te duur.",
+          "right": "Volgens mij is het te duur.",
+          "why": "No comma and no new subject first: volgens mij is position 1."
+        },
+        {
+          "wrong": "Maar is het wel duur.",
+          "right": "Maar het is wel duur.",
+          "why": "maar does not count as position 1."
+        }
+      ]
     }
-   ],
-   "glossary": [
-    {
-     "nl": "beeld",
-     "en": "picture, scene"
-    },
-    {
-     "nl": "smalle",
-     "en": "narrow"
-    },
-    {
-     "nl": "oversteken",
-     "en": "to cross"
-    },
-    {
-     "nl": "blijkt",
-     "en": "appears (from research)"
-    },
-    {
-     "nl": "afneemt",
-     "en": "decreases"
-    },
-    {
-     "nl": "lawaai",
-     "en": "noise"
-    },
-    {
-     "nl": "zorg",
-     "en": "worry"
-    },
-    {
-     "nl": "wandelen",
-     "en": "to walk, stroll"
-    },
-    {
-     "nl": "slecht ter been",
-     "en": "having difficulty walking"
-    },
-    {
-     "nl": "rand",
-     "en": "edge"
-    },
-    {
-     "nl": "liften",
-     "en": "lifts"
-    },
-    {
-     "nl": "gezondheid",
-     "en": "health"
-    },
-    {
-     "nl": "sfeer",
-     "en": "atmosphere"
-    },
-    {
-     "nl": "inwoners",
-     "en": "inhabitants"
-    },
-    {
-     "nl": "in de gaten",
-     "en": "(in de gaten houden) keep an eye on"
-    }
-   ]
-  },
-  {
-   "id": "r-reactie",
-   "title": "Reactie: Denk ook aan de winkels",
-   "genre": "reader's letter",
-   "text": "Beste redactie,\n\nVorige week las ik het stuk van mevrouw De Boer over een binnenstad zonder auto's. Hoewel ik haar argumenten begrijp, ben ik het niet met haar eens.\n\nIk heb al twintig jaar een winkel in huishoudelijke spullen aan de Lange Straat. Mijn klanten kopen vaak grote en zware dingen, bijvoorbeeld een stofzuiger of een set pannen. Die nemen ze niet mee op de fiets. Sommige klanten komen uit een dorp waar maar één keer per uur een bus rijdt. Als ze niet meer voor de deur kunnen stoppen, bestellen ze alles op internet.\n\nBovendien hebben we de afgelopen jaren al veel problemen gehad. De huur is gestegen en het personeel is duurder geworden. Een verbod op auto's kan voor sommige winkels het einde betekenen. En lege winkels zijn voor niemand gezellig, ook niet voor de bewoners.\n\nMevrouw De Boer schrijft dat mensen in andere steden juist vaker naar het centrum gaan. Dat geloof ik graag, maar die steden zijn vaak veel groter dan de onze. Daar rijden elke paar minuten trams en bussen. Bij ons is dat niet zo, en ik zie niet dat het snel verandert.\n\nNatuurlijk wil ik ook schone lucht en een veilige straat. Ik heb zelf kleinkinderen. Daarom stel ik een andere oplossing voor. Laat auto's tot elf uur 's ochtends en na vijf uur 's middags toe, en geef oudere mensen een speciale vergunning. Zo wordt het overdag rustig, terwijl de winkels toch bereikbaar blijven.\n\nIk hoop dat de gemeente eerst met de ondernemers praat voordat ze een besluit neemt. Tot nu toe heeft niemand ons iets gevraagd.\n\nMet vriendelijke groet,\nHenk Visser",
-   "questions": [
-    {
-     "id": "rr1",
-     "question": "Who is Henk Visser?",
-     "options": [
-      "A shop owner",
-      "A bus driver",
-      "A member of the council"
-     ],
-     "correct": 0
-    },
-    {
-     "id": "rr2",
-     "question": "Why can't his customers use a bike?",
-     "options": [
-      "They live too far away",
-      "They often buy large, heavy things",
-      "They have no bikes"
-     ],
-     "correct": 1
-    },
-    {
-     "id": "rr3",
-     "question": "What does he propose?",
-     "options": [
-      "No change at all",
-      "Cars allowed early in the day and after five",
-      "A car park inside the shop"
-     ],
-     "correct": 1
-    },
-    {
-     "id": "rr4",
-     "question": "What does he complain about at the end?",
-     "options": [
-      "Nobody has asked the business owners anything",
-      "The newspaper is too expensive",
-      "Customers are rude"
-     ],
-     "correct": 0
-    }
-   ],
-   "glossary": [
-    {
-     "nl": "redactie",
-     "en": "editorial staff"
-    },
-    {
-     "nl": "huishoudelijke spullen",
-     "en": "household goods"
-    },
-    {
-     "nl": "zware",
-     "en": "heavy"
-    },
-    {
-     "nl": "stofzuiger",
-     "en": "vacuum cleaner"
-    },
-    {
-     "nl": "pannen",
-     "en": "pans"
-    },
-    {
-     "nl": "gestegen",
-     "en": "risen"
-    },
-    {
-     "nl": "personeel",
-     "en": "staff"
-    },
-    {
-     "nl": "toe",
-     "en": "(laat … toe) allow"
-    },
-    {
-     "nl": "vergunning",
-     "en": "permit"
-    },
-    {
-     "nl": "overdag",
-     "en": "during the day"
-    },
-    {
-     "nl": "besluit",
-     "en": "decision"
-    },
-    {
-     "nl": "kleinkinderen",
-     "en": "grandchildren"
-    }
-   ]
-  }
- ],
- "writing": [
-  {
-   "id": "w-reactie",
-   "prompt": "Your municipality wants to close your street to cars on Sundays. Write a reaction for the local website. Give your opinion, two arguments, one disadvantage and a conclusion.",
-   "promptNl": "Schrijf een reactie: ben je voor of tegen een autovrije zondag in jouw straat?",
-   "register": "formal",
-   "minWords": 100,
-   "maxWords": 200,
-   "contentPoints": [
-    "State clearly whether you are for or against",
-    "Give two arguments",
-    "Mention one point from the other side",
-    "End with a conclusion"
-   ],
-   "modelAnswer": "Geachte redactie,\n\nDe gemeente wil onze straat op zondag sluiten voor auto's. Volgens mij is dat een goed idee. Ten eerste kunnen kinderen dan veilig buiten spelen. Bovendien is er veel minder lawaai, zodat de bewoners rustig in hun tuin kunnen zitten.\n\nAan de andere kant begrijp ik dat sommige mensen hun auto nodig hebben, bijvoorbeeld om familie te bezoeken. Daarom moet de gemeente een parkeerplaats in de buurt regelen.\n\nHoewel niet iedereen blij zal zijn, denk ik dat we het een half jaar moeten proberen. Kortom, ik ben voor een autovrije zondag.\n\nMet vriendelijke groet,\nSara",
-   "targetTags": [
-    "subordinators",
-    "discourse"
-   ]
-  }
- ],
- "roleplay": {
-  "id": "rp-debate",
-  "setting": "At a neighbourhood meeting your neighbour asks what you think about a plan to make parking more expensive.",
-  "learnerRole": "A resident with an opinion",
-  "partnerRole": "Your neighbour Marieke",
-  "goals": [
-   "Give your opinion with a reason",
-   "Agree or disagree politely",
-   "Suggest a solution"
   ],
-  "script": [
-   {
-    "partner": "Heb je gehoord dat parkeren duurder wordt? Wat vind jij ervan?",
-    "partnerEn": "Have you heard that parking is getting more expensive? What do you think?",
-    "expected": [
-     "Volgens mij is dat geen goed idee.",
-     "Ik vind het eigenlijk wel een goed idee."
+  "dialogue": {
+    "id": "d-main",
+    "title": "Geen auto's meer in het centrum?",
+    "setting": "In the lunch break Sara and Daan talk about a plan to close the city centre to cars. Ali joins them.",
+    "speakers": [
+      {
+        "name": "Sara",
+        "role": "colleague",
+        "voice": "female"
+      },
+      {
+        "name": "Daan",
+        "role": "colleague",
+        "voice": "male"
+      },
+      {
+        "name": "Ali",
+        "role": "Sara's husband",
+        "voice": "male"
+      }
     ],
-    "hintEn": "Give your opinion."
-   },
-   {
-    "partner": "O ja? Waarom denk je dat?",
-    "partnerEn": "Oh? Why do you think that?",
-    "expected": [
-     "Omdat veel mensen de auto nodig hebben.",
-     "Omdat er dan minder auto's in de straat staan."
+    "lines": [
+      {
+        "speaker": "Sara",
+        "nl": "Heb je het gelezen? De gemeente wil auto's in de binnenstad verbieden.",
+        "en": "Have you read it? The municipality wants to ban cars in the city centre."
+      },
+      {
+        "speaker": "Daan",
+        "nl": "Ja, ik heb het gezien. Eerlijk gezegd vind ik het geen goed idee.",
+        "en": "Yes, I saw it. Honestly, I don't think it's a good idea."
+      },
+      {
+        "speaker": "Sara",
+        "nl": "Waarom niet? Volgens mij wordt het centrum dan veel rustiger.",
+        "en": "Why not? I think the centre will become much quieter."
+      },
+      {
+        "speaker": "Daan",
+        "nl": "Misschien, maar de ondernemers verliezen dan klanten.",
+        "en": "Maybe, but the business owners will lose customers then."
+      },
+      {
+        "speaker": "Sara",
+        "nl": "Dat hangt ervan af. Als het centrum gezellig is, komen mensen graag met de fiets.",
+        "en": "That depends. If the centre is pleasant, people like to come by bike."
+      },
+      {
+        "speaker": "Daan",
+        "nl": "Niet iedereen kan fietsen. Mijn moeder is tachtig en ze gaat altijd met de auto.",
+        "en": "Not everyone can cycle. My mother is eighty and always goes by car."
+      },
+      {
+        "speaker": "Sara",
+        "nl": "Daar heb je gelijk in. Daarom moet er een goede bus komen.",
+        "en": "You're right about that. That's why there should be a good bus."
+      },
+      {
+        "speaker": "Ali",
+        "nl": "Waar hebben jullie het over?",
+        "en": "What are you talking about?"
+      },
+      {
+        "speaker": "Sara",
+        "nl": "Over de auto's in het centrum. Daan is tegen, terwijl ik juist voor ben.",
+        "en": "About the cars in the centre. Daan is against, whereas I am actually in favour."
+      },
+      {
+        "speaker": "Ali",
+        "nl": "Ik ben het met Sara eens. Er is nu veel overlast en de uitstoot is hoog.",
+        "en": "I agree with Sara. There is a lot of nuisance now and emissions are high."
+      },
+      {
+        "speaker": "Daan",
+        "nl": "Dat geef ik toe. Toch vind ik een totaal verbod te veel.",
+        "en": "I admit that. Still, I find a total ban too much."
+      },
+      {
+        "speaker": "Ali",
+        "nl": "Wat stel jij dan voor?",
+        "en": "What do you suggest then?"
+      },
+      {
+        "speaker": "Daan",
+        "nl": "Auto's alleen op zondag verbieden, zodat de winkels door de week bereikbaar blijven.",
+        "en": "Ban cars only on Sundays, so that the shops stay accessible during the week."
+      },
+      {
+        "speaker": "Sara",
+        "nl": "Dat lijkt me redelijk. Bovendien kun je het eerst een jaar proberen.",
+        "en": "That seems reasonable to me. Besides, you can try it for a year first."
+      },
+      {
+        "speaker": "Ali",
+        "nl": "Hoewel ik liever elke dag geen auto's zie, is dat een goed begin.",
+        "en": "Although I would rather see no cars every day, that is a good start."
+      },
+      {
+        "speaker": "Daan",
+        "nl": "Kijk, zo worden we het toch nog eens.",
+        "en": "Look, this way we end up agreeing after all."
+      }
     ],
-    "hintEn": "Give a reason with omdat."
-   },
-   {
-    "partner": "Maar de straat is nu veel te vol. Daar heb je toch ook last van?",
-    "partnerEn": "But the street is much too full now. That bothers you too, doesn't it?",
-    "expected": [
-     "Daar heb je gelijk in, maar niet iedereen kan fietsen.",
-     "Dat klopt, daarom ben ik voor het plan."
-    ],
-    "hintEn": "Agree partly."
-   },
-   {
-    "partner": "Mijn zoon komt elke zondag met de auto. Moet hij dan betalen?",
-    "partnerEn": "My son comes by car every Sunday. Will he have to pay then?",
-    "expected": [
-     "Dat hangt ervan af hoe de regels zijn.",
-     "Volgens mij moet de gemeente een korting voor bezoek geven."
-    ],
-    "hintEn": "Say it depends, or suggest something."
-   },
-   {
-    "partner": "Heb jij een betere oplossing?",
-    "partnerEn": "Do you have a better solution?",
-    "expected": [
-     "We kunnen het eerst een jaar proberen.",
-     "De gemeente moet een grotere parkeergarage bouwen."
-    ],
-    "hintEn": "Suggest a solution."
-   },
-   {
-    "partner": "Dat is niet zo gek. Zullen we samen naar de bijeenkomst gaan?",
-    "partnerEn": "That is not a bad idea. Shall we go to the meeting together?",
-    "expected": [
-     "Ja, goed idee. Dan kunnen we onze mening geven.",
-     "Graag, tenzij ik moet werken."
-    ],
-    "hintEn": "Accept."
-   }
-  ]
- },
- "exercises": [
-  {
-   "id": "x01",
-   "kind": "gapFill",
-   "skill": "grammar",
-   "tags": [
-    "subordinators"
-   ],
-   "prompt": "Fill in: hoewel, zodat or tenzij.",
-   "text": "___ het regent, gaat Sara met de fiets.",
-   "gaps": [
-    [
-     "Hoewel",
-     "Ofschoon"
+    "questions": [
+      {
+        "id": "dq1",
+        "question": "What does the municipality want to do?",
+        "options": [
+          "Ban cars in the city centre",
+          "Build more shops",
+          "Make buses free"
+        ],
+        "correct": 0
+      },
+      {
+        "id": "dq2",
+        "question": "Why is Daan against the plan at first?",
+        "options": [
+          "It costs too much",
+          "Business owners may lose customers",
+          "He sells cars"
+        ],
+        "correct": 1
+      },
+      {
+        "id": "dq3",
+        "question": "What is Ali's opinion?",
+        "options": [
+          "He agrees with Daan",
+          "He agrees with Sara",
+          "He has no opinion"
+        ],
+        "correct": 1
+      },
+      {
+        "id": "dq4",
+        "question": "What does Daan propose?",
+        "options": [
+          "A ban only on Sundays",
+          "A ban only at night",
+          "Free parking"
+        ],
+        "correct": 0
+      }
     ]
-   ],
-   "en": "Although it is raining, Sara goes by bike."
   },
-  {
-   "id": "x02",
-   "kind": "gapFill",
-   "skill": "grammar",
-   "tags": [
-    "subordinators"
-   ],
-   "prompt": "Fill in: hoewel, zodat or tenzij.",
-   "text": "Ik zet de wekker vroeg, ___ ik op tijd ben.",
-   "gaps": [
-    [
-     "zodat"
-    ]
-   ],
-   "en": "I set the alarm early so that I am on time."
-  },
-  {
-   "id": "x03",
-   "kind": "gapFill",
-   "skill": "grammar",
-   "tags": [
-    "subordinators"
-   ],
-   "prompt": "Fill in: hoewel, zodat or tenzij.",
-   "text": "We gaan morgen wandelen, ___ het hard regent.",
-   "gaps": [
-    [
-     "tenzij"
-    ]
-   ],
-   "en": "We will go for a walk tomorrow unless it rains hard."
-  },
-  {
-   "id": "x04",
-   "kind": "gapFill",
-   "skill": "grammar",
-   "tags": [
-    "subordinators",
-    "verbFinal"
-   ],
-   "prompt": "Fill in the gap.",
-   "text": "Daan is tegen het plan, terwijl Sara juist voor ___.",
-   "gaps": [
-    [
-     "is"
-    ]
-   ],
-   "en": "Daan is against the plan, whereas Sara is actually for it."
-  },
-  {
-   "id": "x05",
-   "kind": "gapFill",
-   "skill": "grammar",
-   "tags": [
-    "subordinators",
-    "verbFinal"
-   ],
-   "prompt": "Fill in the gap.",
-   "text": "Hoewel de huur hoog ___, willen we hier blijven wonen.",
-   "gaps": [
-    [
-     "is"
-    ]
-   ],
-   "en": "Although the rent is high, we want to keep living here."
-  },
-  {
-   "id": "x06",
-   "kind": "gapFill",
-   "skill": "grammar",
-   "tags": [
-    "discourse"
-   ],
-   "prompt": "Fill in: bovendien, daarom or kortom.",
-   "text": "Het is te duur. ___ duurt de reis veel te lang.",
-   "gaps": [
-    [
-     "Bovendien"
-    ]
-   ],
-   "en": "It is too expensive. Moreover, the journey takes far too long."
-  },
-  {
-   "id": "x07",
-   "kind": "gapFill",
-   "skill": "grammar",
-   "tags": [
-    "discourse"
-   ],
-   "prompt": "Fill in: bovendien, daarom or kortom.",
-   "text": "De bus is vaak te laat. ___ neem ik liever de fiets.",
-   "gaps": [
-    [
-     "Daarom"
-    ]
-   ],
-   "en": "The bus is often late. That is why I prefer the bike."
-  },
-  {
-   "id": "x08",
-   "kind": "gapFill",
-   "skill": "grammar",
-   "tags": [
-    "discourse",
-    "inversion"
-   ],
-   "prompt": "Fill in the gap.",
-   "text": "Toch ___ ik de tegenstanders wel.",
-   "gaps": [
-    [
-     "begrijp",
-     "snap"
-    ]
-   ],
-   "en": "Still, I do understand the opponents."
-  },
-  {
-   "id": "x09",
-   "kind": "gapFill",
-   "skill": "grammar",
-   "tags": [
-    "wordChoice"
-   ],
-   "prompt": "Fill in the gap.",
-   "text": "Ik ben het helemaal met je ___.",
-   "gaps": [
-    [
-     "eens"
-    ]
-   ],
-   "en": "I completely agree with you."
-  },
-  {
-   "id": "x10",
-   "kind": "gapFill",
-   "skill": "grammar",
-   "tags": [
-    "wordChoice"
-   ],
-   "prompt": "Fill in the gap.",
-   "text": "Daar heb je ___ in.",
-   "gaps": [
-    [
-     "gelijk"
-    ]
-   ],
-   "en": "You are right about that."
-  },
-  {
-   "id": "x11",
-   "kind": "gapFill",
-   "skill": "grammar",
-   "tags": [
-    "wordChoice"
-   ],
-   "prompt": "Fill in the gap.",
-   "text": "Het ___ van thuiswerken is dat je geen reistijd hebt.",
-   "gaps": [
-    [
-     "voordeel"
-    ]
-   ],
-   "en": "The advantage of working from home is that you have no travel time."
-  },
-  {
-   "id": "x12",
-   "kind": "gapFill",
-   "skill": "grammar",
-   "tags": [
-    "perfectZijn",
-    "participle"
-   ],
-   "prompt": "Fill in the gap.",
-   "text": "Het aantal fietsers is de laatste jaren sterk ___.",
-   "gaps": [
-    [
-     "toegenomen",
-     "gestegen"
-    ]
-   ],
-   "en": "The number of cyclists has risen strongly in recent years."
-  },
-  {
-   "id": "x13",
-   "kind": "gapFill",
-   "skill": "grammar",
-   "tags": [
-    "omdatWant",
-    "verbFinal"
-   ],
-   "prompt": "Fill in the gap.",
-   "text": "Ik blijf thuis, omdat ik ziek ___.",
-   "gaps": [
-    [
-     "ben"
-    ]
-   ],
-   "en": "I am staying home because I am ill."
-  },
-  {
-   "id": "x14",
-   "kind": "wordOrder",
-   "skill": "grammar",
-   "tags": [
-    "subordinators",
-    "inversion"
-   ],
-   "prompt": "Put the words in the right order.",
-   "tiles": [
-    "is,",
-    "het",
-    "ik",
-    "duur",
-    "ben",
-    "voor.",
-    "Hoewel",
-    "plan"
-   ],
-   "en": "Although the plan is expensive, I am in favour.",
-   "answers": [
-    "Hoewel het plan duur is, ben ik voor."
-   ]
-  },
-  {
-   "id": "x15",
-   "kind": "wordOrder",
-   "skill": "grammar",
-   "tags": [
-    "subordinators"
-   ],
-   "prompt": "Put the words in the right order.",
-   "tiles": [
-    "zodat",
-    "Ik",
-    "mij",
-    "langzaam,",
-    "begrijpt.",
-    "spreek",
-    "iedereen"
-   ],
-   "en": "I speak slowly so that everyone understands me.",
-   "answers": [
-    "Ik spreek langzaam, zodat iedereen mij begrijpt."
-   ]
-  },
-  {
-   "id": "x16",
-   "kind": "wordOrder",
-   "skill": "grammar",
-   "tags": [
-    "subordinators",
-    "inversion"
-   ],
-   "prompt": "Put the words in the right order.",
-   "tiles": [
-    "Ali",
-    "het",
-    "ik",
-    "nieuws.",
-    "kijkt",
-    "Terwijl",
-    "naar",
-    "kook,"
-   ],
-   "en": "While I am cooking, Ali watches the news.",
-   "answers": [
-    "Terwijl ik kook, kijkt Ali naar het nieuws."
-   ]
-  },
-  {
-   "id": "x17",
-   "kind": "wordOrder",
-   "skill": "grammar",
-   "tags": [
-    "subordinators",
-    "verbFinal"
-   ],
-   "prompt": "Put the words in the right order.",
-   "tiles": [
-    "tenzij",
-    "zeker,",
-    "niet",
-    "trein",
-    "rijdt.",
-    "We",
-    "komen",
-    "de"
-   ],
-   "en": "We are definitely coming unless the train is not running.",
-   "answers": [
-    "We komen zeker, tenzij de trein niet rijdt."
-   ]
-  },
-  {
-   "id": "x18",
-   "kind": "wordOrder",
-   "skill": "grammar",
-   "tags": [
-    "discourse",
-    "inversion"
-   ],
-   "prompt": "Put the words in the right order.",
-   "tiles": [
-    "bus",
-    "te",
-    "Bovendien",
-    "de",
-    "laat.",
-    "is",
-    "vaak"
-   ],
-   "en": "Moreover, the bus is often late.",
-   "answers": [
-    "Bovendien is de bus vaak te laat."
-   ]
-  },
-  {
-   "id": "x19",
-   "kind": "wordOrder",
-   "skill": "grammar",
-   "tags": [
-    "discourse",
-    "inversion"
-   ],
-   "prompt": "Put the words in the right order.",
-   "tiles": [
-    "dat",
-    "mij",
-    "eerlijke",
-    "Volgens",
-    "is",
-    "oplossing.",
-    "geen"
-   ],
-   "en": "I think that is not a fair solution.",
-   "answers": [
-    "Volgens mij is dat geen eerlijke oplossing."
-   ]
-  },
-  {
-   "id": "x20",
-   "kind": "wordOrder",
-   "skill": "grammar",
-   "tags": [
-    "discourse",
-    "inversion"
-   ],
-   "prompt": "Put the words in the right order.",
-   "tiles": [
-    "verbieden.",
-    "de",
-    "wil",
-    "Daarom",
-    "gemeente",
-    "auto's"
-   ],
-   "en": "That is why the municipality wants to ban cars.",
-   "answers": [
-    "Daarom wil de gemeente auto's verbieden."
-   ]
-  },
-  {
-   "id": "x21",
-   "kind": "wordOrder",
-   "skill": "grammar",
-   "tags": [
-    "wordChoice"
-   ],
-   "prompt": "Put the words in the right order.",
-   "tiles": [
-    "niet",
-    "het",
-    "met",
-    "eens.",
-    "jou",
-    "Ik",
-    "ben"
-   ],
-   "en": "I do not agree with you.",
-   "answers": [
-    "Ik ben het niet met jou eens.",
-    "Ik ben het met jou niet eens."
-   ]
-  },
-  {
-   "id": "x22",
-   "kind": "wordOrder",
-   "skill": "grammar",
-   "tags": [
-    "questions",
-    "separable"
-   ],
-   "prompt": "Put the words in the right order.",
-   "tiles": [
-    "in?",
-    "maatregel",
-    "Wanneer",
-    "voeren",
-    "de",
-    "ze"
-   ],
-   "en": "When will they introduce the measure?",
-   "answers": [
-    "Wanneer voeren ze de maatregel in?"
-   ]
-  },
-  {
-   "id": "x23",
-   "kind": "wordOrder",
-   "skill": "grammar",
-   "tags": [
-    "perfectHebben"
-   ],
-   "prompt": "Put the words in the right order.",
-   "tiles": [
-    "overtuigd.",
-    "mij",
-    "Je",
-    "hebt",
-    "nog",
-    "niet"
-   ],
-   "en": "You have not convinced me yet.",
-   "answers": [
-    "Je hebt mij nog niet overtuigd."
-   ]
-  },
-  {
-   "id": "x24",
-   "kind": "conjugate",
-   "skill": "grammar",
-   "tags": [
-    "presentTense"
-   ],
-   "prompt": "Fill in the present form of \"vinden\".",
-   "verb": "vinden",
-   "subject": "jij",
-   "tense": "present",
-   "sentence": "Wat ___ jij van dit voorstel?",
-   "answers": [
-    "vind"
-   ]
-  },
-  {
-   "id": "x25",
-   "kind": "conjugate",
-   "skill": "grammar",
-   "tags": [
-    "separable",
-    "perfectHebben"
-   ],
-   "prompt": "Give both parts of the perfect of \"invoeren\".",
-   "verb": "invoeren",
-   "subject": "de gemeente",
-   "tense": "perfect",
-   "sentence": "De gemeente ___ een nieuwe regel ___.",
-   "answers": [
-    "heeft ingevoerd"
-   ]
-  },
-  {
-   "id": "x26",
-   "kind": "conjugate",
-   "skill": "grammar",
-   "tags": [
-    "perfectZijn",
-    "participle"
-   ],
-   "prompt": "Give the perfect of \"toenemen\" (auxiliary + participle).",
-   "verb": "toenemen",
-   "subject": "de overlast",
-   "tense": "perfect",
-   "sentence": "De overlast ___.",
-   "answers": [
-    "is toegenomen"
-   ]
-  },
-  {
-   "id": "x27",
-   "kind": "conjugate",
-   "skill": "grammar",
-   "tags": [
-    "imperfect"
-   ],
-   "prompt": "Fill in the imperfect form of \"verbieden\".",
-   "verb": "verbieden",
-   "subject": "de gemeente",
-   "tense": "imperfect",
-   "sentence": "Vorig jaar ___ de gemeente het vuurwerk.",
-   "answers": [
-    "verbood"
-   ]
-  },
-  {
-   "id": "x28",
-   "kind": "conjugate",
-   "skill": "grammar",
-   "tags": [
-    "separable",
-    "imperfect"
-   ],
-   "prompt": "Give the past tense of \"toegeven\" (both parts).",
-   "verb": "toegeven",
-   "subject": "hij",
-   "tense": "imperfect",
-   "sentence": "Na een uur ___ hij ___ dat ik gelijk had.",
-   "answers": [
-    "gaf toe"
-   ]
-  },
-  {
-   "id": "x29",
-   "kind": "translate",
-   "skill": "writing",
-   "tags": [
-    "wordChoice"
-   ],
-   "prompt": "Translate into Dutch.",
-   "en": "I agree with you.",
-   "answers": [
-    "Ik ben het met je eens.",
-    "Ik ben het met jou eens.",
-    "Ik ben het eens met je.",
-    "Ik ben het eens met jou.",
-    "Ik ben het met u eens.",
-    "Ik ben het eens met u."
-   ]
-  },
-  {
-   "id": "x30",
-   "kind": "translate",
-   "skill": "writing",
-   "tags": [
-    "wordChoice"
-   ],
-   "prompt": "Translate into Dutch.",
-   "en": "You are right. (informal, one person)",
-   "answers": [
-    "Je hebt gelijk.",
-    "Jij hebt gelijk."
-   ]
-  },
-  {
-   "id": "x31",
-   "kind": "translate",
-   "skill": "writing",
-   "tags": [
-    "subordinators",
-    "inversion"
-   ],
-   "prompt": "Translate into Dutch.",
-   "en": "Although it is expensive, I buy it. (use \"hoewel\" first)",
-   "answers": [
-    "Hoewel het duur is, koop ik het.",
-    "Hoewel hij duur is, koop ik hem."
-   ]
-  },
-  {
-   "id": "x32",
-   "kind": "translate",
-   "skill": "writing",
-   "tags": [
-    "discourse",
-    "inversion"
-   ],
-   "prompt": "Translate into Dutch.",
-   "en": "That is why I am against the plan. (start with \"Daarom\")",
-   "answers": [
-    "Daarom ben ik tegen het plan.",
-    "Daarom ben ik tegen dat plan."
-   ]
-  },
-  {
-   "id": "x33",
-   "kind": "translate",
-   "skill": "writing",
-   "tags": [
-    "questions"
-   ],
-   "prompt": "Translate into Dutch.",
-   "en": "What do you think of it? (informal, one person; use \"ervan\")",
-   "answers": [
-    "Wat vind je ervan?",
-    "Wat vind jij ervan?",
-    "Wat denk je ervan?",
-    "Wat denk jij ervan?"
-   ]
-  },
-  {
-   "id": "x34",
-   "kind": "translate",
-   "skill": "writing",
-   "tags": [
-    "subordinators"
-   ],
-   "prompt": "Translate into Dutch.",
-   "en": "I work at home so that I can cook. (use \"zodat\")",
-   "answers": [
-    "Ik werk thuis, zodat ik kan koken.",
-    "Ik werk thuis zodat ik kan koken.",
-    "Ik werk thuis, zodat ik koken kan.",
-    "Ik werk thuis zodat ik koken kan."
-   ]
-  },
-  {
-   "id": "x35",
-   "kind": "translate",
-   "skill": "writing",
-   "tags": [
-    "wordChoice"
-   ],
-   "prompt": "Translate into Dutch.",
-   "en": "That depends.",
-   "answers": [
-    "Dat hangt ervan af.",
-    "Dat ligt eraan.",
-    "Dat hangt er van af.",
-    "Dat ligt er aan."
-   ]
-  },
-  {
-   "id": "x36",
-   "kind": "transform",
-   "skill": "grammar",
-   "tags": [
-    "subordinators",
-    "inversion"
-   ],
-   "prompt": "Join with \"hoewel\". Start with Hoewel.",
-   "source": "Het regent. Ik ga fietsen.",
-   "answers": [
-    "Hoewel het regent, ga ik fietsen.",
-    "Hoewel het regent, ga ik toch fietsen."
-   ]
-  },
-  {
-   "id": "x37",
-   "kind": "transform",
-   "skill": "grammar",
-   "tags": [
-    "subordinators"
-   ],
-   "prompt": "Join with \"zodat\".",
-   "source": "Ik neem de vroege trein. Ik ben op tijd.",
-   "answers": [
-    "Ik neem de vroege trein, zodat ik op tijd ben.",
-    "Ik neem de vroege trein zodat ik op tijd ben."
-   ]
-  },
-  {
-   "id": "x38",
-   "kind": "transform",
-   "skill": "grammar",
-   "tags": [
-    "subordinators"
-   ],
-   "prompt": "Join with \"terwijl\". Keep the order of the two ideas.",
-   "source": "Daan werkt op kantoor. Sara werkt thuis.",
-   "answers": [
-    "Daan werkt op kantoor, terwijl Sara thuis werkt.",
-    "Daan werkt op kantoor terwijl Sara thuis werkt."
-   ]
-  },
-  {
-   "id": "x39",
-   "kind": "transform",
-   "skill": "grammar",
-   "tags": [
-    "discourse",
-    "inversion"
-   ],
-   "prompt": "Start the second sentence with \"Daarom\".",
-   "source": "De lucht is vies. Ik ben voor het plan.",
-   "answers": [
-    "De lucht is vies. Daarom ben ik voor het plan."
-   ]
-  },
-  {
-   "id": "x40",
-   "kind": "transform",
-   "skill": "grammar",
-   "tags": [
-    "subordinators",
-    "inversion"
-   ],
-   "prompt": "Put the \"hoewel\" clause first.",
-   "source": "Ik koop de jas, hoewel hij duur is.",
-   "answers": [
-    "Hoewel hij duur is, koop ik de jas.",
-    "Hoewel de jas duur is, koop ik hem."
-   ]
-  },
-  {
-   "id": "x41",
-   "kind": "errorSpot",
-   "skill": "grammar",
-   "tags": [
-    "subordinators",
-    "inversion"
-   ],
-   "prompt": "One thing is wrong. Write the whole sentence correctly.",
-   "sentence": "Hoewel het koud is, we zitten buiten.",
-   "wrong": "we zitten",
-   "answers": [
-    "Hoewel het koud is, zitten we buiten."
-   ],
-   "why": "The hoewel clause takes position 1, so the verb comes before the subject."
-  },
-  {
-   "id": "x42",
-   "kind": "errorSpot",
-   "skill": "grammar",
-   "tags": [
-    "subordinators",
-    "verbFinal"
-   ],
-   "prompt": "One thing is wrong. Write the whole sentence correctly.",
-   "sentence": "Ik ga nu weg, zodat ik ben niet te laat.",
-   "wrong": "ik ben niet te laat",
-   "answers": [
-    "Ik ga nu weg, zodat ik niet te laat ben."
-   ],
-   "why": "After zodat the verb goes to the end."
-  },
-  {
-   "id": "x43",
-   "kind": "errorSpot",
-   "skill": "grammar",
-   "tags": [
-    "discourse",
-    "inversion"
-   ],
-   "prompt": "One thing is wrong. Write the whole sentence correctly.",
-   "sentence": "Daarom de winkels willen geen verbod.",
-   "wrong": "de winkels willen",
-   "answers": [
-    "Daarom willen de winkels geen verbod."
-   ],
-   "why": "After daarom the verb comes second."
-  },
-  {
-   "id": "x44",
-   "kind": "errorSpot",
-   "skill": "grammar",
-   "tags": [
-    "discourse"
-   ],
-   "prompt": "One thing is wrong. Write the whole sentence correctly.",
-   "sentence": "Volgens mij het is een slecht idee.",
-   "wrong": "het is",
-   "answers": [
-    "Volgens mij is het een slecht idee."
-   ],
-   "why": "\"Volgens mij\" fills position 1, so \"is\" comes next."
-  },
-  {
-   "id": "x45",
-   "kind": "errorSpot",
-   "skill": "grammar",
-   "tags": [
-    "article"
-   ],
-   "prompt": "One thing is wrong. Write the whole sentence correctly.",
-   "sentence": "Het discussie duurde twee uur.",
-   "wrong": "Het discussie",
-   "answers": [
-    "De discussie duurde twee uur."
-   ],
-   "why": "Words ending in -ie such as discussie are de-words."
-  },
-  {
-   "id": "x46",
-   "kind": "multipleChoice",
-   "skill": "reading",
-   "tags": [
-    "wordChoice"
-   ],
-   "prompt": "Choose the best answer.",
-   "question": "Which sentence is a polite way to disagree?",
-   "options": [
-    "Daar ben ik het niet helemaal mee eens.",
-    "Jij praat onzin.",
-    "Hou nou eens op."
-   ],
-   "correct": 0
-  },
-  {
-   "id": "x47",
-   "kind": "multipleChoice",
-   "skill": "reading",
-   "tags": [
-    "discourse"
-   ],
-   "prompt": "Choose the best answer.",
-   "question": "Which word introduces a conclusion?",
-   "options": [
-    "bovendien",
-    "kortom",
-    "terwijl"
-   ],
-   "correct": 1
-  },
-  {
-   "id": "x48",
-   "kind": "multipleChoice",
-   "skill": "reading",
-   "tags": [
-    "wordChoice"
-   ],
-   "prompt": "Choose the best answer.",
-   "question": "\"De winkels moeten bereikbaar blijven.\" What does this mean?",
-   "options": [
-    "People must be able to get to the shops.",
-    "The shops must stay cheap.",
-    "The shops must stay open at night."
-   ],
-   "correct": 0
-  },
-  {
-   "id": "x49",
-   "kind": "multipleChoice",
-   "skill": "reading",
-   "tags": [
-    "subordinators"
-   ],
-   "prompt": "Choose the best answer.",
-   "question": "\"We gaan niet, tenzij jij meegaat.\" When will we go?",
-   "options": [
-    "Only if you come along",
-    "Only if you stay at home",
-    "We will go anyway"
-   ],
-   "correct": 0
-  },
-  {
-   "id": "x50",
-   "kind": "dictation",
-   "skill": "listening",
-   "tags": [
-    "subordinators"
-   ],
-   "prompt": "Listen and type what you hear.",
-   "audioText": "Hoewel het plan goed is, kost het veel geld.",
-   "answers": [
-    "Hoewel het plan goed is, kost het veel geld."
-   ]
-  },
-  {
-   "id": "x51",
-   "kind": "dictation",
-   "skill": "listening",
-   "tags": [
-    "discourse"
-   ],
-   "prompt": "Listen and type what you hear.",
-   "audioText": "Bovendien wordt het centrum veel rustiger.",
-   "answers": [
-    "Bovendien wordt het centrum veel rustiger."
-   ]
-  },
-  {
-   "id": "x52",
-   "kind": "dictation",
-   "skill": "listening",
-   "tags": [
-    "wordChoice"
-   ],
-   "prompt": "Listen and type what you hear.",
-   "audioText": "Daar ben ik het niet mee eens.",
-   "answers": [
-    "Daar ben ik het niet mee eens."
-   ]
-  },
-  {
-   "id": "x53",
-   "kind": "dictation",
-   "skill": "listening",
-   "tags": [
-    "subordinators"
-   ],
-   "prompt": "Listen and type what you hear.",
-   "audioText": "We proberen het een jaar, zodat we de gevolgen kunnen zien.",
-   "answers": [
-    "We proberen het een jaar, zodat we de gevolgen kunnen zien.",
-    "We proberen het 1 jaar, zodat we de gevolgen kunnen zien."
-   ]
-  },
-  {
-   "id": "x54",
-   "kind": "listenChoose",
-   "skill": "listening",
-   "tags": [
-    "wordChoice"
-   ],
-   "prompt": "Listen and answer the question.",
-   "audioText": "Ik begrijp je argument, maar ik ben toch tegen.",
-   "question": "What is the speaker's position?",
-   "options": [
-    "Against",
-    "In favour",
-    "No opinion"
-   ],
-   "correct": 0
-  },
-  {
-   "id": "x55",
-   "kind": "listenChoose",
-   "skill": "listening",
-   "tags": [
-    "subordinators"
-   ],
-   "prompt": "Listen and answer the question.",
-   "audioText": "Mijn man wil verhuizen, terwijl ik juist in de stad wil blijven.",
-   "question": "Who wants to stay in the city?",
-   "options": [
-    "The speaker",
-    "The speaker's husband",
-    "Both"
-   ],
-   "correct": 0
-  },
-  {
-   "id": "x56",
-   "kind": "listenChoose",
-   "skill": "listening",
-   "tags": [
-    "discourse"
-   ],
-   "prompt": "Listen and answer the question.",
-   "audioText": "De bus is goedkoop. Hij komt echter maar één keer per uur.",
-   "question": "What is the disadvantage of the bus?",
-   "options": [
-    "It is expensive",
-    "It only comes once an hour",
-    "It is always full"
-   ],
-   "correct": 1
-  },
-  {
-   "id": "x57",
-   "kind": "listenChoose",
-   "skill": "listening",
-   "tags": [
-    "subordinators"
-   ],
-   "prompt": "Listen and answer the question.",
-   "audioText": "We eten in de tuin, tenzij het te koud wordt.",
-   "question": "When will they eat inside?",
-   "options": [
-    "If it gets too cold",
-    "Always",
-    "Only at the weekend"
-   ],
-   "correct": 0
-  },
-  {
-   "id": "x58",
-   "kind": "dialogueComplete",
-   "skill": "speaking",
-   "tags": [
-    "wordChoice"
-   ],
-   "prompt": "Disagree politely.",
-   "lines": [
+  "readings": [
     {
-     "speaker": "Marieke",
-     "nl": "Ik vind dat de winkels op zondag dicht moeten zijn."
+      "id": "r-column",
+      "title": "Opinie: Laat de auto thuis",
+      "genre": "opinion article",
+      "text": "Elke ochtend hetzelfde beeld: lange rijen auto's in smalle straten, boze fietsers en kinderen die bijna niet kunnen oversteken. De gemeente wil daarom vanaf volgend jaar de auto's uit de binnenstad houden. Ik ben een groot voorstander van dat plan.\n\nTen eerste wordt de lucht schoner. Uit onderzoek in andere steden blijkt dat de uitstoot sterk afneemt als er minder verkeer is. Bovendien is er minder lawaai, zodat bewoners weer met het raam open kunnen slapen. Dat klinkt misschien klein, maar wie naast een drukke weg woont, weet hoe belangrijk dat is.\n\nTen derde wordt de binnenstad veiliger. Nu moeten ouders hun kinderen de hele tijd in de gaten houden, terwijl de straat eigenlijk van iedereen zou moeten zijn. Zonder auto's is er ook meer ruimte voor bomen en bankjes.\n\nDe ondernemers zijn bang dat er minder klanten komen. Die zorg begrijp ik. Toch is het niet altijd waar. In veel steden gaan mensen juist vaker naar het centrum, omdat ze daar rustig kunnen wandelen en op een terras kunnen zitten. Wie lekker rondloopt, koopt ook sneller iets.\n\nAan de andere kant moet de gemeente wel goed nadenken over mensen die slecht ter been zijn. Hoewel veel Nederlanders graag fietsen, kan niet iedereen dat. Er moeten kleine bussen rijden en bij de parkeergarages aan de rand van het centrum moeten liften zijn.\n\nKortom: een centrum zonder auto's is goed voor onze gezondheid en voor de sfeer in de stad, tenzij we de oudere en zieke inwoners vergeten.\n\nMarieke de Boer, bewoner van de binnenstad",
+      "questions": [
+        {
+          "id": "rq1",
+          "question": "What is the writer's opinion?",
+          "options": [
+            "In favour of the plan",
+            "Against the plan",
+            "Undecided"
+          ],
+          "correct": 0
+        },
+        {
+          "id": "rq2",
+          "question": "What happens to emissions with less traffic?",
+          "options": [
+            "They increase",
+            "They drop strongly",
+            "Nothing"
+          ],
+          "correct": 1
+        },
+        {
+          "id": "rq3",
+          "question": "What does the writer think about the business owners' worry?",
+          "options": [
+            "It is always true",
+            "She understands it, but it is not always true",
+            "It is nonsense"
+          ],
+          "correct": 1
+        },
+        {
+          "id": "rq4",
+          "question": "What does the municipality need to arrange?",
+          "options": [
+            "Small buses and lifts",
+            "More bike shops",
+            "Cheaper terraces"
+          ],
+          "correct": 0
+        }
+      ],
+      "glossary": [
+        {
+          "nl": "beeld",
+          "en": "picture, scene"
+        },
+        {
+          "nl": "smalle",
+          "en": "narrow"
+        },
+        {
+          "nl": "oversteken",
+          "en": "to cross"
+        },
+        {
+          "nl": "blijkt",
+          "en": "appears (from research)"
+        },
+        {
+          "nl": "afneemt",
+          "en": "decreases"
+        },
+        {
+          "nl": "lawaai",
+          "en": "noise"
+        },
+        {
+          "nl": "zorg",
+          "en": "worry"
+        },
+        {
+          "nl": "wandelen",
+          "en": "to walk, stroll"
+        },
+        {
+          "nl": "slecht ter been",
+          "en": "having difficulty walking"
+        },
+        {
+          "nl": "rand",
+          "en": "edge"
+        },
+        {
+          "nl": "liften",
+          "en": "lifts"
+        },
+        {
+          "nl": "gezondheid",
+          "en": "health"
+        },
+        {
+          "nl": "sfeer",
+          "en": "atmosphere"
+        },
+        {
+          "nl": "inwoners",
+          "en": "inhabitants"
+        },
+        {
+          "nl": "in de gaten",
+          "en": "(in de gaten houden) keep an eye on"
+        }
+      ]
     },
     {
-     "speaker": "Jij",
-     "nl": "___"
-    },
-    {
-     "speaker": "Marieke",
-     "nl": "O, waarom niet?"
+      "id": "r-reactie",
+      "title": "Reactie: Denk ook aan de winkels",
+      "genre": "reader's letter",
+      "text": "Beste redactie,\n\nVorige week las ik het stuk van mevrouw De Boer over een binnenstad zonder auto's. Hoewel ik haar argumenten begrijp, ben ik het niet met haar eens.\n\nIk heb al twintig jaar een winkel in huishoudelijke spullen aan de Lange Straat. Mijn klanten kopen vaak grote en zware dingen, bijvoorbeeld een stofzuiger of een set pannen. Die nemen ze niet mee op de fiets. Sommige klanten komen uit een dorp waar maar één keer per uur een bus rijdt. Als ze niet meer voor de deur kunnen stoppen, bestellen ze alles op internet.\n\nBovendien hebben we de afgelopen jaren al veel problemen gehad. De huur is gestegen en het personeel is duurder geworden. Een verbod op auto's kan voor sommige winkels het einde betekenen. En lege winkels zijn voor niemand gezellig, ook niet voor de bewoners.\n\nMevrouw De Boer schrijft dat mensen in andere steden juist vaker naar het centrum gaan. Dat geloof ik graag, maar die steden zijn vaak veel groter dan de onze. Daar rijden elke paar minuten trams en bussen. Bij ons is dat niet zo, en ik zie niet dat het snel verandert.\n\nNatuurlijk wil ik ook schone lucht en een veilige straat. Ik heb zelf kleinkinderen. Daarom stel ik een andere oplossing voor. Laat auto's tot elf uur 's ochtends en na vijf uur 's middags toe, en geef oudere mensen een speciale vergunning. Zo wordt het overdag rustig, terwijl de winkels toch bereikbaar blijven.\n\nIk hoop dat de gemeente eerst met de ondernemers praat voordat ze een besluit neemt. Tot nu toe heeft niemand ons iets gevraagd.\n\nMet vriendelijke groet,\nHenk Visser",
+      "questions": [
+        {
+          "id": "rr1",
+          "question": "Who is Henk Visser?",
+          "options": [
+            "A shop owner",
+            "A bus driver",
+            "A member of the council"
+          ],
+          "correct": 0
+        },
+        {
+          "id": "rr2",
+          "question": "Why can't his customers use a bike?",
+          "options": [
+            "They live too far away",
+            "They often buy large, heavy things",
+            "They have no bikes"
+          ],
+          "correct": 1
+        },
+        {
+          "id": "rr3",
+          "question": "What does he propose?",
+          "options": [
+            "No change at all",
+            "Cars allowed early in the day and after five",
+            "A car park inside the shop"
+          ],
+          "correct": 1
+        },
+        {
+          "id": "rr4",
+          "question": "What does he complain about at the end?",
+          "options": [
+            "Nobody has asked the business owners anything",
+            "The newspaper is too expensive",
+            "Customers are rude"
+          ],
+          "correct": 0
+        }
+      ],
+      "glossary": [
+        {
+          "nl": "redactie",
+          "en": "editorial staff"
+        },
+        {
+          "nl": "huishoudelijke spullen",
+          "en": "household goods"
+        },
+        {
+          "nl": "zware",
+          "en": "heavy"
+        },
+        {
+          "nl": "stofzuiger",
+          "en": "vacuum cleaner"
+        },
+        {
+          "nl": "pannen",
+          "en": "pans"
+        },
+        {
+          "nl": "gestegen",
+          "en": "risen"
+        },
+        {
+          "nl": "personeel",
+          "en": "staff"
+        },
+        {
+          "nl": "toe",
+          "en": "(laat … toe) allow"
+        },
+        {
+          "nl": "vergunning",
+          "en": "permit"
+        },
+        {
+          "nl": "overdag",
+          "en": "during the day"
+        },
+        {
+          "nl": "besluit",
+          "en": "decision"
+        },
+        {
+          "nl": "kleinkinderen",
+          "en": "grandchildren"
+        }
+      ]
     }
-   ],
-   "gapIndex": 1,
-   "answers": [
-    "Daar ben ik het niet mee eens.",
-    "Ik ben het niet met je eens.",
-    "Dat vind ik niet.",
-    "Ik ben het niet met u eens."
-   ]
-  },
-  {
-   "id": "x59",
-   "kind": "dialogueComplete",
-   "skill": "speaking",
-   "tags": [
-    "questions"
-   ],
-   "prompt": "Ask for Daan's opinion about the plan.",
-   "lines": [
+  ],
+  "writing": [
     {
-     "speaker": "Jij",
-     "nl": "___"
-    },
-    {
-     "speaker": "Daan",
-     "nl": "Ik vind het een prima plan."
-    },
-    {
-     "speaker": "Jij",
-     "nl": "Echt waar? Ik niet."
+      "id": "w-reactie",
+      "prompt": "Your municipality wants to close your street to cars on Sundays. Write a reaction for the local website. Give your opinion, two arguments, one disadvantage and a conclusion.",
+      "promptNl": "Schrijf een reactie: ben je voor of tegen een autovrije zondag in jouw straat?",
+      "register": "formal",
+      "minWords": 100,
+      "maxWords": 200,
+      "contentPoints": [
+        "State clearly whether you are for or against",
+        "Give two arguments",
+        "Mention one point from the other side",
+        "End with a conclusion"
+      ],
+      "modelAnswer": "Geachte redactie,\n\nDe gemeente wil onze straat op zondag sluiten voor auto's. Volgens mij is dat een goed idee. Ten eerste kunnen kinderen dan veilig buiten spelen. Bovendien is er veel minder lawaai, zodat de bewoners rustig in hun tuin kunnen zitten.\n\nAan de andere kant begrijp ik dat sommige mensen hun auto nodig hebben, bijvoorbeeld om familie te bezoeken. Daarom moet de gemeente een parkeerplaats in de buurt regelen.\n\nHoewel niet iedereen blij zal zijn, denk ik dat we het een half jaar moeten proberen. Kortom, ik ben voor een autovrije zondag.\n\nMet vriendelijke groet,\nSara",
+      "targetTags": [
+        "subordinators",
+        "discourse"
+      ]
     }
-   ],
-   "gapIndex": 0,
-   "answers": [
-    "Wat vind jij van het plan?",
-    "Wat vind je van het plan?",
-    "Wat denk je van het plan?",
-    "Wat denk jij van het plan?"
-   ]
+  ],
+  "roleplay": {
+    "id": "rp-debate",
+    "setting": "At a neighbourhood meeting your neighbour asks what you think about a plan to make parking more expensive.",
+    "learnerRole": "A resident with an opinion",
+    "partnerRole": "Your neighbour Marieke",
+    "goals": [
+      "Give your opinion with a reason",
+      "Agree or disagree politely",
+      "Suggest a solution"
+    ],
+    "script": [
+      {
+        "partner": "Heb je gehoord dat parkeren duurder wordt? Wat vind jij ervan?",
+        "partnerEn": "Have you heard that parking is getting more expensive? What do you think?",
+        "expected": [
+          "Volgens mij is dat geen goed idee.",
+          "Ik vind het eigenlijk wel een goed idee."
+        ],
+        "hintEn": "Give your opinion."
+      },
+      {
+        "partner": "O ja? Waarom denk je dat?",
+        "partnerEn": "Oh? Why do you think that?",
+        "expected": [
+          "Omdat veel mensen de auto nodig hebben.",
+          "Omdat er dan minder auto's in de straat staan."
+        ],
+        "hintEn": "Give a reason with omdat."
+      },
+      {
+        "partner": "Maar de straat is nu veel te vol. Daar heb je toch ook last van?",
+        "partnerEn": "But the street is much too full now. That bothers you too, doesn't it?",
+        "expected": [
+          "Daar heb je gelijk in, maar niet iedereen kan fietsen.",
+          "Dat klopt, daarom ben ik voor het plan."
+        ],
+        "hintEn": "Agree partly."
+      },
+      {
+        "partner": "Mijn zoon komt elke zondag met de auto. Moet hij dan betalen?",
+        "partnerEn": "My son comes by car every Sunday. Will he have to pay then?",
+        "expected": [
+          "Dat hangt ervan af hoe de regels zijn.",
+          "Volgens mij moet de gemeente een korting voor bezoek geven."
+        ],
+        "hintEn": "Say it depends, or suggest something."
+      },
+      {
+        "partner": "Heb jij een betere oplossing?",
+        "partnerEn": "Do you have a better solution?",
+        "expected": [
+          "We kunnen het eerst een jaar proberen.",
+          "De gemeente moet een grotere parkeergarage bouwen."
+        ],
+        "hintEn": "Suggest a solution."
+      },
+      {
+        "partner": "Dat is niet zo gek. Zullen we samen naar de bijeenkomst gaan?",
+        "partnerEn": "That is not a bad idea. Shall we go to the meeting together?",
+        "expected": [
+          "Ja, goed idee. Dan kunnen we onze mening geven.",
+          "Graag, tenzij ik moet werken."
+        ],
+        "hintEn": "Accept."
+      }
+    ]
   },
-  {
-   "id": "x60",
-   "kind": "dialogueComplete",
-   "skill": "speaking",
-   "tags": [
-    "wordChoice"
-   ],
-   "prompt": "Agree with Sara.",
-   "lines": [
+  "exercises": [
     {
-     "speaker": "Sara",
-     "nl": "Zonder auto's is het centrum veel veiliger."
+      "id": "x01",
+      "kind": "gapFill",
+      "skill": "grammar",
+      "tags": [
+        "subordinators"
+      ],
+      "prompt": "Fill in: hoewel, zodat or tenzij.",
+      "text": "___ het regent, gaat Sara met de fiets.",
+      "gaps": [
+        [
+          "Hoewel",
+          "Ofschoon"
+        ]
+      ],
+      "en": "Although it is raining, Sara goes by bike."
     },
     {
-     "speaker": "Jij",
-     "nl": "___"
+      "id": "x02",
+      "kind": "gapFill",
+      "skill": "grammar",
+      "tags": [
+        "subordinators"
+      ],
+      "prompt": "Fill in: hoewel, zodat or tenzij.",
+      "text": "Ik zet de wekker vroeg, ___ ik op tijd ben.",
+      "gaps": [
+        [
+          "zodat"
+        ]
+      ],
+      "en": "I set the alarm early so that I am on time."
     },
     {
-     "speaker": "Sara",
-     "nl": "Fijn dat we het eens zijn."
+      "id": "x03",
+      "kind": "gapFill",
+      "skill": "grammar",
+      "tags": [
+        "subordinators"
+      ],
+      "prompt": "Fill in: hoewel, zodat or tenzij.",
+      "text": "We gaan morgen wandelen, ___ het hard regent.",
+      "gaps": [
+        [
+          "tenzij"
+        ]
+      ],
+      "en": "We will go for a walk tomorrow unless it rains hard."
+    },
+    {
+      "id": "x04",
+      "kind": "gapFill",
+      "skill": "grammar",
+      "tags": [
+        "subordinators",
+        "verbFinal"
+      ],
+      "prompt": "Fill in the gap.",
+      "text": "Daan is tegen het plan, terwijl Sara juist voor ___.",
+      "gaps": [
+        [
+          "is"
+        ]
+      ],
+      "en": "Daan is against the plan, whereas Sara is actually for it."
+    },
+    {
+      "id": "x05",
+      "kind": "gapFill",
+      "skill": "grammar",
+      "tags": [
+        "subordinators",
+        "verbFinal"
+      ],
+      "prompt": "Fill in the gap.",
+      "text": "Hoewel de huur hoog ___, willen we hier blijven wonen.",
+      "gaps": [
+        [
+          "is"
+        ]
+      ],
+      "en": "Although the rent is high, we want to keep living here."
+    },
+    {
+      "id": "x06",
+      "kind": "gapFill",
+      "skill": "grammar",
+      "tags": [
+        "discourse"
+      ],
+      "prompt": "Fill in: bovendien, daarom or kortom.",
+      "text": "Het is te duur. ___ duurt de reis veel te lang.",
+      "gaps": [
+        [
+          "Bovendien"
+        ]
+      ],
+      "en": "It is too expensive. Moreover, the journey takes far too long."
+    },
+    {
+      "id": "x07",
+      "kind": "gapFill",
+      "skill": "grammar",
+      "tags": [
+        "discourse"
+      ],
+      "prompt": "Fill in: bovendien, daarom or kortom.",
+      "text": "De bus is vaak te laat. ___ neem ik liever de fiets.",
+      "gaps": [
+        [
+          "Daarom"
+        ]
+      ],
+      "en": "The bus is often late. That is why I prefer the bike."
+    },
+    {
+      "id": "x08",
+      "kind": "gapFill",
+      "skill": "grammar",
+      "tags": [
+        "discourse",
+        "inversion"
+      ],
+      "prompt": "Fill in the gap.",
+      "text": "Toch ___ ik de tegenstanders wel.",
+      "gaps": [
+        [
+          "begrijp",
+          "snap"
+        ]
+      ],
+      "en": "Still, I do understand the opponents."
+    },
+    {
+      "id": "x09",
+      "kind": "gapFill",
+      "skill": "grammar",
+      "tags": [
+        "wordChoice"
+      ],
+      "prompt": "Fill in the gap.",
+      "text": "Ik ben het helemaal met je ___.",
+      "gaps": [
+        [
+          "eens"
+        ]
+      ],
+      "en": "I completely agree with you."
+    },
+    {
+      "id": "x10",
+      "kind": "gapFill",
+      "skill": "grammar",
+      "tags": [
+        "wordChoice"
+      ],
+      "prompt": "Fill in the gap.",
+      "text": "Daar heb je ___ in.",
+      "gaps": [
+        [
+          "gelijk"
+        ]
+      ],
+      "en": "You are right about that."
+    },
+    {
+      "id": "x11",
+      "kind": "gapFill",
+      "skill": "grammar",
+      "tags": [
+        "wordChoice"
+      ],
+      "prompt": "Fill in the gap.",
+      "text": "Het ___ van thuiswerken is dat je geen reistijd hebt.",
+      "gaps": [
+        [
+          "voordeel"
+        ]
+      ],
+      "en": "The advantage of working from home is that you have no travel time."
+    },
+    {
+      "id": "x12",
+      "kind": "gapFill",
+      "skill": "grammar",
+      "tags": [
+        "perfectZijn",
+        "participle"
+      ],
+      "prompt": "Fill in the gap.",
+      "text": "Het aantal fietsers is de laatste jaren sterk ___.",
+      "gaps": [
+        [
+          "toegenomen",
+          "gestegen",
+          "gegroeid"
+        ]
+      ],
+      "en": "The number of cyclists has risen strongly in recent years."
+    },
+    {
+      "id": "x13",
+      "kind": "gapFill",
+      "skill": "grammar",
+      "tags": [
+        "omdatWant",
+        "verbFinal"
+      ],
+      "prompt": "Fill in the gap.",
+      "text": "Ik blijf thuis, omdat ik ziek ___.",
+      "gaps": [
+        [
+          "ben"
+        ]
+      ],
+      "en": "I am staying home because I am ill."
+    },
+    {
+      "id": "x14",
+      "kind": "wordOrder",
+      "skill": "grammar",
+      "tags": [
+        "subordinators",
+        "inversion"
+      ],
+      "prompt": "Put the words in the right order.",
+      "tiles": [
+        "is,",
+        "het",
+        "ik",
+        "duur",
+        "ben",
+        "voor.",
+        "Hoewel",
+        "plan"
+      ],
+      "en": "Although the plan is expensive, I am in favour.",
+      "answers": [
+        "Hoewel het plan duur is, ben ik voor."
+      ]
+    },
+    {
+      "id": "x15",
+      "kind": "wordOrder",
+      "skill": "grammar",
+      "tags": [
+        "subordinators"
+      ],
+      "prompt": "Put the words in the right order.",
+      "tiles": [
+        "zodat",
+        "Ik",
+        "mij",
+        "langzaam,",
+        "begrijpt.",
+        "spreek",
+        "iedereen"
+      ],
+      "en": "I speak slowly so that everyone understands me.",
+      "answers": [
+        "Ik spreek langzaam, zodat iedereen mij begrijpt."
+      ]
+    },
+    {
+      "id": "x16",
+      "kind": "wordOrder",
+      "skill": "grammar",
+      "tags": [
+        "subordinators",
+        "inversion"
+      ],
+      "prompt": "Put the words in the right order.",
+      "tiles": [
+        "Ali",
+        "het",
+        "ik",
+        "nieuws.",
+        "kijkt",
+        "Terwijl",
+        "naar",
+        "kook,"
+      ],
+      "en": "While I am cooking, Ali watches the news.",
+      "answers": [
+        "Terwijl ik kook, kijkt Ali naar het nieuws."
+      ]
+    },
+    {
+      "id": "x17",
+      "kind": "wordOrder",
+      "skill": "grammar",
+      "tags": [
+        "subordinators",
+        "verbFinal"
+      ],
+      "prompt": "Put the words in the right order.",
+      "tiles": [
+        "tenzij",
+        "zeker,",
+        "niet",
+        "trein",
+        "rijdt.",
+        "We",
+        "komen",
+        "de"
+      ],
+      "en": "We are definitely coming unless the train is not running.",
+      "answers": [
+        "We komen zeker, tenzij de trein niet rijdt."
+      ]
+    },
+    {
+      "id": "x18",
+      "kind": "wordOrder",
+      "skill": "grammar",
+      "tags": [
+        "discourse",
+        "inversion"
+      ],
+      "prompt": "Put the words in the right order.",
+      "tiles": [
+        "bus",
+        "te",
+        "Bovendien",
+        "de",
+        "laat.",
+        "is",
+        "vaak"
+      ],
+      "en": "Moreover, the bus is often late.",
+      "answers": [
+        "Bovendien is de bus vaak te laat."
+      ]
+    },
+    {
+      "id": "x19",
+      "kind": "wordOrder",
+      "skill": "grammar",
+      "tags": [
+        "discourse",
+        "inversion"
+      ],
+      "prompt": "Put the words in the right order.",
+      "tiles": [
+        "dat",
+        "mij",
+        "eerlijke",
+        "Volgens",
+        "is",
+        "oplossing.",
+        "geen"
+      ],
+      "en": "I think that is not a fair solution.",
+      "answers": [
+        "Volgens mij is dat geen eerlijke oplossing."
+      ]
+    },
+    {
+      "id": "x20",
+      "kind": "wordOrder",
+      "skill": "grammar",
+      "tags": [
+        "discourse",
+        "inversion"
+      ],
+      "prompt": "Put the words in the right order.",
+      "tiles": [
+        "verbieden.",
+        "de",
+        "wil",
+        "Daarom",
+        "gemeente",
+        "auto's"
+      ],
+      "en": "That is why the municipality wants to ban cars.",
+      "answers": [
+        "Daarom wil de gemeente auto's verbieden."
+      ]
+    },
+    {
+      "id": "x21",
+      "kind": "wordOrder",
+      "skill": "grammar",
+      "tags": [
+        "wordChoice"
+      ],
+      "prompt": "Put the words in the right order.",
+      "tiles": [
+        "niet",
+        "het",
+        "met",
+        "eens.",
+        "jou",
+        "Ik",
+        "ben"
+      ],
+      "en": "I do not agree with you.",
+      "answers": [
+        "Ik ben het niet met jou eens.",
+        "Ik ben het met jou niet eens."
+      ]
+    },
+    {
+      "id": "x22",
+      "kind": "wordOrder",
+      "skill": "grammar",
+      "tags": [
+        "questions",
+        "separable"
+      ],
+      "prompt": "Put the words in the right order.",
+      "tiles": [
+        "in?",
+        "maatregel",
+        "Wanneer",
+        "voeren",
+        "de",
+        "ze"
+      ],
+      "en": "When will they introduce the measure?",
+      "answers": [
+        "Wanneer voeren ze de maatregel in?"
+      ]
+    },
+    {
+      "id": "x23",
+      "kind": "wordOrder",
+      "skill": "grammar",
+      "tags": [
+        "perfectHebben"
+      ],
+      "prompt": "Put the words in the right order.",
+      "tiles": [
+        "overtuigd.",
+        "mij",
+        "Je",
+        "hebt",
+        "nog",
+        "niet"
+      ],
+      "en": "You have not convinced me yet.",
+      "answers": [
+        "Je hebt mij nog niet overtuigd."
+      ]
+    },
+    {
+      "id": "x24",
+      "kind": "conjugate",
+      "skill": "grammar",
+      "tags": [
+        "presentTense"
+      ],
+      "prompt": "Fill in the present form of \"vinden\".",
+      "verb": "vinden",
+      "subject": "jij",
+      "tense": "present",
+      "sentence": "Wat ___ jij van dit voorstel?",
+      "answers": [
+        "vind"
+      ]
+    },
+    {
+      "id": "x25",
+      "kind": "conjugate",
+      "skill": "grammar",
+      "tags": [
+        "separable",
+        "perfectHebben"
+      ],
+      "prompt": "Give both parts of the perfect of \"invoeren\".",
+      "verb": "invoeren",
+      "subject": "de gemeente",
+      "tense": "perfect",
+      "sentence": "De gemeente ___ een nieuwe regel ___.",
+      "answers": [
+        "heeft ingevoerd"
+      ]
+    },
+    {
+      "id": "x26",
+      "kind": "conjugate",
+      "skill": "grammar",
+      "tags": [
+        "perfectZijn",
+        "participle"
+      ],
+      "prompt": "Give the perfect of \"toenemen\" (auxiliary + participle).",
+      "verb": "toenemen",
+      "subject": "de overlast",
+      "tense": "perfect",
+      "sentence": "De overlast ___.",
+      "answers": [
+        "is toegenomen"
+      ]
+    },
+    {
+      "id": "x27",
+      "kind": "conjugate",
+      "skill": "grammar",
+      "tags": [
+        "imperfect"
+      ],
+      "prompt": "Fill in the imperfect form of \"verbieden\".",
+      "verb": "verbieden",
+      "subject": "de gemeente",
+      "tense": "imperfect",
+      "sentence": "Vorig jaar ___ de gemeente het vuurwerk.",
+      "answers": [
+        "verbood"
+      ]
+    },
+    {
+      "id": "x28",
+      "kind": "conjugate",
+      "skill": "grammar",
+      "tags": [
+        "separable",
+        "imperfect"
+      ],
+      "prompt": "Give the past tense of \"toegeven\" (both parts).",
+      "verb": "toegeven",
+      "subject": "hij",
+      "tense": "imperfect",
+      "sentence": "Na een uur ___ hij ___ dat ik gelijk had.",
+      "answers": [
+        "gaf toe"
+      ]
+    },
+    {
+      "id": "x29",
+      "kind": "translate",
+      "skill": "writing",
+      "tags": [
+        "wordChoice"
+      ],
+      "prompt": "Translate into Dutch.",
+      "en": "I agree with you.",
+      "answers": [
+        "Ik ben het met je eens.",
+        "Ik ben het met jou eens.",
+        "Ik ben het eens met je.",
+        "Ik ben het eens met jou.",
+        "Ik ben het met u eens.",
+        "Ik ben het eens met u."
+      ]
+    },
+    {
+      "id": "x30",
+      "kind": "translate",
+      "skill": "writing",
+      "tags": [
+        "wordChoice"
+      ],
+      "prompt": "Translate into Dutch.",
+      "en": "You are right. (informal, one person)",
+      "answers": [
+        "Je hebt gelijk.",
+        "Jij hebt gelijk."
+      ]
+    },
+    {
+      "id": "x31",
+      "kind": "translate",
+      "skill": "writing",
+      "tags": [
+        "subordinators",
+        "inversion"
+      ],
+      "prompt": "Translate into Dutch.",
+      "en": "Although it is expensive, I buy it. (use \"hoewel\" first)",
+      "answers": [
+        "Hoewel het duur is, koop ik het.",
+        "Hoewel hij duur is, koop ik hem.",
+        "Hoewel het duur is, koop ik het toch."
+      ]
+    },
+    {
+      "id": "x32",
+      "kind": "translate",
+      "skill": "writing",
+      "tags": [
+        "discourse",
+        "inversion"
+      ],
+      "prompt": "Translate into Dutch.",
+      "en": "That is why I am against the plan. (start with \"Daarom\")",
+      "answers": [
+        "Daarom ben ik tegen het plan.",
+        "Daarom ben ik tegen dat plan."
+      ]
+    },
+    {
+      "id": "x33",
+      "kind": "translate",
+      "skill": "writing",
+      "tags": [
+        "questions"
+      ],
+      "prompt": "Translate into Dutch.",
+      "en": "What do you think of it? (informal, one person; use \"ervan\")",
+      "answers": [
+        "Wat vind je ervan?",
+        "Wat vind jij ervan?",
+        "Wat denk je ervan?",
+        "Wat denk jij ervan?"
+      ]
+    },
+    {
+      "id": "x34",
+      "kind": "translate",
+      "skill": "writing",
+      "tags": [
+        "subordinators"
+      ],
+      "prompt": "Translate into Dutch.",
+      "en": "I work at home so that I can cook. (use \"zodat\")",
+      "answers": [
+        "Ik werk thuis, zodat ik kan koken.",
+        "Ik werk thuis zodat ik kan koken.",
+        "Ik werk thuis, zodat ik koken kan.",
+        "Ik werk thuis zodat ik koken kan."
+      ]
+    },
+    {
+      "id": "x35",
+      "kind": "translate",
+      "skill": "writing",
+      "tags": [
+        "wordChoice"
+      ],
+      "prompt": "Translate into Dutch.",
+      "en": "That depends.",
+      "answers": [
+        "Dat hangt ervan af.",
+        "Dat ligt eraan.",
+        "Dat hangt er van af.",
+        "Dat ligt er aan.",
+        "Het hangt ervan af.",
+        "Het ligt eraan."
+      ]
+    },
+    {
+      "id": "x36",
+      "kind": "transform",
+      "skill": "grammar",
+      "tags": [
+        "subordinators",
+        "inversion"
+      ],
+      "prompt": "Join with \"hoewel\". Start with Hoewel.",
+      "source": "Het regent. Ik ga fietsen.",
+      "answers": [
+        "Hoewel het regent, ga ik fietsen.",
+        "Hoewel het regent, ga ik toch fietsen."
+      ]
+    },
+    {
+      "id": "x37",
+      "kind": "transform",
+      "skill": "grammar",
+      "tags": [
+        "subordinators"
+      ],
+      "prompt": "Join with \"zodat\".",
+      "source": "Ik neem de vroege trein. Ik ben op tijd.",
+      "answers": [
+        "Ik neem de vroege trein, zodat ik op tijd ben.",
+        "Ik neem de vroege trein zodat ik op tijd ben."
+      ]
+    },
+    {
+      "id": "x38",
+      "kind": "transform",
+      "skill": "grammar",
+      "tags": [
+        "subordinators"
+      ],
+      "prompt": "Join with \"terwijl\". Keep the order of the two ideas.",
+      "source": "Daan werkt op kantoor. Sara werkt thuis.",
+      "answers": [
+        "Daan werkt op kantoor, terwijl Sara thuis werkt.",
+        "Daan werkt op kantoor terwijl Sara thuis werkt."
+      ]
+    },
+    {
+      "id": "x39",
+      "kind": "transform",
+      "skill": "grammar",
+      "tags": [
+        "discourse",
+        "inversion"
+      ],
+      "prompt": "Start the second sentence with \"Daarom\".",
+      "source": "De lucht is vies. Ik ben voor het plan.",
+      "answers": [
+        "De lucht is vies. Daarom ben ik voor het plan."
+      ]
+    },
+    {
+      "id": "x40",
+      "kind": "transform",
+      "skill": "grammar",
+      "tags": [
+        "subordinators",
+        "inversion"
+      ],
+      "prompt": "Put the \"hoewel\" clause first.",
+      "source": "Ik koop de jas, hoewel hij duur is.",
+      "answers": [
+        "Hoewel hij duur is, koop ik de jas.",
+        "Hoewel de jas duur is, koop ik hem."
+      ]
+    },
+    {
+      "id": "x41",
+      "kind": "errorSpot",
+      "skill": "grammar",
+      "tags": [
+        "subordinators",
+        "inversion"
+      ],
+      "prompt": "One thing is wrong. Write the whole sentence correctly.",
+      "sentence": "Hoewel het koud is, we zitten buiten.",
+      "wrong": "we zitten",
+      "answers": [
+        "Hoewel het koud is, zitten we buiten."
+      ],
+      "why": "The hoewel clause takes position 1, so the verb comes before the subject."
+    },
+    {
+      "id": "x42",
+      "kind": "errorSpot",
+      "skill": "grammar",
+      "tags": [
+        "subordinators",
+        "verbFinal"
+      ],
+      "prompt": "One thing is wrong. Write the whole sentence correctly.",
+      "sentence": "Ik ga nu weg, zodat ik ben niet te laat.",
+      "wrong": "ik ben niet te laat",
+      "answers": [
+        "Ik ga nu weg, zodat ik niet te laat ben."
+      ],
+      "why": "After zodat the verb goes to the end."
+    },
+    {
+      "id": "x43",
+      "kind": "errorSpot",
+      "skill": "grammar",
+      "tags": [
+        "discourse",
+        "inversion"
+      ],
+      "prompt": "One thing is wrong. Write the whole sentence correctly.",
+      "sentence": "Daarom de winkels willen geen verbod.",
+      "wrong": "de winkels willen",
+      "answers": [
+        "Daarom willen de winkels geen verbod."
+      ],
+      "why": "After daarom the verb comes second."
+    },
+    {
+      "id": "x44",
+      "kind": "errorSpot",
+      "skill": "grammar",
+      "tags": [
+        "discourse"
+      ],
+      "prompt": "One thing is wrong. Write the whole sentence correctly.",
+      "sentence": "Volgens mij het is een slecht idee.",
+      "wrong": "het is",
+      "answers": [
+        "Volgens mij is het een slecht idee."
+      ],
+      "why": "\"Volgens mij\" fills position 1, so \"is\" comes next."
+    },
+    {
+      "id": "x45",
+      "kind": "errorSpot",
+      "skill": "grammar",
+      "tags": [
+        "article"
+      ],
+      "prompt": "One thing is wrong. Write the whole sentence correctly.",
+      "sentence": "Het discussie duurde twee uur.",
+      "wrong": "Het discussie",
+      "answers": [
+        "De discussie duurde twee uur."
+      ],
+      "why": "Words ending in -ie such as discussie are de-words."
+    },
+    {
+      "id": "x46",
+      "kind": "multipleChoice",
+      "skill": "reading",
+      "tags": [
+        "wordChoice"
+      ],
+      "prompt": "Choose the best answer.",
+      "question": "Which sentence is a polite way to disagree?",
+      "options": [
+        "Daar ben ik het niet helemaal mee eens.",
+        "Jij praat onzin.",
+        "Hou nou eens op."
+      ],
+      "correct": 0
+    },
+    {
+      "id": "x47",
+      "kind": "multipleChoice",
+      "skill": "reading",
+      "tags": [
+        "discourse"
+      ],
+      "prompt": "Choose the best answer.",
+      "question": "Which word introduces a conclusion?",
+      "options": [
+        "bovendien",
+        "kortom",
+        "terwijl"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "x48",
+      "kind": "multipleChoice",
+      "skill": "reading",
+      "tags": [
+        "wordChoice"
+      ],
+      "prompt": "Choose the best answer.",
+      "question": "\"De winkels moeten bereikbaar blijven.\" What does this mean?",
+      "options": [
+        "People must be able to get to the shops.",
+        "The shops must stay cheap.",
+        "The shops must stay open at night."
+      ],
+      "correct": 0
+    },
+    {
+      "id": "x49",
+      "kind": "multipleChoice",
+      "skill": "reading",
+      "tags": [
+        "subordinators"
+      ],
+      "prompt": "Choose the best answer.",
+      "question": "\"We gaan niet, tenzij jij meegaat.\" When will we go?",
+      "options": [
+        "Only if you come along",
+        "Only if you stay at home",
+        "We will go anyway"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "x50",
+      "kind": "dictation",
+      "skill": "listening",
+      "tags": [
+        "subordinators"
+      ],
+      "prompt": "Listen and type what you hear.",
+      "audioText": "Hoewel het plan goed is, kost het veel geld.",
+      "answers": [
+        "Hoewel het plan goed is, kost het veel geld."
+      ]
+    },
+    {
+      "id": "x51",
+      "kind": "dictation",
+      "skill": "listening",
+      "tags": [
+        "discourse"
+      ],
+      "prompt": "Listen and type what you hear.",
+      "audioText": "Bovendien wordt het centrum veel rustiger.",
+      "answers": [
+        "Bovendien wordt het centrum veel rustiger."
+      ]
+    },
+    {
+      "id": "x52",
+      "kind": "dictation",
+      "skill": "listening",
+      "tags": [
+        "wordChoice"
+      ],
+      "prompt": "Listen and type what you hear.",
+      "audioText": "Daar ben ik het niet mee eens.",
+      "answers": [
+        "Daar ben ik het niet mee eens."
+      ]
+    },
+    {
+      "id": "x53",
+      "kind": "dictation",
+      "skill": "listening",
+      "tags": [
+        "subordinators"
+      ],
+      "prompt": "Listen and type what you hear.",
+      "audioText": "We proberen het een jaar, zodat we de gevolgen kunnen zien.",
+      "answers": [
+        "We proberen het een jaar, zodat we de gevolgen kunnen zien.",
+        "We proberen het 1 jaar, zodat we de gevolgen kunnen zien."
+      ]
+    },
+    {
+      "id": "x54",
+      "kind": "listenChoose",
+      "skill": "listening",
+      "tags": [
+        "wordChoice"
+      ],
+      "prompt": "Listen and answer the question.",
+      "audioText": "Ik begrijp je argument, maar ik ben toch tegen.",
+      "question": "What is the speaker's position?",
+      "options": [
+        "Against",
+        "In favour",
+        "No opinion"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "x55",
+      "kind": "listenChoose",
+      "skill": "listening",
+      "tags": [
+        "subordinators"
+      ],
+      "prompt": "Listen and answer the question.",
+      "audioText": "Mijn man wil verhuizen, terwijl ik juist in de stad wil blijven.",
+      "question": "Who wants to stay in the city?",
+      "options": [
+        "The speaker",
+        "The speaker's husband",
+        "Both"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "x56",
+      "kind": "listenChoose",
+      "skill": "listening",
+      "tags": [
+        "discourse"
+      ],
+      "prompt": "Listen and answer the question.",
+      "audioText": "De bus is goedkoop. Hij komt echter maar één keer per uur.",
+      "question": "What is the disadvantage of the bus?",
+      "options": [
+        "It is expensive",
+        "It only comes once an hour",
+        "It is always full"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "x57",
+      "kind": "listenChoose",
+      "skill": "listening",
+      "tags": [
+        "subordinators"
+      ],
+      "prompt": "Listen and answer the question.",
+      "audioText": "We eten in de tuin, tenzij het te koud wordt.",
+      "question": "When will they eat inside?",
+      "options": [
+        "If it gets too cold",
+        "Always",
+        "Only at the weekend"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "x58",
+      "kind": "dialogueComplete",
+      "skill": "speaking",
+      "tags": [
+        "wordChoice"
+      ],
+      "prompt": "Disagree politely.",
+      "lines": [
+        {
+          "speaker": "Marieke",
+          "nl": "Ik vind dat de winkels op zondag dicht moeten zijn."
+        },
+        {
+          "speaker": "Jij",
+          "nl": "___"
+        },
+        {
+          "speaker": "Marieke",
+          "nl": "O, waarom niet?"
+        }
+      ],
+      "gapIndex": 1,
+      "answers": [
+        "Daar ben ik het niet mee eens.",
+        "Ik ben het niet met je eens.",
+        "Dat vind ik niet.",
+        "Ik ben het niet met u eens.",
+        "Daar ben ik het niet helemaal mee eens."
+      ]
+    },
+    {
+      "id": "x59",
+      "kind": "dialogueComplete",
+      "skill": "speaking",
+      "tags": [
+        "questions"
+      ],
+      "prompt": "Ask for Daan's opinion about the plan.",
+      "lines": [
+        {
+          "speaker": "Jij",
+          "nl": "___"
+        },
+        {
+          "speaker": "Daan",
+          "nl": "Ik vind het een prima plan."
+        },
+        {
+          "speaker": "Jij",
+          "nl": "Echt waar? Ik niet."
+        }
+      ],
+      "gapIndex": 0,
+      "answers": [
+        "Wat vind jij van het plan?",
+        "Wat vind je van het plan?",
+        "Wat denk je van het plan?",
+        "Wat denk jij van het plan?",
+        "Wat vind jij van dat plan?",
+        "Wat vind je van dat plan?",
+        "Wat vind jij ervan?",
+        "Wat vind je ervan?"
+      ]
+    },
+    {
+      "id": "x60",
+      "kind": "dialogueComplete",
+      "skill": "speaking",
+      "tags": [
+        "wordChoice"
+      ],
+      "prompt": "Agree with Sara.",
+      "lines": [
+        {
+          "speaker": "Sara",
+          "nl": "Zonder auto's is het centrum veel veiliger."
+        },
+        {
+          "speaker": "Jij",
+          "nl": "___"
+        },
+        {
+          "speaker": "Sara",
+          "nl": "Fijn dat we het eens zijn."
+        }
+      ],
+      "gapIndex": 1,
+      "answers": [
+        "Daar heb je gelijk in.",
+        "Daar ben ik het mee eens.",
+        "Ik ben het met je eens.",
+        "Je hebt gelijk.",
+        "Dat ben ik met je eens."
+      ]
+    },
+    {
+      "id": "x61",
+      "kind": "shadowing",
+      "skill": "speaking",
+      "tags": [
+        "subordinators"
+      ],
+      "prompt": "Listen, repeat aloud and compare.",
+      "text": "Hoewel ik je begrijp, ben ik het niet met je eens.",
+      "en": "Although I understand you, I do not agree with you.",
+      "focus": "Short pause at the comma; stress on \"niet\"."
+    },
+    {
+      "id": "x62",
+      "kind": "shadowing",
+      "skill": "speaking",
+      "tags": [
+        "discourse"
+      ],
+      "prompt": "Listen, repeat aloud and compare.",
+      "text": "Aan de ene kant is het handig, aan de andere kant is het duur.",
+      "en": "On the one hand it is handy, on the other hand it is expensive.",
+      "focus": "Stress \"ene\" and \"andere\" to show the contrast."
+    },
+    {
+      "id": "x63",
+      "kind": "shadowing",
+      "skill": "speaking",
+      "tags": [
+        "wordChoice"
+      ],
+      "prompt": "Listen, repeat aloud and compare.",
+      "text": "Eerlijk gezegd vind ik dat een heel redelijk voorstel.",
+      "en": "Honestly, I find that a very reasonable proposal.",
+      "focus": "The ij in the ending \"-lijk\" of \"eerlijk\" sounds like a weak 'uh'; the g in \"gezegd\" is a throat sound."
+    },
+    {
+      "id": "x64",
+      "kind": "minimalPair",
+      "skill": "listening",
+      "tags": [
+        "pronunciation"
+      ],
+      "prompt": "Which word do you hear?",
+      "pair": [
+        "zin",
+        "zien"
+      ],
+      "say": 1,
+      "focus": "Short i against long ie."
+    },
+    {
+      "id": "x65",
+      "kind": "minimalPair",
+      "skill": "listening",
+      "tags": [
+        "pronunciation"
+      ],
+      "prompt": "Which word do you hear?",
+      "pair": [
+        "vak",
+        "vaak"
+      ],
+      "say": 0,
+      "focus": "Short a against long aa."
+    },
+    {
+      "id": "x66",
+      "kind": "minimalPair",
+      "skill": "listening",
+      "tags": [
+        "pronunciation"
+      ],
+      "prompt": "Which word do you hear?",
+      "pair": [
+        "kus",
+        "keus"
+      ],
+      "say": 1,
+      "focus": "Short u against eu; Persian has neither."
+    },
+    {
+      "id": "x67",
+      "kind": "speakAnswer",
+      "skill": "speaking",
+      "tags": [
+        "subordinators",
+        "discourse"
+      ],
+      "prompt": "Answer aloud in a full sentence.",
+      "question": "Wat vind jij van thuiswerken?",
+      "questionEn": "What do you think of working from home?",
+      "answers": [
+        "Volgens mij is thuiswerken handig, hoewel je je collega's minder ziet.",
+        "Ik vind thuiswerken fijn, omdat ik dan niet hoef te reizen."
+      ]
+    },
+    {
+      "id": "x68",
+      "kind": "speakAnswer",
+      "skill": "speaking",
+      "tags": [
+        "discourse"
+      ],
+      "prompt": "Answer aloud in a full sentence.",
+      "question": "Ben jij voor of tegen een binnenstad zonder auto's?",
+      "questionEn": "Are you for or against a city centre without cars?",
+      "answers": [
+        "Ik ben voor, want het is dan veel rustiger.",
+        "Ik ben tegen, omdat de winkels dan klanten verliezen."
+      ]
+    },
+    {
+      "id": "x69",
+      "kind": "speakAnswer",
+      "skill": "speaking",
+      "tags": [
+        "subordinators"
+      ],
+      "prompt": "Answer aloud in a full sentence.",
+      "question": "Wat is een voordeel en een nadeel van fietsen in Nederland?",
+      "questionEn": "What is one advantage and one disadvantage of cycling in the Netherlands?",
+      "answers": [
+        "Een voordeel is dat het gezond is. Een nadeel is dat je nat wordt als het regent.",
+        "Fietsen is goedkoop, terwijl de auto duur is. Het nadeel is dat het vaak regent."
+      ]
     }
-   ],
-   "gapIndex": 1,
-   "answers": [
-    "Daar heb je gelijk in.",
-    "Daar ben ik het mee eens.",
-    "Ik ben het met je eens.",
-    "Je hebt gelijk."
-   ]
-  },
-  {
-   "id": "x61",
-   "kind": "shadowing",
-   "skill": "speaking",
-   "tags": [
-    "subordinators"
-   ],
-   "prompt": "Listen, repeat aloud and compare.",
-   "text": "Hoewel ik je begrijp, ben ik het niet met je eens.",
-   "en": "Although I understand you, I do not agree with you.",
-   "focus": "Short pause at the comma; stress on \"niet\"."
-  },
-  {
-   "id": "x62",
-   "kind": "shadowing",
-   "skill": "speaking",
-   "tags": [
-    "discourse"
-   ],
-   "prompt": "Listen, repeat aloud and compare.",
-   "text": "Aan de ene kant is het handig, aan de andere kant is het duur.",
-   "en": "On the one hand it is handy, on the other hand it is expensive.",
-   "focus": "Stress \"ene\" and \"andere\" to show the contrast."
-  },
-  {
-   "id": "x63",
-   "kind": "shadowing",
-   "skill": "speaking",
-   "tags": [
-    "wordChoice"
-   ],
-   "prompt": "Listen, repeat aloud and compare.",
-   "text": "Eerlijk gezegd vind ik dat een heel redelijk voorstel.",
-   "en": "Honestly, I find that a very reasonable proposal.",
-   "focus": "The diphthong ij in \"eerlijk\" is weak; g in \"gezegd\" is a soft throat sound."
-  },
-  {
-   "id": "x64",
-   "kind": "minimalPair",
-   "skill": "listening",
-   "tags": [
-    "pronunciation"
-   ],
-   "prompt": "Which word do you hear?",
-   "pair": [
-    "zin",
-    "zien"
-   ],
-   "say": 1,
-   "focus": "Short i against long ie."
-  },
-  {
-   "id": "x65",
-   "kind": "minimalPair",
-   "skill": "listening",
-   "tags": [
-    "pronunciation"
-   ],
-   "prompt": "Which word do you hear?",
-   "pair": [
-    "vak",
-    "vaak"
-   ],
-   "say": 0,
-   "focus": "Short a against long aa."
-  },
-  {
-   "id": "x66",
-   "kind": "minimalPair",
-   "skill": "listening",
-   "tags": [
-    "pronunciation"
-   ],
-   "prompt": "Which word do you hear?",
-   "pair": [
-    "kus",
-    "keus"
-   ],
-   "say": 1,
-   "focus": "Short u against eu; Persian has neither."
-  },
-  {
-   "id": "x67",
-   "kind": "speakAnswer",
-   "skill": "speaking",
-   "tags": [
-    "subordinators",
-    "discourse"
-   ],
-   "prompt": "Answer aloud in a full sentence.",
-   "question": "Wat vind jij van thuiswerken?",
-   "questionEn": "What do you think of working from home?",
-   "answers": [
-    "Volgens mij is thuiswerken handig, hoewel je je collega's minder ziet.",
-    "Ik vind thuiswerken fijn, omdat ik dan niet hoef te reizen."
-   ]
-  },
-  {
-   "id": "x68",
-   "kind": "speakAnswer",
-   "skill": "speaking",
-   "tags": [
-    "discourse"
-   ],
-   "prompt": "Answer aloud in a full sentence.",
-   "question": "Ben jij voor of tegen een binnenstad zonder auto's?",
-   "questionEn": "Are you for or against a city centre without cars?",
-   "answers": [
-    "Ik ben voor, want het is dan veel rustiger.",
-    "Ik ben tegen, omdat de winkels dan klanten verliezen."
-   ]
-  },
-  {
-   "id": "x69",
-   "kind": "speakAnswer",
-   "skill": "speaking",
-   "tags": [
-    "subordinators"
-   ],
-   "prompt": "Answer aloud in a full sentence.",
-   "question": "Wat is een voordeel en een nadeel van fietsen in Nederland?",
-   "questionEn": "What is one advantage and one disadvantage of cycling in the Netherlands?",
-   "answers": [
-    "Een voordeel is dat het gezond is. Een nadeel is dat je nat wordt als het regent.",
-    "Fietsen is goedkoop, terwijl de auto duur is. Het nadeel is dat het vaak regent."
-   ]
-  }
- ],
- "unitTest": [
-  "x01",
-  "x03",
-  "x07",
-  "x09",
-  "x14",
-  "x18",
-  "x26",
-  "x29",
-  "x31",
-  "x36",
-  "x39",
-  "x41",
-  "x43",
-  "x47",
-  "x49",
-  "x50",
-  "x54",
-  "x56",
-  "x58",
-  "x62",
-  "x67"
- ],
- "lessons": [
-  {
-   "id": "les-1",
-   "type": "dialogue",
-   "title": "A debate at lunch",
-   "estMinutes": 12,
-   "steps": [
-    "d-main"
-   ]
-  },
-  {
-   "id": "les-2",
-   "type": "words",
-   "title": "Words for opinions",
-   "estMinutes": 12,
-   "steps": [
-    "x09",
-    "x10",
-    "x11",
-    "x20",
-    "x21",
-    "x46",
-    "x47"
-   ]
-  },
-  {
-   "id": "les-3",
-   "type": "grammar",
-   "title": "Linking your arguments",
-   "estMinutes": 15,
-   "steps": [
-    "g-subord",
-    "g-discourse",
+  ],
+  "unitTest": [
     "x01",
-    "x02",
     "x03",
-    "x04",
-    "x05",
-    "x06",
     "x07",
-    "x08",
+    "x09",
     "x14",
-    "x15",
-    "x16",
-    "x17",
     "x18",
-    "x19",
-    "x24",
-    "x25",
     "x26",
+    "x29",
+    "x31",
     "x36",
-    "x37",
-    "x38",
     "x39",
     "x41",
-    "x42",
     "x43",
-    "x44"
-   ]
-  },
-  {
-   "id": "les-4",
-   "type": "readListen",
-   "title": "Read and listen: two views",
-   "estMinutes": 15,
-   "steps": [
-    "r-column",
-    "r-reactie",
-    "x48",
+    "x47",
     "x49",
     "x50",
-    "x51",
-    "x52",
     "x54",
-    "x55",
-    "x56"
-   ]
-  },
-  {
-   "id": "les-5",
-   "type": "write",
-   "title": "Write your reaction",
-   "estMinutes": 15,
-   "steps": [
-    "w-reactie",
-    "x29",
-    "x30",
-    "x31",
-    "x32",
-    "x33",
-    "x34",
-    "x35"
-   ]
-  },
-  {
-   "id": "les-6",
-   "type": "speak",
-   "title": "Speak your mind",
-   "estMinutes": 12,
-   "steps": [
-    "rp-debate",
+    "x56",
     "x58",
-    "x59",
-    "x60",
-    "x61",
     "x62",
-    "x63",
-    "x64",
-    "x65",
-    "x67",
-    "x68"
-   ]
-  },
-  {
-   "id": "les-7",
-   "type": "review",
-   "title": "Review",
-   "estMinutes": 12,
-   "steps": [
-    "x12",
-    "x13",
-    "x22",
-    "x23",
-    "x27",
-    "x28",
-    "x40",
-    "x45",
-    "x53",
-    "x57",
-    "x66",
-    "x69"
-   ]
-  }
- ],
- "faNotes": [
-  {
-   "topic": "hoewel without maar",
-   "note": "Persian often pairs اگرچه with ولی. Dutch uses only one linker: Hoewel het duur is, koop ik het."
-  },
-  {
-   "topic": "eu and u",
-   "note": "keus and kus: eu is long with rounded lips; short u is relaxed. Persian has neither, so listen before you speak."
-  }
- ]
+    "x67"
+  ],
+  "lessons": [
+    {
+      "id": "les-1",
+      "type": "dialogue",
+      "title": "A debate at lunch",
+      "estMinutes": 12,
+      "steps": [
+        "d-main"
+      ]
+    },
+    {
+      "id": "les-2",
+      "type": "words",
+      "title": "Words for opinions",
+      "estMinutes": 12,
+      "steps": [
+        "x09",
+        "x10",
+        "x11",
+        "x20",
+        "x21",
+        "x46",
+        "x47"
+      ]
+    },
+    {
+      "id": "les-3",
+      "type": "grammar",
+      "title": "Linking your arguments",
+      "estMinutes": 15,
+      "steps": [
+        "g-subord",
+        "g-discourse",
+        "x01",
+        "x02",
+        "x03",
+        "x04",
+        "x05",
+        "x06",
+        "x07",
+        "x08",
+        "x14",
+        "x15",
+        "x16",
+        "x17",
+        "x18",
+        "x19",
+        "x24",
+        "x25",
+        "x26",
+        "x36",
+        "x37",
+        "x38",
+        "x39",
+        "x41",
+        "x42",
+        "x43",
+        "x44"
+      ]
+    },
+    {
+      "id": "les-4",
+      "type": "readListen",
+      "title": "Read and listen: two views",
+      "estMinutes": 15,
+      "steps": [
+        "r-column",
+        "r-reactie",
+        "x48",
+        "x49",
+        "x50",
+        "x51",
+        "x52",
+        "x54",
+        "x55",
+        "x56"
+      ]
+    },
+    {
+      "id": "les-5",
+      "type": "write",
+      "title": "Write your reaction",
+      "estMinutes": 15,
+      "steps": [
+        "w-reactie",
+        "x29",
+        "x30",
+        "x31",
+        "x32",
+        "x33",
+        "x34",
+        "x35"
+      ]
+    },
+    {
+      "id": "les-6",
+      "type": "speak",
+      "title": "Speak your mind",
+      "estMinutes": 12,
+      "steps": [
+        "rp-debate",
+        "x58",
+        "x59",
+        "x60",
+        "x61",
+        "x62",
+        "x63",
+        "x64",
+        "x65",
+        "x67",
+        "x68"
+      ]
+    },
+    {
+      "id": "les-7",
+      "type": "review",
+      "title": "Review",
+      "estMinutes": 12,
+      "steps": [
+        "x12",
+        "x13",
+        "x22",
+        "x23",
+        "x27",
+        "x28",
+        "x40",
+        "x45",
+        "x53",
+        "x57",
+        "x66",
+        "x69"
+      ]
+    }
+  ],
+  "faNotes": [
+    {
+      "topic": "hoewel without maar",
+      "note": "Persian often pairs اگرچه with ولی. Dutch uses only one linker: Hoewel het duur is, koop ik het."
+    },
+    {
+      "topic": "eu and u",
+      "note": "keus and kus: eu is long with rounded lips; short u is relaxed. Persian has neither, so listen before you speak."
+    }
+  ]
 }

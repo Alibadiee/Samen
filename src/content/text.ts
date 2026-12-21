@@ -9,9 +9,10 @@ export function normalizeAnswer(s: string): string {
     .toLowerCase()
     .replace(/[’‘]/g, "'")
     .replace(/[“”]/g, '"')
+    // Commas, quotes and end punctuation don't decide correctness: learners often leave them out.
+    .replace(/[,;:"]/g, ' ')
+    .replace(/[.!?]+(\s|$)/g, ' ')
     .replace(/\s+/g, ' ')
-    .replace(/\s*([,.!?;:])\s*/g, '$1 ')
-    .replace(/[.!?]+\s*$/, '')
     .trim();
 }
 

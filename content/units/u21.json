@@ -231,7 +231,7 @@
     "present3": "vraagt zich af",
     "pastSg": "vroeg zich af",
     "pastPl": "vroegen zich af",
-    "participle": "zich afgevraagd",
+    "participle": "afgevraagd",
     "aux": "hebben",
     "separablePrefix": "af",
     "reflexive": true,
@@ -581,7 +581,7 @@
     {
      "wrong": "Ze zei dat ik ben ziek.",
      "right": "Ze zei dat ze ziek was.",
-     "why": "Change the pronoun to the speaker’s and put the verb at the end."
+     "why": "Change the pronoun to your own point of view and put the verb at the end."
     }
    ],
    "fa": "Persian also reports speech with که, but in Dutch the verb of the dat-clause must go to the end."
@@ -1059,7 +1059,8 @@
     "Ja, ik heb gehoord dat de bussen wel rijden.",
     "Ja, op de radio zeiden ze dat de bussen wel rijden.",
     "Ja, ik hoorde dat de bussen gewoon rijden.",
-    "Ja, ze zeiden dat de bussen gewoon rijden."
+    "Ja, ze zeiden dat de bussen gewoon rijden.",
+    "Ja, ik heb op de radio gehoord dat de bussen wel rijden."
    ]
   },
   {
@@ -1304,7 +1305,8 @@
    "prompt": "Start with \"Weet jij\".",
    "source": "Waarom staken ze?",
    "answers": [
-    "Weet jij waarom ze staken?"
+    "Weet jij waarom ze staken?",
+    "Weet jij waarom zij staken?"
    ]
   },
   {
@@ -1777,7 +1779,9 @@
     "Volgens de krant gaat het stormen.",
     "Volgens de krant komt er een storm.",
     "In de krant staat dat er een storm komt.",
-    "In de krant staat dat het gaat stormen."
+    "In de krant staat dat het gaat stormen.",
+    "Er staat dat er een storm wordt verwacht.",
+    "Volgens de krant wordt er een storm verwacht."
    ]
   },
   {
@@ -1841,7 +1845,9 @@
    "answers": [
     "Weet je wanneer de uitzending begint?",
     "Weet jij wanneer de uitzending begint?",
-    "Weet u wanneer de uitzending begint?"
+    "Weet u wanneer de uitzending begint?",
+    "Weet je wanneer de uitzending start?",
+    "Weet u wanneer de uitzending start?"
    ]
   },
   {

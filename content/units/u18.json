@@ -1206,7 +1206,8 @@
    ],
    "en": "Apply the ointment twice a day.",
    "answers": [
-    "Smeer de zalf twee keer per dag."
+    "Smeer de zalf twee keer per dag.",
+    "Smeer twee keer per dag de zalf."
    ]
   },
   {
@@ -1348,7 +1349,8 @@
     [
      "Wanneer"
     ]
-   ]
+   ],
+   "hint": "asking about the time: when"
   },
   {
    "id": "x21",
@@ -1443,7 +1445,8 @@
    ],
    "en": "I'll call as soon as I have the result.",
    "answers": [
-    "Ik bel zodra ik de uitslag heb."
+    "Ik bel zodra ik de uitslag heb.",
+    "Zodra ik de uitslag heb, bel ik."
    ]
   },
   {
@@ -1631,7 +1634,8 @@
    "sentence": "Ik wacht totdat de verpleegkundige komt mij halen.",
    "wrong": "komt mij halen",
    "answers": [
-    "Ik wacht totdat de verpleegkundige mij komt halen."
+    "Ik wacht totdat de verpleegkundige mij komt halen.",
+    "Ik wacht totdat de verpleegkundige me komt halen."
    ],
    "why": "In a subordinate clause the conjugated verb goes to the end."
   },
@@ -1841,7 +1845,8 @@
     "Ik kan donderdag niet komen.",
     "Ik kan op donderdag niet komen.",
     "Donderdag kan ik niet komen.",
-    "Op donderdag kan ik niet komen."
+    "Op donderdag kan ik niet komen.",
+    "Ik kan niet op donderdag komen."
    ]
   },
   {
@@ -1896,7 +1901,8 @@
     "Bel ons alstublieft voordat u komt.",
     "Belt u ons voordat u komt.",
     "Belt u ons alstublieft voordat u komt.",
-    "Bel ons voordat je komt."
+    "Bel ons voordat je komt.",
+    "Bel ons alsjeblieft voordat je komt."
    ]
   },
   {
@@ -1939,7 +1945,9 @@
    "en": "I can't come because I have to work.",
    "answers": [
     "Ik kan niet komen omdat ik moet werken.",
-    "Ik kan niet komen omdat ik werken moet."
+    "Ik kan niet komen omdat ik werken moet.",
+    "Omdat ik moet werken, kan ik niet komen.",
+    "Omdat ik werken moet, kan ik niet komen."
    ]
   },
   {

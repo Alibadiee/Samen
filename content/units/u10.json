@@ -810,8 +810,8 @@
       },
       {
         "speaker": "Medewerker",
-        "nl": "Bij meer dan dertig minuten vertraging wel. Dat kunt u online aanvragen.",
-        "en": "For more than thirty minutes' delay, yes. You can apply for it online."
+        "nl": "Bij dertig minuten vertraging of meer wel. Dat kunt u online aanvragen.",
+        "en": "For a delay of thirty minutes or more, yes. You can apply for it online."
       },
       {
         "speaker": "Ali",
@@ -861,7 +861,7 @@
         "options": [
           "With any delay",
           "Never",
-          "With more than thirty minutes delay"
+          "With a delay of thirty minutes or more"
         ],
         "correct": 2
       }
@@ -2200,7 +2200,8 @@
       "answers": [
         "Ik ben mijn kaart vergeten.",
         "Ik ben mijn pas vergeten.",
-        "Ik heb mijn kaart vergeten."
+        "Ik heb mijn kaart vergeten.",
+        "Ik heb mijn pas vergeten."
       ]
     },
     {
@@ -2423,7 +2424,8 @@
       "prompt": "Add \"moeten\" to the sentence.",
       "source": "Ik stap in Hilversum over.",
       "answers": [
-        "Ik moet in Hilversum overstappen."
+        "Ik moet in Hilversum overstappen.",
+        "In Hilversum moet ik overstappen."
       ]
     },
     {
@@ -2445,7 +2447,8 @@
       "en": "You can top up your card here.",
       "answers": [
         "U kunt hier uw kaart opladen.",
-        "Hier kunt u uw kaart opladen."
+        "Hier kunt u uw kaart opladen.",
+        "U kunt uw kaart hier opladen."
       ]
     },
     {

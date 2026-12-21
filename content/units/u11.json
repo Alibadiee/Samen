@@ -1176,7 +1176,8 @@
       "answers": [
         "Ja, ik wil deze trui graag ruilen.",
         "Ja, ik wil deze trui ruilen.",
-        "Ik wil graag deze trui ruilen."
+        "Ik wil graag deze trui ruilen.",
+        "Ja, ik wil graag deze trui ruilen."
       ]
     },
     {
@@ -1246,7 +1247,9 @@
       "text": "Ik heb de ___ niet meer, dus ik kan de jas niet ruilen.",
       "gaps": [
         [
-          "bon"
+          "bon",
+          "kassabon",
+          "bonnetje"
         ]
       ]
     },
@@ -1261,7 +1264,10 @@
       "text": "Mag ik deze schoenen even ___?",
       "gaps": [
         [
-          "passen"
+          "passen",
+          "proberen",
+          "aandoen",
+          "zien"
         ]
       ]
     },
@@ -2098,7 +2104,9 @@
         "Ik wil graag deze broek ruilen.",
         "Ik zou deze broek graag willen ruilen.",
         "Ik zou graag deze broek willen ruilen.",
-        "Ik wil deze broek ruilen."
+        "Ik wil deze broek ruilen.",
+        "Ik zou deze broek graag ruilen.",
+        "Ik zou graag deze broek ruilen."
       ]
     },
     {
@@ -2114,7 +2122,9 @@
         "Ik heb het vorige week besteld.",
         "Ik heb hem vorige week besteld.",
         "Vorige week heb ik het besteld.",
-        "Vorige week heb ik hem besteld."
+        "Vorige week heb ik hem besteld.",
+        "Ik heb dat vorige week besteld.",
+        "Vorige week heb ik dat besteld."
       ]
     },
     {
@@ -2130,7 +2140,8 @@
         "Ik heb liever de rode.",
         "Ik wil liever de rode.",
         "Ik neem liever de rode.",
-        "Ik vind de rode mooier."
+        "Ik vind de rode mooier.",
+        "Ik vind de rode leuker."
       ]
     },
     {
@@ -2248,7 +2259,8 @@
       "answers": [
         "Ik neem die zwarte.",
         "Die zwarte, alstublieft.",
-        "Ik neem de zwarte."
+        "Ik neem de zwarte.",
+        "Die zwarte."
       ]
     },
     {
@@ -2340,7 +2352,8 @@
       ],
       "en": "You can send the parcel back for free.",
       "answers": [
-        "Je kunt het pakket gratis terugsturen."
+        "Je kunt het pakket gratis terugsturen.",
+        "Je kunt gratis het pakket terugsturen."
       ]
     },
     {

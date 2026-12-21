@@ -82,8 +82,8 @@
       "plural": "burgerservicenummers",
       "en": "citizen service number (BSN)",
       "example": {
-        "nl": "Uw burgerservicenummer staat op uw paspoort of identiteitskaart.",
-        "en": "Your BSN is on your passport or identity card."
+        "nl": "Uw burgerservicenummer staat op uw Nederlandse paspoort of identiteitskaart.",
+        "en": "Your BSN is on your Dutch passport or identity card."
       },
       "note": "Usually called \"BSN\".",
       "id": "l-burgerservicenummer"
@@ -1337,7 +1337,8 @@
       "en": "You must report your move within five days.",
       "answers": [
         "U moet uw verhuizing binnen vijf dagen doorgeven.",
-        "Binnen vijf dagen moet u uw verhuizing doorgeven."
+        "Binnen vijf dagen moet u uw verhuizing doorgeven.",
+        "U moet binnen vijf dagen uw verhuizing doorgeven."
       ]
     },
     {
@@ -1597,7 +1598,8 @@
       "prompt": "Translate into Dutch.",
       "en": "I am trying to log in.",
       "answers": [
-        "Ik probeer in te loggen."
+        "Ik probeer in te loggen.",
+        "Ik probeer om in te loggen."
       ]
     },
     {
@@ -1630,7 +1632,8 @@
         "Mag ik uw ID zien?",
         "Mag ik uw legitimatie zien?",
         "Kan ik uw identiteitsbewijs zien?",
-        "Kan ik uw legitimatie zien?"
+        "Kan ik uw legitimatie zien?",
+        "Mag ik uw ID-bewijs zien?"
       ]
     },
     {
@@ -1657,7 +1660,9 @@
       "source": "Ze sturen de brief morgen.",
       "answers": [
         "De brief wordt morgen gestuurd.",
-        "Morgen wordt de brief gestuurd."
+        "Morgen wordt de brief gestuurd.",
+        "De brief wordt morgen verstuurd.",
+        "Morgen wordt de brief verstuurd."
       ]
     },
     {
@@ -1701,7 +1706,8 @@
       "prompt": "Start with \"Ik probeer\".",
       "source": "Ik vul het formulier in.",
       "answers": [
-        "Ik probeer het formulier in te vullen."
+        "Ik probeer het formulier in te vullen.",
+        "Ik probeer om het formulier in te vullen."
       ]
     },
     {
@@ -2055,7 +2061,8 @@
         "Ik wil graag mijn verhuizing doorgeven.",
         "Ik wil me inschrijven bij de gemeente.",
         "Ik wil me graag inschrijven.",
-        "Ik kom mijn verhuizing doorgeven."
+        "Ik kom mijn verhuizing doorgeven.",
+        "Ik wil me graag inschrijven bij de gemeente."
       ]
     },
     {
@@ -2140,7 +2147,8 @@
         "Heeft u een identiteitsbewijs bij u?",
         "Mag ik uw paspoort zien?",
         "Hebt u uw paspoort bij u?",
-        "Heeft u uw paspoort bij u?"
+        "Heeft u uw paspoort bij u?",
+        "Hebt u uw identiteitsbewijs bij u?"
       ]
     },
     {

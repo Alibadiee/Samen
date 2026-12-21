@@ -1,2497 +1,2504 @@
 {
- "id": "u30",
- "number": 30,
- "level": "B1",
- "title": "Telling a complex story",
- "titleNl": "Een ingewikkeld verhaal vertellen",
- "scenario": "Sara tells how she and Ali locked themselves out and met the police.",
- "canDo": [
-  {
-   "id": "cd-1",
-   "skill": "speaking",
-   "text": "Can tell a story with several events in a clear order and react to questions."
-  },
-  {
-   "id": "cd-2",
-   "skill": "listening",
-   "text": "Can follow an anecdote and understand what happened first."
-  },
-  {
-   "id": "cd-3",
-   "skill": "writing",
-   "text": "Can write a connected story about an experience, including feelings."
-  },
-  {
-   "id": "cd-4",
-   "skill": "reading",
-   "text": "Can follow a narrative article in a local paper."
-  },
-  {
-   "id": "cd-5",
-   "skill": "grammar",
-   "text": "Can combine the simple past and past perfect with nadat, voordat, zodra and toen."
-  }
- ],
- "lexicon": [
-  {
-   "lemma": "kier",
-   "pos": "noun",
-   "article": "de",
-   "en": "narrow opening, crack",
-   "example": {
-    "nl": "Het raam stond op een kier.",
-    "en": "The window was slightly open."
-   },
-   "plural": "kieren",
-   "fa": "درز",
-   "id": "l-kier"
-  },
-  {
-   "lemma": "sleutelbos",
-   "pos": "noun",
-   "article": "de",
-   "en": "bunch of keys",
-   "example": {
-    "nl": "Mijn sleutelbos lag nog op tafel.",
-    "en": "My bunch of keys was still on the table."
-   },
-   "plural": "sleutelbossen",
-   "fa": "دسته‌کلید",
-   "id": "l-sleutelbos"
-  },
-  {
-   "lemma": "voorval",
-   "pos": "noun",
-   "article": "het",
-   "en": "incident",
-   "example": {
-    "nl": "Na het voorval moesten we lachen.",
-    "en": "After the incident we had to laugh."
-   },
-   "plural": "voorvallen",
-   "fa": "اتفاق",
-   "id": "l-voorval"
-  },
-  {
-   "lemma": "getuige",
-   "pos": "noun",
-   "article": "de",
-   "en": "witness",
-   "example": {
-    "nl": "De overbuurman was onze enige getuige.",
-    "en": "Our neighbour across the street was our only witness."
-   },
-   "plural": "getuigen",
-   "fa": "شاهد",
-   "id": "l-getuige"
-  },
-  {
-   "lemma": "kwijtraken",
-   "pos": "verb",
-   "verb": {
-    "present3": "raakt kwijt",
-    "pastSg": "raakte kwijt",
-    "pastPl": "raakten kwijt",
-    "participle": "kwijtgeraakt",
-    "aux": "zijn",
-    "irregular": false,
-    "separablePrefix": "kwijt"
-   },
-   "en": "to lose, to mislay",
-   "example": {
-    "nl": "Ik ben mijn sleutels kwijtgeraakt.",
-    "en": "I have lost my keys."
-   },
-   "fa": "گم کردن",
-   "id": "l-kwijtraken"
-  },
-  {
-   "lemma": "openstaan",
-   "pos": "verb",
-   "verb": {
-    "present3": "staat open",
-    "pastSg": "stond open",
-    "pastPl": "stonden open",
-    "participle": "opengestaan",
-    "aux": "hebben",
-    "irregular": true,
-    "separablePrefix": "open"
-   },
-   "en": "to be open",
-   "example": {
-    "nl": "Het keukenraam bleek open te staan.",
-    "en": "The kitchen window turned out to be open."
-   },
-   "fa": "باز بودن",
-   "id": "l-openstaan"
-  },
-  {
-   "lemma": "plotseling",
-   "pos": "adv",
-   "en": "suddenly",
-   "example": {
-    "nl": "Plotseling hoorden we een stem.",
-    "en": "Suddenly we heard a voice."
-   },
-   "fa": "یکباره",
-   "id": "l-plotseling"
-  },
-  {
-   "lemma": "sindsdien",
-   "pos": "adv",
-   "en": "since then",
-   "example": {
-    "nl": "Sindsdien controleer ik altijd mijn jas.",
-    "en": "Since then I always check my coat."
-   },
-   "fa": "از آن به بعد",
-   "id": "l-sindsdien"
-  },
-  {
-   "lemma": "inbreker",
-   "pos": "noun",
-   "article": "de",
-   "en": "burglar",
-   "example": {
-    "nl": "De overbuurman dacht dat er een inbreker was.",
-    "en": "The neighbour across the street thought there was a burglar."
-   },
-   "plural": "inbrekers",
-   "fa": "دزد",
-   "id": "l-inbreker"
-  },
-  {
-   "lemma": "alarm",
-   "pos": "noun",
-   "article": "het",
-   "en": "alarm",
-   "example": {
-    "nl": "Toen ging het alarm af.",
-    "en": "Then the alarm went off."
-   },
-   "plural": "alarmen",
-   "fa": "آژیر",
-   "id": "l-alarm"
-  },
-  {
-   "lemma": "brandweer",
-   "pos": "noun",
-   "article": "de",
-   "en": "fire brigade",
-   "example": {
-    "nl": "De brandweer was er binnen vijf minuten.",
-    "en": "The fire brigade was there within five minutes."
-   },
-   "fa": "آتش‌نشانی",
-   "id": "l-brandweer"
-  },
-  {
-   "lemma": "schuur",
-   "pos": "noun",
-   "article": "de",
-   "en": "shed",
-   "example": {
-    "nl": "De ladder staat in de schuur.",
-    "en": "The ladder is in the shed."
-   },
-   "plural": "schuren",
-   "fa": "انباری",
-   "id": "l-schuur"
-  },
-  {
-   "lemma": "overbuurman",
-   "pos": "noun",
-   "article": "de",
-   "en": "neighbour across the street",
-   "example": {
-    "nl": "Onze overbuurman ziet alles.",
-    "en": "Our neighbour across the street sees everything."
-   },
-   "plural": "overburen",
-   "id": "l-overbuurman"
-  },
-  {
-   "lemma": "vertrouwen",
-   "pos": "verb",
-   "verb": {
-    "present3": "vertrouwt",
-    "pastSg": "vertrouwde",
-    "pastPl": "vertrouwden",
-    "participle": "vertrouwd",
-    "aux": "hebben",
-    "irregular": false
-   },
-   "en": "to trust",
-   "example": {
-    "nl": "Eerst vertrouwde de agent ons niet.",
-    "en": "At first the officer did not trust us."
-   },
-   "fa": "اعتماد کردن",
-   "id": "l-vertrouwen"
-  },
-  {
-   "lemma": "aanbellen",
-   "pos": "verb",
-   "verb": {
-    "present3": "belt aan",
-    "pastSg": "belde aan",
-    "pastPl": "belden aan",
-    "participle": "aangebeld",
-    "aux": "hebben",
-    "irregular": false,
-    "separablePrefix": "aan"
-   },
-   "en": "to ring the doorbell",
-   "example": {
-    "nl": "Waarom heb je niet aangebeld?",
-    "en": "Why did you not ring the bell?"
-   },
-   "fa": "زنگ در را زدن",
-   "id": "l-aanbellen"
-  },
-  {
-   "lemma": "gebeurtenis",
-   "pos": "noun",
-   "article": "de",
-   "en": "event",
-   "example": {
-    "nl": "Dat was een vreemde gebeurtenis.",
-    "en": "That was a strange event."
-   },
-   "plural": "gebeurtenissen",
-   "fa": "رویداد",
-   "id": "l-gebeurtenis"
-  },
-  {
-   "lemma": "toeval",
-   "pos": "noun",
-   "article": "het",
-   "en": "coincidence, chance",
-   "example": {
-    "nl": "Door toeval kwamen we hem tegen.",
-    "en": "By chance we ran into him."
-   },
-   "plural": "toevalligheden",
-   "fa": "تصادف، اتفاق",
-   "id": "l-toeval"
-  },
-  {
-   "lemma": "paniek",
-   "pos": "noun",
-   "article": "de",
-   "en": "panic",
-   "example": {
-    "nl": "Ik raakte helemaal in paniek.",
-    "en": "I got completely into a panic."
-   },
-   "fa": "وحشت، دستپاچگی",
-   "id": "l-paniek"
-  },
-  {
-   "lemma": "slotenmaker",
-   "pos": "noun",
-   "article": "de",
-   "en": "locksmith",
-   "example": {
-    "nl": "De slotenmaker kwam pas om middernacht.",
-    "en": "The locksmith did not come until midnight."
-   },
-   "plural": "slotenmakers",
-   "fa": "قفل‌ساز",
-   "id": "l-slotenmaker"
-  },
-  {
-   "lemma": "rugzak",
-   "pos": "noun",
-   "article": "de",
-   "en": "backpack",
-   "example": {
-    "nl": "Mijn sleutels zaten in mijn rugzak.",
-    "en": "My keys were in my backpack."
-   },
-   "plural": "rugzakken",
-   "fa": "کوله‌پشتی",
-   "id": "l-rugzak"
-  },
-  {
-   "lemma": "ladder",
-   "pos": "noun",
-   "article": "de",
-   "en": "ladder",
-   "example": {
-    "nl": "De buurman haalde een ladder.",
-    "en": "The neighbour fetched a ladder."
-   },
-   "plural": "ladders",
-   "fa": "نردبان",
-   "id": "l-ladder"
-  },
-  {
-   "lemma": "politie",
-   "pos": "noun",
-   "article": "de",
-   "en": "police",
-   "example": {
-    "nl": "Iemand had de politie gebeld.",
-    "en": "Someone had called the police."
-   },
-   "fa": "پلیس",
-   "id": "l-politie"
-  },
-  {
-   "lemma": "agent",
-   "pos": "noun",
-   "article": "de",
-   "en": "police officer",
-   "example": {
-    "nl": "De agent vroeg of we hier woonden.",
-    "en": "The officer asked whether we lived here."
-   },
-   "plural": "agenten",
-   "fa": "مأمور پلیس",
-   "id": "l-agent"
-  },
-  {
-   "lemma": "bewijs",
-   "pos": "noun",
-   "article": "het",
-   "en": "proof, evidence",
-   "example": {
-    "nl": "Kunt u bewijzen dat u hier woont? Een bewijs, graag.",
-    "en": "Can you prove you live here? Proof, please."
-   },
-   "plural": "bewijzen",
-   "fa": "مدرک",
-   "id": "l-bewijs"
-  },
-  {
-   "lemma": "einde",
-   "pos": "noun",
-   "article": "het",
-   "en": "end",
-   "example": {
-    "nl": "Aan het einde moesten we allemaal lachen.",
-    "en": "In the end we all had to laugh."
-   },
-   "fa": "پایان",
-   "id": "l-einde"
-  },
-  {
-   "lemma": "buitensluiten",
-   "pos": "verb",
-   "verb": {
-    "present3": "sluit buiten",
-    "pastSg": "sloot buiten",
-    "pastPl": "sloten buiten",
-    "participle": "buitengesloten",
-    "aux": "hebben",
-    "irregular": true,
-    "separablePrefix": "buiten",
-    "reflexive": true
-   },
-   "en": "to lock out",
-   "example": {
-    "nl": "We hadden onszelf buitengesloten.",
-    "en": "We had locked ourselves out."
-   },
-   "fa": "پشت در ماندن",
-   "id": "l-buitensluiten"
-  },
-  {
-   "lemma": "merken",
-   "pos": "verb",
-   "verb": {
-    "present3": "merkt",
-    "pastSg": "merkte",
-    "pastPl": "merkten",
-    "participle": "gemerkt",
-    "aux": "hebben",
-    "irregular": false
-   },
-   "en": "to notice",
-   "example": {
-    "nl": "Pas thuis merkte ik dat de sleutel weg was.",
-    "en": "Only at home did I notice the key was gone."
-   },
-   "fa": "متوجه شدن",
-   "id": "l-merken"
-  },
-  {
-   "lemma": "ontdekken",
-   "pos": "verb",
-   "verb": {
-    "present3": "ontdekt",
-    "pastSg": "ontdekte",
-    "pastPl": "ontdekten",
-    "participle": "ontdekt",
-    "aux": "hebben",
-    "irregular": false
-   },
-   "en": "to discover",
-   "example": {
-    "nl": "Toen ontdekten we dat het raam openstond.",
-    "en": "Then we discovered that the window was open."
-   },
-   "fa": "کشف کردن",
-   "id": "l-ontdekken"
-  },
-  {
-   "lemma": "schrikken",
-   "pos": "verb",
-   "verb": {
-    "present3": "schrikt",
-    "pastSg": "schrok",
-    "pastPl": "schrokken",
-    "participle": "geschrokken",
-    "aux": "zijn",
-    "irregular": true
-   },
-   "en": "to be startled",
-   "example": {
-    "nl": "Ik ben me rot geschrokken.",
-    "en": "I got a terrible fright."
-   },
-   "fa": "ترسیدن، جا خوردن",
-   "id": "l-schrikken"
-  },
-  {
-   "lemma": "achterlaten",
-   "pos": "verb",
-   "verb": {
-    "present3": "laat achter",
-    "pastSg": "liet achter",
-    "pastPl": "lieten achter",
-    "participle": "achtergelaten",
-    "aux": "hebben",
-    "irregular": true,
-    "separablePrefix": "achter"
-   },
-   "en": "to leave behind",
-   "example": {
-    "nl": "Ik had mijn telefoon in de trein achtergelaten.",
-    "en": "I had left my phone on the train."
-   },
-   "fa": "جا گذاشتن",
-   "id": "l-achterlaten"
-  },
-  {
-   "lemma": "terechtkomen",
-   "pos": "verb",
-   "verb": {
-    "present3": "komt terecht",
-    "pastSg": "kwam terecht",
-    "pastPl": "kwamen terecht",
-    "participle": "terechtgekomen",
-    "aux": "zijn",
-    "irregular": true,
-    "separablePrefix": "terecht"
-   },
-   "en": "to end up",
-   "example": {
-    "nl": "Uiteindelijk kwamen we in een café terecht.",
-    "en": "In the end we ended up in a café."
-   },
-   "fa": "سر درآوردن از",
-   "id": "l-terechtkomen"
-  },
-  {
-   "lemma": "wegrijden",
-   "pos": "verb",
-   "verb": {
-    "present3": "rijdt weg",
-    "pastSg": "reed weg",
-    "pastPl": "reden weg",
-    "participle": "weggereden",
-    "aux": "zijn",
-    "irregular": true,
-    "separablePrefix": "weg"
-   },
-   "en": "to drive off",
-   "example": {
-    "nl": "De bus reed net weg.",
-    "en": "The bus was just driving off."
-   },
-   "id": "l-wegrijden"
-  },
-  {
-   "lemma": "aankijken",
-   "pos": "verb",
-   "verb": {
-    "present3": "kijkt aan",
-    "pastSg": "keek aan",
-    "pastPl": "keken aan",
-    "participle": "aangekeken",
-    "aux": "hebben",
-    "irregular": true,
-    "separablePrefix": "aan"
-   },
-   "en": "to look at (a person)",
-   "example": {
-    "nl": "De agent keek ons streng aan.",
-    "en": "The officer looked at us sternly."
-   },
-   "fa": "نگاه کردن",
-   "id": "l-aankijken"
-  },
-  {
-   "lemma": "opeens",
-   "pos": "adv",
-   "en": "suddenly",
-   "example": {
-    "nl": "Opeens ging het licht uit.",
-    "en": "Suddenly the light went out."
-   },
-   "fa": "ناگهان",
-   "id": "l-opeens"
-  },
-  {
-   "lemma": "verbaasd",
-   "pos": "adj",
-   "en": "surprised",
-   "example": {
-    "nl": "De agent was verbaasd.",
-    "en": "The officer was surprised."
-   },
-   "fa": "متعجب",
-   "id": "l-verbaasd"
-  },
-  {
-   "lemma": "opgelucht",
-   "pos": "adj",
-   "en": "relieved",
-   "example": {
-    "nl": "We waren enorm opgelucht.",
-    "en": "We were enormously relieved."
-   },
-   "fa": "خیالم راحت شد",
-   "id": "l-opgelucht"
-  },
-  {
-   "lemma": "het was zo",
-   "pos": "phrase",
-   "en": "it was like this",
-   "example": {
-    "nl": "Het was zo: we kwamen terug van een feestje.",
-    "en": "It was like this: we were coming back from a party."
-   },
-   "id": "l-het-was-zo"
-  },
-  {
-   "lemma": "aan de hand",
-   "pos": "phrase",
-   "en": "going on, the matter",
-   "example": {
-    "nl": "Wat is er aan de hand?",
-    "en": "What is going on?"
-   },
-   "fa": "چه خبر است",
-   "id": "l-aan-de-hand"
-  },
-  {
-   "lemma": "op slot",
-   "pos": "phrase",
-   "en": "locked",
-   "example": {
-    "nl": "De deur was op slot.",
-    "en": "The door was locked."
-   },
-   "fa": "قفل",
-   "id": "l-op-slot"
-  },
-  {
-   "lemma": "niet te geloven",
-   "pos": "phrase",
-   "en": "unbelievable",
-   "example": {
-    "nl": "Echt niet te geloven!",
-    "en": "Really unbelievable!"
-   },
-   "id": "l-niet-te-geloven"
-  }
- ],
- "grammar": [
-  {
-   "id": "g-volgorde",
-   "tag": "pluperfect",
-   "title": "Telling a story: simple past and past perfect",
-   "explanation": "A story in Dutch usually uses the **simple past** (*imperfectum*) for the chain of events: *We kwamen thuis, ik zocht mijn sleutel en hij was weg.* Use the **past perfect** (*had/was + participle*) to step further back, to something that happened before the moment you are telling about: *Ik **had** hem 's ochtends nog in mijn jas **gestopt**.*\n\nThe perfect (*heb gebeld*) is common to start or end a story in conversation: *Weet je wat er gisteren is gebeurd?* After that, switch to the simple past.\n\n**Irregular pasts** you need often: *zijn–was–waren, hebben–had–hadden, komen–kwam, gaan–ging, zien–zag, kijken–keek, rijden–reed, klimmen–klom, verliezen–verloor, schrikken–schrok*. **Regular** verbs take *-te(n)* after the sounds of *'t kofschip* (t, k, f, s, ch, p) and *-de(n)* otherwise: *merkte, belde, vertelde, gebeurde*.",
-   "examples": [
+  "id": "u30",
+  "number": 30,
+  "level": "B1",
+  "title": "Telling a complex story",
+  "titleNl": "Een ingewikkeld verhaal vertellen",
+  "scenario": "Sara tells how she and Ali locked themselves out and met the police.",
+  "canDo": [
     {
-     "nl": "Toen we aankwamen, was de winkel al gesloten.",
-     "en": "When we arrived, the shop had already closed."
+      "id": "cd-1",
+      "skill": "speaking",
+      "text": "Can tell a story with several events in a clear order and react to questions."
     },
     {
-     "nl": "Ik zocht in mijn tas, maar ik had de sleutel op tafel laten liggen.",
-     "en": "I searched my bag, but I had left the key on the table."
+      "id": "cd-2",
+      "skill": "listening",
+      "text": "Can follow an anecdote and understand what happened first."
     },
     {
-     "nl": "De buurman kwam met een ladder en klom naar boven.",
-     "en": "The neighbour came with a ladder and climbed up."
+      "id": "cd-3",
+      "skill": "writing",
+      "text": "Can write a connected story about an experience, including feelings."
     },
     {
-     "nl": "Niemand had iets gemerkt.",
-     "en": "Nobody had noticed anything."
+      "id": "cd-4",
+      "skill": "reading",
+      "text": "Can follow a narrative article in a local paper."
+    },
+    {
+      "id": "cd-5",
+      "skill": "grammar",
+      "text": "Can combine the simple past and past perfect with nadat, voordat, zodra and toen."
     }
-   ],
-   "commonErrors": [
-    {
-     "wrong": "We kwamen thuis en ik heb gezocht naar mijn sleutel.",
-     "right": "We kwamen thuis en ik zocht naar mijn sleutel.",
-     "why": "Keep the simple past inside a story; do not switch to the perfect."
-    },
-    {
-     "wrong": "Toen ik kwam aan, de trein was weg.",
-     "right": "Toen ik aankwam, was de trein weg.",
-     "why": "Separable verbs stay together at the end of a subordinate clause, and the main clause then starts with its verb."
-    }
-   ],
-   "fa": "Persian uses ماضی ساده for the main line and ماضی بعید for the earlier past, very similar to Dutch."
-  },
-  {
-   "id": "g-volgwoorden",
-   "tag": "discourse",
-   "title": "Linking a story: toen, nadat, voordat, zodra, daarna",
-   "explanation": "Story words come in two groups, and they change the word order differently.\n\n**Conjunctions** start a subordinate clause, so the verb goes to the end: *toen* (when, once in the past), *nadat* (after), *voordat* (before), *zodra* (as soon as), *terwijl* (while). *Terwijl ik **zocht**, belde Ali de slotenmaker.* With *nadat*, the first action usually has the past perfect: *Nadat we **hadden** gegeten, gingen we.*\n\n**Adverbs** take position 1 and are followed directly by the verb (inversion): *daarna, toen (then), opeens, vervolgens, uiteindelijk, gelukkig*. *Daarna **ging** de telefoon.*\n\nNotice that *toen* is both: *Toen ik thuiskwam, …* (conjunction, verb at the end) and *Toen ging ik naar huis.* (adverb, verb second).",
-   "examples": [
-    {
-     "nl": "Toen we thuiskwamen, stond de deur open.",
-     "en": "When we got home, the door was open."
-    },
-    {
-     "nl": "Toen belde Ali de politie.",
-     "en": "Then Ali called the police."
-    },
-    {
-     "nl": "Nadat de agent was vertrokken, moesten we lachen.",
-     "en": "After the officer had left, we had to laugh."
-    },
-    {
-     "nl": "Zodra ik het raam zag, had ik een idee.",
-     "en": "As soon as I saw the window, I had an idea."
-    }
-   ],
-   "commonErrors": [
-    {
-     "wrong": "Daarna we gingen naar huis.",
-     "right": "Daarna gingen we naar huis.",
-     "why": "After an adverb in position 1 the verb comes second."
-    },
-    {
-     "wrong": "Nadat we aten, gingen we weg.",
-     "right": "Nadat we hadden gegeten, gingen we weg.",
-     "why": "With nadat the earlier action takes the past perfect."
-    }
-   ]
-  }
- ],
- "dialogue": {
-  "id": "d-main",
-  "title": "Locked out",
-  "setting": "Sara tells Marieke over coffee what happened on Saturday night.",
-  "speakers": [
-   {
-    "name": "Sara",
-    "role": "neighbour and storyteller",
-    "voice": "female"
-   },
-   {
-    "name": "Marieke",
-    "role": "neighbour",
-    "voice": "female"
-   }
   ],
-  "lines": [
-   {
-    "speaker": "Marieke",
-    "nl": "Sara, je ziet er moe uit. Wat is er aan de hand?",
-    "en": "Sara, you look tired. What is going on?"
-   },
-   {
-    "speaker": "Sara",
-    "nl": "Je gelooft niet wat er zaterdagavond is gebeurd!",
-    "en": "You will not believe what happened on Saturday evening!"
-   },
-   {
-    "speaker": "Marieke",
-    "nl": "Vertel! Ik zet intussen koffie.",
-    "en": "Tell me! I will make coffee in the meantime."
-   },
-   {
-    "speaker": "Sara",
-    "nl": "Het was zo: we kwamen terug van een feestje bij Daan. Het was al na middernacht.",
-    "en": "It was like this: we were coming back from a party at Daan's. It was already past midnight."
-   },
-   {
-    "speaker": "Sara",
-    "nl": "Toen we voor de deur stonden, merkte ik dat ik geen sleutel had.",
-    "en": "When we stood at the door, I noticed that I had no key."
-   },
-   {
-    "speaker": "Marieke",
-    "nl": "O nee. En Ali?",
-    "en": "Oh no. And Ali?"
-   },
-   {
-    "speaker": "Sara",
-    "nl": "Ali had zijn sleutels thuis laten liggen, want hij dacht dat ik de mijne bij me had.",
-    "en": "Ali had left his keys at home, because he thought I had mine with me."
-   },
-   {
-    "speaker": "Marieke",
-    "nl": "Dus jullie hadden jezelf buitengesloten.",
-    "en": "So you had locked yourselves out."
-   },
-   {
-    "speaker": "Sara",
-    "nl": "Precies. Ik had ze waarschijnlijk in de trein verloren. Ik raakte bijna in paniek.",
-    "en": "Exactly. I had probably lost them on the train. I almost panicked."
-   },
-   {
-    "speaker": "Marieke",
-    "nl": "Waarom hebben jullie niet bij mij aangebeld?",
-    "en": "Why did you not ring my bell?"
-   },
-   {
-    "speaker": "Sara",
-    "nl": "We wilden je niet wakker maken. Toen zag Ali dat het keukenraam op een kier stond.",
-    "en": "We did not want to wake you. Then Ali saw that the kitchen window was slightly open."
-   },
-   {
-    "speaker": "Sara",
-    "nl": "Hij haalde een ladder uit de schuur en klom naar boven. En opeens stond er een agent achter ons!",
-    "en": "He got a ladder from the shed and climbed up. And suddenly there was a police officer behind us!"
-   },
-   {
-    "speaker": "Marieke",
-    "nl": "Niet te geloven! Wie had de politie gebeld?",
-    "en": "Unbelievable! Who had called the police?"
-   },
-   {
-    "speaker": "Sara",
-    "nl": "De overbuurman. Die dacht dat we inbrekers waren.",
-    "en": "The neighbour across the street. He thought we were burglars."
-   },
-   {
-    "speaker": "Marieke",
-    "nl": "En geloofde de agent jullie?",
-    "en": "And did the officer believe you?"
-   },
-   {
-    "speaker": "Sara",
-    "nl": "Eerst niet. Maar nadat Ali zijn rijbewijs had laten zien, vertrouwde hij ons.",
-    "en": "Not at first. But after Ali had shown his driving licence, he trusted us."
-   },
-   {
-    "speaker": "Marieke",
-    "nl": "En de sleutels?",
-    "en": "And the keys?"
-   },
-   {
-    "speaker": "Sara",
-    "nl": "Die lagen gewoon in de zak van mijn andere jas. Ik had de hele tijd de verkeerde jas aan gehad.",
-    "en": "They were simply in the pocket of my other coat. I had been wearing the wrong coat the whole time."
-   }
+  "lexicon": [
+    {
+      "lemma": "kier",
+      "pos": "noun",
+      "article": "de",
+      "en": "narrow opening, crack",
+      "example": {
+        "nl": "Het raam stond op een kier.",
+        "en": "The window was slightly open."
+      },
+      "plural": "kieren",
+      "fa": "درز",
+      "id": "l-kier"
+    },
+    {
+      "lemma": "sleutelbos",
+      "pos": "noun",
+      "article": "de",
+      "en": "bunch of keys",
+      "example": {
+        "nl": "Mijn sleutelbos lag nog op tafel.",
+        "en": "My bunch of keys was still on the table."
+      },
+      "plural": "sleutelbossen",
+      "fa": "دسته‌کلید",
+      "id": "l-sleutelbos"
+    },
+    {
+      "lemma": "voorval",
+      "pos": "noun",
+      "article": "het",
+      "en": "incident",
+      "example": {
+        "nl": "Na het voorval moesten we lachen.",
+        "en": "After the incident we had to laugh."
+      },
+      "plural": "voorvallen",
+      "fa": "اتفاق",
+      "id": "l-voorval"
+    },
+    {
+      "lemma": "getuige",
+      "pos": "noun",
+      "article": "de",
+      "en": "witness",
+      "example": {
+        "nl": "De overbuurman was onze enige getuige.",
+        "en": "Our neighbour across the street was our only witness."
+      },
+      "plural": "getuigen",
+      "fa": "شاهد",
+      "id": "l-getuige"
+    },
+    {
+      "lemma": "kwijtraken",
+      "pos": "verb",
+      "verb": {
+        "present3": "raakt kwijt",
+        "pastSg": "raakte kwijt",
+        "pastPl": "raakten kwijt",
+        "participle": "kwijtgeraakt",
+        "aux": "zijn",
+        "irregular": false,
+        "separablePrefix": "kwijt"
+      },
+      "en": "to lose, to mislay",
+      "example": {
+        "nl": "Ik ben mijn sleutels kwijtgeraakt.",
+        "en": "I have lost my keys."
+      },
+      "fa": "گم کردن",
+      "id": "l-kwijtraken"
+    },
+    {
+      "lemma": "openstaan",
+      "pos": "verb",
+      "verb": {
+        "present3": "staat open",
+        "pastSg": "stond open",
+        "pastPl": "stonden open",
+        "participle": "opengestaan",
+        "aux": "hebben",
+        "irregular": true,
+        "separablePrefix": "open"
+      },
+      "en": "to be open",
+      "example": {
+        "nl": "Het keukenraam bleek open te staan.",
+        "en": "The kitchen window turned out to be open."
+      },
+      "fa": "باز بودن",
+      "id": "l-openstaan"
+    },
+    {
+      "lemma": "plotseling",
+      "pos": "adv",
+      "en": "suddenly",
+      "example": {
+        "nl": "Plotseling hoorden we een stem.",
+        "en": "Suddenly we heard a voice."
+      },
+      "fa": "یکباره",
+      "id": "l-plotseling"
+    },
+    {
+      "lemma": "sindsdien",
+      "pos": "adv",
+      "en": "since then",
+      "example": {
+        "nl": "Sindsdien controleer ik altijd mijn jas.",
+        "en": "Since then I always check my coat."
+      },
+      "fa": "از آن به بعد",
+      "id": "l-sindsdien"
+    },
+    {
+      "lemma": "inbreker",
+      "pos": "noun",
+      "article": "de",
+      "en": "burglar",
+      "example": {
+        "nl": "De overbuurman dacht dat er een inbreker was.",
+        "en": "The neighbour across the street thought there was a burglar."
+      },
+      "plural": "inbrekers",
+      "fa": "دزد",
+      "id": "l-inbreker"
+    },
+    {
+      "lemma": "alarm",
+      "pos": "noun",
+      "article": "het",
+      "en": "alarm",
+      "example": {
+        "nl": "Toen ging het alarm af.",
+        "en": "Then the alarm went off."
+      },
+      "plural": "alarmen",
+      "fa": "آژیر",
+      "id": "l-alarm"
+    },
+    {
+      "lemma": "brandweer",
+      "pos": "noun",
+      "article": "de",
+      "en": "fire brigade",
+      "example": {
+        "nl": "De brandweer was er binnen vijf minuten.",
+        "en": "The fire brigade was there within five minutes."
+      },
+      "fa": "آتش‌نشانی",
+      "id": "l-brandweer"
+    },
+    {
+      "lemma": "schuur",
+      "pos": "noun",
+      "article": "de",
+      "en": "shed",
+      "example": {
+        "nl": "De ladder staat in de schuur.",
+        "en": "The ladder is in the shed."
+      },
+      "plural": "schuren",
+      "fa": "انباری",
+      "id": "l-schuur"
+    },
+    {
+      "lemma": "overbuurman",
+      "pos": "noun",
+      "article": "de",
+      "en": "neighbour across the street",
+      "example": {
+        "nl": "Onze overbuurman ziet alles.",
+        "en": "Our neighbour across the street sees everything."
+      },
+      "plural": "overburen",
+      "id": "l-overbuurman"
+    },
+    {
+      "lemma": "vertrouwen",
+      "pos": "verb",
+      "verb": {
+        "present3": "vertrouwt",
+        "pastSg": "vertrouwde",
+        "pastPl": "vertrouwden",
+        "participle": "vertrouwd",
+        "aux": "hebben",
+        "irregular": false
+      },
+      "en": "to trust",
+      "example": {
+        "nl": "Eerst vertrouwde de agent ons niet.",
+        "en": "At first the officer did not trust us."
+      },
+      "fa": "اعتماد کردن",
+      "id": "l-vertrouwen"
+    },
+    {
+      "lemma": "aanbellen",
+      "pos": "verb",
+      "verb": {
+        "present3": "belt aan",
+        "pastSg": "belde aan",
+        "pastPl": "belden aan",
+        "participle": "aangebeld",
+        "aux": "hebben",
+        "irregular": false,
+        "separablePrefix": "aan"
+      },
+      "en": "to ring the doorbell",
+      "example": {
+        "nl": "Waarom heb je niet aangebeld?",
+        "en": "Why did you not ring the bell?"
+      },
+      "fa": "زنگ در را زدن",
+      "id": "l-aanbellen"
+    },
+    {
+      "lemma": "gebeurtenis",
+      "pos": "noun",
+      "article": "de",
+      "en": "event",
+      "example": {
+        "nl": "Dat was een vreemde gebeurtenis.",
+        "en": "That was a strange event."
+      },
+      "plural": "gebeurtenissen",
+      "fa": "رویداد",
+      "id": "l-gebeurtenis"
+    },
+    {
+      "lemma": "toeval",
+      "pos": "noun",
+      "article": "het",
+      "en": "coincidence, chance",
+      "example": {
+        "nl": "Door toeval kwamen we hem tegen.",
+        "en": "By chance we ran into him."
+      },
+      "fa": "تصادف، اتفاق",
+      "id": "l-toeval"
+    },
+    {
+      "lemma": "paniek",
+      "pos": "noun",
+      "article": "de",
+      "en": "panic",
+      "example": {
+        "nl": "Ik raakte helemaal in paniek.",
+        "en": "I got completely into a panic."
+      },
+      "fa": "وحشت، دستپاچگی",
+      "id": "l-paniek"
+    },
+    {
+      "lemma": "slotenmaker",
+      "pos": "noun",
+      "article": "de",
+      "en": "locksmith",
+      "example": {
+        "nl": "De slotenmaker kwam pas om middernacht.",
+        "en": "The locksmith did not come until midnight."
+      },
+      "plural": "slotenmakers",
+      "fa": "قفل‌ساز",
+      "id": "l-slotenmaker"
+    },
+    {
+      "lemma": "rugzak",
+      "pos": "noun",
+      "article": "de",
+      "en": "backpack",
+      "example": {
+        "nl": "Mijn sleutels zaten in mijn rugzak.",
+        "en": "My keys were in my backpack."
+      },
+      "plural": "rugzakken",
+      "fa": "کوله‌پشتی",
+      "id": "l-rugzak"
+    },
+    {
+      "lemma": "ladder",
+      "pos": "noun",
+      "article": "de",
+      "en": "ladder",
+      "example": {
+        "nl": "De buurman haalde een ladder.",
+        "en": "The neighbour fetched a ladder."
+      },
+      "plural": "ladders",
+      "fa": "نردبان",
+      "id": "l-ladder"
+    },
+    {
+      "lemma": "politie",
+      "pos": "noun",
+      "article": "de",
+      "en": "police",
+      "example": {
+        "nl": "Iemand had de politie gebeld.",
+        "en": "Someone had called the police."
+      },
+      "fa": "پلیس",
+      "id": "l-politie"
+    },
+    {
+      "lemma": "agent",
+      "pos": "noun",
+      "article": "de",
+      "en": "police officer",
+      "example": {
+        "nl": "De agent vroeg of we hier woonden.",
+        "en": "The officer asked whether we lived here."
+      },
+      "plural": "agenten",
+      "fa": "مأمور پلیس",
+      "id": "l-agent"
+    },
+    {
+      "lemma": "bewijs",
+      "pos": "noun",
+      "article": "het",
+      "en": "proof, evidence",
+      "example": {
+        "nl": "Kunt u bewijzen dat u hier woont? Een bewijs, graag.",
+        "en": "Can you prove you live here? Proof, please."
+      },
+      "plural": "bewijzen",
+      "fa": "مدرک",
+      "id": "l-bewijs"
+    },
+    {
+      "lemma": "einde",
+      "pos": "noun",
+      "article": "het",
+      "en": "end",
+      "example": {
+        "nl": "Aan het einde moesten we allemaal lachen.",
+        "en": "In the end we all had to laugh."
+      },
+      "fa": "پایان",
+      "id": "l-einde"
+    },
+    {
+      "lemma": "buitensluiten",
+      "pos": "verb",
+      "verb": {
+        "present3": "sluit buiten",
+        "pastSg": "sloot buiten",
+        "pastPl": "sloten buiten",
+        "participle": "buitengesloten",
+        "aux": "hebben",
+        "irregular": true,
+        "separablePrefix": "buiten",
+        "reflexive": true
+      },
+      "en": "to lock out",
+      "example": {
+        "nl": "We hadden onszelf buitengesloten.",
+        "en": "We had locked ourselves out."
+      },
+      "fa": "پشت در ماندن",
+      "id": "l-buitensluiten"
+    },
+    {
+      "lemma": "merken",
+      "pos": "verb",
+      "verb": {
+        "present3": "merkt",
+        "pastSg": "merkte",
+        "pastPl": "merkten",
+        "participle": "gemerkt",
+        "aux": "hebben",
+        "irregular": false
+      },
+      "en": "to notice",
+      "example": {
+        "nl": "Pas thuis merkte ik dat de sleutel weg was.",
+        "en": "Only at home did I notice the key was gone."
+      },
+      "fa": "متوجه شدن",
+      "id": "l-merken"
+    },
+    {
+      "lemma": "ontdekken",
+      "pos": "verb",
+      "verb": {
+        "present3": "ontdekt",
+        "pastSg": "ontdekte",
+        "pastPl": "ontdekten",
+        "participle": "ontdekt",
+        "aux": "hebben",
+        "irregular": false
+      },
+      "en": "to discover",
+      "example": {
+        "nl": "Toen ontdekten we dat het raam openstond.",
+        "en": "Then we discovered that the window was open."
+      },
+      "fa": "کشف کردن",
+      "id": "l-ontdekken"
+    },
+    {
+      "lemma": "schrikken",
+      "pos": "verb",
+      "verb": {
+        "present3": "schrikt",
+        "pastSg": "schrok",
+        "pastPl": "schrokken",
+        "participle": "geschrokken",
+        "aux": "zijn",
+        "irregular": true
+      },
+      "en": "to be startled",
+      "example": {
+        "nl": "Ik ben me rot geschrokken.",
+        "en": "I got a terrible fright."
+      },
+      "fa": "ترسیدن، جا خوردن",
+      "id": "l-schrikken"
+    },
+    {
+      "lemma": "achterlaten",
+      "pos": "verb",
+      "verb": {
+        "present3": "laat achter",
+        "pastSg": "liet achter",
+        "pastPl": "lieten achter",
+        "participle": "achtergelaten",
+        "aux": "hebben",
+        "irregular": true,
+        "separablePrefix": "achter"
+      },
+      "en": "to leave behind",
+      "example": {
+        "nl": "Ik had mijn telefoon in de trein achtergelaten.",
+        "en": "I had left my phone on the train."
+      },
+      "fa": "جا گذاشتن",
+      "id": "l-achterlaten"
+    },
+    {
+      "lemma": "terechtkomen",
+      "pos": "verb",
+      "verb": {
+        "present3": "komt terecht",
+        "pastSg": "kwam terecht",
+        "pastPl": "kwamen terecht",
+        "participle": "terechtgekomen",
+        "aux": "zijn",
+        "irregular": true,
+        "separablePrefix": "terecht"
+      },
+      "en": "to end up",
+      "example": {
+        "nl": "Uiteindelijk kwamen we in een café terecht.",
+        "en": "In the end we ended up in a café."
+      },
+      "fa": "سر درآوردن از",
+      "id": "l-terechtkomen"
+    },
+    {
+      "lemma": "wegrijden",
+      "pos": "verb",
+      "verb": {
+        "present3": "rijdt weg",
+        "pastSg": "reed weg",
+        "pastPl": "reden weg",
+        "participle": "weggereden",
+        "aux": "zijn",
+        "irregular": true,
+        "separablePrefix": "weg"
+      },
+      "en": "to drive off",
+      "example": {
+        "nl": "De bus reed net weg.",
+        "en": "The bus was just driving off."
+      },
+      "id": "l-wegrijden"
+    },
+    {
+      "lemma": "aankijken",
+      "pos": "verb",
+      "verb": {
+        "present3": "kijkt aan",
+        "pastSg": "keek aan",
+        "pastPl": "keken aan",
+        "participle": "aangekeken",
+        "aux": "hebben",
+        "irregular": true,
+        "separablePrefix": "aan"
+      },
+      "en": "to look at (a person)",
+      "example": {
+        "nl": "De agent keek ons streng aan.",
+        "en": "The officer looked at us sternly."
+      },
+      "fa": "نگاه کردن",
+      "id": "l-aankijken"
+    },
+    {
+      "lemma": "opeens",
+      "pos": "adv",
+      "en": "suddenly",
+      "example": {
+        "nl": "Opeens ging het licht uit.",
+        "en": "Suddenly the light went out."
+      },
+      "fa": "ناگهان",
+      "id": "l-opeens"
+    },
+    {
+      "lemma": "verbaasd",
+      "pos": "adj",
+      "en": "surprised",
+      "example": {
+        "nl": "De agent was verbaasd.",
+        "en": "The officer was surprised."
+      },
+      "fa": "متعجب",
+      "id": "l-verbaasd"
+    },
+    {
+      "lemma": "opgelucht",
+      "pos": "adj",
+      "en": "relieved",
+      "example": {
+        "nl": "We waren enorm opgelucht.",
+        "en": "We were enormously relieved."
+      },
+      "fa": "خیالم راحت شد",
+      "id": "l-opgelucht"
+    },
+    {
+      "lemma": "het was zo",
+      "pos": "phrase",
+      "en": "it was like this",
+      "example": {
+        "nl": "Het was zo: we kwamen terug van een feestje.",
+        "en": "It was like this: we were coming back from a party."
+      },
+      "id": "l-het-was-zo"
+    },
+    {
+      "lemma": "aan de hand",
+      "pos": "phrase",
+      "en": "going on, the matter",
+      "example": {
+        "nl": "Wat is er aan de hand?",
+        "en": "What is going on?"
+      },
+      "fa": "چه خبر است",
+      "id": "l-aan-de-hand"
+    },
+    {
+      "lemma": "op slot",
+      "pos": "phrase",
+      "en": "locked",
+      "example": {
+        "nl": "De deur was op slot.",
+        "en": "The door was locked."
+      },
+      "fa": "قفل",
+      "id": "l-op-slot"
+    },
+    {
+      "lemma": "niet te geloven",
+      "pos": "phrase",
+      "en": "unbelievable",
+      "example": {
+        "nl": "Echt niet te geloven!",
+        "en": "Really unbelievable!"
+      },
+      "id": "l-niet-te-geloven"
+    }
   ],
-  "questions": [
-   {
-    "id": "qd1",
-    "question": "Why did Ali have no keys?",
-    "options": [
-     "He had lost them on the train",
-     "He had given them to Daan",
-     "He had locked them in the car",
-     "He thought Sara had hers"
-    ],
-    "correct": 3
-   },
-   {
-    "id": "qd2",
-    "question": "How did Ali try to get in?",
-    "options": [
-     "He climbed up a ladder to the kitchen window",
-     "He broke the lock",
-     "He called a locksmith",
-     "He woke Marieke"
-    ],
-    "correct": 0
-   },
-   {
-    "id": "qd3",
-    "question": "Who had called the police?",
-    "options": [
-     "The neighbour across the street",
-     "Marieke",
-     "Daan",
-     "Ali"
-    ],
-    "correct": 0
-   },
-   {
-    "id": "qd4",
-    "question": "Where were the keys?",
-    "options": [
-     "In the pocket of Sara's other coat",
-     "In the train",
-     "On the kitchen table",
-     "At Daan's"
-    ],
-    "correct": 0
-   }
-  ]
- },
- "readings": [
-  {
-   "id": "r-verhaal",
-   "title": "Een dag die ik niet snel vergeet",
-   "genre": "article",
-   "text": "In de buurtkrant: lezers vertellen over een dag die ze niet snel vergeten.\n\nVorige winter moest ik voor een sollicitatiegesprek naar Rotterdam. Ik had alles goed voorbereid: mijn kleren lagen klaar, mijn papieren zaten in een map en ik had de trein van acht uur uitgezocht. Toch ging bijna alles mis.\n\nOm zeven uur werd ik wakker en zag ik dat het had gesneeuwd. Op het station hoorde ik dat mijn trein niet reed. Ik rende naar de bus, maar die reed net weg toen ik aankwam. Ik begon zenuwachtig te worden, want het gesprek begon om half tien.\n\nGelukkig stopte er een auto. Een vrouw die ik niet kende, vroeg of ik een lift nodig had. Onderweg vertelde ik haar waar ik naartoe moest en waarom. Ze luisterde, stelde een paar vragen en gaf mij zelfs een tip over het gesprek. Om kwart over negen zette ze me voor het kantoor af. Ik had haar niet eens naar haar naam gevraagd.\n\nEen half uur later zat ik tegenover twee mensen van het bedrijf. De deur ging open en daar kwam de directeur binnen. Het was de vrouw van de auto! Ze glimlachte en zei: ‘Volgens mij hebben wij elkaar al gesproken.’\n\nUiteindelijk heb ik de baan gekregen. Sindsdien denk ik anders over sneeuw.",
-   "questions": [
+  "grammar": [
     {
-     "id": "qa1",
-     "question": "What had the writer prepared the evening before?",
-     "options": [
-      "A presentation on a laptop",
-      "Clothes, papers and which train to take",
-      "A lift with a colleague",
-      "Nothing"
-     ],
-     "correct": 1
+      "id": "g-volgorde",
+      "tag": "pluperfect",
+      "title": "Telling a story: simple past and past perfect",
+      "explanation": "A story in Dutch usually uses the **simple past** (*imperfectum*) for the chain of events: *We kwamen thuis, ik zocht mijn sleutel en hij was weg.* Use the **past perfect** (*had/was + participle*) to step further back, to something that happened before the moment you are telling about: *Ik **had** hem 's ochtends nog in mijn jas **gestopt**.*\n\nThe perfect (*heb gebeld*) is common to start or end a story in conversation: *Weet je wat er gisteren is gebeurd?* After that, switch to the simple past.\n\n**Irregular pasts** you need often: *zijn–was–waren, hebben–had–hadden, komen–kwam, gaan–ging, zien–zag, kijken–keek, rijden–reed, klimmen–klom, verliezen–verloor, schrikken–schrok*. **Regular** verbs take *-te(n)* after the sounds of *'t kofschip* (t, k, f, s, ch, p) and *-de(n)* otherwise: *merkte, belde, vertelde, gebeurde*.",
+      "examples": [
+        {
+          "nl": "Toen we aankwamen, was de winkel al gesloten.",
+          "en": "When we arrived, the shop had already closed."
+        },
+        {
+          "nl": "Ik zocht in mijn tas, maar ik had de sleutel op tafel laten liggen.",
+          "en": "I searched my bag, but I had left the key on the table."
+        },
+        {
+          "nl": "De buurman kwam met een ladder en klom naar boven.",
+          "en": "The neighbour came with a ladder and climbed up."
+        },
+        {
+          "nl": "Niemand had iets gemerkt.",
+          "en": "Nobody had noticed anything."
+        }
+      ],
+      "commonErrors": [
+        {
+          "wrong": "We kwamen thuis en ik heb gezocht naar mijn sleutel.",
+          "right": "We kwamen thuis en ik zocht naar mijn sleutel.",
+          "why": "Keep the simple past inside a story; do not switch to the perfect."
+        },
+        {
+          "wrong": "Toen ik kwam aan, de trein was weg.",
+          "right": "Toen ik aankwam, was de trein weg.",
+          "why": "Separable verbs stay together at the end of a subordinate clause, and the main clause then starts with its verb."
+        }
+      ],
+      "fa": "Persian uses ماضی ساده for the main line and ماضی بعید for the earlier past, very similar to Dutch."
     },
     {
-     "id": "qa2",
-     "question": "Why could the writer not take the train?",
-     "options": [
-      "The writer overslept",
-      "It was not running because of the snow",
-      "The writer had no ticket",
-      "The station was closed"
-     ],
-     "correct": 1
-    },
-    {
-     "id": "qa3",
-     "question": "Who was the woman in the car?",
-     "options": [
-      "A neighbour",
-      "The director of the company",
-      "A taxi driver",
-      "An old friend"
-     ],
-     "correct": 1
-    },
-    {
-     "id": "qa4",
-     "question": "What had the writer not done in the car?",
-     "options": [
-      "Told her where to go",
-      "Asked the woman her name",
-      "Answered questions",
-      "Listened to her tip"
-     ],
-     "correct": 1
+      "id": "g-volgwoorden",
+      "tag": "discourse",
+      "title": "Linking a story: toen, nadat, voordat, zodra, daarna",
+      "explanation": "Story words come in two groups, and they change the word order differently.\n\n**Conjunctions** start a subordinate clause, so the verb goes to the end: *toen* (when, once in the past), *nadat* (after), *voordat* (before), *zodra* (as soon as), *terwijl* (while). *Terwijl ik **zocht**, belde Ali de slotenmaker.* With *nadat*, the first action usually has the past perfect: *Nadat we **hadden** gegeten, gingen we.*\n\n**Adverbs** take position 1 and are followed directly by the verb (inversion): *daarna, toen (then), opeens, vervolgens, uiteindelijk, gelukkig*. *Daarna **ging** de telefoon.*\n\nNotice that *toen* is both: *Toen ik thuiskwam, …* (conjunction, verb at the end) and *Toen ging ik naar huis.* (adverb, verb second).",
+      "examples": [
+        {
+          "nl": "Toen we thuiskwamen, stond de deur open.",
+          "en": "When we got home, the door was open."
+        },
+        {
+          "nl": "Toen belde Ali de politie.",
+          "en": "Then Ali called the police."
+        },
+        {
+          "nl": "Nadat de agent was vertrokken, moesten we lachen.",
+          "en": "After the officer had left, we had to laugh."
+        },
+        {
+          "nl": "Zodra ik het raam zag, had ik een idee.",
+          "en": "As soon as I saw the window, I had an idea."
+        }
+      ],
+      "commonErrors": [
+        {
+          "wrong": "Daarna we gingen naar huis.",
+          "right": "Daarna gingen we naar huis.",
+          "why": "After an adverb in position 1 the verb comes second."
+        },
+        {
+          "wrong": "Nadat we aten, gingen we weg.",
+          "right": "Nadat we hadden gegeten, gingen we weg.",
+          "why": "With nadat the earlier action takes the past perfect."
+        }
+      ]
     }
-   ],
-   "glossary": [
-    {
-     "nl": "de buurtkrant",
-     "en": "neighbourhood paper"
-    },
-    {
-     "nl": "het sollicitatiegesprek",
-     "en": "job interview"
-    },
-    {
-     "nl": "de map",
-     "en": "folder"
-    },
-    {
-     "nl": "uitzoeken",
-     "en": "to look up, pick"
-    },
-    {
-     "nl": "sneeuwen",
-     "en": "to snow"
-    },
-    {
-     "nl": "de lift",
-     "en": "lift, ride"
-    },
-    {
-     "nl": "afzetten",
-     "en": "to drop off"
-    },
-    {
-     "nl": "tegenover",
-     "en": "opposite"
-    },
-    {
-     "nl": "de directeur",
-     "en": "director"
-    },
-    {
-     "nl": "glimlachen",
-     "en": "to smile"
-    },
-    {
-     "nl": "sindsdien",
-     "en": "since then"
-    }
-   ]
-  }
- ],
- "writing": [
-  {
-   "id": "w-verhaal",
-   "prompt": "Write about a day when something went wrong and how it ended.",
-   "promptNl": "Vertel over een dag waarop alles misging.",
-   "register": "informal",
-   "minWords": 100,
-   "maxWords": 170,
-   "contentPoints": [
-    "Set the scene: when and where",
-    "Tell what happened in order, using linking words",
-    "Include something that had happened earlier (past perfect)",
-    "Say how it ended and how you felt"
-   ],
-   "modelAnswer": "Vorige maand zou ik mijn ouders van Schiphol halen. Ik was op tijd vertrokken, maar onderweg merkte ik dat ik mijn telefoon thuis had laten liggen. Toen ik op het vliegveld aankwam, was het vliegtuig al geland. Ik zocht overal, maar ik zag mijn ouders niet. Ik raakte bijna in paniek, want ze spreken geen Nederlands. Na een uur vertelde een medewerker dat ze bij de informatiebalie op me wachtten. Ze hadden daar rustig koffie zitten drinken! Uiteindelijk moesten we allemaal lachen. Sindsdien schrijf ik belangrijke nummers ook op papier.",
-   "targetTags": [
-    "pluperfect",
-    "imperfect",
-    "discourse"
-   ]
-  }
- ],
- "roleplay": {
-  "id": "rp-story",
-  "setting": "Your friend asks why you were late yesterday.",
-  "learnerRole": "You were late because of a chain of problems.",
-  "partnerRole": "A curious friend.",
-  "goals": [
-   "Say what happened in order",
-   "Use the past perfect for earlier events",
-   "React to questions",
-   "Say how it ended"
   ],
-  "script": [
-   {
-    "partner": "Waarom was je gisteren zo laat?",
-    "partnerEn": "Why were you so late yesterday?",
-    "expected": [
-     "Je gelooft niet wat er is gebeurd.",
-     "Er ging van alles mis."
+  "dialogue": {
+    "id": "d-main",
+    "title": "Locked out",
+    "setting": "Sara tells Marieke over coffee what happened on Saturday night.",
+    "speakers": [
+      {
+        "name": "Sara",
+        "role": "neighbour and storyteller",
+        "voice": "female"
+      },
+      {
+        "name": "Marieke",
+        "role": "neighbour",
+        "voice": "female"
+      }
     ],
-    "hintEn": "Start your story."
-   },
-   {
-    "partner": "Vertel! Wat gebeurde er eerst?",
-    "partnerEn": "Tell me! What happened first?",
-    "expected": [
-     "Eerst miste ik de bus, omdat ik te laat was opgestaan.",
-     "Eerst merkte ik dat mijn fiets kapot was."
+    "lines": [
+      {
+        "speaker": "Marieke",
+        "nl": "Sara, je ziet er moe uit. Wat is er aan de hand?",
+        "en": "Sara, you look tired. What is going on?"
+      },
+      {
+        "speaker": "Sara",
+        "nl": "Je gelooft niet wat er zaterdagavond is gebeurd!",
+        "en": "You will not believe what happened on Saturday evening!"
+      },
+      {
+        "speaker": "Marieke",
+        "nl": "Vertel! Ik zet intussen koffie.",
+        "en": "Tell me! I will make coffee in the meantime."
+      },
+      {
+        "speaker": "Sara",
+        "nl": "Het was zo: we kwamen terug van een feestje bij Daan. Het was al na middernacht.",
+        "en": "It was like this: we were coming back from a party at Daan's. It was already past midnight."
+      },
+      {
+        "speaker": "Sara",
+        "nl": "Toen we voor de deur stonden, merkte ik dat ik geen sleutel had.",
+        "en": "When we stood at the door, I noticed that I had no key."
+      },
+      {
+        "speaker": "Marieke",
+        "nl": "O nee. En Ali?",
+        "en": "Oh no. And Ali?"
+      },
+      {
+        "speaker": "Sara",
+        "nl": "Ali had zijn sleutels thuis laten liggen, want hij dacht dat ik de mijne bij me had.",
+        "en": "Ali had left his keys at home, because he thought I had mine with me."
+      },
+      {
+        "speaker": "Marieke",
+        "nl": "Dus jullie hadden jezelf buitengesloten.",
+        "en": "So you had locked yourselves out."
+      },
+      {
+        "speaker": "Sara",
+        "nl": "Precies. Ik had ze waarschijnlijk in de trein verloren. Ik raakte bijna in paniek.",
+        "en": "Exactly. I had probably lost them on the train. I almost panicked."
+      },
+      {
+        "speaker": "Marieke",
+        "nl": "Waarom hebben jullie niet bij mij aangebeld?",
+        "en": "Why did you not ring my bell?"
+      },
+      {
+        "speaker": "Sara",
+        "nl": "We wilden je niet wakker maken. Toen zag Ali dat het keukenraam op een kier stond.",
+        "en": "We did not want to wake you. Then Ali saw that the kitchen window was slightly open."
+      },
+      {
+        "speaker": "Sara",
+        "nl": "Hij haalde een ladder uit de schuur en klom naar boven. En opeens stond er een agent achter ons!",
+        "en": "He got a ladder from the shed and climbed up. And suddenly there was a police officer behind us!"
+      },
+      {
+        "speaker": "Marieke",
+        "nl": "Niet te geloven! Wie had de politie gebeld?",
+        "en": "Unbelievable! Who had called the police?"
+      },
+      {
+        "speaker": "Sara",
+        "nl": "De overbuurman. Die dacht dat we inbrekers waren.",
+        "en": "The neighbour across the street. He thought we were burglars."
+      },
+      {
+        "speaker": "Marieke",
+        "nl": "En geloofde de agent jullie?",
+        "en": "And did the officer believe you?"
+      },
+      {
+        "speaker": "Sara",
+        "nl": "Eerst niet. Maar nadat Ali zijn rijbewijs had laten zien, vertrouwde hij ons.",
+        "en": "Not at first. But after Ali had shown his driving licence, he trusted us."
+      },
+      {
+        "speaker": "Marieke",
+        "nl": "En de sleutels?",
+        "en": "And the keys?"
+      },
+      {
+        "speaker": "Sara",
+        "nl": "Die lagen gewoon in de zak van mijn andere jas. Ik had de hele tijd de verkeerde jas aan gehad.",
+        "en": "They were simply in the pocket of my other coat. I had been wearing the wrong coat the whole time."
+      }
     ],
-    "hintEn": "First problem: missed the bus or broken bike."
-   },
-   {
-    "partner": "En daarna?",
-    "partnerEn": "And after that?",
-    "expected": [
-     "Daarna wilde ik de trein nemen, maar die reed niet.",
-     "Toen heb ik een taxi gebeld, maar die kwam niet."
-    ],
-    "hintEn": "Say what you tried next."
-   },
-   {
-    "partner": "Had je niet even kunnen bellen?",
-    "partnerEn": "Could you not have called?",
-    "expected": [
-     "Ik had mijn telefoon thuis laten liggen.",
-     "Mijn telefoon was leeg."
-    ],
-    "hintEn": "You could not: phone problem."
-   },
-   {
-    "partner": "Wat vervelend! Hoe ben je toch gekomen?",
-    "partnerEn": "How annoying! How did you get here after all?",
-    "expected": [
-     "Uiteindelijk heeft een buurman me gebracht.",
-     "Uiteindelijk ben ik gaan lopen."
-    ],
-    "hintEn": "Say how it ended."
-   },
-   {
-    "partner": "Nou, gelukkig ben je er nu.",
-    "partnerEn": "Well, luckily you are here now.",
-    "expected": [
-     "Ja, ik was echt opgelucht toen ik hier was.",
-     "Ja, sorry dat je zo lang hebt gewacht."
-    ],
-    "hintEn": "Show relief or apologise."
-   }
-  ]
- },
- "exercises": [
-  {
-   "id": "x01",
-   "kind": "gapFill",
-   "skill": "grammar",
-   "tags": [
-    "wordChoice"
-   ],
-   "prompt": "Choose the right word for the gap.",
-   "text": "Ik kon niet naar binnen, want de deur was op ___.",
-   "gaps": [
-    [
-     "slot"
+    "questions": [
+      {
+        "id": "qd1",
+        "question": "Why did Ali have no keys?",
+        "options": [
+          "He had lost them on the train",
+          "He had given them to Daan",
+          "He had locked them in the car",
+          "He thought Sara had hers"
+        ],
+        "correct": 3
+      },
+      {
+        "id": "qd2",
+        "question": "How did Ali try to get in?",
+        "options": [
+          "He climbed up a ladder to the kitchen window",
+          "He broke the lock",
+          "He called a locksmith",
+          "He woke Marieke"
+        ],
+        "correct": 0
+      },
+      {
+        "id": "qd3",
+        "question": "Who had called the police?",
+        "options": [
+          "The neighbour across the street",
+          "Marieke",
+          "Daan",
+          "Ali"
+        ],
+        "correct": 0
+      },
+      {
+        "id": "qd4",
+        "question": "Where were the keys?",
+        "options": [
+          "In the pocket of Sara's other coat",
+          "In the train",
+          "On the kitchen table",
+          "At Daan's"
+        ],
+        "correct": 0
+      }
     ]
-   ],
-   "en": "I could not get in, because the door was locked."
   },
-  {
-   "id": "x02",
-   "kind": "gapFill",
-   "skill": "grammar",
-   "tags": [
-    "wordChoice"
-   ],
-   "prompt": "Choose the right word for the gap.",
-   "text": "We hadden onszelf ___: de sleutels lagen binnen.",
-   "gaps": [
-    [
-     "buitengesloten"
-    ]
-   ]
-  },
-  {
-   "id": "x03",
-   "kind": "gapFill",
-   "skill": "grammar",
-   "tags": [
-    "wordChoice"
-   ],
-   "prompt": "Choose the right word for the gap.",
-   "text": "De ___ kwam het slot vervangen.",
-   "gaps": [
-    [
-     "slotenmaker"
-    ]
-   ]
-  },
-  {
-   "id": "x04",
-   "kind": "gapFill",
-   "skill": "grammar",
-   "tags": [
-    "wordChoice"
-   ],
-   "prompt": "Choose the right word for the gap.",
-   "text": "Wat is er aan de ___? Je ziet er bleek uit.",
-   "gaps": [
-    [
-     "hand"
-    ]
-   ],
-   "en": "What is going on? You look pale."
-  },
-  {
-   "id": "x05",
-   "kind": "gapFill",
-   "skill": "grammar",
-   "tags": [
-    "wordChoice"
-   ],
-   "prompt": "Choose the right word for the gap.",
-   "text": "Het eten was niet te ___!",
-   "gaps": [
-    [
-     "geloven"
-    ]
-   ],
-   "hint": "Part of the expression for \"unbelievable\"."
-  },
-  {
-   "id": "x06",
-   "kind": "gapFill",
-   "skill": "grammar",
-   "tags": [
-    "wordChoice"
-   ],
-   "prompt": "Choose the right word for the gap.",
-   "text": "We stonden bij de bushalte, maar de bus reed net ___.",
-   "gaps": [
-    [
-     "weg"
-    ]
-   ]
-  },
-  {
-   "id": "x07",
-   "kind": "gapFill",
-   "skill": "grammar",
-   "tags": [
-    "wordChoice"
-   ],
-   "prompt": "Choose the right word for the gap.",
-   "text": "Toen ik de politie zag, ___ ik me rot.",
-   "gaps": [
-    [
-     "schrok"
-    ]
-   ],
-   "hint": "simple past of schrikken"
-  },
-  {
-   "id": "x08",
-   "kind": "gapFill",
-   "skill": "grammar",
-   "tags": [
-    "imperfect"
-   ],
-   "prompt": "Fill in the gap.",
-   "text": "We ___ thuis en zagen dat het raam openstond. (komen)",
-   "gaps": [
-    [
-     "kwamen"
-    ]
-   ]
-  },
-  {
-   "id": "x09",
-   "kind": "gapFill",
-   "skill": "grammar",
-   "tags": [
-    "imperfect"
-   ],
-   "prompt": "Fill in the gap.",
-   "text": "Ali ___ naar boven via de ladder. (klimmen)",
-   "gaps": [
-    [
-     "klom"
-    ]
-   ]
-  },
-  {
-   "id": "x10",
-   "kind": "gapFill",
-   "skill": "grammar",
-   "tags": [
-    "imperfect"
-   ],
-   "prompt": "Fill in the gap.",
-   "text": "Ik ___ in mijn tas, maar ik vond niets. (kijken)",
-   "gaps": [
-    [
-     "keek"
-    ]
-   ]
-  },
-  {
-   "id": "x11",
-   "kind": "gapFill",
-   "skill": "grammar",
-   "tags": [
-    "pluperfect"
-   ],
-   "prompt": "Fill in the gap.",
-   "text": "Ik kon niet bellen: ik ___ mijn telefoon in de trein laten liggen.",
-   "gaps": [
-    [
-     "had"
-    ]
-   ]
-  },
-  {
-   "id": "x12",
-   "kind": "gapFill",
-   "skill": "grammar",
-   "tags": [
-    "pluperfect"
-   ],
-   "prompt": "Fill in the gap.",
-   "text": "Toen de agent aankwam, ___ de buurman al naar binnen gegaan.",
-   "gaps": [
-    [
-     "was"
-    ]
-   ]
-  },
-  {
-   "id": "x13",
-   "kind": "gapFill",
-   "skill": "grammar",
-   "tags": [
-    "discourse",
-    "timeClauses"
-   ],
-   "prompt": "Fill in the gap.",
-   "text": "___ we hadden gegeten, gingen we naar huis.",
-   "gaps": [
-    [
-     "Nadat"
-    ]
-   ],
-   "hint": "after"
-  },
-  {
-   "id": "x14",
-   "kind": "gapFill",
-   "skill": "grammar",
-   "tags": [
-    "discourse",
-    "timeClauses"
-   ],
-   "prompt": "Fill in the gap.",
-   "text": "___ we binnen waren, ging het alarm af.",
-   "gaps": [
-    [
-     "Zodra"
-    ]
-   ],
-   "hint": "as soon as"
-  },
-  {
-   "id": "x15",
-   "kind": "gapFill",
-   "skill": "grammar",
-   "tags": [
-    "discourse",
-    "inversion"
-   ],
-   "prompt": "Fill in the gap.",
-   "text": "Eerst zochten we buiten. Daarna ___ we in de schuur. (kijken)",
-   "gaps": [
-    [
-     "keken"
-    ]
-   ]
-  },
-  {
-   "id": "x16",
-   "kind": "wordOrder",
-   "skill": "grammar",
-   "tags": [
-    "discourse",
-    "v2"
-   ],
-   "prompt": "Put the words in the right order.",
-   "tiles": [
-    "Toen",
-    "we",
-    "thuiskwamen,",
-    "stond",
-    "de deur",
-    "open."
-   ],
-   "en": "When we got home, the door was open.",
-   "answers": [
-    "Toen we thuiskwamen, stond de deur open."
-   ]
-  },
-  {
-   "id": "x17",
-   "kind": "wordOrder",
-   "skill": "grammar",
-   "tags": [
-    "pluperfect"
-   ],
-   "prompt": "Put the words in the right order.",
-   "tiles": [
-    "Ik",
-    "had",
-    "mijn sleutels",
-    "op het werk",
-    "laten liggen."
-   ],
-   "en": "I had left my keys at work.",
-   "answers": [
-    "Ik had mijn sleutels op het werk laten liggen."
-   ]
-  },
-  {
-   "id": "x18",
-   "kind": "wordOrder",
-   "skill": "grammar",
-   "tags": [
-    "discourse",
-    "inversion"
-   ],
-   "prompt": "Put the words in the right order.",
-   "tiles": [
-    "Opeens",
-    "stond",
-    "er",
-    "een agent",
-    "achter ons."
-   ],
-   "en": "Suddenly there was a police officer behind us.",
-   "answers": [
-    "Opeens stond er een agent achter ons."
-   ]
-  },
-  {
-   "id": "x19",
-   "kind": "wordOrder",
-   "skill": "grammar",
-   "tags": [
-    "discourse",
-    "pluperfect"
-   ],
-   "prompt": "Put the words in the right order.",
-   "tiles": [
-    "Nadat",
-    "de agent",
-    "was",
-    "vertrokken,",
-    "moesten",
-    "we",
-    "lachen."
-   ],
-   "en": "After the officer had left, we had to laugh.",
-   "answers": [
-    "Nadat de agent was vertrokken, moesten we lachen."
-   ]
-  },
-  {
-   "id": "x20",
-   "kind": "wordOrder",
-   "skill": "grammar",
-   "tags": [
-    "discourse",
-    "verbFinal"
-   ],
-   "prompt": "Put the words in the right order.",
-   "tiles": [
-    "Terwijl",
-    "ik",
-    "zocht,",
-    "belde",
-    "Ali",
-    "de slotenmaker."
-   ],
-   "en": "While I was searching, Ali called the locksmith.",
-   "answers": [
-    "Terwijl ik zocht, belde Ali de slotenmaker."
-   ]
-  },
-  {
-   "id": "x21",
-   "kind": "wordOrder",
-   "skill": "grammar",
-   "tags": [
-    "pluperfect",
-    "questions"
-   ],
-   "prompt": "Put the words in the right order.",
-   "tiles": [
-    "Wie",
-    "had",
-    "de politie",
-    "gebeld?"
-   ],
-   "en": "Who had called the police?",
-   "answers": [
-    "Wie had de politie gebeld?"
-   ]
-  },
-  {
-   "id": "x22",
-   "kind": "wordOrder",
-   "skill": "grammar",
-   "tags": [
-    "indirectSpeech",
-    "verbFinal"
-   ],
-   "prompt": "Put the words in the right order.",
-   "tiles": [
-    "De agent",
-    "vroeg",
-    "of",
-    "wij",
-    "daar",
-    "woonden."
-   ],
-   "en": "The officer asked whether we lived there.",
-   "answers": [
-    "De agent vroeg of wij daar woonden."
-   ]
-  },
-  {
-   "id": "x23",
-   "kind": "wordOrder",
-   "skill": "grammar",
-   "tags": [
-    "imperfect",
-    "inversion"
-   ],
-   "prompt": "Put the words in the right order.",
-   "tiles": [
-    "uiteindelijk",
-    "vond",
-    "ik",
-    "de sleutels",
-    "in mijn jas."
-   ],
-   "en": "Eventually I found the keys in my coat.",
-   "answers": [
-    "Uiteindelijk vond ik de sleutels in mijn jas.",
-    "Ik vond uiteindelijk de sleutels in mijn jas.",
-    "De sleutels vond ik uiteindelijk in mijn jas."
-   ]
-  },
-  {
-   "id": "x24",
-   "kind": "wordOrder",
-   "skill": "grammar",
-   "tags": [
-    "reflexive",
-    "imperfect"
-   ],
-   "prompt": "Put the words in the right order.",
-   "tiles": [
-    "Ik",
-    "schrok",
-    "me",
-    "rot."
-   ],
-   "en": "I got a terrible fright.",
-   "answers": [
-    "Ik schrok me rot."
-   ]
-  },
-  {
-   "id": "x25",
-   "kind": "conjugate",
-   "skill": "grammar",
-   "tags": [
-    "imperfect"
-   ],
-   "prompt": "Give the simple past form of the verb.",
-   "verb": "verliezen",
-   "subject": "ik",
-   "tense": "imperfect",
-   "sentence": "Op de markt ___ ik mijn portemonnee.",
-   "answers": [
-    "verloor"
-   ]
-  },
-  {
-   "id": "x26",
-   "kind": "conjugate",
-   "skill": "grammar",
-   "tags": [
-    "imperfect"
-   ],
-   "prompt": "Give the simple past form of the verb.",
-   "verb": "gebeuren",
-   "subject": "het",
-   "tense": "imperfect",
-   "sentence": "Dat ___ allemaal op zaterdagavond.",
-   "answers": [
-    "gebeurde"
-   ]
-  },
-  {
-   "id": "x27",
-   "kind": "conjugate",
-   "skill": "grammar",
-   "tags": [
-    "imperfect"
-   ],
-   "prompt": "Give the simple past form of the verb.",
-   "verb": "merken",
-   "subject": "wij",
-   "tense": "imperfect",
-   "sentence": "Pas bij de deur ___ wij dat de sleutel weg was.",
-   "answers": [
-    "merkten"
-   ]
-  },
-  {
-   "id": "x28",
-   "kind": "conjugate",
-   "skill": "grammar",
-   "tags": [
-    "pluperfect"
-   ],
-   "prompt": "Give the past perfect form of the verb.",
-   "verb": "vertellen",
-   "subject": "Ali",
-   "tense": "pluperfect",
-   "sentence": "Marieke wist het al, omdat Ali het ___.",
-   "answers": [
-    "had verteld",
-    "verteld had"
-   ]
-  },
-  {
-   "id": "x29",
-   "kind": "conjugate",
-   "skill": "grammar",
-   "tags": [
-    "pluperfect"
-   ],
-   "prompt": "Give the past perfect form of the verb.",
-   "verb": "klimmen",
-   "subject": "Ali",
-   "tense": "pluperfect",
-   "sentence": "De agent zag dat Ali naar boven ___.",
-   "answers": [
-    "was geklommen",
-    "geklommen was"
-   ]
-  },
-  {
-   "id": "x30",
-   "kind": "conjugate",
-   "skill": "grammar",
-   "tags": [
-    "imperfect"
-   ],
-   "prompt": "Give the simple past form of the verb.",
-   "verb": "vertrekken",
-   "subject": "de trein",
-   "tense": "imperfect",
-   "sentence": "De trein ___ precies om twaalf uur.",
-   "answers": [
-    "vertrok"
-   ]
-  },
-  {
-   "id": "x31",
-   "kind": "conjugate",
-   "skill": "grammar",
-   "tags": [
-    "separable",
-    "imperfect"
-   ],
-   "prompt": "Give the simple past form of the verb.",
-   "verb": "aankijken",
-   "subject": "de agent",
-   "tense": "imperfect",
-   "sentence": "De agent ___ ons streng ___.",
-   "answers": [
-    "keek aan"
-   ],
-   "hint": "Type both parts: past form and prefix."
-  },
-  {
-   "id": "x32",
-   "kind": "translate",
-   "skill": "writing",
-   "tags": [
-    "pluperfect"
-   ],
-   "prompt": "Translate into Dutch.",
-   "en": "I had lost my keys.",
-   "answers": [
-    "Ik had mijn sleutels verloren.",
-    "Ik was mijn sleutels verloren.",
-    "Ik had mijn sleutels kwijtgemaakt.",
-    "Ik was mijn sleutels kwijtgeraakt."
-   ]
-  },
-  {
-   "id": "x33",
-   "kind": "translate",
-   "skill": "writing",
-   "tags": [
-    "discourse",
-    "inversion"
-   ],
-   "prompt": "Translate into Dutch.",
-   "en": "Then suddenly the light went out.",
-   "answers": [
-    "Toen ging opeens het licht uit.",
-    "Toen ging het licht opeens uit.",
-    "Opeens ging toen het licht uit.",
-    "Toen ging plotseling het licht uit.",
-    "Toen ging het licht plotseling uit."
-   ]
-  },
-  {
-   "id": "x34",
-   "kind": "translate",
-   "skill": "writing",
-   "tags": [
-    "questions",
-    "perfectZijn"
-   ],
-   "prompt": "Translate into Dutch.",
-   "en": "What exactly happened?",
-   "answers": [
-    "Wat is er precies gebeurd?",
-    "Wat is er gebeurd?",
-    "Wat gebeurde er precies?",
-    "Wat is er nou precies gebeurd?"
-   ]
-  },
-  {
-   "id": "x35",
-   "kind": "translate",
-   "skill": "writing",
-   "tags": [
-    "discourse",
-    "pluperfect"
-   ],
-   "prompt": "Translate into Dutch.",
-   "en": "After we had eaten, we went home.",
-   "answers": [
-    "Nadat we hadden gegeten, gingen we naar huis.",
-    "Nadat we gegeten hadden, gingen we naar huis.",
-    "Nadat we hadden gegeten, zijn we naar huis gegaan.",
-    "Nadat we gegeten hadden, zijn we naar huis gegaan.",
-    "We gingen naar huis nadat we hadden gegeten.",
-    "We gingen naar huis nadat we gegeten hadden.",
-    "We zijn naar huis gegaan nadat we hadden gegeten.",
-    "We zijn naar huis gegaan nadat we gegeten hadden."
-   ]
-  },
-  {
-   "id": "x36",
-   "kind": "translate",
-   "skill": "writing",
-   "tags": [
-    "imperfect",
-    "timeClauses"
-   ],
-   "prompt": "Translate into Dutch.",
-   "en": "When I arrived, the shop was already closed.",
-   "answers": [
-    "Toen ik aankwam, was de winkel al dicht.",
-    "Toen ik aankwam, was de winkel al gesloten.",
-    "De winkel was al dicht toen ik aankwam.",
-    "De winkel was al gesloten toen ik aankwam.",
-    "Toen ik arriveerde, was de winkel al dicht.",
-    "Toen ik arriveerde, was de winkel al gesloten."
-   ]
-  },
-  {
-   "id": "x37",
-   "kind": "translate",
-   "skill": "writing",
-   "tags": [
-    "imperfect"
-   ],
-   "prompt": "Translate into Dutch.",
-   "en": "He thought that I had my keys with me.",
-   "answers": [
-    "Hij dacht dat ik mijn sleutels bij me had.",
-    "Hij dacht dat ik mijn sleutels bij mij had."
-   ]
-  },
-  {
-   "id": "x38",
-   "kind": "translate",
-   "skill": "writing",
-   "tags": [
-    "discourse"
-   ],
-   "prompt": "Translate into Dutch.",
-   "en": "Unfortunately the neighbour was not at home.",
-   "answers": [
-    "Helaas was de buurman niet thuis.",
-    "Helaas was de buurvrouw niet thuis.",
-    "De buurman was helaas niet thuis.",
-    "De buurvrouw was helaas niet thuis.",
-    "Jammer genoeg was de buurman niet thuis.",
-    "Jammer genoeg was de buurvrouw niet thuis."
-   ]
-  },
-  {
-   "id": "x39",
-   "kind": "transform",
-   "skill": "grammar",
-   "tags": [
-    "discourse",
-    "timeClauses"
-   ],
-   "prompt": "Join the sentences. Start with \"Toen\".",
-   "source": "Ik kwam thuis. De telefoon ging.",
-   "answers": [
-    "Toen ik thuiskwam, ging de telefoon."
-   ]
-  },
-  {
-   "id": "x40",
-   "kind": "transform",
-   "skill": "grammar",
-   "tags": [
-    "discourse",
-    "pluperfect"
-   ],
-   "prompt": "Join the sentences with \"nadat\". Start with \"Nadat\".",
-   "source": "We hadden koffie gedronken. We gingen wandelen.",
-   "answers": [
-    "Nadat we koffie hadden gedronken, gingen we wandelen.",
-    "Nadat we koffie gedronken hadden, gingen we wandelen."
-   ]
-  },
-  {
-   "id": "x41",
-   "kind": "transform",
-   "skill": "grammar",
-   "tags": [
-    "imperfect"
-   ],
-   "prompt": "Tell it in the simple past.",
-   "source": "Ik zie een agent en ik schrik.",
-   "answers": [
-    "Ik zag een agent en ik schrok."
-   ]
-  },
-  {
-   "id": "x42",
-   "kind": "transform",
-   "skill": "grammar",
-   "tags": [
-    "discourse",
-    "inversion"
-   ],
-   "prompt": "Start the sentence with \"Daarna\".",
-   "source": "We gingen naar binnen.",
-   "answers": [
-    "Daarna gingen we naar binnen."
-   ]
-  },
-  {
-   "id": "x43",
-   "kind": "transform",
-   "skill": "grammar",
-   "tags": [
-    "indirectSpeech",
-    "pluperfect"
-   ],
-   "prompt": "Report it. Start with \"Sara zei dat …\".",
-   "source": "‘We hadden de sleutels vergeten.’",
-   "answers": [
-    "Sara zei dat ze de sleutels hadden vergeten.",
-    "Sara zei dat ze de sleutels vergeten hadden.",
-    "Sara zei dat zij de sleutels hadden vergeten.",
-    "Sara zei dat zij de sleutels vergeten hadden."
-   ]
-  },
-  {
-   "id": "x44",
-   "kind": "errorSpot",
-   "skill": "grammar",
-   "tags": [
-    "imperfect"
-   ],
-   "prompt": "One thing is wrong. Write the corrected sentence.",
-   "sentence": "Gisteren kwamde de slotenmaker pas om middernacht.",
-   "wrong": "kwamde",
-   "answers": [
-    "Gisteren kwam de slotenmaker pas om middernacht."
-   ],
-   "why": "komen is irregular."
-  },
-  {
-   "id": "x45",
-   "kind": "errorSpot",
-   "skill": "grammar",
-   "tags": [
-    "discourse",
-    "inversion"
-   ],
-   "prompt": "One thing is wrong. Write the corrected sentence.",
-   "sentence": "Daarna we belden de politie.",
-   "wrong": "we belden",
-   "answers": [
-    "Daarna belden we de politie."
-   ],
-   "why": "The verb comes second."
-  },
-  {
-   "id": "x46",
-   "kind": "errorSpot",
-   "skill": "grammar",
-   "tags": [
-    "pluperfect"
-   ],
-   "prompt": "One thing is wrong. Write the corrected sentence.",
-   "sentence": "Toen ik aankwam, had de bus al vertrokken.",
-   "wrong": "had",
-   "answers": [
-    "Toen ik aankwam, was de bus al vertrokken."
-   ],
-   "why": "vertrekken takes zijn."
-  },
-  {
-   "id": "x47",
-   "kind": "errorSpot",
-   "skill": "grammar",
-   "tags": [
-    "timeClauses"
-   ],
-   "prompt": "One thing is wrong. Write the corrected sentence.",
-   "sentence": "Als ik gisteren thuiskwam, was de deur open.",
-   "wrong": "Als",
-   "answers": [
-    "Toen ik gisteren thuiskwam, was de deur open."
-   ],
-   "why": "Use toen for one moment in the past."
-  },
-  {
-   "id": "x48",
-   "kind": "errorSpot",
-   "skill": "grammar",
-   "tags": [
-    "separable",
-    "verbFinal"
-   ],
-   "prompt": "One thing is wrong. Write the corrected sentence.",
-   "sentence": "Toen ik kwam aan, was iedereen al weg.",
-   "wrong": "kwam aan",
-   "answers": [
-    "Toen ik aankwam, was iedereen al weg."
-   ],
-   "why": "In a subordinate clause the separable verb stays together."
-  },
-  {
-   "id": "x49",
-   "kind": "multipleChoice",
-   "skill": "reading",
-   "tags": [
-    "pluperfect"
-   ],
-   "prompt": "Choose the best answer.",
-   "question": "\"Toen we bij Daan aankwamen, was het eten al op.\" What does this mean?",
-   "options": [
-    "The food was finished before they arrived",
-    "They ate the food on arrival",
-    "The food arrived after them",
-    "They brought no food"
-   ],
-   "correct": 0
-  },
-  {
-   "id": "x50",
-   "kind": "multipleChoice",
-   "skill": "reading",
-   "tags": [
-    "discourse"
-   ],
-   "prompt": "Choose the best answer.",
-   "question": "Which word means \"as soon as\"?",
-   "options": [
-    "totdat",
-    "hoewel",
-    "zodra",
-    "tenzij"
-   ],
-   "correct": 2
-  },
-  {
-   "id": "x51",
-   "kind": "multipleChoice",
-   "skill": "reading",
-   "tags": [
-    "wordChoice"
-   ],
-   "prompt": "Choose the best answer.",
-   "question": "\"Ik ben me rot geschrokken.\" What does the speaker feel?",
-   "options": [
-    "Great boredom",
-    "Anger at someone",
-    "Happiness",
-    "A big fright"
-   ],
-   "correct": 3
-  },
-  {
-   "id": "x52",
-   "kind": "multipleChoice",
-   "skill": "reading",
-   "tags": [
-    "discourse"
-   ],
-   "prompt": "Choose the best answer.",
-   "question": "\"Nadat Sara had gebeld, ging ze slapen.\" What did she do first?",
-   "options": [
-    "She went to sleep",
-    "She made the call",
-    "Both at once",
-    "Neither"
-   ],
-   "correct": 1
-  },
-  {
-   "id": "x53",
-   "kind": "multipleChoice",
-   "skill": "reading",
-   "tags": [
-    "wordChoice"
-   ],
-   "prompt": "Choose the best answer.",
-   "question": "\"Het raam stond op een kier.\" How was the window?",
-   "options": [
-    "Slightly open",
-    "Wide open",
-    "Broken",
-    "Locked"
-   ],
-   "correct": 0
-  },
-  {
-   "id": "x54",
-   "kind": "dictation",
-   "skill": "listening",
-   "tags": [
-    "imperfect"
-   ],
-   "prompt": "Listen and type the sentence.",
-   "audioText": "Toen we voor de deur stonden, merkte ik het pas.",
-   "answers": [
-    "Toen we voor de deur stonden, merkte ik het pas."
-   ]
-  },
-  {
-   "id": "x55",
-   "kind": "dictation",
-   "skill": "listening",
-   "tags": [
-    "pluperfect"
-   ],
-   "prompt": "Listen and type the sentence.",
-   "audioText": "Iemand had de politie gebeld.",
-   "answers": [
-    "Iemand had de politie gebeld."
-   ]
-  },
-  {
-   "id": "x56",
-   "kind": "dictation",
-   "skill": "listening",
-   "tags": [
-    "discourse"
-   ],
-   "prompt": "Listen and type the sentence.",
-   "audioText": "Uiteindelijk is alles goed gekomen.",
-   "answers": [
-    "Uiteindelijk is alles goed gekomen."
-   ]
-  },
-  {
-   "id": "x57",
-   "kind": "dictation",
-   "skill": "listening",
-   "tags": [
-    "imperfect"
-   ],
-   "prompt": "Listen and type the sentence.",
-   "audioText": "De buurman haalde een ladder uit de schuur.",
-   "answers": [
-    "De buurman haalde een ladder uit de schuur."
-   ]
-  },
-  {
-   "id": "x58",
-   "kind": "dictation",
-   "skill": "listening",
-   "tags": [
-    "reflexive"
-   ],
-   "prompt": "Listen and type the sentence.",
-   "audioText": "Ik schrok me echt rot.",
-   "answers": [
-    "Ik schrok me echt rot."
-   ]
-  },
-  {
-   "id": "x59",
-   "kind": "listenChoose",
-   "skill": "listening",
-   "tags": [
-    "pluperfect"
-   ],
-   "prompt": "Listen and answer the question.",
-   "audioText": "Ik wilde betalen, maar ik had mijn pinpas thuis laten liggen.",
-   "question": "Why could the speaker not pay?",
-   "options": [
-    "The card was broken",
-    "There was no money in the account",
-    "The bank card was at home",
-    "The shop only took cash"
-   ],
-   "correct": 2
-  },
-  {
-   "id": "x60",
-   "kind": "listenChoose",
-   "skill": "listening",
-   "tags": [
-    "imperfect"
-   ],
-   "prompt": "Listen and answer the question.",
-   "audioText": "De trein stopte midden in het weiland en bleef daar bijna een uur staan.",
-   "question": "What happened to the train?",
-   "options": [
-    "It left an hour early",
-    "It was cancelled",
-    "It went to the wrong city",
-    "It stood still in the fields for almost an hour"
-   ],
-   "correct": 3
-  },
-  {
-   "id": "x61",
-   "kind": "listenChoose",
-   "skill": "listening",
-   "tags": [
-    "discourse"
-   ],
-   "prompt": "Listen and answer the question.",
-   "audioText": "Eerst dachten we dat het een grap was, maar toen zagen we de brandweer.",
-   "question": "What made them take it seriously?",
-   "options": [
-    "A phone call",
-    "Reading the news",
-    "Seeing the fire brigade",
-    "A loud bang"
-   ],
-   "correct": 2
-  },
-  {
-   "id": "x62",
-   "kind": "listenChoose",
-   "skill": "listening",
-   "tags": [
-    "pluperfect"
-   ],
-   "prompt": "Listen and answer the question.",
-   "audioText": "Toen ik eindelijk bij de bioscoop aankwam, was de film al begonnen.",
-   "question": "What had happened before the speaker arrived?",
-   "options": [
-    "The film had started",
-    "The film had ended",
-    "The friends had left",
-    "The cinema had closed"
-   ],
-   "correct": 0
-  },
-  {
-   "id": "x63",
-   "kind": "listenChoose",
-   "skill": "listening",
-   "tags": [
-    "imperfect"
-   ],
-   "prompt": "Listen and answer the question.",
-   "audioText": "Mijn zoon vond de ring in de tuin, drie jaar nadat ik hem had verloren.",
-   "question": "When was the ring found?",
-   "options": [
-    "Three days after it was lost",
-    "The same evening",
-    "It was never found",
-    "Three years after it was lost"
-   ],
-   "correct": 3
-  },
-  {
-   "id": "x64",
-   "kind": "dialogueComplete",
-   "skill": "speaking",
-   "tags": [
-    "discourse"
-   ],
-   "prompt": "Say that suddenly a police officer was behind you.",
-   "lines": [
+  "readings": [
     {
-     "speaker": "Marieke",
-     "nl": "En wat gebeurde er toen?"
-    },
-    {
-     "speaker": "Sara",
-     "nl": "___"
-    },
-    {
-     "speaker": "Marieke",
-     "nl": "Niet te geloven!"
+      "id": "r-verhaal",
+      "title": "Een dag die ik niet snel vergeet",
+      "genre": "article",
+      "text": "In de buurtkrant: lezers vertellen over een dag die ze niet snel vergeten.\n\nVorige winter moest ik voor een sollicitatiegesprek naar Rotterdam. Ik had alles goed voorbereid: mijn kleren lagen klaar, mijn papieren zaten in een map en ik had de trein van acht uur uitgezocht. Toch ging bijna alles mis.\n\nOm zeven uur werd ik wakker en zag ik dat het had gesneeuwd. Op het station hoorde ik dat mijn trein niet reed. Ik rende naar de bus, maar die reed net weg toen ik aankwam. Ik begon zenuwachtig te worden, want het gesprek begon om half tien.\n\nGelukkig stopte er een auto. Een vrouw die ik niet kende, vroeg of ik een lift nodig had. Onderweg vertelde ik haar waar ik naartoe moest en waarom. Ze luisterde, stelde een paar vragen en gaf mij zelfs een tip over het gesprek. Om kwart over negen zette ze me voor het kantoor af. Ik had haar niet eens naar haar naam gevraagd.\n\nEen half uur later zat ik tegenover twee mensen van het bedrijf. De deur ging open en daar kwam de directeur binnen. Het was de vrouw van de auto! Ze glimlachte en zei: ‘Volgens mij hebben wij elkaar al gesproken.’\n\nUiteindelijk heb ik de baan gekregen. Sindsdien denk ik anders over sneeuw.",
+      "questions": [
+        {
+          "id": "qa1",
+          "question": "What had the writer prepared the evening before?",
+          "options": [
+            "A presentation on a laptop",
+            "Clothes, papers and which train to take",
+            "A lift with a colleague",
+            "Nothing"
+          ],
+          "correct": 1
+        },
+        {
+          "id": "qa2",
+          "question": "Why could the writer not take the train?",
+          "options": [
+            "The writer overslept",
+            "It was not running because of the snow",
+            "The writer had no ticket",
+            "The station was closed"
+          ],
+          "correct": 1
+        },
+        {
+          "id": "qa3",
+          "question": "Who was the woman in the car?",
+          "options": [
+            "A neighbour",
+            "The director of the company",
+            "A taxi driver",
+            "An old friend"
+          ],
+          "correct": 1
+        },
+        {
+          "id": "qa4",
+          "question": "What had the writer not done in the car?",
+          "options": [
+            "Told her where to go",
+            "Asked the woman her name",
+            "Answered questions",
+            "Listened to her tip"
+          ],
+          "correct": 1
+        }
+      ],
+      "glossary": [
+        {
+          "nl": "de buurtkrant",
+          "en": "neighbourhood paper"
+        },
+        {
+          "nl": "het sollicitatiegesprek",
+          "en": "job interview"
+        },
+        {
+          "nl": "de map",
+          "en": "folder"
+        },
+        {
+          "nl": "uitzoeken",
+          "en": "to look up, pick"
+        },
+        {
+          "nl": "sneeuwen",
+          "en": "to snow"
+        },
+        {
+          "nl": "de lift",
+          "en": "lift, ride"
+        },
+        {
+          "nl": "afzetten",
+          "en": "to drop off"
+        },
+        {
+          "nl": "tegenover",
+          "en": "opposite"
+        },
+        {
+          "nl": "de directeur",
+          "en": "director"
+        },
+        {
+          "nl": "glimlachen",
+          "en": "to smile"
+        },
+        {
+          "nl": "sindsdien",
+          "en": "since then"
+        }
+      ]
     }
-   ],
-   "gapIndex": 1,
-   "answers": [
-    "Opeens stond er een agent achter ons.",
-    "Toen stond er opeens een agent achter ons.",
-    "Toen kwam er een agent.",
-    "Toen kwam er opeens een agent."
-   ]
-  },
-  {
-   "id": "x65",
-   "kind": "dialogueComplete",
-   "skill": "speaking",
-   "tags": [
-    "pluperfect"
-   ],
-   "prompt": "Say the key was in your other coat.",
-   "lines": [
+  ],
+  "writing": [
     {
-     "speaker": "Ali",
-     "nl": "Waarom had je geen sleutel?"
-    },
-    {
-     "speaker": "Sara",
-     "nl": "___"
-    },
-    {
-     "speaker": "Ali",
-     "nl": "Nou, dan weet ik genoeg."
+      "id": "w-verhaal",
+      "prompt": "Write about a day when something went wrong and how it ended.",
+      "promptNl": "Vertel over een dag waarop alles misging.",
+      "register": "informal",
+      "minWords": 100,
+      "maxWords": 170,
+      "contentPoints": [
+        "Set the scene: when and where",
+        "Tell what happened in order, using linking words",
+        "Include something that had happened earlier (past perfect)",
+        "Say how it ended and how you felt"
+      ],
+      "modelAnswer": "Vorige maand zou ik mijn ouders van Schiphol halen. Ik was op tijd vertrokken, maar onderweg merkte ik dat ik mijn telefoon thuis had laten liggen. Toen ik op het vliegveld aankwam, was het vliegtuig al geland. Ik zocht overal, maar ik zag mijn ouders niet. Ik raakte bijna in paniek, want ze spreken geen Nederlands. Na een uur vertelde een medewerker dat ze bij de informatiebalie op me wachtten. Ze hadden daar rustig koffie zitten drinken! Uiteindelijk moesten we allemaal lachen. Sindsdien schrijf ik belangrijke nummers ook op papier.",
+      "targetTags": [
+        "pluperfect",
+        "imperfect",
+        "discourse"
+      ]
     }
-   ],
-   "gapIndex": 1,
-   "answers": [
-    "Ik had hem in mijn andere jas laten zitten.",
-    "Ik had de sleutel in mijn andere jas laten zitten.",
-    "De sleutel zat in mijn andere jas.",
-    "Hij zat in mijn andere jas."
-   ]
+  ],
+  "roleplay": {
+    "id": "rp-story",
+    "setting": "Your friend asks why you were late yesterday.",
+    "learnerRole": "You were late because of a chain of problems.",
+    "partnerRole": "A curious friend.",
+    "goals": [
+      "Say what happened in order",
+      "Use the past perfect for earlier events",
+      "React to questions",
+      "Say how it ended"
+    ],
+    "script": [
+      {
+        "partner": "Waarom was je gisteren zo laat?",
+        "partnerEn": "Why were you so late yesterday?",
+        "expected": [
+          "Je gelooft niet wat er is gebeurd.",
+          "Er ging van alles mis."
+        ],
+        "hintEn": "Start your story."
+      },
+      {
+        "partner": "Vertel! Wat gebeurde er eerst?",
+        "partnerEn": "Tell me! What happened first?",
+        "expected": [
+          "Eerst miste ik de bus, omdat ik te laat was opgestaan.",
+          "Eerst merkte ik dat mijn fiets kapot was."
+        ],
+        "hintEn": "First problem: missed the bus or broken bike."
+      },
+      {
+        "partner": "En daarna?",
+        "partnerEn": "And after that?",
+        "expected": [
+          "Daarna wilde ik de trein nemen, maar die reed niet.",
+          "Toen heb ik een taxi gebeld, maar die kwam niet."
+        ],
+        "hintEn": "Say what you tried next."
+      },
+      {
+        "partner": "Had je niet even kunnen bellen?",
+        "partnerEn": "Could you not have called?",
+        "expected": [
+          "Ik had mijn telefoon thuis laten liggen.",
+          "Mijn telefoon was leeg."
+        ],
+        "hintEn": "You could not: phone problem."
+      },
+      {
+        "partner": "Wat vervelend! Hoe ben je toch gekomen?",
+        "partnerEn": "How annoying! How did you get here after all?",
+        "expected": [
+          "Uiteindelijk heeft een buurman me gebracht.",
+          "Uiteindelijk ben ik gaan lopen."
+        ],
+        "hintEn": "Say how it ended."
+      },
+      {
+        "partner": "Nou, gelukkig ben je er nu.",
+        "partnerEn": "Well, luckily you are here now.",
+        "expected": [
+          "Ja, ik was echt opgelucht toen ik hier was.",
+          "Ja, sorry dat je zo lang hebt gewacht."
+        ],
+        "hintEn": "Show relief or apologise."
+      }
+    ]
   },
-  {
-   "id": "x66",
-   "kind": "dialogueComplete",
-   "skill": "speaking",
-   "tags": [
-    "discourse"
-   ],
-   "prompt": "Say yes, but you had locked yourselves out.",
-   "lines": [
+  "exercises": [
     {
-     "speaker": "Daan",
-     "nl": "Ben je goed thuisgekomen?"
+      "id": "x01",
+      "kind": "gapFill",
+      "skill": "grammar",
+      "tags": [
+        "wordChoice"
+      ],
+      "prompt": "Choose the right word for the gap.",
+      "text": "Ik kon niet naar binnen, want de deur was op ___.",
+      "gaps": [
+        [
+          "slot"
+        ]
+      ],
+      "en": "I could not get in, because the door was locked."
     },
     {
-     "speaker": "Sara",
-     "nl": "___"
+      "id": "x02",
+      "kind": "gapFill",
+      "skill": "grammar",
+      "tags": [
+        "wordChoice"
+      ],
+      "prompt": "Choose the right word for the gap.",
+      "text": "We hadden onszelf ___: de sleutels lagen binnen.",
+      "gaps": [
+        [
+          "buitengesloten"
+        ]
+      ]
     },
     {
-     "speaker": "Daan",
-     "nl": "Wat een avontuur!"
+      "id": "x03",
+      "kind": "gapFill",
+      "skill": "grammar",
+      "tags": [
+        "wordChoice"
+      ],
+      "prompt": "Choose the right word for the gap.",
+      "text": "De ___ kwam het slot vervangen.",
+      "gaps": [
+        [
+          "slotenmaker",
+          "monteur"
+        ]
+      ]
+    },
+    {
+      "id": "x04",
+      "kind": "gapFill",
+      "skill": "grammar",
+      "tags": [
+        "wordChoice"
+      ],
+      "prompt": "Choose the right word for the gap.",
+      "text": "Wat is er aan de ___? Je ziet er bleek uit.",
+      "gaps": [
+        [
+          "hand"
+        ]
+      ],
+      "en": "What is going on? You look pale."
+    },
+    {
+      "id": "x05",
+      "kind": "gapFill",
+      "skill": "grammar",
+      "tags": [
+        "wordChoice"
+      ],
+      "prompt": "Choose the right word for the gap.",
+      "text": "Het eten was niet te ___!",
+      "gaps": [
+        [
+          "geloven"
+        ]
+      ],
+      "hint": "Part of the expression for \"unbelievable\"."
+    },
+    {
+      "id": "x06",
+      "kind": "gapFill",
+      "skill": "grammar",
+      "tags": [
+        "wordChoice"
+      ],
+      "prompt": "Choose the right word for the gap.",
+      "text": "We stonden bij de bushalte, maar de bus reed net ___.",
+      "gaps": [
+        [
+          "weg"
+        ]
+      ]
+    },
+    {
+      "id": "x07",
+      "kind": "gapFill",
+      "skill": "grammar",
+      "tags": [
+        "wordChoice"
+      ],
+      "prompt": "Choose the right word for the gap.",
+      "text": "Toen ik de politie zag, ___ ik me rot.",
+      "gaps": [
+        [
+          "schrok"
+        ]
+      ],
+      "hint": "simple past of schrikken"
+    },
+    {
+      "id": "x08",
+      "kind": "gapFill",
+      "skill": "grammar",
+      "tags": [
+        "imperfect"
+      ],
+      "prompt": "Fill in the gap.",
+      "text": "We ___ thuis en zagen dat het raam openstond. (komen)",
+      "gaps": [
+        [
+          "kwamen"
+        ]
+      ]
+    },
+    {
+      "id": "x09",
+      "kind": "gapFill",
+      "skill": "grammar",
+      "tags": [
+        "imperfect"
+      ],
+      "prompt": "Fill in the gap.",
+      "text": "Ali ___ naar boven via de ladder. (klimmen)",
+      "gaps": [
+        [
+          "klom"
+        ]
+      ]
+    },
+    {
+      "id": "x10",
+      "kind": "gapFill",
+      "skill": "grammar",
+      "tags": [
+        "imperfect"
+      ],
+      "prompt": "Fill in the gap.",
+      "text": "Ik ___ in mijn tas, maar ik vond niets. (kijken)",
+      "gaps": [
+        [
+          "keek"
+        ]
+      ]
+    },
+    {
+      "id": "x11",
+      "kind": "gapFill",
+      "skill": "grammar",
+      "tags": [
+        "pluperfect"
+      ],
+      "prompt": "Fill in the gap.",
+      "text": "Ik kon niet bellen: ik ___ mijn telefoon in de trein laten liggen.",
+      "gaps": [
+        [
+          "had"
+        ]
+      ]
+    },
+    {
+      "id": "x12",
+      "kind": "gapFill",
+      "skill": "grammar",
+      "tags": [
+        "pluperfect"
+      ],
+      "prompt": "Fill in the gap.",
+      "text": "Toen de agent aankwam, ___ de buurman al naar binnen gegaan.",
+      "gaps": [
+        [
+          "was"
+        ]
+      ]
+    },
+    {
+      "id": "x13",
+      "kind": "gapFill",
+      "skill": "grammar",
+      "tags": [
+        "discourse",
+        "timeClauses"
+      ],
+      "prompt": "Fill in the gap.",
+      "text": "___ we hadden gegeten, gingen we naar huis.",
+      "gaps": [
+        [
+          "Nadat"
+        ]
+      ],
+      "hint": "after"
+    },
+    {
+      "id": "x14",
+      "kind": "gapFill",
+      "skill": "grammar",
+      "tags": [
+        "discourse",
+        "timeClauses"
+      ],
+      "prompt": "Fill in the gap.",
+      "text": "___ we binnen waren, ging het alarm af.",
+      "gaps": [
+        [
+          "Zodra"
+        ]
+      ],
+      "hint": "as soon as"
+    },
+    {
+      "id": "x15",
+      "kind": "gapFill",
+      "skill": "grammar",
+      "tags": [
+        "discourse",
+        "inversion"
+      ],
+      "prompt": "Fill in the gap.",
+      "text": "Eerst zochten we buiten. Daarna ___ we in de schuur. (kijken)",
+      "gaps": [
+        [
+          "keken"
+        ]
+      ]
+    },
+    {
+      "id": "x16",
+      "kind": "wordOrder",
+      "skill": "grammar",
+      "tags": [
+        "discourse",
+        "v2"
+      ],
+      "prompt": "Put the words in the right order.",
+      "tiles": [
+        "Toen",
+        "we",
+        "thuiskwamen,",
+        "stond",
+        "de deur",
+        "open."
+      ],
+      "en": "When we got home, the door was open.",
+      "answers": [
+        "Toen we thuiskwamen, stond de deur open."
+      ]
+    },
+    {
+      "id": "x17",
+      "kind": "wordOrder",
+      "skill": "grammar",
+      "tags": [
+        "pluperfect"
+      ],
+      "prompt": "Put the words in the right order.",
+      "tiles": [
+        "Ik",
+        "had",
+        "mijn sleutels",
+        "op het werk",
+        "laten liggen."
+      ],
+      "en": "I had left my keys at work.",
+      "answers": [
+        "Ik had mijn sleutels op het werk laten liggen."
+      ]
+    },
+    {
+      "id": "x18",
+      "kind": "wordOrder",
+      "skill": "grammar",
+      "tags": [
+        "discourse",
+        "inversion"
+      ],
+      "prompt": "Put the words in the right order.",
+      "tiles": [
+        "Opeens",
+        "stond",
+        "er",
+        "een agent",
+        "achter ons."
+      ],
+      "en": "Suddenly there was a police officer behind us.",
+      "answers": [
+        "Opeens stond er een agent achter ons."
+      ]
+    },
+    {
+      "id": "x19",
+      "kind": "wordOrder",
+      "skill": "grammar",
+      "tags": [
+        "discourse",
+        "pluperfect"
+      ],
+      "prompt": "Put the words in the right order.",
+      "tiles": [
+        "Nadat",
+        "de agent",
+        "was",
+        "vertrokken,",
+        "moesten",
+        "we",
+        "lachen."
+      ],
+      "en": "After the officer had left, we had to laugh.",
+      "answers": [
+        "Nadat de agent was vertrokken, moesten we lachen."
+      ]
+    },
+    {
+      "id": "x20",
+      "kind": "wordOrder",
+      "skill": "grammar",
+      "tags": [
+        "discourse",
+        "verbFinal"
+      ],
+      "prompt": "Put the words in the right order.",
+      "tiles": [
+        "Terwijl",
+        "ik",
+        "zocht,",
+        "belde",
+        "Ali",
+        "de slotenmaker."
+      ],
+      "en": "While I was searching, Ali called the locksmith.",
+      "answers": [
+        "Terwijl ik zocht, belde Ali de slotenmaker."
+      ]
+    },
+    {
+      "id": "x21",
+      "kind": "wordOrder",
+      "skill": "grammar",
+      "tags": [
+        "pluperfect",
+        "questions"
+      ],
+      "prompt": "Put the words in the right order.",
+      "tiles": [
+        "Wie",
+        "had",
+        "de politie",
+        "gebeld?"
+      ],
+      "en": "Who had called the police?",
+      "answers": [
+        "Wie had de politie gebeld?"
+      ]
+    },
+    {
+      "id": "x22",
+      "kind": "wordOrder",
+      "skill": "grammar",
+      "tags": [
+        "indirectSpeech",
+        "verbFinal"
+      ],
+      "prompt": "Put the words in the right order.",
+      "tiles": [
+        "De agent",
+        "vroeg",
+        "of",
+        "wij",
+        "daar",
+        "woonden."
+      ],
+      "en": "The officer asked whether we lived there.",
+      "answers": [
+        "De agent vroeg of wij daar woonden."
+      ]
+    },
+    {
+      "id": "x23",
+      "kind": "wordOrder",
+      "skill": "grammar",
+      "tags": [
+        "imperfect",
+        "inversion"
+      ],
+      "prompt": "Put the words in the right order.",
+      "tiles": [
+        "uiteindelijk",
+        "vond",
+        "ik",
+        "de sleutels",
+        "in mijn jas."
+      ],
+      "en": "Eventually I found the keys in my coat.",
+      "answers": [
+        "Uiteindelijk vond ik de sleutels in mijn jas.",
+        "Ik vond uiteindelijk de sleutels in mijn jas.",
+        "De sleutels vond ik uiteindelijk in mijn jas.",
+        "In mijn jas vond ik uiteindelijk de sleutels.",
+        "Ik vond de sleutels uiteindelijk in mijn jas.",
+        "Uiteindelijk vond ik in mijn jas de sleutels."
+      ]
+    },
+    {
+      "id": "x24",
+      "kind": "wordOrder",
+      "skill": "grammar",
+      "tags": [
+        "reflexive",
+        "imperfect"
+      ],
+      "prompt": "Put the words in the right order.",
+      "tiles": [
+        "Ik",
+        "schrok",
+        "me",
+        "rot."
+      ],
+      "en": "I got a terrible fright.",
+      "answers": [
+        "Ik schrok me rot."
+      ]
+    },
+    {
+      "id": "x25",
+      "kind": "conjugate",
+      "skill": "grammar",
+      "tags": [
+        "imperfect"
+      ],
+      "prompt": "Give the simple past form of the verb.",
+      "verb": "verliezen",
+      "subject": "ik",
+      "tense": "imperfect",
+      "sentence": "Op de markt ___ ik mijn portemonnee.",
+      "answers": [
+        "verloor"
+      ]
+    },
+    {
+      "id": "x26",
+      "kind": "conjugate",
+      "skill": "grammar",
+      "tags": [
+        "imperfect"
+      ],
+      "prompt": "Give the simple past form of the verb.",
+      "verb": "gebeuren",
+      "subject": "het",
+      "tense": "imperfect",
+      "sentence": "Dat ___ allemaal op zaterdagavond.",
+      "answers": [
+        "gebeurde"
+      ]
+    },
+    {
+      "id": "x27",
+      "kind": "conjugate",
+      "skill": "grammar",
+      "tags": [
+        "imperfect"
+      ],
+      "prompt": "Give the simple past form of the verb.",
+      "verb": "merken",
+      "subject": "wij",
+      "tense": "imperfect",
+      "sentence": "Pas bij de deur ___ wij dat de sleutel weg was.",
+      "answers": [
+        "merkten"
+      ]
+    },
+    {
+      "id": "x28",
+      "kind": "conjugate",
+      "skill": "grammar",
+      "tags": [
+        "pluperfect"
+      ],
+      "prompt": "Give the past perfect form of the verb.",
+      "verb": "vertellen",
+      "subject": "Ali",
+      "tense": "pluperfect",
+      "sentence": "Marieke wist het al, omdat Ali het ___.",
+      "answers": [
+        "had verteld",
+        "verteld had"
+      ]
+    },
+    {
+      "id": "x29",
+      "kind": "conjugate",
+      "skill": "grammar",
+      "tags": [
+        "pluperfect"
+      ],
+      "prompt": "Give the past perfect form of the verb.",
+      "verb": "klimmen",
+      "subject": "Ali",
+      "tense": "pluperfect",
+      "sentence": "De agent zag dat Ali naar boven ___.",
+      "answers": [
+        "was geklommen",
+        "geklommen was"
+      ]
+    },
+    {
+      "id": "x30",
+      "kind": "conjugate",
+      "skill": "grammar",
+      "tags": [
+        "imperfect"
+      ],
+      "prompt": "Give the simple past form of the verb.",
+      "verb": "vertrekken",
+      "subject": "de trein",
+      "tense": "imperfect",
+      "sentence": "De trein ___ precies om twaalf uur.",
+      "answers": [
+        "vertrok"
+      ]
+    },
+    {
+      "id": "x31",
+      "kind": "conjugate",
+      "skill": "grammar",
+      "tags": [
+        "separable",
+        "imperfect"
+      ],
+      "prompt": "Give the simple past form of the verb.",
+      "verb": "aankijken",
+      "subject": "de agent",
+      "tense": "imperfect",
+      "sentence": "De agent ___ ons streng ___.",
+      "answers": [
+        "keek aan"
+      ],
+      "hint": "Type both parts: past form and prefix."
+    },
+    {
+      "id": "x32",
+      "kind": "translate",
+      "skill": "writing",
+      "tags": [
+        "pluperfect"
+      ],
+      "prompt": "Translate into Dutch.",
+      "en": "I had lost my keys.",
+      "answers": [
+        "Ik had mijn sleutels verloren.",
+        "Ik was mijn sleutels verloren.",
+        "Ik was mijn sleutels kwijtgeraakt.",
+        "Ik was mijn sleutels kwijt."
+      ]
+    },
+    {
+      "id": "x33",
+      "kind": "translate",
+      "skill": "writing",
+      "tags": [
+        "discourse",
+        "inversion"
+      ],
+      "prompt": "Translate into Dutch.",
+      "en": "Then suddenly the light went out.",
+      "answers": [
+        "Toen ging opeens het licht uit.",
+        "Toen ging het licht opeens uit.",
+        "Toen ging plotseling het licht uit.",
+        "Toen ging het licht plotseling uit.",
+        "Toen viel opeens het licht uit.",
+        "Toen ging ineens het licht uit.",
+        "Toen ging het licht ineens uit."
+      ]
+    },
+    {
+      "id": "x34",
+      "kind": "translate",
+      "skill": "writing",
+      "tags": [
+        "questions",
+        "perfectZijn"
+      ],
+      "prompt": "Translate into Dutch.",
+      "en": "What exactly happened?",
+      "answers": [
+        "Wat is er precies gebeurd?",
+        "Wat is er gebeurd?",
+        "Wat gebeurde er precies?",
+        "Wat is er nou precies gebeurd?"
+      ]
+    },
+    {
+      "id": "x35",
+      "kind": "translate",
+      "skill": "writing",
+      "tags": [
+        "discourse",
+        "pluperfect"
+      ],
+      "prompt": "Translate into Dutch.",
+      "en": "After we had eaten, we went home.",
+      "answers": [
+        "Nadat we hadden gegeten, gingen we naar huis.",
+        "Nadat we gegeten hadden, gingen we naar huis.",
+        "Nadat we hadden gegeten, zijn we naar huis gegaan.",
+        "Nadat we gegeten hadden, zijn we naar huis gegaan.",
+        "We gingen naar huis nadat we hadden gegeten.",
+        "We gingen naar huis nadat we gegeten hadden.",
+        "We zijn naar huis gegaan nadat we hadden gegeten.",
+        "We zijn naar huis gegaan nadat we gegeten hadden."
+      ]
+    },
+    {
+      "id": "x36",
+      "kind": "translate",
+      "skill": "writing",
+      "tags": [
+        "imperfect",
+        "timeClauses"
+      ],
+      "prompt": "Translate into Dutch.",
+      "en": "When I arrived, the shop was already closed.",
+      "answers": [
+        "Toen ik aankwam, was de winkel al dicht.",
+        "Toen ik aankwam, was de winkel al gesloten.",
+        "De winkel was al dicht toen ik aankwam.",
+        "De winkel was al gesloten toen ik aankwam.",
+        "Toen ik arriveerde, was de winkel al dicht.",
+        "Toen ik arriveerde, was de winkel al gesloten."
+      ]
+    },
+    {
+      "id": "x37",
+      "kind": "translate",
+      "skill": "writing",
+      "tags": [
+        "imperfect"
+      ],
+      "prompt": "Translate into Dutch.",
+      "en": "He thought that I had my keys with me.",
+      "answers": [
+        "Hij dacht dat ik mijn sleutels bij me had.",
+        "Hij dacht dat ik mijn sleutels bij mij had."
+      ]
+    },
+    {
+      "id": "x38",
+      "kind": "translate",
+      "skill": "writing",
+      "tags": [
+        "discourse"
+      ],
+      "prompt": "Translate into Dutch.",
+      "en": "Unfortunately the neighbour was not at home.",
+      "answers": [
+        "Helaas was de buurman niet thuis.",
+        "Helaas was de buurvrouw niet thuis.",
+        "De buurman was helaas niet thuis.",
+        "De buurvrouw was helaas niet thuis.",
+        "Jammer genoeg was de buurman niet thuis.",
+        "Jammer genoeg was de buurvrouw niet thuis."
+      ]
+    },
+    {
+      "id": "x39",
+      "kind": "transform",
+      "skill": "grammar",
+      "tags": [
+        "discourse",
+        "timeClauses"
+      ],
+      "prompt": "Join the sentences. Start with \"Toen\".",
+      "source": "Ik kwam thuis. De telefoon ging.",
+      "answers": [
+        "Toen ik thuiskwam, ging de telefoon."
+      ]
+    },
+    {
+      "id": "x40",
+      "kind": "transform",
+      "skill": "grammar",
+      "tags": [
+        "discourse",
+        "pluperfect"
+      ],
+      "prompt": "Join the sentences with \"nadat\". Start with \"Nadat\".",
+      "source": "We hadden koffie gedronken. We gingen wandelen.",
+      "answers": [
+        "Nadat we koffie hadden gedronken, gingen we wandelen.",
+        "Nadat we koffie gedronken hadden, gingen we wandelen."
+      ]
+    },
+    {
+      "id": "x41",
+      "kind": "transform",
+      "skill": "grammar",
+      "tags": [
+        "imperfect"
+      ],
+      "prompt": "Tell it in the simple past.",
+      "source": "Ik zie een agent en ik schrik.",
+      "answers": [
+        "Ik zag een agent en ik schrok."
+      ]
+    },
+    {
+      "id": "x42",
+      "kind": "transform",
+      "skill": "grammar",
+      "tags": [
+        "discourse",
+        "inversion"
+      ],
+      "prompt": "Start the sentence with \"Daarna\".",
+      "source": "We gingen naar binnen.",
+      "answers": [
+        "Daarna gingen we naar binnen."
+      ]
+    },
+    {
+      "id": "x43",
+      "kind": "transform",
+      "skill": "grammar",
+      "tags": [
+        "indirectSpeech",
+        "pluperfect"
+      ],
+      "prompt": "Report it. Start with \"Sara zei dat …\".",
+      "source": "‘We hadden de sleutels vergeten.’",
+      "answers": [
+        "Sara zei dat ze de sleutels hadden vergeten.",
+        "Sara zei dat ze de sleutels vergeten hadden.",
+        "Sara zei dat zij de sleutels hadden vergeten.",
+        "Sara zei dat zij de sleutels vergeten hadden.",
+        "Sara zei dat ze de sleutels waren vergeten.",
+        "Sara zei dat ze de sleutels vergeten waren."
+      ]
+    },
+    {
+      "id": "x44",
+      "kind": "errorSpot",
+      "skill": "grammar",
+      "tags": [
+        "imperfect"
+      ],
+      "prompt": "One thing is wrong. Write the corrected sentence.",
+      "sentence": "Gisteren kwamde de slotenmaker pas om middernacht.",
+      "wrong": "kwamde",
+      "answers": [
+        "Gisteren kwam de slotenmaker pas om middernacht."
+      ],
+      "why": "komen is irregular."
+    },
+    {
+      "id": "x45",
+      "kind": "errorSpot",
+      "skill": "grammar",
+      "tags": [
+        "discourse",
+        "inversion"
+      ],
+      "prompt": "One thing is wrong. Write the corrected sentence.",
+      "sentence": "Daarna we belden de politie.",
+      "wrong": "we belden",
+      "answers": [
+        "Daarna belden we de politie."
+      ],
+      "why": "The verb comes second."
+    },
+    {
+      "id": "x46",
+      "kind": "errorSpot",
+      "skill": "grammar",
+      "tags": [
+        "pluperfect"
+      ],
+      "prompt": "One thing is wrong. Write the corrected sentence.",
+      "sentence": "Toen ik aankwam, had de bus al vertrokken.",
+      "wrong": "had",
+      "answers": [
+        "Toen ik aankwam, was de bus al vertrokken."
+      ],
+      "why": "vertrekken takes zijn."
+    },
+    {
+      "id": "x47",
+      "kind": "errorSpot",
+      "skill": "grammar",
+      "tags": [
+        "timeClauses"
+      ],
+      "prompt": "One thing is wrong. Write the corrected sentence.",
+      "sentence": "Als ik gisteren thuiskwam, was de deur open.",
+      "wrong": "Als",
+      "answers": [
+        "Toen ik gisteren thuiskwam, was de deur open."
+      ],
+      "why": "Use toen for one moment in the past."
+    },
+    {
+      "id": "x48",
+      "kind": "errorSpot",
+      "skill": "grammar",
+      "tags": [
+        "separable",
+        "verbFinal"
+      ],
+      "prompt": "One thing is wrong. Write the corrected sentence.",
+      "sentence": "Toen ik kwam aan, was iedereen al weg.",
+      "wrong": "kwam aan",
+      "answers": [
+        "Toen ik aankwam, was iedereen al weg."
+      ],
+      "why": "In a subordinate clause the separable verb stays together."
+    },
+    {
+      "id": "x49",
+      "kind": "multipleChoice",
+      "skill": "reading",
+      "tags": [
+        "pluperfect"
+      ],
+      "prompt": "Choose the best answer.",
+      "question": "\"Toen we bij Daan aankwamen, was het eten al op.\" What does this mean?",
+      "options": [
+        "The food was finished before they arrived",
+        "They ate the food on arrival",
+        "The food arrived after them",
+        "They brought no food"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "x50",
+      "kind": "multipleChoice",
+      "skill": "reading",
+      "tags": [
+        "discourse"
+      ],
+      "prompt": "Choose the best answer.",
+      "question": "Which word means \"as soon as\"?",
+      "options": [
+        "totdat",
+        "hoewel",
+        "zodra",
+        "tenzij"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "x51",
+      "kind": "multipleChoice",
+      "skill": "reading",
+      "tags": [
+        "wordChoice"
+      ],
+      "prompt": "Choose the best answer.",
+      "question": "\"Ik ben me rot geschrokken.\" What does the speaker feel?",
+      "options": [
+        "Great boredom",
+        "Anger at someone",
+        "Happiness",
+        "A big fright"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "x52",
+      "kind": "multipleChoice",
+      "skill": "reading",
+      "tags": [
+        "discourse"
+      ],
+      "prompt": "Choose the best answer.",
+      "question": "\"Nadat Sara had gebeld, ging ze slapen.\" What did she do first?",
+      "options": [
+        "She went to sleep",
+        "She made the call",
+        "Both at once",
+        "Neither"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "x53",
+      "kind": "multipleChoice",
+      "skill": "reading",
+      "tags": [
+        "wordChoice"
+      ],
+      "prompt": "Choose the best answer.",
+      "question": "\"Het raam stond op een kier.\" How was the window?",
+      "options": [
+        "Slightly open",
+        "Wide open",
+        "Broken",
+        "Locked"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "x54",
+      "kind": "dictation",
+      "skill": "listening",
+      "tags": [
+        "imperfect"
+      ],
+      "prompt": "Listen and type the sentence.",
+      "audioText": "Toen we voor de deur stonden, merkte ik het pas.",
+      "answers": [
+        "Toen we voor de deur stonden, merkte ik het pas."
+      ]
+    },
+    {
+      "id": "x55",
+      "kind": "dictation",
+      "skill": "listening",
+      "tags": [
+        "pluperfect"
+      ],
+      "prompt": "Listen and type the sentence.",
+      "audioText": "Iemand had de politie gebeld.",
+      "answers": [
+        "Iemand had de politie gebeld."
+      ]
+    },
+    {
+      "id": "x56",
+      "kind": "dictation",
+      "skill": "listening",
+      "tags": [
+        "discourse"
+      ],
+      "prompt": "Listen and type the sentence.",
+      "audioText": "Uiteindelijk is alles goed gekomen.",
+      "answers": [
+        "Uiteindelijk is alles goed gekomen."
+      ]
+    },
+    {
+      "id": "x57",
+      "kind": "dictation",
+      "skill": "listening",
+      "tags": [
+        "imperfect"
+      ],
+      "prompt": "Listen and type the sentence.",
+      "audioText": "De buurman haalde een ladder uit de schuur.",
+      "answers": [
+        "De buurman haalde een ladder uit de schuur."
+      ]
+    },
+    {
+      "id": "x58",
+      "kind": "dictation",
+      "skill": "listening",
+      "tags": [
+        "reflexive"
+      ],
+      "prompt": "Listen and type the sentence.",
+      "audioText": "Ik schrok me echt rot.",
+      "answers": [
+        "Ik schrok me echt rot."
+      ]
+    },
+    {
+      "id": "x59",
+      "kind": "listenChoose",
+      "skill": "listening",
+      "tags": [
+        "pluperfect"
+      ],
+      "prompt": "Listen and answer the question.",
+      "audioText": "Ik wilde betalen, maar ik had mijn pinpas thuis laten liggen.",
+      "question": "Why could the speaker not pay?",
+      "options": [
+        "The card was broken",
+        "There was no money in the account",
+        "The bank card was at home",
+        "The shop only took cash"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "x60",
+      "kind": "listenChoose",
+      "skill": "listening",
+      "tags": [
+        "imperfect"
+      ],
+      "prompt": "Listen and answer the question.",
+      "audioText": "De trein stopte midden in het weiland en bleef daar bijna een uur staan.",
+      "question": "What happened to the train?",
+      "options": [
+        "It left an hour early",
+        "It was cancelled",
+        "It went to the wrong city",
+        "It stood still in the fields for almost an hour"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "x61",
+      "kind": "listenChoose",
+      "skill": "listening",
+      "tags": [
+        "discourse"
+      ],
+      "prompt": "Listen and answer the question.",
+      "audioText": "Eerst dachten we dat het een grap was, maar toen zagen we de brandweer.",
+      "question": "What made them take it seriously?",
+      "options": [
+        "A phone call",
+        "Reading the news",
+        "Seeing the fire brigade",
+        "A loud bang"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "x62",
+      "kind": "listenChoose",
+      "skill": "listening",
+      "tags": [
+        "pluperfect"
+      ],
+      "prompt": "Listen and answer the question.",
+      "audioText": "Toen ik eindelijk bij de bioscoop aankwam, was de film al begonnen.",
+      "question": "What had happened before the speaker arrived?",
+      "options": [
+        "The film had started",
+        "The film had ended",
+        "The friends had left",
+        "The cinema had closed"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "x63",
+      "kind": "listenChoose",
+      "skill": "listening",
+      "tags": [
+        "imperfect"
+      ],
+      "prompt": "Listen and answer the question.",
+      "audioText": "Mijn zoon vond de ring in de tuin, drie jaar nadat ik hem had verloren.",
+      "question": "When was the ring found?",
+      "options": [
+        "Three days after it was lost",
+        "The same evening",
+        "It was never found",
+        "Three years after it was lost"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "x64",
+      "kind": "dialogueComplete",
+      "skill": "speaking",
+      "tags": [
+        "discourse"
+      ],
+      "prompt": "Say that suddenly a police officer was behind you.",
+      "lines": [
+        {
+          "speaker": "Marieke",
+          "nl": "En wat gebeurde er toen?"
+        },
+        {
+          "speaker": "Sara",
+          "nl": "___"
+        },
+        {
+          "speaker": "Marieke",
+          "nl": "Niet te geloven!"
+        }
+      ],
+      "gapIndex": 1,
+      "answers": [
+        "Opeens stond er een agent achter ons.",
+        "Toen stond er opeens een agent achter ons.",
+        "Toen kwam er een agent.",
+        "Toen kwam er opeens een agent."
+      ]
+    },
+    {
+      "id": "x65",
+      "kind": "dialogueComplete",
+      "skill": "speaking",
+      "tags": [
+        "pluperfect"
+      ],
+      "prompt": "Say the key was in your other coat.",
+      "lines": [
+        {
+          "speaker": "Ali",
+          "nl": "Waarom had je geen sleutel?"
+        },
+        {
+          "speaker": "Sara",
+          "nl": "___"
+        },
+        {
+          "speaker": "Ali",
+          "nl": "Nou, dan weet ik genoeg."
+        }
+      ],
+      "gapIndex": 1,
+      "answers": [
+        "Ik had hem in mijn andere jas laten zitten.",
+        "Ik had de sleutel in mijn andere jas laten zitten.",
+        "De sleutel zat in mijn andere jas.",
+        "Hij zat in mijn andere jas."
+      ]
+    },
+    {
+      "id": "x66",
+      "kind": "dialogueComplete",
+      "skill": "speaking",
+      "tags": [
+        "discourse"
+      ],
+      "prompt": "Say yes, but you had locked yourselves out.",
+      "lines": [
+        {
+          "speaker": "Daan",
+          "nl": "Ben je goed thuisgekomen?"
+        },
+        {
+          "speaker": "Sara",
+          "nl": "___"
+        },
+        {
+          "speaker": "Daan",
+          "nl": "Wat een avontuur!"
+        }
+      ],
+      "gapIndex": 1,
+      "answers": [
+        "Ja, maar pas nadat Ali door het raam was geklommen.",
+        "Ja, maar we hadden onszelf buitengesloten.",
+        "Uiteindelijk wel, maar we hadden onszelf buitengesloten."
+      ]
+    },
+    {
+      "id": "x67",
+      "kind": "shadowing",
+      "skill": "speaking",
+      "tags": [
+        "discourse"
+      ],
+      "prompt": "Listen, then repeat aloud.",
+      "text": "Je gelooft niet wat er gisteren is gebeurd!",
+      "en": "You will not believe what happened yesterday!",
+      "focus": "Lively intonation; g in gelooft and gebeurd."
+    },
+    {
+      "id": "x68",
+      "kind": "shadowing",
+      "skill": "speaking",
+      "tags": [
+        "pluperfect"
+      ],
+      "prompt": "Listen, then repeat aloud.",
+      "text": "Ik had de hele tijd de verkeerde jas aan gehad.",
+      "en": "I had been wearing the wrong coat the whole time.",
+      "focus": "Short a in \"had\" and \"jas\" versus long aa in \"aan\"; long e in \"hele\"."
+    },
+    {
+      "id": "x69",
+      "kind": "shadowing",
+      "skill": "speaking",
+      "tags": [
+        "discourse"
+      ],
+      "prompt": "Listen, then repeat aloud.",
+      "text": "Toen de deur eindelijk openging, waren we zo opgelucht.",
+      "en": "When the door finally opened, we were so relieved.",
+      "focus": "The ei sound in \"eindelijk\"; pause at the comma."
+    },
+    {
+      "id": "x70",
+      "kind": "minimalPair",
+      "skill": "listening",
+      "tags": [
+        "pronunciation"
+      ],
+      "prompt": "Which word do you hear?",
+      "pair": [
+        "slot",
+        "sloot"
+      ],
+      "say": 0,
+      "focus": "short o versus long oo"
+    },
+    {
+      "id": "x71",
+      "kind": "minimalPair",
+      "skill": "listening",
+      "tags": [
+        "pronunciation"
+      ],
+      "prompt": "Which word do you hear?",
+      "pair": [
+        "raam",
+        "ram"
+      ],
+      "say": 0,
+      "focus": "long aa versus short a"
+    },
+    {
+      "id": "x72",
+      "kind": "minimalPair",
+      "skill": "listening",
+      "tags": [
+        "pronunciation"
+      ],
+      "prompt": "Which word do you hear?",
+      "pair": [
+        "keek",
+        "kijk"
+      ],
+      "say": 1,
+      "focus": "long ee versus ij"
+    },
+    {
+      "id": "x73",
+      "kind": "speakAnswer",
+      "skill": "speaking",
+      "tags": [
+        "discourse"
+      ],
+      "prompt": "Answer aloud in Dutch.",
+      "question": "Vertel kort: wat gebeurde er toen Sara en Ali thuiskwamen?",
+      "questionEn": "Tell briefly: what happened when Sara and Ali got home?",
+      "answers": [
+        "Ze merkten dat ze geen sleutel hadden. Toen klom Ali via een ladder naar boven.",
+        "Ze hadden zichzelf buitengesloten en de buurman belde de politie."
+      ]
+    },
+    {
+      "id": "x74",
+      "kind": "speakAnswer",
+      "skill": "speaking",
+      "tags": [
+        "pluperfect"
+      ],
+      "prompt": "Answer aloud in Dutch.",
+      "question": "Was u ooit te laat? Wat was er gebeurd?",
+      "questionEn": "Were you ever late? What had happened?",
+      "answers": [
+        "Ja, ik was te laat omdat ik de bus had gemist.",
+        "Ja, ik had me verslapen.",
+        "Ja, ik kwam te laat omdat mijn fiets kapot was gegaan."
+      ]
+    },
+    {
+      "id": "x75",
+      "kind": "speakAnswer",
+      "skill": "speaking",
+      "tags": [
+        "discourse"
+      ],
+      "prompt": "Answer aloud in Dutch.",
+      "question": "Wat deed u gisteravond? Gebruik \"eerst\" en \"daarna\".",
+      "questionEn": "What did you do last night? Use \"eerst\" and \"daarna\".",
+      "answers": [
+        "Eerst heb ik gekookt en daarna heb ik tv gekeken.",
+        "Eerst kookte ik en daarna ging ik wandelen.",
+        "Eerst heb ik gegeten en daarna ben ik gaan slapen."
+      ]
+    },
+    {
+      "id": "x76",
+      "kind": "speakAnswer",
+      "skill": "speaking",
+      "tags": [
+        "wordChoice"
+      ],
+      "prompt": "Answer aloud in Dutch.",
+      "question": "Hoe voelde u zich toen u uw sleutels niet kon vinden?",
+      "questionEn": "How did you feel when you could not find your keys?",
+      "answers": [
+        "Ik was heel zenuwachtig.",
+        "Ik raakte een beetje in paniek.",
+        "Eerst was ik boos, maar daarna was ik opgelucht."
+      ]
     }
-   ],
-   "gapIndex": 1,
-   "answers": [
-    "Ja, maar pas nadat Ali door het raam was geklommen.",
-    "Ja, maar we hadden onszelf buitengesloten.",
-    "Uiteindelijk wel, maar we hadden onszelf buitengesloten."
-   ]
-  },
-  {
-   "id": "x67",
-   "kind": "shadowing",
-   "skill": "speaking",
-   "tags": [
-    "discourse"
-   ],
-   "prompt": "Listen, then repeat aloud.",
-   "text": "Je gelooft niet wat er gisteren is gebeurd!",
-   "en": "You will not believe what happened yesterday!",
-   "focus": "Lively intonation; g in gelooft and gebeurd."
-  },
-  {
-   "id": "x68",
-   "kind": "shadowing",
-   "skill": "speaking",
-   "tags": [
-    "pluperfect"
-   ],
-   "prompt": "Listen, then repeat aloud.",
-   "text": "Ik had de hele tijd de verkeerde jas aan gehad.",
-   "en": "I had been wearing the wrong coat the whole time.",
-   "focus": "Long aa in had versus jas; de hele with long e."
-  },
-  {
-   "id": "x69",
-   "kind": "shadowing",
-   "skill": "speaking",
-   "tags": [
-    "discourse"
-   ],
-   "prompt": "Listen, then repeat aloud.",
-   "text": "Toen de deur eindelijk openging, waren we zo opgelucht.",
-   "en": "When the door finally opened, we were so relieved.",
-   "focus": "The ui/ei sounds in eindelijk; pause at the comma."
-  },
-  {
-   "id": "x70",
-   "kind": "minimalPair",
-   "skill": "listening",
-   "tags": [
-    "pronunciation"
-   ],
-   "prompt": "Which word do you hear?",
-   "pair": [
-    "slot",
-    "sloot"
-   ],
-   "say": 0,
-   "focus": "short o versus long oo"
-  },
-  {
-   "id": "x71",
-   "kind": "minimalPair",
-   "skill": "listening",
-   "tags": [
-    "pronunciation"
-   ],
-   "prompt": "Which word do you hear?",
-   "pair": [
-    "raam",
-    "ram"
-   ],
-   "say": 0,
-   "focus": "long aa versus short a"
-  },
-  {
-   "id": "x72",
-   "kind": "minimalPair",
-   "skill": "listening",
-   "tags": [
-    "pronunciation"
-   ],
-   "prompt": "Which word do you hear?",
-   "pair": [
-    "keek",
-    "kijk"
-   ],
-   "say": 1,
-   "focus": "long ee versus ij"
-  },
-  {
-   "id": "x73",
-   "kind": "speakAnswer",
-   "skill": "speaking",
-   "tags": [
-    "discourse"
-   ],
-   "prompt": "Answer aloud in Dutch.",
-   "question": "Vertel kort: wat gebeurde er toen Sara en Ali thuiskwamen?",
-   "questionEn": "Tell briefly: what happened when Sara and Ali got home?",
-   "answers": [
-    "Ze merkten dat ze geen sleutel hadden. Toen klom Ali via een ladder naar boven.",
-    "Ze hadden zichzelf buitengesloten en de buurman belde de politie."
-   ]
-  },
-  {
-   "id": "x74",
-   "kind": "speakAnswer",
-   "skill": "speaking",
-   "tags": [
-    "pluperfect"
-   ],
-   "prompt": "Answer aloud in Dutch.",
-   "question": "Was u ooit te laat? Wat was er gebeurd?",
-   "questionEn": "Were you ever late? What had happened?",
-   "answers": [
-    "Ja, ik was te laat omdat ik de bus had gemist.",
-    "Ja, ik had me verslapen.",
-    "Ja, ik kwam te laat omdat mijn fiets kapot was gegaan."
-   ]
-  },
-  {
-   "id": "x75",
-   "kind": "speakAnswer",
-   "skill": "speaking",
-   "tags": [
-    "discourse"
-   ],
-   "prompt": "Answer aloud in Dutch.",
-   "question": "Wat deed u gisteravond? Gebruik \"eerst\" en \"daarna\".",
-   "questionEn": "What did you do last night? Use \"eerst\" and \"daarna\".",
-   "answers": [
-    "Eerst heb ik gekookt en daarna heb ik tv gekeken.",
-    "Eerst kookte ik en daarna ging ik wandelen.",
-    "Eerst heb ik gegeten en daarna ben ik gaan slapen."
-   ]
-  },
-  {
-   "id": "x76",
-   "kind": "speakAnswer",
-   "skill": "speaking",
-   "tags": [
-    "wordChoice"
-   ],
-   "prompt": "Answer aloud in Dutch.",
-   "question": "Hoe voelde u zich toen u uw sleutels niet kon vinden?",
-   "questionEn": "How did you feel when you could not find your keys?",
-   "answers": [
-    "Ik was heel zenuwachtig.",
-    "Ik raakte een beetje in paniek.",
-    "Eerst was ik boos, maar daarna was ik opgelucht."
-   ]
-  }
- ],
- "unitTest": [
-  "x08",
-  "x09",
-  "x11",
-  "x12",
-  "x13",
-  "x16",
-  "x19",
-  "x20",
-  "x26",
-  "x29",
-  "x30",
-  "x33",
-  "x35",
-  "x39",
-  "x43",
-  "x45",
-  "x48",
-  "x50",
-  "x55",
-  "x57",
-  "x66",
-  "x69"
- ],
- "lessons": [
-  {
-   "id": "les-1",
-   "type": "dialogue",
-   "title": "A story at the kitchen table",
-   "estMinutes": 10,
-   "steps": [
-    "d-main",
-    "x54",
-    "x56",
-    "x58",
-    "x60",
-    "x62"
-   ]
-  },
-  {
-   "id": "les-2",
-   "type": "words",
-   "title": "Words for mishaps",
-   "estMinutes": 10,
-   "steps": [
-    "x01",
-    "x02",
-    "x03",
-    "x04",
-    "x05",
-    "x06",
-    "x07",
-    "x70",
-    "x71",
-    "x72"
-   ]
-  },
-  {
-   "id": "les-3",
-   "type": "grammar",
-   "title": "Past tenses and story words",
-   "estMinutes": 15,
-   "steps": [
-    "g-volgorde",
-    "g-volgwoorden",
+  ],
+  "unitTest": [
     "x08",
     "x09",
-    "x10",
     "x11",
     "x12",
     "x13",
-    "x14",
-    "x15",
     "x16",
-    "x17",
-    "x18",
     "x19",
     "x20",
-    "x21",
-    "x22",
-    "x23",
-    "x24",
-    "x25",
     "x26",
-    "x27"
-   ]
-  },
-  {
-   "id": "les-4",
-   "type": "readListen",
-   "title": "A story from the local paper",
-   "estMinutes": 14,
-   "steps": [
-    "r-verhaal",
-    "x49",
-    "x50",
-    "x51",
-    "x52",
-    "x53",
-    "x55",
-    "x57",
-    "x59",
-    "x61",
-    "x63"
-   ]
-  },
-  {
-   "id": "les-5",
-   "type": "write",
-   "title": "Write your own story",
-   "estMinutes": 15,
-   "steps": [
-    "w-verhaal",
-    "x32",
-    "x33",
-    "x34",
-    "x35",
-    "x36",
-    "x37",
-    "x38"
-   ]
-  },
-  {
-   "id": "les-6",
-   "type": "speak",
-   "title": "Tell it aloud",
-   "estMinutes": 12,
-   "steps": [
-    "rp-story",
-    "x64",
-    "x65",
-    "x66",
-    "x67",
-    "x68",
-    "x69",
-    "x73",
-    "x74",
-    "x75",
-    "x76"
-   ]
-  },
-  {
-   "id": "les-7",
-   "type": "review",
-   "title": "Review",
-   "estMinutes": 12,
-   "steps": [
-    "x28",
     "x29",
     "x30",
-    "x31",
+    "x33",
+    "x35",
     "x39",
-    "x40",
-    "x41",
-    "x42",
     "x43",
-    "x44",
     "x45",
-    "x46",
-    "x47",
-    "x48"
-   ]
-  }
- ],
- "faNotes": [
-  {
-   "topic": "toen: two jobs",
-   "note": "Toen as \"when\" (conjunction) sends the verb to the end; toen as \"then\" (adverb) is followed by the verb. Persian وقتی and بعد keep these apart more clearly."
-  },
-  {
-   "topic": "Long and short vowels",
-   "note": "slot/sloot, ram/raam: vowel length changes the word. Persian speakers often make them the same length."
-  }
- ]
+    "x48",
+    "x50",
+    "x55",
+    "x57",
+    "x66",
+    "x69"
+  ],
+  "lessons": [
+    {
+      "id": "les-1",
+      "type": "dialogue",
+      "title": "A story at the kitchen table",
+      "estMinutes": 10,
+      "steps": [
+        "d-main",
+        "x54",
+        "x56",
+        "x58",
+        "x60",
+        "x62"
+      ]
+    },
+    {
+      "id": "les-2",
+      "type": "words",
+      "title": "Words for mishaps",
+      "estMinutes": 10,
+      "steps": [
+        "x01",
+        "x02",
+        "x03",
+        "x04",
+        "x05",
+        "x06",
+        "x07",
+        "x70",
+        "x71",
+        "x72"
+      ]
+    },
+    {
+      "id": "les-3",
+      "type": "grammar",
+      "title": "Past tenses and story words",
+      "estMinutes": 15,
+      "steps": [
+        "g-volgorde",
+        "g-volgwoorden",
+        "x08",
+        "x09",
+        "x10",
+        "x11",
+        "x12",
+        "x13",
+        "x14",
+        "x15",
+        "x16",
+        "x17",
+        "x18",
+        "x19",
+        "x20",
+        "x21",
+        "x22",
+        "x23",
+        "x24",
+        "x25",
+        "x26",
+        "x27"
+      ]
+    },
+    {
+      "id": "les-4",
+      "type": "readListen",
+      "title": "A story from the local paper",
+      "estMinutes": 14,
+      "steps": [
+        "r-verhaal",
+        "x49",
+        "x50",
+        "x51",
+        "x52",
+        "x53",
+        "x55",
+        "x57",
+        "x59",
+        "x61",
+        "x63"
+      ]
+    },
+    {
+      "id": "les-5",
+      "type": "write",
+      "title": "Write your own story",
+      "estMinutes": 15,
+      "steps": [
+        "w-verhaal",
+        "x32",
+        "x33",
+        "x34",
+        "x35",
+        "x36",
+        "x37",
+        "x38"
+      ]
+    },
+    {
+      "id": "les-6",
+      "type": "speak",
+      "title": "Tell it aloud",
+      "estMinutes": 12,
+      "steps": [
+        "rp-story",
+        "x64",
+        "x65",
+        "x66",
+        "x67",
+        "x68",
+        "x69",
+        "x73",
+        "x74",
+        "x75",
+        "x76"
+      ]
+    },
+    {
+      "id": "les-7",
+      "type": "review",
+      "title": "Review",
+      "estMinutes": 12,
+      "steps": [
+        "x28",
+        "x29",
+        "x30",
+        "x31",
+        "x39",
+        "x40",
+        "x41",
+        "x42",
+        "x43",
+        "x44",
+        "x45",
+        "x46",
+        "x47",
+        "x48"
+      ]
+    }
+  ],
+  "faNotes": [
+    {
+      "topic": "toen: two jobs",
+      "note": "Toen as \"when\" (conjunction) sends the verb to the end; toen as \"then\" (adverb) is followed by the verb. Persian وقتی and بعد keep these apart more clearly."
+    },
+    {
+      "topic": "Long and short vowels",
+      "note": "slot/sloot, ram/raam: vowel length changes the word. Persian speakers often make them the same length."
+    }
+  ]
 }

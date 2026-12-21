@@ -992,7 +992,7 @@
     "Say how you will keep it up",
     "Ask about your friend's plans"
    ],
-   "modelAnswer": "Hoi Nadia,\n\nLeuk dat je vraagt naar mijn plannen! Volgend jaar ga ik examen doen voor Nederlands. Ik hoop dat ik in één keer slaag. Daarna wil ik solliciteren als ingenieur. Ik ben ook van plan om meer te fietsen. Om dat vol te houden, ga ik samen met mijn buurvrouw. En jij? Wat ga jij doen? Zullen we elke week samen oefenen?\n\nGroetjes,\nSara",
+   "modelAnswer": "Hoi Nadia,\n\nLeuk dat je vraagt naar mijn plannen! Volgend jaar ga ik examen doen voor Nederlands. Ik hoop dat ik in één keer slaag. Daarna wil ik solliciteren als econoom. Ik ben ook van plan om meer te fietsen. Om dat vol te houden, ga ik samen met mijn buurvrouw. En jij? Wat ga jij doen? Zullen we elke week samen oefenen?\n\nGroetjes,\nSara",
    "targetTags": [
     "gaanFuture",
     "subordinators",
@@ -1213,7 +1213,9 @@
    "en": "I want to start driving lessons next month.",
    "answers": [
     "Ik wil volgende maand met rijles beginnen.",
-    "Volgende maand wil ik met rijles beginnen."
+    "Volgende maand wil ik met rijles beginnen.",
+    "Ik wil volgende maand beginnen met rijles.",
+    "Volgende maand wil ik beginnen met rijles."
    ]
   },
   {
@@ -1385,7 +1387,8 @@
     [
      "Zal"
     ]
-   ]
+   ],
+   "hint": "an offer, using zullen"
   },
   {
    "id": "x20",
@@ -1400,7 +1403,8 @@
     [
      "Zullen"
     ]
-   ]
+   ],
+   "hint": "a suggestion, using zullen"
   },
   {
    "id": "x21",
@@ -1620,7 +1624,8 @@
    "en": "Maybe we'll travel in the summer.",
    "answers": [
     "Misschien gaan we in de zomer reizen.",
-    "We gaan misschien in de zomer reizen."
+    "We gaan misschien in de zomer reizen.",
+    "In de zomer gaan we misschien reizen."
    ]
   },
   {
@@ -1932,7 +1937,9 @@
     "Misschien begin ik een cursus.",
     "Misschien begin ik aan een cursus.",
     "Misschien ga ik aan een cursus beginnen.",
-    "Misschien ga ik met een cursus beginnen."
+    "Misschien ga ik met een cursus beginnen.",
+    "Misschien start ik een cursus.",
+    "Misschien ga ik een cursus beginnen."
    ]
   },
   {
@@ -1947,7 +1954,8 @@
    "en": "Shall we start?",
    "answers": [
     "Zullen we beginnen?",
-    "Zullen wij beginnen?"
+    "Zullen wij beginnen?",
+    "Zullen we starten?"
    ]
   },
   {
@@ -2107,7 +2115,8 @@
    "answers": [
     "Zal ik koffie halen?",
     "Zal ik thee zetten?",
-    "Zal ik iets te drinken halen?"
+    "Zal ik iets te drinken halen?",
+    "Zal ik koffie zetten?"
    ],
    "hint": "Offer to get or make a drink."
   },

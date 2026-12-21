@@ -172,7 +172,7 @@
     "present3": "verheugt zich",
     "pastSg": "verheugde zich",
     "pastPl": "verheugden zich",
-    "participle": "zich verheugd",
+    "participle": "verheugd",
     "aux": "hebben",
     "reflexive": true,
     "irregular": false
@@ -192,7 +192,7 @@
     "present3": "herinnert zich",
     "pastSg": "herinnerde zich",
     "pastPl": "herinnerden zich",
-    "participle": "zich herinnerd",
+    "participle": "herinnerd",
     "aux": "hebben",
     "reflexive": true,
     "irregular": false
@@ -212,7 +212,7 @@
     "present3": "vermaakt zich",
     "pastSg": "vermaakte zich",
     "pastPl": "vermaakten zich",
-    "participle": "zich vermaakt",
+    "participle": "vermaakt",
     "aux": "hebben",
     "reflexive": true,
     "irregular": false
@@ -232,7 +232,7 @@
     "present3": "verveelt zich",
     "pastSg": "verveelde zich",
     "pastPl": "verveelden zich",
-    "participle": "zich verveeld",
+    "participle": "verveeld",
     "aux": "hebben",
     "reflexive": true,
     "irregular": false
@@ -251,7 +251,7 @@
     "present3": "stelt zich voor",
     "pastSg": "stelde zich voor",
     "pastPl": "stelden zich voor",
-    "participle": "zich voorgesteld",
+    "participle": "voorgesteld",
     "aux": "hebben",
     "separablePrefix": "voor",
     "reflexive": true,
@@ -272,7 +272,7 @@
     "present3": "meldt zich aan",
     "pastSg": "meldde zich aan",
     "pastPl": "meldden zich aan",
-    "participle": "zich aangemeld",
+    "participle": "aangemeld",
     "aux": "hebben",
     "separablePrefix": "aan",
     "reflexive": true,
@@ -292,7 +292,7 @@
     "present3": "haast zich",
     "pastSg": "haastte zich",
     "pastPl": "haastten zich",
-    "participle": "zich gehaast",
+    "participle": "gehaast",
     "aux": "hebben",
     "reflexive": true,
     "irregular": false
@@ -1165,7 +1165,9 @@
    "text": "Ik kan zaterdag niet. Ik moet helaas ___.",
    "gaps": [
     [
-     "afzeggen"
+     "afzeggen",
+     "afmelden",
+     "annuleren"
     ]
    ],
    "en": "I can’t on Saturday. Unfortunately I have to cancel."
@@ -1878,7 +1880,9 @@
     "Zal ik u even helpen?",
     "Kan ik even helpen?",
     "Zal ik dat even doen?",
-    "Zal ik ze even ophangen?"
+    "Zal ik ze even ophangen?",
+    "Zal ik je helpen?",
+    "Zal ik u helpen?"
    ]
   },
   {
@@ -1913,7 +1917,8 @@
     "Ik heb me vergist.",
     "Ik heb mij vergist.",
     "Ik vergiste me.",
-    "Ik vergiste mij."
+    "Ik vergiste mij.",
+    "Ik had me vergist."
    ]
   },
   {
@@ -1928,7 +1933,9 @@
    "en": "Shall I bring something?",
    "answers": [
     "Zal ik iets meenemen?",
-    "Zal ik wat meenemen?"
+    "Zal ik wat meenemen?",
+    "Zal ik iets meebrengen?",
+    "Zal ik wat meebrengen?"
    ]
   },
   {
@@ -1942,7 +1949,9 @@
    "en": "Unfortunately I can’t come.",
    "answers": [
     "Helaas kan ik niet komen.",
-    "Ik kan helaas niet komen."
+    "Ik kan helaas niet komen.",
+    "Ik kan niet komen, helaas.",
+    "Jammer genoeg kan ik niet komen."
    ]
   },
   {
@@ -1958,7 +1967,8 @@
     "Kom maar binnen.",
     "Kom maar gewoon binnen.",
     "Kom gewoon binnen.",
-    "Kom maar gerust binnen."
+    "Kom maar gerust binnen.",
+    "Kom maar even binnen."
    ]
   },
   {
@@ -1975,7 +1985,8 @@
     "Mag ik mij even voorstellen?",
     "Mag ik me voorstellen?",
     "Mag ik mij voorstellen?",
-    "Kan ik me even voorstellen?"
+    "Kan ik me even voorstellen?",
+    "Mag ik mezelf even voorstellen?"
    ]
   },
   {

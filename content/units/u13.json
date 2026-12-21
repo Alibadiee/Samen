@@ -770,7 +770,7 @@
       "id": "r-email",
       "title": "Welkom in het team",
       "genre": "email",
-      "text": "Beste Sara,\n\nFijn dat je bij ons team werkt! In deze e-mail leg ik een paar woorden uit die we op kantoor vaak gebruiken.\n\nVrijmibo: dit is de vrijdagmiddagborrel. Om vijf uur drinken we samen iets in de kantine. Je bent niet verplicht om te komen, maar het is wel gezellig.\n\nStand-up: een kort overleg van tien minuten. We staan daarbij, zodat het niet te lang duurt. Iedereen vertelt wat hij of zij die dag gaat doen.\n\nZiek melden: ben je ziek? Bel dan voor negen uur naar mevrouw De Vries. Een e-mail of een appje is niet genoeg.\n\nVrije dagen: wil je op vakantie? Vraag je vrije dagen dan minstens twee weken van tevoren aan in het systeem.\n\nWeet je niet wat iets betekent? Vraag het gerust. Niemand vindt dat raar. Ik werk hier al vier jaar en ik moet soms ook woorden opzoeken! In de bijlage vind je een lijst met afkortingen.\n\nIk zie je maandag bij de stand-up. Dan leg ik ook uit hoe het koffieapparaat werkt.\n\nGroetjes,\nDaan",
+      "text": "Beste Sara,\n\nFijn dat je bij ons team werkt! In deze e-mail leg ik een paar woorden uit die we op kantoor vaak gebruiken.\n\nVrijmibo: dit is de vrijdagmiddagborrel. Om vijf uur drinken we samen iets in de kantine. Je bent niet verplicht om te komen, maar het is wel gezellig.\n\nStand-up: een kort overleg van tien minuten. We staan daarbij, zodat het niet te lang duurt. Iedereen vertelt wat hij of zij die dag gaat doen.\n\nZiekmelden: ben je ziek? Bel dan voor negen uur naar mevrouw De Vries. Een e-mail of een appje is niet genoeg.\n\nVrije dagen: wil je op vakantie? Vraag je vrije dagen dan minstens twee weken van tevoren aan in het systeem.\n\nWeet je niet wat iets betekent? Vraag het gerust. Niemand vindt dat raar. Ik werk hier al vier jaar en ik moet soms ook woorden opzoeken! In de bijlage vind je een lijst met afkortingen.\n\nIk zie je maandag bij de stand-up. Dan leg ik ook uit hoe het koffieapparaat werkt.\n\nGroetjes,\nDaan",
       "questions": [
         {
           "id": "rq1",
@@ -878,7 +878,7 @@
         "Ask what \"kliko\" means, using an indirect question",
         "Ask what you have to do on Thursday"
       ],
-      "modelAnswer": "Hoi Marieke, bedankt voor je briefje! Ik heb een vraag. Weet je wat het woord kliko betekent? Ik kan het niet goed begrijpen. En kun je uitleggen wat ik donderdag moet doen? Moet ik iets buiten zetten? Alvast bedankt! Groetjes, Sara",
+      "modelAnswer": "Hoi Marieke, bedankt voor je briefje! Ik heb een vraag. Weet je wat het woord kliko betekent? Ik kan het niet goed begrijpen. En kun je uitleggen wat ik donderdag moet doen? Moet ik iets buitenzetten? Alvast bedankt! Groetjes, Sara",
       "targetTags": [
         "questions",
         "indirectSpeech"
@@ -1523,7 +1523,9 @@
         "Kun je dat even herhalen?",
         "Kan je dat even herhalen?",
         "Kun jij dat herhalen?",
-        "Kan jij dat herhalen?"
+        "Kan jij dat herhalen?",
+        "Kun je dat nog een keer zeggen?",
+        "Kun je dat nog een keer herhalen?"
       ]
     },
     {
@@ -1553,7 +1555,8 @@
       "en": "Do you know what this word means? (formal)",
       "answers": [
         "Weet u wat dit woord betekent?",
-        "Weet u wat dit woord wil zeggen?"
+        "Weet u wat dit woord wil zeggen?",
+        "Weet u wat dat woord betekent?"
       ]
     },
     {
@@ -1583,7 +1586,8 @@
       "answers": [
         "Mag ik iets vragen?",
         "Mag ik wat vragen?",
-        "Mag ik even iets vragen?"
+        "Mag ik even iets vragen?",
+        "Kan ik iets vragen?"
       ]
     },
     {
@@ -2028,7 +2032,8 @@
         "Mag ik je iets vragen?",
         "Mag ik wat vragen?",
         "Mag ik je wat vragen?",
-        "Kan ik je iets vragen?"
+        "Kan ik je iets vragen?",
+        "Kan ik iets vragen?"
       ]
     },
     {
@@ -2056,7 +2061,8 @@
         "Wat betekent dat?",
         "Wat betekent dit woord?",
         "Weet je wat vrijmibo betekent?",
-        "Weet jij wat vrijmibo betekent?"
+        "Weet jij wat vrijmibo betekent?",
+        "Wat betekent dat woord?"
       ]
     },
     {

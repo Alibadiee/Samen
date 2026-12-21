@@ -1307,7 +1307,9 @@
       "gaps": [
         [
           "vergadering",
-          "bespreking"
+          "bespreking",
+          "presentatie",
+          "meeting"
         ]
       ]
     },
@@ -1644,7 +1646,8 @@
       "answers": [
         "Ik bereid maandag de vergadering voor.",
         "Maandag bereid ik de vergadering voor.",
-        "Ik bereid de vergadering maandag voor."
+        "Ik bereid de vergadering maandag voor.",
+        "De vergadering bereid ik maandag voor."
       ]
     },
     {
@@ -1781,7 +1784,8 @@
       ],
       "en": "I am at home because I work from home today.",
       "answers": [
-        "Ik ben thuis omdat ik vandaag thuiswerk."
+        "Ik ben thuis omdat ik vandaag thuiswerk.",
+        "Ik ben vandaag thuis omdat ik thuiswerk."
       ]
     },
     {
@@ -1803,7 +1807,8 @@
       "en": "On Fridays I work from home.",
       "answers": [
         "Op vrijdag werk ik thuis.",
-        "Ik werk op vrijdag thuis."
+        "Ik werk op vrijdag thuis.",
+        "Thuis werk ik op vrijdag."
       ]
     },
     {
@@ -1852,8 +1857,7 @@
       "answers": [
         "gaan ons aanmelden",
         "wij gaan ons aanmelden",
-        "we gaan ons aanmelden",
-        "zullen ons aanmelden"
+        "we gaan ons aanmelden"
       ]
     },
     {
@@ -1958,7 +1962,8 @@
       "source": "Zet de computer uit.",
       "answers": [
         "Wil je de computer uitzetten?",
-        "Wil je de computer even uitzetten?"
+        "Wil je de computer even uitzetten?",
+        "Wil je even de computer uitzetten?"
       ]
     },
     {
@@ -2159,7 +2164,9 @@
         "Ik heb me voor de cursus aangemeld.",
         "Ik heb me aangemeld voor de cursus.",
         "Ik heb mij voor de cursus aangemeld.",
-        "Ik heb mij aangemeld voor de cursus."
+        "Ik heb mij aangemeld voor de cursus.",
+        "Ik heb me voor de cursus ingeschreven.",
+        "Ik heb me ingeschreven voor de cursus."
       ]
     },
     {
@@ -2220,7 +2227,9 @@
         "Ze is voor haar examen geslaagd.",
         "Zij is voor haar examen geslaagd.",
         "Ze is geslaagd voor haar examen.",
-        "Zij is geslaagd voor haar examen."
+        "Zij is geslaagd voor haar examen.",
+        "Ze heeft haar examen gehaald.",
+        "Zij heeft haar examen gehaald."
       ]
     },
     {
@@ -2338,7 +2347,8 @@
       "answers": [
         "Zal ik het uitleggen?",
         "Zal ik het even uitleggen?",
-        "Zal ik het je uitleggen?"
+        "Zal ik het je uitleggen?",
+        "Zal ik je helpen?"
       ]
     },
     {

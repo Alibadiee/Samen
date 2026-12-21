@@ -1,2600 +1,2611 @@
 {
- "id": "u32",
- "number": 32,
- "level": "B1",
- "title": "Exam training: NT2 I",
- "titleNl": "Examentraining Staatsexamen NT2 I",
- "scenario": "Sara prepares for the state exam: exam-style reading, listening, writing and speaking tasks that review the whole course.",
- "canDo": [
-  {
-   "id": "cd-1",
-   "skill": "reading",
-   "text": "Can find specific information and the purpose of practical texts such as adverts and staff notices."
-  },
-  {
-   "id": "cd-2",
-   "skill": "listening",
-   "text": "Can understand announcements and messages and pick out times, reasons and required actions."
-  },
-  {
-   "id": "cd-3",
-   "skill": "writing",
-   "text": "Can write a formal email and an informal message that cover all the content points."
-  },
-  {
-   "id": "cd-4",
-   "skill": "speaking",
-   "text": "Can respond within a short time limit with a clear answer and a reason."
-  },
-  {
-   "id": "cd-5",
-   "skill": "grammar",
-   "text": "Can check own sentences for verb position, tense, agreement and register."
-  }
- ],
- "lexicon": [
-  {
-   "lemma": "lokaal",
-   "pos": "noun",
-   "article": "het",
-   "en": "classroom, room",
-   "example": {
-    "nl": "Het examen is in lokaal drie.",
-    "en": "The exam is in room three."
-   },
-   "plural": "lokalen",
-   "fa": "اتاق، کلاس",
-   "id": "l-lokaal"
-  },
-  {
-   "lemma": "examinator",
-   "pos": "noun",
-   "article": "de",
-   "en": "examiner",
-   "example": {
-    "nl": "De examinator stelt een vraag.",
-    "en": "The examiner asks a question."
-   },
-   "plural": "examinatoren",
-   "fa": "ممتحن",
-   "id": "l-examinator"
-  },
-  {
-   "lemma": "deelnemer",
-   "pos": "noun",
-   "article": "de",
-   "en": "participant",
-   "example": {
-    "nl": "Er zijn twintig deelnemers.",
-    "en": "There are twenty participants."
-   },
-   "plural": "deelnemers",
-   "fa": "شرکت‌کننده",
-   "id": "l-deelnemer"
-  },
-  {
-   "lemma": "omstandigheid",
-   "pos": "noun",
-   "article": "de",
-   "en": "circumstance",
-   "example": {
-    "nl": "Door omstandigheden kan ik niet komen.",
-    "en": "Due to circumstances I cannot come."
-   },
-   "plural": "omstandigheden",
-   "fa": "شرایط",
-   "id": "l-omstandigheid"
-  },
-  {
-   "lemma": "vragenlijst",
-   "pos": "noun",
-   "article": "de",
-   "en": "questionnaire",
-   "example": {
-    "nl": "Wilt u deze vragenlijst invullen?",
-    "en": "Would you fill in this questionnaire?"
-   },
-   "plural": "vragenlijsten",
-   "fa": "پرسشنامه",
-   "id": "l-vragenlijst"
-  },
-  {
-   "lemma": "belangstelling",
-   "pos": "noun",
-   "article": "de",
-   "en": "interest",
-   "example": {
-    "nl": "Hebt u belangstelling?",
-    "en": "Are you interested?"
-   },
-   "fa": "علاقه",
-   "id": "l-belangstelling"
-  },
-  {
-   "lemma": "inhoud",
-   "pos": "noun",
-   "article": "de",
-   "en": "content",
-   "example": {
-    "nl": "De inhoud van je e-mail is goed.",
-    "en": "The content of your email is good."
-   },
-   "fa": "محتوا",
-   "id": "l-inhoud"
-  },
-  {
-   "lemma": "coördinator",
-   "pos": "noun",
-   "article": "de",
-   "en": "coordinator",
-   "example": {
-    "nl": "Stuur een e-mail naar de coördinator.",
-    "en": "Send an email to the coordinator."
-   },
-   "plural": "coördinatoren",
-   "fa": "هماهنگ‌کننده",
-   "id": "l-co-rdinator"
-  },
-  {
-   "lemma": "herkansing",
-   "pos": "noun",
-   "article": "de",
-   "en": "resit, second chance",
-   "example": {
-    "nl": "In juni is er een herkansing.",
-    "en": "There is a resit in June."
-   },
-   "plural": "herkansingen",
-   "id": "l-herkansing"
-  },
-  {
-   "lemma": "tijdsdruk",
-   "pos": "noun",
-   "article": "de",
-   "en": "time pressure",
-   "example": {
-    "nl": "Onder tijdsdruk maak ik meer fouten.",
-    "en": "Under time pressure I make more mistakes."
-   },
-   "fa": "فشار زمانی",
-   "id": "l-tijdsdruk"
-  },
-  {
-   "lemma": "strategie",
-   "pos": "noun",
-   "article": "de",
-   "en": "strategy",
-   "example": {
-    "nl": "Wat is jouw strategie bij het lezen?",
-    "en": "What is your reading strategy?"
-   },
-   "plural": "strategieën",
-   "fa": "راهبرد",
-   "id": "l-strategie"
-  },
-  {
-   "lemma": "gelden",
-   "pos": "verb",
-   "verb": {
-    "present3": "geldt",
-    "pastSg": "gold",
-    "pastPl": "golden",
-    "participle": "gegolden",
-    "aux": "hebben",
-    "irregular": true
-   },
-   "en": "to apply, to be valid",
-   "example": {
-    "nl": "Deze afspraken gelden vanaf april.",
-    "en": "These arrangements apply from April."
-   },
-   "fa": "معتبر بودن",
-   "id": "l-gelden"
-  },
-  {
-   "lemma": "beoordelen",
-   "pos": "verb",
-   "verb": {
-    "present3": "beoordeelt",
-    "pastSg": "beoordeelde",
-    "pastPl": "beoordeelden",
-    "participle": "beoordeeld",
-    "aux": "hebben",
-    "irregular": false
-   },
-   "en": "to assess, to mark",
-   "example": {
-    "nl": "Twee mensen beoordelen uw tekst.",
-    "en": "Two people assess your text."
-   },
-   "fa": "ارزیابی کردن",
-   "id": "l-beoordelen"
-  },
-  {
-   "lemma": "plaatsvinden",
-   "pos": "verb",
-   "verb": {
-    "present3": "vindt plaats",
-    "pastSg": "vond plaats",
-    "pastPl": "vonden plaats",
-    "participle": "plaatsgevonden",
-    "aux": "hebben",
-    "irregular": true,
-    "separablePrefix": "plaats"
-   },
-   "en": "to take place",
-   "example": {
-    "nl": "Waar vindt het examen plaats?",
-    "en": "Where does the exam take place?"
-   },
-   "fa": "برگزار شدن",
-   "id": "l-plaatsvinden"
-  },
-  {
-   "lemma": "geruststellen",
-   "pos": "verb",
-   "verb": {
-    "present3": "stelt gerust",
-    "pastSg": "stelde gerust",
-    "pastPl": "stelden gerust",
-    "participle": "gerustgesteld",
-    "aux": "hebben",
-    "irregular": false,
-    "separablePrefix": "gerust"
-   },
-   "en": "to reassure",
-   "example": {
-    "nl": "Dat stelt me gerust.",
-    "en": "That reassures me."
-   },
-   "fa": "خیال کسی را راحت کردن",
-   "id": "l-geruststellen"
-  },
-  {
-   "lemma": "onderstrepen",
-   "pos": "verb",
-   "verb": {
-    "present3": "onderstreept",
-    "pastSg": "onderstreepte",
-    "pastPl": "onderstreepten",
-    "participle": "onderstreept",
-    "aux": "hebben",
-    "irregular": false
-   },
-   "en": "to underline",
-   "example": {
-    "nl": "Onderstreep de belangrijke woorden.",
-    "en": "Underline the important words."
-   },
-   "fa": "زیر چیزی خط کشیدن",
-   "id": "l-onderstrepen"
-  },
-  {
-   "lemma": "zorgvuldig",
-   "pos": "adj",
-   "en": "careful, thorough",
-   "example": {
-    "nl": "Lees de opgave zorgvuldig.",
-    "en": "Read the task carefully."
-   },
-   "fa": "با دقت",
-   "id": "l-zorgvuldig"
-  },
-  {
-   "lemma": "volledig",
-   "pos": "adj",
-   "en": "complete",
-   "example": {
-    "nl": "Is uw antwoord volledig?",
-    "en": "Is your answer complete?"
-   },
-   "fa": "کامل",
-   "id": "l-volledig"
-  },
-  {
-   "lemma": "voldoende",
-   "pos": "adj",
-   "en": "sufficient, pass mark",
-   "example": {
-    "nl": "Je antwoord is voldoende.",
-    "en": "Your answer is sufficient."
-   },
-   "fa": "کافی",
-   "id": "l-voldoende"
-  },
-  {
-   "lemma": "minimaal",
-   "pos": "adv",
-   "en": "at least",
-   "example": {
-    "nl": "Schrijf minimaal tachtig woorden.",
-    "en": "Write at least eighty words."
-   },
-   "fa": "حداقل",
-   "id": "l-minimaal"
-  },
-  {
-   "lemma": "alvast",
-   "pos": "adv",
-   "en": "in advance, already",
-   "example": {
-    "nl": "Alvast bedankt voor uw reactie.",
-    "en": "Thanks in advance for your reply."
-   },
-   "fa": "پیشاپیش",
-   "id": "l-alvast"
-  },
-  {
-   "lemma": "ten eerste",
-   "pos": "phrase",
-   "en": "firstly",
-   "example": {
-    "nl": "Ten eerste is het goedkoop.",
-    "en": "Firstly, it is cheap."
-   },
-   "fa": "اولاً",
-   "id": "l-ten-eerste"
-  },
-  {
-   "lemma": "ten slotte",
-   "pos": "phrase",
-   "en": "finally",
-   "example": {
-    "nl": "Ten slotte wil ik u bedanken.",
-    "en": "Finally, I would like to thank you."
-   },
-   "fa": "در آخر",
-   "id": "l-ten-slotte"
-  },
-  {
-   "lemma": "in dienst zijn",
-   "pos": "phrase",
-   "en": "to be employed",
-   "example": {
-    "nl": "Hoe lang bent u al in dienst?",
-    "en": "How long have you been employed?"
-   },
-   "fa": "استخدام بودن",
-   "id": "l-in-dienst-zijn"
-  },
-  {
-   "lemma": "staatsexamen",
-   "pos": "noun",
-   "article": "het",
-   "en": "state exam",
-   "example": {
-    "nl": "Sara doet in het voorjaar staatsexamen.",
-    "en": "Sara is taking the state exam in the spring."
-   },
-   "plural": "staatsexamens",
-   "fa": "امتحان دولتی",
-   "id": "l-staatsexamen"
-  },
-  {
-   "lemma": "onderdeel",
-   "pos": "noun",
-   "article": "het",
-   "en": "part, section",
-   "example": {
-    "nl": "Schrijven is het moeilijkste onderdeel voor mij.",
-    "en": "Writing is the hardest part for me."
-   },
-   "plural": "onderdelen",
-   "fa": "بخش",
-   "id": "l-onderdeel"
-  },
-  {
-   "lemma": "opgave",
-   "pos": "noun",
-   "article": "de",
-   "en": "exam task, question",
-   "example": {
-    "nl": "Lees eerst de opgave goed.",
-    "en": "Read the task carefully first."
-   },
-   "plural": "opgaven",
-   "fa": "سؤال امتحان",
-   "id": "l-opgave"
-  },
-  {
-   "lemma": "toelichting",
-   "pos": "noun",
-   "article": "de",
-   "en": "explanation, clarification",
-   "example": {
-    "nl": "Schrijf een korte toelichting.",
-    "en": "Write a short explanation."
-   },
-   "plural": "toelichtingen",
-   "fa": "توضیح",
-   "id": "l-toelichting"
-  },
-  {
-   "lemma": "certificaat",
-   "pos": "noun",
-   "article": "het",
-   "en": "certificate",
-   "example": {
-    "nl": "Voor elk onderdeel dat je haalt, krijg je een certificaat.",
-    "en": "You get a certificate for every part you pass."
-   },
-   "plural": "certificaten",
-   "fa": "گواهی",
-   "id": "l-certificaat"
-  },
-  {
-   "lemma": "alinea",
-   "pos": "noun",
-   "article": "de",
-   "en": "paragraph",
-   "example": {
-    "nl": "In de tweede alinea staat het antwoord.",
-    "en": "The answer is in the second paragraph."
-   },
-   "plural": "alinea's",
-   "fa": "پاراگراف",
-   "id": "l-alinea"
-  },
-  {
-   "lemma": "aanhef",
-   "pos": "noun",
-   "article": "de",
-   "en": "salutation",
-   "example": {
-    "nl": "Een formele e-mail begint met een nette aanhef.",
-    "en": "A formal email starts with a proper salutation."
-   },
-   "id": "l-aanhef"
-  },
-  {
-   "lemma": "afsluiting",
-   "pos": "noun",
-   "article": "de",
-   "en": "closing (of a letter)",
-   "example": {
-    "nl": "Vergeet de afsluiting niet.",
-    "en": "Do not forget the closing."
-   },
-   "plural": "afsluitingen",
-   "id": "l-afsluiting"
-  },
-  {
-   "lemma": "bijeenkomst",
-   "pos": "noun",
-   "article": "de",
-   "en": "meeting, gathering",
-   "example": {
-    "nl": "De bijeenkomst is op maandagavond.",
-    "en": "The meeting is on Monday evening."
-   },
-   "plural": "bijeenkomsten",
-   "fa": "گردهمایی",
-   "id": "l-bijeenkomst"
-  },
-  {
-   "lemma": "samenvatten",
-   "pos": "verb",
-   "verb": {
-    "present3": "vat samen",
-    "pastSg": "vatte samen",
-    "pastPl": "vatten samen",
-    "participle": "samengevat",
-    "aux": "hebben",
-    "irregular": true,
-    "separablePrefix": "samen"
-   },
-   "en": "to summarise",
-   "example": {
-    "nl": "Kun je de tekst in één zin samenvatten?",
-    "en": "Can you summarise the text in one sentence?"
-   },
-   "fa": "خلاصه کردن",
-   "id": "l-samenvatten"
-  },
-  {
-   "lemma": "overslaan",
-   "pos": "verb",
-   "verb": {
-    "present3": "slaat over",
-    "pastSg": "sloeg over",
-    "pastPl": "sloegen over",
-    "participle": "overgeslagen",
-    "aux": "hebben",
-    "irregular": true,
-    "separablePrefix": "over"
-   },
-   "en": "to skip",
-   "example": {
-    "nl": "Sla een moeilijke vraag over en kom later terug.",
-    "en": "Skip a difficult question and come back later."
-   },
-   "fa": "رد شدن از، جا انداختن",
-   "id": "l-overslaan"
-  },
-  {
-   "lemma": "toelichten",
-   "pos": "verb",
-   "verb": {
-    "present3": "licht toe",
-    "pastSg": "lichtte toe",
-    "pastPl": "lichtten toe",
-    "participle": "toegelicht",
-    "aux": "hebben",
-    "irregular": false,
-    "separablePrefix": "toe"
-   },
-   "en": "to explain, clarify",
-   "example": {
-    "nl": "Kunt u uw mening toelichten?",
-    "en": "Can you explain your opinion?"
-   },
-   "fa": "توضیح دادن",
-   "id": "l-toelichten"
-  },
-  {
-   "lemma": "tevens",
-   "pos": "adv",
-   "en": "also (formal)",
-   "example": {
-    "nl": "Tevens wil ik u iets vragen.",
-    "en": "I would also like to ask you something."
-   },
-   "id": "l-tevens"
-  },
-  {
-   "lemma": "bijvoorbeeld",
-   "pos": "adv",
-   "en": "for example",
-   "example": {
-    "nl": "U kunt bijvoorbeeld op dinsdag komen.",
-    "en": "You can come on Tuesday, for example."
-   },
-   "fa": "برای مثال",
-   "id": "l-bijvoorbeeld"
-  },
-  {
-   "lemma": "in verband met",
-   "pos": "phrase",
-   "en": "in connection with, because of",
-   "example": {
-    "nl": "In verband met mijn werk kan ik niet op maandag.",
-    "en": "Because of my work I cannot do Mondays."
-   },
-   "fa": "به خاطر",
-   "id": "l-in-verband-met"
-  },
-  {
-   "lemma": "Geachte heer, mevrouw",
-   "pos": "phrase",
-   "en": "Dear Sir or Madam",
-   "example": {
-    "nl": "Geachte heer, mevrouw, ik heb een vraag.",
-    "en": "Dear Sir or Madam, I have a question."
-   },
-   "id": "l-geachte-heer-mevrouw"
-  },
-  {
-   "lemma": "rekening houden met",
-   "pos": "phrase",
-   "en": "to take into account",
-   "example": {
-    "nl": "Houd rekening met de tijd.",
-    "en": "Take the time into account."
-   },
-   "fa": "در نظر گرفتن",
-   "id": "l-rekening-houden-met"
-  }
- ],
- "grammar": [
-  {
-   "id": "g-woordvolgorde",
-   "tag": "v2",
-   "title": "Exam check: where does the verb go?",
-   "explanation": "Most lost points in writing and speaking come from verb position. Check three things.\n\n**1. Main clause:** the conjugated verb is in position 2. If something other than the subject comes first (*morgen, daarom, in mijn vrije tijd*, or a whole subordinate clause), the subject moves behind the verb: *Daarom **kan** ik niet komen.* Other verb parts go to the end: *Ik **heb** gisteren lang **gewerkt**.*\n\n**2. Subordinate clause** (*omdat, dat, als, hoewel, terwijl, nadat, of, die, waar…*): all verbs go to the end: *…omdat ik moet **werken**.*\n\n**3. Coordinating words** *en, maar, want, of, dus* do not count as position 1: *…**want** ik **moet** werken.*\n\nBefore you hand in a text, find every conjugated verb and name its clause type. Also check: subject–verb agreement, *de/het* and *-e* on adjectives, and the right helper (*hebben/zijn*).",
-   "examples": [
+  "id": "u32",
+  "number": 32,
+  "level": "B1",
+  "title": "Exam training: NT2 I",
+  "titleNl": "Examentraining Staatsexamen NT2 I",
+  "scenario": "Sara prepares for the state exam: exam-style reading, listening, writing and speaking tasks that review the whole course.",
+  "canDo": [
     {
-     "nl": "Volgende week kan ik helaas niet komen.",
-     "en": "Unfortunately I cannot come next week."
+      "id": "cd-1",
+      "skill": "reading",
+      "text": "Can find specific information and the purpose of practical texts such as adverts and staff notices."
     },
     {
-     "nl": "Omdat ik moet werken, kom ik later.",
-     "en": "Because I have to work, I am coming later."
+      "id": "cd-2",
+      "skill": "listening",
+      "text": "Can understand announcements and messages and pick out times, reasons and required actions."
     },
     {
-     "nl": "Ik kom later, want ik moet werken.",
-     "en": "I am coming later, as I have to work."
+      "id": "cd-3",
+      "skill": "writing",
+      "text": "Can write a formal email and an informal message that cover all the content points."
     },
     {
-     "nl": "Ik denk dat het een goed idee is.",
-     "en": "I think it is a good idea."
+      "id": "cd-4",
+      "skill": "speaking",
+      "text": "Can respond within a short time limit with a clear answer and a reason."
+    },
+    {
+      "id": "cd-5",
+      "skill": "grammar",
+      "text": "Can check own sentences for verb position, tense, agreement and register."
     }
-   ],
-   "commonErrors": [
-    {
-     "wrong": "In mijn vrije tijd ik lees veel.",
-     "right": "In mijn vrije tijd lees ik veel.",
-     "why": "The verb is in position 2."
-    },
-    {
-     "wrong": "Ik kom niet, omdat ik ben ziek.",
-     "right": "Ik kom niet, omdat ik ziek ben.",
-     "why": "Verb at the end of an omdat-clause."
-    },
-    {
-     "wrong": "Ik blijf thuis, want ik ziek ben.",
-     "right": "Ik blijf thuis, want ik ben ziek.",
-     "why": "After want the word order stays that of a main clause."
-    }
-   ],
-   "fa": "Persian puts the verb last in both kinds of clause. In Dutch only the subordinate clause does that."
-  },
-  {
-   "id": "g-formeel",
-   "tag": "discourse",
-   "title": "Formal writing: structure and linking words",
-   "explanation": "An exam e-mail to an organisation has a fixed shape.\n\n**Aanhef:** *Geachte heer, mevrouw,* or *Geachte mevrouw De Vries,*. **Opening:** say why you write: *Naar aanleiding van uw advertentie … / Ik schrijf u omdat …* **Middle:** one point per paragraph; answer every content point in the task. **Closing:** *Ik hoor graag van u. / Alvast bedankt.* then *Met vriendelijke groet,* and your name.\n\nUse **u** and *uw* throughout; do not mix with *je*. Ask politely with *zou*: *Zou u mij kunnen laten weten …?*\n\n**Linking words** make your text clear: reason *omdat, want, namelijk, daarom*; contrast *maar, echter, hoewel*; addition *ook, bovendien, tevens*; example *bijvoorbeeld*; order *ten eerste, daarna, ten slotte*.\n\nNote: *namelijk* stands in the middle of a main clause, and *echter* usually does too: *Ik kan **echter** niet komen.*",
-   "examples": [
-    {
-     "nl": "Naar aanleiding van uw advertentie heb ik een vraag.",
-     "en": "With reference to your advert I have a question."
-    },
-    {
-     "nl": "Zou u mij meer informatie kunnen sturen?",
-     "en": "Could you send me more information?"
-    },
-    {
-     "nl": "Ik kan op maandag niet; ik werk dan namelijk.",
-     "en": "I cannot do Mondays; I work then, you see."
-    },
-    {
-     "nl": "Alvast bedankt voor uw reactie.",
-     "en": "Thanks in advance for your reply."
-    }
-   ],
-   "commonErrors": [
-    {
-     "wrong": "Geachte mevrouw, kun je mij helpen?",
-     "right": "Geachte mevrouw, kunt u mij helpen?",
-     "why": "A formal salutation goes with u."
-    },
-    {
-     "wrong": "Ik kan niet komen, namelijk ik werk.",
-     "right": "Ik kan niet komen. Ik werk namelijk.",
-     "why": "namelijk is not a conjunction; it sits after the verb."
-    }
-   ]
-  }
- ],
- "dialogue": {
-  "id": "d-main",
-  "title": "Getting ready for the exam",
-  "setting": "Sara asks her colleague Daan for advice; Daan has helped a friend prepare for the NT2 state exam.",
-  "speakers": [
-   {
-    "name": "Sara",
-    "role": "candidate",
-    "voice": "female"
-   },
-   {
-    "name": "Daan",
-    "role": "colleague",
-    "voice": "male"
-   }
   ],
-  "lines": [
-   {
-    "speaker": "Sara",
-    "nl": "Daan, ik heb me aangemeld voor het staatsexamen. Over zes weken is het zover.",
-    "en": "Daan, I have registered for the state exam. It is in six weeks."
-   },
-   {
-    "speaker": "Daan",
-    "nl": "Wat goed! Welk programma doe je?",
-    "en": "That is great! Which programme are you doing?"
-   },
-   {
-    "speaker": "Sara",
-    "nl": "Programma I. Dat is op niveau B1. Ik ben alleen bang voor het onderdeel spreken.",
-    "en": "Programme I. That is at level B1. I am just afraid of the speaking part."
-   },
-   {
-    "speaker": "Daan",
-    "nl": "Waarom? Je praat hier op kantoor toch de hele dag Nederlands?",
-    "en": "Why? You speak Dutch here at the office all day, don't you?"
-   },
-   {
-    "speaker": "Sara",
-    "nl": "Ja, maar bij het examen praat je tegen een computer. Dan heb je maar een halve minuut.",
-    "en": "Yes, but in the exam you talk to a computer. Then you only have half a minute."
-   },
-   {
-    "speaker": "Daan",
-    "nl": "Dan moet je dat juist oefenen. Neem jezelf op met je telefoon en luister het terug.",
-    "en": "Then that is exactly what you should practise. Record yourself on your phone and listen to it."
-   },
-   {
-    "speaker": "Sara",
-    "nl": "Dat had ik nog niet bedacht. En schrijven?",
-    "en": "I had not thought of that. And writing?"
-   },
-   {
-    "speaker": "Daan",
-    "nl": "Lees de opgave twee keer. Als er vier punten staan, moet je ze alle vier noemen.",
-    "en": "Read the task twice. If there are four points, you have to mention all four."
-   },
-   {
-    "speaker": "Sara",
-    "nl": "Vorige keer was ik bij het oefenen het laatste punt vergeten.",
-    "en": "Last time I had forgotten the last point in a practice text."
-   },
-   {
-    "speaker": "Daan",
-    "nl": "Dat gebeurt heel vaak. Kijk daarom altijd je tekst even na.",
-    "en": "That happens very often. So always check your text."
-   },
-   {
-    "speaker": "Sara",
-    "nl": "En als ik bij het lezen een woord niet ken?",
-    "en": "And if I do not know a word in the reading?"
-   },
-   {
-    "speaker": "Daan",
-    "nl": "Niet in paniek raken. Lees de zin erna, dan begrijp je het meestal wel.",
-    "en": "Do not panic. Read the next sentence, then you usually understand it."
-   },
-   {
-    "speaker": "Sara",
-    "nl": "Ali wil volgend jaar ook meedoen. We oefenen nu samen, elke avond.",
-    "en": "Ali wants to take part next year too. We practise together now, every evening."
-   },
-   {
-    "speaker": "Daan",
-    "nl": "Slim. En als je zakt voor een onderdeel, hoef je alleen dat onderdeel over te doen.",
-    "en": "Smart. And if you fail one part, you only have to retake that part."
-   },
-   {
-    "speaker": "Sara",
-    "nl": "Dat stelt me gerust. Ik ga mijn best doen.",
-    "en": "That reassures me. I will do my best."
-   },
-   {
-    "speaker": "Daan",
-    "nl": "Je slaagt vast. Ik duim voor je!",
-    "en": "You are bound to pass. I will keep my fingers crossed!"
-   }
+  "lexicon": [
+    {
+      "lemma": "lokaal",
+      "pos": "noun",
+      "article": "het",
+      "en": "classroom, room",
+      "example": {
+        "nl": "Het examen is in lokaal drie.",
+        "en": "The exam is in room three."
+      },
+      "plural": "lokalen",
+      "fa": "اتاق، کلاس",
+      "id": "l-lokaal"
+    },
+    {
+      "lemma": "examinator",
+      "pos": "noun",
+      "article": "de",
+      "en": "examiner",
+      "example": {
+        "nl": "De examinator stelt een vraag.",
+        "en": "The examiner asks a question."
+      },
+      "plural": "examinatoren",
+      "fa": "ممتحن",
+      "id": "l-examinator"
+    },
+    {
+      "lemma": "deelnemer",
+      "pos": "noun",
+      "article": "de",
+      "en": "participant",
+      "example": {
+        "nl": "Er zijn twintig deelnemers.",
+        "en": "There are twenty participants."
+      },
+      "plural": "deelnemers",
+      "fa": "شرکت‌کننده",
+      "id": "l-deelnemer"
+    },
+    {
+      "lemma": "omstandigheid",
+      "pos": "noun",
+      "article": "de",
+      "en": "circumstance",
+      "example": {
+        "nl": "Door omstandigheden kan ik niet komen.",
+        "en": "Due to circumstances I cannot come."
+      },
+      "plural": "omstandigheden",
+      "fa": "شرایط",
+      "id": "l-omstandigheid"
+    },
+    {
+      "lemma": "vragenlijst",
+      "pos": "noun",
+      "article": "de",
+      "en": "questionnaire",
+      "example": {
+        "nl": "Wilt u deze vragenlijst invullen?",
+        "en": "Would you fill in this questionnaire?"
+      },
+      "plural": "vragenlijsten",
+      "fa": "پرسشنامه",
+      "id": "l-vragenlijst"
+    },
+    {
+      "lemma": "belangstelling",
+      "pos": "noun",
+      "article": "de",
+      "en": "interest",
+      "example": {
+        "nl": "Hebt u belangstelling?",
+        "en": "Are you interested?"
+      },
+      "fa": "علاقه",
+      "id": "l-belangstelling"
+    },
+    {
+      "lemma": "inhoud",
+      "pos": "noun",
+      "article": "de",
+      "en": "content",
+      "example": {
+        "nl": "De inhoud van je e-mail is goed.",
+        "en": "The content of your email is good."
+      },
+      "fa": "محتوا",
+      "id": "l-inhoud"
+    },
+    {
+      "lemma": "coördinator",
+      "pos": "noun",
+      "article": "de",
+      "en": "coordinator",
+      "example": {
+        "nl": "Stuur een e-mail naar de coördinator.",
+        "en": "Send an email to the coordinator."
+      },
+      "plural": "coördinatoren",
+      "fa": "هماهنگ‌کننده",
+      "id": "l-co-rdinator"
+    },
+    {
+      "lemma": "herkansing",
+      "pos": "noun",
+      "article": "de",
+      "en": "resit, second chance",
+      "example": {
+        "nl": "In juni is er een herkansing.",
+        "en": "There is a resit in June."
+      },
+      "plural": "herkansingen",
+      "id": "l-herkansing"
+    },
+    {
+      "lemma": "tijdsdruk",
+      "pos": "noun",
+      "article": "de",
+      "en": "time pressure",
+      "example": {
+        "nl": "Onder tijdsdruk maak ik meer fouten.",
+        "en": "Under time pressure I make more mistakes."
+      },
+      "fa": "فشار زمانی",
+      "id": "l-tijdsdruk"
+    },
+    {
+      "lemma": "strategie",
+      "pos": "noun",
+      "article": "de",
+      "en": "strategy",
+      "example": {
+        "nl": "Wat is jouw strategie bij het lezen?",
+        "en": "What is your reading strategy?"
+      },
+      "plural": "strategieën",
+      "fa": "راهبرد",
+      "id": "l-strategie"
+    },
+    {
+      "lemma": "gelden",
+      "pos": "verb",
+      "verb": {
+        "present3": "geldt",
+        "pastSg": "gold",
+        "pastPl": "golden",
+        "participle": "gegolden",
+        "aux": "hebben",
+        "irregular": true
+      },
+      "en": "to apply, to be valid",
+      "example": {
+        "nl": "Deze afspraken gelden vanaf april.",
+        "en": "These arrangements apply from April."
+      },
+      "fa": "معتبر بودن",
+      "id": "l-gelden"
+    },
+    {
+      "lemma": "beoordelen",
+      "pos": "verb",
+      "verb": {
+        "present3": "beoordeelt",
+        "pastSg": "beoordeelde",
+        "pastPl": "beoordeelden",
+        "participle": "beoordeeld",
+        "aux": "hebben",
+        "irregular": false
+      },
+      "en": "to assess, to mark",
+      "example": {
+        "nl": "Twee mensen beoordelen uw tekst.",
+        "en": "Two people assess your text."
+      },
+      "fa": "ارزیابی کردن",
+      "id": "l-beoordelen"
+    },
+    {
+      "lemma": "plaatsvinden",
+      "pos": "verb",
+      "verb": {
+        "present3": "vindt plaats",
+        "pastSg": "vond plaats",
+        "pastPl": "vonden plaats",
+        "participle": "plaatsgevonden",
+        "aux": "hebben",
+        "irregular": true,
+        "separablePrefix": "plaats"
+      },
+      "en": "to take place",
+      "example": {
+        "nl": "Waar vindt het examen plaats?",
+        "en": "Where does the exam take place?"
+      },
+      "fa": "برگزار شدن",
+      "id": "l-plaatsvinden"
+    },
+    {
+      "lemma": "geruststellen",
+      "pos": "verb",
+      "verb": {
+        "present3": "stelt gerust",
+        "pastSg": "stelde gerust",
+        "pastPl": "stelden gerust",
+        "participle": "gerustgesteld",
+        "aux": "hebben",
+        "irregular": false,
+        "separablePrefix": "gerust"
+      },
+      "en": "to reassure",
+      "example": {
+        "nl": "Dat stelt me gerust.",
+        "en": "That reassures me."
+      },
+      "fa": "خیال کسی را راحت کردن",
+      "id": "l-geruststellen"
+    },
+    {
+      "lemma": "onderstrepen",
+      "pos": "verb",
+      "verb": {
+        "present3": "onderstreept",
+        "pastSg": "onderstreepte",
+        "pastPl": "onderstreepten",
+        "participle": "onderstreept",
+        "aux": "hebben",
+        "irregular": false
+      },
+      "en": "to underline",
+      "example": {
+        "nl": "Onderstreep de belangrijke woorden.",
+        "en": "Underline the important words."
+      },
+      "fa": "زیر چیزی خط کشیدن",
+      "id": "l-onderstrepen"
+    },
+    {
+      "lemma": "zorgvuldig",
+      "pos": "adj",
+      "en": "careful, thorough",
+      "example": {
+        "nl": "Lees de opgave zorgvuldig.",
+        "en": "Read the task carefully."
+      },
+      "fa": "با دقت",
+      "id": "l-zorgvuldig"
+    },
+    {
+      "lemma": "volledig",
+      "pos": "adj",
+      "en": "complete",
+      "example": {
+        "nl": "Is uw antwoord volledig?",
+        "en": "Is your answer complete?"
+      },
+      "fa": "کامل",
+      "id": "l-volledig"
+    },
+    {
+      "lemma": "voldoende",
+      "pos": "adj",
+      "en": "sufficient, pass mark",
+      "example": {
+        "nl": "Je antwoord is voldoende.",
+        "en": "Your answer is sufficient."
+      },
+      "fa": "کافی",
+      "id": "l-voldoende"
+    },
+    {
+      "lemma": "minimaal",
+      "pos": "adv",
+      "en": "at least",
+      "example": {
+        "nl": "Schrijf minimaal tachtig woorden.",
+        "en": "Write at least eighty words."
+      },
+      "fa": "حداقل",
+      "id": "l-minimaal"
+    },
+    {
+      "lemma": "alvast",
+      "pos": "adv",
+      "en": "in advance, already",
+      "example": {
+        "nl": "Alvast bedankt voor uw reactie.",
+        "en": "Thanks in advance for your reply."
+      },
+      "fa": "پیشاپیش",
+      "id": "l-alvast"
+    },
+    {
+      "lemma": "ten eerste",
+      "pos": "phrase",
+      "en": "firstly",
+      "example": {
+        "nl": "Ten eerste is het goedkoop.",
+        "en": "Firstly, it is cheap."
+      },
+      "fa": "اولاً",
+      "id": "l-ten-eerste"
+    },
+    {
+      "lemma": "ten slotte",
+      "pos": "phrase",
+      "en": "finally",
+      "example": {
+        "nl": "Ten slotte wil ik u bedanken.",
+        "en": "Finally, I would like to thank you."
+      },
+      "fa": "در آخر",
+      "id": "l-ten-slotte"
+    },
+    {
+      "lemma": "in dienst zijn",
+      "pos": "phrase",
+      "en": "to be employed",
+      "example": {
+        "nl": "Hoe lang bent u al in dienst?",
+        "en": "How long have you been employed?"
+      },
+      "fa": "استخدام بودن",
+      "id": "l-in-dienst-zijn"
+    },
+    {
+      "lemma": "staatsexamen",
+      "pos": "noun",
+      "article": "het",
+      "en": "state exam",
+      "example": {
+        "nl": "Sara doet in het voorjaar staatsexamen.",
+        "en": "Sara is taking the state exam in the spring."
+      },
+      "plural": "staatsexamens",
+      "fa": "امتحان دولتی",
+      "id": "l-staatsexamen"
+    },
+    {
+      "lemma": "onderdeel",
+      "pos": "noun",
+      "article": "het",
+      "en": "part, section",
+      "example": {
+        "nl": "Schrijven is het moeilijkste onderdeel voor mij.",
+        "en": "Writing is the hardest part for me."
+      },
+      "plural": "onderdelen",
+      "fa": "بخش",
+      "id": "l-onderdeel"
+    },
+    {
+      "lemma": "opgave",
+      "pos": "noun",
+      "article": "de",
+      "en": "exam task, question",
+      "example": {
+        "nl": "Lees eerst de opgave goed.",
+        "en": "Read the task carefully first."
+      },
+      "plural": "opgaven",
+      "fa": "سؤال امتحان",
+      "id": "l-opgave"
+    },
+    {
+      "lemma": "toelichting",
+      "pos": "noun",
+      "article": "de",
+      "en": "explanation, clarification",
+      "example": {
+        "nl": "Schrijf een korte toelichting.",
+        "en": "Write a short explanation."
+      },
+      "plural": "toelichtingen",
+      "fa": "توضیح",
+      "id": "l-toelichting"
+    },
+    {
+      "lemma": "certificaat",
+      "pos": "noun",
+      "article": "het",
+      "en": "certificate",
+      "example": {
+        "nl": "Voor elk onderdeel dat je haalt, krijg je een certificaat.",
+        "en": "You get a certificate for every part you pass."
+      },
+      "plural": "certificaten",
+      "fa": "گواهی",
+      "id": "l-certificaat"
+    },
+    {
+      "lemma": "alinea",
+      "pos": "noun",
+      "article": "de",
+      "en": "paragraph",
+      "example": {
+        "nl": "In de tweede alinea staat het antwoord.",
+        "en": "The answer is in the second paragraph."
+      },
+      "plural": "alinea's",
+      "fa": "پاراگراف",
+      "id": "l-alinea"
+    },
+    {
+      "lemma": "aanhef",
+      "pos": "noun",
+      "article": "de",
+      "en": "salutation",
+      "example": {
+        "nl": "Een formele e-mail begint met een nette aanhef.",
+        "en": "A formal email starts with a proper salutation."
+      },
+      "id": "l-aanhef"
+    },
+    {
+      "lemma": "afsluiting",
+      "pos": "noun",
+      "article": "de",
+      "en": "closing (of a letter)",
+      "example": {
+        "nl": "Vergeet de afsluiting niet.",
+        "en": "Do not forget the closing."
+      },
+      "plural": "afsluitingen",
+      "id": "l-afsluiting"
+    },
+    {
+      "lemma": "bijeenkomst",
+      "pos": "noun",
+      "article": "de",
+      "en": "meeting, gathering",
+      "example": {
+        "nl": "De bijeenkomst is op maandagavond.",
+        "en": "The meeting is on Monday evening."
+      },
+      "plural": "bijeenkomsten",
+      "fa": "گردهمایی",
+      "id": "l-bijeenkomst"
+    },
+    {
+      "lemma": "samenvatten",
+      "pos": "verb",
+      "verb": {
+        "present3": "vat samen",
+        "pastSg": "vatte samen",
+        "pastPl": "vatten samen",
+        "participle": "samengevat",
+        "aux": "hebben",
+        "irregular": true,
+        "separablePrefix": "samen"
+      },
+      "en": "to summarise",
+      "example": {
+        "nl": "Kun je de tekst in één zin samenvatten?",
+        "en": "Can you summarise the text in one sentence?"
+      },
+      "fa": "خلاصه کردن",
+      "id": "l-samenvatten"
+    },
+    {
+      "lemma": "overslaan",
+      "pos": "verb",
+      "verb": {
+        "present3": "slaat over",
+        "pastSg": "sloeg over",
+        "pastPl": "sloegen over",
+        "participle": "overgeslagen",
+        "aux": "hebben",
+        "irregular": true,
+        "separablePrefix": "over"
+      },
+      "en": "to skip",
+      "example": {
+        "nl": "Sla een moeilijke vraag over en kom later terug.",
+        "en": "Skip a difficult question and come back later."
+      },
+      "fa": "رد شدن از، جا انداختن",
+      "id": "l-overslaan"
+    },
+    {
+      "lemma": "toelichten",
+      "pos": "verb",
+      "verb": {
+        "present3": "licht toe",
+        "pastSg": "lichtte toe",
+        "pastPl": "lichtten toe",
+        "participle": "toegelicht",
+        "aux": "hebben",
+        "irregular": false,
+        "separablePrefix": "toe"
+      },
+      "en": "to explain, clarify",
+      "example": {
+        "nl": "Kunt u uw mening toelichten?",
+        "en": "Can you explain your opinion?"
+      },
+      "fa": "توضیح دادن",
+      "id": "l-toelichten"
+    },
+    {
+      "lemma": "tevens",
+      "pos": "adv",
+      "en": "also (formal)",
+      "example": {
+        "nl": "Tevens wil ik u iets vragen.",
+        "en": "I would also like to ask you something."
+      },
+      "id": "l-tevens"
+    },
+    {
+      "lemma": "bijvoorbeeld",
+      "pos": "adv",
+      "en": "for example",
+      "example": {
+        "nl": "U kunt bijvoorbeeld op dinsdag komen.",
+        "en": "You can come on Tuesday, for example."
+      },
+      "fa": "برای مثال",
+      "id": "l-bijvoorbeeld"
+    },
+    {
+      "lemma": "in verband met",
+      "pos": "phrase",
+      "en": "in connection with, because of",
+      "example": {
+        "nl": "In verband met mijn werk kan ik niet op maandag.",
+        "en": "Because of my work I cannot do Mondays."
+      },
+      "fa": "به خاطر",
+      "id": "l-in-verband-met"
+    },
+    {
+      "lemma": "Geachte heer, mevrouw",
+      "pos": "phrase",
+      "en": "Dear Sir or Madam",
+      "example": {
+        "nl": "Geachte heer, mevrouw, ik heb een vraag.",
+        "en": "Dear Sir or Madam, I have a question."
+      },
+      "id": "l-geachte-heer-mevrouw"
+    },
+    {
+      "lemma": "rekening houden met",
+      "pos": "phrase",
+      "en": "to take into account",
+      "example": {
+        "nl": "Houd rekening met de tijd.",
+        "en": "Take the time into account."
+      },
+      "fa": "در نظر گرفتن",
+      "id": "l-rekening-houden-met"
+    }
   ],
-  "questions": [
-   {
-    "id": "qd1",
-    "question": "Which part is Sara most worried about?",
-    "options": [
-     "Reading",
-     "Speaking",
-     "Listening",
-     "Writing"
-    ],
-    "correct": 1
-   },
-   {
-    "id": "qd2",
-    "question": "What does Daan advise for speaking?",
-    "options": [
-     "Talk to Daan every lunchtime",
-     "Learn texts by heart",
-     "Take a private teacher",
-     "Record yourself and listen back"
-    ],
-    "correct": 3
-   },
-   {
-    "id": "qd3",
-    "question": "What mistake did Sara make in a practice text?",
-    "options": [
-     "She wrote too much",
-     "She forgot the last content point",
-     "She used the wrong salutation",
-     "She ran out of time"
-    ],
-    "correct": 1
-   },
-   {
-    "id": "qd4",
-    "question": "What happens if you fail one part?",
-    "options": [
-     "You retake the whole exam",
-     "You cannot try again",
-     "You only retake that part",
-     "You get a lower certificate"
-    ],
-    "correct": 2
-   }
-  ]
- },
- "readings": [
-  {
-   "id": "r-vrijwilliger",
-   "title": "Vrijwilligers gezocht voor het taalcafé",
-   "genre": "advert",
-   "text": "Buurthuis De Linde zoekt vrijwilligers voor het taalcafé\n\nElke dinsdagavond en donderdagochtend komen bij ons mensen bij elkaar die beter Nederlands willen leren spreken. Ze drinken een kop koffie en praten over gewone onderwerpen: werk, kinderen, de dokter of het weer. Omdat er steeds meer deelnemers komen, zoeken we nieuwe vrijwilligers.\n\nWat doet u?\nU zit met drie of vier deelnemers aan een tafel en helpt het gesprek op gang. U hoeft geen les te geven en u hoeft ook geen leraar te zijn. Het is vooral belangrijk dat u geduldig bent en duidelijk spreekt.\n\nWat vragen wij?\n– U spreekt Nederlands op minimaal niveau B1.\n– U bent minstens twee keer per maand beschikbaar.\n– U doet mee aan een korte training van één avond. Deze training is verplicht.\n\nWat bieden wij?\nU krijgt geen salaris, maar wel een vergoeding voor uw reiskosten. Twee keer per jaar is er een gezellige bijeenkomst met eten. Na een half jaar ontvangt u bovendien een certificaat. Dat kunt u goed gebruiken als u een baan zoekt.\n\nBelangstelling?\nStuur voor 1 maart een e-mail naar Marieke Bos, coördinator van het taalcafé. Vertel wie u bent, waarom u wilt meedoen en op welke dag u kunt. Bellen kan ook, maar alleen op maandagmiddag.",
-   "questions": [
+  "grammar": [
     {
-     "id": "qa1",
-     "question": "Why is the community centre looking for volunteers?",
-     "options": [
-      "Volunteers have stopped",
-      "The café is moving",
-      "They want to start giving lessons",
-      "More and more participants are coming"
-     ],
-     "correct": 3
+      "id": "g-woordvolgorde",
+      "tag": "v2",
+      "title": "Exam check: where does the verb go?",
+      "explanation": "Most lost points in writing and speaking come from verb position. Check three things.\n\n**1. Main clause:** the conjugated verb is in position 2. If something other than the subject comes first (*morgen, daarom, in mijn vrije tijd*, or a whole subordinate clause), the subject moves behind the verb: *Daarom **kan** ik niet komen.* Other verb parts go to the end: *Ik **heb** gisteren lang **gewerkt**.*\n\n**2. Subordinate clause** (*omdat, dat, als, hoewel, terwijl, nadat, of, die, waar…*): all verbs go to the end: *…omdat ik moet **werken**.*\n\n**3. Coordinating words** *en, maar, want, of, dus* do not count as position 1: *…**want** ik **moet** werken.*\n\nBefore you hand in a text, find every conjugated verb and name its clause type. Also check: subject–verb agreement, *de/het* and *-e* on adjectives, and the right helper (*hebben/zijn*).",
+      "examples": [
+        {
+          "nl": "Volgende week kan ik helaas niet komen.",
+          "en": "Unfortunately I cannot come next week."
+        },
+        {
+          "nl": "Omdat ik moet werken, kom ik later.",
+          "en": "Because I have to work, I am coming later."
+        },
+        {
+          "nl": "Ik kom later, want ik moet werken.",
+          "en": "I am coming later, as I have to work."
+        },
+        {
+          "nl": "Ik denk dat het een goed idee is.",
+          "en": "I think it is a good idea."
+        }
+      ],
+      "commonErrors": [
+        {
+          "wrong": "In mijn vrije tijd ik lees veel.",
+          "right": "In mijn vrije tijd lees ik veel.",
+          "why": "The verb is in position 2."
+        },
+        {
+          "wrong": "Ik kom niet, omdat ik ben ziek.",
+          "right": "Ik kom niet, omdat ik ziek ben.",
+          "why": "Verb at the end of an omdat-clause."
+        },
+        {
+          "wrong": "Ik blijf thuis, want ik ziek ben.",
+          "right": "Ik blijf thuis, want ik ben ziek.",
+          "why": "After want the word order stays that of a main clause."
+        }
+      ],
+      "fa": "Persian puts the verb last in both kinds of clause. In Dutch only the subordinate clause does that."
     },
     {
-     "id": "qa2",
-     "question": "Which of these is required?",
-     "options": [
-      "Experience as a teacher",
-      "Attending a one-evening training",
-      "Being available every week",
-      "Being a native speaker"
-     ],
-     "correct": 1
-    },
-    {
-     "id": "qa3",
-     "question": "What do volunteers receive?",
-     "options": [
-      "A salary",
-      "Their travel costs",
-      "A free language course",
-      "A job at the centre"
-     ],
-     "correct": 1
-    },
-    {
-     "id": "qa4",
-     "question": "How can you react if you prefer to phone?",
-     "options": [
-      "Any day before 1 March",
-      "Only on Tuesday evening",
-      "Only on Monday afternoon",
-      "You cannot phone"
-     ],
-     "correct": 2
-    },
-    {
-     "id": "qa5",
-     "question": "What is the purpose of this text?",
-     "options": [
-      "To recruit participants",
-      "To announce a party",
-      "To recruit volunteers",
-      "To offer paid work"
-     ],
-     "correct": 2
+      "id": "g-formeel",
+      "tag": "discourse",
+      "title": "Formal writing: structure and linking words",
+      "explanation": "An exam e-mail to an organisation has a fixed shape.\n\n**Aanhef:** *Geachte heer, mevrouw,* or *Geachte mevrouw De Vries,*. **Opening:** say why you write: *Naar aanleiding van uw advertentie … / Ik schrijf u omdat …* **Middle:** one point per paragraph; answer every content point in the task. **Closing:** *Ik hoor graag van u. / Alvast bedankt.* then *Met vriendelijke groet,* and your name.\n\nUse **u** and *uw* throughout; do not mix with *je*. Ask politely with *zou*: *Zou u mij kunnen laten weten …?*\n\n**Linking words** make your text clear: reason *omdat, want, namelijk, daarom*; contrast *maar, echter, hoewel*; addition *ook, bovendien, tevens*; example *bijvoorbeeld*; order *ten eerste, daarna, ten slotte*.\n\nNote: *namelijk* stands in the middle of a main clause, and *echter* usually does too: *Ik kan **echter** niet komen.*",
+      "examples": [
+        {
+          "nl": "Naar aanleiding van uw advertentie heb ik een vraag.",
+          "en": "With reference to your advert I have a question."
+        },
+        {
+          "nl": "Zou u mij meer informatie kunnen sturen?",
+          "en": "Could you send me more information?"
+        },
+        {
+          "nl": "Ik kan op maandag niet; ik werk dan namelijk.",
+          "en": "I cannot do Mondays; I work then, you see."
+        },
+        {
+          "nl": "Alvast bedankt voor uw reactie.",
+          "en": "Thanks in advance for your reply."
+        }
+      ],
+      "commonErrors": [
+        {
+          "wrong": "Geachte mevrouw, kun je mij helpen?",
+          "right": "Geachte mevrouw, kunt u mij helpen?",
+          "why": "A formal salutation goes with u."
+        },
+        {
+          "wrong": "Ik kan niet komen, namelijk ik werk.",
+          "right": "Ik kan niet komen. Ik werk namelijk.",
+          "why": "namelijk is not a conjunction; it sits after the verb."
+        }
+      ]
     }
-   ],
-   "glossary": [
-    {
-     "nl": "de deelnemer",
-     "en": "participant"
-    },
-    {
-     "nl": "op gang helpen",
-     "en": "to get going"
-    },
-    {
-     "nl": "minimaal",
-     "en": "at least"
-    },
-    {
-     "nl": "minstens",
-     "en": "at least"
-    },
-    {
-     "nl": "het salaris",
-     "en": "salary"
-    },
-    {
-     "nl": "de belangstelling",
-     "en": "interest"
-    },
-    {
-     "nl": "de coördinator",
-     "en": "coordinator"
-    }
-   ]
-  },
-  {
-   "id": "r-thuiswerken",
-   "title": "Nieuwe afspraken over thuiswerken",
-   "genre": "notice",
-   "text": "Aan alle medewerkers\nOnderwerp: nieuwe afspraken over thuiswerken\n\nBeste collega's,\n\nSinds twee jaar werken veel van ons een deel van de week thuis. Uit een korte vragenlijst blijkt dat de meeste medewerkers daar tevreden over zijn. Zij kunnen zich thuis beter concentreren en verliezen minder tijd met reizen. Toch zijn er ook problemen. Nieuwe collega's leren het werk minder snel en sommige mensen voelen zich thuis alleen. Daarom gelden vanaf 1 april de volgende afspraken.\n\nIedereen werkt minimaal twee dagen per week op kantoor. Een van die dagen is dinsdag: dan is er het teamoverleg. De andere dag kiest u zelf, in overleg met uw leidinggevende. Wie minder dan drie maanden in dienst is, werkt de eerste periode vier dagen op kantoor.\n\nVoor thuiswerken ontvangt u een kleine vergoeding voor koffie, verwarming en internet. Een bureaustoel kunt u gratis lenen. Een computerscherm moet u echter zelf betalen.\n\nKunt u door persoonlijke omstandigheden niet twee dagen naar kantoor komen? Bespreek dat dan vóór 15 maart met uw leidinggevende. Na een half jaar bekijken we of de nieuwe afspraken goed werken. Uw mening horen we dan graag.\n\nMet vriendelijke groet,\nmevrouw De Vries",
-   "questions": [
-    {
-     "id": "qb1",
-     "question": "What is a disadvantage of working from home mentioned in the text?",
-     "options": [
-      "It costs the company more",
-      "New colleagues learn the job more slowly",
-      "People concentrate less well",
-      "Travel takes longer"
-     ],
-     "correct": 1
-    },
-    {
-     "id": "qb2",
-     "question": "Who must be in the office four days at first?",
-     "options": [
-      "Everyone on the team",
-      "People who live nearby",
-      "Managers",
-      "People who have worked there less than three months"
-     ],
-     "correct": 3
-    },
-    {
-     "id": "qb3",
-     "question": "What must employees pay for themselves?",
-     "options": [
-      "A computer screen",
-      "An office chair",
-      "Coffee at the office",
-      "The team meeting"
-     ],
-     "correct": 0
-    },
-    {
-     "id": "qb4",
-     "question": "What should you do if you cannot come two days?",
-     "options": [
-      "Fill in a questionnaire",
-      "Send an email after six months",
-      "Discuss it with your manager before 15 March",
-      "Nothing"
-     ],
-     "correct": 2
-    },
-    {
-     "id": "qb5",
-     "question": "What will happen after six months?",
-     "options": [
-      "Working from home will stop",
-      "Everyone returns full time",
-      "The arrangements will be reviewed",
-      "The payment will double"
-     ],
-     "correct": 2
-    }
-   ],
-   "glossary": [
-    {
-     "nl": "de vragenlijst",
-     "en": "questionnaire"
-    },
-    {
-     "nl": "tevreden",
-     "en": "satisfied"
-    },
-    {
-     "nl": "gelden",
-     "en": "to apply"
-    },
-    {
-     "nl": "het teamoverleg",
-     "en": "team meeting"
-    },
-    {
-     "nl": "de leidinggevende",
-     "en": "manager"
-    },
-    {
-     "nl": "in dienst zijn",
-     "en": "to be employed"
-    },
-    {
-     "nl": "het computerscherm",
-     "en": "screen"
-    },
-    {
-     "nl": "de omstandigheden",
-     "en": "circumstances"
-    }
-   ]
-  }
- ],
- "writing": [
-  {
-   "id": "w-formeel",
-   "prompt": "Exam task (formal): you saw the advert for volunteers. Write an email to Marieke Bos.",
-   "promptNl": "U wilt vrijwilliger worden bij het taalcafé. Schrijf een e-mail aan mevrouw Bos.",
-   "register": "formal",
-   "minWords": 80,
-   "maxWords": 140,
-   "contentPoints": [
-    "Say why you are writing and who you are",
-    "Explain why you want to take part",
-    "Say on which day you can",
-    "Ask one question about the training"
-   ],
-   "modelAnswer": "Geachte mevrouw Bos,\n\nNaar aanleiding van uw advertentie stuur ik u deze e-mail. Ik wil graag vrijwilliger worden bij het taalcafé.\n\nMijn naam is Sara en ik woon sinds vier jaar in Utrecht. Ik heb zelf Nederlands geleerd en ik weet daarom hoe moeilijk het kan zijn om te durven praten. Ik help graag andere mensen daarbij. Bovendien wil ik mijn buurt beter leren kennen.\n\nIk ben op dinsdagavond beschikbaar. Op donderdag kan ik niet, want dan werk ik. Zou u mij kunnen vertellen wanneer de training is?\n\nIk hoor graag van u.\n\nMet vriendelijke groet,\nSara",
-   "targetTags": [
-    "politeRegister",
-    "discourse",
-    "omdatWant"
-   ]
-  },
-  {
-   "id": "w-informeel",
-   "prompt": "Exam task (informal): your friend invited you to a party, but you cannot come.",
-   "promptNl": "Een vriend nodigt u uit voor zijn verjaardag. U kunt niet. Schrijf een bericht.",
-   "register": "informal",
-   "minWords": 40,
-   "maxWords": 80,
-   "contentPoints": [
-    "Thank them for the invitation",
-    "Say that you cannot come and why",
-    "Propose another moment"
-   ],
-   "modelAnswer": "Hoi Daan,\n\nWat leuk dat je me hebt uitgenodigd! Helaas kan ik zaterdag niet komen, omdat ik de maandag daarna examen heb en nog veel moet oefenen. Zullen we volgende week samen iets gaan drinken? Dan trakteer ik. Heel veel plezier op je feestje!\n\nGroetjes,\nSara",
-   "targetTags": [
-    "verbFinal",
-    "zullen",
-    "perfectHebben"
-   ]
-  }
- ],
- "roleplay": {
-  "id": "rp-speaking",
-  "setting": "Speaking exam practice: the computer gives you situations and you answer each one.",
-  "learnerRole": "An exam candidate who answers in full sentences.",
-  "partnerRole": "The exam voice that describes a situation and asks a question.",
-  "goals": [
-   "Answer every question in full sentences",
-   "Give a reason",
-   "Choose u or je correctly",
-   "Use a linking word"
   ],
-  "script": [
-   {
-    "partner": "U belt uw werk. U bent ziek. Wat zegt u tegen uw chef?",
-    "partnerEn": "You phone work. You are ill. What do you say to your boss?",
-    "expected": [
-     "Goedemorgen, ik ben ziek en ik kan vandaag niet komen werken.",
-     "Goedemorgen, ik kan vandaag niet komen, want ik heb koorts."
+  "dialogue": {
+    "id": "d-main",
+    "title": "Getting ready for the exam",
+    "setting": "Sara asks her colleague Daan for advice; Daan has helped a friend prepare for the NT2 state exam.",
+    "speakers": [
+      {
+        "name": "Sara",
+        "role": "candidate",
+        "voice": "female"
+      },
+      {
+        "name": "Daan",
+        "role": "colleague",
+        "voice": "male"
+      }
     ],
-    "hintEn": "Say you are ill and cannot come."
-   },
-   {
-    "partner": "Uw buurvrouw vraagt of u morgen op haar kind kunt passen. U kunt niet. Wat zegt u?",
-    "partnerEn": "Your neighbour asks you to look after her child tomorrow. You cannot.",
-    "expected": [
-     "Het spijt me, morgen kan ik niet, omdat ik moet werken.",
-     "Sorry, ik kan morgen niet. Kan het ook vrijdag?"
+    "lines": [
+      {
+        "speaker": "Sara",
+        "nl": "Daan, ik heb me aangemeld voor het staatsexamen. Over zes weken is het zover.",
+        "en": "Daan, I have registered for the state exam. It is in six weeks."
+      },
+      {
+        "speaker": "Daan",
+        "nl": "Wat goed! Welk programma doe je?",
+        "en": "That is great! Which programme are you doing?"
+      },
+      {
+        "speaker": "Sara",
+        "nl": "Programma I. Dat is op niveau B1. Ik ben alleen bang voor het onderdeel spreken.",
+        "en": "Programme I. That is at level B1. I am just afraid of the speaking part."
+      },
+      {
+        "speaker": "Daan",
+        "nl": "Waarom? Je praat hier op kantoor toch de hele dag Nederlands?",
+        "en": "Why? You speak Dutch here at the office all day, don't you?"
+      },
+      {
+        "speaker": "Sara",
+        "nl": "Ja, maar bij het examen praat je tegen een computer. Dan heb je maar heel weinig tijd.",
+        "en": "Yes, but in the exam you talk to a computer. Then you only have very little time."
+      },
+      {
+        "speaker": "Daan",
+        "nl": "Dan moet je dat juist oefenen. Neem jezelf op met je telefoon en luister het terug.",
+        "en": "Then that is exactly what you should practise. Record yourself on your phone and listen to it."
+      },
+      {
+        "speaker": "Sara",
+        "nl": "Dat had ik nog niet bedacht. En schrijven?",
+        "en": "I had not thought of that. And writing?"
+      },
+      {
+        "speaker": "Daan",
+        "nl": "Lees de opgave twee keer. Als er vier punten staan, moet je ze alle vier noemen.",
+        "en": "Read the task twice. If there are four points, you have to mention all four."
+      },
+      {
+        "speaker": "Sara",
+        "nl": "Vorige keer was ik bij het oefenen het laatste punt vergeten.",
+        "en": "Last time I had forgotten the last point in a practice text."
+      },
+      {
+        "speaker": "Daan",
+        "nl": "Dat gebeurt heel vaak. Kijk daarom altijd je tekst even na.",
+        "en": "That happens very often. So always check your text."
+      },
+      {
+        "speaker": "Sara",
+        "nl": "En als ik bij het lezen een woord niet ken?",
+        "en": "And if I do not know a word in the reading?"
+      },
+      {
+        "speaker": "Daan",
+        "nl": "Niet in paniek raken. Lees de zin erna, dan begrijp je het meestal wel.",
+        "en": "Do not panic. Read the next sentence, then you usually understand it."
+      },
+      {
+        "speaker": "Sara",
+        "nl": "Ali wil volgend jaar ook meedoen. We oefenen nu samen, elke avond.",
+        "en": "Ali wants to take part next year too. We practise together now, every evening."
+      },
+      {
+        "speaker": "Daan",
+        "nl": "Slim. En als je zakt voor een onderdeel, hoef je alleen dat onderdeel over te doen.",
+        "en": "Smart. And if you fail one part, you only have to retake that part."
+      },
+      {
+        "speaker": "Sara",
+        "nl": "Dat stelt me gerust. Ik ga mijn best doen.",
+        "en": "That reassures me. I will do my best."
+      },
+      {
+        "speaker": "Daan",
+        "nl": "Je slaagt vast. Ik duim voor je!",
+        "en": "You are bound to pass. I will keep my fingers crossed!"
+      }
     ],
-    "hintEn": "Apologise and give a reason."
-   },
-   {
-    "partner": "U wilt in een winkel een jas ruilen. Wat zegt u tegen de verkoper?",
-    "partnerEn": "You want to exchange a coat in a shop.",
-    "expected": [
-     "Goedemiddag, ik wil deze jas graag ruilen, want hij is te klein.",
-     "Mag ik deze jas ruilen? Hij is te klein."
-    ],
-    "hintEn": "Ask to exchange it and say why."
-   },
-   {
-    "partner": "Vindt u het goed dat kinderen een telefoon mee naar school nemen? Waarom?",
-    "partnerEn": "Is it good that children take a phone to school? Why?",
-    "expected": [
-     "Ik vind dat niet goed, omdat ze dan minder goed opletten.",
-     "Volgens mij is het wel handig, want dan kunnen ze hun ouders bellen."
-    ],
-    "hintEn": "Give an opinion and a reason."
-   },
-   {
-    "partner": "Wat hebt u vorig weekend gedaan?",
-    "partnerEn": "What did you do last weekend?",
-    "expected": [
-     "Vorig weekend ben ik naar Amsterdam geweest en heb ik een museum bezocht.",
-     "Ik heb boodschappen gedaan en daarna ben ik gaan wandelen."
-    ],
-    "hintEn": "Use the perfect tense."
-   },
-   {
-    "partner": "Wat zou u doen als u een jaar vrij had?",
-    "partnerEn": "What would you do if you had a year off?",
-    "expected": [
-     "Als ik een jaar vrij had, zou ik een lange reis maken.",
-     "Dan zou ik meer tijd met mijn familie doorbrengen."
-    ],
-    "hintEn": "Use zou."
-   }
-  ]
- },
- "exercises": [
-  {
-   "id": "x01",
-   "kind": "gapFill",
-   "skill": "grammar",
-   "tags": [
-    "wordChoice"
-   ],
-   "prompt": "Choose the right word for the gap.",
-   "text": "Ik heb me voor het examen ___. Nu kan ik niet meer terug!",
-   "gaps": [
-    [
-     "aangemeld"
+    "questions": [
+      {
+        "id": "qd1",
+        "question": "Which part is Sara most worried about?",
+        "options": [
+          "Reading",
+          "Speaking",
+          "Listening",
+          "Writing"
+        ],
+        "correct": 1
+      },
+      {
+        "id": "qd2",
+        "question": "What does Daan advise for speaking?",
+        "options": [
+          "Talk to Daan every lunchtime",
+          "Learn texts by heart",
+          "Take a private teacher",
+          "Record yourself and listen back"
+        ],
+        "correct": 3
+      },
+      {
+        "id": "qd3",
+        "question": "What mistake did Sara make in a practice text?",
+        "options": [
+          "She wrote too much",
+          "She forgot the last content point",
+          "She used the wrong salutation",
+          "She ran out of time"
+        ],
+        "correct": 1
+      },
+      {
+        "id": "qd4",
+        "question": "What happens if you fail one part?",
+        "options": [
+          "You retake the whole exam",
+          "You cannot try again",
+          "You only retake that part",
+          "You get a lower certificate"
+        ],
+        "correct": 2
+      }
     ]
-   ],
-   "en": "I have registered for the exam. There is no way back now!"
   },
-  {
-   "id": "x02",
-   "kind": "gapFill",
-   "skill": "grammar",
-   "tags": [
-    "wordChoice"
-   ],
-   "prompt": "Choose the right word for the gap.",
-   "text": "Schrijven is het moeilijkste ___ van het examen.",
-   "gaps": [
-    [
-     "onderdeel"
-    ]
-   ]
-  },
-  {
-   "id": "x03",
-   "kind": "gapFill",
-   "skill": "grammar",
-   "tags": [
-    "wordChoice"
-   ],
-   "prompt": "Choose the right word for the gap.",
-   "text": "Sla een moeilijke vraag ___ en kom later terug.",
-   "gaps": [
-    [
-     "over"
-    ]
-   ]
-  },
-  {
-   "id": "x04",
-   "kind": "gapFill",
-   "skill": "grammar",
-   "tags": [
-    "wordChoice"
-   ],
-   "prompt": "Choose the right word for the gap.",
-   "text": "Deelname aan de training is ___: je moet er echt bij zijn.",
-   "gaps": [
-    [
-     "verplicht"
-    ]
-   ]
-  },
-  {
-   "id": "x05",
-   "kind": "gapFill",
-   "skill": "grammar",
-   "tags": [
-    "wordChoice"
-   ],
-   "prompt": "Choose the right word for the gap.",
-   "text": "Naar ___ van uw advertentie stuur ik u deze e-mail.",
-   "gaps": [
-    [
-     "aanleiding"
-    ]
-   ]
-  },
-  {
-   "id": "x06",
-   "kind": "gapFill",
-   "skill": "grammar",
-   "tags": [
-    "wordChoice"
-   ],
-   "prompt": "Choose the right word for the gap.",
-   "text": "Ik ben het niet ___ met die mening.",
-   "gaps": [
-    [
-     "eens"
-    ]
-   ]
-  },
-  {
-   "id": "x07",
-   "kind": "gapFill",
-   "skill": "grammar",
-   "tags": [
-    "wordChoice"
-   ],
-   "prompt": "Choose the right word for the gap.",
-   "text": "Kunt u uw antwoord even ___? Ik begrijp het niet helemaal.",
-   "gaps": [
-    [
-     "toelichten",
-     "uitleggen"
-    ]
-   ]
-  },
-  {
-   "id": "x08",
-   "kind": "gapFill",
-   "skill": "grammar",
-   "tags": [
-    "wordChoice"
-   ],
-   "prompt": "Choose the right word for the gap.",
-   "text": "Houd ___ met de tijd: u hebt maar dertig seconden.",
-   "gaps": [
-    [
-     "rekening"
-    ]
-   ]
-  },
-  {
-   "id": "x09",
-   "kind": "gapFill",
-   "skill": "grammar",
-   "tags": [
-    "perfectZijn"
-   ],
-   "prompt": "Fill in the gap.",
-   "text": "Ali ___ vorig jaar naar een andere baan overgestapt.",
-   "gaps": [
-    [
-     "is"
-    ]
-   ]
-  },
-  {
-   "id": "x10",
-   "kind": "gapFill",
-   "skill": "grammar",
-   "tags": [
-    "relativeClause"
-   ],
-   "prompt": "Fill in the gap.",
-   "text": "Dat is de tekst ___ ik gisteren heb geschreven.",
-   "gaps": [
-    [
-     "die"
-    ]
-   ]
-  },
-  {
-   "id": "x11",
-   "kind": "gapFill",
-   "skill": "grammar",
-   "tags": [
-    "relativeClause"
-   ],
-   "prompt": "Fill in the gap.",
-   "text": "Het examen ___ ik me voorbereid, is in mei.",
-   "gaps": [
-    [
-     "waarop"
-    ]
-   ],
-   "hint": "waar + preposition: zich voorbereiden op"
-  },
-  {
-   "id": "x12",
-   "kind": "gapFill",
-   "skill": "grammar",
-   "tags": [
-    "erPreposition"
-   ],
-   "prompt": "Fill in the gap.",
-   "text": "Het examen is moeilijk, maar ik zie er niet tegen ___.",
-   "gaps": [
-    [
-     "op"
-    ]
-   ],
-   "hint": "opzien tegen = to dread"
-  },
-  {
-   "id": "x13",
-   "kind": "gapFill",
-   "skill": "grammar",
-   "tags": [
-    "politeRegister",
-    "possessive"
-   ],
-   "prompt": "Fill in the gap.",
-   "text": "Geachte heer, ik heb een vraag over ___ cursus.",
-   "gaps": [
-    [
-     "uw"
-    ]
-   ]
-  },
-  {
-   "id": "x14",
-   "kind": "gapFill",
-   "skill": "grammar",
-   "tags": [
-    "adjEnding"
-   ],
-   "prompt": "Fill in the gap.",
-   "text": "Schrijf een ___ e-mail aan de gemeente. (kort)",
-   "gaps": [
-    [
-     "korte"
-    ]
-   ]
-  },
-  {
-   "id": "x15",
-   "kind": "gapFill",
-   "skill": "grammar",
-   "tags": [
-    "subordinators",
-    "discourse"
-   ],
-   "prompt": "Fill in the gap.",
-   "text": "___ ik veel heb geoefend, ben ik toch zenuwachtig.",
-   "gaps": [
-    [
-     "Hoewel"
-    ]
-   ],
-   "hint": "although"
-  },
-  {
-   "id": "x16",
-   "kind": "gapFill",
-   "skill": "grammar",
-   "tags": [
-    "modalInf"
-   ],
-   "prompt": "Fill in the gap.",
-   "text": "Voor het examen moet je je op tijd ___. (aanmelden)",
-   "gaps": [
-    [
-     "aanmelden"
-    ]
-   ]
-  },
-  {
-   "id": "x17",
-   "kind": "wordOrder",
-   "skill": "grammar",
-   "tags": [
-    "v2",
-    "inversion"
-   ],
-   "prompt": "Put the words in the right order.",
-   "tiles": [
-    "Daarom",
-    "kan",
-    "ik",
-    "volgende week",
-    "niet komen."
-   ],
-   "en": "That is why I cannot come next week.",
-   "answers": [
-    "Daarom kan ik volgende week niet komen."
-   ]
-  },
-  {
-   "id": "x18",
-   "kind": "wordOrder",
-   "skill": "grammar",
-   "tags": [
-    "verbFinal",
-    "v2"
-   ],
-   "prompt": "Put the words in the right order.",
-   "tiles": [
-    "Omdat",
-    "ik",
-    "moet",
-    "werken,",
-    "kom",
-    "ik",
-    "later."
-   ],
-   "en": "Because I have to work, I am coming later.",
-   "answers": [
-    "Omdat ik moet werken, kom ik later."
-   ]
-  },
-  {
-   "id": "x19",
-   "kind": "wordOrder",
-   "skill": "grammar",
-   "tags": [
-    "politeRegister",
-    "conditional"
-   ],
-   "prompt": "Put the words in the right order.",
-   "tiles": [
-    "Zou",
-    "u",
-    "mij",
-    "meer informatie",
-    "kunnen",
-    "sturen?"
-   ],
-   "en": "Could you send me more information?",
-   "answers": [
-    "Zou u mij meer informatie kunnen sturen?"
-   ]
-  },
-  {
-   "id": "x20",
-   "kind": "wordOrder",
-   "skill": "grammar",
-   "tags": [
-    "perfectHebben",
-    "inversion"
-   ],
-   "prompt": "Put the words in the right order.",
-   "tiles": [
-    "Gisteren",
-    "heb",
-    "ik",
-    "een uur",
-    "spreken",
-    "geoefend."
-   ],
-   "en": "Yesterday I practised speaking for an hour.",
-   "answers": [
-    "Gisteren heb ik een uur spreken geoefend."
-   ]
-  },
-  {
-   "id": "x21",
-   "kind": "wordOrder",
-   "skill": "grammar",
-   "tags": [
-    "indirectSpeech",
-    "verbFinal"
-   ],
-   "prompt": "Put the words in the right order.",
-   "tiles": [
-    "Weet",
-    "u",
-    "wanneer",
-    "de uitslag",
-    "bekend",
-    "is?"
-   ],
-   "en": "Do you know when the result is announced?",
-   "answers": [
-    "Weet u wanneer de uitslag bekend is?"
-   ]
-  },
-  {
-   "id": "x22",
-   "kind": "wordOrder",
-   "skill": "grammar",
-   "tags": [
-    "relativeClause"
-   ],
-   "prompt": "Put the words in the right order.",
-   "tiles": [
-    "De vrouw",
-    "die",
-    "de groep",
-    "leidt,",
-    "heet",
-    "Marieke."
-   ],
-   "en": "The woman who leads the group is called Marieke.",
-   "answers": [
-    "De vrouw die de groep leidt, heet Marieke."
-   ]
-  },
-  {
-   "id": "x23",
-   "kind": "wordOrder",
-   "skill": "grammar",
-   "tags": [
-    "omTe"
-   ],
-   "prompt": "Put the words in the right order.",
-   "tiles": [
-    "Ik",
-    "oefen",
-    "elke avond",
-    "om",
-    "het examen",
-    "te halen."
-   ],
-   "en": "I practise every evening to pass the exam.",
-   "answers": [
-    "Ik oefen elke avond om het examen te halen."
-   ]
-  },
-  {
-   "id": "x24",
-   "kind": "wordOrder",
-   "skill": "grammar",
-   "tags": [
-    "nietGeen",
-    "negationPosition"
-   ],
-   "prompt": "Put the words in the right order.",
-   "tiles": [
-    "Ik",
-    "begrijp",
-    "deze vraag",
-    "niet",
-    "goed."
-   ],
-   "en": "I do not understand this question well.",
-   "answers": [
-    "Ik begrijp deze vraag niet goed.",
-    "Deze vraag begrijp ik niet goed."
-   ]
-  },
-  {
-   "id": "x25",
-   "kind": "wordOrder",
-   "skill": "grammar",
-   "tags": [
-    "separable",
-    "imperative"
-   ],
-   "prompt": "Put the words in the right order.",
-   "tiles": [
-    "Kijk",
-    "uw tekst",
-    "altijd",
-    "goed",
-    "na."
-   ],
-   "en": "Always check your text carefully.",
-   "answers": [
-    "Kijk uw tekst altijd goed na."
-   ]
-  },
-  {
-   "id": "x26",
-   "kind": "conjugate",
-   "skill": "grammar",
-   "tags": [
-    "perfectZijn"
-   ],
-   "prompt": "Give the perfect tense form of the verb.",
-   "verb": "slagen",
-   "subject": "Sara",
-   "tense": "perfect",
-   "sentence": "Sara ___ voor het examen ___.",
-   "answers": [
-    "is geslaagd"
-   ],
-   "hint": "Type both parts."
-  },
-  {
-   "id": "x27",
-   "kind": "conjugate",
-   "skill": "grammar",
-   "tags": [
-    "imperfect"
-   ],
-   "prompt": "Give the simple past form of the verb.",
-   "verb": "zakken",
-   "subject": "mijn broer",
-   "tense": "imperfect",
-   "sentence": "Mijn broer ___ de eerste keer voor zijn rijexamen.",
-   "answers": [
-    "zakte"
-   ]
-  },
-  {
-   "id": "x28",
-   "kind": "conjugate",
-   "skill": "grammar",
-   "tags": [
-    "pluperfect"
-   ],
-   "prompt": "Give the past perfect form of the verb.",
-   "verb": "vergeten",
-   "subject": "ik",
-   "tense": "pluperfect",
-   "sentence": "Ik zag dat ik het laatste punt ___.",
-   "answers": [
-    "was vergeten",
-    "vergeten was",
-    "had vergeten",
-    "vergeten had"
-   ]
-  },
-  {
-   "id": "x29",
-   "kind": "conjugate",
-   "skill": "grammar",
-   "tags": [
-    "conditional"
-   ],
-   "prompt": "Give the conditional (zou) form of the verb.",
-   "verb": "kunnen",
-   "subject": "u",
-   "tense": "conditional",
-   "sentence": "___ u mij ___ helpen? (polite request with zouden)",
-   "answers": [
-    "Zou kunnen"
-   ],
-   "hint": "Type both words: zou + infinitive."
-  },
-  {
-   "id": "x30",
-   "kind": "conjugate",
-   "skill": "grammar",
-   "tags": [
-    "passive"
-   ],
-   "prompt": "Give the present tense form of the verb.",
-   "verb": "nakijken",
-   "subject": "de examens",
-   "tense": "present",
-   "sentence": "De examens ___ zorgvuldig ___. (passive)",
-   "answers": [
-    "worden nagekeken"
-   ],
-   "hint": "Type both parts."
-  },
-  {
-   "id": "x31",
-   "kind": "conjugate",
-   "skill": "grammar",
-   "tags": [
-    "separable",
-    "imperfect"
-   ],
-   "prompt": "Give the simple past form of the verb.",
-   "verb": "meedoen",
-   "subject": "wij",
-   "tense": "imperfect",
-   "sentence": "Vorig jaar ___ wij aan een oefenavond ___.",
-   "answers": [
-    "deden mee"
-   ]
-  },
-  {
-   "id": "x32",
-   "kind": "translate",
-   "skill": "writing",
-   "tags": [
-    "v2",
-    "inversion"
-   ],
-   "prompt": "Translate into Dutch.",
-   "en": "In my free time I read a lot.",
-   "answers": [
-    "In mijn vrije tijd lees ik veel.",
-    "Ik lees veel in mijn vrije tijd.",
-    "Ik lees in mijn vrije tijd veel."
-   ]
-  },
-  {
-   "id": "x33",
-   "kind": "translate",
-   "skill": "writing",
-   "tags": [
-    "politeRegister"
-   ],
-   "prompt": "Translate into Dutch.",
-   "en": "I look forward to hearing from you. (end of a formal email)",
-   "answers": [
-    "Ik hoor graag van u.",
-    "Ik zie uit naar uw reactie.",
-    "Ik kijk uit naar uw reactie.",
-    "Ik wacht uw reactie af."
-   ]
-  },
-  {
-   "id": "x34",
-   "kind": "translate",
-   "skill": "writing",
-   "tags": [
-    "omdatWant"
-   ],
-   "prompt": "Translate into Dutch.",
-   "en": "I cannot come, because I am ill.",
-   "answers": [
-    "Ik kan niet komen, omdat ik ziek ben.",
-    "Ik kan niet komen, want ik ben ziek.",
-    "Ik kan niet komen omdat ik ziek ben.",
-    "Omdat ik ziek ben, kan ik niet komen."
-   ]
-  },
-  {
-   "id": "x35",
-   "kind": "translate",
-   "skill": "writing",
-   "tags": [
-    "questions",
-    "politeRegister"
-   ],
-   "prompt": "Translate into Dutch.",
-   "en": "On which days are you available? (formal)",
-   "answers": [
-    "Op welke dagen bent u beschikbaar?",
-    "Welke dagen bent u beschikbaar?",
-    "Op welke dagen kunt u?",
-    "Op welke dagen bent u vrij?"
-   ]
-  },
-  {
-   "id": "x36",
-   "kind": "translate",
-   "skill": "writing",
-   "tags": [
-    "conditional"
-   ],
-   "prompt": "Translate into Dutch.",
-   "en": "If I pass, I will treat you.",
-   "answers": [
-    "Als ik slaag, trakteer ik je.",
-    "Als ik slaag, trakteer ik jou.",
-    "Als ik slaag, trakteer ik jullie.",
-    "Als ik slaag, dan trakteer ik je.",
-    "Als ik slaag, zal ik je trakteren.",
-    "Als ik slaag, ga ik je trakteren.",
-    "Als ik geslaagd ben, trakteer ik je.",
-    "Ik trakteer je als ik slaag.",
-    "Als ik slaag, trakteer ik u."
-   ]
-  },
-  {
-   "id": "x37",
-   "kind": "translate",
-   "skill": "writing",
-   "tags": [
-    "perfectHebben",
-    "separable"
-   ],
-   "prompt": "Translate into Dutch.",
-   "en": "I have registered for the exam.",
-   "answers": [
-    "Ik heb me aangemeld voor het examen.",
-    "Ik heb me voor het examen aangemeld.",
-    "Ik heb mij aangemeld voor het examen.",
-    "Ik heb mij voor het examen aangemeld.",
-    "Ik heb me ingeschreven voor het examen.",
-    "Ik heb me voor het examen ingeschreven.",
-    "Ik heb mij ingeschreven voor het examen.",
-    "Ik heb mij voor het examen ingeschreven."
-   ]
-  },
-  {
-   "id": "x38",
-   "kind": "translate",
-   "skill": "writing",
-   "tags": [
-    "discourse"
-   ],
-   "prompt": "Translate into Dutch.",
-   "en": "However, I cannot come on Monday. (formal, use \"echter\")",
-   "answers": [
-    "Ik kan echter niet op maandag komen.",
-    "Ik kan op maandag echter niet komen.",
-    "Op maandag kan ik echter niet komen.",
-    "Ik kan echter maandag niet komen.",
-    "Ik kan maandag echter niet komen.",
-    "Maandag kan ik echter niet komen.",
-    "Ik kan echter op maandag niet komen.",
-    "Op maandag kan ik echter niet."
-   ]
-  },
-  {
-   "id": "x39",
-   "kind": "transform",
-   "skill": "grammar",
-   "tags": [
-    "politeRegister"
-   ],
-   "prompt": "Make it formal (use u).",
-   "source": "Kun je mij je adres sturen?",
-   "answers": [
-    "Kunt u mij uw adres sturen?",
-    "Kunt u me uw adres sturen?",
-    "Kan u mij uw adres sturen?"
-   ]
-  },
-  {
-   "id": "x40",
-   "kind": "transform",
-   "skill": "grammar",
-   "tags": [
-    "omdatWant",
-    "verbFinal"
-   ],
-   "prompt": "Join with \"omdat\". Do not change the order of the two ideas.",
-   "source": "Ik blijf thuis. Ik heb koorts.",
-   "answers": [
-    "Ik blijf thuis, omdat ik koorts heb.",
-    "Ik blijf thuis omdat ik koorts heb."
-   ]
-  },
-  {
-   "id": "x41",
-   "kind": "transform",
-   "skill": "grammar",
-   "tags": [
-    "passive"
-   ],
-   "prompt": "Make it passive. Leave out who does it.",
-   "source": "Men kijkt de examens zorgvuldig na.",
-   "answers": [
-    "De examens worden zorgvuldig nagekeken."
-   ]
-  },
-  {
-   "id": "x42",
-   "kind": "transform",
-   "skill": "grammar",
-   "tags": [
-    "indirectSpeech"
-   ],
-   "prompt": "Start with \"Ze vraagt of …\".",
-   "source": "‘Kunt u op dinsdag komen?’",
-   "answers": [
-    "Ze vraagt of u op dinsdag kunt komen.",
-    "Ze vraagt of ik op dinsdag kan komen.",
-    "Ze vraagt of u dinsdag kunt komen.",
-    "Ze vraagt of ik dinsdag kan komen."
-   ]
-  },
-  {
-   "id": "x43",
-   "kind": "transform",
-   "skill": "grammar",
-   "tags": [
-    "v2",
-    "discourse"
-   ],
-   "prompt": "Join with \"daarom\" in the second sentence.",
-   "source": "Ik wil beter leren praten. Ik ga naar een cursus.",
-   "answers": [
-    "Ik wil beter leren praten. Daarom ga ik naar een cursus.",
-    "Ik wil beter leren praten, daarom ga ik naar een cursus."
-   ]
-  },
-  {
-   "id": "x44",
-   "kind": "transform",
-   "skill": "grammar",
-   "tags": [
-    "comparative"
-   ],
-   "prompt": "Compare with \"dan\": spreken is harder than lezen. Start with \"Spreken\".",
-   "source": "Lezen is makkelijk. Spreken is moeilijk.",
-   "answers": [
-    "Spreken is moeilijker dan lezen."
-   ]
-  },
-  {
-   "id": "x45",
-   "kind": "errorSpot",
-   "skill": "grammar",
-   "tags": [
-    "v2",
-    "inversion"
-   ],
-   "prompt": "One thing is wrong. Write the corrected sentence.",
-   "sentence": "In mijn vrije tijd ik lees veel.",
-   "wrong": "ik lees",
-   "answers": [
-    "In mijn vrije tijd lees ik veel."
-   ],
-   "why": "The verb is in position 2."
-  },
-  {
-   "id": "x46",
-   "kind": "errorSpot",
-   "skill": "grammar",
-   "tags": [
-    "omdatWant"
-   ],
-   "prompt": "One thing is wrong. Write the corrected sentence.",
-   "sentence": "Ik blijf thuis, want ik ziek ben.",
-   "wrong": "ik ziek ben",
-   "answers": [
-    "Ik blijf thuis, want ik ben ziek."
-   ],
-   "why": "want keeps main clause order."
-  },
-  {
-   "id": "x47",
-   "kind": "errorSpot",
-   "skill": "grammar",
-   "tags": [
-    "politeRegister"
-   ],
-   "prompt": "One thing is wrong. Write the corrected sentence.",
-   "sentence": "Geachte mevrouw, kun je mij meer informatie sturen?",
-   "wrong": "kun je",
-   "answers": [
-    "Geachte mevrouw, kunt u mij meer informatie sturen?"
-   ],
-   "why": "Use u with a formal salutation."
-  },
-  {
-   "id": "x48",
-   "kind": "errorSpot",
-   "skill": "grammar",
-   "tags": [
-    "perfectZijn"
-   ],
-   "prompt": "One thing is wrong. Write the corrected sentence.",
-   "sentence": "Ik heb vorige week voor mijn rijexamen gezakt.",
-   "wrong": "heb",
-   "answers": [
-    "Ik ben vorige week voor mijn rijexamen gezakt."
-   ],
-   "why": "zakken takes zijn."
-  },
-  {
-   "id": "x49",
-   "kind": "errorSpot",
-   "skill": "grammar",
-   "tags": [
-    "article"
-   ],
-   "prompt": "One thing is wrong. Write the corrected sentence.",
-   "sentence": "Ik heb de certificaat nog niet ontvangen.",
-   "wrong": "de certificaat",
-   "answers": [
-    "Ik heb het certificaat nog niet ontvangen."
-   ],
-   "why": "certificaat is a het-word."
-  },
-  {
-   "id": "x50",
-   "kind": "errorSpot",
-   "skill": "grammar",
-   "tags": [
-    "teInfinitive",
-    "modalInf"
-   ],
-   "prompt": "One thing is wrong. Write the corrected sentence.",
-   "sentence": "U hoeft niet te komen, maar u mag wel te bellen.",
-   "wrong": "te bellen",
-   "answers": [
-    "U hoeft niet te komen, maar u mag wel bellen."
-   ],
-   "why": "After a modal verb there is no te."
-  },
-  {
-   "id": "x51",
-   "kind": "multipleChoice",
-   "skill": "reading",
-   "tags": [
-    "discourse"
-   ],
-   "prompt": "Choose the best answer.",
-   "question": "A text says: \"De cursus is gratis. Het boek moet u echter zelf betalen.\" What do you pay for?",
-   "options": [
-    "Only the book",
-    "The course and the book",
-    "Only the course",
-    "Nothing"
-   ],
-   "correct": 0
-  },
-  {
-   "id": "x52",
-   "kind": "multipleChoice",
-   "skill": "reading",
-   "tags": [
-    "wordChoice"
-   ],
-   "prompt": "Choose the best answer.",
-   "question": "\"Ik kan niet komen in verband met mijn werk.\" Why can the writer not come?",
-   "options": [
-    "To meet a colleague",
-    "The work is finished",
-    "The writer has no job",
-    "Because of work"
-   ],
-   "correct": 3
-  },
-  {
-   "id": "x53",
-   "kind": "multipleChoice",
-   "skill": "reading",
-   "tags": [
-    "nietGeen"
-   ],
-   "prompt": "Choose the best answer.",
-   "question": "\"U hoeft niet te betalen.\" What does this mean?",
-   "options": [
-    "Paying is forbidden",
-    "You must pay later",
-    "You cannot afford it",
-    "Paying is not necessary"
-   ],
-   "correct": 3
-  },
-  {
-   "id": "x54",
-   "kind": "multipleChoice",
-   "skill": "reading",
-   "tags": [
-    "politeRegister"
-   ],
-   "prompt": "Choose the best answer.",
-   "question": "Which closing suits a formal email?",
-   "options": [
-    "Doei!",
-    "Met vriendelijke groet,",
-    "Groetjes en kusjes,",
-    "Later!"
-   ],
-   "correct": 1
-  },
-  {
-   "id": "x55",
-   "kind": "multipleChoice",
-   "skill": "reading",
-   "tags": [
-    "timeClauses"
-   ],
-   "prompt": "Choose the best answer.",
-   "question": "\"Nadat u het formulier hebt ingevuld, kunt u betalen.\" What comes first?",
-   "options": [
-    "Filling in the form",
-    "Paying",
-    "Both together",
-    "The order does not matter"
-   ],
-   "correct": 0
-  },
-  {
-   "id": "x56",
-   "kind": "dictation",
-   "skill": "listening",
-   "tags": [
-    "v2"
-   ],
-   "prompt": "Listen and type the sentence.",
-   "audioText": "Volgende week kan ik helaas niet komen.",
-   "answers": [
-    "Volgende week kan ik helaas niet komen."
-   ]
-  },
-  {
-   "id": "x57",
-   "kind": "dictation",
-   "skill": "listening",
-   "tags": [
-    "verbFinal"
-   ],
-   "prompt": "Listen and type the sentence.",
-   "audioText": "Ik denk dat het een goed idee is.",
-   "answers": [
-    "Ik denk dat het een goed idee is."
-   ]
-  },
-  {
-   "id": "x58",
-   "kind": "dictation",
-   "skill": "listening",
-   "tags": [
-    "politeRegister"
-   ],
-   "prompt": "Listen and type the sentence.",
-   "audioText": "Zou u dat nog een keer kunnen uitleggen?",
-   "answers": [
-    "Zou u dat nog een keer kunnen uitleggen?"
-   ]
-  },
-  {
-   "id": "x59",
-   "kind": "dictation",
-   "skill": "listening",
-   "tags": [
-    "perfectHebben"
-   ],
-   "prompt": "Listen and type the sentence.",
-   "audioText": "Ik heb mijn tekst nog niet nagekeken.",
-   "answers": [
-    "Ik heb mijn tekst nog niet nagekeken."
-   ]
-  },
-  {
-   "id": "x60",
-   "kind": "dictation",
-   "skill": "listening",
-   "tags": [
-    "numbersTime"
-   ],
-   "prompt": "Listen and type the sentence.",
-   "audioText": "Het examen begint om kwart voor negen.",
-   "answers": [
-    "Het examen begint om kwart voor negen."
-   ]
-  },
-  {
-   "id": "x61",
-   "kind": "listenChoose",
-   "skill": "listening",
-   "tags": [
-    "numbersTime"
-   ],
-   "prompt": "Listen and answer the question.",
-   "audioText": "Beste kandidaten, het onderdeel luisteren begint niet om negen uur, maar om half tien. U kunt in lokaal drie wachten.",
-   "question": "What time does the listening part start?",
-   "options": [
-    "9:00",
-    "9:30",
-    "8:30",
-    "10:30"
-   ],
-   "correct": 1
-  },
-  {
-   "id": "x62",
-   "kind": "listenChoose",
-   "skill": "listening",
-   "tags": [
-    "passive"
-   ],
-   "prompt": "Listen and answer the question.",
-   "audioText": "Door werkzaamheden aan het spoor rijden er dit weekend geen treinen tussen Utrecht en Amersfoort. Er worden bussen ingezet.",
-   "question": "How can you travel between Utrecht and Amersfoort this weekend?",
-   "options": [
-    "By train as usual",
-    "By tram",
-    "By bus",
-    "You cannot travel at all"
-   ],
-   "correct": 2
-  },
-  {
-   "id": "x63",
-   "kind": "listenChoose",
-   "skill": "listening",
-   "tags": [
-    "modalInf"
-   ],
-   "prompt": "Listen and answer the question.",
-   "audioText": "Goedemiddag, u spreekt met de praktijk van dokter Jansen. Uw afspraak van donderdag kan niet doorgaan. Wilt u ons terugbellen voor een nieuwe afspraak?",
-   "question": "What should the listener do?",
-   "options": [
-    "Call back to make a new appointment",
-    "Come on Thursday",
-    "Wait for a letter",
-    "Go to another doctor"
-   ],
-   "correct": 0
-  },
-  {
-   "id": "x64",
-   "kind": "listenChoose",
-   "skill": "listening",
-   "tags": [
-    "discourse"
-   ],
-   "prompt": "Listen and answer the question.",
-   "audioText": "Ik vind fietsen naar mijn werk prettig, al is het in de winter soms koud. Met de bus duurt het namelijk twee keer zo lang.",
-   "question": "Why does the speaker cycle?",
-   "options": [
-    "Cycling is warm",
-    "There is no bus",
-    "The speaker dislikes people",
-    "The bus takes twice as long"
-   ],
-   "correct": 3
-  },
-  {
-   "id": "x65",
-   "kind": "listenChoose",
-   "skill": "listening",
-   "tags": [
-    "omdatWant"
-   ],
-   "prompt": "Listen and answer the question.",
-   "audioText": "De bibliotheek is maandag gesloten, want dan is er een training voor het personeel.",
-   "question": "Why is the library closed on Monday?",
-   "options": [
-    "It is a holiday",
-    "It is being renovated",
-    "There are no books",
-    "Staff are having training"
-   ],
-   "correct": 3
-  },
-  {
-   "id": "x66",
-   "kind": "dialogueComplete",
-   "skill": "speaking",
-   "tags": [
-    "politeRegister"
-   ],
-   "prompt": "Say that you would like to register for the state exam.",
-   "lines": [
+  "readings": [
     {
-     "speaker": "Medewerker",
-     "nl": "Goedemorgen, waarmee kan ik u helpen?"
+      "id": "r-vrijwilliger",
+      "title": "Vrijwilligers gezocht voor het taalcafé",
+      "genre": "advert",
+      "text": "Buurthuis De Linde zoekt vrijwilligers voor het taalcafé\n\nElke dinsdagavond en donderdagochtend komen bij ons mensen bij elkaar die beter Nederlands willen leren spreken. Ze drinken een kop koffie en praten over gewone onderwerpen: werk, kinderen, de dokter of het weer. Omdat er steeds meer deelnemers komen, zoeken we nieuwe vrijwilligers.\n\nWat doet u?\nU zit met drie of vier deelnemers aan een tafel en helpt het gesprek op gang. U hoeft geen les te geven en u hoeft ook geen leraar te zijn. Het is vooral belangrijk dat u geduldig bent en duidelijk spreekt.\n\nWat vragen wij?\n– U spreekt Nederlands op minimaal niveau B1.\n– U bent minstens twee keer per maand beschikbaar.\n– U doet mee aan een korte training van één avond. Deze training is verplicht.\n\nWat bieden wij?\nU krijgt geen salaris, maar wel een vergoeding voor uw reiskosten. Twee keer per jaar is er een gezellige bijeenkomst met eten. Na een half jaar ontvangt u bovendien een certificaat. Dat kunt u goed gebruiken als u een baan zoekt.\n\nBelangstelling?\nStuur voor 1 maart een e-mail naar Marieke Bos, coördinator van het taalcafé. Vertel wie u bent, waarom u wilt meedoen en op welke dag u kunt. Bellen kan ook, maar alleen op maandagmiddag.",
+      "questions": [
+        {
+          "id": "qa1",
+          "question": "Why is the community centre looking for volunteers?",
+          "options": [
+            "Volunteers have stopped",
+            "The café is moving",
+            "They want to start giving lessons",
+            "More and more participants are coming"
+          ],
+          "correct": 3
+        },
+        {
+          "id": "qa2",
+          "question": "Which of these is required?",
+          "options": [
+            "Experience as a teacher",
+            "Attending a one-evening training",
+            "Being available every week",
+            "Being a native speaker"
+          ],
+          "correct": 1
+        },
+        {
+          "id": "qa3",
+          "question": "What do volunteers receive?",
+          "options": [
+            "A salary",
+            "Their travel costs",
+            "A free language course",
+            "A job at the centre"
+          ],
+          "correct": 1
+        },
+        {
+          "id": "qa4",
+          "question": "How can you react if you prefer to phone?",
+          "options": [
+            "Any day before 1 March",
+            "Only on Tuesday evening",
+            "Only on Monday afternoon",
+            "You cannot phone"
+          ],
+          "correct": 2
+        },
+        {
+          "id": "qa5",
+          "question": "What is the purpose of this text?",
+          "options": [
+            "To recruit participants",
+            "To announce a party",
+            "To recruit volunteers",
+            "To offer paid work"
+          ],
+          "correct": 2
+        }
+      ],
+      "glossary": [
+        {
+          "nl": "de deelnemer",
+          "en": "participant"
+        },
+        {
+          "nl": "op gang helpen",
+          "en": "to get going"
+        },
+        {
+          "nl": "minimaal",
+          "en": "at least"
+        },
+        {
+          "nl": "minstens",
+          "en": "at least"
+        },
+        {
+          "nl": "het salaris",
+          "en": "salary"
+        },
+        {
+          "nl": "de belangstelling",
+          "en": "interest"
+        },
+        {
+          "nl": "de coördinator",
+          "en": "coordinator"
+        }
+      ]
     },
     {
-     "speaker": "Kandidaat",
-     "nl": "___"
-    },
-    {
-     "speaker": "Medewerker",
-     "nl": "Natuurlijk, dat kan via onze website."
+      "id": "r-thuiswerken",
+      "title": "Nieuwe afspraken over thuiswerken",
+      "genre": "notice",
+      "text": "Aan alle medewerkers\nOnderwerp: nieuwe afspraken over thuiswerken\n\nBeste collega's,\n\nSinds twee jaar werken veel van ons een deel van de week thuis. Uit een korte vragenlijst blijkt dat de meeste medewerkers daar tevreden over zijn. Zij kunnen zich thuis beter concentreren en verliezen minder tijd met reizen. Toch zijn er ook problemen. Nieuwe collega's leren het werk minder snel en sommige mensen voelen zich thuis alleen. Daarom gelden vanaf 1 april de volgende afspraken.\n\nIedereen werkt minimaal twee dagen per week op kantoor. Een van die dagen is dinsdag: dan is er het teamoverleg. De andere dag kiest u zelf, in overleg met uw leidinggevende. Wie minder dan drie maanden in dienst is, werkt de eerste periode vier dagen op kantoor.\n\nVoor thuiswerken ontvangt u een kleine vergoeding voor koffie, verwarming en internet. Een bureaustoel kunt u gratis lenen. Een computerscherm moet u echter zelf betalen.\n\nKunt u door persoonlijke omstandigheden niet twee dagen naar kantoor komen? Bespreek dat dan vóór 15 maart met uw leidinggevende. Na een half jaar bekijken we of de nieuwe afspraken goed werken. Uw mening horen we dan graag.\n\nMet vriendelijke groet,\nmevrouw De Vries",
+      "questions": [
+        {
+          "id": "qb1",
+          "question": "What is a disadvantage of working from home mentioned in the text?",
+          "options": [
+            "It costs the company more",
+            "New colleagues learn the job more slowly",
+            "People concentrate less well",
+            "Travel takes longer"
+          ],
+          "correct": 1
+        },
+        {
+          "id": "qb2",
+          "question": "Who must be in the office four days at first?",
+          "options": [
+            "Everyone on the team",
+            "People who live nearby",
+            "Managers",
+            "People who have worked there less than three months"
+          ],
+          "correct": 3
+        },
+        {
+          "id": "qb3",
+          "question": "What must employees pay for themselves?",
+          "options": [
+            "A computer screen",
+            "An office chair",
+            "Coffee at the office",
+            "The team meeting"
+          ],
+          "correct": 0
+        },
+        {
+          "id": "qb4",
+          "question": "What should you do if you cannot come two days?",
+          "options": [
+            "Fill in a questionnaire",
+            "Send an email after six months",
+            "Discuss it with your manager before 15 March",
+            "Nothing"
+          ],
+          "correct": 2
+        },
+        {
+          "id": "qb5",
+          "question": "What will happen after six months?",
+          "options": [
+            "Working from home will stop",
+            "Everyone returns full time",
+            "The arrangements will be reviewed",
+            "The payment will double"
+          ],
+          "correct": 2
+        }
+      ],
+      "glossary": [
+        {
+          "nl": "de vragenlijst",
+          "en": "questionnaire"
+        },
+        {
+          "nl": "tevreden",
+          "en": "satisfied"
+        },
+        {
+          "nl": "gelden",
+          "en": "to apply"
+        },
+        {
+          "nl": "het teamoverleg",
+          "en": "team meeting"
+        },
+        {
+          "nl": "de leidinggevende",
+          "en": "manager"
+        },
+        {
+          "nl": "in dienst zijn",
+          "en": "to be employed"
+        },
+        {
+          "nl": "het computerscherm",
+          "en": "screen"
+        },
+        {
+          "nl": "de omstandigheden",
+          "en": "circumstances"
+        }
+      ]
     }
-   ],
-   "gapIndex": 1,
-   "answers": [
-    "Ik wil me graag aanmelden voor het staatsexamen.",
-    "Ik wil me graag voor het staatsexamen aanmelden.",
-    "Kan ik me hier aanmelden voor het staatsexamen?",
-    "Ik zou me graag willen aanmelden voor het staatsexamen."
-   ]
-  },
-  {
-   "id": "x67",
-   "kind": "dialogueComplete",
-   "skill": "speaking",
-   "tags": [
-    "omdatWant"
-   ],
-   "prompt": "Refuse politely and give a reason.",
-   "lines": [
+  ],
+  "writing": [
     {
-     "speaker": "Chef",
-     "nl": "Kun je vrijdag een uurtje langer blijven?"
+      "id": "w-formeel",
+      "prompt": "Exam task (formal): you saw the advert for volunteers. Write an email to Marieke Bos.",
+      "promptNl": "U wilt vrijwilliger worden bij het taalcafé. Schrijf een e-mail aan mevrouw Bos.",
+      "register": "formal",
+      "minWords": 80,
+      "maxWords": 140,
+      "contentPoints": [
+        "Say why you are writing and who you are",
+        "Explain why you want to take part",
+        "Say on which day you can",
+        "Ask one question about the training"
+      ],
+      "modelAnswer": "Geachte mevrouw Bos,\n\nNaar aanleiding van uw advertentie stuur ik u deze e-mail. Ik wil graag vrijwilliger worden bij het taalcafé.\n\nMijn naam is Sara en ik woon sinds vier jaar in Utrecht. Ik heb zelf Nederlands geleerd en ik weet daarom hoe moeilijk het kan zijn om te durven praten. Ik help graag andere mensen daarbij. Bovendien wil ik mijn buurt beter leren kennen.\n\nIk ben op dinsdagavond beschikbaar. Op donderdag kan ik niet, want dan werk ik. Zou u mij kunnen vertellen wanneer de training is?\n\nIk hoor graag van u.\n\nMet vriendelijke groet,\nSara",
+      "targetTags": [
+        "politeRegister",
+        "discourse",
+        "omdatWant"
+      ]
     },
     {
-     "speaker": "U",
-     "nl": "___"
-    },
-    {
-     "speaker": "Chef",
-     "nl": "Geen probleem, dan vraag ik Daan."
+      "id": "w-informeel",
+      "prompt": "Exam task (informal): your friend invited you to a party, but you cannot come.",
+      "promptNl": "Een vriend nodigt u uit voor zijn verjaardag. U kunt niet. Schrijf een bericht.",
+      "register": "informal",
+      "minWords": 40,
+      "maxWords": 80,
+      "contentPoints": [
+        "Thank them for the invitation",
+        "Say that you cannot come and why",
+        "Propose another moment"
+      ],
+      "modelAnswer": "Hoi Daan,\n\nWat leuk dat je me hebt uitgenodigd! Helaas kan ik zaterdag niet komen, omdat ik de maandag daarna examen heb en nog veel moet oefenen. Zullen we volgende week samen iets gaan drinken? Dan trakteer ik. Heel veel plezier op je feestje!\n\nGroetjes,\nSara",
+      "targetTags": [
+        "verbFinal",
+        "zullen",
+        "perfectHebben"
+      ]
     }
-   ],
-   "gapIndex": 1,
-   "answers": [
-    "Het spijt me, dat lukt niet, want ik moet mijn kinderen ophalen.",
-    "Sorry, ik kan niet, omdat ik mijn kinderen moet ophalen.",
-    "Het spijt me, vrijdag kan ik niet, want ik heb een afspraak."
-   ]
+  ],
+  "roleplay": {
+    "id": "rp-speaking",
+    "setting": "Speaking exam practice: the computer gives you situations and you answer each one.",
+    "learnerRole": "An exam candidate who answers in full sentences.",
+    "partnerRole": "The exam voice that describes a situation and asks a question.",
+    "goals": [
+      "Answer every question in full sentences",
+      "Give a reason",
+      "Choose u or je correctly",
+      "Use a linking word"
+    ],
+    "script": [
+      {
+        "partner": "U belt uw werk. U bent ziek. Wat zegt u tegen uw chef?",
+        "partnerEn": "You phone work. You are ill. What do you say to your boss?",
+        "expected": [
+          "Goedemorgen, ik ben ziek en ik kan vandaag niet komen werken.",
+          "Goedemorgen, ik kan vandaag niet komen, want ik heb koorts."
+        ],
+        "hintEn": "Say you are ill and cannot come."
+      },
+      {
+        "partner": "Uw buurvrouw vraagt of u morgen op haar kind kunt passen. U kunt niet. Wat zegt u?",
+        "partnerEn": "Your neighbour asks you to look after her child tomorrow. You cannot.",
+        "expected": [
+          "Het spijt me, morgen kan ik niet, omdat ik moet werken.",
+          "Sorry, ik kan morgen niet. Kan het ook vrijdag?"
+        ],
+        "hintEn": "Apologise and give a reason."
+      },
+      {
+        "partner": "U wilt in een winkel een jas ruilen. Wat zegt u tegen de verkoper?",
+        "partnerEn": "You want to exchange a coat in a shop.",
+        "expected": [
+          "Goedemiddag, ik wil deze jas graag ruilen, want hij is te klein.",
+          "Mag ik deze jas ruilen? Hij is te klein."
+        ],
+        "hintEn": "Ask to exchange it and say why."
+      },
+      {
+        "partner": "Vindt u het goed dat kinderen een telefoon mee naar school nemen? Waarom?",
+        "partnerEn": "Is it good that children take a phone to school? Why?",
+        "expected": [
+          "Ik vind dat niet goed, omdat ze dan minder goed opletten.",
+          "Volgens mij is het wel handig, want dan kunnen ze hun ouders bellen."
+        ],
+        "hintEn": "Give an opinion and a reason."
+      },
+      {
+        "partner": "Wat hebt u vorig weekend gedaan?",
+        "partnerEn": "What did you do last weekend?",
+        "expected": [
+          "Vorig weekend ben ik naar Amsterdam geweest en heb ik een museum bezocht.",
+          "Ik heb boodschappen gedaan en daarna ben ik gaan wandelen."
+        ],
+        "hintEn": "Use the perfect tense."
+      },
+      {
+        "partner": "Wat zou u doen als u een jaar vrij had?",
+        "partnerEn": "What would you do if you had a year off?",
+        "expected": [
+          "Als ik een jaar vrij had, zou ik een lange reis maken.",
+          "Dan zou ik meer tijd met mijn familie doorbrengen."
+        ],
+        "hintEn": "Use zou."
+      }
+    ]
   },
-  {
-   "id": "x68",
-   "kind": "dialogueComplete",
-   "skill": "speaking",
-   "tags": [
-    "conditional"
-   ],
-   "prompt": "Say what you would change.",
-   "lines": [
+  "exercises": [
     {
-     "speaker": "Examinator",
-     "nl": "Stel dat u burgemeester was. Wat zou u veranderen?"
+      "id": "x01",
+      "kind": "gapFill",
+      "skill": "grammar",
+      "tags": [
+        "wordChoice"
+      ],
+      "prompt": "Choose the right word for the gap.",
+      "text": "Ik heb me voor het examen ___. Nu kan ik niet meer terug!",
+      "gaps": [
+        [
+          "aangemeld",
+          "ingeschreven"
+        ]
+      ],
+      "en": "I have registered for the exam. There is no way back now!"
     },
     {
-     "speaker": "Kandidaat",
-     "nl": "___"
+      "id": "x02",
+      "kind": "gapFill",
+      "skill": "grammar",
+      "tags": [
+        "wordChoice"
+      ],
+      "prompt": "Choose the right word for the gap.",
+      "text": "Schrijven is het moeilijkste ___ van het examen.",
+      "gaps": [
+        [
+          "onderdeel",
+          "deel"
+        ]
+      ]
     },
     {
-     "speaker": "Examinator",
-     "nl": "Dank u wel."
+      "id": "x03",
+      "kind": "gapFill",
+      "skill": "grammar",
+      "tags": [
+        "wordChoice"
+      ],
+      "prompt": "Choose the right word for the gap.",
+      "text": "Sla een moeilijke vraag ___ en kom later terug.",
+      "gaps": [
+        [
+          "over"
+        ]
+      ]
+    },
+    {
+      "id": "x04",
+      "kind": "gapFill",
+      "skill": "grammar",
+      "tags": [
+        "wordChoice"
+      ],
+      "prompt": "Choose the right word for the gap.",
+      "text": "Deelname aan de training is ___: je moet er echt bij zijn.",
+      "gaps": [
+        [
+          "verplicht"
+        ]
+      ]
+    },
+    {
+      "id": "x05",
+      "kind": "gapFill",
+      "skill": "grammar",
+      "tags": [
+        "wordChoice"
+      ],
+      "prompt": "Choose the right word for the gap.",
+      "text": "Naar ___ van uw advertentie stuur ik u deze e-mail.",
+      "gaps": [
+        [
+          "aanleiding"
+        ]
+      ]
+    },
+    {
+      "id": "x06",
+      "kind": "gapFill",
+      "skill": "grammar",
+      "tags": [
+        "wordChoice"
+      ],
+      "prompt": "Choose the right word for the gap.",
+      "text": "Ik ben het niet ___ met die mening.",
+      "gaps": [
+        [
+          "eens"
+        ]
+      ]
+    },
+    {
+      "id": "x07",
+      "kind": "gapFill",
+      "skill": "grammar",
+      "tags": [
+        "wordChoice"
+      ],
+      "prompt": "Choose the right word for the gap.",
+      "text": "Kunt u uw antwoord even ___? Ik begrijp het niet helemaal.",
+      "gaps": [
+        [
+          "toelichten",
+          "uitleggen"
+        ]
+      ]
+    },
+    {
+      "id": "x08",
+      "kind": "gapFill",
+      "skill": "grammar",
+      "tags": [
+        "wordChoice"
+      ],
+      "prompt": "Choose the right word for the gap.",
+      "text": "Houd ___ met de tijd: u hebt maar dertig seconden.",
+      "gaps": [
+        [
+          "rekening"
+        ]
+      ]
+    },
+    {
+      "id": "x09",
+      "kind": "gapFill",
+      "skill": "grammar",
+      "tags": [
+        "perfectZijn"
+      ],
+      "prompt": "Fill in the gap.",
+      "text": "Ali ___ vorig jaar naar een andere baan overgestapt.",
+      "gaps": [
+        [
+          "is"
+        ]
+      ]
+    },
+    {
+      "id": "x10",
+      "kind": "gapFill",
+      "skill": "grammar",
+      "tags": [
+        "relativeClause"
+      ],
+      "prompt": "Fill in the gap.",
+      "text": "Dat is de tekst ___ ik gisteren heb geschreven.",
+      "gaps": [
+        [
+          "die"
+        ]
+      ]
+    },
+    {
+      "id": "x11",
+      "kind": "gapFill",
+      "skill": "grammar",
+      "tags": [
+        "relativeClause"
+      ],
+      "prompt": "Fill in the gap.",
+      "text": "Het examen ___ ik me voorbereid, is in mei.",
+      "gaps": [
+        [
+          "waarop"
+        ]
+      ],
+      "hint": "waar + preposition: zich voorbereiden op"
+    },
+    {
+      "id": "x12",
+      "kind": "gapFill",
+      "skill": "grammar",
+      "tags": [
+        "erPreposition"
+      ],
+      "prompt": "Fill in the gap.",
+      "text": "Het examen is moeilijk, maar ik zie er niet tegen ___.",
+      "gaps": [
+        [
+          "op"
+        ]
+      ],
+      "hint": "opzien tegen = to dread"
+    },
+    {
+      "id": "x13",
+      "kind": "gapFill",
+      "skill": "grammar",
+      "tags": [
+        "politeRegister",
+        "possessive"
+      ],
+      "prompt": "Fill in the gap.",
+      "text": "Geachte heer, ik heb een vraag over ___ cursus.",
+      "gaps": [
+        [
+          "uw",
+          "de",
+          "deze",
+          "een"
+        ]
+      ]
+    },
+    {
+      "id": "x14",
+      "kind": "gapFill",
+      "skill": "grammar",
+      "tags": [
+        "adjEnding"
+      ],
+      "prompt": "Fill in the gap.",
+      "text": "Schrijf een ___ e-mail aan de gemeente. (kort)",
+      "gaps": [
+        [
+          "korte"
+        ]
+      ]
+    },
+    {
+      "id": "x15",
+      "kind": "gapFill",
+      "skill": "grammar",
+      "tags": [
+        "subordinators",
+        "discourse"
+      ],
+      "prompt": "Fill in the gap.",
+      "text": "___ ik veel heb geoefend, ben ik toch zenuwachtig.",
+      "gaps": [
+        [
+          "Hoewel"
+        ]
+      ],
+      "hint": "although"
+    },
+    {
+      "id": "x16",
+      "kind": "gapFill",
+      "skill": "grammar",
+      "tags": [
+        "modalInf"
+      ],
+      "prompt": "Fill in the gap.",
+      "text": "Voor het examen moet je je op tijd ___. (aanmelden)",
+      "gaps": [
+        [
+          "aanmelden"
+        ]
+      ]
+    },
+    {
+      "id": "x17",
+      "kind": "wordOrder",
+      "skill": "grammar",
+      "tags": [
+        "v2",
+        "inversion"
+      ],
+      "prompt": "Put the words in the right order.",
+      "tiles": [
+        "Daarom",
+        "kan",
+        "ik",
+        "volgende week",
+        "niet komen."
+      ],
+      "en": "That is why I cannot come next week.",
+      "answers": [
+        "Daarom kan ik volgende week niet komen."
+      ]
+    },
+    {
+      "id": "x18",
+      "kind": "wordOrder",
+      "skill": "grammar",
+      "tags": [
+        "verbFinal",
+        "v2"
+      ],
+      "prompt": "Put the words in the right order.",
+      "tiles": [
+        "Omdat",
+        "ik",
+        "moet",
+        "werken,",
+        "kom",
+        "ik",
+        "later."
+      ],
+      "en": "Because I have to work, I am coming later.",
+      "answers": [
+        "Omdat ik moet werken, kom ik later."
+      ]
+    },
+    {
+      "id": "x19",
+      "kind": "wordOrder",
+      "skill": "grammar",
+      "tags": [
+        "politeRegister",
+        "conditional"
+      ],
+      "prompt": "Put the words in the right order.",
+      "tiles": [
+        "Zou",
+        "u",
+        "mij",
+        "meer informatie",
+        "kunnen",
+        "sturen?"
+      ],
+      "en": "Could you send me more information?",
+      "answers": [
+        "Zou u mij meer informatie kunnen sturen?"
+      ]
+    },
+    {
+      "id": "x20",
+      "kind": "wordOrder",
+      "skill": "grammar",
+      "tags": [
+        "perfectHebben",
+        "inversion"
+      ],
+      "prompt": "Put the words in the right order.",
+      "tiles": [
+        "Gisteren",
+        "heb",
+        "ik",
+        "een uur",
+        "spreken",
+        "geoefend."
+      ],
+      "en": "Yesterday I practised speaking for an hour.",
+      "answers": [
+        "Gisteren heb ik een uur spreken geoefend.",
+        "Ik heb gisteren een uur spreken geoefend."
+      ]
+    },
+    {
+      "id": "x21",
+      "kind": "wordOrder",
+      "skill": "grammar",
+      "tags": [
+        "indirectSpeech",
+        "verbFinal"
+      ],
+      "prompt": "Put the words in the right order.",
+      "tiles": [
+        "Weet",
+        "u",
+        "wanneer",
+        "de uitslag",
+        "bekend",
+        "is?"
+      ],
+      "en": "Do you know when the result is announced?",
+      "answers": [
+        "Weet u wanneer de uitslag bekend is?"
+      ]
+    },
+    {
+      "id": "x22",
+      "kind": "wordOrder",
+      "skill": "grammar",
+      "tags": [
+        "relativeClause"
+      ],
+      "prompt": "Put the words in the right order.",
+      "tiles": [
+        "De vrouw",
+        "die",
+        "de groep",
+        "leidt,",
+        "heet",
+        "Marieke."
+      ],
+      "en": "The woman who leads the group is called Marieke.",
+      "answers": [
+        "De vrouw die de groep leidt, heet Marieke."
+      ]
+    },
+    {
+      "id": "x23",
+      "kind": "wordOrder",
+      "skill": "grammar",
+      "tags": [
+        "omTe"
+      ],
+      "prompt": "Put the words in the right order.",
+      "tiles": [
+        "Ik",
+        "oefen",
+        "elke avond",
+        "om",
+        "het examen",
+        "te halen."
+      ],
+      "en": "I practise every evening to pass the exam.",
+      "answers": [
+        "Ik oefen elke avond om het examen te halen."
+      ]
+    },
+    {
+      "id": "x24",
+      "kind": "wordOrder",
+      "skill": "grammar",
+      "tags": [
+        "nietGeen",
+        "negationPosition"
+      ],
+      "prompt": "Put the words in the right order.",
+      "tiles": [
+        "Ik",
+        "begrijp",
+        "deze vraag",
+        "niet",
+        "goed."
+      ],
+      "en": "I do not understand this question well.",
+      "answers": [
+        "Ik begrijp deze vraag niet goed.",
+        "Deze vraag begrijp ik niet goed."
+      ]
+    },
+    {
+      "id": "x25",
+      "kind": "wordOrder",
+      "skill": "grammar",
+      "tags": [
+        "separable",
+        "imperative"
+      ],
+      "prompt": "Put the words in the right order.",
+      "tiles": [
+        "Kijk",
+        "uw tekst",
+        "altijd",
+        "goed",
+        "na."
+      ],
+      "en": "Always check your text carefully.",
+      "answers": [
+        "Kijk uw tekst altijd goed na.",
+        "Kijk altijd uw tekst goed na."
+      ]
+    },
+    {
+      "id": "x26",
+      "kind": "conjugate",
+      "skill": "grammar",
+      "tags": [
+        "perfectZijn"
+      ],
+      "prompt": "Give the perfect tense form of the verb.",
+      "verb": "slagen",
+      "subject": "Sara",
+      "tense": "perfect",
+      "sentence": "Sara ___ voor het examen ___.",
+      "answers": [
+        "is geslaagd"
+      ],
+      "hint": "Type both parts."
+    },
+    {
+      "id": "x27",
+      "kind": "conjugate",
+      "skill": "grammar",
+      "tags": [
+        "imperfect"
+      ],
+      "prompt": "Give the simple past form of the verb.",
+      "verb": "zakken",
+      "subject": "mijn broer",
+      "tense": "imperfect",
+      "sentence": "Mijn broer ___ de eerste keer voor zijn rijexamen.",
+      "answers": [
+        "zakte"
+      ]
+    },
+    {
+      "id": "x28",
+      "kind": "conjugate",
+      "skill": "grammar",
+      "tags": [
+        "pluperfect"
+      ],
+      "prompt": "Give the past perfect form of the verb.",
+      "verb": "vergeten",
+      "subject": "ik",
+      "tense": "pluperfect",
+      "sentence": "Ik zag dat ik het laatste punt ___.",
+      "answers": [
+        "was vergeten",
+        "vergeten was",
+        "had vergeten",
+        "vergeten had"
+      ]
+    },
+    {
+      "id": "x29",
+      "kind": "conjugate",
+      "skill": "grammar",
+      "tags": [
+        "conditional"
+      ],
+      "prompt": "Give the conditional (zou) form of the verb.",
+      "verb": "kunnen",
+      "subject": "u",
+      "tense": "conditional",
+      "sentence": "___ u mij ___ helpen? (polite request with zouden)",
+      "answers": [
+        "Zou kunnen"
+      ],
+      "hint": "Type both words: zou + infinitive."
+    },
+    {
+      "id": "x30",
+      "kind": "conjugate",
+      "skill": "grammar",
+      "tags": [
+        "passive"
+      ],
+      "prompt": "Give the present tense form of the verb.",
+      "verb": "nakijken",
+      "subject": "de examens",
+      "tense": "present",
+      "sentence": "De examens ___ zorgvuldig ___. (passive)",
+      "answers": [
+        "worden nagekeken"
+      ],
+      "hint": "Type both parts."
+    },
+    {
+      "id": "x31",
+      "kind": "conjugate",
+      "skill": "grammar",
+      "tags": [
+        "separable",
+        "imperfect"
+      ],
+      "prompt": "Give the simple past form of the verb.",
+      "verb": "meedoen",
+      "subject": "wij",
+      "tense": "imperfect",
+      "sentence": "Vorig jaar ___ wij aan een oefenavond ___.",
+      "answers": [
+        "deden mee"
+      ]
+    },
+    {
+      "id": "x32",
+      "kind": "translate",
+      "skill": "writing",
+      "tags": [
+        "v2",
+        "inversion"
+      ],
+      "prompt": "Translate into Dutch.",
+      "en": "In my free time I read a lot.",
+      "answers": [
+        "In mijn vrije tijd lees ik veel.",
+        "Ik lees veel in mijn vrije tijd.",
+        "Ik lees in mijn vrije tijd veel."
+      ]
+    },
+    {
+      "id": "x33",
+      "kind": "translate",
+      "skill": "writing",
+      "tags": [
+        "politeRegister"
+      ],
+      "prompt": "Translate into Dutch.",
+      "en": "I look forward to hearing from you. (end of a formal email)",
+      "answers": [
+        "Ik hoor graag van u.",
+        "Ik zie uit naar uw reactie.",
+        "Ik kijk uit naar uw reactie.",
+        "Ik wacht uw reactie af.",
+        "Graag hoor ik van u.",
+        "Ik hoop van u te horen.",
+        "Ik kijk uit naar uw antwoord."
+      ]
+    },
+    {
+      "id": "x34",
+      "kind": "translate",
+      "skill": "writing",
+      "tags": [
+        "omdatWant"
+      ],
+      "prompt": "Translate into Dutch.",
+      "en": "I cannot come, because I am ill.",
+      "answers": [
+        "Ik kan niet komen, omdat ik ziek ben.",
+        "Ik kan niet komen, want ik ben ziek.",
+        "Ik kan niet komen omdat ik ziek ben.",
+        "Omdat ik ziek ben, kan ik niet komen.",
+        "Ik kan niet komen want ik ben ziek."
+      ]
+    },
+    {
+      "id": "x35",
+      "kind": "translate",
+      "skill": "writing",
+      "tags": [
+        "questions",
+        "politeRegister"
+      ],
+      "prompt": "Translate into Dutch.",
+      "en": "On which days are you available? (formal)",
+      "answers": [
+        "Op welke dagen bent u beschikbaar?",
+        "Welke dagen bent u beschikbaar?",
+        "Op welke dagen kunt u?",
+        "Op welke dagen bent u vrij?"
+      ]
+    },
+    {
+      "id": "x36",
+      "kind": "translate",
+      "skill": "writing",
+      "tags": [
+        "conditional"
+      ],
+      "prompt": "Translate into Dutch.",
+      "en": "If I pass, I will treat you.",
+      "answers": [
+        "Als ik slaag, trakteer ik je.",
+        "Als ik slaag, trakteer ik jou.",
+        "Als ik slaag, trakteer ik jullie.",
+        "Als ik slaag, dan trakteer ik je.",
+        "Als ik slaag, zal ik je trakteren.",
+        "Als ik slaag, ga ik je trakteren.",
+        "Als ik geslaagd ben, trakteer ik je.",
+        "Ik trakteer je als ik slaag.",
+        "Als ik slaag, trakteer ik u."
+      ]
+    },
+    {
+      "id": "x37",
+      "kind": "translate",
+      "skill": "writing",
+      "tags": [
+        "perfectHebben",
+        "separable"
+      ],
+      "prompt": "Translate into Dutch.",
+      "en": "I have registered for the exam.",
+      "answers": [
+        "Ik heb me aangemeld voor het examen.",
+        "Ik heb me voor het examen aangemeld.",
+        "Ik heb mij aangemeld voor het examen.",
+        "Ik heb mij voor het examen aangemeld.",
+        "Ik heb me ingeschreven voor het examen.",
+        "Ik heb me voor het examen ingeschreven.",
+        "Ik heb mij ingeschreven voor het examen.",
+        "Ik heb mij voor het examen ingeschreven."
+      ]
+    },
+    {
+      "id": "x38",
+      "kind": "translate",
+      "skill": "writing",
+      "tags": [
+        "discourse"
+      ],
+      "prompt": "Translate into Dutch.",
+      "en": "However, I cannot come on Monday. (formal, use \"echter\")",
+      "answers": [
+        "Ik kan echter niet op maandag komen.",
+        "Ik kan op maandag echter niet komen.",
+        "Op maandag kan ik echter niet komen.",
+        "Ik kan echter maandag niet komen.",
+        "Ik kan maandag echter niet komen.",
+        "Maandag kan ik echter niet komen.",
+        "Ik kan echter op maandag niet komen.",
+        "Op maandag kan ik echter niet."
+      ]
+    },
+    {
+      "id": "x39",
+      "kind": "transform",
+      "skill": "grammar",
+      "tags": [
+        "politeRegister"
+      ],
+      "prompt": "Make it formal (use u).",
+      "source": "Kun je mij je adres sturen?",
+      "answers": [
+        "Kunt u mij uw adres sturen?",
+        "Kunt u me uw adres sturen?",
+        "Kan u mij uw adres sturen?"
+      ]
+    },
+    {
+      "id": "x40",
+      "kind": "transform",
+      "skill": "grammar",
+      "tags": [
+        "omdatWant",
+        "verbFinal"
+      ],
+      "prompt": "Join with \"omdat\". Do not change the order of the two ideas.",
+      "source": "Ik blijf thuis. Ik heb koorts.",
+      "answers": [
+        "Ik blijf thuis, omdat ik koorts heb.",
+        "Ik blijf thuis omdat ik koorts heb."
+      ]
+    },
+    {
+      "id": "x41",
+      "kind": "transform",
+      "skill": "grammar",
+      "tags": [
+        "passive"
+      ],
+      "prompt": "Make it passive. Leave out who does it.",
+      "source": "Men kijkt de examens zorgvuldig na.",
+      "answers": [
+        "De examens worden zorgvuldig nagekeken."
+      ]
+    },
+    {
+      "id": "x42",
+      "kind": "transform",
+      "skill": "grammar",
+      "tags": [
+        "indirectSpeech"
+      ],
+      "prompt": "Start with \"Ze vraagt of …\".",
+      "source": "‘Kunt u op dinsdag komen?’",
+      "answers": [
+        "Ze vraagt of u op dinsdag kunt komen.",
+        "Ze vraagt of ik op dinsdag kan komen.",
+        "Ze vraagt of u dinsdag kunt komen.",
+        "Ze vraagt of ik dinsdag kan komen."
+      ]
+    },
+    {
+      "id": "x43",
+      "kind": "transform",
+      "skill": "grammar",
+      "tags": [
+        "v2",
+        "discourse"
+      ],
+      "prompt": "Join with \"daarom\" in the second sentence.",
+      "source": "Ik wil beter leren praten. Ik ga naar een cursus.",
+      "answers": [
+        "Ik wil beter leren praten. Daarom ga ik naar een cursus.",
+        "Ik wil beter leren praten, daarom ga ik naar een cursus."
+      ]
+    },
+    {
+      "id": "x44",
+      "kind": "transform",
+      "skill": "grammar",
+      "tags": [
+        "comparative"
+      ],
+      "prompt": "Compare with \"dan\": spreken is harder than lezen. Start with \"Spreken\".",
+      "source": "Lezen is makkelijk. Spreken is moeilijk.",
+      "answers": [
+        "Spreken is moeilijker dan lezen."
+      ]
+    },
+    {
+      "id": "x45",
+      "kind": "errorSpot",
+      "skill": "grammar",
+      "tags": [
+        "v2",
+        "inversion"
+      ],
+      "prompt": "One thing is wrong. Write the corrected sentence.",
+      "sentence": "In mijn vrije tijd ik lees veel.",
+      "wrong": "ik lees",
+      "answers": [
+        "In mijn vrije tijd lees ik veel."
+      ],
+      "why": "The verb is in position 2."
+    },
+    {
+      "id": "x46",
+      "kind": "errorSpot",
+      "skill": "grammar",
+      "tags": [
+        "omdatWant"
+      ],
+      "prompt": "One thing is wrong. Write the corrected sentence.",
+      "sentence": "Ik blijf thuis, want ik ziek ben.",
+      "wrong": "ik ziek ben",
+      "answers": [
+        "Ik blijf thuis, want ik ben ziek."
+      ],
+      "why": "want keeps main clause order."
+    },
+    {
+      "id": "x47",
+      "kind": "errorSpot",
+      "skill": "grammar",
+      "tags": [
+        "politeRegister"
+      ],
+      "prompt": "One thing is wrong. Write the corrected sentence.",
+      "sentence": "Geachte mevrouw, kun je mij meer informatie sturen?",
+      "wrong": "kun je",
+      "answers": [
+        "Geachte mevrouw, kunt u mij meer informatie sturen?"
+      ],
+      "why": "Use u with a formal salutation."
+    },
+    {
+      "id": "x48",
+      "kind": "errorSpot",
+      "skill": "grammar",
+      "tags": [
+        "perfectZijn"
+      ],
+      "prompt": "One thing is wrong. Write the corrected sentence.",
+      "sentence": "Ik heb vorige week voor mijn rijexamen gezakt.",
+      "wrong": "heb",
+      "answers": [
+        "Ik ben vorige week voor mijn rijexamen gezakt."
+      ],
+      "why": "zakken takes zijn."
+    },
+    {
+      "id": "x49",
+      "kind": "errorSpot",
+      "skill": "grammar",
+      "tags": [
+        "article"
+      ],
+      "prompt": "One thing is wrong. Write the corrected sentence.",
+      "sentence": "Ik heb de certificaat nog niet ontvangen.",
+      "wrong": "de certificaat",
+      "answers": [
+        "Ik heb het certificaat nog niet ontvangen."
+      ],
+      "why": "certificaat is a het-word."
+    },
+    {
+      "id": "x50",
+      "kind": "errorSpot",
+      "skill": "grammar",
+      "tags": [
+        "teInfinitive",
+        "modalInf"
+      ],
+      "prompt": "One thing is wrong. Write the corrected sentence.",
+      "sentence": "U hoeft niet te komen, maar u mag wel te bellen.",
+      "wrong": "te bellen",
+      "answers": [
+        "U hoeft niet te komen, maar u mag wel bellen."
+      ],
+      "why": "After a modal verb there is no te."
+    },
+    {
+      "id": "x51",
+      "kind": "multipleChoice",
+      "skill": "reading",
+      "tags": [
+        "discourse"
+      ],
+      "prompt": "Choose the best answer.",
+      "question": "A text says: \"De cursus is gratis. Het boek moet u echter zelf betalen.\" What do you pay for?",
+      "options": [
+        "Only the book",
+        "The course and the book",
+        "Only the course",
+        "Nothing"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "x52",
+      "kind": "multipleChoice",
+      "skill": "reading",
+      "tags": [
+        "wordChoice"
+      ],
+      "prompt": "Choose the best answer.",
+      "question": "\"Ik kan niet komen in verband met mijn werk.\" Why can the writer not come?",
+      "options": [
+        "To meet a colleague",
+        "The work is finished",
+        "The writer has no job",
+        "Because of work"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "x53",
+      "kind": "multipleChoice",
+      "skill": "reading",
+      "tags": [
+        "nietGeen"
+      ],
+      "prompt": "Choose the best answer.",
+      "question": "\"U hoeft niet te betalen.\" What does this mean?",
+      "options": [
+        "Paying is forbidden",
+        "You must pay later",
+        "You cannot afford it",
+        "Paying is not necessary"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "x54",
+      "kind": "multipleChoice",
+      "skill": "reading",
+      "tags": [
+        "politeRegister"
+      ],
+      "prompt": "Choose the best answer.",
+      "question": "Which closing suits a formal email?",
+      "options": [
+        "Doei!",
+        "Met vriendelijke groet,",
+        "Groetjes en kusjes,",
+        "Later!"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "x55",
+      "kind": "multipleChoice",
+      "skill": "reading",
+      "tags": [
+        "timeClauses"
+      ],
+      "prompt": "Choose the best answer.",
+      "question": "\"Nadat u het formulier hebt ingevuld, kunt u betalen.\" What comes first?",
+      "options": [
+        "Filling in the form",
+        "Paying",
+        "Both together",
+        "The order does not matter"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "x56",
+      "kind": "dictation",
+      "skill": "listening",
+      "tags": [
+        "v2"
+      ],
+      "prompt": "Listen and type the sentence.",
+      "audioText": "Volgende week kan ik helaas niet komen.",
+      "answers": [
+        "Volgende week kan ik helaas niet komen."
+      ]
+    },
+    {
+      "id": "x57",
+      "kind": "dictation",
+      "skill": "listening",
+      "tags": [
+        "verbFinal"
+      ],
+      "prompt": "Listen and type the sentence.",
+      "audioText": "Ik denk dat het een goed idee is.",
+      "answers": [
+        "Ik denk dat het een goed idee is."
+      ]
+    },
+    {
+      "id": "x58",
+      "kind": "dictation",
+      "skill": "listening",
+      "tags": [
+        "politeRegister"
+      ],
+      "prompt": "Listen and type the sentence.",
+      "audioText": "Zou u dat nog een keer kunnen uitleggen?",
+      "answers": [
+        "Zou u dat nog een keer kunnen uitleggen?"
+      ]
+    },
+    {
+      "id": "x59",
+      "kind": "dictation",
+      "skill": "listening",
+      "tags": [
+        "perfectHebben"
+      ],
+      "prompt": "Listen and type the sentence.",
+      "audioText": "Ik heb mijn tekst nog niet nagekeken.",
+      "answers": [
+        "Ik heb mijn tekst nog niet nagekeken."
+      ]
+    },
+    {
+      "id": "x60",
+      "kind": "dictation",
+      "skill": "listening",
+      "tags": [
+        "numbersTime"
+      ],
+      "prompt": "Listen and type the sentence.",
+      "audioText": "Het examen begint om kwart voor negen.",
+      "answers": [
+        "Het examen begint om kwart voor negen."
+      ]
+    },
+    {
+      "id": "x61",
+      "kind": "listenChoose",
+      "skill": "listening",
+      "tags": [
+        "numbersTime"
+      ],
+      "prompt": "Listen and answer the question.",
+      "audioText": "Beste kandidaten, het onderdeel luisteren begint niet om negen uur, maar om half tien. U kunt in lokaal drie wachten.",
+      "question": "What time does the listening part start?",
+      "options": [
+        "9:00",
+        "9:30",
+        "8:30",
+        "10:30"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "x62",
+      "kind": "listenChoose",
+      "skill": "listening",
+      "tags": [
+        "passive"
+      ],
+      "prompt": "Listen and answer the question.",
+      "audioText": "Door werkzaamheden aan het spoor rijden er dit weekend geen treinen tussen Utrecht en Amersfoort. Er worden bussen ingezet.",
+      "question": "How can you travel between Utrecht and Amersfoort this weekend?",
+      "options": [
+        "By train as usual",
+        "By tram",
+        "By bus",
+        "You cannot travel at all"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "x63",
+      "kind": "listenChoose",
+      "skill": "listening",
+      "tags": [
+        "modalInf"
+      ],
+      "prompt": "Listen and answer the question.",
+      "audioText": "Goedemiddag, u spreekt met de praktijk van dokter Jansen. Uw afspraak van donderdag kan niet doorgaan. Wilt u ons terugbellen voor een nieuwe afspraak?",
+      "question": "What should the listener do?",
+      "options": [
+        "Call back to make a new appointment",
+        "Come on Thursday",
+        "Wait for a letter",
+        "Go to another doctor"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "x64",
+      "kind": "listenChoose",
+      "skill": "listening",
+      "tags": [
+        "discourse"
+      ],
+      "prompt": "Listen and answer the question.",
+      "audioText": "Ik vind fietsen naar mijn werk prettig, al is het in de winter soms koud. Met de bus duurt het namelijk twee keer zo lang.",
+      "question": "Why does the speaker cycle?",
+      "options": [
+        "Cycling is warm",
+        "There is no bus",
+        "The speaker dislikes people",
+        "The bus takes twice as long"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "x65",
+      "kind": "listenChoose",
+      "skill": "listening",
+      "tags": [
+        "omdatWant"
+      ],
+      "prompt": "Listen and answer the question.",
+      "audioText": "De bibliotheek is maandag gesloten, want dan is er een training voor het personeel.",
+      "question": "Why is the library closed on Monday?",
+      "options": [
+        "It is a holiday",
+        "It is being renovated",
+        "There are no books",
+        "Staff are having training"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "x66",
+      "kind": "dialogueComplete",
+      "skill": "speaking",
+      "tags": [
+        "politeRegister"
+      ],
+      "prompt": "Say that you would like to register for the state exam.",
+      "lines": [
+        {
+          "speaker": "Medewerker",
+          "nl": "Goedemorgen, waarmee kan ik u helpen?"
+        },
+        {
+          "speaker": "Kandidaat",
+          "nl": "___"
+        },
+        {
+          "speaker": "Medewerker",
+          "nl": "Natuurlijk, dat kan via onze website."
+        }
+      ],
+      "gapIndex": 1,
+      "answers": [
+        "Ik wil me graag aanmelden voor het staatsexamen.",
+        "Ik wil me graag voor het staatsexamen aanmelden.",
+        "Kan ik me hier aanmelden voor het staatsexamen?",
+        "Ik zou me graag willen aanmelden voor het staatsexamen."
+      ]
+    },
+    {
+      "id": "x67",
+      "kind": "dialogueComplete",
+      "skill": "speaking",
+      "tags": [
+        "omdatWant"
+      ],
+      "prompt": "Refuse politely and give a reason.",
+      "lines": [
+        {
+          "speaker": "Chef",
+          "nl": "Kun je vrijdag een uurtje langer blijven?"
+        },
+        {
+          "speaker": "U",
+          "nl": "___"
+        },
+        {
+          "speaker": "Chef",
+          "nl": "Geen probleem, dan vraag ik Daan."
+        }
+      ],
+      "gapIndex": 1,
+      "answers": [
+        "Het spijt me, dat lukt niet, want ik moet mijn kinderen ophalen.",
+        "Sorry, ik kan niet, omdat ik mijn kinderen moet ophalen.",
+        "Het spijt me, vrijdag kan ik niet, want ik heb een afspraak."
+      ]
+    },
+    {
+      "id": "x68",
+      "kind": "dialogueComplete",
+      "skill": "speaking",
+      "tags": [
+        "conditional"
+      ],
+      "prompt": "Say what you would change.",
+      "lines": [
+        {
+          "speaker": "Examinator",
+          "nl": "Stel dat u burgemeester was. Wat zou u veranderen?"
+        },
+        {
+          "speaker": "Kandidaat",
+          "nl": "___"
+        },
+        {
+          "speaker": "Examinator",
+          "nl": "Dank u wel."
+        }
+      ],
+      "gapIndex": 1,
+      "answers": [
+        "Als ik burgemeester was, zou ik meer parken aanleggen.",
+        "Ik zou meer huizen bouwen.",
+        "Als ik burgemeester was, zou ik het openbaar vervoer goedkoper maken."
+      ]
+    },
+    {
+      "id": "x69",
+      "kind": "shadowing",
+      "skill": "speaking",
+      "tags": [
+        "v2",
+        "discourse"
+      ],
+      "prompt": "Listen, then repeat aloud.",
+      "text": "Ten eerste is het goedkoop, en bovendien is het gezond.",
+      "en": "Firstly it is cheap, and moreover it is healthy.",
+      "focus": "Pause after each point; stress GOEDkoop and geZOND."
+    },
+    {
+      "id": "x70",
+      "kind": "shadowing",
+      "skill": "speaking",
+      "tags": [
+        "politeRegister"
+      ],
+      "prompt": "Listen, then repeat aloud.",
+      "text": "Zou u mij kunnen vertellen waar het examen plaatsvindt?",
+      "en": "Could you tell me where the exam takes place?",
+      "focus": "One smooth question with rising intonation at the end."
+    },
+    {
+      "id": "x71",
+      "kind": "shadowing",
+      "skill": "speaking",
+      "tags": [
+        "verbFinal"
+      ],
+      "prompt": "Listen, then repeat aloud.",
+      "text": "Ik vind het een goed plan, omdat iedereen er iets aan heeft.",
+      "en": "I think it is a good plan, because everyone benefits from it.",
+      "focus": "The ie in iedereen and iets; the verb heeft ends the clause."
+    },
+    {
+      "id": "x72",
+      "kind": "minimalPair",
+      "skill": "listening",
+      "tags": [
+        "pronunciation"
+      ],
+      "prompt": "Which word do you hear?",
+      "pair": [
+        "vak",
+        "vaak"
+      ],
+      "say": 1,
+      "focus": "short a versus long aa"
+    },
+    {
+      "id": "x73",
+      "kind": "minimalPair",
+      "skill": "listening",
+      "tags": [
+        "pronunciation"
+      ],
+      "prompt": "Which word do you hear?",
+      "pair": [
+        "zakken",
+        "zaken"
+      ],
+      "say": 0,
+      "focus": "short a versus long aa"
+    },
+    {
+      "id": "x74",
+      "kind": "speakAnswer",
+      "skill": "speaking",
+      "tags": [
+        "politeRegister"
+      ],
+      "prompt": "Speaking task (20 seconds): answer aloud.",
+      "question": "U komt te laat op een afspraak. Bel en leg uit wat er is gebeurd.",
+      "questionEn": "You will be late for an appointment. Call and explain what happened.",
+      "answers": [
+        "Goedemiddag, ik kom iets later, want mijn trein heeft vertraging.",
+        "Het spijt me, ik ben te laat, omdat ik de bus heb gemist."
+      ]
+    },
+    {
+      "id": "x75",
+      "kind": "speakAnswer",
+      "skill": "speaking",
+      "tags": [
+        "discourse"
+      ],
+      "prompt": "Speaking task (30 seconds): give two reasons.",
+      "question": "Werkt u liever thuis of op kantoor? Vertel waarom.",
+      "questionEn": "Do you prefer working at home or at the office? Say why.",
+      "answers": [
+        "Ik werk liever thuis, omdat ik me dan beter kan concentreren. Bovendien hoef ik niet te reizen.",
+        "Ik werk liever op kantoor, want daar zie ik mijn collega's."
+      ]
+    },
+    {
+      "id": "x76",
+      "kind": "speakAnswer",
+      "skill": "speaking",
+      "tags": [
+        "conditional"
+      ],
+      "prompt": "Speaking task (30 seconds): answer aloud.",
+      "question": "Wat zou u doen als u een groot geldbedrag won?",
+      "questionEn": "What would you do if you won a lot of money?",
+      "answers": [
+        "Als ik veel geld won, zou ik een huis kopen.",
+        "Ik zou mijn familie helpen en een lange reis maken."
+      ]
+    },
+    {
+      "id": "x77",
+      "kind": "speakAnswer",
+      "skill": "speaking",
+      "tags": [
+        "perfectHebben",
+        "imperfect"
+      ],
+      "prompt": "Speaking task (30 seconds): use past tenses.",
+      "question": "Vertel iets over uw eerste dag in Nederland.",
+      "questionEn": "Tell something about your first day in the Netherlands.",
+      "answers": [
+        "Op mijn eerste dag regende het en ik heb meteen een paraplu gekocht.",
+        "Ik ben op Schiphol aangekomen en daarna ben ik met de trein naar Utrecht gegaan."
+      ]
     }
-   ],
-   "gapIndex": 1,
-   "answers": [
-    "Als ik burgemeester was, zou ik meer parken aanleggen.",
-    "Ik zou meer huizen bouwen.",
-    "Als ik burgemeester was, zou ik het openbaar vervoer goedkoper maken."
-   ]
-  },
-  {
-   "id": "x69",
-   "kind": "shadowing",
-   "skill": "speaking",
-   "tags": [
-    "v2",
-    "discourse"
-   ],
-   "prompt": "Listen, then repeat aloud.",
-   "text": "Ten eerste is het goedkoop, en bovendien is het gezond.",
-   "en": "Firstly it is cheap, and moreover it is healthy.",
-   "focus": "Pause after each point; stress GOEDkoop and geZOND."
-  },
-  {
-   "id": "x70",
-   "kind": "shadowing",
-   "skill": "speaking",
-   "tags": [
-    "politeRegister"
-   ],
-   "prompt": "Listen, then repeat aloud.",
-   "text": "Zou u mij kunnen vertellen waar het examen plaatsvindt?",
-   "en": "Could you tell me where the exam takes place?",
-   "focus": "One smooth question with rising intonation at the end."
-  },
-  {
-   "id": "x71",
-   "kind": "shadowing",
-   "skill": "speaking",
-   "tags": [
-    "verbFinal"
-   ],
-   "prompt": "Listen, then repeat aloud.",
-   "text": "Ik vind het een goed plan, omdat iedereen er iets aan heeft.",
-   "en": "I think it is a good plan, because everyone benefits from it.",
-   "focus": "The ie in iedereen and iets; the verb heeft ends the clause."
-  },
-  {
-   "id": "x72",
-   "kind": "minimalPair",
-   "skill": "listening",
-   "tags": [
-    "pronunciation"
-   ],
-   "prompt": "Which word do you hear?",
-   "pair": [
-    "vak",
-    "vaak"
-   ],
-   "say": 1,
-   "focus": "short a versus long aa"
-  },
-  {
-   "id": "x73",
-   "kind": "minimalPair",
-   "skill": "listening",
-   "tags": [
-    "pronunciation"
-   ],
-   "prompt": "Which word do you hear?",
-   "pair": [
-    "zakken",
-    "zaken"
-   ],
-   "say": 0,
-   "focus": "short a versus long aa"
-  },
-  {
-   "id": "x74",
-   "kind": "speakAnswer",
-   "skill": "speaking",
-   "tags": [
-    "politeRegister"
-   ],
-   "prompt": "Speaking task (20 seconds): answer aloud.",
-   "question": "U komt te laat op een afspraak. Bel en leg uit wat er is gebeurd.",
-   "questionEn": "You will be late for an appointment. Call and explain what happened.",
-   "answers": [
-    "Goedemiddag, ik kom iets later, want mijn trein heeft vertraging.",
-    "Het spijt me, ik ben te laat, omdat ik de bus heb gemist."
-   ]
-  },
-  {
-   "id": "x75",
-   "kind": "speakAnswer",
-   "skill": "speaking",
-   "tags": [
-    "discourse"
-   ],
-   "prompt": "Speaking task (30 seconds): give two reasons.",
-   "question": "Werkt u liever thuis of op kantoor? Vertel waarom.",
-   "questionEn": "Do you prefer working at home or at the office? Say why.",
-   "answers": [
-    "Ik werk liever thuis, omdat ik me dan beter kan concentreren. Bovendien hoef ik niet te reizen.",
-    "Ik werk liever op kantoor, want daar zie ik mijn collega's."
-   ]
-  },
-  {
-   "id": "x76",
-   "kind": "speakAnswer",
-   "skill": "speaking",
-   "tags": [
-    "conditional"
-   ],
-   "prompt": "Speaking task (30 seconds): answer aloud.",
-   "question": "Wat zou u doen als u een groot geldbedrag won?",
-   "questionEn": "What would you do if you won a lot of money?",
-   "answers": [
-    "Als ik veel geld won, zou ik een huis kopen.",
-    "Ik zou mijn familie helpen en een lange reis maken."
-   ]
-  },
-  {
-   "id": "x77",
-   "kind": "speakAnswer",
-   "skill": "speaking",
-   "tags": [
-    "perfectHebben",
-    "imperfect"
-   ],
-   "prompt": "Speaking task (30 seconds): use past tenses.",
-   "question": "Vertel iets over uw eerste dag in Nederland.",
-   "questionEn": "Tell something about your first day in the Netherlands.",
-   "answers": [
-    "Op mijn eerste dag regende het en ik heb meteen een paraplu gekocht.",
-    "Ik ben op Schiphol aangekomen en daarna ben ik met de trein naar Utrecht gegaan."
-   ]
-  }
- ],
- "unitTest": [
-  "x09",
-  "x11",
-  "x13",
-  "x17",
-  "x18",
-  "x21",
-  "x26",
-  "x29",
-  "x31",
-  "x33",
-  "x37",
-  "x40",
-  "x42",
-  "x45",
-  "x48",
-  "x53",
-  "x57",
-  "x58",
-  "x62",
-  "x63",
-  "x68",
-  "x72"
- ],
- "lessons": [
-  {
-   "id": "les-1",
-   "type": "dialogue",
-   "title": "Advice before the exam",
-   "estMinutes": 10,
-   "steps": [
-    "d-main",
-    "x56",
-    "x58",
-    "x60",
-    "x62",
-    "x64"
-   ]
-  },
-  {
-   "id": "les-2",
-   "type": "words",
-   "title": "Exam words",
-   "estMinutes": 10,
-   "steps": [
-    "x01",
-    "x02",
-    "x03",
-    "x04",
-    "x05",
-    "x06",
-    "x07",
-    "x08",
-    "x72",
-    "x73"
-   ]
-  },
-  {
-   "id": "les-3",
-   "type": "grammar",
-   "title": "Verb position and formal writing",
-   "estMinutes": 15,
-   "steps": [
-    "g-woordvolgorde",
-    "g-formeel",
+  ],
+  "unitTest": [
     "x09",
-    "x10",
     "x11",
-    "x12",
     "x13",
-    "x14",
-    "x15",
-    "x16",
     "x17",
     "x18",
-    "x19",
-    "x20",
     "x21",
-    "x22",
-    "x23",
-    "x24",
-    "x25",
     "x26",
-    "x27",
-    "x28",
-    "x29"
-   ]
-  },
-  {
-   "id": "les-4",
-   "type": "readListen",
-   "title": "Reading and listening, exam style",
-   "estMinutes": 14,
-   "steps": [
-    "r-vrijwilliger",
-    "r-thuiswerken",
-    "x51",
-    "x52",
-    "x53",
-    "x54",
-    "x55",
-    "x57",
-    "x59",
-    "x61",
-    "x63",
-    "x65"
-   ]
-  },
-  {
-   "id": "les-5",
-   "type": "write",
-   "title": "Writing tasks",
-   "estMinutes": 15,
-   "steps": [
-    "w-formeel",
-    "w-informeel",
-    "x32",
-    "x33",
-    "x34",
-    "x35",
-    "x36",
-    "x37",
-    "x38"
-   ]
-  },
-  {
-   "id": "les-6",
-   "type": "speak",
-   "title": "Speaking tasks",
-   "estMinutes": 12,
-   "steps": [
-    "rp-speaking",
-    "x66",
-    "x67",
-    "x68",
-    "x69",
-    "x70",
-    "x71",
-    "x74",
-    "x75",
-    "x76",
-    "x77"
-   ]
-  },
-  {
-   "id": "les-7",
-   "type": "review",
-   "title": "Mixed review",
-   "estMinutes": 12,
-   "steps": [
-    "x30",
+    "x29",
     "x31",
-    "x39",
+    "x33",
+    "x37",
     "x40",
-    "x41",
     "x42",
-    "x43",
-    "x44",
     "x45",
-    "x46",
-    "x47",
     "x48",
-    "x49",
-    "x50"
-   ]
-  }
- ],
- "faNotes": [
-  {
-   "topic": "Verb position",
-   "note": "Persian lets the verb wait until the end of any sentence. In Dutch main clauses it must come second; this is the first thing to check in your exam texts."
-  },
-  {
-   "topic": "Starting clusters in the speaking test",
-   "note": "In staatsexamen, spreken and schrijven, start directly with st-, sp- or schr- without an e before it: staat, not estaat."
-  }
- ]
+    "x53",
+    "x57",
+    "x58",
+    "x62",
+    "x63",
+    "x68",
+    "x72"
+  ],
+  "lessons": [
+    {
+      "id": "les-1",
+      "type": "dialogue",
+      "title": "Advice before the exam",
+      "estMinutes": 10,
+      "steps": [
+        "d-main",
+        "x56",
+        "x58",
+        "x60",
+        "x62",
+        "x64"
+      ]
+    },
+    {
+      "id": "les-2",
+      "type": "words",
+      "title": "Exam words",
+      "estMinutes": 10,
+      "steps": [
+        "x01",
+        "x02",
+        "x03",
+        "x04",
+        "x05",
+        "x06",
+        "x07",
+        "x08",
+        "x72",
+        "x73"
+      ]
+    },
+    {
+      "id": "les-3",
+      "type": "grammar",
+      "title": "Verb position and formal writing",
+      "estMinutes": 15,
+      "steps": [
+        "g-woordvolgorde",
+        "g-formeel",
+        "x09",
+        "x10",
+        "x11",
+        "x12",
+        "x13",
+        "x14",
+        "x15",
+        "x16",
+        "x17",
+        "x18",
+        "x19",
+        "x20",
+        "x21",
+        "x22",
+        "x23",
+        "x24",
+        "x25",
+        "x26",
+        "x27",
+        "x28",
+        "x29"
+      ]
+    },
+    {
+      "id": "les-4",
+      "type": "readListen",
+      "title": "Reading and listening, exam style",
+      "estMinutes": 14,
+      "steps": [
+        "r-vrijwilliger",
+        "r-thuiswerken",
+        "x51",
+        "x52",
+        "x53",
+        "x54",
+        "x55",
+        "x57",
+        "x59",
+        "x61",
+        "x63",
+        "x65"
+      ]
+    },
+    {
+      "id": "les-5",
+      "type": "write",
+      "title": "Writing tasks",
+      "estMinutes": 15,
+      "steps": [
+        "w-formeel",
+        "w-informeel",
+        "x32",
+        "x33",
+        "x34",
+        "x35",
+        "x36",
+        "x37",
+        "x38"
+      ]
+    },
+    {
+      "id": "les-6",
+      "type": "speak",
+      "title": "Speaking tasks",
+      "estMinutes": 12,
+      "steps": [
+        "rp-speaking",
+        "x66",
+        "x67",
+        "x68",
+        "x69",
+        "x70",
+        "x71",
+        "x74",
+        "x75",
+        "x76",
+        "x77"
+      ]
+    },
+    {
+      "id": "les-7",
+      "type": "review",
+      "title": "Mixed review",
+      "estMinutes": 12,
+      "steps": [
+        "x30",
+        "x31",
+        "x39",
+        "x40",
+        "x41",
+        "x42",
+        "x43",
+        "x44",
+        "x45",
+        "x46",
+        "x47",
+        "x48",
+        "x49",
+        "x50"
+      ]
+    }
+  ],
+  "faNotes": [
+    {
+      "topic": "Verb position",
+      "note": "Persian lets the verb wait until the end of any sentence. In Dutch main clauses it must come second; this is the first thing to check in your exam texts."
+    },
+    {
+      "topic": "Starting clusters in the speaking test",
+      "note": "In staatsexamen, spreken and schrijven, start directly with st-, sp- or schr- without an e before it: staat, not estaat."
+    }
+  ]
 }

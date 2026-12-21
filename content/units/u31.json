@@ -1,2491 +1,2499 @@
 {
- "id": "u31",
- "number": 31,
- "level": "B1",
- "title": "Current affairs and sustainability",
- "titleNl": "Actualiteit en duurzaamheid",
- "scenario": "Ali and Marieke discuss the plan to make their neighbourhood gas-free.",
- "canDo": [
-  {
-   "id": "cd-1",
-   "skill": "speaking",
-   "text": "Can give and defend an opinion on a local or social topic."
-  },
-  {
-   "id": "cd-2",
-   "skill": "listening",
-   "text": "Can follow short news items and understand the main decision."
-  },
-  {
-   "id": "cd-3",
-   "skill": "reading",
-   "text": "Can understand a news article and a letter to the editor, including opinions."
-  },
-  {
-   "id": "cd-4",
-   "skill": "writing",
-   "text": "Can write a structured opinion letter with arguments and a conclusion."
-  },
-  {
-   "id": "cd-5",
-   "skill": "grammar",
-   "text": "Can use the passive and modal particles naturally."
-  }
- ],
- "lexicon": [
-  {
-   "lemma": "zeespiegel",
-   "pos": "noun",
-   "article": "de",
-   "en": "sea level",
-   "example": {
-    "nl": "De zeespiegel stijgt langzaam.",
-    "en": "The sea level is slowly rising."
-   },
-   "fa": "سطح دریا",
-   "id": "l-zeespiegel"
-  },
-  {
-   "lemma": "leiding",
-   "pos": "noun",
-   "article": "de",
-   "en": "pipe, line",
-   "example": {
-    "nl": "Onder de straat liggen oude leidingen.",
-    "en": "There are old pipes under the street."
-   },
-   "plural": "leidingen",
-   "fa": "لوله",
-   "id": "l-leiding"
-  },
-  {
-   "lemma": "stroom",
-   "pos": "noun",
-   "article": "de",
-   "en": "electricity; stream",
-   "example": {
-    "nl": "De stroom is dit jaar goedkoper.",
-    "en": "Electricity is cheaper this year."
-   },
-   "fa": "برق",
-   "id": "l-stroom"
-  },
-  {
-   "lemma": "vervuiling",
-   "pos": "noun",
-   "article": "de",
-   "en": "pollution",
-   "example": {
-    "nl": "De vervuiling in de rivier neemt af.",
-    "en": "The pollution in the river is decreasing."
-   },
-   "fa": "آلودگی",
-   "id": "l-vervuiling"
-  },
-  {
-   "lemma": "opwarming",
-   "pos": "noun",
-   "article": "de",
-   "en": "warming",
-   "example": {
-    "nl": "De opwarming van de aarde gaat door.",
-    "en": "Global warming continues."
-   },
-   "fa": "گرم شدن",
-   "id": "l-opwarming"
-  },
-  {
-   "lemma": "isoleren",
-   "pos": "verb",
-   "verb": {
-    "present3": "isoleert",
-    "pastSg": "isoleerde",
-    "pastPl": "isoleerden",
-    "participle": "geïsoleerd",
-    "aux": "hebben",
-    "irregular": false
-   },
-   "en": "to insulate",
-   "example": {
-    "nl": "We hebben het dak laten isoleren.",
-    "en": "We had the roof insulated."
-   },
-   "fa": "عایق‌کاری کردن",
-   "id": "l-isoleren"
-  },
-  {
-   "lemma": "verwarmen",
-   "pos": "verb",
-   "verb": {
-    "present3": "verwarmt",
-    "pastSg": "verwarmde",
-    "pastPl": "verwarmden",
-    "participle": "verwarmd",
-    "aux": "hebben",
-    "irregular": false
-   },
-   "en": "to heat",
-   "example": {
-    "nl": "Een warmtepomp kan het hele huis verwarmen.",
-    "en": "A heat pump can heat the whole house."
-   },
-   "fa": "گرم کردن",
-   "id": "l-verwarmen"
-  },
-  {
-   "lemma": "milieuvriendelijk",
-   "pos": "adj",
-   "en": "environmentally friendly",
-   "example": {
-    "nl": "Fietsen is milieuvriendelijk.",
-    "en": "Cycling is environmentally friendly."
-   },
-   "fa": "دوستدار محیط زیست",
-   "id": "l-milieuvriendelijk"
-  },
-  {
-   "lemma": "duurzaamheid",
-   "pos": "noun",
-   "article": "de",
-   "en": "sustainability",
-   "example": {
-    "nl": "Duurzaamheid is een belangrijk onderwerp op school.",
-    "en": "Sustainability is an important topic at school."
-   },
-   "fa": "پایداری",
-   "id": "l-duurzaamheid"
-  },
-  {
-   "lemma": "klimaat",
-   "pos": "noun",
-   "article": "het",
-   "en": "climate",
-   "example": {
-    "nl": "Het klimaat verandert.",
-    "en": "The climate is changing."
-   },
-   "plural": "klimaten",
-   "fa": "اقلیم",
-   "id": "l-klimaat"
-  },
-  {
-   "lemma": "klimaatverandering",
-   "pos": "noun",
-   "article": "de",
-   "en": "climate change",
-   "example": {
-    "nl": "Door klimaatverandering zijn de zomers heter.",
-    "en": "Because of climate change the summers are hotter."
-   },
-   "fa": "تغییر اقلیم",
-   "id": "l-klimaatverandering"
-  },
-  {
-   "lemma": "zonnepaneel",
-   "pos": "noun",
-   "article": "het",
-   "en": "solar panel",
-   "example": {
-    "nl": "Op ons dak liggen zonnepanelen.",
-    "en": "There are solar panels on our roof."
-   },
-   "plural": "zonnepanelen",
-   "fa": "پنل خورشیدی",
-   "id": "l-zonnepaneel"
-  },
-  {
-   "lemma": "warmtepomp",
-   "pos": "noun",
-   "article": "de",
-   "en": "heat pump",
-   "example": {
-    "nl": "Een warmtepomp is duur, maar zuinig.",
-    "en": "A heat pump is expensive but economical."
-   },
-   "plural": "warmtepompen",
-   "fa": "پمپ حرارتی",
-   "id": "l-warmtepomp"
-  },
-  {
-   "lemma": "isolatie",
-   "pos": "noun",
-   "article": "de",
-   "en": "insulation",
-   "example": {
-    "nl": "Goede isolatie bespaart energie.",
-    "en": "Good insulation saves energy."
-   },
-   "fa": "عایق‌کاری",
-   "id": "l-isolatie"
-  },
-  {
-   "lemma": "gas",
-   "pos": "noun",
-   "article": "het",
-   "en": "gas",
-   "example": {
-    "nl": "Onze wijk gaat van het gas af.",
-    "en": "Our neighbourhood is going gas-free."
-   },
-   "plural": "gassen",
-   "fa": "گاز",
-   "id": "l-gas"
-  },
-  {
-   "lemma": "energierekening",
-   "pos": "noun",
-   "article": "de",
-   "en": "energy bill",
-   "example": {
-    "nl": "Onze energierekening is flink gestegen.",
-    "en": "Our energy bill has risen considerably."
-   },
-   "plural": "energierekeningen",
-   "fa": "قبض انرژی",
-   "id": "l-energierekening"
-  },
-  {
-   "lemma": "subsidie",
-   "pos": "noun",
-   "article": "de",
-   "en": "subsidy, grant",
-   "example": {
-    "nl": "Je kunt subsidie aanvragen voor isolatie.",
-    "en": "You can apply for a subsidy for insulation."
-   },
-   "plural": "subsidies",
-   "fa": "یارانه",
-   "id": "l-subsidie"
-  },
-  {
-   "lemma": "afval",
-   "pos": "noun",
-   "article": "het",
-   "en": "waste",
-   "example": {
-    "nl": "Wij scheiden ons afval.",
-    "en": "We separate our waste."
-   },
-   "fa": "زباله",
-   "id": "l-afval"
-  },
-  {
-   "lemma": "dijk",
-   "pos": "noun",
-   "article": "de",
-   "en": "dike",
-   "example": {
-    "nl": "De dijken worden verhoogd.",
-    "en": "The dikes are being raised."
-   },
-   "plural": "dijken",
-   "fa": "سد، خاکریز",
-   "id": "l-dijk"
-  },
-  {
-   "lemma": "overstroming",
-   "pos": "noun",
-   "article": "de",
-   "en": "flood",
-   "example": {
-    "nl": "Na veel regen was er een overstroming.",
-    "en": "After a lot of rain there was a flood."
-   },
-   "plural": "overstromingen",
-   "fa": "سیل",
-   "id": "l-overstroming"
-  },
-  {
-   "lemma": "droogte",
-   "pos": "noun",
-   "article": "de",
-   "en": "drought",
-   "example": {
-    "nl": "Door de droogte staat het water laag.",
-    "en": "Because of the drought the water is low."
-   },
-   "fa": "خشکسالی",
-   "id": "l-droogte"
-  },
-  {
-   "lemma": "overheid",
-   "pos": "noun",
-   "article": "de",
-   "en": "government, authorities",
-   "example": {
-    "nl": "De overheid wil minder uitstoot.",
-    "en": "The government wants lower emissions."
-   },
-   "plural": "overheden",
-   "fa": "دولت",
-   "id": "l-overheid"
-  },
-  {
-   "lemma": "besparen",
-   "pos": "verb",
-   "verb": {
-    "present3": "bespaart",
-    "pastSg": "bespaarde",
-    "pastPl": "bespaarden",
-    "participle": "bespaard",
-    "aux": "hebben",
-    "irregular": false
-   },
-   "en": "to save (energy, money)",
-   "example": {
-    "nl": "Met isolatie bespaar je veel geld.",
-    "en": "With insulation you save a lot of money."
-   },
-   "fa": "صرفه‌جویی کردن",
-   "id": "l-besparen"
-  },
-  {
-   "lemma": "verbruiken",
-   "pos": "verb",
-   "verb": {
-    "present3": "verbruikt",
-    "pastSg": "verbruikte",
-    "pastPl": "verbruikten",
-    "participle": "verbruikt",
-    "aux": "hebben",
-    "irregular": false
-   },
-   "en": "to consume (energy)",
-   "example": {
-    "nl": "Deze koelkast verbruikt weinig stroom.",
-    "en": "This fridge uses little electricity."
-   },
-   "fa": "مصرف کردن",
-   "id": "l-verbruiken"
-  },
-  {
-   "lemma": "scheiden",
-   "pos": "verb",
-   "verb": {
-    "present3": "scheidt",
-    "pastSg": "scheidde",
-    "pastPl": "scheidden",
-    "participle": "gescheiden",
-    "aux": "hebben/zijn",
-    "irregular": true
-   },
-   "en": "to separate; to divorce",
-   "example": {
-    "nl": "In Nederland scheiden we plastic en papier.",
-    "en": "In the Netherlands we separate plastic and paper."
-   },
-   "fa": "جدا کردن",
-   "id": "l-scheiden"
-  },
-  {
-   "lemma": "stijgen",
-   "pos": "verb",
-   "verb": {
-    "present3": "stijgt",
-    "pastSg": "steeg",
-    "pastPl": "stegen",
-    "participle": "gestegen",
-    "aux": "zijn",
-    "irregular": true
-   },
-   "en": "to rise",
-   "example": {
-    "nl": "De prijzen zijn gestegen.",
-    "en": "Prices have risen."
-   },
-   "fa": "بالا رفتن",
-   "id": "l-stijgen"
-  },
-  {
-   "lemma": "dalen",
-   "pos": "verb",
-   "verb": {
-    "present3": "daalt",
-    "pastSg": "daalde",
-    "pastPl": "daalden",
-    "participle": "gedaald",
-    "aux": "zijn",
-    "irregular": false
-   },
-   "en": "to fall, drop",
-   "example": {
-    "nl": "Het gasverbruik is gedaald.",
-    "en": "Gas consumption has fallen."
-   },
-   "fa": "پایین آمدن",
-   "id": "l-dalen"
-  },
-  {
-   "lemma": "aanleggen",
-   "pos": "verb",
-   "verb": {
-    "present3": "legt aan",
-    "pastSg": "legde aan",
-    "pastPl": "legden aan",
-    "participle": "aangelegd",
-    "aux": "hebben",
-    "irregular": false,
-    "separablePrefix": "aan"
-   },
-   "en": "to install, construct",
-   "example": {
-    "nl": "Er worden nieuwe leidingen aangelegd.",
-    "en": "New pipes are being laid."
-   },
-   "fa": "احداث کردن",
-   "id": "l-aanleggen"
-  },
-  {
-   "lemma": "afschaffen",
-   "pos": "verb",
-   "verb": {
-    "present3": "schaft af",
-    "pastSg": "schafte af",
-    "pastPl": "schaften af",
-    "participle": "afgeschaft",
-    "aux": "hebben",
-    "irregular": false,
-    "separablePrefix": "af"
-   },
-   "en": "to abolish",
-   "example": {
-    "nl": "De regeling wordt afgeschaft.",
-    "en": "The scheme is being abolished."
-   },
-   "fa": "لغو کردن",
-   "id": "l-afschaffen"
-  },
-  {
-   "lemma": "beschermen",
-   "pos": "verb",
-   "verb": {
-    "present3": "beschermt",
-    "pastSg": "beschermde",
-    "pastPl": "beschermden",
-    "participle": "beschermd",
-    "aux": "hebben",
-    "irregular": false
-   },
-   "en": "to protect",
-   "example": {
-    "nl": "Dijken beschermen ons tegen het water.",
-    "en": "Dikes protect us against the water."
-   },
-   "fa": "محافظت کردن",
-   "id": "l-beschermen"
-  },
-  {
-   "lemma": "blijken",
-   "pos": "verb",
-   "verb": {
-    "present3": "blijkt",
-    "pastSg": "bleek",
-    "pastPl": "bleken",
-    "participle": "gebleken",
-    "aux": "zijn",
-    "irregular": true
-   },
-   "en": "to turn out, appear",
-   "example": {
-    "nl": "Het blijkt goedkoper dan we dachten.",
-    "en": "It turns out cheaper than we thought."
-   },
-   "fa": "معلوم شدن",
-   "id": "l-blijken"
-  },
-  {
-   "lemma": "duurzaam",
-   "pos": "adj",
-   "en": "sustainable",
-   "example": {
-    "nl": "We willen duurzaam wonen.",
-    "en": "We want to live sustainably."
-   },
-   "fa": "پایدار",
-   "id": "l-duurzaam"
-  },
-  {
-   "lemma": "zuinig",
-   "pos": "adj",
-   "en": "economical, frugal",
-   "example": {
-    "nl": "Een zuinige auto is beter voor het milieu.",
-    "en": "An economical car is better for the environment."
-   },
-   "fa": "کم‌مصرف",
-   "id": "l-zuinig"
-  },
-  {
-   "lemma": "aardgasvrij",
-   "pos": "adj",
-   "en": "free of natural gas",
-   "example": {
-    "nl": "De wijk wordt aardgasvrij.",
-    "en": "The neighbourhood is becoming gas-free."
-   },
-   "id": "l-aardgasvrij"
-  },
-  {
-   "lemma": "milieu",
-   "pos": "noun",
-   "article": "het",
-   "en": "environment",
-   "example": {
-    "nl": "Vliegen is slecht voor het milieu.",
-    "en": "Flying is bad for the environment."
-   },
-   "fa": "محیط زیست",
-   "id": "l-milieu"
-  },
-  {
-   "lemma": "volgens",
-   "pos": "adv",
-   "en": "according to",
-   "example": {
-    "nl": "Volgens de krant stijgt de zeespiegel.",
-    "en": "According to the paper the sea level is rising."
-   },
-   "fa": "طبق",
-   "id": "l-volgens"
-  },
-  {
-   "lemma": "nou eenmaal",
-   "pos": "adv",
-   "en": "just (the way it is)",
-   "example": {
-    "nl": "Zo is het nou eenmaal.",
-    "en": "That is just how it is."
-   },
-   "id": "l-nou-eenmaal"
-  },
-  {
-   "lemma": "aan de ene kant",
-   "pos": "phrase",
-   "en": "on the one hand",
-   "example": {
-    "nl": "Aan de ene kant is het goed, aan de andere kant is het duur.",
-    "en": "On the one hand it is good, on the other it is expensive."
-   },
-   "fa": "از یک طرف",
-   "id": "l-aan-de-ene-kant"
-  }
- ],
- "grammar": [
-  {
-   "id": "g-particles",
-   "tag": "modalParticles",
-   "title": "Modal particles: toch, maar, wel, eens, nou, hoor",
-   "explanation": "Particles do not change the facts; they change the **tone**. They usually stand in the middle of the sentence, after the verb and pronouns, before the rest: *Dat is **toch** logisch?*\n\n- *toch* – asks for agreement or shows surprise: *Jij scheidt **toch** ook je afval?*\n- *maar* – softens advice or permission: *Probeer het **maar**.*\n- *wel* – contrasts with a negative or reassures: *Het is **wel** duur.* / *Dat valt **wel** mee.*\n- *eens* / *eens even* – makes a request casual: *Kijk **eens**.*\n- *nou* – impatience or emphasis: *Kom **nou**!*\n- *hoor* – at the end, friendly reassurance: *Het is niet moeilijk, **hoor**.*\n- *gewoon* – \"simply\": *Je kunt **gewoon** bellen.*\n\nParticles often combine: *Kom **toch eens even** kijken.* They are usually unstressed. Leaving them out is never wrong, but then you may sound abrupt, especially in a request: *Geef hier* versus *Geef **even** hier*.",
-   "examples": [
+  "id": "u31",
+  "number": 31,
+  "level": "B1",
+  "title": "Current affairs and sustainability",
+  "titleNl": "Actualiteit en duurzaamheid",
+  "scenario": "Ali and Marieke discuss the plan to make their neighbourhood gas-free.",
+  "canDo": [
     {
-     "nl": "Kom maar binnen, hoor.",
-     "en": "Do come in."
+      "id": "cd-1",
+      "skill": "speaking",
+      "text": "Can give and defend an opinion on a local or social topic."
     },
     {
-     "nl": "Je weet toch wel dat we van het gas af gaan?",
-     "en": "Surely you know we are going gas-free?"
+      "id": "cd-2",
+      "skill": "listening",
+      "text": "Can follow short news items and understand the main decision."
     },
     {
-     "nl": "Kijk eens even naar deze rekening.",
-     "en": "Just have a look at this bill."
+      "id": "cd-3",
+      "skill": "reading",
+      "text": "Can understand a news article and a letter to the editor, including opinions."
     },
     {
-     "nl": "Zo erg is het nou ook weer niet.",
-     "en": "It is not that bad, really."
+      "id": "cd-4",
+      "skill": "writing",
+      "text": "Can write a structured opinion letter with arguments and a conclusion."
+    },
+    {
+      "id": "cd-5",
+      "skill": "grammar",
+      "text": "Can use the passive and modal particles naturally."
     }
-   ],
-   "commonErrors": [
-    {
-     "wrong": "Toch je scheidt je afval?",
-     "right": "Je scheidt toch je afval?",
-     "why": "Toch as a particle goes in the middle of the sentence."
-    },
-    {
-     "wrong": "Ga zitten maar.",
-     "right": "Ga maar zitten.",
-     "why": "The particle stands before the final infinitive."
-    }
-   ],
-   "fa": "Persian uses حالا, دیگه and که to colour a sentence in a similar way: particles soften or emphasise without changing the meaning."
-  },
-  {
-   "id": "g-passive-news",
-   "tag": "passive",
-   "title": "The passive in news texts: wordt, werd, is … gedaan",
-   "explanation": "News texts often say what happens, not who does it. The passive uses *worden* + past participle: *Er **worden** nieuwe leidingen **aangelegd**.* The doer, if mentioned, follows *door*: *De wijk wordt door de gemeente aardgasvrij gemaakt.*\n\n**Tenses:** present *wordt/worden*; simple past *werd/werden*; perfect **is/zijn** + participle, without *geworden*: *Het statiegeld **is ingevoerd**.* Past perfect: *was ingevoerd*. With a modal: *moet worden verminderd* or *verminderd moet worden*.\n\n*Er* often starts a passive sentence without a definite subject: *Er wordt veel over gepraat.* The thing that receives the action becomes the subject, and the verb agrees with it: *De dijk wordt verhoogd; de dijken worden verhoogd.*",
-   "examples": [
-    {
-     "nl": "De dijken worden verhoogd.",
-     "en": "The dikes are being raised."
-    },
-    {
-     "nl": "Vorig jaar werd de wijk aardgasvrij gemaakt.",
-     "en": "Last year the neighbourhood was made gas-free."
-    },
-    {
-     "nl": "Er is een nieuwe maatregel ingevoerd.",
-     "en": "A new measure has been introduced."
-    },
-    {
-     "nl": "Het afval moet beter gescheiden worden.",
-     "en": "Waste has to be separated better."
-    }
-   ],
-   "commonErrors": [
-    {
-     "wrong": "De regeling is afgeschaft geworden.",
-     "right": "De regeling is afgeschaft.",
-     "why": "In the perfect passive, leave out geworden."
-    },
-    {
-     "wrong": "Er worden een nieuwe leiding aangelegd.",
-     "right": "Er wordt een nieuwe leiding aangelegd.",
-     "why": "The verb agrees with the singular subject."
-    }
-   ]
-  }
- ],
- "dialogue": {
-  "id": "d-main",
-  "title": "A neighbourhood without gas",
-  "setting": "Ali and Marieke talk about the information evening on making the neighbourhood gas-free.",
-  "speakers": [
-   {
-    "name": "Marieke",
-    "role": "neighbour",
-    "voice": "female"
-   },
-   {
-    "name": "Ali",
-    "role": "neighbour",
-    "voice": "male"
-   }
   ],
-  "lines": [
-   {
-    "speaker": "Marieke",
-    "nl": "Heb je die brief van de gemeente al gelezen? Onze wijk gaat van het gas af.",
-    "en": "Have you read that letter from the council? Our neighbourhood is going gas-free."
-   },
-   {
-    "speaker": "Ali",
-    "nl": "Ja, gisteravond. Er worden volgend jaar nieuwe leidingen aangelegd.",
-    "en": "Yes, last night. New pipes are being laid next year."
-   },
-   {
-    "speaker": "Marieke",
-    "nl": "Ik vind het allemaal wel snel gaan, hoor. Mijn cv-ketel is nog maar vijf jaar oud.",
-    "en": "I think it is all going rather fast, you know. My boiler is only five years old."
-   },
-   {
-    "speaker": "Ali",
-    "nl": "Dat snap ik. Maar volgens de brief hoef je niet meteen over te stappen.",
-    "en": "I understand. But according to the letter you do not have to switch immediately."
-   },
-   {
-    "speaker": "Marieke",
-    "nl": "Toch kost zo'n warmtepomp een fortuin. Wie gaat dat betalen?",
-    "en": "Still, such a heat pump costs a fortune. Who is going to pay for that?"
-   },
-   {
-    "speaker": "Ali",
-    "nl": "Je kunt subsidie aanvragen. En met goede isolatie verbruik je veel minder energie.",
-    "en": "You can apply for a subsidy. And with good insulation you use much less energy."
-   },
-   {
-    "speaker": "Marieke",
-    "nl": "Aan de ene kant is dat natuurlijk fijn. Aan de andere kant zit ik dan weken in de rommel.",
-    "en": "On the one hand that is nice of course. On the other hand I will be living in a mess for weeks."
-   },
-   {
-    "speaker": "Ali",
-    "nl": "Kom maar eens bij ons kijken. Wij hebben vorig jaar het dak laten isoleren.",
-    "en": "Come and have a look at ours. We had the roof insulated last year."
-   },
-   {
-    "speaker": "Marieke",
-    "nl": "O ja? En merken jullie dat nou echt?",
-    "en": "Really? And do you actually notice it?"
-   },
-   {
-    "speaker": "Ali",
-    "nl": "Zeker. Onze energierekening is flink gedaald.",
-    "en": "Certainly. Our energy bill has dropped considerably."
-   },
-   {
-    "speaker": "Marieke",
-    "nl": "Dat had ik niet verwacht. Ik dacht dat het allemaal onzin was.",
-    "en": "I had not expected that. I thought it was all nonsense."
-   },
-   {
-    "speaker": "Ali",
-    "nl": "Volgende week is er een bewonersavond. Ga je mee? Dan kun je al je vragen stellen.",
-    "en": "Next week there is a residents' evening. Are you coming? Then you can ask all your questions."
-   },
-   {
-    "speaker": "Marieke",
-    "nl": "Nou, vooruit dan maar. Als er tenminste koffie is.",
-    "en": "Oh all right then. At least if there is coffee."
-   },
-   {
-    "speaker": "Ali",
-    "nl": "Die is er vast wel. En ik neem baklava mee.",
-    "en": "There is bound to be. And I will bring baklava."
-   }
+  "lexicon": [
+    {
+      "lemma": "zeespiegel",
+      "pos": "noun",
+      "article": "de",
+      "en": "sea level",
+      "example": {
+        "nl": "De zeespiegel stijgt langzaam.",
+        "en": "The sea level is slowly rising."
+      },
+      "fa": "سطح دریا",
+      "id": "l-zeespiegel"
+    },
+    {
+      "lemma": "leiding",
+      "pos": "noun",
+      "article": "de",
+      "en": "pipe, line",
+      "example": {
+        "nl": "Onder de straat liggen oude leidingen.",
+        "en": "There are old pipes under the street."
+      },
+      "plural": "leidingen",
+      "fa": "لوله",
+      "id": "l-leiding"
+    },
+    {
+      "lemma": "stroom",
+      "pos": "noun",
+      "article": "de",
+      "en": "electricity; stream",
+      "example": {
+        "nl": "De stroom is dit jaar goedkoper.",
+        "en": "Electricity is cheaper this year."
+      },
+      "fa": "برق",
+      "id": "l-stroom"
+    },
+    {
+      "lemma": "vervuiling",
+      "pos": "noun",
+      "article": "de",
+      "en": "pollution",
+      "example": {
+        "nl": "De vervuiling in de rivier neemt af.",
+        "en": "The pollution in the river is decreasing."
+      },
+      "fa": "آلودگی",
+      "id": "l-vervuiling"
+    },
+    {
+      "lemma": "opwarming",
+      "pos": "noun",
+      "article": "de",
+      "en": "warming",
+      "example": {
+        "nl": "De opwarming van de aarde gaat door.",
+        "en": "Global warming continues."
+      },
+      "fa": "گرم شدن",
+      "id": "l-opwarming"
+    },
+    {
+      "lemma": "isoleren",
+      "pos": "verb",
+      "verb": {
+        "present3": "isoleert",
+        "pastSg": "isoleerde",
+        "pastPl": "isoleerden",
+        "participle": "geïsoleerd",
+        "aux": "hebben",
+        "irregular": false
+      },
+      "en": "to insulate",
+      "example": {
+        "nl": "We hebben het dak laten isoleren.",
+        "en": "We had the roof insulated."
+      },
+      "fa": "عایق‌کاری کردن",
+      "id": "l-isoleren"
+    },
+    {
+      "lemma": "verwarmen",
+      "pos": "verb",
+      "verb": {
+        "present3": "verwarmt",
+        "pastSg": "verwarmde",
+        "pastPl": "verwarmden",
+        "participle": "verwarmd",
+        "aux": "hebben",
+        "irregular": false
+      },
+      "en": "to heat",
+      "example": {
+        "nl": "Een warmtepomp kan het hele huis verwarmen.",
+        "en": "A heat pump can heat the whole house."
+      },
+      "fa": "گرم کردن",
+      "id": "l-verwarmen"
+    },
+    {
+      "lemma": "milieuvriendelijk",
+      "pos": "adj",
+      "en": "environmentally friendly",
+      "example": {
+        "nl": "Fietsen is milieuvriendelijk.",
+        "en": "Cycling is environmentally friendly."
+      },
+      "fa": "دوستدار محیط زیست",
+      "id": "l-milieuvriendelijk"
+    },
+    {
+      "lemma": "duurzaamheid",
+      "pos": "noun",
+      "article": "de",
+      "en": "sustainability",
+      "example": {
+        "nl": "Duurzaamheid is een belangrijk onderwerp op school.",
+        "en": "Sustainability is an important topic at school."
+      },
+      "fa": "پایداری",
+      "id": "l-duurzaamheid"
+    },
+    {
+      "lemma": "klimaat",
+      "pos": "noun",
+      "article": "het",
+      "en": "climate",
+      "example": {
+        "nl": "Het klimaat verandert.",
+        "en": "The climate is changing."
+      },
+      "plural": "klimaten",
+      "fa": "اقلیم",
+      "id": "l-klimaat"
+    },
+    {
+      "lemma": "klimaatverandering",
+      "pos": "noun",
+      "article": "de",
+      "en": "climate change",
+      "example": {
+        "nl": "Door klimaatverandering zijn de zomers heter.",
+        "en": "Because of climate change the summers are hotter."
+      },
+      "fa": "تغییر اقلیم",
+      "id": "l-klimaatverandering"
+    },
+    {
+      "lemma": "zonnepaneel",
+      "pos": "noun",
+      "article": "het",
+      "en": "solar panel",
+      "example": {
+        "nl": "Op ons dak liggen zonnepanelen.",
+        "en": "There are solar panels on our roof."
+      },
+      "plural": "zonnepanelen",
+      "fa": "پنل خورشیدی",
+      "id": "l-zonnepaneel"
+    },
+    {
+      "lemma": "warmtepomp",
+      "pos": "noun",
+      "article": "de",
+      "en": "heat pump",
+      "example": {
+        "nl": "Een warmtepomp is duur, maar zuinig.",
+        "en": "A heat pump is expensive but economical."
+      },
+      "plural": "warmtepompen",
+      "fa": "پمپ حرارتی",
+      "id": "l-warmtepomp"
+    },
+    {
+      "lemma": "isolatie",
+      "pos": "noun",
+      "article": "de",
+      "en": "insulation",
+      "example": {
+        "nl": "Goede isolatie bespaart energie.",
+        "en": "Good insulation saves energy."
+      },
+      "fa": "عایق‌کاری",
+      "id": "l-isolatie"
+    },
+    {
+      "lemma": "gas",
+      "pos": "noun",
+      "article": "het",
+      "en": "gas",
+      "example": {
+        "nl": "Onze wijk gaat van het gas af.",
+        "en": "Our neighbourhood is going gas-free."
+      },
+      "plural": "gassen",
+      "fa": "گاز",
+      "id": "l-gas"
+    },
+    {
+      "lemma": "energierekening",
+      "pos": "noun",
+      "article": "de",
+      "en": "energy bill",
+      "example": {
+        "nl": "Onze energierekening is flink gestegen.",
+        "en": "Our energy bill has risen considerably."
+      },
+      "plural": "energierekeningen",
+      "fa": "قبض انرژی",
+      "id": "l-energierekening"
+    },
+    {
+      "lemma": "subsidie",
+      "pos": "noun",
+      "article": "de",
+      "en": "subsidy, grant",
+      "example": {
+        "nl": "Je kunt subsidie aanvragen voor isolatie.",
+        "en": "You can apply for a subsidy for insulation."
+      },
+      "plural": "subsidies",
+      "fa": "یارانه",
+      "id": "l-subsidie"
+    },
+    {
+      "lemma": "afval",
+      "pos": "noun",
+      "article": "het",
+      "en": "waste",
+      "example": {
+        "nl": "Wij scheiden ons afval.",
+        "en": "We separate our waste."
+      },
+      "fa": "زباله",
+      "id": "l-afval"
+    },
+    {
+      "lemma": "dijk",
+      "pos": "noun",
+      "article": "de",
+      "en": "dike",
+      "example": {
+        "nl": "De dijken worden verhoogd.",
+        "en": "The dikes are being raised."
+      },
+      "plural": "dijken",
+      "fa": "سد، خاکریز",
+      "id": "l-dijk"
+    },
+    {
+      "lemma": "overstroming",
+      "pos": "noun",
+      "article": "de",
+      "en": "flood",
+      "example": {
+        "nl": "Na veel regen was er een overstroming.",
+        "en": "After a lot of rain there was a flood."
+      },
+      "plural": "overstromingen",
+      "fa": "سیل",
+      "id": "l-overstroming"
+    },
+    {
+      "lemma": "droogte",
+      "pos": "noun",
+      "article": "de",
+      "en": "drought",
+      "example": {
+        "nl": "Door de droogte staat het water laag.",
+        "en": "Because of the drought the water is low."
+      },
+      "fa": "خشکسالی",
+      "id": "l-droogte"
+    },
+    {
+      "lemma": "overheid",
+      "pos": "noun",
+      "article": "de",
+      "en": "government, authorities",
+      "example": {
+        "nl": "De overheid wil minder uitstoot.",
+        "en": "The government wants lower emissions."
+      },
+      "plural": "overheden",
+      "fa": "دولت",
+      "id": "l-overheid"
+    },
+    {
+      "lemma": "besparen",
+      "pos": "verb",
+      "verb": {
+        "present3": "bespaart",
+        "pastSg": "bespaarde",
+        "pastPl": "bespaarden",
+        "participle": "bespaard",
+        "aux": "hebben",
+        "irregular": false
+      },
+      "en": "to save (energy, money)",
+      "example": {
+        "nl": "Met isolatie bespaar je veel geld.",
+        "en": "With insulation you save a lot of money."
+      },
+      "fa": "صرفه‌جویی کردن",
+      "id": "l-besparen"
+    },
+    {
+      "lemma": "verbruiken",
+      "pos": "verb",
+      "verb": {
+        "present3": "verbruikt",
+        "pastSg": "verbruikte",
+        "pastPl": "verbruikten",
+        "participle": "verbruikt",
+        "aux": "hebben",
+        "irregular": false
+      },
+      "en": "to consume (energy)",
+      "example": {
+        "nl": "Deze koelkast verbruikt weinig stroom.",
+        "en": "This fridge uses little electricity."
+      },
+      "fa": "مصرف کردن",
+      "id": "l-verbruiken"
+    },
+    {
+      "lemma": "scheiden",
+      "pos": "verb",
+      "verb": {
+        "present3": "scheidt",
+        "pastSg": "scheidde",
+        "pastPl": "scheidden",
+        "participle": "gescheiden",
+        "aux": "hebben/zijn",
+        "irregular": true
+      },
+      "en": "to separate; to divorce",
+      "example": {
+        "nl": "In Nederland scheiden we plastic en papier.",
+        "en": "In the Netherlands we separate plastic and paper."
+      },
+      "fa": "جدا کردن",
+      "id": "l-scheiden"
+    },
+    {
+      "lemma": "stijgen",
+      "pos": "verb",
+      "verb": {
+        "present3": "stijgt",
+        "pastSg": "steeg",
+        "pastPl": "stegen",
+        "participle": "gestegen",
+        "aux": "zijn",
+        "irregular": true
+      },
+      "en": "to rise",
+      "example": {
+        "nl": "De prijzen zijn gestegen.",
+        "en": "Prices have risen."
+      },
+      "fa": "بالا رفتن",
+      "id": "l-stijgen"
+    },
+    {
+      "lemma": "dalen",
+      "pos": "verb",
+      "verb": {
+        "present3": "daalt",
+        "pastSg": "daalde",
+        "pastPl": "daalden",
+        "participle": "gedaald",
+        "aux": "zijn",
+        "irregular": false
+      },
+      "en": "to fall, drop",
+      "example": {
+        "nl": "Het gasverbruik is gedaald.",
+        "en": "Gas consumption has fallen."
+      },
+      "fa": "پایین آمدن",
+      "id": "l-dalen"
+    },
+    {
+      "lemma": "aanleggen",
+      "pos": "verb",
+      "verb": {
+        "present3": "legt aan",
+        "pastSg": "legde aan",
+        "pastPl": "legden aan",
+        "participle": "aangelegd",
+        "aux": "hebben",
+        "irregular": false,
+        "separablePrefix": "aan"
+      },
+      "en": "to install, construct",
+      "example": {
+        "nl": "Er worden nieuwe leidingen aangelegd.",
+        "en": "New pipes are being laid."
+      },
+      "fa": "احداث کردن",
+      "id": "l-aanleggen"
+    },
+    {
+      "lemma": "afschaffen",
+      "pos": "verb",
+      "verb": {
+        "present3": "schaft af",
+        "pastSg": "schafte af",
+        "pastPl": "schaften af",
+        "participle": "afgeschaft",
+        "aux": "hebben",
+        "irregular": false,
+        "separablePrefix": "af"
+      },
+      "en": "to abolish",
+      "example": {
+        "nl": "De regeling wordt afgeschaft.",
+        "en": "The scheme is being abolished."
+      },
+      "fa": "لغو کردن",
+      "id": "l-afschaffen"
+    },
+    {
+      "lemma": "beschermen",
+      "pos": "verb",
+      "verb": {
+        "present3": "beschermt",
+        "pastSg": "beschermde",
+        "pastPl": "beschermden",
+        "participle": "beschermd",
+        "aux": "hebben",
+        "irregular": false
+      },
+      "en": "to protect",
+      "example": {
+        "nl": "Dijken beschermen ons tegen het water.",
+        "en": "Dikes protect us against the water."
+      },
+      "fa": "محافظت کردن",
+      "id": "l-beschermen"
+    },
+    {
+      "lemma": "blijken",
+      "pos": "verb",
+      "verb": {
+        "present3": "blijkt",
+        "pastSg": "bleek",
+        "pastPl": "bleken",
+        "participle": "gebleken",
+        "aux": "zijn",
+        "irregular": true
+      },
+      "en": "to turn out, appear",
+      "example": {
+        "nl": "Het blijkt goedkoper dan we dachten.",
+        "en": "It turns out cheaper than we thought."
+      },
+      "fa": "معلوم شدن",
+      "id": "l-blijken"
+    },
+    {
+      "lemma": "duurzaam",
+      "pos": "adj",
+      "en": "sustainable",
+      "example": {
+        "nl": "We willen duurzaam wonen.",
+        "en": "We want to live sustainably."
+      },
+      "fa": "پایدار",
+      "id": "l-duurzaam"
+    },
+    {
+      "lemma": "zuinig",
+      "pos": "adj",
+      "en": "economical, frugal",
+      "example": {
+        "nl": "Een zuinige auto is beter voor het milieu.",
+        "en": "An economical car is better for the environment."
+      },
+      "fa": "کم‌مصرف",
+      "id": "l-zuinig"
+    },
+    {
+      "lemma": "aardgasvrij",
+      "pos": "adj",
+      "en": "free of natural gas",
+      "example": {
+        "nl": "De wijk wordt aardgasvrij.",
+        "en": "The neighbourhood is becoming gas-free."
+      },
+      "id": "l-aardgasvrij"
+    },
+    {
+      "lemma": "milieu",
+      "pos": "noun",
+      "article": "het",
+      "en": "environment",
+      "example": {
+        "nl": "Vliegen is slecht voor het milieu.",
+        "en": "Flying is bad for the environment."
+      },
+      "fa": "محیط زیست",
+      "id": "l-milieu"
+    },
+    {
+      "lemma": "volgens",
+      "pos": "adv",
+      "en": "according to",
+      "example": {
+        "nl": "Volgens de krant stijgt de zeespiegel.",
+        "en": "According to the paper the sea level is rising."
+      },
+      "fa": "طبق",
+      "id": "l-volgens"
+    },
+    {
+      "lemma": "nou eenmaal",
+      "pos": "adv",
+      "en": "just (the way it is)",
+      "example": {
+        "nl": "Zo is het nou eenmaal.",
+        "en": "That is just how it is."
+      },
+      "id": "l-nou-eenmaal"
+    },
+    {
+      "lemma": "aan de ene kant",
+      "pos": "phrase",
+      "en": "on the one hand",
+      "example": {
+        "nl": "Aan de ene kant is het goed, aan de andere kant is het duur.",
+        "en": "On the one hand it is good, on the other it is expensive."
+      },
+      "fa": "از یک طرف",
+      "id": "l-aan-de-ene-kant"
+    }
   ],
-  "questions": [
-   {
-    "id": "qd1",
-    "question": "Why is Marieke not keen?",
-    "options": [
-     "She does not believe in the climate at all",
-     "She is moving soon",
-     "Her boiler is fairly new and a heat pump is expensive",
-     "She already has a heat pump"
-    ],
-    "correct": 2
-   },
-   {
-    "id": "qd2",
-    "question": "What did Ali and Sara do last year?",
-    "options": [
-     "They bought solar panels",
-     "They installed a heat pump",
-     "They moved house",
-     "They had the roof insulated"
-    ],
-    "correct": 3
-   },
-   {
-    "id": "qd3",
-    "question": "What has happened to Ali's energy bill?",
-    "options": [
-     "It has doubled",
-     "It has dropped considerably",
-     "It stayed the same",
-     "He does not know yet"
-    ],
-    "correct": 1
-   },
-   {
-    "id": "qd4",
-    "question": "What does Ali invite Marieke to?",
-    "options": [
-     "A protest",
-     "A shop",
-     "A residents' evening",
-     "A course"
-    ],
-    "correct": 2
-   }
-  ]
- },
- "readings": [
-  {
-   "id": "r-nieuws",
-   "title": "Wijk Lindenhof gaat van het gas",
-   "genre": "article",
-   "text": "Gemeente: eerste huizen over drie jaar aardgasvrij\n\nUTRECHT – De gemeente wil dat de wijk Lindenhof, waar ongeveer 1.200 gezinnen wonen, over een aantal jaren geen aardgas meer gebruikt. Dat werd gisteren bekendgemaakt tijdens een bewonersavond. De eerste werkzaamheden beginnen volgend voorjaar. Dan worden er nieuwe leidingen aangelegd voor een warmtenet: huizen worden verwarmd met warm water dat van buiten de wijk komt.\n\nNiet iedereen is blij. ‘Ik heb net een nieuwe keuken. Gaat die nu kapot?’ vraagt een bewoner. Volgens de wethouder hoeft niemand bang te zijn. In de meeste huizen moeten alleen het fornuis en de cv-ketel vervangen worden. Voor huiseigenaren is er subsidie. Huurders betalen niets extra, want de woningcorporatie regelt de verbouwing.\n\nToch zijn er vragen over de kosten op lange termijn. Uit onderzoek blijkt dat de maandelijkse rekening niet altijd daalt. De gemeente belooft daarom dat het warmtenet niet duurder wordt dan gas. Of dat lukt, weet nog niemand.\n\nVoorstanders zien vooral voordelen. ‘We moeten toch ergens beginnen,’ zegt een moeder van twee kinderen. ‘Als we niets doen, betalen onze kinderen later de prijs.’\n\nWie meer wil weten, kan elke dinsdagmiddag terecht in het buurthuis. Daar staat ook een voorbeeld van een elektrisch fornuis.",
-   "questions": [
+  "grammar": [
     {
-     "id": "qa1",
-     "question": "How will the houses be heated?",
-     "options": [
-      "With solar panels on each roof",
-      "With a heat pump per house",
-      "With hot water from outside the neighbourhood",
-      "With electric heaters"
-     ],
-     "correct": 2
+      "id": "g-particles",
+      "tag": "modalParticles",
+      "title": "Modal particles: toch, maar, wel, eens, nou, hoor",
+      "explanation": "Particles do not change the facts; they change the **tone**. They usually stand in the middle of the sentence, after the verb and pronouns, before the rest: *Dat is **toch** logisch?*\n\n- *toch* – asks for agreement or shows surprise: *Jij scheidt **toch** ook je afval?*\n- *maar* – softens advice or permission: *Probeer het **maar**.*\n- *wel* – contrasts with a negative or reassures: *Het is **wel** duur.* / *Dat valt **wel** mee.*\n- *eens* / *eens even* – makes a request casual: *Kijk **eens**.*\n- *nou* – impatience or emphasis: *Kom **nou**!*\n- *hoor* – at the end, friendly reassurance: *Het is niet moeilijk, **hoor**.*\n- *gewoon* – \"simply\": *Je kunt **gewoon** bellen.*\n\nParticles often combine: *Kom **toch eens even** kijken.* They are usually unstressed. Leaving them out is never wrong, but then you may sound abrupt, especially in a request: *Geef hier* versus *Geef **even** hier*.",
+      "examples": [
+        {
+          "nl": "Kom maar binnen, hoor.",
+          "en": "Do come in."
+        },
+        {
+          "nl": "Je weet toch wel dat we van het gas af gaan?",
+          "en": "Surely you know we are going gas-free?"
+        },
+        {
+          "nl": "Kijk eens even naar deze rekening.",
+          "en": "Just have a look at this bill."
+        },
+        {
+          "nl": "Zo erg is het nou ook weer niet.",
+          "en": "It is not that bad, really."
+        }
+      ],
+      "commonErrors": [
+        {
+          "wrong": "Toch je scheidt je afval?",
+          "right": "Je scheidt toch je afval?",
+          "why": "Toch as a particle goes in the middle of the sentence."
+        },
+        {
+          "wrong": "Ga zitten maar.",
+          "right": "Ga maar zitten.",
+          "why": "The particle stands before the final infinitive."
+        }
+      ],
+      "fa": "Persian uses حالا, دیگه and که to colour a sentence in a similar way: particles soften or emphasise without changing the meaning."
     },
     {
-     "id": "qa2",
-     "question": "What do tenants pay extra?",
-     "options": [
-      "Half of the cost",
-      "Nothing",
-      "The new stove",
-      "The pipes"
-     ],
-     "correct": 1
-    },
-    {
-     "id": "qa3",
-     "question": "What does research show?",
-     "options": [
-      "Gas will always be cheaper",
-      "The monthly bill does not always go down",
-      "Most residents are against it",
-      "Kitchens often get damaged"
-     ],
-     "correct": 1
-    },
-    {
-     "id": "qa4",
-     "question": "What is at the community centre?",
-     "options": [
-      "A new boiler shop",
-      "An example of an electric stove",
-      "A free meal",
-      "A solar panel"
-     ],
-     "correct": 1
+      "id": "g-passive-news",
+      "tag": "passive",
+      "title": "The passive in news texts: wordt, werd, is … gedaan",
+      "explanation": "News texts often say what happens, not who does it. The passive uses *worden* + past participle: *Er **worden** nieuwe leidingen **aangelegd**.* The doer, if mentioned, follows *door*: *De wijk wordt door de gemeente aardgasvrij gemaakt.*\n\n**Tenses:** present *wordt/worden*; simple past *werd/werden*; perfect **is/zijn** + participle, without *geworden*: *Het statiegeld **is ingevoerd**.* Past perfect: *was ingevoerd*. With a modal: *moet worden verminderd* or *moet verminderd worden*.\n\n*Er* often starts a passive sentence without a definite subject: *Er wordt veel over gepraat.* The thing that receives the action becomes the subject, and the verb agrees with it: *De dijk wordt verhoogd; de dijken worden verhoogd.*",
+      "examples": [
+        {
+          "nl": "De dijken worden verhoogd.",
+          "en": "The dikes are being raised."
+        },
+        {
+          "nl": "Vorig jaar werd de wijk aardgasvrij gemaakt.",
+          "en": "Last year the neighbourhood was made gas-free."
+        },
+        {
+          "nl": "Er is een nieuwe maatregel ingevoerd.",
+          "en": "A new measure has been introduced."
+        },
+        {
+          "nl": "Het afval moet beter gescheiden worden.",
+          "en": "Waste has to be separated better."
+        }
+      ],
+      "commonErrors": [
+        {
+          "wrong": "De regeling is afgeschaft geworden.",
+          "right": "De regeling is afgeschaft.",
+          "why": "In the perfect passive, leave out geworden."
+        },
+        {
+          "wrong": "Er worden een nieuwe leiding aangelegd.",
+          "right": "Er wordt een nieuwe leiding aangelegd.",
+          "why": "The verb agrees with the singular subject."
+        }
+      ]
     }
-   ],
-   "glossary": [
-    {
-     "nl": "bekendmaken",
-     "en": "to announce"
-    },
-    {
-     "nl": "de werkzaamheden",
-     "en": "works"
-    },
-    {
-     "nl": "het warmtenet",
-     "en": "district heating network"
-    },
-    {
-     "nl": "de wethouder",
-     "en": "alderman, city councillor"
-    },
-    {
-     "nl": "het fornuis",
-     "en": "stove"
-    },
-    {
-     "nl": "de cv-ketel",
-     "en": "central heating boiler"
-    },
-    {
-     "nl": "de huiseigenaar",
-     "en": "homeowner"
-    },
-    {
-     "nl": "de huurder",
-     "en": "tenant"
-    },
-    {
-     "nl": "de woningcorporatie",
-     "en": "housing association"
-    },
-    {
-     "nl": "de verbouwing",
-     "en": "renovation"
-    },
-    {
-     "nl": "de voorstander",
-     "en": "supporter"
-    },
-    {
-     "nl": "terechtkunnen",
-     "en": "to be able to go (for help)"
-    }
-   ]
-  },
-  {
-   "id": "r-opinie",
-   "title": "Statiegeld: lastig of logisch?",
-   "genre": "letter",
-   "text": "Ingezonden brief\n\nSinds er ook op blikjes statiegeld zit, hoor ik veel geklaag. Je moet ze bewaren, je fietstas zit vol en de machine bij de supermarkt is vaak kapot. Dat klopt allemaal. Toch vind ik het een goede maatregel.\n\nVroeger lag het park bij ons vol met blikjes en flesjes. Nu zie je er bijna geen meer, omdat mensen ze mee terugnemen. Bovendien kan het materiaal opnieuw worden gebruikt, en dat is beter voor het milieu.\n\nNatuurlijk kan het beter. Er zouden meer inleverpunten moeten komen, bijvoorbeeld op stations. Kortom: het systeem is nog niet perfect, maar afschaffen lijkt mij geen goed idee.\n\nH. de Vries, Utrecht",
-   "questions": [
-    {
-     "id": "qb1",
-     "question": "What is the writer's opinion?",
-     "options": [
-      "The deposit is a good measure but it can be improved",
-      "The deposit should be abolished",
-      "There is nothing wrong with the system",
-      "Cans should be banned"
-     ],
-     "correct": 0
-    },
-    {
-     "id": "qb2",
-     "question": "What has changed in the park?",
-     "options": [
-      "There is a new machine",
-      "It has been closed",
-      "There is more litter",
-      "There are hardly any cans or bottles left"
-     ],
-     "correct": 3
-    },
-    {
-     "id": "qb3",
-     "question": "What does the writer propose?",
-     "options": [
-      "A higher deposit",
-      "Only bottles with a deposit",
-      "Fines for people who litter",
-      "More places to return them, for example at stations"
-     ],
-     "correct": 3
-    }
-   ],
-   "glossary": [
-    {
-     "nl": "ingezonden brief",
-     "en": "letter to the editor"
-    },
-    {
-     "nl": "het geklaag",
-     "en": "complaining"
-    },
-    {
-     "nl": "het blikje",
-     "en": "can"
-    },
-    {
-     "nl": "de fietstas",
-     "en": "bike bag"
-    },
-    {
-     "nl": "het inleverpunt",
-     "en": "return point"
-    },
-    {
-     "nl": "opnieuw",
-     "en": "again"
-    }
-   ]
-  }
- ],
- "writing": [
-  {
-   "id": "w-mening",
-   "prompt": "Write a letter to the local paper: should the city centre become car-free?",
-   "promptNl": "Moet het centrum autovrij worden? Schrijf een brief aan de krant met je mening.",
-   "register": "formal",
-   "minWords": 120,
-   "maxWords": 180,
-   "contentPoints": [
-    "State your opinion",
-    "Give at least two arguments with linking words",
-    "Mention one disadvantage and answer it",
-    "Finish with a conclusion (kortom …)"
-   ],
-   "modelAnswer": "Geachte redactie,\n\nIn de krant las ik dat de gemeente het centrum autovrij wil maken. Ik vind dat een goed plan.\n\nTen eerste wordt de lucht schoner, omdat er minder uitstoot is. Bovendien wordt het veiliger voor kinderen en fietsers. Ook voor winkels kan het goed zijn: mensen wandelen rustiger en blijven langer.\n\nEr is natuurlijk een nadeel. Oudere mensen en winkeliers zijn bang dat het centrum slecht bereikbaar wordt. Daarom moeten er goede bussen komen en moet er vlak buiten het centrum geparkeerd kunnen worden.\n\nKortom, als de gemeente dit goed regelt, zijn de voordelen groter dan de nadelen.\n\nMet vriendelijke groet,\nSara",
-   "targetTags": [
-    "passive",
-    "discourse",
-    "conditional"
-   ]
-  }
- ],
- "roleplay": {
-  "id": "rp-buur",
-  "setting": "Your neighbour doubts whether separating waste is useful. Discuss it.",
-  "learnerRole": "Someone who thinks it is useful but understands the problems.",
-  "partnerRole": "A sceptical neighbour.",
-  "goals": [
-   "Give your opinion",
-   "Use a particle to sound friendly",
-   "Give an argument",
-   "Concede a disadvantage"
   ],
-  "script": [
-   {
-    "partner": "Dat afval scheiden heeft toch geen zin?",
-    "partnerEn": "Separating waste is pointless, isn't it?",
-    "expected": [
-     "Volgens mij heeft het wel zin.",
-     "Ik denk toch dat het helpt, hoor."
+  "dialogue": {
+    "id": "d-main",
+    "title": "A neighbourhood without gas",
+    "setting": "Ali and Marieke talk about the information evening on making the neighbourhood gas-free.",
+    "speakers": [
+      {
+        "name": "Marieke",
+        "role": "neighbour",
+        "voice": "female"
+      },
+      {
+        "name": "Ali",
+        "role": "neighbour",
+        "voice": "male"
+      }
     ],
-    "hintEn": "Disagree politely."
-   },
-   {
-    "partner": "Waarom dan? Het gaat toch allemaal op één hoop.",
-    "partnerEn": "Why? It all ends up in one pile anyway.",
-    "expected": [
-     "Dat is niet waar. Papier en glas worden opnieuw gebruikt.",
-     "Nee hoor, veel materiaal wordt opnieuw gebruikt."
+    "lines": [
+      {
+        "speaker": "Marieke",
+        "nl": "Heb je die brief van de gemeente al gelezen? Onze wijk gaat van het gas af.",
+        "en": "Have you read that letter from the council? Our neighbourhood is going gas-free."
+      },
+      {
+        "speaker": "Ali",
+        "nl": "Ja, gisteravond. Er worden volgend jaar nieuwe leidingen aangelegd.",
+        "en": "Yes, last night. New pipes are being laid next year."
+      },
+      {
+        "speaker": "Marieke",
+        "nl": "Ik vind het allemaal wel snel gaan, hoor. Mijn cv-ketel is nog maar vijf jaar oud.",
+        "en": "I think it is all going rather fast, you know. My boiler is only five years old."
+      },
+      {
+        "speaker": "Ali",
+        "nl": "Dat snap ik. Maar volgens de brief hoef je niet meteen over te stappen.",
+        "en": "I understand. But according to the letter you do not have to switch immediately."
+      },
+      {
+        "speaker": "Marieke",
+        "nl": "Toch kost zo'n warmtepomp een fortuin. Wie gaat dat betalen?",
+        "en": "Still, such a heat pump costs a fortune. Who is going to pay for that?"
+      },
+      {
+        "speaker": "Ali",
+        "nl": "Je kunt subsidie aanvragen. En met goede isolatie verbruik je veel minder energie.",
+        "en": "You can apply for a subsidy. And with good insulation you use much less energy."
+      },
+      {
+        "speaker": "Marieke",
+        "nl": "Aan de ene kant is dat natuurlijk fijn. Aan de andere kant zit ik dan weken in de rommel.",
+        "en": "On the one hand that is nice of course. On the other hand I will be living in a mess for weeks."
+      },
+      {
+        "speaker": "Ali",
+        "nl": "Kom maar eens bij ons kijken. Wij hebben vorig jaar het dak laten isoleren.",
+        "en": "Come and have a look at ours. We had the roof insulated last year."
+      },
+      {
+        "speaker": "Marieke",
+        "nl": "O ja? En merken jullie dat nou echt?",
+        "en": "Really? And do you actually notice it?"
+      },
+      {
+        "speaker": "Ali",
+        "nl": "Zeker. Onze energierekening is flink gedaald.",
+        "en": "Certainly. Our energy bill has dropped considerably."
+      },
+      {
+        "speaker": "Marieke",
+        "nl": "Dat had ik niet verwacht. Ik dacht dat het allemaal onzin was.",
+        "en": "I had not expected that. I thought it was all nonsense."
+      },
+      {
+        "speaker": "Ali",
+        "nl": "Volgende week is er een bewonersavond. Ga je mee? Dan kun je al je vragen stellen.",
+        "en": "Next week there is a residents' evening. Are you coming? Then you can ask all your questions."
+      },
+      {
+        "speaker": "Marieke",
+        "nl": "Nou, vooruit dan maar. Als er tenminste koffie is.",
+        "en": "Oh all right then. At least if there is coffee."
+      },
+      {
+        "speaker": "Ali",
+        "nl": "Die is er vast wel. En ik neem baklava mee.",
+        "en": "There is bound to be. And I will bring baklava."
+      }
     ],
-    "hintEn": "Say materials are reused."
-   },
-   {
-    "partner": "Maar het kost zoveel moeite.",
-    "partnerEn": "But it is so much effort.",
-    "expected": [
-     "Aan de ene kant wel, maar je went er snel aan.",
-     "Dat valt wel mee. Je hebt alleen een paar bakken nodig."
-    ],
-    "hintEn": "Concede, then reassure."
-   },
-   {
-    "partner": "En de gemeente doet zelf niks!",
-    "partnerEn": "And the council does nothing itself!",
-    "expected": [
-     "Er worden toch nieuwe containers geplaatst.",
-     "Dat vind ik niet. Er wordt wel veel gedaan."
-    ],
-    "hintEn": "Use a passive sentence."
-   },
-   {
-    "partner": "Hm, misschien heb je gelijk.",
-    "partnerEn": "Hm, maybe you are right.",
-    "expected": [
-     "Probeer het maar eens een maand.",
-     "Kom maar eens bij ons kijken."
-    ],
-    "hintEn": "Invite them to try or look, using maar."
-   }
-  ]
- },
- "exercises": [
-  {
-   "id": "x01",
-   "kind": "gapFill",
-   "skill": "grammar",
-   "tags": [
-    "wordChoice"
-   ],
-   "prompt": "Choose the right word for the gap.",
-   "text": "Op ons dak liggen ___. Die maken stroom van de zon.",
-   "gaps": [
-    [
-     "zonnepanelen"
+    "questions": [
+      {
+        "id": "qd1",
+        "question": "Why is Marieke not keen?",
+        "options": [
+          "She does not believe in the climate at all",
+          "She is moving soon",
+          "Her boiler is fairly new and a heat pump is expensive",
+          "She already has a heat pump"
+        ],
+        "correct": 2
+      },
+      {
+        "id": "qd2",
+        "question": "What did Ali and Sara do last year?",
+        "options": [
+          "They bought solar panels",
+          "They installed a heat pump",
+          "They moved house",
+          "They had the roof insulated"
+        ],
+        "correct": 3
+      },
+      {
+        "id": "qd3",
+        "question": "What has happened to Ali's energy bill?",
+        "options": [
+          "It has doubled",
+          "It has dropped considerably",
+          "It stayed the same",
+          "He does not know yet"
+        ],
+        "correct": 1
+      },
+      {
+        "id": "qd4",
+        "question": "What does Ali invite Marieke to?",
+        "options": [
+          "A protest",
+          "A shop",
+          "A residents' evening",
+          "A course"
+        ],
+        "correct": 2
+      }
     ]
-   ],
-   "en": "There are solar panels on our roof."
   },
-  {
-   "id": "x02",
-   "kind": "gapFill",
-   "skill": "grammar",
-   "tags": [
-    "wordChoice"
-   ],
-   "prompt": "Choose the right word for the gap.",
-   "text": "Voor isolatie kun je bij de overheid ___ aanvragen.",
-   "gaps": [
-    [
-     "subsidie"
-    ]
-   ]
-  },
-  {
-   "id": "x03",
-   "kind": "gapFill",
-   "skill": "grammar",
-   "tags": [
-    "wordChoice"
-   ],
-   "prompt": "Choose the right word for the gap.",
-   "text": "Op deze fles zit 15 cent ___.",
-   "gaps": [
-    [
-     "statiegeld"
-    ]
-   ]
-  },
-  {
-   "id": "x04",
-   "kind": "gapFill",
-   "skill": "grammar",
-   "tags": [
-    "wordChoice"
-   ],
-   "prompt": "Choose the right word for the gap.",
-   "text": "De ___ zijn verhoogd, zodat het water niet in de straten komt.",
-   "gaps": [
-    [
-     "dijken"
-    ]
-   ]
-  },
-  {
-   "id": "x05",
-   "kind": "gapFill",
-   "skill": "grammar",
-   "tags": [
-    "wordChoice"
-   ],
-   "prompt": "Choose the right word for the gap.",
-   "text": "Het voordeel is de lage rekening. Het ___ is de hoge prijs.",
-   "gaps": [
-    [
-     "nadeel"
-    ]
-   ]
-  },
-  {
-   "id": "x06",
-   "kind": "gapFill",
-   "skill": "grammar",
-   "tags": [
-    "wordChoice"
-   ],
-   "prompt": "Choose the right word for the gap.",
-   "text": "Ik rij in een ___ auto: hij gebruikt heel weinig benzine.",
-   "gaps": [
-    [
-     "zuinige"
-    ]
-   ],
-   "hint": "Adjective with -e ending: economical."
-  },
-  {
-   "id": "x07",
-   "kind": "gapFill",
-   "skill": "grammar",
-   "tags": [
-    "modalParticles"
-   ],
-   "prompt": "Fill in the gap.",
-   "text": "Kom ___ binnen, je hoeft niet te kloppen.",
-   "gaps": [
-    [
-     "maar",
-     "gerust",
-     "toch",
-     "even",
-     "gewoon"
-    ]
-   ],
-   "hint": "Friendly permission particle"
-  },
-  {
-   "id": "x08",
-   "kind": "gapFill",
-   "skill": "grammar",
-   "tags": [
-    "modalParticles"
-   ],
-   "prompt": "Fill in the gap.",
-   "text": "Jij scheidt je afval ___ ook? Dat doet iedereen hier.",
-   "gaps": [
-    [
-     "toch"
-    ]
-   ],
-   "hint": "Asks for agreement"
-  },
-  {
-   "id": "x09",
-   "kind": "gapFill",
-   "skill": "grammar",
-   "tags": [
-    "passive"
-   ],
-   "prompt": "Fill in the gap.",
-   "text": "Er ___ volgend jaar nieuwe leidingen aangelegd.",
-   "gaps": [
-    [
-     "worden"
-    ]
-   ],
-   "hint": "present"
-  },
-  {
-   "id": "x10",
-   "kind": "gapFill",
-   "skill": "grammar",
-   "tags": [
-    "passive"
-   ],
-   "prompt": "Fill in the gap.",
-   "text": "Het statiegeld op blikjes ___ in 2023 ingevoerd.",
-   "gaps": [
-    [
-     "werd"
-    ]
-   ],
-   "hint": "simple past"
-  },
-  {
-   "id": "x11",
-   "kind": "gapFill",
-   "skill": "grammar",
-   "tags": [
-    "passive"
-   ],
-   "prompt": "Fill in the gap.",
-   "text": "De oude regeling is ___. (afschaffen)",
-   "gaps": [
-    [
-     "afgeschaft"
-    ]
-   ]
-  },
-  {
-   "id": "x12",
-   "kind": "gapFill",
-   "skill": "grammar",
-   "tags": [
-    "passive",
-    "modalInf"
-   ],
-   "prompt": "Fill in the gap.",
-   "text": "De uitstoot moet ___ verminderd.",
-   "gaps": [
-    [
-     "worden"
-    ]
-   ],
-   "hint": "passive infinitive"
-  },
-  {
-   "id": "x13",
-   "kind": "gapFill",
-   "skill": "grammar",
-   "tags": [
-    "discourse"
-   ],
-   "prompt": "Fill in the gap.",
-   "text": "Het is duur; ___ duurt het ook nog lang.",
-   "gaps": [
-    [
-     "bovendien",
-     "daarnaast",
-     "daarbij"
-    ]
-   ],
-   "hint": "moreover"
-  },
-  {
-   "id": "x14",
-   "kind": "gapFill",
-   "skill": "grammar",
-   "tags": [
-    "discourse"
-   ],
-   "prompt": "Fill in the gap.",
-   "text": "___ de krant stijgen de prijzen weer.",
-   "gaps": [
-    [
-     "Volgens"
-    ]
-   ],
-   "hint": "according to"
-  },
-  {
-   "id": "x15",
-   "kind": "gapFill",
-   "skill": "grammar",
-   "tags": [
-    "relativeClause"
-   ],
-   "prompt": "Fill in the gap.",
-   "text": "De wijk ___ wij wonen, gaat van het gas af.",
-   "gaps": [
-    [
-     "waar",
-     "waarin"
-    ]
-   ]
-  },
-  {
-   "id": "x16",
-   "kind": "wordOrder",
-   "skill": "grammar",
-   "tags": [
-    "passive"
-   ],
-   "prompt": "Put the words in the right order.",
-   "tiles": [
-    "Er",
-    "worden",
-    "volgend jaar",
-    "nieuwe leidingen",
-    "aangelegd."
-   ],
-   "en": "New pipes are being laid next year.",
-   "answers": [
-    "Er worden volgend jaar nieuwe leidingen aangelegd."
-   ]
-  },
-  {
-   "id": "x17",
-   "kind": "wordOrder",
-   "skill": "grammar",
-   "tags": [
-    "modalParticles"
-   ],
-   "prompt": "Put the words in the right order.",
-   "tiles": [
-    "Kijk",
-    "eens",
-    "even",
-    "naar",
-    "deze rekening."
-   ],
-   "en": "Just have a look at this bill.",
-   "answers": [
-    "Kijk eens even naar deze rekening."
-   ]
-  },
-  {
-   "id": "x18",
-   "kind": "wordOrder",
-   "skill": "grammar",
-   "tags": [
-    "passive",
-    "v2"
-   ],
-   "prompt": "Put the words in the right order.",
-   "tiles": [
-    "Vorig jaar",
-    "werd",
-    "de wijk",
-    "aardgasvrij",
-    "gemaakt."
-   ],
-   "en": "Last year the neighbourhood was made gas-free.",
-   "answers": [
-    "Vorig jaar werd de wijk aardgasvrij gemaakt."
-   ]
-  },
-  {
-   "id": "x19",
-   "kind": "wordOrder",
-   "skill": "grammar",
-   "tags": [
-    "modalParticles"
-   ],
-   "prompt": "Put the words in the right order.",
-   "tiles": [
-    "Dat",
-    "valt",
-    "in de praktijk",
-    "toch",
-    "wel",
-    "mee."
-   ],
-   "en": "It is not so bad in practice after all.",
-   "answers": [
-    "Dat valt in de praktijk toch wel mee.",
-    "Dat valt toch wel mee in de praktijk."
-   ]
-  },
-  {
-   "id": "x20",
-   "kind": "wordOrder",
-   "skill": "grammar",
-   "tags": [
-    "passive",
-    "modalInf"
-   ],
-   "prompt": "Put the words in the right order.",
-   "tiles": [
-    "Het afval",
-    "moet",
-    "beter",
-    "gescheiden",
-    "worden."
-   ],
-   "en": "Waste has to be separated better.",
-   "answers": [
-    "Het afval moet beter gescheiden worden.",
-    "Het afval moet beter worden gescheiden."
-   ]
-  },
-  {
-   "id": "x21",
-   "kind": "wordOrder",
-   "skill": "grammar",
-   "tags": [
-    "discourse",
-    "verbFinal"
-   ],
-   "prompt": "Put the words in the right order.",
-   "tiles": [
-    "Uit onderzoek",
-    "blijkt",
-    "dat",
-    "de uitstoot",
-    "is",
-    "gedaald."
-   ],
-   "en": "Research shows that emissions have fallen.",
-   "answers": [
-    "Uit onderzoek blijkt dat de uitstoot is gedaald.",
-    "Uit onderzoek blijkt dat de uitstoot gedaald is."
-   ]
-  },
-  {
-   "id": "x22",
-   "kind": "wordOrder",
-   "skill": "grammar",
-   "tags": [
-    "conditional",
-    "discourse"
-   ],
-   "prompt": "Put the words in the right order.",
-   "tiles": [
-    "Als",
-    "we",
-    "niets",
-    "doen,",
-    "wordt",
-    "het",
-    "erger."
-   ],
-   "en": "If we do nothing, it gets worse.",
-   "answers": [
-    "Als we niets doen, wordt het erger."
-   ]
-  },
-  {
-   "id": "x23",
-   "kind": "wordOrder",
-   "skill": "grammar",
-   "tags": [
-    "modalParticles",
-    "imperative"
-   ],
-   "prompt": "Put the words in the right order.",
-   "tiles": [
-    "Ga",
-    "maar",
-    "rustig",
-    "zitten."
-   ],
-   "en": "Do sit down.",
-   "answers": [
-    "Ga maar rustig zitten."
-   ]
-  },
-  {
-   "id": "x24",
-   "kind": "wordOrder",
-   "skill": "grammar",
-   "tags": [
-    "passive",
-    "erUses"
-   ],
-   "prompt": "Put the words in the right order.",
-   "tiles": [
-    "Er",
-    "wordt",
-    "veel",
-    "over",
-    "het klimaat",
-    "gepraat."
-   ],
-   "en": "There is a lot of talk about the climate.",
-   "answers": [
-    "Er wordt veel over het klimaat gepraat.",
-    "Er wordt over het klimaat veel gepraat."
-   ]
-  },
-  {
-   "id": "x25",
-   "kind": "conjugate",
-   "skill": "grammar",
-   "tags": [
-    "passive"
-   ],
-   "prompt": "Give the present tense form of the verb.",
-   "verb": "bouwen",
-   "subject": "veel nieuwe huizen",
-   "tense": "present",
-   "sentence": "Er ___ veel nieuwe huizen ___. (passive: bouwen)",
-   "answers": [
-    "worden gebouwd"
-   ],
-   "hint": "Type both parts."
-  },
-  {
-   "id": "x26",
-   "kind": "conjugate",
-   "skill": "grammar",
-   "tags": [
-    "passive",
-    "imperfect"
-   ],
-   "prompt": "Give the simple past form of the verb.",
-   "verb": "invoeren",
-   "subject": "de maatregel",
-   "tense": "imperfect",
-   "sentence": "De maatregel ___ vorig jaar ___. (passive)",
-   "answers": [
-    "werd ingevoerd"
-   ],
-   "hint": "Type both parts."
-  },
-  {
-   "id": "x27",
-   "kind": "conjugate",
-   "skill": "grammar",
-   "tags": [
-    "imperfect"
-   ],
-   "prompt": "Give the simple past form of the verb.",
-   "verb": "stijgen",
-   "subject": "de prijzen",
-   "tense": "imperfect",
-   "sentence": "Na de winter ___ de prijzen.",
-   "answers": [
-    "stegen"
-   ]
-  },
-  {
-   "id": "x28",
-   "kind": "conjugate",
-   "skill": "grammar",
-   "tags": [
-    "perfectZijn"
-   ],
-   "prompt": "Give the perfect tense form of the verb.",
-   "verb": "dalen",
-   "subject": "onze rekening",
-   "tense": "perfect",
-   "sentence": "Onze rekening ___ flink ___.",
-   "answers": [
-    "is gedaald"
-   ],
-   "hint": "Type both parts."
-  },
-  {
-   "id": "x29",
-   "kind": "conjugate",
-   "skill": "grammar",
-   "tags": [
-    "passive",
-    "perfectZijn"
-   ],
-   "prompt": "Give the perfect tense form of the verb.",
-   "verb": "afschaffen",
-   "subject": "de regeling",
-   "tense": "perfect",
-   "sentence": "De regeling ___ al ___. (passive)",
-   "answers": [
-    "is afgeschaft"
-   ],
-   "hint": "No \"geworden\"."
-  },
-  {
-   "id": "x30",
-   "kind": "conjugate",
-   "skill": "grammar",
-   "tags": [
-    "imperfect"
-   ],
-   "prompt": "Give the simple past form of the verb.",
-   "verb": "blijken",
-   "subject": "het",
-   "tense": "imperfect",
-   "sentence": "Het ___ toch goedkoper dan gedacht.",
-   "answers": [
-    "bleek"
-   ]
-  },
-  {
-   "id": "x31",
-   "kind": "translate",
-   "skill": "writing",
-   "tags": [
-    "passive"
-   ],
-   "prompt": "Translate into Dutch.",
-   "en": "The dikes are being raised.",
-   "answers": [
-    "De dijken worden verhoogd.",
-    "De dijken worden opgehoogd.",
-    "De dijken worden hoger gemaakt."
-   ]
-  },
-  {
-   "id": "x32",
-   "kind": "translate",
-   "skill": "writing",
-   "tags": [
-    "discourse"
-   ],
-   "prompt": "Translate into Dutch.",
-   "en": "Moreover, it is expensive.",
-   "answers": [
-    "Bovendien is het duur.",
-    "Het is bovendien duur.",
-    "Daarbij is het duur.",
-    "Daarnaast is het duur."
-   ]
-  },
-  {
-   "id": "x33",
-   "kind": "translate",
-   "skill": "writing",
-   "tags": [
-    "passive"
-   ],
-   "prompt": "Translate into Dutch.",
-   "en": "A new rule has been introduced.",
-   "answers": [
-    "Er is een nieuwe regel ingevoerd.",
-    "Een nieuwe regel is ingevoerd.",
-    "Er is een nieuwe maatregel ingevoerd.",
-    "Een nieuwe maatregel is ingevoerd."
-   ]
-  },
-  {
-   "id": "x34",
-   "kind": "translate",
-   "skill": "writing",
-   "tags": [
-    "modalParticles"
-   ],
-   "prompt": "Translate into Dutch.",
-   "en": "You do separate your waste, don't you?",
-   "answers": [
-    "Je scheidt je afval toch wel?",
-    "Je scheidt toch wel je afval?",
-    "Je scheidt je afval toch?",
-    "Jullie scheiden je afval toch wel?",
-    "Jullie scheiden je afval toch?",
-    "Jullie scheiden jullie afval toch?",
-    "Jullie scheiden jullie afval toch wel?",
-    "Jij scheidt je afval toch wel?",
-    "Jij scheidt je afval toch?",
-    "Je scheidt toch je afval?"
-   ]
-  },
-  {
-   "id": "x35",
-   "kind": "translate",
-   "skill": "writing",
-   "tags": [
-    "discourse"
-   ],
-   "prompt": "Translate into Dutch.",
-   "en": "On the one hand it is good, on the other hand it is expensive.",
-   "answers": [
-    "Aan de ene kant is het goed, aan de andere kant is het duur.",
-    "Aan de ene kant is het goed, maar aan de andere kant is het duur.",
-    "Enerzijds is het goed, anderzijds is het duur.",
-    "Enerzijds is het goed, maar anderzijds is het duur.",
-    "Aan de ene kant is dat goed, aan de andere kant is het duur.",
-    "Aan de ene kant is dat goed, maar aan de andere kant is het duur."
-   ]
-  },
-  {
-   "id": "x36",
-   "kind": "translate",
-   "skill": "writing",
-   "tags": [
-    "conditional"
-   ],
-   "prompt": "Translate into Dutch.",
-   "en": "If we insulate the house, we will save energy.",
-   "answers": [
-    "Als we het huis isoleren, besparen we energie.",
-    "Als we het huis isoleren, dan besparen we energie.",
-    "Als we het huis isoleren, zullen we energie besparen.",
-    "Als we het huis isoleren, gaan we energie besparen.",
-    "Als wij het huis isoleren, besparen wij energie.",
-    "We besparen energie als we het huis isoleren."
-   ]
-  },
-  {
-   "id": "x37",
-   "kind": "translate",
-   "skill": "writing",
-   "tags": [
-    "passive",
-    "modalInf"
-   ],
-   "prompt": "Translate into Dutch.",
-   "en": "Emissions must be reduced.",
-   "answers": [
-    "De uitstoot moet worden verminderd.",
-    "De uitstoot moet verminderd worden.",
-    "De uitstoot moet omlaag.",
-    "De uitstoot moet omlaag worden gebracht.",
-    "De uitstoot moet omlaaggebracht worden."
-   ]
-  },
-  {
-   "id": "x38",
-   "kind": "transform",
-   "skill": "grammar",
-   "tags": [
-    "passive"
-   ],
-   "prompt": "Make it passive. Start with \"De dijken\".",
-   "source": "De gemeente verhoogt de dijken.",
-   "answers": [
-    "De dijken worden door de gemeente verhoogd.",
-    "De dijken worden verhoogd door de gemeente."
-   ]
-  },
-  {
-   "id": "x39",
-   "kind": "transform",
-   "skill": "grammar",
-   "tags": [
-    "passive",
-    "imperfect"
-   ],
-   "prompt": "Make it passive in the simple past. Start with \"De wijk\".",
-   "source": "De gemeente maakte de wijk aardgasvrij.",
-   "answers": [
-    "De wijk werd door de gemeente aardgasvrij gemaakt.",
-    "De wijk werd aardgasvrij gemaakt door de gemeente."
-   ]
-  },
-  {
-   "id": "x40",
-   "kind": "transform",
-   "skill": "grammar",
-   "tags": [
-    "passive",
-    "perfectZijn"
-   ],
-   "prompt": "Make it passive. Leave out who did it. Start with \"De regeling\".",
-   "source": "Ze hebben de regeling afgeschaft.",
-   "answers": [
-    "De regeling is afgeschaft."
-   ]
-  },
-  {
-   "id": "x41",
-   "kind": "transform",
-   "skill": "grammar",
-   "tags": [
-    "discourse",
-    "v2"
-   ],
-   "prompt": "Join with \"Bovendien\" in the second sentence.",
-   "source": "Zonnepanelen besparen geld. Ze zijn goed voor het milieu.",
-   "answers": [
-    "Zonnepanelen besparen geld. Bovendien zijn ze goed voor het milieu.",
-    "Zonnepanelen besparen geld; bovendien zijn ze goed voor het milieu."
-   ]
-  },
-  {
-   "id": "x42",
-   "kind": "transform",
-   "skill": "grammar",
-   "tags": [
-    "modalParticles",
-    "politeRegister"
-   ],
-   "prompt": "Make the order friendlier with \"even\". Keep \"Doe\".",
-   "source": "Doe de deur dicht.",
-   "answers": [
-    "Doe even de deur dicht.",
-    "Doe de deur even dicht."
-   ]
-  },
-  {
-   "id": "x43",
-   "kind": "errorSpot",
-   "skill": "grammar",
-   "tags": [
-    "passive"
-   ],
-   "prompt": "One thing is wrong. Write the corrected sentence.",
-   "sentence": "De regeling is afgeschaft geworden.",
-   "wrong": "afgeschaft geworden",
-   "answers": [
-    "De regeling is afgeschaft."
-   ],
-   "why": "No \"geworden\" in the perfect passive."
-  },
-  {
-   "id": "x44",
-   "kind": "errorSpot",
-   "skill": "grammar",
-   "tags": [
-    "passive"
-   ],
-   "prompt": "One thing is wrong. Write the corrected sentence.",
-   "sentence": "Er worden een nieuwe weg aangelegd.",
-   "wrong": "worden",
-   "answers": [
-    "Er wordt een nieuwe weg aangelegd."
-   ],
-   "why": "The subject is singular."
-  },
-  {
-   "id": "x45",
-   "kind": "errorSpot",
-   "skill": "grammar",
-   "tags": [
-    "modalParticles"
-   ],
-   "prompt": "One thing is wrong. Write the corrected sentence.",
-   "sentence": "Ga zitten maar, er is genoeg plaats.",
-   "wrong": "zitten maar",
-   "answers": [
-    "Ga maar zitten, er is genoeg plaats."
-   ],
-   "why": "The particle comes before the infinitive."
-  },
-  {
-   "id": "x46",
-   "kind": "errorSpot",
-   "skill": "grammar",
-   "tags": [
-    "discourse",
-    "inversion"
-   ],
-   "prompt": "One thing is wrong. Write the corrected sentence.",
-   "sentence": "Bovendien het kost veel tijd.",
-   "wrong": "het kost",
-   "answers": [
-    "Bovendien kost het veel tijd."
-   ],
-   "why": "Verb second after bovendien."
-  },
-  {
-   "id": "x47",
-   "kind": "errorSpot",
-   "skill": "grammar",
-   "tags": [
-    "participle",
-    "passive"
-   ],
-   "prompt": "One thing is wrong. Write the corrected sentence.",
-   "sentence": "Er zijn in de zomer veel maatregelen ingevoerden.",
-   "wrong": "ingevoerden",
-   "answers": [
-    "Er zijn in de zomer veel maatregelen ingevoerd."
-   ],
-   "why": "The participle does not get a plural ending here."
-  },
-  {
-   "id": "x48",
-   "kind": "errorSpot",
-   "skill": "grammar",
-   "tags": [
-    "perfectZijn"
-   ],
-   "prompt": "One thing is wrong. Write the corrected sentence.",
-   "sentence": "De prijzen hebben vorig jaar enorm gestegen.",
-   "wrong": "hebben",
-   "answers": [
-    "De prijzen zijn vorig jaar enorm gestegen."
-   ],
-   "why": "stijgen takes zijn."
-  },
-  {
-   "id": "x49",
-   "kind": "multipleChoice",
-   "skill": "reading",
-   "tags": [
-    "modalParticles"
-   ],
-   "prompt": "Choose the best answer.",
-   "question": "\"Het is niet moeilijk, hoor.\" What does \"hoor\" add?",
-   "options": [
-    "A question",
-    "Anger",
-    "A wish",
-    "Friendly reassurance"
-   ],
-   "correct": 3
-  },
-  {
-   "id": "x50",
-   "kind": "multipleChoice",
-   "skill": "reading",
-   "tags": [
-    "passive"
-   ],
-   "prompt": "Choose the best answer.",
-   "question": "\"Er wordt aan het probleem gewerkt.\" What does this mean?",
-   "options": [
-    "The problem has been solved",
-    "People are working on the problem",
-    "Nobody knows the problem",
-    "The problem is work"
-   ],
-   "correct": 1
-  },
-  {
-   "id": "x51",
-   "kind": "multipleChoice",
-   "skill": "reading",
-   "tags": [
-    "discourse"
-   ],
-   "prompt": "Choose the best answer.",
-   "question": "Which word means \"on the other hand\"?",
-   "options": [
-    "daarom",
-    "daarentegen",
-    "dus",
-    "omdat"
-   ],
-   "correct": 1
-  },
-  {
-   "id": "x52",
-   "kind": "multipleChoice",
-   "skill": "reading",
-   "tags": [
-    "wordChoice"
-   ],
-   "prompt": "Choose the best answer.",
-   "question": "\"Uit onderzoek blijkt dat de rekening niet altijd daalt.\" What is the message?",
-   "options": [
-    "The bill always goes down",
-    "Research has not started",
-    "The bill does not always go down",
-    "Nobody pays the bill"
-   ],
-   "correct": 2
-  },
-  {
-   "id": "x53",
-   "kind": "multipleChoice",
-   "skill": "reading",
-   "tags": [
-    "modalParticles"
-   ],
-   "prompt": "Choose the best answer.",
-   "question": "\"Je had toch even kunnen bellen!\" What is the tone?",
-   "options": [
-    "Praise",
-    "Mild reproach",
-    "A neutral question",
-    "A formal request"
-   ],
-   "correct": 1
-  },
-  {
-   "id": "x54",
-   "kind": "dictation",
-   "skill": "listening",
-   "tags": [
-    "passive"
-   ],
-   "prompt": "Listen and type the sentence.",
-   "audioText": "De dijken worden elk jaar gecontroleerd.",
-   "answers": [
-    "De dijken worden elk jaar gecontroleerd."
-   ]
-  },
-  {
-   "id": "x55",
-   "kind": "dictation",
-   "skill": "listening",
-   "tags": [
-    "modalParticles"
-   ],
-   "prompt": "Listen and type the sentence.",
-   "audioText": "Dat valt eigenlijk wel mee, hoor.",
-   "answers": [
-    "Dat valt eigenlijk wel mee, hoor."
-   ]
-  },
-  {
-   "id": "x56",
-   "kind": "dictation",
-   "skill": "listening",
-   "tags": [
-    "discourse"
-   ],
-   "prompt": "Listen and type the sentence.",
-   "audioText": "Aan de andere kant is het ook heel duur.",
-   "answers": [
-    "Aan de andere kant is het ook heel duur."
-   ]
-  },
-  {
-   "id": "x57",
-   "kind": "dictation",
-   "skill": "listening",
-   "tags": [
-    "passive"
-   ],
-   "prompt": "Listen and type the sentence.",
-   "audioText": "Er is veel over gesproken.",
-   "answers": [
-    "Er is veel over gesproken."
-   ]
-  },
-  {
-   "id": "x58",
-   "kind": "dictation",
-   "skill": "listening",
-   "tags": [
-    "wordChoice"
-   ],
-   "prompt": "Listen and type the sentence.",
-   "audioText": "Onze energierekening is flink gestegen.",
-   "answers": [
-    "Onze energierekening is flink gestegen."
-   ]
-  },
-  {
-   "id": "x59",
-   "kind": "listenChoose",
-   "skill": "listening",
-   "tags": [
-    "numbersTime"
-   ],
-   "prompt": "Listen and answer the question.",
-   "audioText": "En dan het weer. In het zuiden wordt het morgen dertig graden. Omdat het al weken droog is, mag u uw tuin niet sproeien.",
-   "question": "What are people not allowed to do tomorrow?",
-   "options": [
-    "Go outside",
-    "Use the car",
-    "Swim",
-    "Water their garden"
-   ],
-   "correct": 3
-  },
-  {
-   "id": "x60",
-   "kind": "listenChoose",
-   "skill": "listening",
-   "tags": [
-    "passive"
-   ],
-   "prompt": "Listen and answer the question.",
-   "audioText": "Vanaf volgend jaar worden auto's met een oude dieselmotor niet meer toegelaten in het centrum.",
-   "question": "What changes next year?",
-   "options": [
-    "Old diesel cars are banned from the centre",
-    "All cars are banned",
-    "Parking becomes free",
-    "Buses stop running"
-   ],
-   "correct": 0
-  },
-  {
-   "id": "x61",
-   "kind": "listenChoose",
-   "skill": "listening",
-   "tags": [
-    "discourse"
-   ],
-   "prompt": "Listen and answer the question.",
-   "audioText": "Aan de ene kant wil de gemeente huizen bouwen, aan de andere kant moet het groen behouden blijven.",
-   "question": "What two things does the council want?",
-   "options": [
-    "Build roads and homes",
-    "Cut trees and build shops",
-    "Lower taxes and rent",
-    "Build homes and keep green space"
-   ],
-   "correct": 3
-  },
-  {
-   "id": "x62",
-   "kind": "listenChoose",
-   "skill": "listening",
-   "tags": [
-    "modalParticles"
-   ],
-   "prompt": "Listen and answer the question.",
-   "audioText": "Je kunt gewoon even bellen als je vragen hebt, hoor.",
-   "question": "What does the speaker say?",
-   "options": [
-    "You can simply call if you have questions",
-    "You must call every day",
-    "Do not call",
-    "Send a letter instead"
-   ],
-   "correct": 0
-  },
-  {
-   "id": "x63",
-   "kind": "listenChoose",
-   "skill": "listening",
-   "tags": [
-    "passive"
-   ],
-   "prompt": "Listen and answer the question.",
-   "audioText": "De nieuwe containers zijn vanmorgen geplaatst. Vanaf maandag kunt u ze gebruiken.",
-   "question": "From when can you use the containers?",
-   "options": [
-    "From this morning",
-    "From next month",
-    "They are not there yet",
-    "From Monday"
-   ],
-   "correct": 3
-  },
-  {
-   "id": "x64",
-   "kind": "dialogueComplete",
-   "skill": "speaking",
-   "tags": [
-    "modalParticles"
-   ],
-   "prompt": "Invite them over and offer help.",
-   "lines": [
+  "readings": [
     {
-     "speaker": "Ali",
-     "nl": "Ik snap niet hoe je die subsidie aanvraagt."
+      "id": "r-nieuws",
+      "title": "Wijk Lindenhof gaat van het gas",
+      "genre": "article",
+      "text": "Gemeente: eerste huizen over drie jaar aardgasvrij\n\nUTRECHT – De gemeente wil dat de wijk Lindenhof, waar ongeveer 1.200 gezinnen wonen, over een aantal jaren geen aardgas meer gebruikt. Dat werd gisteren bekendgemaakt tijdens een bewonersavond. De eerste werkzaamheden beginnen volgend voorjaar. Dan worden er nieuwe leidingen aangelegd voor een warmtenet: huizen worden verwarmd met warm water dat van buiten de wijk komt.\n\nNiet iedereen is blij. ‘Ik heb net een nieuwe keuken. Gaat die nu kapot?’ vraagt een bewoner. Volgens de wethouder hoeft niemand bang te zijn. In de meeste huizen moeten alleen het fornuis en de cv-ketel vervangen worden. Voor huiseigenaren is er subsidie. Huurders betalen niets extra, want de woningcorporatie regelt de verbouwing.\n\nToch zijn er vragen over de kosten op lange termijn. Uit onderzoek blijkt dat de maandelijkse rekening niet altijd daalt. De gemeente belooft daarom dat het warmtenet niet duurder wordt dan gas. Of dat lukt, weet nog niemand.\n\nVoorstanders zien vooral voordelen. ‘We moeten toch ergens beginnen,’ zegt een moeder van twee kinderen. ‘Als we niets doen, betalen onze kinderen later de prijs.’\n\nWie meer wil weten, kan elke dinsdagmiddag terecht in het buurthuis. Daar staat ook een voorbeeld van een elektrisch fornuis.",
+      "questions": [
+        {
+          "id": "qa1",
+          "question": "How will the houses be heated?",
+          "options": [
+            "With solar panels on each roof",
+            "With a heat pump per house",
+            "With hot water from outside the neighbourhood",
+            "With electric heaters"
+          ],
+          "correct": 2
+        },
+        {
+          "id": "qa2",
+          "question": "What do tenants pay extra?",
+          "options": [
+            "Half of the cost",
+            "Nothing",
+            "The new stove",
+            "The pipes"
+          ],
+          "correct": 1
+        },
+        {
+          "id": "qa3",
+          "question": "What does research show?",
+          "options": [
+            "Gas will always be cheaper",
+            "The monthly bill does not always go down",
+            "Most residents are against it",
+            "Kitchens often get damaged"
+          ],
+          "correct": 1
+        },
+        {
+          "id": "qa4",
+          "question": "What is at the community centre?",
+          "options": [
+            "A new boiler shop",
+            "An example of an electric stove",
+            "A free meal",
+            "A solar panel"
+          ],
+          "correct": 1
+        }
+      ],
+      "glossary": [
+        {
+          "nl": "bekendmaken",
+          "en": "to announce"
+        },
+        {
+          "nl": "de werkzaamheden",
+          "en": "works"
+        },
+        {
+          "nl": "het warmtenet",
+          "en": "district heating network"
+        },
+        {
+          "nl": "de wethouder",
+          "en": "alderman, city councillor"
+        },
+        {
+          "nl": "het fornuis",
+          "en": "stove"
+        },
+        {
+          "nl": "de cv-ketel",
+          "en": "central heating boiler"
+        },
+        {
+          "nl": "de huiseigenaar",
+          "en": "homeowner"
+        },
+        {
+          "nl": "de huurder",
+          "en": "tenant"
+        },
+        {
+          "nl": "de woningcorporatie",
+          "en": "housing association"
+        },
+        {
+          "nl": "de verbouwing",
+          "en": "renovation"
+        },
+        {
+          "nl": "de voorstander",
+          "en": "supporter"
+        },
+        {
+          "nl": "terechtkunnen",
+          "en": "to be able to go (for help)"
+        }
+      ]
     },
     {
-     "speaker": "Marieke",
-     "nl": "___"
-    },
-    {
-     "speaker": "Ali",
-     "nl": "Dank je, dat is heel aardig."
+      "id": "r-opinie",
+      "title": "Statiegeld: lastig of logisch?",
+      "genre": "letter",
+      "text": "Ingezonden brief\n\nSinds er ook op blikjes statiegeld zit, hoor ik veel geklaag. Je moet ze bewaren, je fietstas zit vol en de machine bij de supermarkt is vaak kapot. Dat klopt allemaal. Toch vind ik het een goede maatregel.\n\nVroeger lag het park bij ons vol met blikjes en flesjes. Nu zie je er bijna geen meer, omdat mensen ze mee terugnemen. Bovendien kan het materiaal opnieuw worden gebruikt, en dat is beter voor het milieu.\n\nNatuurlijk kan het beter. Er zouden meer inleverpunten moeten komen, bijvoorbeeld op stations. Kortom: het systeem is nog niet perfect, maar afschaffen lijkt mij geen goed idee.\n\nH. de Vries, Utrecht",
+      "questions": [
+        {
+          "id": "qb1",
+          "question": "What is the writer's opinion?",
+          "options": [
+            "The deposit is a good measure but it can be improved",
+            "The deposit should be abolished",
+            "There is nothing wrong with the system",
+            "Cans should be banned"
+          ],
+          "correct": 0
+        },
+        {
+          "id": "qb2",
+          "question": "What has changed in the park?",
+          "options": [
+            "There is a new machine",
+            "It has been closed",
+            "There is more litter",
+            "There are hardly any cans or bottles left"
+          ],
+          "correct": 3
+        },
+        {
+          "id": "qb3",
+          "question": "What does the writer propose?",
+          "options": [
+            "A higher deposit",
+            "Only bottles with a deposit",
+            "Fines for people who litter",
+            "More places to return them, for example at stations"
+          ],
+          "correct": 3
+        }
+      ],
+      "glossary": [
+        {
+          "nl": "ingezonden brief",
+          "en": "letter to the editor"
+        },
+        {
+          "nl": "het geklaag",
+          "en": "complaining"
+        },
+        {
+          "nl": "het blikje",
+          "en": "can"
+        },
+        {
+          "nl": "de fietstas",
+          "en": "bike bag"
+        },
+        {
+          "nl": "het inleverpunt",
+          "en": "return point"
+        },
+        {
+          "nl": "opnieuw",
+          "en": "again"
+        }
+      ]
     }
-   ],
-   "gapIndex": 1,
-   "answers": [
-    "Kom maar even langs, dan help ik je.",
-    "Kom maar langs, dan help ik je.",
-    "Kom even langs, dan help ik je.",
-    "Kom maar eens kijken, dan help ik je."
-   ]
-  },
-  {
-   "id": "x65",
-   "kind": "dialogueComplete",
-   "skill": "speaking",
-   "tags": [
-    "discourse"
-   ],
-   "prompt": "Give one disadvantage and one advantage.",
-   "lines": [
+  ],
+  "writing": [
     {
-     "speaker": "Marieke",
-     "nl": "Wat vind jij van die zonnepanelen?"
-    },
-    {
-     "speaker": "Ali",
-     "nl": "___"
-    },
-    {
-     "speaker": "Marieke",
-     "nl": "Ja, daar heb je wel gelijk in."
+      "id": "w-mening",
+      "prompt": "Write a letter to the local paper: should the city centre become car-free?",
+      "promptNl": "Moet het centrum autovrij worden? Schrijf een brief aan de krant met je mening.",
+      "register": "formal",
+      "minWords": 120,
+      "maxWords": 180,
+      "contentPoints": [
+        "State your opinion",
+        "Give at least two arguments with linking words",
+        "Mention one disadvantage and answer it",
+        "Finish with a conclusion (kortom …)"
+      ],
+      "modelAnswer": "Geachte redactie,\n\nIn de krant las ik dat de gemeente het centrum autovrij wil maken. Ik vind dat een goed plan.\n\nTen eerste wordt de lucht schoner, omdat er minder uitstoot is. Bovendien wordt het veiliger voor kinderen en fietsers. Ook voor winkels kan het goed zijn: mensen wandelen rustiger en blijven langer.\n\nEr is natuurlijk een nadeel. Oudere mensen en winkeliers zijn bang dat het centrum slecht bereikbaar wordt. Daarom moeten er goede bussen komen en moet er vlak buiten het centrum geparkeerd kunnen worden.\n\nKortom, als de gemeente dit goed regelt, zijn de voordelen groter dan de nadelen.\n\nMet vriendelijke groet,\nSara",
+      "targetTags": [
+        "passive",
+        "discourse",
+        "conditional"
+      ]
     }
-   ],
-   "gapIndex": 1,
-   "answers": [
-    "Aan de ene kant zijn ze duur, aan de andere kant bespaar je veel geld.",
-    "Ze zijn duur, maar uiteindelijk bespaar je veel geld.",
-    "Ze zijn duur, maar je bespaart er veel geld mee."
-   ]
+  ],
+  "roleplay": {
+    "id": "rp-buur",
+    "setting": "Your neighbour doubts whether separating waste is useful. Discuss it.",
+    "learnerRole": "Someone who thinks it is useful but understands the problems.",
+    "partnerRole": "A sceptical neighbour.",
+    "goals": [
+      "Give your opinion",
+      "Use a particle to sound friendly",
+      "Give an argument",
+      "Concede a disadvantage"
+    ],
+    "script": [
+      {
+        "partner": "Dat afval scheiden heeft toch geen zin?",
+        "partnerEn": "Separating waste is pointless, isn't it?",
+        "expected": [
+          "Volgens mij heeft het wel zin.",
+          "Ik denk toch dat het helpt, hoor."
+        ],
+        "hintEn": "Disagree politely."
+      },
+      {
+        "partner": "Waarom dan? Het gaat toch allemaal op één hoop.",
+        "partnerEn": "Why? It all ends up in one pile anyway.",
+        "expected": [
+          "Dat is niet waar. Papier en glas worden opnieuw gebruikt.",
+          "Nee hoor, veel materiaal wordt opnieuw gebruikt."
+        ],
+        "hintEn": "Say materials are reused."
+      },
+      {
+        "partner": "Maar het kost zoveel moeite.",
+        "partnerEn": "But it is so much effort.",
+        "expected": [
+          "Aan de ene kant wel, maar je went er snel aan.",
+          "Dat valt wel mee. Je hebt alleen een paar bakken nodig."
+        ],
+        "hintEn": "Concede, then reassure."
+      },
+      {
+        "partner": "En de gemeente doet zelf niks!",
+        "partnerEn": "And the council does nothing itself!",
+        "expected": [
+          "Er worden toch nieuwe containers geplaatst.",
+          "Dat vind ik niet. Er wordt wel veel gedaan."
+        ],
+        "hintEn": "Use a passive sentence."
+      },
+      {
+        "partner": "Hm, misschien heb je gelijk.",
+        "partnerEn": "Hm, maybe you are right.",
+        "expected": [
+          "Probeer het maar eens een maand.",
+          "Kom maar eens bij ons kijken."
+        ],
+        "hintEn": "Invite them to try or look, using maar."
+      }
+    ]
   },
-  {
-   "id": "x66",
-   "kind": "dialogueComplete",
-   "skill": "speaking",
-   "tags": [
-    "passive"
-   ],
-   "prompt": "Say that new pipes are being laid.",
-   "lines": [
+  "exercises": [
     {
-     "speaker": "Sara",
-     "nl": "Wat gaat er in onze straat gebeuren?"
+      "id": "x01",
+      "kind": "gapFill",
+      "skill": "grammar",
+      "tags": [
+        "wordChoice"
+      ],
+      "prompt": "Choose the right word for the gap.",
+      "text": "Op ons dak liggen ___. Die maken stroom van de zon.",
+      "gaps": [
+        [
+          "zonnepanelen"
+        ]
+      ],
+      "en": "There are solar panels on our roof."
     },
     {
-     "speaker": "Ambtenaar",
-     "nl": "___"
+      "id": "x02",
+      "kind": "gapFill",
+      "skill": "grammar",
+      "tags": [
+        "wordChoice"
+      ],
+      "prompt": "Choose the right word for the gap.",
+      "text": "Voor isolatie kun je bij de overheid ___ aanvragen.",
+      "gaps": [
+        [
+          "subsidie"
+        ]
+      ]
     },
     {
-     "speaker": "Sara",
-     "nl": "En hoe lang duurt dat?"
+      "id": "x03",
+      "kind": "gapFill",
+      "skill": "grammar",
+      "tags": [
+        "wordChoice"
+      ],
+      "prompt": "Choose the right word for the gap.",
+      "text": "Op deze fles zit 15 cent ___.",
+      "gaps": [
+        [
+          "statiegeld"
+        ]
+      ]
+    },
+    {
+      "id": "x04",
+      "kind": "gapFill",
+      "skill": "grammar",
+      "tags": [
+        "wordChoice"
+      ],
+      "prompt": "Choose the right word for the gap.",
+      "text": "De ___ zijn verhoogd, zodat het water niet in de straten komt.",
+      "gaps": [
+        [
+          "dijken"
+        ]
+      ]
+    },
+    {
+      "id": "x05",
+      "kind": "gapFill",
+      "skill": "grammar",
+      "tags": [
+        "wordChoice"
+      ],
+      "prompt": "Choose the right word for the gap.",
+      "text": "Het voordeel is de lage rekening. Het ___ is de hoge prijs.",
+      "gaps": [
+        [
+          "nadeel"
+        ]
+      ]
+    },
+    {
+      "id": "x06",
+      "kind": "gapFill",
+      "skill": "grammar",
+      "tags": [
+        "wordChoice"
+      ],
+      "prompt": "Choose the right word for the gap.",
+      "text": "Ik rij in een ___ auto: hij gebruikt heel weinig benzine.",
+      "gaps": [
+        [
+          "zuinige"
+        ]
+      ],
+      "hint": "Adjective with -e ending: economical."
+    },
+    {
+      "id": "x07",
+      "kind": "gapFill",
+      "skill": "grammar",
+      "tags": [
+        "modalParticles"
+      ],
+      "prompt": "Fill in the gap.",
+      "text": "Kom ___ binnen, je hoeft niet te kloppen.",
+      "gaps": [
+        [
+          "maar",
+          "gerust",
+          "toch",
+          "even",
+          "gewoon"
+        ]
+      ],
+      "hint": "Friendly permission particle"
+    },
+    {
+      "id": "x08",
+      "kind": "gapFill",
+      "skill": "grammar",
+      "tags": [
+        "modalParticles"
+      ],
+      "prompt": "Fill in the gap.",
+      "text": "Jij scheidt je afval ___ ook? Dat doet iedereen hier.",
+      "gaps": [
+        [
+          "toch"
+        ]
+      ],
+      "hint": "Asks for agreement"
+    },
+    {
+      "id": "x09",
+      "kind": "gapFill",
+      "skill": "grammar",
+      "tags": [
+        "passive"
+      ],
+      "prompt": "Fill in the gap.",
+      "text": "Er ___ volgend jaar nieuwe leidingen aangelegd.",
+      "gaps": [
+        [
+          "worden"
+        ]
+      ],
+      "hint": "present"
+    },
+    {
+      "id": "x10",
+      "kind": "gapFill",
+      "skill": "grammar",
+      "tags": [
+        "passive"
+      ],
+      "prompt": "Fill in the gap.",
+      "text": "Het statiegeld op blikjes ___ in 2023 ingevoerd.",
+      "gaps": [
+        [
+          "werd"
+        ]
+      ],
+      "hint": "simple past"
+    },
+    {
+      "id": "x11",
+      "kind": "gapFill",
+      "skill": "grammar",
+      "tags": [
+        "passive"
+      ],
+      "prompt": "Fill in the gap.",
+      "text": "De oude regeling is ___. (afschaffen)",
+      "gaps": [
+        [
+          "afgeschaft"
+        ]
+      ]
+    },
+    {
+      "id": "x12",
+      "kind": "gapFill",
+      "skill": "grammar",
+      "tags": [
+        "passive",
+        "modalInf"
+      ],
+      "prompt": "Fill in the gap.",
+      "text": "De uitstoot moet ___ verminderd.",
+      "gaps": [
+        [
+          "worden"
+        ]
+      ],
+      "hint": "passive infinitive"
+    },
+    {
+      "id": "x13",
+      "kind": "gapFill",
+      "skill": "grammar",
+      "tags": [
+        "discourse"
+      ],
+      "prompt": "Fill in the gap.",
+      "text": "Het is duur; ___ duurt het ook nog lang.",
+      "gaps": [
+        [
+          "bovendien",
+          "daarnaast",
+          "daarbij",
+          "verder"
+        ]
+      ],
+      "hint": "moreover"
+    },
+    {
+      "id": "x14",
+      "kind": "gapFill",
+      "skill": "grammar",
+      "tags": [
+        "discourse"
+      ],
+      "prompt": "Fill in the gap.",
+      "text": "___ de krant stijgen de prijzen weer.",
+      "gaps": [
+        [
+          "Volgens"
+        ]
+      ],
+      "hint": "according to"
+    },
+    {
+      "id": "x15",
+      "kind": "gapFill",
+      "skill": "grammar",
+      "tags": [
+        "relativeClause"
+      ],
+      "prompt": "Fill in the gap.",
+      "text": "De wijk ___ wij wonen, gaat van het gas af.",
+      "gaps": [
+        [
+          "waar",
+          "waarin"
+        ]
+      ]
+    },
+    {
+      "id": "x16",
+      "kind": "wordOrder",
+      "skill": "grammar",
+      "tags": [
+        "passive"
+      ],
+      "prompt": "Put the words in the right order.",
+      "tiles": [
+        "Er",
+        "worden",
+        "volgend jaar",
+        "nieuwe leidingen",
+        "aangelegd."
+      ],
+      "en": "New pipes are being laid next year.",
+      "answers": [
+        "Er worden volgend jaar nieuwe leidingen aangelegd.",
+        "Volgend jaar worden er nieuwe leidingen aangelegd."
+      ]
+    },
+    {
+      "id": "x17",
+      "kind": "wordOrder",
+      "skill": "grammar",
+      "tags": [
+        "modalParticles"
+      ],
+      "prompt": "Put the words in the right order.",
+      "tiles": [
+        "Kijk",
+        "eens",
+        "even",
+        "naar",
+        "deze rekening."
+      ],
+      "en": "Just have a look at this bill.",
+      "answers": [
+        "Kijk eens even naar deze rekening."
+      ]
+    },
+    {
+      "id": "x18",
+      "kind": "wordOrder",
+      "skill": "grammar",
+      "tags": [
+        "passive",
+        "v2"
+      ],
+      "prompt": "Put the words in the right order.",
+      "tiles": [
+        "Vorig jaar",
+        "werd",
+        "de wijk",
+        "aardgasvrij",
+        "gemaakt."
+      ],
+      "en": "Last year the neighbourhood was made gas-free.",
+      "answers": [
+        "Vorig jaar werd de wijk aardgasvrij gemaakt.",
+        "De wijk werd vorig jaar aardgasvrij gemaakt."
+      ]
+    },
+    {
+      "id": "x19",
+      "kind": "wordOrder",
+      "skill": "grammar",
+      "tags": [
+        "modalParticles"
+      ],
+      "prompt": "Put the words in the right order.",
+      "tiles": [
+        "Dat",
+        "valt",
+        "in de praktijk",
+        "toch",
+        "wel",
+        "mee."
+      ],
+      "en": "It is not so bad in practice after all.",
+      "answers": [
+        "Dat valt in de praktijk toch wel mee.",
+        "Dat valt toch wel mee in de praktijk.",
+        "In de praktijk valt dat toch wel mee."
+      ]
+    },
+    {
+      "id": "x20",
+      "kind": "wordOrder",
+      "skill": "grammar",
+      "tags": [
+        "passive",
+        "modalInf"
+      ],
+      "prompt": "Put the words in the right order.",
+      "tiles": [
+        "Het afval",
+        "moet",
+        "beter",
+        "gescheiden",
+        "worden."
+      ],
+      "en": "Waste has to be separated better.",
+      "answers": [
+        "Het afval moet beter gescheiden worden.",
+        "Het afval moet beter worden gescheiden."
+      ]
+    },
+    {
+      "id": "x21",
+      "kind": "wordOrder",
+      "skill": "grammar",
+      "tags": [
+        "discourse",
+        "verbFinal"
+      ],
+      "prompt": "Put the words in the right order.",
+      "tiles": [
+        "Uit onderzoek",
+        "blijkt",
+        "dat",
+        "de uitstoot",
+        "is",
+        "gedaald."
+      ],
+      "en": "Research shows that emissions have fallen.",
+      "answers": [
+        "Uit onderzoek blijkt dat de uitstoot is gedaald.",
+        "Uit onderzoek blijkt dat de uitstoot gedaald is."
+      ]
+    },
+    {
+      "id": "x22",
+      "kind": "wordOrder",
+      "skill": "grammar",
+      "tags": [
+        "conditional",
+        "discourse"
+      ],
+      "prompt": "Put the words in the right order.",
+      "tiles": [
+        "Als",
+        "we",
+        "niets",
+        "doen,",
+        "wordt",
+        "het",
+        "erger."
+      ],
+      "en": "If we do nothing, it gets worse.",
+      "answers": [
+        "Als we niets doen, wordt het erger."
+      ]
+    },
+    {
+      "id": "x23",
+      "kind": "wordOrder",
+      "skill": "grammar",
+      "tags": [
+        "modalParticles",
+        "imperative"
+      ],
+      "prompt": "Put the words in the right order.",
+      "tiles": [
+        "Ga",
+        "maar",
+        "rustig",
+        "zitten."
+      ],
+      "en": "Do sit down.",
+      "answers": [
+        "Ga maar rustig zitten."
+      ]
+    },
+    {
+      "id": "x24",
+      "kind": "wordOrder",
+      "skill": "grammar",
+      "tags": [
+        "passive",
+        "erUses"
+      ],
+      "prompt": "Put the words in the right order.",
+      "tiles": [
+        "Er",
+        "wordt",
+        "veel",
+        "over",
+        "het klimaat",
+        "gepraat."
+      ],
+      "en": "There is a lot of talk about the climate.",
+      "answers": [
+        "Er wordt veel over het klimaat gepraat.",
+        "Er wordt over het klimaat veel gepraat.",
+        "Over het klimaat wordt er veel gepraat."
+      ]
+    },
+    {
+      "id": "x25",
+      "kind": "conjugate",
+      "skill": "grammar",
+      "tags": [
+        "passive"
+      ],
+      "prompt": "Give the present tense form of the verb.",
+      "verb": "bouwen",
+      "subject": "veel nieuwe huizen",
+      "tense": "present",
+      "sentence": "Er ___ veel nieuwe huizen ___. (passive: bouwen)",
+      "answers": [
+        "worden gebouwd"
+      ],
+      "hint": "Type both parts."
+    },
+    {
+      "id": "x26",
+      "kind": "conjugate",
+      "skill": "grammar",
+      "tags": [
+        "passive",
+        "imperfect"
+      ],
+      "prompt": "Give the simple past form of the verb.",
+      "verb": "invoeren",
+      "subject": "de maatregel",
+      "tense": "imperfect",
+      "sentence": "De maatregel ___ vorig jaar ___. (passive)",
+      "answers": [
+        "werd ingevoerd"
+      ],
+      "hint": "Type both parts."
+    },
+    {
+      "id": "x27",
+      "kind": "conjugate",
+      "skill": "grammar",
+      "tags": [
+        "imperfect"
+      ],
+      "prompt": "Give the simple past form of the verb.",
+      "verb": "stijgen",
+      "subject": "de prijzen",
+      "tense": "imperfect",
+      "sentence": "Na de winter ___ de prijzen.",
+      "answers": [
+        "stegen"
+      ]
+    },
+    {
+      "id": "x28",
+      "kind": "conjugate",
+      "skill": "grammar",
+      "tags": [
+        "perfectZijn"
+      ],
+      "prompt": "Give the perfect tense form of the verb.",
+      "verb": "dalen",
+      "subject": "onze rekening",
+      "tense": "perfect",
+      "sentence": "Onze rekening ___ flink ___.",
+      "answers": [
+        "is gedaald"
+      ],
+      "hint": "Type both parts."
+    },
+    {
+      "id": "x29",
+      "kind": "conjugate",
+      "skill": "grammar",
+      "tags": [
+        "passive",
+        "perfectZijn"
+      ],
+      "prompt": "Give the perfect tense form of the verb.",
+      "verb": "afschaffen",
+      "subject": "de regeling",
+      "tense": "perfect",
+      "sentence": "De regeling ___ al ___. (passive)",
+      "answers": [
+        "is afgeschaft"
+      ],
+      "hint": "No \"geworden\"."
+    },
+    {
+      "id": "x30",
+      "kind": "conjugate",
+      "skill": "grammar",
+      "tags": [
+        "imperfect"
+      ],
+      "prompt": "Give the simple past form of the verb.",
+      "verb": "blijken",
+      "subject": "het",
+      "tense": "imperfect",
+      "sentence": "Het ___ toch goedkoper dan gedacht.",
+      "answers": [
+        "bleek"
+      ]
+    },
+    {
+      "id": "x31",
+      "kind": "translate",
+      "skill": "writing",
+      "tags": [
+        "passive"
+      ],
+      "prompt": "Translate into Dutch.",
+      "en": "The dikes are being raised.",
+      "answers": [
+        "De dijken worden verhoogd.",
+        "De dijken worden opgehoogd.",
+        "De dijken worden hoger gemaakt."
+      ]
+    },
+    {
+      "id": "x32",
+      "kind": "translate",
+      "skill": "writing",
+      "tags": [
+        "discourse"
+      ],
+      "prompt": "Translate into Dutch.",
+      "en": "Moreover, it is expensive.",
+      "answers": [
+        "Bovendien is het duur.",
+        "Het is bovendien duur.",
+        "Daarbij is het duur.",
+        "Daarnaast is het duur."
+      ]
+    },
+    {
+      "id": "x33",
+      "kind": "translate",
+      "skill": "writing",
+      "tags": [
+        "passive"
+      ],
+      "prompt": "Translate into Dutch.",
+      "en": "A new rule has been introduced.",
+      "answers": [
+        "Er is een nieuwe regel ingevoerd.",
+        "Een nieuwe regel is ingevoerd.",
+        "Er is een nieuwe maatregel ingevoerd.",
+        "Een nieuwe maatregel is ingevoerd.",
+        "Er is een nieuwe regel geïntroduceerd."
+      ]
+    },
+    {
+      "id": "x34",
+      "kind": "translate",
+      "skill": "writing",
+      "tags": [
+        "modalParticles"
+      ],
+      "prompt": "Translate into Dutch.",
+      "en": "You do separate your waste, don't you?",
+      "answers": [
+        "Je scheidt je afval toch wel?",
+        "Je scheidt toch wel je afval?",
+        "Je scheidt je afval toch?",
+        "Jullie scheiden je afval toch wel?",
+        "Jullie scheiden je afval toch?",
+        "Jullie scheiden jullie afval toch?",
+        "Jullie scheiden jullie afval toch wel?",
+        "Jij scheidt je afval toch wel?",
+        "Jij scheidt je afval toch?",
+        "Je scheidt toch je afval?"
+      ]
+    },
+    {
+      "id": "x35",
+      "kind": "translate",
+      "skill": "writing",
+      "tags": [
+        "discourse"
+      ],
+      "prompt": "Translate into Dutch.",
+      "en": "On the one hand it is good, on the other hand it is expensive.",
+      "answers": [
+        "Aan de ene kant is het goed, aan de andere kant is het duur.",
+        "Aan de ene kant is het goed, maar aan de andere kant is het duur.",
+        "Enerzijds is het goed, anderzijds is het duur.",
+        "Enerzijds is het goed, maar anderzijds is het duur.",
+        "Aan de ene kant is dat goed, aan de andere kant is het duur.",
+        "Aan de ene kant is dat goed, maar aan de andere kant is het duur."
+      ]
+    },
+    {
+      "id": "x36",
+      "kind": "translate",
+      "skill": "writing",
+      "tags": [
+        "conditional"
+      ],
+      "prompt": "Translate into Dutch.",
+      "en": "If we insulate the house, we will save energy.",
+      "answers": [
+        "Als we het huis isoleren, besparen we energie.",
+        "Als we het huis isoleren, dan besparen we energie.",
+        "Als we het huis isoleren, zullen we energie besparen.",
+        "Als we het huis isoleren, gaan we energie besparen.",
+        "Als wij het huis isoleren, besparen wij energie.",
+        "We besparen energie als we het huis isoleren."
+      ]
+    },
+    {
+      "id": "x37",
+      "kind": "translate",
+      "skill": "writing",
+      "tags": [
+        "passive",
+        "modalInf"
+      ],
+      "prompt": "Translate into Dutch.",
+      "en": "Emissions must be reduced.",
+      "answers": [
+        "De uitstoot moet worden verminderd.",
+        "De uitstoot moet verminderd worden.",
+        "De uitstoot moet omlaag.",
+        "De uitstoot moet omlaag worden gebracht.",
+        "De uitstoot moet omlaaggebracht worden.",
+        "De uitstoot moet worden teruggebracht.",
+        "De uitstoot moet teruggebracht worden."
+      ]
+    },
+    {
+      "id": "x38",
+      "kind": "transform",
+      "skill": "grammar",
+      "tags": [
+        "passive"
+      ],
+      "prompt": "Make it passive. Start with \"De dijken\".",
+      "source": "De gemeente verhoogt de dijken.",
+      "answers": [
+        "De dijken worden door de gemeente verhoogd.",
+        "De dijken worden verhoogd door de gemeente."
+      ]
+    },
+    {
+      "id": "x39",
+      "kind": "transform",
+      "skill": "grammar",
+      "tags": [
+        "passive",
+        "imperfect"
+      ],
+      "prompt": "Make it passive in the simple past. Start with \"De wijk\".",
+      "source": "De gemeente maakte de wijk aardgasvrij.",
+      "answers": [
+        "De wijk werd door de gemeente aardgasvrij gemaakt.",
+        "De wijk werd aardgasvrij gemaakt door de gemeente."
+      ]
+    },
+    {
+      "id": "x40",
+      "kind": "transform",
+      "skill": "grammar",
+      "tags": [
+        "passive",
+        "perfectZijn"
+      ],
+      "prompt": "Make it passive. Leave out who did it. Start with \"De regeling\".",
+      "source": "Ze hebben de regeling afgeschaft.",
+      "answers": [
+        "De regeling is afgeschaft."
+      ]
+    },
+    {
+      "id": "x41",
+      "kind": "transform",
+      "skill": "grammar",
+      "tags": [
+        "discourse",
+        "v2"
+      ],
+      "prompt": "Join with \"Bovendien\" in the second sentence.",
+      "source": "Zonnepanelen besparen geld. Ze zijn goed voor het milieu.",
+      "answers": [
+        "Zonnepanelen besparen geld. Bovendien zijn ze goed voor het milieu.",
+        "Zonnepanelen besparen geld; bovendien zijn ze goed voor het milieu."
+      ]
+    },
+    {
+      "id": "x42",
+      "kind": "transform",
+      "skill": "grammar",
+      "tags": [
+        "modalParticles",
+        "politeRegister"
+      ],
+      "prompt": "Make the order friendlier with \"even\". Keep \"Doe\".",
+      "source": "Doe de deur dicht.",
+      "answers": [
+        "Doe even de deur dicht.",
+        "Doe de deur even dicht."
+      ]
+    },
+    {
+      "id": "x43",
+      "kind": "errorSpot",
+      "skill": "grammar",
+      "tags": [
+        "passive"
+      ],
+      "prompt": "One thing is wrong. Write the corrected sentence.",
+      "sentence": "De regeling is afgeschaft geworden.",
+      "wrong": "afgeschaft geworden",
+      "answers": [
+        "De regeling is afgeschaft."
+      ],
+      "why": "No \"geworden\" in the perfect passive."
+    },
+    {
+      "id": "x44",
+      "kind": "errorSpot",
+      "skill": "grammar",
+      "tags": [
+        "passive"
+      ],
+      "prompt": "One thing is wrong. Write the corrected sentence.",
+      "sentence": "Er worden een nieuwe weg aangelegd.",
+      "wrong": "worden",
+      "answers": [
+        "Er wordt een nieuwe weg aangelegd."
+      ],
+      "why": "The subject is singular."
+    },
+    {
+      "id": "x45",
+      "kind": "errorSpot",
+      "skill": "grammar",
+      "tags": [
+        "modalParticles"
+      ],
+      "prompt": "One thing is wrong. Write the corrected sentence.",
+      "sentence": "Ga zitten maar, er is genoeg plaats.",
+      "wrong": "zitten maar",
+      "answers": [
+        "Ga maar zitten, er is genoeg plaats."
+      ],
+      "why": "The particle comes before the infinitive."
+    },
+    {
+      "id": "x46",
+      "kind": "errorSpot",
+      "skill": "grammar",
+      "tags": [
+        "discourse",
+        "inversion"
+      ],
+      "prompt": "One thing is wrong. Write the corrected sentence.",
+      "sentence": "Bovendien het kost veel tijd.",
+      "wrong": "het kost",
+      "answers": [
+        "Bovendien kost het veel tijd."
+      ],
+      "why": "Verb second after bovendien."
+    },
+    {
+      "id": "x47",
+      "kind": "errorSpot",
+      "skill": "grammar",
+      "tags": [
+        "participle",
+        "passive"
+      ],
+      "prompt": "One thing is wrong. Write the corrected sentence.",
+      "sentence": "Er zijn in de zomer veel maatregelen ingevoerden.",
+      "wrong": "ingevoerden",
+      "answers": [
+        "Er zijn in de zomer veel maatregelen ingevoerd."
+      ],
+      "why": "The participle does not get a plural ending here."
+    },
+    {
+      "id": "x48",
+      "kind": "errorSpot",
+      "skill": "grammar",
+      "tags": [
+        "perfectZijn"
+      ],
+      "prompt": "One thing is wrong. Write the corrected sentence.",
+      "sentence": "De prijzen hebben vorig jaar enorm gestegen.",
+      "wrong": "hebben",
+      "answers": [
+        "De prijzen zijn vorig jaar enorm gestegen."
+      ],
+      "why": "stijgen takes zijn."
+    },
+    {
+      "id": "x49",
+      "kind": "multipleChoice",
+      "skill": "reading",
+      "tags": [
+        "modalParticles"
+      ],
+      "prompt": "Choose the best answer.",
+      "question": "\"Het is niet moeilijk, hoor.\" What does \"hoor\" add?",
+      "options": [
+        "A question",
+        "Anger",
+        "A wish",
+        "Friendly reassurance"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "x50",
+      "kind": "multipleChoice",
+      "skill": "reading",
+      "tags": [
+        "passive"
+      ],
+      "prompt": "Choose the best answer.",
+      "question": "\"Er wordt aan het probleem gewerkt.\" What does this mean?",
+      "options": [
+        "The problem has been solved",
+        "People are working on the problem",
+        "Nobody knows the problem",
+        "The problem is work"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "x51",
+      "kind": "multipleChoice",
+      "skill": "reading",
+      "tags": [
+        "discourse"
+      ],
+      "prompt": "Choose the best answer.",
+      "question": "Which word means \"on the other hand\"?",
+      "options": [
+        "daarom",
+        "daarentegen",
+        "dus",
+        "omdat"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "x52",
+      "kind": "multipleChoice",
+      "skill": "reading",
+      "tags": [
+        "wordChoice"
+      ],
+      "prompt": "Choose the best answer.",
+      "question": "\"Uit onderzoek blijkt dat de rekening niet altijd daalt.\" What is the message?",
+      "options": [
+        "The bill always goes down",
+        "Research has not started",
+        "The bill does not always go down",
+        "Nobody pays the bill"
+      ],
+      "correct": 2
+    },
+    {
+      "id": "x53",
+      "kind": "multipleChoice",
+      "skill": "reading",
+      "tags": [
+        "modalParticles"
+      ],
+      "prompt": "Choose the best answer.",
+      "question": "\"Je had toch even kunnen bellen!\" What is the tone?",
+      "options": [
+        "Praise",
+        "Mild reproach",
+        "A neutral question",
+        "A formal request"
+      ],
+      "correct": 1
+    },
+    {
+      "id": "x54",
+      "kind": "dictation",
+      "skill": "listening",
+      "tags": [
+        "passive"
+      ],
+      "prompt": "Listen and type the sentence.",
+      "audioText": "De dijken worden elk jaar gecontroleerd.",
+      "answers": [
+        "De dijken worden elk jaar gecontroleerd."
+      ]
+    },
+    {
+      "id": "x55",
+      "kind": "dictation",
+      "skill": "listening",
+      "tags": [
+        "modalParticles"
+      ],
+      "prompt": "Listen and type the sentence.",
+      "audioText": "Dat valt eigenlijk wel mee, hoor.",
+      "answers": [
+        "Dat valt eigenlijk wel mee, hoor."
+      ]
+    },
+    {
+      "id": "x56",
+      "kind": "dictation",
+      "skill": "listening",
+      "tags": [
+        "discourse"
+      ],
+      "prompt": "Listen and type the sentence.",
+      "audioText": "Aan de andere kant is het ook heel duur.",
+      "answers": [
+        "Aan de andere kant is het ook heel duur."
+      ]
+    },
+    {
+      "id": "x57",
+      "kind": "dictation",
+      "skill": "listening",
+      "tags": [
+        "passive"
+      ],
+      "prompt": "Listen and type the sentence.",
+      "audioText": "Er is veel over gesproken.",
+      "answers": [
+        "Er is veel over gesproken."
+      ]
+    },
+    {
+      "id": "x58",
+      "kind": "dictation",
+      "skill": "listening",
+      "tags": [
+        "wordChoice"
+      ],
+      "prompt": "Listen and type the sentence.",
+      "audioText": "Onze energierekening is flink gestegen.",
+      "answers": [
+        "Onze energierekening is flink gestegen."
+      ]
+    },
+    {
+      "id": "x59",
+      "kind": "listenChoose",
+      "skill": "listening",
+      "tags": [
+        "numbersTime"
+      ],
+      "prompt": "Listen and answer the question.",
+      "audioText": "En dan het weer. In het zuiden wordt het morgen dertig graden. Omdat het al weken droog is, mag u uw tuin niet sproeien.",
+      "question": "What are people not allowed to do tomorrow?",
+      "options": [
+        "Go outside",
+        "Use the car",
+        "Swim",
+        "Water their garden"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "x60",
+      "kind": "listenChoose",
+      "skill": "listening",
+      "tags": [
+        "passive"
+      ],
+      "prompt": "Listen and answer the question.",
+      "audioText": "Vanaf volgend jaar worden auto's met een oude dieselmotor niet meer toegelaten in het centrum.",
+      "question": "What changes next year?",
+      "options": [
+        "Old diesel cars are banned from the centre",
+        "All cars are banned",
+        "Parking becomes free",
+        "Buses stop running"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "x61",
+      "kind": "listenChoose",
+      "skill": "listening",
+      "tags": [
+        "discourse"
+      ],
+      "prompt": "Listen and answer the question.",
+      "audioText": "Aan de ene kant wil de gemeente huizen bouwen, aan de andere kant moet het groen behouden blijven.",
+      "question": "What two things does the council want?",
+      "options": [
+        "Build roads and homes",
+        "Cut trees and build shops",
+        "Lower taxes and rent",
+        "Build homes and keep green space"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "x62",
+      "kind": "listenChoose",
+      "skill": "listening",
+      "tags": [
+        "modalParticles"
+      ],
+      "prompt": "Listen and answer the question.",
+      "audioText": "Je kunt gewoon even bellen als je vragen hebt, hoor.",
+      "question": "What does the speaker say?",
+      "options": [
+        "You can simply call if you have questions",
+        "You must call every day",
+        "Do not call",
+        "Send a letter instead"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "x63",
+      "kind": "listenChoose",
+      "skill": "listening",
+      "tags": [
+        "passive"
+      ],
+      "prompt": "Listen and answer the question.",
+      "audioText": "De nieuwe containers zijn vanmorgen geplaatst. Vanaf maandag kunt u ze gebruiken.",
+      "question": "From when can you use the containers?",
+      "options": [
+        "From this morning",
+        "From next month",
+        "They are not there yet",
+        "From Monday"
+      ],
+      "correct": 3
+    },
+    {
+      "id": "x64",
+      "kind": "dialogueComplete",
+      "skill": "speaking",
+      "tags": [
+        "modalParticles"
+      ],
+      "prompt": "Invite them over and offer help.",
+      "lines": [
+        {
+          "speaker": "Ali",
+          "nl": "Ik snap niet hoe je die subsidie aanvraagt."
+        },
+        {
+          "speaker": "Marieke",
+          "nl": "___"
+        },
+        {
+          "speaker": "Ali",
+          "nl": "Dank je, dat is heel aardig."
+        }
+      ],
+      "gapIndex": 1,
+      "answers": [
+        "Kom maar even langs, dan help ik je.",
+        "Kom maar langs, dan help ik je.",
+        "Kom even langs, dan help ik je.",
+        "Kom maar eens kijken, dan help ik je."
+      ]
+    },
+    {
+      "id": "x65",
+      "kind": "dialogueComplete",
+      "skill": "speaking",
+      "tags": [
+        "discourse"
+      ],
+      "prompt": "Give one disadvantage and one advantage.",
+      "lines": [
+        {
+          "speaker": "Marieke",
+          "nl": "Wat vind jij van die zonnepanelen?"
+        },
+        {
+          "speaker": "Ali",
+          "nl": "___"
+        },
+        {
+          "speaker": "Marieke",
+          "nl": "Ja, daar heb je wel gelijk in."
+        }
+      ],
+      "gapIndex": 1,
+      "answers": [
+        "Aan de ene kant zijn ze duur, aan de andere kant bespaar je veel geld.",
+        "Ze zijn duur, maar uiteindelijk bespaar je veel geld.",
+        "Ze zijn duur, maar je bespaart er veel geld mee."
+      ]
+    },
+    {
+      "id": "x66",
+      "kind": "dialogueComplete",
+      "skill": "speaking",
+      "tags": [
+        "passive"
+      ],
+      "prompt": "Say that new pipes are being laid.",
+      "lines": [
+        {
+          "speaker": "Sara",
+          "nl": "Wat gaat er in onze straat gebeuren?"
+        },
+        {
+          "speaker": "Ambtenaar",
+          "nl": "___"
+        },
+        {
+          "speaker": "Sara",
+          "nl": "En hoe lang duurt dat?"
+        }
+      ],
+      "gapIndex": 1,
+      "answers": [
+        "Er worden nieuwe leidingen aangelegd.",
+        "Er worden volgend jaar nieuwe leidingen aangelegd.",
+        "Er wordt een warmtenet aangelegd."
+      ]
+    },
+    {
+      "id": "x67",
+      "kind": "shadowing",
+      "skill": "speaking",
+      "tags": [
+        "modalParticles"
+      ],
+      "prompt": "Listen, then repeat aloud.",
+      "text": "Kom toch eens even kijken, het valt echt wel mee.",
+      "en": "Do come and have a look; it really is not that bad.",
+      "focus": "Particles are unstressed; stress KIJken and MEE."
+    },
+    {
+      "id": "x68",
+      "kind": "shadowing",
+      "skill": "speaking",
+      "tags": [
+        "discourse"
+      ],
+      "prompt": "Listen, then repeat aloud.",
+      "text": "Aan de ene kant begrijp ik het, maar aan de andere kant niet.",
+      "en": "On the one hand I understand it, but on the other hand not.",
+      "focus": "Stress ENE and ANdere for contrast."
+    },
+    {
+      "id": "x69",
+      "kind": "shadowing",
+      "skill": "speaking",
+      "tags": [
+        "passive"
+      ],
+      "prompt": "Listen, then repeat aloud.",
+      "text": "Er worden steeds meer zonnepanelen geplaatst.",
+      "en": "More and more solar panels are being installed.",
+      "focus": "Long aa and ee; the g in geplaatst."
+    },
+    {
+      "id": "x70",
+      "kind": "minimalPair",
+      "skill": "listening",
+      "tags": [
+        "pronunciation"
+      ],
+      "prompt": "Which word do you hear?",
+      "pair": [
+        "wit",
+        "wet"
+      ],
+      "say": 0,
+      "focus": "short i versus short e"
+    },
+    {
+      "id": "x71",
+      "kind": "minimalPair",
+      "skill": "listening",
+      "tags": [
+        "pronunciation"
+      ],
+      "prompt": "Which word do you hear?",
+      "pair": [
+        "dijk",
+        "dik"
+      ],
+      "say": 0,
+      "focus": "ij versus short i"
+    },
+    {
+      "id": "x72",
+      "kind": "minimalPair",
+      "skill": "listening",
+      "tags": [
+        "pronunciation"
+      ],
+      "prompt": "Which word do you hear?",
+      "pair": [
+        "steeg",
+        "stijg"
+      ],
+      "say": 1,
+      "focus": "long ee versus ij"
+    },
+    {
+      "id": "x73",
+      "kind": "speakAnswer",
+      "skill": "speaking",
+      "tags": [
+        "discourse"
+      ],
+      "prompt": "Answer aloud in Dutch.",
+      "question": "Wat doet u thuis om energie te besparen?",
+      "questionEn": "What do you do at home to save energy?",
+      "answers": [
+        "Ik zet de verwarming lager en ik douche korter.",
+        "Wij doen altijd het licht uit en we scheiden ons afval.",
+        "Ik doe het licht uit en bovendien douche ik kort."
+      ]
+    },
+    {
+      "id": "x74",
+      "kind": "speakAnswer",
+      "skill": "speaking",
+      "tags": [
+        "discourse",
+        "conditional"
+      ],
+      "prompt": "Answer aloud in Dutch.",
+      "question": "Moet vliegen duurder worden? Geef uw mening.",
+      "questionEn": "Should flying become more expensive? Give your opinion.",
+      "answers": [
+        "Volgens mij wel, omdat vliegen slecht is voor het milieu.",
+        "Ik vind van niet, want dan kunnen veel mensen hun familie niet bezoeken.",
+        "Aan de ene kant wel, maar aan de andere kant wil ik mijn familie bezoeken."
+      ]
+    },
+    {
+      "id": "x75",
+      "kind": "speakAnswer",
+      "skill": "speaking",
+      "tags": [
+        "passive"
+      ],
+      "prompt": "Answer aloud in Dutch.",
+      "question": "Wat wordt er in uw buurt gedaan voor het milieu?",
+      "questionEn": "What is being done in your neighbourhood for the environment?",
+      "answers": [
+        "Er worden bomen geplant.",
+        "Er wordt afval gescheiden en er liggen veel zonnepanelen.",
+        "In onze buurt worden huizen geïsoleerd."
+      ]
     }
-   ],
-   "gapIndex": 1,
-   "answers": [
-    "Er worden nieuwe leidingen aangelegd.",
-    "Er worden volgend jaar nieuwe leidingen aangelegd.",
-    "Er wordt een warmtenet aangelegd."
-   ]
-  },
-  {
-   "id": "x67",
-   "kind": "shadowing",
-   "skill": "speaking",
-   "tags": [
-    "modalParticles"
-   ],
-   "prompt": "Listen, then repeat aloud.",
-   "text": "Kom toch eens even kijken, het valt echt wel mee.",
-   "en": "Do come and have a look; it really is not that bad.",
-   "focus": "Particles are unstressed; stress KIJken and MEE."
-  },
-  {
-   "id": "x68",
-   "kind": "shadowing",
-   "skill": "speaking",
-   "tags": [
-    "discourse"
-   ],
-   "prompt": "Listen, then repeat aloud.",
-   "text": "Aan de ene kant begrijp ik het, maar aan de andere kant niet.",
-   "en": "On the one hand I understand it, but on the other hand not.",
-   "focus": "Stress ENE and ANdere for contrast."
-  },
-  {
-   "id": "x69",
-   "kind": "shadowing",
-   "skill": "speaking",
-   "tags": [
-    "passive"
-   ],
-   "prompt": "Listen, then repeat aloud.",
-   "text": "Er worden steeds meer zonnepanelen geplaatst.",
-   "en": "More and more solar panels are being installed.",
-   "focus": "Long aa and ee; the g in geplaatst."
-  },
-  {
-   "id": "x70",
-   "kind": "minimalPair",
-   "skill": "listening",
-   "tags": [
-    "pronunciation"
-   ],
-   "prompt": "Which word do you hear?",
-   "pair": [
-    "wit",
-    "wet"
-   ],
-   "say": 0,
-   "focus": "short i versus short e"
-  },
-  {
-   "id": "x71",
-   "kind": "minimalPair",
-   "skill": "listening",
-   "tags": [
-    "pronunciation"
-   ],
-   "prompt": "Which word do you hear?",
-   "pair": [
-    "dijk",
-    "dik"
-   ],
-   "say": 0,
-   "focus": "ij versus short i"
-  },
-  {
-   "id": "x72",
-   "kind": "minimalPair",
-   "skill": "listening",
-   "tags": [
-    "pronunciation"
-   ],
-   "prompt": "Which word do you hear?",
-   "pair": [
-    "steeg",
-    "stijg"
-   ],
-   "say": 1,
-   "focus": "long ee versus ij"
-  },
-  {
-   "id": "x73",
-   "kind": "speakAnswer",
-   "skill": "speaking",
-   "tags": [
-    "discourse"
-   ],
-   "prompt": "Answer aloud in Dutch.",
-   "question": "Wat doet u thuis om energie te besparen?",
-   "questionEn": "What do you do at home to save energy?",
-   "answers": [
-    "Ik zet de verwarming lager en ik douche korter.",
-    "Wij doen altijd het licht uit en we scheiden ons afval.",
-    "Ik doe het licht uit en bovendien douche ik kort."
-   ]
-  },
-  {
-   "id": "x74",
-   "kind": "speakAnswer",
-   "skill": "speaking",
-   "tags": [
-    "discourse",
-    "conditional"
-   ],
-   "prompt": "Answer aloud in Dutch.",
-   "question": "Moet vliegen duurder worden? Geef uw mening.",
-   "questionEn": "Should flying become more expensive? Give your opinion.",
-   "answers": [
-    "Volgens mij wel, omdat vliegen slecht is voor het milieu.",
-    "Ik vind van niet, want dan kunnen veel mensen hun familie niet bezoeken.",
-    "Aan de ene kant wel, maar aan de andere kant wil ik mijn familie bezoeken."
-   ]
-  },
-  {
-   "id": "x75",
-   "kind": "speakAnswer",
-   "skill": "speaking",
-   "tags": [
-    "passive"
-   ],
-   "prompt": "Answer aloud in Dutch.",
-   "question": "Wat wordt er in uw buurt gedaan voor het milieu?",
-   "questionEn": "What is being done in your neighbourhood for the environment?",
-   "answers": [
-    "Er worden bomen geplant.",
-    "Er wordt afval gescheiden en er liggen veel zonnepanelen.",
-    "In onze buurt worden huizen geïsoleerd."
-   ]
-  }
- ],
- "unitTest": [
-  "x07",
-  "x08",
-  "x09",
-  "x10",
-  "x11",
-  "x13",
-  "x16",
-  "x18",
-  "x20",
-  "x25",
-  "x27",
-  "x32",
-  "x34",
-  "x38",
-  "x40",
-  "x45",
-  "x48",
-  "x52",
-  "x57",
-  "x61",
-  "x66",
-  "x69"
- ],
- "lessons": [
-  {
-   "id": "les-1",
-   "type": "dialogue",
-   "title": "Gas-free: a chat over the fence",
-   "estMinutes": 10,
-   "steps": [
-    "d-main",
-    "x54",
-    "x56",
-    "x58",
-    "x60",
-    "x62"
-   ]
-  },
-  {
-   "id": "les-2",
-   "type": "words",
-   "title": "Climate and energy words",
-   "estMinutes": 10,
-   "steps": [
-    "x01",
-    "x02",
-    "x03",
-    "x04",
-    "x05",
-    "x06",
-    "x70",
-    "x71",
-    "x72"
-   ]
-  },
-  {
-   "id": "les-3",
-   "type": "grammar",
-   "title": "Particles and the passive",
-   "estMinutes": 15,
-   "steps": [
-    "g-particles",
-    "g-passive-news",
+  ],
+  "unitTest": [
     "x07",
     "x08",
     "x09",
     "x10",
     "x11",
-    "x12",
     "x13",
-    "x14",
-    "x15",
     "x16",
-    "x17",
     "x18",
-    "x19",
     "x20",
-    "x21",
-    "x22",
-    "x23",
-    "x24",
     "x25",
-    "x26",
-    "x27"
-   ]
-  },
-  {
-   "id": "les-4",
-   "type": "readListen",
-   "title": "News and a reader's letter",
-   "estMinutes": 14,
-   "steps": [
-    "r-nieuws",
-    "r-opinie",
-    "x49",
-    "x50",
-    "x51",
-    "x52",
-    "x53",
-    "x55",
-    "x57",
-    "x59",
-    "x61",
-    "x63"
-   ]
-  },
-  {
-   "id": "les-5",
-   "type": "write",
-   "title": "Write your opinion",
-   "estMinutes": 15,
-   "steps": [
-    "w-mening",
-    "x31",
+    "x27",
     "x32",
-    "x33",
     "x34",
-    "x35",
-    "x36",
-    "x37"
-   ]
-  },
-  {
-   "id": "les-6",
-   "type": "speak",
-   "title": "Discuss it",
-   "estMinutes": 12,
-   "steps": [
-    "rp-buur",
-    "x64",
-    "x65",
-    "x66",
-    "x67",
-    "x68",
-    "x69",
-    "x73",
-    "x74",
-    "x75"
-   ]
-  },
-  {
-   "id": "les-7",
-   "type": "review",
-   "title": "Review",
-   "estMinutes": 12,
-   "steps": [
-    "x28",
-    "x29",
-    "x30",
     "x38",
-    "x39",
     "x40",
-    "x41",
-    "x42",
-    "x43",
-    "x44",
     "x45",
-    "x46",
-    "x47",
-    "x48"
-   ]
-  }
- ],
- "faNotes": [
-  {
-   "topic": "No Persian equivalent for ui and ij/ei",
-   "note": "dijk, huis, uitstoot: practise ij and ui separately; do not replace ui with او or ای."
-  }
- ]
+    "x48",
+    "x52",
+    "x57",
+    "x61",
+    "x66",
+    "x69"
+  ],
+  "lessons": [
+    {
+      "id": "les-1",
+      "type": "dialogue",
+      "title": "Gas-free: a chat over the fence",
+      "estMinutes": 10,
+      "steps": [
+        "d-main",
+        "x54",
+        "x56",
+        "x58",
+        "x60",
+        "x62"
+      ]
+    },
+    {
+      "id": "les-2",
+      "type": "words",
+      "title": "Climate and energy words",
+      "estMinutes": 10,
+      "steps": [
+        "x01",
+        "x02",
+        "x03",
+        "x04",
+        "x05",
+        "x06",
+        "x70",
+        "x71",
+        "x72"
+      ]
+    },
+    {
+      "id": "les-3",
+      "type": "grammar",
+      "title": "Particles and the passive",
+      "estMinutes": 15,
+      "steps": [
+        "g-particles",
+        "g-passive-news",
+        "x07",
+        "x08",
+        "x09",
+        "x10",
+        "x11",
+        "x12",
+        "x13",
+        "x14",
+        "x15",
+        "x16",
+        "x17",
+        "x18",
+        "x19",
+        "x20",
+        "x21",
+        "x22",
+        "x23",
+        "x24",
+        "x25",
+        "x26",
+        "x27"
+      ]
+    },
+    {
+      "id": "les-4",
+      "type": "readListen",
+      "title": "News and a reader's letter",
+      "estMinutes": 14,
+      "steps": [
+        "r-nieuws",
+        "r-opinie",
+        "x49",
+        "x50",
+        "x51",
+        "x52",
+        "x53",
+        "x55",
+        "x57",
+        "x59",
+        "x61",
+        "x63"
+      ]
+    },
+    {
+      "id": "les-5",
+      "type": "write",
+      "title": "Write your opinion",
+      "estMinutes": 15,
+      "steps": [
+        "w-mening",
+        "x31",
+        "x32",
+        "x33",
+        "x34",
+        "x35",
+        "x36",
+        "x37"
+      ]
+    },
+    {
+      "id": "les-6",
+      "type": "speak",
+      "title": "Discuss it",
+      "estMinutes": 12,
+      "steps": [
+        "rp-buur",
+        "x64",
+        "x65",
+        "x66",
+        "x67",
+        "x68",
+        "x69",
+        "x73",
+        "x74",
+        "x75"
+      ]
+    },
+    {
+      "id": "les-7",
+      "type": "review",
+      "title": "Review",
+      "estMinutes": 12,
+      "steps": [
+        "x28",
+        "x29",
+        "x30",
+        "x38",
+        "x39",
+        "x40",
+        "x41",
+        "x42",
+        "x43",
+        "x44",
+        "x45",
+        "x46",
+        "x47",
+        "x48"
+      ]
+    }
+  ],
+  "faNotes": [
+    {
+      "topic": "No Persian equivalent for ui and ij/ei",
+      "note": "dijk, huis, uitstoot: practise ij and ui separately; do not replace ui with او or ای."
+    }
+  ]
 }

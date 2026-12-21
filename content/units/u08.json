@@ -1115,7 +1115,7 @@
     "Say when you expect to come back",
     "Ask a colleague to take over one task"
    ],
-   "modelAnswer": "Geachte mevrouw De Vries,\n\nIk moet me helaas ziek melden. Ik heb griep en koorts en ik voel me erg moe. Van de dokter moet ik thuis blijven en goed rusten. Ik denk dat ik maandag weer kan werken. Kan Daan mijn afspraak van morgen doen?\n\nMet vriendelijke groet,\nAli Karimi",
+   "modelAnswer": "Geachte mevrouw De Vries,\n\nIk moet me helaas ziek melden. Ik heb griep en koorts en ik voel me erg moe. Van de dokter moet ik thuisblijven en goed rusten. Ik denk dat ik maandag weer kan werken. Kan Daan mijn afspraak van morgen doen?\n\nMet vriendelijke groet,\nAli Karimi",
    "targetTags": [
     "reflexive",
     "modalInf",
@@ -1627,7 +1627,8 @@
    "en": "I have had a fever since yesterday.",
    "answers": [
     "Sinds gisteren heb ik koorts.",
-    "Ik heb sinds gisteren koorts."
+    "Ik heb sinds gisteren koorts.",
+    "Ik heb koorts sinds gisteren."
    ]
   },
   {
@@ -1740,7 +1741,8 @@
     "Ik voel me niet goed.",
     "Ik voel me niet lekker.",
     "Ik voel mij niet goed.",
-    "Ik voel mij niet lekker."
+    "Ik voel mij niet lekker.",
+    "Ik voel me niet zo goed."
    ]
   },
   {
@@ -1769,7 +1771,8 @@
    "en": "I have a headache.",
    "answers": [
     "Ik heb hoofdpijn.",
-    "Ik heb pijn in mijn hoofd."
+    "Ik heb pijn in mijn hoofd.",
+    "Ik heb last van hoofdpijn."
    ]
   },
   {
@@ -1802,7 +1805,8 @@
     "U hoeft geen medicijnen te slikken.",
     "U hoeft geen medicijn te gebruiken.",
     "U hoeft geen medicijn te nemen.",
-    "U hoeft geen medicijnen in te nemen."
+    "U hoeft geen medicijnen in te nemen.",
+    "U hoeft geen medicatie te gebruiken."
    ]
   },
   {
@@ -1815,7 +1819,8 @@
    "prompt": "Translate into Dutch.",
    "en": "I have to cough a lot.",
    "answers": [
-    "Ik moet veel hoesten."
+    "Ik moet veel hoesten.",
+    "Ik moet heel veel hoesten."
    ]
   },
   {
@@ -1845,7 +1850,9 @@
    "en": "I have to call in sick.",
    "answers": [
     "Ik moet me ziek melden.",
-    "Ik moet mij ziek melden."
+    "Ik moet mij ziek melden.",
+    "Ik moet me ziekmelden.",
+    "Ik moet mij ziekmelden."
    ]
   },
   {
@@ -2258,7 +2265,7 @@
    "lines": [
     {
      "speaker": "Sara",
-     "nl": "Moet ik thuis blijven?"
+     "nl": "Moet ik thuisblijven?"
     },
     {
      "speaker": "Dokter",
@@ -2294,7 +2301,8 @@
    "answers": [
     "Hoe lang heeft u die klachten al?",
     "Sinds wanneer heeft u koorts?",
-    "Hoe lang hoest u al?"
+    "Hoe lang hoest u al?",
+    "Sinds wanneer heeft u die klachten?"
    ]
   },
   {
@@ -2459,8 +2467,9 @@
    "questionEn": "You have a cold. What should you do?",
    "answers": [
     "Ik moet rusten en veel drinken.",
-    "Ik moet thuis blijven.",
-    "Ik moet veel thee drinken."
+    "Ik moet thuisblijven.",
+    "Ik moet veel thee drinken.",
+    "Ik moet thuis blijven."
    ]
   },
   {

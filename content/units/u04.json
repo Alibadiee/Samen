@@ -835,7 +835,7 @@
    "id": "g-imp",
    "tag": "imperative",
    "title": "Giving instructions: the imperative",
-   "explanation": "To give directions or instructions, use the **stem** of the verb in first position, without a subject: *Loop rechtdoor. Wacht hier. Ga naar links.*\n\nSeparable verbs split, with the prefix at the end: *Sla rechtsaf* comes from *rechts afslaan*; *Steek de straat over* comes from *oversteken*.\n\nThe imperative of *zijn* is *wees*: *Wees voorzichtig.*\n\nPlain imperatives are normal for directions, but for requests they can sound direct. Make them friendlier with small words such as *maar* and *even*: *Kom maar binnen. Wacht even.*\n\nWith strangers you can also use the polite form with *u*: *U loopt rechtdoor* or *Gaat u maar rechtdoor.*\n\nA very common alternative for directions is a normal statement: *Je gaat bij het stoplicht linksaf.* Note the inversion after a time or order word: *Dan ga je rechts.*",
+   "explanation": "To give directions or instructions, use the **stem** of the verb in first position, without a subject: *Loop rechtdoor. Wacht hier. Ga naar links.*\n\nSeparable verbs split, with the prefix at the end: *Sla rechts af* comes from *rechts afslaan*; *Steek de straat over* comes from *oversteken*.\n\nThe imperative of *zijn* is *wees*: *Wees voorzichtig.*\n\nPlain imperatives are normal for directions, but for requests they can sound direct. Make them friendlier with small words such as *maar* and *even*: *Kom maar binnen. Wacht even.*\n\nWith strangers you can also use the polite form with *u*: *U loopt rechtdoor* or *Gaat u maar rechtdoor.*\n\nA very common alternative for directions is a normal statement: *Je gaat bij het stoplicht linksaf.* Note the inversion after a time or order word: *Dan ga je rechts.*",
    "examples": [
     {
      "nl": "Ga rechtdoor tot het plein.",
@@ -1328,7 +1328,8 @@
    "en": "Is it far?",
    "answers": [
     "Is het ver?",
-    "Is dat ver?"
+    "Is dat ver?",
+    "Is het ver weg?"
    ]
   },
   {
@@ -1701,7 +1702,8 @@
    ],
    "en": "Turn left at the bakery.",
    "answers": [
-    "Ga bij de bakker linksaf."
+    "Ga bij de bakker linksaf.",
+    "Ga linksaf bij de bakker."
    ]
   },
   {
@@ -2116,7 +2118,9 @@
     "Ga rechtdoor en ga daarna rechtsaf.",
     "Loop rechtdoor en ga daarna rechtsaf.",
     "Ga rechtdoor en sla daarna rechtsaf.",
-    "Loop rechtdoor en sla daarna rechtsaf."
+    "Loop rechtdoor en sla daarna rechtsaf.",
+    "Ga rechtdoor en sla dan rechts af.",
+    "Ga rechtdoor en ga dan naar rechts."
    ]
   },
   {
@@ -2164,7 +2168,8 @@
     "Ja, er is een bakker op de hoek.",
     "Ja, op de hoek is een bakker.",
     "Ja, er zit een bakker op de hoek.",
-    "Ja, er is een bakker bij het plein."
+    "Ja, er is een bakker bij het plein.",
+    "Ja, er is een bakker om de hoek."
    ]
   },
   {

@@ -85,8 +85,8 @@
    "plural": "dochters",
    "en": "daughter",
    "example": {
-    "nl": "Onze dochter heet Lina.",
-    "en": "Our daughter is called Lina."
+    "nl": "Hun dochter heet Lina.",
+    "en": "Their daughter is called Lina."
    },
    "fa": "دختر"
   },
@@ -1540,7 +1540,8 @@
    "en": "There are many children at the party.",
    "answers": [
     "Er zijn veel kinderen op het feest.",
-    "Op het feest zijn er veel kinderen."
+    "Op het feest zijn er veel kinderen.",
+    "Er zijn op het feest veel kinderen."
    ]
   },
   {
@@ -1650,7 +1651,8 @@
    "prompt": "Translate into Dutch.",
    "en": "My parents live in Iran.",
    "answers": [
-    "Mijn ouders wonen in Iran."
+    "Mijn ouders wonen in Iran.",
+    "In Iran wonen mijn ouders."
    ]
   },
   {
@@ -1763,7 +1765,8 @@
     "Dit is een foto van mijn kleine zus.",
     "Dit is een foto van mijn kleine zusje.",
     "Dat is een foto van mijn zusje.",
-    "Dat is een foto van mijn kleine zus."
+    "Dat is een foto van mijn kleine zus.",
+    "Dat is een foto van mijn kleine zusje."
    ]
   },
   {
@@ -2187,7 +2190,8 @@
    "answers": [
     "Nee, ik heb geen kinderen.",
     "Nee, wij hebben nog geen kinderen.",
-    "Ja, ik heb een dochter."
+    "Ja, ik heb een dochter.",
+    "Nee, ik heb nog geen kinderen."
    ]
   },
   {
@@ -2213,7 +2217,10 @@
    "answers": [
     "Heb je een grote familie?",
     "Heeft u een grote familie?",
-    "Hoe groot is je familie?"
+    "Hoe groot is je familie?",
+    "Heb jij een grote familie?",
+    "Heb je kinderen?",
+    "Heeft u kinderen?"
    ]
   },
   {

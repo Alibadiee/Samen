@@ -557,7 +557,7 @@
    "id": "g-rel",
    "tag": "relativeClause",
    "title": "Relative clauses: die, dat and waar",
-   "explanation": "A relative clause gives more information about a noun. The relative word follows the noun and the conjugated verb goes to the **end**.\n\n- **die** for *de*-words and all plurals: *de kraan **die** lekt*, *de ramen **die** open staan*.\n- **dat** for singular *het*-words: *het raam **dat** niet sluit*.\n- With a preposition and a **thing**, use **waar** + preposition: *de douche **waaronder** het lek zit*, *het probleem **waarover** ik belde*. In speech the preposition often moves back: *het probleem **waar** ik **over** belde*.\n- With a preposition and a **person**, use preposition + **wie**: *de man **met wie** ik sprak*.\n- **waar** alone refers to a place: *het huis **waar** we wonen*.\n\nPut the clause straight after its noun, with a comma after it if the sentence continues: *De loodgieter **die** gisteren kwam, was aardig.* The main verb (*was*) then follows the comma.",
+   "explanation": "A relative clause gives more information about a noun. The relative word follows the noun and the conjugated verb goes to the **end**.\n\n- **die** for *de*-words and all plurals: *de kraan **die** lekt*, *de ramen **die** openstaan*.\n- **dat** for singular *het*-words: *het raam **dat** niet sluit*.\n- With a preposition and a **thing**, use **waar** + preposition: *de douche **waaronder** het lek zit*, *het probleem **waarover** ik belde*. In speech the preposition often moves back: *het probleem **waar** ik **over** belde*.\n- With a preposition and a **person**, use preposition + **wie**: *de man **met wie** ik sprak*.\n- **waar** alone refers to a place: *het huis **waar** we wonen*.\n\nPut the clause straight after its noun, with a comma after it if the sentence continues: *De loodgieter **die** gisteren kwam, was aardig.* The main verb (*was*) then follows the comma.",
    "examples": [
     {
      "nl": "De kraan die lekt, is al oud.",
@@ -1035,7 +1035,8 @@
    "gaps": [
     [
      "daar",
-     "er"
+     "er",
+     "hier"
     ]
    ]
   },
@@ -1194,7 +1195,8 @@
    "answers": [
     "De verwarming is kapot.",
     "De verwarming is stuk.",
-    "De verwarming doet het niet."
+    "De verwarming doet het niet.",
+    "De verwarming is defect."
    ]
   },
   {
@@ -1420,7 +1422,8 @@
    ],
    "en": "We've been waiting for it for a week.",
    "answers": [
-    "We wachten er al een week op."
+    "We wachten er al een week op.",
+    "Al een week wachten we er op."
    ]
   },
   {
@@ -1828,7 +1831,9 @@
     "We hebben er erg veel last van.",
     "Wij hebben er erg veel last van.",
     "We hebben er heel veel last van.",
-    "Wij hebben er heel veel last van."
+    "Wij hebben er heel veel last van.",
+    "We hebben er heel erg last van.",
+    "Wij hebben er heel erg last van."
    ]
   },
   {
@@ -1844,7 +1849,8 @@
    "answers": [
     "Kunt u iemand sturen?",
     "Kun je iemand sturen?",
-    "Kan u iemand sturen?"
+    "Kan u iemand sturen?",
+    "Kan je iemand sturen?"
    ]
   },
   {
@@ -2133,7 +2139,8 @@
    ],
    "en": "We're calling because the tap leaks.",
    "answers": [
-    "We bellen omdat de kraan lekt."
+    "We bellen omdat de kraan lekt.",
+    "Omdat de kraan lekt, bellen we."
    ]
   },
   {

@@ -1,2407 +1,2416 @@
 {
- "id": "u28",
- "number": 28,
- "level": "B1",
- "title": "Dutch society and customs",
- "titleNl": "De Nederlandse samenleving en gewoontes",
- "scenario": "Marieke explains Dutch customs to Ali and Sara: birthdays, national days, directness and the things newcomers are surprised about.",
- "canDo": [
-  {
-   "id": "cd-1",
-   "skill": "speaking",
-   "text": "Can describe customs in the Netherlands and compare them with customs in another country."
-  },
-  {
-   "id": "cd-2",
-   "skill": "listening",
-   "text": "Can follow an explanation of traditions and recognise what people are expected to do."
-  },
-  {
-   "id": "cd-3",
-   "skill": "reading",
-   "text": "Can understand an informative article about national days and social habits."
-  },
-  {
-   "id": "cd-4",
-   "skill": "writing",
-   "text": "Can write a text of about 150 words that describes a tradition and what it means to people."
-  },
-  {
-   "id": "cd-5",
-   "skill": "grammar",
-   "text": "Can use relative clauses with waar plus preposition and er plus preposition."
-  }
- ],
- "lexicon": [
-  {
-   "id": "l-samenleving",
-   "lemma": "samenleving",
-   "pos": "noun",
-   "article": "de",
-   "plural": "samenlevingen",
-   "en": "society",
-   "example": {
-    "nl": "In de Nederlandse samenleving is iedereen vrij om te kiezen.",
-    "en": "In Dutch society everyone is free to choose."
-   },
-   "fa": "جامعه"
-  },
-  {
-   "id": "l-gewoonte",
-   "lemma": "gewoonte",
-   "pos": "noun",
-   "article": "de",
-   "plural": "gewoontes",
-   "en": "habit, custom",
-   "example": {
-    "nl": "Dat is een typisch Nederlandse gewoonte.",
-    "en": "That is a typically Dutch custom."
-   },
-   "fa": "عادت، رسم"
-  },
-  {
-   "id": "l-traditie",
-   "lemma": "traditie",
-   "pos": "noun",
-   "article": "de",
-   "plural": "tradities",
-   "en": "tradition",
-   "example": {
-    "nl": "Het is een oude traditie.",
-    "en": "It is an old tradition."
-   },
-   "fa": "سنت"
-  },
-  {
-   "id": "l-koningsdag",
-   "lemma": "Koningsdag",
-   "pos": "noun",
-   "article": "de",
-   "en": "King's Day (27 April)",
-   "example": {
-    "nl": "Op Koningsdag is bijna iedereen in het oranje.",
-    "en": "On King's Day almost everyone wears orange."
-   }
-  },
-  {
-   "id": "l-vrijmarkt",
-   "lemma": "vrijmarkt",
-   "pos": "noun",
-   "article": "de",
-   "plural": "vrijmarkten",
-   "en": "street market where anyone may sell",
-   "example": {
-    "nl": "Op de vrijmarkt verkopen kinderen hun oude speelgoed.",
-    "en": "At the street market children sell their old toys."
-   }
-  },
-  {
-   "id": "l-sinterklaas",
-   "lemma": "Sinterklaas",
-   "pos": "noun",
-   "article": "de",
-   "en": "Saint Nicholas celebration (5 December)",
-   "example": {
-    "nl": "Met Sinterklaas geven we elkaar kleine cadeaus.",
-    "en": "At Sinterklaas we give each other small presents."
-   }
-  },
-  {
-   "id": "l-pakjesavond",
-   "lemma": "pakjesavond",
-   "pos": "noun",
-   "article": "de",
-   "plural": "pakjesavonden",
-   "en": "present evening on 5 December",
-   "example": {
-    "nl": "Op pakjesavond lezen we gedichten voor.",
-    "en": "On present evening we read poems aloud."
-   }
-  },
-  {
-   "id": "l-gedicht",
-   "lemma": "gedicht",
-   "pos": "noun",
-   "article": "het",
-   "plural": "gedichten",
-   "en": "poem",
-   "example": {
-    "nl": "Ik heb een gedicht voor je geschreven.",
-    "en": "I have written a poem for you."
-   },
-   "fa": "شعر"
-  },
-  {
-   "id": "l-herdenking",
-   "lemma": "herdenking",
-   "pos": "noun",
-   "article": "de",
-   "plural": "herdenkingen",
-   "en": "commemoration",
-   "example": {
-    "nl": "Op 4 mei is er een herdenking op de Dam.",
-    "en": "On 4 May there is a commemoration on Dam Square."
-   },
-   "fa": "مراسم یادبود"
-  },
-  {
-   "id": "l-bevrijding",
-   "lemma": "bevrijding",
-   "pos": "noun",
-   "article": "de",
-   "en": "liberation",
-   "example": {
-    "nl": "Op 5 mei vieren we de bevrijding.",
-    "en": "On 5 May we celebrate the liberation."
-   },
-   "fa": "آزادی"
-  },
-  {
-   "id": "l-stilte",
-   "lemma": "stilte",
-   "pos": "noun",
-   "article": "de",
-   "plural": "stiltes",
-   "en": "silence",
-   "example": {
-    "nl": "Om acht uur is het twee minuten stilte.",
-    "en": "At eight o'clock there are two minutes of silence."
-   },
-   "fa": "سکوت"
-  },
-  {
-   "id": "l-kring",
-   "lemma": "kring",
-   "pos": "noun",
-   "article": "de",
-   "plural": "kringen",
-   "en": "circle",
-   "example": {
-    "nl": "We zaten in een kring met koffie en gebak.",
-    "en": "We sat in a circle with coffee and cake."
-   },
-   "fa": "حلقه"
-  },
-  {
-   "id": "l-gebak",
-   "lemma": "gebak",
-   "pos": "noun",
-   "article": "het",
-   "en": "cake, pastry",
-   "example": {
-    "nl": "Zij trakteert op gebak.",
-    "en": "She treats everyone to cake."
-   }
-  },
-  {
-   "id": "l-oliebol",
-   "lemma": "oliebol",
-   "pos": "noun",
-   "article": "de",
-   "plural": "oliebollen",
-   "en": "Dutch doughnut ball (New Year)",
-   "example": {
-    "nl": "Met oud en nieuw eten we oliebollen.",
-    "en": "At New Year we eat oliebollen."
-   }
-  },
-  {
-   "id": "l-beschuit",
-   "lemma": "beschuit",
-   "pos": "noun",
-   "article": "de",
-   "plural": "beschuiten",
-   "en": "Dutch rusk",
-   "example": {
-    "nl": "Bij een geboorte eet je beschuit met muisjes.",
-    "en": "After a birth you eat rusk with aniseed sprinkles."
-   }
-  },
-  {
-   "id": "l-geboorte",
-   "lemma": "geboorte",
-   "pos": "noun",
-   "article": "de",
-   "plural": "geboorten",
-   "en": "birth",
-   "example": {
-    "nl": "Na de geboorte komen de buren op bezoek.",
-    "en": "After the birth the neighbours visit."
-   },
-   "fa": "تولد نوزاد"
-  },
-  {
-   "id": "l-vrijheid",
-   "lemma": "vrijheid",
-   "pos": "noun",
-   "article": "de",
-   "plural": "vrijheden",
-   "en": "freedom",
-   "example": {
-    "nl": "Vrijheid is niet vanzelfsprekend.",
-    "en": "Freedom cannot be taken for granted."
-   },
-   "fa": "آزادی"
-  },
-  {
-   "id": "l-gelijkheid",
-   "lemma": "gelijkheid",
-   "pos": "noun",
-   "article": "de",
-   "en": "equality",
-   "example": {
-    "nl": "Gelijkheid tussen mannen en vrouwen is belangrijk.",
-    "en": "Equality between men and women is important."
-   },
-   "fa": "برابری"
-  },
-  {
-   "id": "l-mantelzorg",
-   "lemma": "mantelzorg",
-   "pos": "noun",
-   "article": "de",
-   "en": "informal care for family or neighbours",
-   "example": {
-    "nl": "Zij geeft mantelzorg aan haar vader.",
-    "en": "She takes care of her father."
-   }
-  },
-  {
-   "id": "l-vrijwilliger",
-   "lemma": "vrijwilliger",
-   "pos": "noun",
-   "article": "de",
-   "plural": "vrijwilligers",
-   "en": "volunteer",
-   "example": {
-    "nl": "Veel Nederlanders werken als vrijwilliger.",
-    "en": "Many Dutch people work as volunteers."
-   },
-   "fa": "داوطلب"
-  },
-  {
-   "id": "l-vereniging",
-   "lemma": "vereniging",
-   "pos": "noun",
-   "article": "de",
-   "plural": "verenigingen",
-   "en": "club, association",
-   "example": {
-    "nl": "Hij is lid van een sportvereniging of een andere vereniging.",
-    "en": "He is a member of a sports club or another association."
-   },
-   "fa": "انجمن، باشگاه"
-  },
-  {
-   "id": "l-herdenken",
-   "lemma": "herdenken",
-   "pos": "verb",
-   "verb": {
-    "present3": "herdenkt",
-    "pastSg": "herdacht",
-    "pastPl": "herdachten",
-    "participle": "herdacht",
-    "aux": "hebben",
-    "irregular": true
-   },
-   "en": "to commemorate",
-   "example": {
-    "nl": "Op 4 mei herdenken we de doden.",
-    "en": "On 4 May we commemorate the dead."
-   }
-  },
-  {
-   "id": "l-trakteren",
-   "lemma": "trakteren",
-   "pos": "verb",
-   "verb": {
-    "present3": "trakteert",
-    "pastSg": "trakteerde",
-    "pastPl": "trakteerden",
-    "participle": "getrakteerd",
-    "aux": "hebben",
-    "irregular": false
-   },
-   "en": "to treat (others to food)",
-   "example": {
-    "nl": "Op je werk trakteer je zelf op je verjaardag.",
-    "en": "At work you treat others on your own birthday."
-   },
-   "fa": "شیرینی دادن، مهمان کردن"
-  },
-  {
-   "id": "l-wennen",
-   "lemma": "wennen",
-   "pos": "verb",
-   "verb": {
-    "present3": "went",
-    "pastSg": "wende",
-    "pastPl": "wenden",
-    "participle": "gewend",
-    "aux": "hebben/zijn",
-    "irregular": false
-   },
-   "en": "to get used to",
-   "example": {
-    "nl": "Ik moet nog wennen aan het weer.",
-    "en": "I still have to get used to the weather."
-   },
-   "fa": "عادت کردن"
-  },
-  {
-   "id": "l-verbazen",
-   "lemma": "zich verbazen",
-   "pos": "verb",
-   "verb": {
-    "present3": "verbaast zich",
-    "pastSg": "verbaasde zich",
-    "pastPl": "verbaasden zich",
-    "participle": "zich verbaasd",
-    "aux": "hebben",
-    "irregular": false,
-    "reflexive": true
-   },
-   "en": "to be surprised",
-   "example": {
-    "nl": "Ik verbaas me over de directheid.",
-    "en": "I am surprised by the directness."
-   },
-   "fa": "تعجب کردن"
-  },
-  {
-   "id": "l-uitgaan",
-   "lemma": "uitgaan van",
-   "pos": "verb",
-   "verb": {
-    "present3": "gaat uit van",
-    "pastSg": "ging uit van",
-    "pastPl": "gingen uit van",
-    "participle": "uitgegaan van",
-    "aux": "zijn",
-    "irregular": true,
-    "separablePrefix": "uit"
-   },
-   "en": "to assume",
-   "example": {
-    "nl": "Ga er niet van uit dat iedereen thuis is.",
-    "en": "Do not assume that everyone is at home."
-   }
-  },
-  {
-   "id": "l-lootje",
-   "lemma": "lootje",
-   "pos": "noun",
-   "article": "het",
-   "plural": "lootjes",
-   "en": "lot, name drawn from a hat",
-   "example": {
-    "nl": "We trekken lootjes voor Sinterklaas.",
-    "en": "We draw names for Sinterklaas."
-   },
-   "fa": "قرعه"
-  },
-  {
-   "id": "l-directheid",
-   "lemma": "directheid",
-   "pos": "noun",
-   "article": "de",
-   "en": "directness",
-   "example": {
-    "nl": "Aan de directheid moest ik wennen.",
-    "en": "I had to get used to the directness."
-   },
-   "fa": "رک‌گویی"
-  },
-  {
-   "id": "l-verheugen",
-   "lemma": "verheugen",
-   "pos": "verb",
-   "verb": {
-    "present3": "verheugt zich",
-    "pastSg": "verheugde zich",
-    "pastPl": "verheugden zich",
-    "participle": "zich verheugd",
-    "aux": "hebben",
-    "irregular": false,
-    "reflexive": true
-   },
-   "en": "to look forward to (zich verheugen op)",
-   "example": {
-    "nl": "Ik verheug me op het feest.",
-    "en": "I am looking forward to the party."
-   }
-  },
-  {
-   "id": "l-plagen",
-   "lemma": "plagen",
-   "pos": "verb",
-   "verb": {
-    "present3": "plaagt",
-    "pastSg": "plaagde",
-    "pastPl": "plaagden",
-    "participle": "geplaagd",
-    "aux": "hebben",
-    "irregular": false
-   },
-   "en": "to tease",
-   "example": {
-    "nl": "Je mag elkaar in het gedicht een beetje plagen.",
-    "en": "You may tease each other a little in the poem."
-   },
-   "fa": "سربه‌سر گذاشتن"
-  },
-  {
-   "id": "l-direct",
-   "lemma": "direct",
-   "pos": "adj",
-   "en": "direct, straightforward",
-   "example": {
-    "nl": "Nederlanders zijn vaak heel direct.",
-    "en": "Dutch people are often very direct."
-   },
-   "fa": "رک، صریح"
-  },
-  {
-   "id": "l-beleefd",
-   "lemma": "beleefd",
-   "pos": "adj",
-   "en": "polite",
-   "example": {
-    "nl": "Het is beleefd om op tijd te komen.",
-    "en": "It is polite to be on time."
-   },
-   "fa": "مؤدب"
-  },
-  {
-   "id": "l-onbeleefd",
-   "lemma": "onbeleefd",
-   "pos": "adj",
-   "en": "impolite",
-   "example": {
-    "nl": "Te laat komen vinden ze onbeleefd.",
-    "en": "They find arriving late impolite."
-   },
-   "fa": "بی‌ادب"
-  },
-  {
-   "id": "l-vanzelfsprekend",
-   "lemma": "vanzelfsprekend",
-   "pos": "adj",
-   "en": "self-evident, obvious",
-   "example": {
-    "nl": "Voor mij was dat niet vanzelfsprekend.",
-    "en": "For me that was not obvious."
-   },
-   "fa": "بدیهی"
-  },
-  {
-   "id": "l-typisch",
-   "lemma": "typisch",
-   "pos": "adj",
-   "en": "typical",
-   "example": {
-    "nl": "Fietsen in de regen is typisch Nederlands.",
-    "en": "Cycling in the rain is typically Dutch."
-   }
-  },
-  {
-   "id": "l-nieuwkomer",
-   "lemma": "nieuwkomer",
-   "pos": "noun",
-   "en": "newcomer",
-   "example": {
-    "nl": "Als nieuwkomer begrijp je niet alles meteen.",
-    "en": "As a newcomer you do not understand everything at once."
-   },
-   "article": "de",
-   "plural": "nieuwkomers"
-  },
-  {
-   "id": "l-doe-gewoon",
-   "lemma": "doe maar gewoon",
-   "pos": "phrase",
-   "en": "just act normal (don't show off)",
-   "example": {
-    "nl": "Doe maar gewoon, zeggen de Nederlanders.",
-    "en": "Just act normal, the Dutch say."
-   }
-  }
- ],
- "grammar": [
-  {
-   "id": "g-waar",
-   "tag": "relativeClause",
-   "title": "Relative clauses with waar + preposition",
-   "explanation": "When a relative clause needs a preposition and refers to a **thing**, Dutch does not say *met dat* or *op die*. It uses **waar** + preposition: *de traditie **waarover** we praten*, *het feest **waarnaar** ik uitkijk*.\n\nWaar and the preposition may be written together or split, with the preposition near the end: *Dat is het feest **waar** ik **naar** uitkijk.* Both are correct; the split form is very common in speech.\n\nTwo prepositions change form: *met* → **mee** (*waarmee*) and *tot* → **toe** (*waartoe*).\n\nFor **people**, use preposition + **wie**: *de buurvrouw **met wie** ik koffie drink*. In speech you also hear *waarmee* for people, but *met wie* is the safe choice.\n\nBecause this is a subordinate clause, the verb goes to the end. Without a noun to refer to, *waar* can also point to a whole idea: *Hij kwam te laat, waarover zij zich verbaasde.*",
-   "examples": [
+  "id": "u28",
+  "number": 28,
+  "level": "B1",
+  "title": "Dutch society and customs",
+  "titleNl": "De Nederlandse samenleving en gewoontes",
+  "scenario": "Marieke explains Dutch customs to Ali and Sara: birthdays, national days, directness and the things newcomers are surprised about.",
+  "canDo": [
     {
-     "nl": "Dat is de gewoonte waarover ik me verbaas.",
-     "en": "That is the custom that surprises me."
+      "id": "cd-1",
+      "skill": "speaking",
+      "text": "Can describe customs in the Netherlands and compare them with customs in another country."
     },
     {
-     "nl": "Koningsdag is een feest waar veel mensen naar uitkijken.",
-     "en": "King's Day is a party many people look forward to."
+      "id": "cd-2",
+      "skill": "listening",
+      "text": "Can follow an explanation of traditions and recognise what people are expected to do."
     },
     {
-     "nl": "De pen waarmee ik het gedicht schreef, is kwijt.",
-     "en": "The pen with which I wrote the poem is lost."
+      "id": "cd-3",
+      "skill": "reading",
+      "text": "Can understand an informative article about national days and social habits."
     },
     {
-     "nl": "De buurvrouw met wie ik praat, heet Marieke.",
-     "en": "The neighbour I talk to is called Marieke."
+      "id": "cd-4",
+      "skill": "writing",
+      "text": "Can write a text of about 150 words that describes a tradition and what it means to people."
     },
     {
-     "nl": "Het land waar ik vandaan kom, viert Nowruz.",
-     "en": "The country I come from celebrates Nowruz."
+      "id": "cd-5",
+      "skill": "grammar",
+      "text": "Can use relative clauses with waar plus preposition and er plus preposition."
     }
-   ],
-   "commonErrors": [
-    {
-     "wrong": "Het feest naar dat ik uitkijk.",
-     "right": "Het feest waarnaar ik uitkijk.",
-     "why": "For things use waar + preposition, not preposition + dat."
-    },
-    {
-     "wrong": "De man waarover ik praatte met.",
-     "right": "De man met wie ik praatte.",
-     "why": "For a person use preposition + wie."
-    },
-    {
-     "wrong": "De tas waarmet ik fiets.",
-     "right": "De tas waarmee ik fiets.",
-     "why": "met becomes mee after waar."
-    }
-   ],
-   "fa": "Persian uses که plus a preposition with a pronoun (که با آن); Dutch joins it into one word: waarmee."
-  },
-  {
-   "id": "g-erprep",
-   "tag": "erPreposition",
-   "title": "er + preposition",
-   "explanation": "When a preposition refers back to a thing or an idea, do not use *het* or *dat* after it. Use **er** + preposition: *Ik wen aan het weer.* → *Ik wen **eraan**.*\n\nWhen there is an object, an adverb or *niet*, er and the preposition split: *Ik verbaas me **er** soms **over**.* *We hebben **er** gisteren lang **over** gesproken.*\n\nWith **daar** you stress the thing: *Daar ben ik het niet mee eens.* With **waar** you ask: *Waar denk je aan?*\n\ner + preposition can also announce a whole clause that follows: *Ik ben **er**aan gewend **dat** iedereen op tijd is.* *Ik verheug me **erop** (om) je te zien.*\n\nAgain, *met* becomes *mee* (*ermee*) and *tot* becomes *toe* (*ertoe*). For people use a pronoun: *Ik denk aan haar.*",
-   "examples": [
-    {
-     "nl": "Ik ben er nog niet aan gewend.",
-     "en": "I am not used to it yet."
-    },
-    {
-     "nl": "We hebben er veel over gehoord.",
-     "en": "We have heard a lot about it."
-    },
-    {
-     "nl": "Daar kijk ik naar uit.",
-     "en": "I am looking forward to that."
-    },
-    {
-     "nl": "Waar praten jullie over?",
-     "en": "What are you talking about?"
-    },
-    {
-     "nl": "Ik reken erop dat je komt.",
-     "en": "I am counting on you coming."
-    }
-   ],
-   "commonErrors": [
-    {
-     "wrong": "Ik ben gewend aan het.",
-     "right": "Ik ben eraan gewend.",
-     "why": "Use er + preposition for a thing."
-    },
-    {
-     "wrong": "Met dat ben ik blij.",
-     "right": "Daar ben ik blij mee.",
-     "why": "Use daar ... mee instead of met dat."
-    },
-    {
-     "wrong": "Ik verbaas me vaak over het.",
-     "right": "Ik verbaas me er vaak over.",
-     "why": "er comes early, the preposition later in the sentence."
-    }
-   ]
-  }
- ],
- "dialogue": {
-  "id": "d-main",
-  "title": "Waarom zitten we in een kring?",
-  "setting": "Marieke invites Ali and Sara for coffee and explains some Dutch customs.",
-  "speakers": [
-   {
-    "name": "Marieke",
-    "role": "neighbour",
-    "voice": "female"
-   },
-   {
-    "name": "Sara",
-    "role": "newcomer",
-    "voice": "female"
-   },
-   {
-    "name": "Ali",
-    "role": "newcomer",
-    "voice": "male"
-   }
   ],
-  "lines": [
-   {
-    "speaker": "Marieke",
-    "nl": "Kom binnen! Neem een kopje koffie en een stuk gebak.",
-    "en": "Come in! Have a cup of coffee and a piece of cake."
-   },
-   {
-    "speaker": "Sara",
-    "nl": "Dank je wel. En gefeliciteerd met je verjaardag!",
-    "en": "Thank you. And happy birthday!"
-   },
-   {
-    "speaker": "Ali",
-    "nl": "Is dat de gewoonte waar je het over had? Iedereen zit in een kring.",
-    "en": "Is that the custom you were talking about? Everyone sits in a circle."
-   },
-   {
-    "speaker": "Marieke",
-    "nl": "Ja, dat is typisch Nederlands. En je feliciteert ook de familie.",
-    "en": "Yes, that is typically Dutch. And you also congratulate the family."
-   },
-   {
-    "speaker": "Sara",
-    "nl": "Dus ik zeg tegen je man ook gefeliciteerd? Daar moet ik aan wennen.",
-    "en": "So I also say congratulations to your husband? I have to get used to that."
-   },
-   {
-    "speaker": "Marieke",
-    "nl": "Dat doet bijna iedereen. Je hoeft er niet lang over na te denken.",
-    "en": "Almost everyone does that. You do not need to think about it for long."
-   },
-   {
-    "speaker": "Ali",
-    "nl": "Gisteren zei een collega dat mijn trui niet mooi was. Ik verbaasde me daarover.",
-    "en": "Yesterday a colleague said my jumper was not nice. I was surprised by that."
-   },
-   {
-    "speaker": "Marieke",
-    "nl": "Wij zijn nogal direct. Meestal bedoelen we er niets kwaads mee.",
-    "en": "We are rather direct. Usually we mean nothing bad by it."
-   },
-   {
-    "speaker": "Sara",
-    "nl": "Bij ons is dat heel anders. Je zegt niet meteen wat je denkt.",
-    "en": "In our culture it is very different. You do not say at once what you think."
-   },
-   {
-    "speaker": "Marieke",
-    "nl": "Dat kan ik me voorstellen. En waar kijken jullie naar uit dit jaar?",
-    "en": "I can imagine that. And what are you looking forward to this year?"
-   },
-   {
-    "speaker": "Ali",
-    "nl": "Naar Koningsdag! Ik heb gehoord dat er een vrijmarkt is.",
-    "en": "To King's Day! I have heard there is a street market."
-   },
-   {
-    "speaker": "Marieke",
-    "nl": "Klopt. Daar verkopen kinderen speelgoed waar ze niet meer mee spelen.",
-    "en": "Right. There children sell toys that they no longer play with."
-   },
-   {
-    "speaker": "Sara",
-    "nl": "En op 4 mei? Daar heb ik op het werk iets over gehoord.",
-    "en": "And on 4 May? I heard something about it at work."
-   },
-   {
-    "speaker": "Marieke",
-    "nl": "Dan herdenken we de oorlog. Om acht uur is het twee minuten stil.",
-    "en": "Then we commemorate the war. At eight o'clock there are two minutes of silence."
-   },
-   {
-    "speaker": "Ali",
-    "nl": "Dan zorg ik dat mijn telefoon uit staat.",
-    "en": "Then I will make sure my phone is off."
-   },
-   {
-    "speaker": "Marieke",
-    "nl": "Goed idee. En de volgende dag vieren we de vrijheid.",
-    "en": "Good idea. And the next day we celebrate freedom."
-   }
+  "lexicon": [
+    {
+      "id": "l-samenleving",
+      "lemma": "samenleving",
+      "pos": "noun",
+      "article": "de",
+      "plural": "samenlevingen",
+      "en": "society",
+      "example": {
+        "nl": "In de Nederlandse samenleving is iedereen vrij om te kiezen.",
+        "en": "In Dutch society everyone is free to choose."
+      },
+      "fa": "جامعه"
+    },
+    {
+      "id": "l-gewoonte",
+      "lemma": "gewoonte",
+      "pos": "noun",
+      "article": "de",
+      "plural": "gewoontes",
+      "en": "habit, custom",
+      "example": {
+        "nl": "Dat is een typisch Nederlandse gewoonte.",
+        "en": "That is a typically Dutch custom."
+      },
+      "fa": "عادت، رسم"
+    },
+    {
+      "id": "l-traditie",
+      "lemma": "traditie",
+      "pos": "noun",
+      "article": "de",
+      "plural": "tradities",
+      "en": "tradition",
+      "example": {
+        "nl": "Het is een oude traditie.",
+        "en": "It is an old tradition."
+      },
+      "fa": "سنت"
+    },
+    {
+      "id": "l-koningsdag",
+      "lemma": "Koningsdag",
+      "pos": "noun",
+      "article": "de",
+      "en": "King's Day (27 April)",
+      "example": {
+        "nl": "Op Koningsdag is bijna iedereen in het oranje.",
+        "en": "On King's Day almost everyone wears orange."
+      }
+    },
+    {
+      "id": "l-vrijmarkt",
+      "lemma": "vrijmarkt",
+      "pos": "noun",
+      "article": "de",
+      "plural": "vrijmarkten",
+      "en": "street market where anyone may sell",
+      "example": {
+        "nl": "Op de vrijmarkt verkopen kinderen hun oude speelgoed.",
+        "en": "At the street market children sell their old toys."
+      }
+    },
+    {
+      "id": "l-sinterklaas",
+      "lemma": "Sinterklaas",
+      "pos": "noun",
+      "article": "de",
+      "en": "Saint Nicholas celebration (5 December)",
+      "example": {
+        "nl": "Met Sinterklaas geven we elkaar kleine cadeaus.",
+        "en": "At Sinterklaas we give each other small presents."
+      }
+    },
+    {
+      "id": "l-pakjesavond",
+      "lemma": "pakjesavond",
+      "pos": "noun",
+      "article": "de",
+      "plural": "pakjesavonden",
+      "en": "present evening on 5 December",
+      "example": {
+        "nl": "Op pakjesavond lezen we gedichten voor.",
+        "en": "On present evening we read poems aloud."
+      }
+    },
+    {
+      "id": "l-gedicht",
+      "lemma": "gedicht",
+      "pos": "noun",
+      "article": "het",
+      "plural": "gedichten",
+      "en": "poem",
+      "example": {
+        "nl": "Ik heb een gedicht voor je geschreven.",
+        "en": "I have written a poem for you."
+      },
+      "fa": "شعر"
+    },
+    {
+      "id": "l-herdenking",
+      "lemma": "herdenking",
+      "pos": "noun",
+      "article": "de",
+      "plural": "herdenkingen",
+      "en": "commemoration",
+      "example": {
+        "nl": "Op 4 mei is er een herdenking op de Dam.",
+        "en": "On 4 May there is a commemoration on Dam Square."
+      },
+      "fa": "مراسم یادبود"
+    },
+    {
+      "id": "l-bevrijding",
+      "lemma": "bevrijding",
+      "pos": "noun",
+      "article": "de",
+      "en": "liberation",
+      "example": {
+        "nl": "Op 5 mei vieren we de bevrijding.",
+        "en": "On 5 May we celebrate the liberation."
+      },
+      "fa": "آزادی"
+    },
+    {
+      "id": "l-stilte",
+      "lemma": "stilte",
+      "pos": "noun",
+      "article": "de",
+      "plural": "stiltes",
+      "en": "silence",
+      "example": {
+        "nl": "Om acht uur volgen twee minuten stilte.",
+        "en": "At eight o'clock there are two minutes of silence."
+      },
+      "fa": "سکوت"
+    },
+    {
+      "id": "l-kring",
+      "lemma": "kring",
+      "pos": "noun",
+      "article": "de",
+      "plural": "kringen",
+      "en": "circle",
+      "example": {
+        "nl": "We zaten in een kring met koffie en gebak.",
+        "en": "We sat in a circle with coffee and cake."
+      },
+      "fa": "حلقه"
+    },
+    {
+      "id": "l-gebak",
+      "lemma": "gebak",
+      "pos": "noun",
+      "article": "het",
+      "en": "cake, pastry",
+      "example": {
+        "nl": "Zij trakteert op gebak.",
+        "en": "She treats everyone to cake."
+      }
+    },
+    {
+      "id": "l-oliebol",
+      "lemma": "oliebol",
+      "pos": "noun",
+      "article": "de",
+      "plural": "oliebollen",
+      "en": "Dutch doughnut ball (New Year)",
+      "example": {
+        "nl": "Met oud en nieuw eten we oliebollen.",
+        "en": "At New Year we eat oliebollen."
+      }
+    },
+    {
+      "id": "l-beschuit",
+      "lemma": "beschuit",
+      "pos": "noun",
+      "article": "de",
+      "plural": "beschuiten",
+      "en": "Dutch rusk",
+      "example": {
+        "nl": "Bij een geboorte eet je beschuit met muisjes.",
+        "en": "After a birth you eat rusk with aniseed sprinkles."
+      }
+    },
+    {
+      "id": "l-geboorte",
+      "lemma": "geboorte",
+      "pos": "noun",
+      "article": "de",
+      "plural": "geboorten",
+      "en": "birth",
+      "example": {
+        "nl": "Na de geboorte komen de buren op bezoek.",
+        "en": "After the birth the neighbours visit."
+      },
+      "fa": "تولد نوزاد"
+    },
+    {
+      "id": "l-vrijheid",
+      "lemma": "vrijheid",
+      "pos": "noun",
+      "article": "de",
+      "plural": "vrijheden",
+      "en": "freedom",
+      "example": {
+        "nl": "Vrijheid is niet vanzelfsprekend.",
+        "en": "Freedom cannot be taken for granted."
+      },
+      "fa": "آزادی"
+    },
+    {
+      "id": "l-gelijkheid",
+      "lemma": "gelijkheid",
+      "pos": "noun",
+      "article": "de",
+      "en": "equality",
+      "example": {
+        "nl": "Gelijkheid tussen mannen en vrouwen is belangrijk.",
+        "en": "Equality between men and women is important."
+      },
+      "fa": "برابری"
+    },
+    {
+      "id": "l-mantelzorg",
+      "lemma": "mantelzorg",
+      "pos": "noun",
+      "article": "de",
+      "en": "informal care for family or neighbours",
+      "example": {
+        "nl": "Zij geeft mantelzorg aan haar vader.",
+        "en": "She takes care of her father."
+      }
+    },
+    {
+      "id": "l-vrijwilliger",
+      "lemma": "vrijwilliger",
+      "pos": "noun",
+      "article": "de",
+      "plural": "vrijwilligers",
+      "en": "volunteer",
+      "example": {
+        "nl": "Veel Nederlanders werken als vrijwilliger.",
+        "en": "Many Dutch people work as volunteers."
+      },
+      "fa": "داوطلب"
+    },
+    {
+      "id": "l-vereniging",
+      "lemma": "vereniging",
+      "pos": "noun",
+      "article": "de",
+      "plural": "verenigingen",
+      "en": "club, association",
+      "example": {
+        "nl": "Hij is lid van een sportvereniging of een andere vereniging.",
+        "en": "He is a member of a sports club or another association."
+      },
+      "fa": "انجمن، باشگاه"
+    },
+    {
+      "id": "l-herdenken",
+      "lemma": "herdenken",
+      "pos": "verb",
+      "verb": {
+        "present3": "herdenkt",
+        "pastSg": "herdacht",
+        "pastPl": "herdachten",
+        "participle": "herdacht",
+        "aux": "hebben",
+        "irregular": true
+      },
+      "en": "to commemorate",
+      "example": {
+        "nl": "Op 4 mei herdenken we de doden.",
+        "en": "On 4 May we commemorate the dead."
+      }
+    },
+    {
+      "id": "l-trakteren",
+      "lemma": "trakteren",
+      "pos": "verb",
+      "verb": {
+        "present3": "trakteert",
+        "pastSg": "trakteerde",
+        "pastPl": "trakteerden",
+        "participle": "getrakteerd",
+        "aux": "hebben",
+        "irregular": false
+      },
+      "en": "to treat (others to food)",
+      "example": {
+        "nl": "Op je werk trakteer je zelf op je verjaardag.",
+        "en": "At work you treat others on your own birthday."
+      },
+      "fa": "شیرینی دادن، مهمان کردن"
+    },
+    {
+      "id": "l-wennen",
+      "lemma": "wennen",
+      "pos": "verb",
+      "verb": {
+        "present3": "went",
+        "pastSg": "wende",
+        "pastPl": "wenden",
+        "participle": "gewend",
+        "aux": "hebben/zijn",
+        "irregular": false
+      },
+      "en": "to get used to",
+      "example": {
+        "nl": "Ik moet nog wennen aan het weer.",
+        "en": "I still have to get used to the weather."
+      },
+      "fa": "عادت کردن"
+    },
+    {
+      "id": "l-verbazen",
+      "lemma": "zich verbazen",
+      "pos": "verb",
+      "verb": {
+        "present3": "verbaast zich",
+        "pastSg": "verbaasde zich",
+        "pastPl": "verbaasden zich",
+        "participle": "zich verbaasd",
+        "aux": "hebben",
+        "irregular": false,
+        "reflexive": true
+      },
+      "en": "to be surprised",
+      "example": {
+        "nl": "Ik verbaas me over de directheid.",
+        "en": "I am surprised by the directness."
+      },
+      "fa": "تعجب کردن"
+    },
+    {
+      "id": "l-uitgaan",
+      "lemma": "uitgaan van",
+      "pos": "verb",
+      "verb": {
+        "present3": "gaat uit van",
+        "pastSg": "ging uit van",
+        "pastPl": "gingen uit van",
+        "participle": "uitgegaan van",
+        "aux": "zijn",
+        "irregular": true,
+        "separablePrefix": "uit"
+      },
+      "en": "to assume",
+      "example": {
+        "nl": "Ga er niet van uit dat iedereen thuis is.",
+        "en": "Do not assume that everyone is at home."
+      }
+    },
+    {
+      "id": "l-lootje",
+      "lemma": "lootje",
+      "pos": "noun",
+      "article": "het",
+      "plural": "lootjes",
+      "en": "lot, name drawn from a hat",
+      "example": {
+        "nl": "We trekken lootjes voor Sinterklaas.",
+        "en": "We draw names for Sinterklaas."
+      },
+      "fa": "قرعه"
+    },
+    {
+      "id": "l-directheid",
+      "lemma": "directheid",
+      "pos": "noun",
+      "article": "de",
+      "en": "directness",
+      "example": {
+        "nl": "Aan de directheid moest ik wennen.",
+        "en": "I had to get used to the directness."
+      },
+      "fa": "رک‌گویی"
+    },
+    {
+      "id": "l-verheugen",
+      "lemma": "verheugen",
+      "pos": "verb",
+      "verb": {
+        "present3": "verheugt zich",
+        "pastSg": "verheugde zich",
+        "pastPl": "verheugden zich",
+        "participle": "zich verheugd",
+        "aux": "hebben",
+        "irregular": false,
+        "reflexive": true
+      },
+      "en": "to look forward to (zich verheugen op)",
+      "example": {
+        "nl": "Ik verheug me op het feest.",
+        "en": "I am looking forward to the party."
+      }
+    },
+    {
+      "id": "l-plagen",
+      "lemma": "plagen",
+      "pos": "verb",
+      "verb": {
+        "present3": "plaagt",
+        "pastSg": "plaagde",
+        "pastPl": "plaagden",
+        "participle": "geplaagd",
+        "aux": "hebben",
+        "irregular": false
+      },
+      "en": "to tease",
+      "example": {
+        "nl": "Je mag elkaar in het gedicht een beetje plagen.",
+        "en": "You may tease each other a little in the poem."
+      },
+      "fa": "سربه‌سر گذاشتن"
+    },
+    {
+      "id": "l-direct",
+      "lemma": "direct",
+      "pos": "adj",
+      "en": "direct, straightforward",
+      "example": {
+        "nl": "Nederlanders zijn vaak heel direct.",
+        "en": "Dutch people are often very direct."
+      },
+      "fa": "رک، صریح"
+    },
+    {
+      "id": "l-beleefd",
+      "lemma": "beleefd",
+      "pos": "adj",
+      "en": "polite",
+      "example": {
+        "nl": "Het is beleefd om op tijd te komen.",
+        "en": "It is polite to be on time."
+      },
+      "fa": "مؤدب"
+    },
+    {
+      "id": "l-onbeleefd",
+      "lemma": "onbeleefd",
+      "pos": "adj",
+      "en": "impolite",
+      "example": {
+        "nl": "Te laat komen vinden ze onbeleefd.",
+        "en": "They find arriving late impolite."
+      },
+      "fa": "بی‌ادب"
+    },
+    {
+      "id": "l-vanzelfsprekend",
+      "lemma": "vanzelfsprekend",
+      "pos": "adj",
+      "en": "self-evident, obvious",
+      "example": {
+        "nl": "Voor mij was dat niet vanzelfsprekend.",
+        "en": "For me that was not obvious."
+      },
+      "fa": "بدیهی"
+    },
+    {
+      "id": "l-typisch",
+      "lemma": "typisch",
+      "pos": "adj",
+      "en": "typical",
+      "example": {
+        "nl": "Fietsen in de regen is typisch Nederlands.",
+        "en": "Cycling in the rain is typically Dutch."
+      }
+    },
+    {
+      "id": "l-nieuwkomer",
+      "lemma": "nieuwkomer",
+      "pos": "noun",
+      "en": "newcomer",
+      "example": {
+        "nl": "Als nieuwkomer begrijp je niet alles meteen.",
+        "en": "As a newcomer you do not understand everything at once."
+      },
+      "article": "de",
+      "plural": "nieuwkomers"
+    },
+    {
+      "id": "l-doe-gewoon",
+      "lemma": "doe maar gewoon",
+      "pos": "phrase",
+      "en": "just act normal (don't show off)",
+      "example": {
+        "nl": "Doe maar gewoon, zeggen de Nederlanders.",
+        "en": "Just act normal, the Dutch say."
+      }
+    }
   ],
-  "questions": [
-   {
-    "id": "dq1",
-    "question": "What does Marieke say you do at a birthday?",
-    "options": [
-     "Congratulate the family too",
-     "Stand in the garden",
-     "Bring a full meal"
-    ],
-    "correct": 0
-   },
-   {
-    "id": "dq2",
-    "question": "What surprised Ali?",
-    "options": [
-     "A colleague's direct remark about his jumper",
-     "The price of cake",
-     "The music"
-    ],
-    "correct": 0
-   },
-   {
-    "id": "dq3",
-    "question": "What do children sell at the street market?",
-    "options": [
-     "Toys they no longer play with",
-     "Homemade soup",
-     "Old bikes only"
-    ],
-    "correct": 0
-   },
-   {
-    "id": "dq4",
-    "question": "What happens at eight on 4 May?",
-    "options": [
-     "Fireworks",
-     "Two minutes of silence",
-     "A parade"
-    ],
-    "correct": 1
-   }
-  ]
- },
- "readings": [
-  {
-   "id": "r-feestdagen",
-   "title": "Drie dagen die Nederlanders belangrijk vinden",
-   "genre": "article",
-   "text": "Wie in Nederland komt wonen, merkt al snel dat sommige dagen in het jaar bijzonder zijn. Hieronder staan drie dagen waarover nieuwkomers vaak vragen stellen.\n\nKoningsdag\nOp 27 april is de koning jarig en dat viert het hele land. Valt die dag op een zondag, dan is het feest een dag eerder. Veel mensen dragen iets oranjes. In bijna elke stad is een vrijmarkt, waar iedereen zonder vergunning spullen mag verkopen. Kinderen zitten op een kleedje op de stoep met boeken en speelgoed waar ze niet meer mee spelen. Er is muziek en het is druk in de straten. Neem de fiets niet mee naar het centrum, want daar kom je er niet mee door.\n\nDodenherdenking en Bevrijdingsdag\nOp 4 mei herdenkt Nederland de mensen die in oorlogen zijn overleden, vooral in de Tweede Wereldoorlog. Om acht uur 's avonds is het twee minuten stil. Treinen en bussen wachten en veel mensen staan op uit respect. Op 5 mei wordt de bevrijding gevierd. In veel steden zijn er gratis festivals. Het is een dag waarop mensen nadenken over vrijheid, een recht dat niet vanzelfsprekend is.\n\nSinterklaas\nHalverwege november komt Sinterklaas met de boot aan. Kinderen zetten hun schoen klaar en zingen liedjes, in de hoop dat er de volgende ochtend iets lekkers in zit. Op 5 december is het pakjesavond. Volwassenen trekken vaak lootjes: iedereen koopt een cadeau voor één persoon en schrijft daar een gedicht bij. In zo'n gedicht mag je iemand een beetje plagen. Dat hoort erbij, zolang het vriendelijk blijft.\n\nAls je deze dagen leert kennen, begrijp je beter waarover collega's en buren praten. En wie weet ga je er zelf ook naar uitkijken.",
-   "questions": [
+  "grammar": [
     {
-     "id": "rq1",
-     "question": "What happens if 27 April is a Sunday?",
-     "options": [
-      "The party is a day earlier",
-      "The party is cancelled",
-      "The party is a week later"
-     ],
-     "correct": 0
+      "id": "g-waar",
+      "tag": "relativeClause",
+      "title": "Relative clauses with waar + preposition",
+      "explanation": "When a relative clause needs a preposition and refers to a **thing**, Dutch does not say *met dat* or *op die*. It uses **waar** + preposition: *de traditie **waarover** we praten*, *het feest **waarnaar** ik uitkijk*.\n\nWaar and the preposition may be written together or split, with the preposition near the end: *Dat is het feest **waar** ik **naar** uitkijk.* Both are correct; the split form is very common in speech.\n\nTwo prepositions change form: *met* → **mee** (*waarmee*) and *tot* → **toe** (*waartoe*).\n\nFor **people**, use preposition + **wie**: *de buurvrouw **met wie** ik koffie drink*. In speech you also hear *waarmee* for people, but *met wie* is the safe choice.\n\nBecause this is a subordinate clause, the verb goes to the end. Without a noun to refer to, *waar* can also point to a whole idea: *Hij kwam te laat, waarover zij zich verbaasde.*",
+      "examples": [
+        {
+          "nl": "Dat is de gewoonte waarover ik me verbaas.",
+          "en": "That is the custom that surprises me."
+        },
+        {
+          "nl": "Koningsdag is een feest waar veel mensen naar uitkijken.",
+          "en": "King's Day is a party many people look forward to."
+        },
+        {
+          "nl": "De pen waarmee ik het gedicht schreef, is kwijt.",
+          "en": "The pen with which I wrote the poem is lost."
+        },
+        {
+          "nl": "De buurvrouw met wie ik praat, heet Marieke.",
+          "en": "The neighbour I talk to is called Marieke."
+        },
+        {
+          "nl": "Het land waar ik vandaan kom, viert Nowruz.",
+          "en": "The country I come from celebrates Nowruz."
+        }
+      ],
+      "commonErrors": [
+        {
+          "wrong": "Het feest naar dat ik uitkijk.",
+          "right": "Het feest waarnaar ik uitkijk.",
+          "why": "For things use waar + preposition, not preposition + dat."
+        },
+        {
+          "wrong": "De man waarover ik praatte met.",
+          "right": "De man met wie ik praatte.",
+          "why": "For a person use preposition + wie."
+        },
+        {
+          "wrong": "De tas waarmet ik fiets.",
+          "right": "De tas waarmee ik fiets.",
+          "why": "met becomes mee after waar."
+        }
+      ],
+      "fa": "Persian uses که plus a preposition with a pronoun (که با آن); Dutch joins it into one word: waarmee."
     },
     {
-     "id": "rq2",
-     "question": "Why should you not take your bike to the centre on King's Day?",
-     "options": [
-      "It is forbidden to own a bike then",
-      "You cannot get through with it",
-      "Bikes are sold there"
-     ],
-     "correct": 1
-    },
-    {
-     "id": "rq3",
-     "question": "What do people do at 8 pm on 4 May?",
-     "options": [
-      "Keep two minutes of silence",
-      "Go to a festival",
-      "Sing songs"
-     ],
-     "correct": 0
-    },
-    {
-     "id": "rq4",
-     "question": "What goes with a Sinterklaas present for adults?",
-     "options": [
-      "A poem",
-      "A flower",
-      "Money"
-     ],
-     "correct": 0
+      "id": "g-erprep",
+      "tag": "erPreposition",
+      "title": "er + preposition",
+      "explanation": "When a preposition refers back to a thing or an idea, do not use *het* or *dat* after it. Use **er** + preposition: *Ik wen aan het weer.* → *Ik wen **eraan**.*\n\nWhen there is an object, an adverb or *niet*, er and the preposition split: *Ik verbaas me **er** soms **over**.* *We hebben **er** gisteren lang **over** gesproken.*\n\nWith **daar** you stress the thing: *Daar ben ik het niet mee eens.* With **waar** you ask: *Waar denk je aan?*\n\ner + preposition can also announce a whole clause that follows: *Ik ben **er**aan gewend **dat** iedereen op tijd is.* *Ik verheug me **erop** (om) je te zien.*\n\nAgain, *met* becomes *mee* (*ermee*) and *tot* becomes *toe* (*ertoe*). For people use a pronoun: *Ik denk aan haar.*",
+      "examples": [
+        {
+          "nl": "Ik ben er nog niet aan gewend.",
+          "en": "I am not used to it yet."
+        },
+        {
+          "nl": "We hebben er veel over gehoord.",
+          "en": "We have heard a lot about it."
+        },
+        {
+          "nl": "Daar kijk ik naar uit.",
+          "en": "I am looking forward to that."
+        },
+        {
+          "nl": "Waar praten jullie over?",
+          "en": "What are you talking about?"
+        },
+        {
+          "nl": "Ik reken erop dat je komt.",
+          "en": "I am counting on you coming."
+        }
+      ],
+      "commonErrors": [
+        {
+          "wrong": "Ik ben gewend aan het.",
+          "right": "Ik ben eraan gewend.",
+          "why": "Use er + preposition for a thing."
+        },
+        {
+          "wrong": "Met dat ben ik blij.",
+          "right": "Daar ben ik blij mee.",
+          "why": "Use daar ... mee instead of met dat."
+        },
+        {
+          "wrong": "Ik verbaas me vaak over het.",
+          "right": "Ik verbaas me er vaak over.",
+          "why": "er comes early, the preposition later in the sentence."
+        }
+      ]
     }
-   ],
-   "glossary": [
-    {
-     "nl": "nieuwkomers",
-     "en": "newcomers"
-    },
-    {
-     "nl": "oranjes",
-     "en": "something orange"
-    },
-    {
-     "nl": "kleedje",
-     "en": "small rug"
-    },
-    {
-     "nl": "stoep",
-     "en": "pavement"
-    },
-    {
-     "nl": "overleden",
-     "en": "died"
-    },
-    {
-     "nl": "oorlogen",
-     "en": "wars"
-    },
-    {
-     "nl": "uit respect",
-     "en": "out of respect"
-    },
-    {
-     "nl": "halverwege",
-     "en": "halfway through"
-    },
-    {
-     "nl": "klaar",
-     "en": "(klaarzetten) put ready"
-    },
-    {
-     "nl": "lootjes",
-     "en": "lots, names drawn"
-    },
-    {
-     "nl": "plagen",
-     "en": "to tease"
-    },
-    {
-     "nl": "hoort erbij",
-     "en": "is part of it"
-    },
-    {
-     "nl": "vergunning",
-     "en": "permit"
-    },
-    {
-     "nl": "gevierd",
-     "en": "celebrated"
-    }
-   ]
-  },
-  {
-   "id": "r-forum",
-   "title": "Forum: Wat vond jij vreemd in Nederland?",
-   "genre": "forum post",
-   "text": "Hallo allemaal,\n\nIk woon nu anderhalf jaar in Utrecht en ik wil graag delen wat mij heeft verbaasd. Misschien herkennen jullie er iets van.\n\nTen eerste de agenda. Bij ons in Iran kom je gewoon langs, ook zonder te bellen, en er is altijd thee. Hier maak je een afspraak, soms drie weken van tevoren. In het begin vond ik dat koud. Nu begrijp ik dat mensen op die manier echt tijd voor je vrijmaken.\n\nTen tweede de directheid. Een collega zei dat mijn presentatie te lang was. Daar schrok ik van. Later merkte ik dat ze me juist wilde helpen. Je kunt er ook gewoon op reageren en zeggen dat je het anders ziet. Niemand wordt daar boos om. Eigenlijk is dat heel handig, want je weet meteen waar je aan toe bent.\n\nTen derde het eten. Voor de lunch een boterham met kaas, elke dag weer! Daar ben ik nog niet aan gewend. Op verjaardagen verbaasde ik me ook: iedereen zit in een kring en je krijgt één stuk gebak. Ik neem vaak iets warms mee, waar collega's dan jaloers op zijn.\n\nWat ik mooi vind, is dat veel mensen vrijwilligerswerk doen. Mijn buurvrouw helpt twee middagen per week bij een vereniging waar ouderen koffie kunnen drinken. Zij vroeg of ik wilde meehelpen. Nu kook ik daar één keer per maand Perzisch eten en ik heb er vrienden door gekregen. Mijn Nederlands is daar ook veel beter van geworden, omdat de ouderen graag praten en alle tijd hebben.\n\nEn jullie? Waar moesten jullie aan wennen, en waar zijn jullie blij mee? Ik ben benieuwd.\n\nGroetjes,\nNazanin",
-   "questions": [
-    {
-     "id": "rr1",
-     "question": "How do people in the Netherlands usually visit each other, according to Nazanin?",
-     "options": [
-      "By making an appointment",
-      "By dropping in unannounced",
-      "Only at weekends"
-     ],
-     "correct": 0
-    },
-    {
-     "id": "rr2",
-     "question": "How does she now see the colleague's comment?",
-     "options": [
-      "As an insult",
-      "As an attempt to help",
-      "As a joke"
-     ],
-     "correct": 1
-    },
-    {
-     "id": "rr3",
-     "question": "What does she still find hard to get used to?",
-     "options": [
-      "A sandwich with cheese for lunch",
-      "The rain",
-      "Cycling"
-     ],
-     "correct": 0
-    },
-    {
-     "id": "rr4",
-     "question": "What does she do once a month?",
-     "options": [
-      "She cooks Persian food at a club",
-      "She teaches Persian",
-      "She gives presentations"
-     ],
-     "correct": 0
-    }
-   ],
-   "glossary": [
-    {
-     "nl": "anderhalf",
-     "en": "one and a half"
-    },
-    {
-     "nl": "herkennen",
-     "en": "to recognise"
-    },
-    {
-     "nl": "van tevoren",
-     "en": "in advance"
-    },
-    {
-     "nl": "vrijmaken",
-     "en": "to free up"
-    },
-    {
-     "nl": "schrok",
-     "en": "was shocked"
-    },
-    {
-     "nl": "boterham",
-     "en": "slice of bread"
-    },
-    {
-     "nl": "jaloers",
-     "en": "jealous"
-    },
-    {
-     "nl": "vrijwilligerswerk",
-     "en": "voluntary work"
-    },
-    {
-     "nl": "meehelpen",
-     "en": "to help"
-    },
-    {
-     "nl": "ouderen",
-     "en": "elderly people"
-    },
-    {
-     "nl": "Perzisch",
-     "en": "Persian"
-    },
-    {
-     "nl": "presentatie",
-     "en": "presentation"
-    }
-   ]
-  }
- ],
- "writing": [
-  {
-   "id": "w-traditie",
-   "prompt": "A Dutch neighbour asks about a celebration from your own country (for example Nowruz). Write a text that explains when it is, what people do and why it matters to you. Compare it with one Dutch custom.",
-   "promptNl": "Vertel over een feest uit jouw land en vergelijk het met een Nederlandse gewoonte.",
-   "register": "informal",
-   "minWords": 100,
-   "maxWords": 200,
-   "contentPoints": [
-    "Say which celebration and when",
-    "Describe what people do",
-    "Explain why it is important to you",
-    "Compare with a Dutch custom"
-   ],
-   "modelAnswer": "Hoi Marieke,\n\nJe vroeg naar Nowruz. Dat is het Perzische nieuwjaar en we vieren het op de eerste dag van de lente. Voor het feest maken we het huis schoon en we zetten een tafel klaar met zeven dingen waarvan de naam met een s begint. Daarna gaan we bij familie op bezoek, te beginnen bij de oudsten.\n\nVoor mij is het een feest waar ik het hele jaar naar uitkijk, omdat iedereen dan tijd voor elkaar heeft. Een beetje zoals Koningsdag: mensen zijn vrolijk en buiten. Het verschil is dat we bij Nowruz niet in een kring zitten en geen oranje dragen!\n\nKom je ook een keer?\n\nGroetjes,\nSara",
-   "targetTags": [
-    "relativeClause",
-    "erPreposition"
-   ]
-  }
- ],
- "roleplay": {
-  "id": "rp-customs",
-  "setting": "Your neighbour Marieke asks what you think of life in the Netherlands.",
-  "learnerRole": "A newcomer",
-  "partnerRole": "Marieke",
-  "goals": [
-   "Say what surprised you",
-   "Compare with your own country",
-   "Ask about a Dutch custom"
   ],
-  "script": [
-   {
-    "partner": "Zo, je woont hier nu al even. Waar moest je het meest aan wennen?",
-    "partnerEn": "So you have lived here a while now. What did you have to get used to most?",
-    "expected": [
-     "Ik moest vooral aan het weer wennen.",
-     "Aan de agenda: je moet hier altijd een afspraak maken."
+  "dialogue": {
+    "id": "d-main",
+    "title": "Waarom zitten we in een kring?",
+    "setting": "Marieke invites Ali and Sara for coffee and explains some Dutch customs.",
+    "speakers": [
+      {
+        "name": "Marieke",
+        "role": "neighbour",
+        "voice": "female"
+      },
+      {
+        "name": "Sara",
+        "role": "newcomer",
+        "voice": "female"
+      },
+      {
+        "name": "Ali",
+        "role": "newcomer",
+        "voice": "male"
+      }
     ],
-    "hintEn": "Say what you had to get used to."
-   },
-   {
-    "partner": "Dat hoor ik vaker. Was dat bij jullie anders?",
-    "partnerEn": "I hear that more often. Was it different for you?",
-    "expected": [
-     "Ja, bij ons kom je gewoon langs.",
-     "Ja, daar zijn mensen minder direct."
+    "lines": [
+      {
+        "speaker": "Marieke",
+        "nl": "Kom binnen! Neem een kopje koffie en een stuk gebak.",
+        "en": "Come in! Have a cup of coffee and a piece of cake."
+      },
+      {
+        "speaker": "Sara",
+        "nl": "Dank je wel. En gefeliciteerd met je verjaardag!",
+        "en": "Thank you. And happy birthday!"
+      },
+      {
+        "speaker": "Ali",
+        "nl": "Is dat de gewoonte waar je het over had? Iedereen zit in een kring.",
+        "en": "Is that the custom you were talking about? Everyone sits in a circle."
+      },
+      {
+        "speaker": "Marieke",
+        "nl": "Ja, dat is typisch Nederlands. En je feliciteert ook de familie.",
+        "en": "Yes, that is typically Dutch. And you also congratulate the family."
+      },
+      {
+        "speaker": "Sara",
+        "nl": "Dus ik zeg tegen je man ook gefeliciteerd? Daar moet ik aan wennen.",
+        "en": "So I also say congratulations to your husband? I have to get used to that."
+      },
+      {
+        "speaker": "Marieke",
+        "nl": "Dat doet bijna iedereen. Je hoeft er niet lang over na te denken.",
+        "en": "Almost everyone does that. You do not need to think about it for long."
+      },
+      {
+        "speaker": "Ali",
+        "nl": "Gisteren zei een collega dat mijn trui niet mooi was. Ik verbaasde me daarover.",
+        "en": "Yesterday a colleague said my jumper was not nice. I was surprised by that."
+      },
+      {
+        "speaker": "Marieke",
+        "nl": "Wij zijn nogal direct. Meestal bedoelen we er niets kwaads mee.",
+        "en": "We are rather direct. Usually we mean nothing bad by it."
+      },
+      {
+        "speaker": "Sara",
+        "nl": "Bij ons is dat heel anders. Je zegt niet meteen wat je denkt.",
+        "en": "In our culture it is very different. You do not say at once what you think."
+      },
+      {
+        "speaker": "Marieke",
+        "nl": "Dat kan ik me voorstellen. En waar kijken jullie naar uit dit jaar?",
+        "en": "I can imagine that. And what are you looking forward to this year?"
+      },
+      {
+        "speaker": "Ali",
+        "nl": "Naar Koningsdag! Ik heb gehoord dat er een vrijmarkt is.",
+        "en": "To King's Day! I have heard there is a street market."
+      },
+      {
+        "speaker": "Marieke",
+        "nl": "Klopt. Daar verkopen kinderen speelgoed waar ze niet meer mee spelen.",
+        "en": "Right. There children sell toys that they no longer play with."
+      },
+      {
+        "speaker": "Sara",
+        "nl": "En op 4 mei? Daar heb ik op het werk iets over gehoord.",
+        "en": "And on 4 May? I heard something about it at work."
+      },
+      {
+        "speaker": "Marieke",
+        "nl": "Dan herdenken we de oorlog. Om acht uur is het twee minuten stil.",
+        "en": "Then we commemorate the war. At eight o'clock there are two minutes of silence."
+      },
+      {
+        "speaker": "Ali",
+        "nl": "Dan zorg ik dat mijn telefoon uit staat.",
+        "en": "Then I will make sure my phone is off."
+      },
+      {
+        "speaker": "Marieke",
+        "nl": "Goed idee. En de volgende dag vieren we de vrijheid.",
+        "en": "Good idea. And the next day we celebrate freedom."
+      }
     ],
-    "hintEn": "Compare with your country."
-   },
-   {
-    "partner": "En vind je iets juist fijn?",
-    "partnerEn": "And is there something you actually like?",
-    "expected": [
-     "Ja, ik vind het fijn dat veel mensen fietsen.",
-     "Ik ben blij met de vrijheid die je hier hebt."
-    ],
-    "hintEn": "Mention something positive."
-   },
-   {
-    "partner": "Leuk om te horen. Heb je zelf nog een vraag over gewoontes hier?",
-    "partnerEn": "Nice to hear. Do you have a question about customs here?",
-    "expected": [
-     "Wat neem je mee als je naar een verjaardag gaat?",
-     "Wat doen mensen op Koningsdag?"
-    ],
-    "hintEn": "Ask about a custom."
-   },
-   {
-    "partner": "Meestal iets kleins, zoals bloemen of een fles wijn.",
-    "partnerEn": "Usually something small, like flowers or a bottle of wine.",
-    "expected": [
-     "Dat is handig om te weten.",
-     "Dan neem ik bloemen mee."
-    ],
-    "hintEn": "React."
-   },
-   {
-    "partner": "En zeg maar gewoon gefeliciteerd tegen iedereen. Zie je dat zitten?",
-    "partnerEn": "And just say congratulations to everyone. Can you handle that?",
-    "expected": [
-     "Ja, daar kan ik wel aan wennen.",
-     "Ik zal het proberen, al vind ik het een beetje vreemd."
-    ],
-    "hintEn": "Give your honest reaction."
-   }
-  ]
- },
- "exercises": [
-  {
-   "id": "x01",
-   "kind": "gapFill",
-   "skill": "grammar",
-   "tags": [
-    "relativeClause"
-   ],
-   "prompt": "Fill in the gap.",
-   "text": "Dat is het feest ___ ik het hele jaar naar uitkijk.",
-   "gaps": [
-    [
-     "waar"
+    "questions": [
+      {
+        "id": "dq1",
+        "question": "What does Marieke say you do at a birthday?",
+        "options": [
+          "Congratulate the family too",
+          "Stand in the garden",
+          "Bring a full meal"
+        ],
+        "correct": 0
+      },
+      {
+        "id": "dq2",
+        "question": "What surprised Ali?",
+        "options": [
+          "A colleague's direct remark about his jumper",
+          "The price of cake",
+          "The music"
+        ],
+        "correct": 0
+      },
+      {
+        "id": "dq3",
+        "question": "What do children sell at the street market?",
+        "options": [
+          "Toys they no longer play with",
+          "Homemade soup",
+          "Old bikes only"
+        ],
+        "correct": 0
+      },
+      {
+        "id": "dq4",
+        "question": "What happens at eight on 4 May?",
+        "options": [
+          "Fireworks",
+          "Two minutes of silence",
+          "A parade"
+        ],
+        "correct": 1
+      }
     ]
-   ],
-   "en": "That is the party I look forward to all year."
   },
-  {
-   "id": "x02",
-   "kind": "gapFill",
-   "skill": "grammar",
-   "tags": [
-    "relativeClause"
-   ],
-   "prompt": "Fill in one word: waar + preposition.",
-   "text": "De pen ___ ik het gedicht schreef, is kwijt.",
-   "gaps": [
-    [
-     "waarmee"
-    ]
-   ],
-   "en": "The pen with which I wrote the poem is lost."
-  },
-  {
-   "id": "x03",
-   "kind": "gapFill",
-   "skill": "grammar",
-   "tags": [
-    "relativeClause"
-   ],
-   "prompt": "Fill in the gap.",
-   "text": "De buurvrouw met ___ ik koffie drink, heet Marieke.",
-   "gaps": [
-    [
-     "wie"
-    ]
-   ],
-   "en": "The neighbour I drink coffee with is called Marieke."
-  },
-  {
-   "id": "x04",
-   "kind": "gapFill",
-   "skill": "grammar",
-   "tags": [
-    "relativeClause"
-   ],
-   "prompt": "Fill in the gap.",
-   "text": "Het is een onderwerp ___ veel mensen over praten.",
-   "gaps": [
-    [
-     "waar"
-    ]
-   ],
-   "en": "It is a subject that many people talk about."
-  },
-  {
-   "id": "x05",
-   "kind": "gapFill",
-   "skill": "grammar",
-   "tags": [
-    "erPreposition"
-   ],
-   "prompt": "Fill in the gap.",
-   "text": "Het weer? Ik ben ___ nu wel aan gewend.",
-   "gaps": [
-    [
-     "er"
-    ]
-   ],
-   "en": "The weather? I am used to it now."
-  },
-  {
-   "id": "x06",
-   "kind": "gapFill",
-   "skill": "grammar",
-   "tags": [
-    "erPreposition"
-   ],
-   "prompt": "Fill in the gap.",
-   "text": "Koningsdag is volgende week. Ik verheug me ___.",
-   "gaps": [
-    [
-     "erop"
-    ]
-   ],
-   "en": "King's Day is next week. I am looking forward to it."
-  },
-  {
-   "id": "x07",
-   "kind": "gapFill",
-   "skill": "grammar",
-   "tags": [
-    "erPreposition"
-   ],
-   "prompt": "Fill in the gap.",
-   "text": "Dat is een gek idee. Daar ben ik het niet ___ eens.",
-   "gaps": [
-    [
-     "mee"
-    ]
-   ],
-   "en": "That is a strange idea. I do not agree with it."
-  },
-  {
-   "id": "x08",
-   "kind": "gapFill",
-   "skill": "grammar",
-   "tags": [
-    "erPreposition"
-   ],
-   "prompt": "Fill in the gap.",
-   "text": "___ denk je aan? Aan het feest van gisteren.",
-   "gaps": [
-    [
-     "Waar"
-    ]
-   ],
-   "en": "What are you thinking about? About yesterday's party."
-  },
-  {
-   "id": "x09",
-   "kind": "gapFill",
-   "skill": "grammar",
-   "tags": [
-    "erPreposition"
-   ],
-   "prompt": "Fill in the gap.",
-   "text": "We hebben ___ gisteren lang over gesproken.",
-   "gaps": [
-    [
-     "er",
-     "daar"
-    ]
-   ],
-   "en": "We talked about it for a long time yesterday."
-  },
-  {
-   "id": "x10",
-   "kind": "gapFill",
-   "skill": "grammar",
-   "tags": [
-    "wordChoice"
-   ],
-   "prompt": "Fill in the gap.",
-   "text": "Om acht uur is het twee minuten ___.",
-   "gaps": [
-    [
-     "stil"
-    ]
-   ],
-   "en": "At eight o'clock there are two minutes of silence."
-  },
-  {
-   "id": "x11",
-   "kind": "gapFill",
-   "skill": "grammar",
-   "tags": [
-    "wordChoice"
-   ],
-   "prompt": "Fill in the gap.",
-   "text": "Op je werk ___ je zelf op gebak als je jarig bent.",
-   "gaps": [
-    [
-     "trakteer"
-    ]
-   ],
-   "en": "At work you treat others to cake on your birthday."
-  },
-  {
-   "id": "x12",
-   "kind": "gapFill",
-   "skill": "grammar",
-   "tags": [
-    "passive"
-   ],
-   "prompt": "Fill in the gap.",
-   "text": "Op 5 mei wordt de bevrijding ___.",
-   "gaps": [
-    [
-     "gevierd"
-    ]
-   ],
-   "en": "On 5 May the liberation is celebrated."
-  },
-  {
-   "id": "x13",
-   "kind": "gapFill",
-   "skill": "grammar",
-   "tags": [
-    "discourse"
-   ],
-   "prompt": "Fill in the gap.",
-   "text": "Nederlanders zijn direct. ___ moet je niet meteen boos worden.",
-   "gaps": [
-    [
-     "Daarom",
-     "Dus"
-    ]
-   ],
-   "en": "Dutch people are direct. That is why you should not get angry at once."
-  },
-  {
-   "id": "x14",
-   "kind": "wordOrder",
-   "skill": "grammar",
-   "tags": [
-    "relativeClause"
-   ],
-   "prompt": "Put the words in the right order.",
-   "tiles": [
-    "waarover",
-    "is",
-    "me",
-    "gewoonte",
-    "ik",
-    "verbaas.",
-    "Dat",
-    "een"
-   ],
-   "en": "That is a custom that surprises me.",
-   "answers": [
-    "Dat is een gewoonte waarover ik me verbaas."
-   ]
-  },
-  {
-   "id": "x15",
-   "kind": "wordOrder",
-   "skill": "grammar",
-   "tags": [
-    "relativeClause"
-   ],
-   "prompt": "Put the words in the right order.",
-   "tiles": [
-    "land",
-    "viert",
-    "kom,",
-    "Het",
-    "Nowruz.",
-    "waar",
-    "vandaan",
-    "ik"
-   ],
-   "en": "The country I come from celebrates Nowruz.",
-   "answers": [
-    "Het land waar ik vandaan kom, viert Nowruz."
-   ]
-  },
-  {
-   "id": "x16",
-   "kind": "wordOrder",
-   "skill": "grammar",
-   "tags": [
-    "relativeClause"
-   ],
-   "prompt": "Put the words in the right order.",
-   "tiles": [
-    "mee",
-    "waar",
-    "Ik",
-    "blij",
-    "is.",
-    "cadeau",
-    "ze",
-    "zoek",
-    "een"
-   ],
-   "en": "I am looking for a present that will make her happy.",
-   "answers": [
-    "Ik zoek een cadeau waar ze blij mee is."
-   ]
-  },
-  {
-   "id": "x17",
-   "kind": "wordOrder",
-   "skill": "grammar",
-   "tags": [
-    "erPreposition"
-   ],
-   "prompt": "Put the words in the right order.",
-   "tiles": [
-    "nog",
-    "gewend.",
-    "aan",
-    "niet",
-    "Ik",
-    "ben",
-    "er"
-   ],
-   "en": "I am not used to it yet.",
-   "answers": [
-    "Ik ben er nog niet aan gewend."
-   ]
-  },
-  {
-   "id": "x18",
-   "kind": "wordOrder",
-   "skill": "grammar",
-   "tags": [
-    "erPreposition"
-   ],
-   "prompt": "Put the words in the right order.",
-   "tiles": [
-    "veel",
-    "gehoord.",
-    "We",
-    "er",
-    "hebben",
-    "over"
-   ],
-   "en": "We have heard a lot about it.",
-   "answers": [
-    "We hebben er veel over gehoord."
-   ]
-  },
-  {
-   "id": "x19",
-   "kind": "wordOrder",
-   "skill": "grammar",
-   "tags": [
-    "erPreposition"
-   ],
-   "prompt": "Put the words in the right order.",
-   "tiles": [
-    "heel",
-    "kijk",
-    "naar",
-    "Daar",
-    "ik",
-    "uit.",
-    "erg"
-   ],
-   "en": "I am really looking forward to that.",
-   "answers": [
-    "Daar kijk ik heel erg naar uit."
-   ]
-  },
-  {
-   "id": "x20",
-   "kind": "wordOrder",
-   "skill": "grammar",
-   "tags": [
-    "erPreposition",
-    "questions"
-   ],
-   "prompt": "Put the words in the right order.",
-   "tiles": [
-    "praten",
-    "Waar",
-    "jullie",
-    "eigenlijk",
-    "over?"
-   ],
-   "en": "What are you actually talking about?",
-   "answers": [
-    "Waar praten jullie eigenlijk over?"
-   ]
-  },
-  {
-   "id": "x21",
-   "kind": "wordOrder",
-   "skill": "grammar",
-   "tags": [
-    "teInfinitive"
-   ],
-   "prompt": "Put the words in the right order.",
-   "tiles": [
-    "om",
-    "komen.",
-    "op",
-    "is",
-    "tijd",
-    "Het",
-    "te",
-    "beleefd"
-   ],
-   "en": "It is polite to arrive on time.",
-   "answers": [
-    "Het is beleefd om op tijd te komen."
-   ]
-  },
-  {
-   "id": "x22",
-   "kind": "wordOrder",
-   "skill": "grammar",
-   "tags": [
-    "subordinators"
-   ],
-   "prompt": "Put the words in the right order.",
-   "tiles": [
-    "direct",
-    "Ik",
-    "hier",
-    "dat",
-    "zijn.",
-    "denk",
-    "mensen",
-    "erg"
-   ],
-   "en": "I think that people here are very direct.",
-   "answers": [
-    "Ik denk dat mensen hier erg direct zijn."
-   ]
-  },
-  {
-   "id": "x23",
-   "kind": "wordOrder",
-   "skill": "grammar",
-   "tags": [
-    "perfectHebben"
-   ],
-   "prompt": "Put the words in the right order.",
-   "tiles": [
-    "gevierd.",
-    "Sinterklaas",
-    "Wij",
-    "hebben",
-    "nog",
-    "nooit"
-   ],
-   "en": "We have never celebrated Sinterklaas yet.",
-   "answers": [
-    "Wij hebben Sinterklaas nog nooit gevierd."
-   ]
-  },
-  {
-   "id": "x24",
-   "kind": "conjugate",
-   "skill": "grammar",
-   "tags": [
-    "reflexive",
-    "presentTense"
-   ],
-   "prompt": "Fill in the present form of \"zich verbazen\".",
-   "verb": "zich verbazen",
-   "subject": "ik",
-   "tense": "present",
-   "sentence": "Ik ___ daarover.",
-   "answers": [
-    "verbaas me"
-   ]
-  },
-  {
-   "id": "x25",
-   "kind": "conjugate",
-   "skill": "grammar",
-   "tags": [
-    "imperfect"
-   ],
-   "prompt": "Fill in the imperfect form of \"herdenken\".",
-   "verb": "herdenken",
-   "subject": "wij",
-   "tense": "imperfect",
-   "sentence": "Gisteren ___ wij de oorlog.",
-   "answers": [
-    "herdachten"
-   ]
-  },
-  {
-   "id": "x26",
-   "kind": "conjugate",
-   "skill": "grammar",
-   "tags": [
-    "participle"
-   ],
-   "prompt": "Give the perfect of \"vieren\".",
-   "verb": "vieren",
-   "subject": "wij",
-   "tense": "perfect",
-   "sentence": "We ___ Nowruz bij mijn ouders ___.",
-   "answers": [
-    "hebben gevierd"
-   ]
-  },
-  {
-   "id": "x27",
-   "kind": "conjugate",
-   "skill": "grammar",
-   "tags": [
-    "separable",
-    "perfectHebben"
-   ],
-   "prompt": "Give the perfect of \"meenemen\".",
-   "verb": "meenemen",
-   "subject": "ik",
-   "tense": "perfect",
-   "sentence": "Ik ___ bloemen ___.",
-   "answers": [
-    "heb meegenomen"
-   ]
-  },
-  {
-   "id": "x28",
-   "kind": "conjugate",
-   "skill": "grammar",
-   "tags": [
-    "presentTense"
-   ],
-   "prompt": "Fill in the present form of \"trakteren\".",
-   "verb": "trakteren",
-   "subject": "zij (she)",
-   "tense": "present",
-   "sentence": "Zij ___ op haar verjaardag.",
-   "answers": [
-    "trakteert"
-   ]
-  },
-  {
-   "id": "x29",
-   "kind": "translate",
-   "skill": "writing",
-   "tags": [
-    "erPreposition"
-   ],
-   "prompt": "Translate into Dutch.",
-   "en": "I am not used to it yet.",
-   "answers": [
-    "Ik ben er nog niet aan gewend.",
-    "Ik ben daar nog niet aan gewend."
-   ]
-  },
-  {
-   "id": "x30",
-   "kind": "translate",
-   "skill": "writing",
-   "tags": [
-    "erPreposition",
-    "questions"
-   ],
-   "prompt": "Translate into Dutch.",
-   "en": "What are you talking about? (informal, one person)",
-   "answers": [
-    "Waar heb je het over?",
-    "Waar praat je over?",
-    "Waar heb jij het over?",
-    "Waar praat jij over?",
-    "Waarover praat je?",
-    "Waarover praat jij?"
-   ]
-  },
-  {
-   "id": "x31",
-   "kind": "translate",
-   "skill": "writing",
-   "tags": [
-    "relativeClause"
-   ],
-   "prompt": "Translate into Dutch.",
-   "en": "That is the neighbour I talk to. (use \"met wie\")",
-   "answers": [
-    "Dat is de buurvrouw met wie ik praat.",
-    "Dat is de buurman met wie ik praat.",
-    "Dat is de buur met wie ik praat."
-   ]
-  },
-  {
-   "id": "x32",
-   "kind": "translate",
-   "skill": "writing",
-   "tags": [
-    "erPreposition"
-   ],
-   "prompt": "Translate into Dutch.",
-   "en": "I am looking forward to it. (use \"uitkijken\")",
-   "answers": [
-    "Ik kijk ernaar uit.",
-    "Ik kijk er naar uit.",
-    "Ik kijk daar naar uit."
-   ]
-  },
-  {
-   "id": "x33",
-   "kind": "translate",
-   "skill": "writing",
-   "tags": [
-    "wordChoice"
-   ],
-   "prompt": "Translate into Dutch.",
-   "en": "Congratulations on your birthday! (informal)",
-   "answers": [
-    "Gefeliciteerd met je verjaardag!",
-    "Van harte gefeliciteerd met je verjaardag!",
-    "Gefeliciteerd met jouw verjaardag!",
-    "Van harte met je verjaardag!"
-   ]
-  },
-  {
-   "id": "x34",
-   "kind": "translate",
-   "skill": "writing",
-   "tags": [
-    "modalInf"
-   ],
-   "prompt": "Translate into Dutch.",
-   "en": "I have to get used to the weather.",
-   "answers": [
-    "Ik moet aan het weer wennen.",
-    "Ik moet wennen aan het weer."
-   ]
-  },
-  {
-   "id": "x35",
-   "kind": "translate",
-   "skill": "writing",
-   "tags": [
-    "numbersTime"
-   ],
-   "prompt": "Translate into Dutch.",
-   "en": "On 4 May it is silent for two minutes. (start with \"Op 4 mei\")",
-   "answers": [
-    "Op 4 mei is het twee minuten stil.",
-    "Op 4 mei is het 2 minuten stil.",
-    "Op vier mei is het twee minuten stil."
-   ]
-  },
-  {
-   "id": "x36",
-   "kind": "transform",
-   "skill": "grammar",
-   "tags": [
-    "relativeClause"
-   ],
-   "prompt": "Make one sentence with \"waarover\".",
-   "source": "Dit is het boek. Ik heb je erover verteld.",
-   "answers": [
-    "Dit is het boek waarover ik je heb verteld.",
-    "Dit is het boek waarover ik je verteld heb."
-   ]
-  },
-  {
-   "id": "x37",
-   "kind": "transform",
-   "skill": "grammar",
-   "tags": [
-    "relativeClause"
-   ],
-   "prompt": "Make one sentence with \"met wie\".",
-   "source": "Dat is de collega. Ik fiets met de collega.",
-   "answers": [
-    "Dat is de collega met wie ik fiets."
-   ]
-  },
-  {
-   "id": "x38",
-   "kind": "transform",
-   "skill": "grammar",
-   "tags": [
-    "erPreposition"
-   ],
-   "prompt": "Replace \"aan het weer\" with er + preposition.",
-   "source": "Ik moet wennen aan het weer.",
-   "answers": [
-    "Ik moet eraan wennen.",
-    "Ik moet er aan wennen."
-   ]
-  },
-  {
-   "id": "x39",
-   "kind": "transform",
-   "skill": "grammar",
-   "tags": [
-    "erPreposition"
-   ],
-   "prompt": "Start with \"Daar\". Replace \"over die gewoonte\".",
-   "source": "Ik verbaas me over die gewoonte.",
-   "answers": [
-    "Daar verbaas ik me over.",
-    "Daar verbaas ik mij over."
-   ]
-  },
-  {
-   "id": "x40",
-   "kind": "transform",
-   "skill": "grammar",
-   "tags": [
-    "subordinators",
-    "omdatWant"
-   ],
-   "prompt": "Join with \"omdat\".",
-   "source": "Ik kom op tijd. Dat is hier beleefd.",
-   "answers": [
-    "Ik kom op tijd, omdat dat hier beleefd is.",
-    "Ik kom op tijd omdat dat hier beleefd is."
-   ]
-  },
-  {
-   "id": "x41",
-   "kind": "errorSpot",
-   "skill": "grammar",
-   "tags": [
-    "relativeClause"
-   ],
-   "prompt": "One thing is wrong. Write the whole sentence correctly.",
-   "sentence": "Het feest naar dat ik uitkijk, is Koningsdag.",
-   "wrong": "naar dat",
-   "answers": [
-    "Het feest waarnaar ik uitkijk, is Koningsdag.",
-    "Het feest waar ik naar uitkijk, is Koningsdag."
-   ],
-   "why": "For a thing use waar + preposition."
-  },
-  {
-   "id": "x42",
-   "kind": "errorSpot",
-   "skill": "grammar",
-   "tags": [
-    "erPreposition"
-   ],
-   "prompt": "One thing is wrong. Write the whole sentence correctly.",
-   "sentence": "Het eten is hier anders en ik moet wennen aan het.",
-   "wrong": "aan het",
-   "answers": [
-    "Het eten is hier anders en ik moet eraan wennen.",
-    "Het eten is hier anders en ik moet er aan wennen."
-   ],
-   "why": "Use er + preposition for a thing."
-  },
-  {
-   "id": "x43",
-   "kind": "errorSpot",
-   "skill": "grammar",
-   "tags": [
-    "relativeClause"
-   ],
-   "prompt": "One thing is wrong. Write the whole sentence correctly.",
-   "sentence": "De buurman waar ik mee praatte met, is aardig.",
-   "wrong": "mee praatte met",
-   "answers": [
-    "De buurman met wie ik praatte, is aardig.",
-    "De buurman waar ik mee praatte, is aardig.",
-    "De buurman waarmee ik praatte, is aardig."
-   ],
-   "why": "The preposition appears twice; use it only once."
-  },
-  {
-   "id": "x44",
-   "kind": "errorSpot",
-   "skill": "grammar",
-   "tags": [
-    "erPreposition"
-   ],
-   "prompt": "One thing is wrong. Write the whole sentence correctly.",
-   "sentence": "De tas waarmet ik fiets, is nieuw.",
-   "wrong": "waarmet",
-   "answers": [
-    "De tas waarmee ik fiets, is nieuw."
-   ],
-   "why": "met becomes mee after waar."
-  },
-  {
-   "id": "x45",
-   "kind": "errorSpot",
-   "skill": "grammar",
-   "tags": [
-    "article"
-   ],
-   "prompt": "One thing is wrong. Write the whole sentence correctly.",
-   "sentence": "De gedicht van Ali was heel grappig.",
-   "wrong": "De",
-   "answers": [
-    "Het gedicht van Ali was heel grappig."
-   ],
-   "why": "gedicht is a het-word."
-  },
-  {
-   "id": "x46",
-   "kind": "multipleChoice",
-   "skill": "reading",
-   "tags": [
-    "wordChoice"
-   ],
-   "prompt": "Choose the best answer.",
-   "question": "What do Dutch people often do at a birthday?",
-   "options": [
-    "Congratulate the whole family",
-    "Sing for hours",
-    "Eat dinner at midnight"
-   ],
-   "correct": 0
-  },
-  {
-   "id": "x47",
-   "kind": "multipleChoice",
-   "skill": "reading",
-   "tags": [
-    "wordChoice"
-   ],
-   "prompt": "Choose the best answer.",
-   "question": "Which word means a market where anyone may sell things?",
-   "options": [
-    "vrijmarkt",
-    "vereniging",
-    "herdenking"
-   ],
-   "correct": 0
-  },
-  {
-   "id": "x48",
-   "kind": "multipleChoice",
-   "skill": "reading",
-   "tags": [
-    "wordChoice"
-   ],
-   "prompt": "Choose the best answer.",
-   "question": "\"Doe maar gewoon.\" What does this mean?",
-   "options": [
-    "Do not show off; behave normally.",
-    "Do it just once more.",
-    "Do the ordinary work."
-   ],
-   "correct": 0
-  },
-  {
-   "id": "x49",
-   "kind": "multipleChoice",
-   "skill": "reading",
-   "tags": [
-    "erPreposition"
-   ],
-   "prompt": "Choose the best answer.",
-   "question": "\"Ze bedoelen er niets kwaads mee.\" What is meant?",
-   "options": [
-    "They do not mean anything bad by it.",
-    "They do not like it at all.",
-    "They will not do it again."
-   ],
-   "correct": 0
-  },
-  {
-   "id": "x50",
-   "kind": "dictation",
-   "skill": "listening",
-   "tags": [
-    "relativeClause"
-   ],
-   "prompt": "Listen and type what you hear.",
-   "audioText": "Dat is het feest waar ik naar uitkijk.",
-   "answers": [
-    "Dat is het feest waar ik naar uitkijk."
-   ]
-  },
-  {
-   "id": "x51",
-   "kind": "dictation",
-   "skill": "listening",
-   "tags": [
-    "erPreposition"
-   ],
-   "prompt": "Listen and type what you hear.",
-   "audioText": "Daar moet ik nog aan wennen.",
-   "answers": [
-    "Daar moet ik nog aan wennen."
-   ]
-  },
-  {
-   "id": "x52",
-   "kind": "dictation",
-   "skill": "listening",
-   "tags": [
-    "wordChoice"
-   ],
-   "prompt": "Listen and type what you hear.",
-   "audioText": "Gefeliciteerd met de verjaardag van je man.",
-   "answers": [
-    "Gefeliciteerd met de verjaardag van je man."
-   ]
-  },
-  {
-   "id": "x53",
-   "kind": "dictation",
-   "skill": "listening",
-   "tags": [
-    "erPreposition"
-   ],
-   "prompt": "Listen and type what you hear.",
-   "audioText": "Wij hebben er veel over gepraat.",
-   "answers": [
-    "Wij hebben er veel over gepraat.",
-    "We hebben er veel over gepraat."
-   ]
-  },
-  {
-   "id": "x54",
-   "kind": "listenChoose",
-   "skill": "listening",
-   "tags": [
-    "numbersTime"
-   ],
-   "prompt": "Listen and answer the question.",
-   "audioText": "Koningsdag is op zevenentwintig april, maar niet op een zondag.",
-   "question": "On which date is King's Day normally?",
-   "options": [
-    "27 April",
-    "5 May",
-    "4 May"
-   ],
-   "correct": 0
-  },
-  {
-   "id": "x55",
-   "kind": "listenChoose",
-   "skill": "listening",
-   "tags": [
-    "wordChoice"
-   ],
-   "prompt": "Listen and answer the question.",
-   "audioText": "Ik kom graag, maar ik moet eerst even in mijn agenda kijken.",
-   "question": "What will the speaker do first?",
-   "options": [
-    "Check the diary",
-    "Buy a present",
-    "Call a friend"
-   ],
-   "correct": 0
-  },
-  {
-   "id": "x56",
-   "kind": "listenChoose",
-   "skill": "listening",
-   "tags": [
-    "erPreposition"
-   ],
-   "prompt": "Listen and answer the question.",
-   "audioText": "De oliebollen? Daar ben ik dol op.",
-   "question": "How does the speaker feel about oliebollen?",
-   "options": [
-    "Loves them",
-    "Dislikes them",
-    "Has never had them"
-   ],
-   "correct": 0
-  },
-  {
-   "id": "x57",
-   "kind": "listenChoose",
-   "skill": "listening",
-   "tags": [
-    "relativeClause"
-   ],
-   "prompt": "Listen and answer the question.",
-   "audioText": "Dat is de vrouw met wie mijn man elke week gaat wandelen.",
-   "question": "Who walks with the woman every week?",
-   "options": [
-    "The speaker's husband",
-    "The speaker",
-    "The woman's husband"
-   ],
-   "correct": 0
-  },
-  {
-   "id": "x58",
-   "kind": "dialogueComplete",
-   "skill": "speaking",
-   "tags": [
-    "wordChoice"
-   ],
-   "prompt": "Congratulate Marieke.",
-   "lines": [
+  "readings": [
     {
-     "speaker": "Marieke",
-     "nl": "Ik ben vandaag jarig."
+      "id": "r-feestdagen",
+      "title": "Drie dagen die Nederlanders belangrijk vinden",
+      "genre": "article",
+      "text": "Wie in Nederland komt wonen, merkt al snel dat sommige dagen in het jaar bijzonder zijn. Hieronder staan drie dagen waarover nieuwkomers vaak vragen stellen.\n\nKoningsdag\nOp 27 april is de koning jarig en dat viert het hele land. Valt die dag op een zondag, dan is het feest een dag eerder. Veel mensen dragen iets oranjes. In bijna elke stad is een vrijmarkt, waar iedereen zonder vergunning spullen mag verkopen. Kinderen zitten op een kleedje op de stoep met boeken en speelgoed waar ze niet meer mee spelen. Er is muziek en het is druk in de straten. Neem de fiets niet mee naar het centrum, want daar kom je er niet mee door.\n\nDodenherdenking en Bevrijdingsdag\nOp 4 mei herdenkt Nederland de mensen die in oorlogen zijn overleden, vooral in de Tweede Wereldoorlog. Om acht uur 's avonds is het twee minuten stil. Treinen en bussen wachten en veel mensen staan op uit respect. Op 5 mei wordt de bevrijding gevierd. In veel steden zijn er gratis festivals. Het is een dag waarop mensen nadenken over vrijheid, een recht dat niet vanzelfsprekend is.\n\nSinterklaas\nHalverwege november komt Sinterklaas met de boot aan. Kinderen zetten hun schoen klaar en zingen liedjes, in de hoop dat er de volgende ochtend iets lekkers in zit. Op 5 december is het pakjesavond. Volwassenen trekken vaak lootjes: iedereen koopt een cadeau voor één persoon en schrijft daar een gedicht bij. In zo'n gedicht mag je iemand een beetje plagen. Dat hoort erbij, zolang het vriendelijk blijft.\n\nAls je deze dagen leert kennen, begrijp je beter waarover collega's en buren praten. En wie weet ga je er zelf ook naar uitkijken.",
+      "questions": [
+        {
+          "id": "rq1",
+          "question": "What happens if 27 April is a Sunday?",
+          "options": [
+            "The party is a day earlier",
+            "The party is cancelled",
+            "The party is a week later"
+          ],
+          "correct": 0
+        },
+        {
+          "id": "rq2",
+          "question": "Why should you not take your bike to the centre on King's Day?",
+          "options": [
+            "It is forbidden to own a bike then",
+            "You cannot get through with it",
+            "Bikes are sold there"
+          ],
+          "correct": 1
+        },
+        {
+          "id": "rq3",
+          "question": "What do people do at 8 pm on 4 May?",
+          "options": [
+            "Keep two minutes of silence",
+            "Go to a festival",
+            "Sing songs"
+          ],
+          "correct": 0
+        },
+        {
+          "id": "rq4",
+          "question": "What goes with a Sinterklaas present for adults?",
+          "options": [
+            "A poem",
+            "A flower",
+            "Money"
+          ],
+          "correct": 0
+        }
+      ],
+      "glossary": [
+        {
+          "nl": "nieuwkomers",
+          "en": "newcomers"
+        },
+        {
+          "nl": "oranjes",
+          "en": "something orange"
+        },
+        {
+          "nl": "kleedje",
+          "en": "small rug"
+        },
+        {
+          "nl": "stoep",
+          "en": "pavement"
+        },
+        {
+          "nl": "overleden",
+          "en": "died"
+        },
+        {
+          "nl": "oorlogen",
+          "en": "wars"
+        },
+        {
+          "nl": "uit respect",
+          "en": "out of respect"
+        },
+        {
+          "nl": "halverwege",
+          "en": "halfway through"
+        },
+        {
+          "nl": "klaar",
+          "en": "(klaarzetten) put ready"
+        },
+        {
+          "nl": "lootjes",
+          "en": "lots, names drawn"
+        },
+        {
+          "nl": "plagen",
+          "en": "to tease"
+        },
+        {
+          "nl": "hoort erbij",
+          "en": "is part of it"
+        },
+        {
+          "nl": "vergunning",
+          "en": "permit"
+        },
+        {
+          "nl": "gevierd",
+          "en": "celebrated"
+        }
+      ]
     },
     {
-     "speaker": "U",
-     "nl": "___"
-    },
-    {
-     "speaker": "Marieke",
-     "nl": "Dank je wel! Kom je straks koffie drinken?"
+      "id": "r-forum",
+      "title": "Forum: Wat vond jij vreemd in Nederland?",
+      "genre": "forum post",
+      "text": "Hallo allemaal,\n\nIk woon nu anderhalf jaar in Utrecht en ik wil graag delen wat mij heeft verbaasd. Misschien herkennen jullie er iets van.\n\nTen eerste de agenda. Bij ons in Iran kom je gewoon langs, ook zonder te bellen, en er is altijd thee. Hier maak je een afspraak, soms drie weken van tevoren. In het begin vond ik dat koud. Nu begrijp ik dat mensen op die manier echt tijd voor je vrijmaken.\n\nTen tweede de directheid. Een collega zei dat mijn presentatie te lang was. Daar schrok ik van. Later merkte ik dat ze me juist wilde helpen. Je kunt er ook gewoon op reageren en zeggen dat je het anders ziet. Niemand wordt daar boos om. Eigenlijk is dat heel handig, want je weet meteen waar je aan toe bent.\n\nTen derde het eten. Voor de lunch een boterham met kaas, elke dag weer! Daar ben ik nog niet aan gewend. Ik neem vaak iets warms mee, waar collega's dan jaloers op zijn. Op verjaardagen verbaasde ik me ook: iedereen zit in een kring en je krijgt één stuk gebak.\n\nWat ik mooi vind, is dat veel mensen vrijwilligerswerk doen. Mijn buurvrouw helpt twee middagen per week bij een vereniging waar ouderen koffie kunnen drinken. Zij vroeg of ik wilde meehelpen. Nu kook ik daar één keer per maand Perzisch eten en ik heb er vrienden door gekregen. Mijn Nederlands is daar ook veel beter van geworden, omdat de ouderen graag praten en alle tijd hebben.\n\nEn jullie? Waar moesten jullie aan wennen, en waar zijn jullie blij mee? Ik ben benieuwd.\n\nGroetjes,\nNazanin",
+      "questions": [
+        {
+          "id": "rr1",
+          "question": "How do people in the Netherlands usually visit each other, according to Nazanin?",
+          "options": [
+            "By making an appointment",
+            "By dropping in unannounced",
+            "Only at weekends"
+          ],
+          "correct": 0
+        },
+        {
+          "id": "rr2",
+          "question": "How does she now see the colleague's comment?",
+          "options": [
+            "As an insult",
+            "As an attempt to help",
+            "As a joke"
+          ],
+          "correct": 1
+        },
+        {
+          "id": "rr3",
+          "question": "What does she still find hard to get used to?",
+          "options": [
+            "A sandwich with cheese for lunch",
+            "The rain",
+            "Cycling"
+          ],
+          "correct": 0
+        },
+        {
+          "id": "rr4",
+          "question": "What does she do once a month?",
+          "options": [
+            "She cooks Persian food at a club",
+            "She teaches Persian",
+            "She gives presentations"
+          ],
+          "correct": 0
+        }
+      ],
+      "glossary": [
+        {
+          "nl": "anderhalf",
+          "en": "one and a half"
+        },
+        {
+          "nl": "herkennen",
+          "en": "to recognise"
+        },
+        {
+          "nl": "van tevoren",
+          "en": "in advance"
+        },
+        {
+          "nl": "vrijmaken",
+          "en": "to free up"
+        },
+        {
+          "nl": "schrok",
+          "en": "was shocked"
+        },
+        {
+          "nl": "boterham",
+          "en": "slice of bread"
+        },
+        {
+          "nl": "jaloers",
+          "en": "jealous"
+        },
+        {
+          "nl": "vrijwilligerswerk",
+          "en": "voluntary work"
+        },
+        {
+          "nl": "meehelpen",
+          "en": "to help"
+        },
+        {
+          "nl": "ouderen",
+          "en": "elderly people"
+        },
+        {
+          "nl": "Perzisch",
+          "en": "Persian"
+        },
+        {
+          "nl": "presentatie",
+          "en": "presentation"
+        }
+      ]
     }
-   ],
-   "gapIndex": 1,
-   "answers": [
-    "Gefeliciteerd!",
-    "Van harte gefeliciteerd!",
-    "Gefeliciteerd met je verjaardag!",
-    "Van harte!"
-   ]
-  },
-  {
-   "id": "x59",
-   "kind": "dialogueComplete",
-   "skill": "speaking",
-   "tags": [
-    "erPreposition"
-   ],
-   "prompt": "Say that you are looking forward to it.",
-   "lines": [
+  ],
+  "writing": [
     {
-     "speaker": "Daan",
-     "nl": "Volgende week is het Koningsdag."
-    },
-    {
-     "speaker": "U",
-     "nl": "___"
-    },
-    {
-     "speaker": "Daan",
-     "nl": "Dat snap ik. Het wordt vast gezellig."
+      "id": "w-traditie",
+      "prompt": "A Dutch neighbour asks about a celebration from your own country (for example Nowruz). Write a text that explains when it is, what people do and why it matters to you. Compare it with one Dutch custom.",
+      "promptNl": "Vertel over een feest uit jouw land en vergelijk het met een Nederlandse gewoonte.",
+      "register": "informal",
+      "minWords": 100,
+      "maxWords": 200,
+      "contentPoints": [
+        "Say which celebration and when",
+        "Describe what people do",
+        "Explain why it is important to you",
+        "Compare with a Dutch custom"
+      ],
+      "modelAnswer": "Hoi Marieke,\n\nJe vroeg naar Nowruz. Dat is het Perzische nieuwjaar en we vieren het op de eerste dag van de lente. Voor het feest maken we het huis schoon en we zetten een tafel klaar met zeven dingen waarvan de naam met een s begint. Daarna gaan we bij familie op bezoek, te beginnen bij de oudsten.\n\nVoor mij is het een feest waar ik het hele jaar naar uitkijk, omdat iedereen dan tijd voor elkaar heeft. Een beetje zoals Koningsdag: mensen zijn vrolijk en buiten. Het verschil is dat we bij Nowruz niet in een kring zitten en geen oranje dragen!\n\nKom je ook een keer?\n\nGroetjes,\nSara",
+      "targetTags": [
+        "relativeClause",
+        "erPreposition"
+      ]
     }
-   ],
-   "gapIndex": 1,
-   "answers": [
-    "Ik kijk ernaar uit!",
-    "Ik verheug me erop!",
-    "Daar kijk ik naar uit!",
-    "Ik heb er zin in!"
-   ]
+  ],
+  "roleplay": {
+    "id": "rp-customs",
+    "setting": "Your neighbour Marieke asks what you think of life in the Netherlands.",
+    "learnerRole": "A newcomer",
+    "partnerRole": "Marieke",
+    "goals": [
+      "Say what surprised you",
+      "Compare with your own country",
+      "Ask about a Dutch custom"
+    ],
+    "script": [
+      {
+        "partner": "Zo, je woont hier nu al even. Waar moest je het meest aan wennen?",
+        "partnerEn": "So you have lived here a while now. What did you have to get used to most?",
+        "expected": [
+          "Ik moest vooral aan het weer wennen.",
+          "Aan de agenda: je moet hier altijd een afspraak maken."
+        ],
+        "hintEn": "Say what you had to get used to."
+      },
+      {
+        "partner": "Dat hoor ik vaker. Was dat bij jullie anders?",
+        "partnerEn": "I hear that more often. Was it different for you?",
+        "expected": [
+          "Ja, bij ons kom je gewoon langs.",
+          "Ja, daar zijn mensen minder direct."
+        ],
+        "hintEn": "Compare with your country."
+      },
+      {
+        "partner": "En vind je iets juist fijn?",
+        "partnerEn": "And is there something you actually like?",
+        "expected": [
+          "Ja, ik vind het fijn dat veel mensen fietsen.",
+          "Ik ben blij met de vrijheid die je hier hebt."
+        ],
+        "hintEn": "Mention something positive."
+      },
+      {
+        "partner": "Leuk om te horen. Heb je zelf nog een vraag over gewoontes hier?",
+        "partnerEn": "Nice to hear. Do you have a question about customs here?",
+        "expected": [
+          "Wat neem je mee als je naar een verjaardag gaat?",
+          "Wat doen mensen op Koningsdag?"
+        ],
+        "hintEn": "Ask about a custom."
+      },
+      {
+        "partner": "Meestal iets kleins, zoals bloemen of een fles wijn.",
+        "partnerEn": "Usually something small, like flowers or a bottle of wine.",
+        "expected": [
+          "Dat is handig om te weten.",
+          "Dan neem ik bloemen mee."
+        ],
+        "hintEn": "React."
+      },
+      {
+        "partner": "En zeg maar gewoon gefeliciteerd tegen iedereen. Zie je dat zitten?",
+        "partnerEn": "And just say congratulations to everyone. Can you handle that?",
+        "expected": [
+          "Ja, daar kan ik wel aan wennen.",
+          "Ik zal het proberen, al vind ik het een beetje vreemd."
+        ],
+        "hintEn": "Give your honest reaction."
+      }
+    ]
   },
-  {
-   "id": "x60",
-   "kind": "dialogueComplete",
-   "skill": "speaking",
-   "tags": [
-    "questions"
-   ],
-   "prompt": "Ask what Sara will take along.",
-   "lines": [
+  "exercises": [
     {
-     "speaker": "Sara",
-     "nl": "Ik ga zaterdag naar een verjaardag."
+      "id": "x01",
+      "kind": "gapFill",
+      "skill": "grammar",
+      "tags": [
+        "relativeClause"
+      ],
+      "prompt": "Fill in the gap.",
+      "text": "Dat is het feest ___ ik het hele jaar naar uitkijk.",
+      "gaps": [
+        [
+          "waar"
+        ]
+      ],
+      "en": "That is the party I look forward to all year."
     },
     {
-     "speaker": "U",
-     "nl": "___"
+      "id": "x02",
+      "kind": "gapFill",
+      "skill": "grammar",
+      "tags": [
+        "relativeClause"
+      ],
+      "prompt": "Fill in one word: waar + preposition.",
+      "text": "De pen ___ ik het gedicht schreef, is kwijt.",
+      "gaps": [
+        [
+          "waarmee"
+        ]
+      ],
+      "en": "The pen with which I wrote the poem is lost."
     },
     {
-     "speaker": "Sara",
-     "nl": "Bloemen. Dat vindt ze altijd leuk."
+      "id": "x03",
+      "kind": "gapFill",
+      "skill": "grammar",
+      "tags": [
+        "relativeClause"
+      ],
+      "prompt": "Fill in the gap.",
+      "text": "De buurvrouw met ___ ik koffie drink, heet Marieke.",
+      "gaps": [
+        [
+          "wie"
+        ]
+      ],
+      "en": "The neighbour I drink coffee with is called Marieke."
+    },
+    {
+      "id": "x04",
+      "kind": "gapFill",
+      "skill": "grammar",
+      "tags": [
+        "relativeClause"
+      ],
+      "prompt": "Fill in the gap.",
+      "text": "Het is een onderwerp ___ veel mensen over praten.",
+      "gaps": [
+        [
+          "waar"
+        ]
+      ],
+      "en": "It is a subject that many people talk about."
+    },
+    {
+      "id": "x05",
+      "kind": "gapFill",
+      "skill": "grammar",
+      "tags": [
+        "erPreposition"
+      ],
+      "prompt": "Fill in the gap.",
+      "text": "Het weer? Ik ben ___ nu wel aan gewend.",
+      "gaps": [
+        [
+          "er",
+          "daar"
+        ]
+      ],
+      "en": "The weather? I am used to it now."
+    },
+    {
+      "id": "x06",
+      "kind": "gapFill",
+      "skill": "grammar",
+      "tags": [
+        "erPreposition"
+      ],
+      "prompt": "Fill in the gap.",
+      "text": "Koningsdag is volgende week. Ik verheug me ___.",
+      "gaps": [
+        [
+          "erop",
+          "daarop"
+        ]
+      ],
+      "en": "King's Day is next week. I am looking forward to it."
+    },
+    {
+      "id": "x07",
+      "kind": "gapFill",
+      "skill": "grammar",
+      "tags": [
+        "erPreposition"
+      ],
+      "prompt": "Fill in the gap.",
+      "text": "Dat is een gek idee. Daar ben ik het niet ___ eens.",
+      "gaps": [
+        [
+          "mee"
+        ]
+      ],
+      "en": "That is a strange idea. I do not agree with it."
+    },
+    {
+      "id": "x08",
+      "kind": "gapFill",
+      "skill": "grammar",
+      "tags": [
+        "erPreposition"
+      ],
+      "prompt": "Fill in the gap.",
+      "text": "___ denk je aan? Aan het feest van gisteren.",
+      "gaps": [
+        [
+          "Waar"
+        ]
+      ],
+      "en": "What are you thinking about? About yesterday's party."
+    },
+    {
+      "id": "x09",
+      "kind": "gapFill",
+      "skill": "grammar",
+      "tags": [
+        "erPreposition"
+      ],
+      "prompt": "Fill in the gap.",
+      "text": "We hebben ___ gisteren lang over gesproken.",
+      "gaps": [
+        [
+          "er",
+          "daar"
+        ]
+      ],
+      "en": "We talked about it for a long time yesterday."
+    },
+    {
+      "id": "x10",
+      "kind": "gapFill",
+      "skill": "grammar",
+      "tags": [
+        "wordChoice"
+      ],
+      "prompt": "Fill in the gap.",
+      "text": "Om acht uur is het twee minuten ___.",
+      "gaps": [
+        [
+          "stil"
+        ]
+      ],
+      "en": "At eight o'clock there are two minutes of silence."
+    },
+    {
+      "id": "x11",
+      "kind": "gapFill",
+      "skill": "grammar",
+      "tags": [
+        "wordChoice"
+      ],
+      "prompt": "Fill in the gap.",
+      "text": "Op je werk ___ je zelf op gebak als je jarig bent.",
+      "gaps": [
+        [
+          "trakteer"
+        ]
+      ],
+      "en": "At work you treat others to cake on your birthday."
+    },
+    {
+      "id": "x12",
+      "kind": "gapFill",
+      "skill": "grammar",
+      "tags": [
+        "passive"
+      ],
+      "prompt": "Fill in the gap.",
+      "text": "Op 5 mei wordt de bevrijding ___.",
+      "gaps": [
+        [
+          "gevierd"
+        ]
+      ],
+      "en": "On 5 May the liberation is celebrated."
+    },
+    {
+      "id": "x13",
+      "kind": "gapFill",
+      "skill": "grammar",
+      "tags": [
+        "discourse"
+      ],
+      "prompt": "Fill in the gap.",
+      "text": "Nederlanders zijn direct. ___ moet je niet meteen boos worden.",
+      "gaps": [
+        [
+          "Daarom",
+          "Dus"
+        ]
+      ],
+      "en": "Dutch people are direct. That is why you should not get angry at once."
+    },
+    {
+      "id": "x14",
+      "kind": "wordOrder",
+      "skill": "grammar",
+      "tags": [
+        "relativeClause"
+      ],
+      "prompt": "Put the words in the right order.",
+      "tiles": [
+        "waarover",
+        "is",
+        "me",
+        "gewoonte",
+        "ik",
+        "verbaas.",
+        "Dat",
+        "een"
+      ],
+      "en": "That is a custom that surprises me.",
+      "answers": [
+        "Dat is een gewoonte waarover ik me verbaas."
+      ]
+    },
+    {
+      "id": "x15",
+      "kind": "wordOrder",
+      "skill": "grammar",
+      "tags": [
+        "relativeClause"
+      ],
+      "prompt": "Put the words in the right order.",
+      "tiles": [
+        "land",
+        "viert",
+        "kom,",
+        "Het",
+        "Nowruz.",
+        "waar",
+        "vandaan",
+        "ik"
+      ],
+      "en": "The country I come from celebrates Nowruz.",
+      "answers": [
+        "Het land waar ik vandaan kom, viert Nowruz."
+      ]
+    },
+    {
+      "id": "x16",
+      "kind": "wordOrder",
+      "skill": "grammar",
+      "tags": [
+        "relativeClause"
+      ],
+      "prompt": "Put the words in the right order.",
+      "tiles": [
+        "mee",
+        "waar",
+        "Ik",
+        "blij",
+        "is.",
+        "cadeau",
+        "ze",
+        "zoek",
+        "een"
+      ],
+      "en": "I am looking for a present that will make her happy.",
+      "answers": [
+        "Ik zoek een cadeau waar ze blij mee is."
+      ]
+    },
+    {
+      "id": "x17",
+      "kind": "wordOrder",
+      "skill": "grammar",
+      "tags": [
+        "erPreposition"
+      ],
+      "prompt": "Put the words in the right order.",
+      "tiles": [
+        "nog",
+        "gewend.",
+        "aan",
+        "niet",
+        "Ik",
+        "ben",
+        "er"
+      ],
+      "en": "I am not used to it yet.",
+      "answers": [
+        "Ik ben er nog niet aan gewend."
+      ]
+    },
+    {
+      "id": "x18",
+      "kind": "wordOrder",
+      "skill": "grammar",
+      "tags": [
+        "erPreposition"
+      ],
+      "prompt": "Put the words in the right order.",
+      "tiles": [
+        "veel",
+        "gehoord.",
+        "We",
+        "er",
+        "hebben",
+        "over"
+      ],
+      "en": "We have heard a lot about it.",
+      "answers": [
+        "We hebben er veel over gehoord."
+      ]
+    },
+    {
+      "id": "x19",
+      "kind": "wordOrder",
+      "skill": "grammar",
+      "tags": [
+        "erPreposition"
+      ],
+      "prompt": "Put the words in the right order.",
+      "tiles": [
+        "heel",
+        "kijk",
+        "naar",
+        "Daar",
+        "ik",
+        "uit.",
+        "erg"
+      ],
+      "en": "I am really looking forward to that.",
+      "answers": [
+        "Daar kijk ik heel erg naar uit."
+      ]
+    },
+    {
+      "id": "x20",
+      "kind": "wordOrder",
+      "skill": "grammar",
+      "tags": [
+        "erPreposition",
+        "questions"
+      ],
+      "prompt": "Put the words in the right order.",
+      "tiles": [
+        "praten",
+        "Waar",
+        "jullie",
+        "eigenlijk",
+        "over?"
+      ],
+      "en": "What are you actually talking about?",
+      "answers": [
+        "Waar praten jullie eigenlijk over?"
+      ]
+    },
+    {
+      "id": "x21",
+      "kind": "wordOrder",
+      "skill": "grammar",
+      "tags": [
+        "teInfinitive"
+      ],
+      "prompt": "Put the words in the right order.",
+      "tiles": [
+        "om",
+        "komen.",
+        "op",
+        "is",
+        "tijd",
+        "Het",
+        "te",
+        "beleefd"
+      ],
+      "en": "It is polite to arrive on time.",
+      "answers": [
+        "Het is beleefd om op tijd te komen."
+      ]
+    },
+    {
+      "id": "x22",
+      "kind": "wordOrder",
+      "skill": "grammar",
+      "tags": [
+        "subordinators"
+      ],
+      "prompt": "Put the words in the right order.",
+      "tiles": [
+        "direct",
+        "Ik",
+        "hier",
+        "dat",
+        "zijn.",
+        "denk",
+        "mensen",
+        "erg"
+      ],
+      "en": "I think that people here are very direct.",
+      "answers": [
+        "Ik denk dat mensen hier erg direct zijn."
+      ]
+    },
+    {
+      "id": "x23",
+      "kind": "wordOrder",
+      "skill": "grammar",
+      "tags": [
+        "perfectHebben"
+      ],
+      "prompt": "Put the words in the right order.",
+      "tiles": [
+        "gevierd.",
+        "Sinterklaas",
+        "Wij",
+        "hebben",
+        "nog",
+        "nooit"
+      ],
+      "en": "We have never celebrated Sinterklaas yet.",
+      "answers": [
+        "Wij hebben Sinterklaas nog nooit gevierd.",
+        "Wij hebben nog nooit Sinterklaas gevierd."
+      ]
+    },
+    {
+      "id": "x24",
+      "kind": "conjugate",
+      "skill": "grammar",
+      "tags": [
+        "reflexive",
+        "presentTense"
+      ],
+      "prompt": "Fill in the present form of \"zich verbazen\".",
+      "verb": "zich verbazen",
+      "subject": "ik",
+      "tense": "present",
+      "sentence": "Ik ___ daarover.",
+      "answers": [
+        "verbaas me"
+      ]
+    },
+    {
+      "id": "x25",
+      "kind": "conjugate",
+      "skill": "grammar",
+      "tags": [
+        "imperfect"
+      ],
+      "prompt": "Fill in the imperfect form of \"herdenken\".",
+      "verb": "herdenken",
+      "subject": "wij",
+      "tense": "imperfect",
+      "sentence": "Gisteren ___ wij de oorlog.",
+      "answers": [
+        "herdachten"
+      ]
+    },
+    {
+      "id": "x26",
+      "kind": "conjugate",
+      "skill": "grammar",
+      "tags": [
+        "participle"
+      ],
+      "prompt": "Give the perfect of \"vieren\".",
+      "verb": "vieren",
+      "subject": "wij",
+      "tense": "perfect",
+      "sentence": "We ___ Nowruz bij mijn ouders ___.",
+      "answers": [
+        "hebben gevierd"
+      ]
+    },
+    {
+      "id": "x27",
+      "kind": "conjugate",
+      "skill": "grammar",
+      "tags": [
+        "separable",
+        "perfectHebben"
+      ],
+      "prompt": "Give the perfect of \"meenemen\".",
+      "verb": "meenemen",
+      "subject": "ik",
+      "tense": "perfect",
+      "sentence": "Ik ___ bloemen ___.",
+      "answers": [
+        "heb meegenomen"
+      ]
+    },
+    {
+      "id": "x28",
+      "kind": "conjugate",
+      "skill": "grammar",
+      "tags": [
+        "presentTense"
+      ],
+      "prompt": "Fill in the present form of \"trakteren\".",
+      "verb": "trakteren",
+      "subject": "zij (she)",
+      "tense": "present",
+      "sentence": "Zij ___ op haar verjaardag.",
+      "answers": [
+        "trakteert"
+      ]
+    },
+    {
+      "id": "x29",
+      "kind": "translate",
+      "skill": "writing",
+      "tags": [
+        "erPreposition"
+      ],
+      "prompt": "Translate into Dutch.",
+      "en": "I am not used to it yet.",
+      "answers": [
+        "Ik ben er nog niet aan gewend.",
+        "Ik ben daar nog niet aan gewend."
+      ]
+    },
+    {
+      "id": "x30",
+      "kind": "translate",
+      "skill": "writing",
+      "tags": [
+        "erPreposition",
+        "questions"
+      ],
+      "prompt": "Translate into Dutch.",
+      "en": "What are you talking about? (informal, one person)",
+      "answers": [
+        "Waar heb je het over?",
+        "Waar praat je over?",
+        "Waar heb jij het over?",
+        "Waar praat jij over?",
+        "Waarover praat je?",
+        "Waarover praat jij?",
+        "Waarover heb je het?"
+      ]
+    },
+    {
+      "id": "x31",
+      "kind": "translate",
+      "skill": "writing",
+      "tags": [
+        "relativeClause"
+      ],
+      "prompt": "Translate into Dutch.",
+      "en": "That is the neighbour I talk to. (use \"met wie\")",
+      "answers": [
+        "Dat is de buurvrouw met wie ik praat.",
+        "Dat is de buurman met wie ik praat.",
+        "Dat is de buur met wie ik praat."
+      ]
+    },
+    {
+      "id": "x32",
+      "kind": "translate",
+      "skill": "writing",
+      "tags": [
+        "erPreposition"
+      ],
+      "prompt": "Translate into Dutch.",
+      "en": "I am looking forward to it. (use \"uitkijken\")",
+      "answers": [
+        "Ik kijk ernaar uit.",
+        "Ik kijk er naar uit.",
+        "Ik kijk daar naar uit.",
+        "Daar kijk ik naar uit.",
+        "Ik kijk daarnaar uit."
+      ]
+    },
+    {
+      "id": "x33",
+      "kind": "translate",
+      "skill": "writing",
+      "tags": [
+        "wordChoice"
+      ],
+      "prompt": "Translate into Dutch.",
+      "en": "Congratulations on your birthday! (informal)",
+      "answers": [
+        "Gefeliciteerd met je verjaardag!",
+        "Van harte gefeliciteerd met je verjaardag!",
+        "Gefeliciteerd met jouw verjaardag!",
+        "Van harte met je verjaardag!",
+        "Hartelijk gefeliciteerd met je verjaardag!"
+      ]
+    },
+    {
+      "id": "x34",
+      "kind": "translate",
+      "skill": "writing",
+      "tags": [
+        "modalInf"
+      ],
+      "prompt": "Translate into Dutch.",
+      "en": "I have to get used to the weather.",
+      "answers": [
+        "Ik moet aan het weer wennen.",
+        "Ik moet wennen aan het weer."
+      ]
+    },
+    {
+      "id": "x35",
+      "kind": "translate",
+      "skill": "writing",
+      "tags": [
+        "numbersTime"
+      ],
+      "prompt": "Translate into Dutch.",
+      "en": "On 4 May it is silent for two minutes. (start with \"Op 4 mei\")",
+      "answers": [
+        "Op 4 mei is het twee minuten stil.",
+        "Op 4 mei is het 2 minuten stil.",
+        "Op vier mei is het twee minuten stil."
+      ]
+    },
+    {
+      "id": "x36",
+      "kind": "transform",
+      "skill": "grammar",
+      "tags": [
+        "relativeClause"
+      ],
+      "prompt": "Make one sentence with \"waarover\".",
+      "source": "Dit is het boek. Ik heb je erover verteld.",
+      "answers": [
+        "Dit is het boek waarover ik je heb verteld.",
+        "Dit is het boek waarover ik je verteld heb.",
+        "Dit is het boek waar ik je over heb verteld.",
+        "Dit is het boek waar ik je over verteld heb."
+      ]
+    },
+    {
+      "id": "x37",
+      "kind": "transform",
+      "skill": "grammar",
+      "tags": [
+        "relativeClause"
+      ],
+      "prompt": "Make one sentence with \"met wie\".",
+      "source": "Dat is de collega. Ik fiets met de collega.",
+      "answers": [
+        "Dat is de collega met wie ik fiets."
+      ]
+    },
+    {
+      "id": "x38",
+      "kind": "transform",
+      "skill": "grammar",
+      "tags": [
+        "erPreposition"
+      ],
+      "prompt": "Replace \"aan het weer\" with er + preposition.",
+      "source": "Ik moet wennen aan het weer.",
+      "answers": [
+        "Ik moet eraan wennen.",
+        "Ik moet er aan wennen."
+      ]
+    },
+    {
+      "id": "x39",
+      "kind": "transform",
+      "skill": "grammar",
+      "tags": [
+        "erPreposition"
+      ],
+      "prompt": "Start with \"Daar\". Replace \"over die gewoonte\".",
+      "source": "Ik verbaas me over die gewoonte.",
+      "answers": [
+        "Daar verbaas ik me over.",
+        "Daar verbaas ik mij over."
+      ]
+    },
+    {
+      "id": "x40",
+      "kind": "transform",
+      "skill": "grammar",
+      "tags": [
+        "subordinators",
+        "omdatWant"
+      ],
+      "prompt": "Join with \"omdat\".",
+      "source": "Ik kom op tijd. Dat is hier beleefd.",
+      "answers": [
+        "Ik kom op tijd, omdat dat hier beleefd is.",
+        "Ik kom op tijd omdat dat hier beleefd is."
+      ]
+    },
+    {
+      "id": "x41",
+      "kind": "errorSpot",
+      "skill": "grammar",
+      "tags": [
+        "relativeClause"
+      ],
+      "prompt": "One thing is wrong. Write the whole sentence correctly.",
+      "sentence": "Het feest naar dat ik uitkijk, is Koningsdag.",
+      "wrong": "naar dat",
+      "answers": [
+        "Het feest waarnaar ik uitkijk, is Koningsdag.",
+        "Het feest waar ik naar uitkijk, is Koningsdag."
+      ],
+      "why": "For a thing use waar + preposition."
+    },
+    {
+      "id": "x42",
+      "kind": "errorSpot",
+      "skill": "grammar",
+      "tags": [
+        "erPreposition"
+      ],
+      "prompt": "One thing is wrong. Write the whole sentence correctly.",
+      "sentence": "Het eten is hier anders en ik moet wennen aan het.",
+      "wrong": "aan het",
+      "answers": [
+        "Het eten is hier anders en ik moet eraan wennen.",
+        "Het eten is hier anders en ik moet er aan wennen."
+      ],
+      "why": "Use er + preposition for a thing."
+    },
+    {
+      "id": "x43",
+      "kind": "errorSpot",
+      "skill": "grammar",
+      "tags": [
+        "relativeClause"
+      ],
+      "prompt": "One thing is wrong. Write the whole sentence correctly.",
+      "sentence": "De buurman waar ik mee praatte met, is aardig.",
+      "wrong": "mee praatte met",
+      "answers": [
+        "De buurman met wie ik praatte, is aardig.",
+        "De buurman waar ik mee praatte, is aardig.",
+        "De buurman waarmee ik praatte, is aardig."
+      ],
+      "why": "The preposition appears twice; use it only once."
+    },
+    {
+      "id": "x44",
+      "kind": "errorSpot",
+      "skill": "grammar",
+      "tags": [
+        "erPreposition"
+      ],
+      "prompt": "One thing is wrong. Write the whole sentence correctly.",
+      "sentence": "De tas waarmet ik fiets, is nieuw.",
+      "wrong": "waarmet",
+      "answers": [
+        "De tas waarmee ik fiets, is nieuw."
+      ],
+      "why": "met becomes mee after waar."
+    },
+    {
+      "id": "x45",
+      "kind": "errorSpot",
+      "skill": "grammar",
+      "tags": [
+        "article"
+      ],
+      "prompt": "One thing is wrong. Write the whole sentence correctly.",
+      "sentence": "De gedicht van Ali was heel grappig.",
+      "wrong": "De",
+      "answers": [
+        "Het gedicht van Ali was heel grappig."
+      ],
+      "why": "gedicht is a het-word."
+    },
+    {
+      "id": "x46",
+      "kind": "multipleChoice",
+      "skill": "reading",
+      "tags": [
+        "wordChoice"
+      ],
+      "prompt": "Choose the best answer.",
+      "question": "What do Dutch people often do at a birthday?",
+      "options": [
+        "Congratulate the whole family",
+        "Sing for hours",
+        "Eat dinner at midnight"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "x47",
+      "kind": "multipleChoice",
+      "skill": "reading",
+      "tags": [
+        "wordChoice"
+      ],
+      "prompt": "Choose the best answer.",
+      "question": "Which word means a market where anyone may sell things?",
+      "options": [
+        "vrijmarkt",
+        "vereniging",
+        "herdenking"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "x48",
+      "kind": "multipleChoice",
+      "skill": "reading",
+      "tags": [
+        "wordChoice"
+      ],
+      "prompt": "Choose the best answer.",
+      "question": "\"Doe maar gewoon.\" What does this mean?",
+      "options": [
+        "Do not show off; behave normally.",
+        "Do it just once more.",
+        "Do the ordinary work."
+      ],
+      "correct": 0
+    },
+    {
+      "id": "x49",
+      "kind": "multipleChoice",
+      "skill": "reading",
+      "tags": [
+        "erPreposition"
+      ],
+      "prompt": "Choose the best answer.",
+      "question": "\"Ze bedoelen er niets kwaads mee.\" What is meant?",
+      "options": [
+        "They do not mean anything bad by it.",
+        "They do not like it at all.",
+        "They will not do it again."
+      ],
+      "correct": 0
+    },
+    {
+      "id": "x50",
+      "kind": "dictation",
+      "skill": "listening",
+      "tags": [
+        "relativeClause"
+      ],
+      "prompt": "Listen and type what you hear.",
+      "audioText": "Dat is het feest waar ik naar uitkijk.",
+      "answers": [
+        "Dat is het feest waar ik naar uitkijk."
+      ]
+    },
+    {
+      "id": "x51",
+      "kind": "dictation",
+      "skill": "listening",
+      "tags": [
+        "erPreposition"
+      ],
+      "prompt": "Listen and type what you hear.",
+      "audioText": "Daar moet ik nog aan wennen.",
+      "answers": [
+        "Daar moet ik nog aan wennen."
+      ]
+    },
+    {
+      "id": "x52",
+      "kind": "dictation",
+      "skill": "listening",
+      "tags": [
+        "wordChoice"
+      ],
+      "prompt": "Listen and type what you hear.",
+      "audioText": "Gefeliciteerd met de verjaardag van je man.",
+      "answers": [
+        "Gefeliciteerd met de verjaardag van je man."
+      ]
+    },
+    {
+      "id": "x53",
+      "kind": "dictation",
+      "skill": "listening",
+      "tags": [
+        "erPreposition"
+      ],
+      "prompt": "Listen and type what you hear.",
+      "audioText": "Wij hebben er veel over gepraat.",
+      "answers": [
+        "Wij hebben er veel over gepraat.",
+        "We hebben er veel over gepraat."
+      ]
+    },
+    {
+      "id": "x54",
+      "kind": "listenChoose",
+      "skill": "listening",
+      "tags": [
+        "numbersTime"
+      ],
+      "prompt": "Listen and answer the question.",
+      "audioText": "Koningsdag is op zevenentwintig april, maar niet op een zondag.",
+      "question": "On which date is King's Day normally?",
+      "options": [
+        "27 April",
+        "5 May",
+        "4 May"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "x55",
+      "kind": "listenChoose",
+      "skill": "listening",
+      "tags": [
+        "wordChoice"
+      ],
+      "prompt": "Listen and answer the question.",
+      "audioText": "Ik kom graag, maar ik moet eerst even in mijn agenda kijken.",
+      "question": "What will the speaker do first?",
+      "options": [
+        "Check the diary",
+        "Buy a present",
+        "Call a friend"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "x56",
+      "kind": "listenChoose",
+      "skill": "listening",
+      "tags": [
+        "erPreposition"
+      ],
+      "prompt": "Listen and answer the question.",
+      "audioText": "De oliebollen? Daar ben ik dol op.",
+      "question": "How does the speaker feel about oliebollen?",
+      "options": [
+        "Loves them",
+        "Dislikes them",
+        "Has never had them"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "x57",
+      "kind": "listenChoose",
+      "skill": "listening",
+      "tags": [
+        "relativeClause"
+      ],
+      "prompt": "Listen and answer the question.",
+      "audioText": "Dat is de vrouw met wie mijn man elke week gaat wandelen.",
+      "question": "Who walks with the woman every week?",
+      "options": [
+        "The speaker's husband",
+        "The speaker",
+        "The woman's husband"
+      ],
+      "correct": 0
+    },
+    {
+      "id": "x58",
+      "kind": "dialogueComplete",
+      "skill": "speaking",
+      "tags": [
+        "wordChoice"
+      ],
+      "prompt": "Congratulate Marieke.",
+      "lines": [
+        {
+          "speaker": "Marieke",
+          "nl": "Ik ben vandaag jarig."
+        },
+        {
+          "speaker": "U",
+          "nl": "___"
+        },
+        {
+          "speaker": "Marieke",
+          "nl": "Dank je wel! Kom je straks koffie drinken?"
+        }
+      ],
+      "gapIndex": 1,
+      "answers": [
+        "Gefeliciteerd!",
+        "Van harte gefeliciteerd!",
+        "Gefeliciteerd met je verjaardag!",
+        "Van harte!"
+      ]
+    },
+    {
+      "id": "x59",
+      "kind": "dialogueComplete",
+      "skill": "speaking",
+      "tags": [
+        "erPreposition"
+      ],
+      "prompt": "Say that you are looking forward to it.",
+      "lines": [
+        {
+          "speaker": "Daan",
+          "nl": "Volgende week is het Koningsdag."
+        },
+        {
+          "speaker": "U",
+          "nl": "___"
+        },
+        {
+          "speaker": "Daan",
+          "nl": "Dat snap ik. Het wordt vast gezellig."
+        }
+      ],
+      "gapIndex": 1,
+      "answers": [
+        "Ik kijk ernaar uit!",
+        "Ik verheug me erop!",
+        "Daar kijk ik naar uit!",
+        "Ik heb er zin in!"
+      ]
+    },
+    {
+      "id": "x60",
+      "kind": "dialogueComplete",
+      "skill": "speaking",
+      "tags": [
+        "questions"
+      ],
+      "prompt": "Ask what Sara will take along.",
+      "lines": [
+        {
+          "speaker": "Sara",
+          "nl": "Ik ga zaterdag naar een verjaardag."
+        },
+        {
+          "speaker": "U",
+          "nl": "___"
+        },
+        {
+          "speaker": "Sara",
+          "nl": "Bloemen. Dat vindt ze altijd leuk."
+        }
+      ],
+      "gapIndex": 1,
+      "answers": [
+        "Wat neem je mee?",
+        "Wat ga je meenemen?",
+        "Wat neem je voor haar mee?"
+      ]
+    },
+    {
+      "id": "x61",
+      "kind": "shadowing",
+      "skill": "speaking",
+      "tags": [
+        "erPreposition"
+      ],
+      "prompt": "Listen, repeat aloud and compare.",
+      "fa": "Dutch w is softer than Persian و.",
+      "text": "Daar moet ik echt nog aan wennen.",
+      "en": "I really still have to get used to that.",
+      "focus": "The w in \"wennen\" is soft; stress on \"wennen\"."
+    },
+    {
+      "id": "x62",
+      "kind": "shadowing",
+      "skill": "speaking",
+      "tags": [
+        "relativeClause"
+      ],
+      "prompt": "Listen, repeat aloud and compare.",
+      "text": "De traditie waarover ze vertelde, is heel oud.",
+      "en": "The tradition she talked about is very old.",
+      "focus": "Link \"waar-over\" smoothly; pause at the comma."
+    },
+    {
+      "id": "x63",
+      "kind": "shadowing",
+      "skill": "speaking",
+      "tags": [
+        "wordChoice"
+      ],
+      "prompt": "Listen, repeat aloud and compare.",
+      "text": "Van harte gefeliciteerd met je verjaardag!",
+      "en": "Very happy birthday!",
+      "focus": "Stress: VAN HAR-te ge-fe-li-ci-TEERD."
+    },
+    {
+      "id": "x64",
+      "kind": "minimalPair",
+      "skill": "listening",
+      "tags": [
+        "pronunciation"
+      ],
+      "prompt": "Which word do you hear?",
+      "pair": [
+        "veer",
+        "weer"
+      ],
+      "say": 1,
+      "focus": "v against the soft Dutch w."
+    },
+    {
+      "id": "x65",
+      "kind": "minimalPair",
+      "skill": "listening",
+      "tags": [
+        "pronunciation"
+      ],
+      "prompt": "Which word do you hear?",
+      "pair": [
+        "huur",
+        "hoor"
+      ],
+      "say": 0,
+      "focus": "uu against oo."
+    },
+    {
+      "id": "x66",
+      "kind": "minimalPair",
+      "skill": "listening",
+      "tags": [
+        "pronunciation"
+      ],
+      "prompt": "Which word do you hear?",
+      "pair": [
+        "deur",
+        "duur"
+      ],
+      "say": 0,
+      "focus": "eu against uu; Persian has neither."
+    },
+    {
+      "id": "x67",
+      "kind": "speakAnswer",
+      "skill": "speaking",
+      "tags": [
+        "erPreposition"
+      ],
+      "prompt": "Answer aloud in a full sentence.",
+      "question": "Waar moest jij aan wennen in Nederland?",
+      "questionEn": "What did you have to get used to in the Netherlands?",
+      "answers": [
+        "Ik moest aan het weer wennen. Daar ben ik nu aan gewend.",
+        "Ik moest wennen aan de directheid van mensen."
+      ]
+    },
+    {
+      "id": "x68",
+      "kind": "speakAnswer",
+      "skill": "speaking",
+      "tags": [
+        "relativeClause"
+      ],
+      "prompt": "Answer aloud in a full sentence.",
+      "question": "Wat is een feest waar jij naar uitkijkt?",
+      "questionEn": "What is a celebration you look forward to?",
+      "answers": [
+        "Nowruz is een feest waar ik naar uitkijk.",
+        "Koningsdag is een feest waar ik naar uitkijk."
+      ]
+    },
+    {
+      "id": "x69",
+      "kind": "speakAnswer",
+      "skill": "speaking",
+      "tags": [
+        "subordinators",
+        "discourse"
+      ],
+      "prompt": "Answer aloud in a full sentence.",
+      "question": "Vind jij Nederlanders direct? Geef een voorbeeld.",
+      "questionEn": "Do you find Dutch people direct? Give an example.",
+      "answers": [
+        "Ja, want een collega zei gewoon dat mijn verhaal te lang was.",
+        "Niet altijd. Mijn buren zijn bijvoorbeeld heel beleefd."
+      ]
     }
-   ],
-   "gapIndex": 1,
-   "answers": [
-    "Wat neem je mee?",
-    "Wat ga je meenemen?",
-    "Wat neem je voor haar mee?"
-   ]
-  },
-  {
-   "id": "x61",
-   "kind": "shadowing",
-   "skill": "speaking",
-   "tags": [
-    "erPreposition"
-   ],
-   "prompt": "Listen, repeat aloud and compare.",
-   "fa": "Dutch w is softer than Persian و.",
-   "text": "Daar moet ik echt nog aan wennen.",
-   "en": "I really still have to get used to that.",
-   "focus": "The w in \"wennen\" is soft; stress on \"wennen\"."
-  },
-  {
-   "id": "x62",
-   "kind": "shadowing",
-   "skill": "speaking",
-   "tags": [
-    "relativeClause"
-   ],
-   "prompt": "Listen, repeat aloud and compare.",
-   "text": "De traditie waarover ze vertelde, is heel oud.",
-   "en": "The tradition she talked about is very old.",
-   "focus": "Link \"waar-over\" smoothly; pause at the comma."
-  },
-  {
-   "id": "x63",
-   "kind": "shadowing",
-   "skill": "speaking",
-   "tags": [
-    "wordChoice"
-   ],
-   "prompt": "Listen, repeat aloud and compare.",
-   "text": "Van harte gefeliciteerd met je verjaardag!",
-   "en": "Very happy birthday!",
-   "focus": "Stress: VAN HAR-te ge-fe-li-ci-TEERD."
-  },
-  {
-   "id": "x64",
-   "kind": "minimalPair",
-   "skill": "listening",
-   "tags": [
-    "pronunciation"
-   ],
-   "prompt": "Which word do you hear?",
-   "pair": [
-    "veer",
-    "weer"
-   ],
-   "say": 1,
-   "focus": "v against the soft Dutch w."
-  },
-  {
-   "id": "x65",
-   "kind": "minimalPair",
-   "skill": "listening",
-   "tags": [
-    "pronunciation"
-   ],
-   "prompt": "Which word do you hear?",
-   "pair": [
-    "huur",
-    "hoor"
-   ],
-   "say": 0,
-   "focus": "uu against oo."
-  },
-  {
-   "id": "x66",
-   "kind": "minimalPair",
-   "skill": "listening",
-   "tags": [
-    "pronunciation"
-   ],
-   "prompt": "Which word do you hear?",
-   "pair": [
-    "deur",
-    "duur"
-   ],
-   "say": 0,
-   "focus": "eu against uu; Persian has neither."
-  },
-  {
-   "id": "x67",
-   "kind": "speakAnswer",
-   "skill": "speaking",
-   "tags": [
-    "erPreposition"
-   ],
-   "prompt": "Answer aloud in a full sentence.",
-   "question": "Waar moest jij aan wennen in Nederland?",
-   "questionEn": "What did you have to get used to in the Netherlands?",
-   "answers": [
-    "Ik moest aan het weer wennen. Daar ben ik nu aan gewend.",
-    "Ik moest wennen aan de directheid van mensen."
-   ]
-  },
-  {
-   "id": "x68",
-   "kind": "speakAnswer",
-   "skill": "speaking",
-   "tags": [
-    "relativeClause"
-   ],
-   "prompt": "Answer aloud in a full sentence.",
-   "question": "Wat is een feest waar jij naar uitkijkt?",
-   "questionEn": "What is a celebration you look forward to?",
-   "answers": [
-    "Nowruz is een feest waar ik naar uitkijk.",
-    "Koningsdag is een feest waar ik naar uitkijk."
-   ]
-  },
-  {
-   "id": "x69",
-   "kind": "speakAnswer",
-   "skill": "speaking",
-   "tags": [
-    "subordinators",
-    "discourse"
-   ],
-   "prompt": "Answer aloud in a full sentence.",
-   "question": "Vind jij Nederlanders direct? Geef een voorbeeld.",
-   "questionEn": "Do you find Dutch people direct? Give an example.",
-   "answers": [
-    "Ja, want een collega zei gewoon dat mijn verhaal te lang was.",
-    "Niet altijd. Mijn buren zijn bijvoorbeeld heel beleefd."
-   ]
-  }
- ],
- "unitTest": [
-  "x01",
-  "x02",
-  "x06",
-  "x11",
-  "x14",
-  "x17",
-  "x25",
-  "x27",
-  "x29",
-  "x31",
-  "x36",
-  "x38",
-  "x41",
-  "x43",
-  "x47",
-  "x48",
-  "x50",
-  "x54",
-  "x56",
-  "x59",
-  "x61",
-  "x67"
- ],
- "lessons": [
-  {
-   "id": "les-1",
-   "type": "dialogue",
-   "title": "Coffee at Marieke's",
-   "estMinutes": 12,
-   "steps": [
-    "d-main"
-   ]
-  },
-  {
-   "id": "les-2",
-   "type": "words",
-   "title": "Words for customs",
-   "estMinutes": 12,
-   "steps": [
-    "x10",
-    "x11",
-    "x20",
-    "x21",
-    "x26",
-    "x27",
-    "x46",
-    "x47"
-   ]
-  },
-  {
-   "id": "les-3",
-   "type": "grammar",
-   "title": "waar- and er-",
-   "estMinutes": 15,
-   "steps": [
-    "g-waar",
-    "g-erprep",
+  ],
+  "unitTest": [
     "x01",
     "x02",
-    "x03",
-    "x04",
-    "x05",
     "x06",
-    "x07",
-    "x08",
-    "x09",
+    "x11",
     "x14",
-    "x15",
-    "x16",
     "x17",
-    "x18",
-    "x19",
-    "x24",
     "x25",
-    "x36",
-    "x37",
-    "x38",
-    "x39",
-    "x41",
-    "x42",
-    "x43",
-    "x44"
-   ]
-  },
-  {
-   "id": "les-4",
-   "type": "readListen",
-   "title": "Read and listen: days and habits",
-   "estMinutes": 15,
-   "steps": [
-    "r-feestdagen",
-    "r-forum",
-    "x48",
-    "x49",
-    "x50",
-    "x51",
-    "x52",
-    "x54",
-    "x55",
-    "x56"
-   ]
-  },
-  {
-   "id": "les-5",
-   "type": "write",
-   "title": "Describe a tradition",
-   "estMinutes": 15,
-   "steps": [
-    "w-traditie",
+    "x27",
     "x29",
-    "x30",
     "x31",
-    "x32",
-    "x33",
-    "x34",
-    "x35"
-   ]
-  },
-  {
-   "id": "les-6",
-   "type": "speak",
-   "title": "Talk about customs",
-   "estMinutes": 12,
-   "steps": [
-    "rp-customs",
-    "x58",
+    "x36",
+    "x38",
+    "x41",
+    "x43",
+    "x47",
+    "x48",
+    "x50",
+    "x54",
+    "x56",
     "x59",
-    "x60",
     "x61",
-    "x62",
-    "x63",
-    "x64",
-    "x65",
-    "x67",
-    "x68"
-   ]
-  },
-  {
-   "id": "les-7",
-   "type": "review",
-   "title": "Review",
-   "estMinutes": 12,
-   "steps": [
-    "x12",
-    "x13",
-    "x22",
-    "x23",
-    "x28",
-    "x40",
-    "x45",
-    "x53",
-    "x57",
-    "x66",
-    "x69"
-   ]
-  }
- ],
- "faNotes": [
-  {
-   "topic": "Direct speech style",
-   "note": "Dutch directness is not rudeness. Persian تعارف (ta'arof) has no real counterpart: if you say \"nee, dank je\", people usually will not offer again."
-  },
-  {
-   "topic": "waar + preposition",
-   "note": "Persian که با آن becomes one Dutch word, waarmee, or splits: waar ... mee."
-  }
- ]
+    "x67"
+  ],
+  "lessons": [
+    {
+      "id": "les-1",
+      "type": "dialogue",
+      "title": "Coffee at Marieke's",
+      "estMinutes": 12,
+      "steps": [
+        "d-main"
+      ]
+    },
+    {
+      "id": "les-2",
+      "type": "words",
+      "title": "Words for customs",
+      "estMinutes": 12,
+      "steps": [
+        "x10",
+        "x11",
+        "x20",
+        "x21",
+        "x26",
+        "x27",
+        "x46",
+        "x47"
+      ]
+    },
+    {
+      "id": "les-3",
+      "type": "grammar",
+      "title": "waar- and er-",
+      "estMinutes": 15,
+      "steps": [
+        "g-waar",
+        "g-erprep",
+        "x01",
+        "x02",
+        "x03",
+        "x04",
+        "x05",
+        "x06",
+        "x07",
+        "x08",
+        "x09",
+        "x14",
+        "x15",
+        "x16",
+        "x17",
+        "x18",
+        "x19",
+        "x24",
+        "x25",
+        "x36",
+        "x37",
+        "x38",
+        "x39",
+        "x41",
+        "x42",
+        "x43",
+        "x44"
+      ]
+    },
+    {
+      "id": "les-4",
+      "type": "readListen",
+      "title": "Read and listen: days and habits",
+      "estMinutes": 15,
+      "steps": [
+        "r-feestdagen",
+        "r-forum",
+        "x48",
+        "x49",
+        "x50",
+        "x51",
+        "x52",
+        "x54",
+        "x55",
+        "x56"
+      ]
+    },
+    {
+      "id": "les-5",
+      "type": "write",
+      "title": "Describe a tradition",
+      "estMinutes": 15,
+      "steps": [
+        "w-traditie",
+        "x29",
+        "x30",
+        "x31",
+        "x32",
+        "x33",
+        "x34",
+        "x35"
+      ]
+    },
+    {
+      "id": "les-6",
+      "type": "speak",
+      "title": "Talk about customs",
+      "estMinutes": 12,
+      "steps": [
+        "rp-customs",
+        "x58",
+        "x59",
+        "x60",
+        "x61",
+        "x62",
+        "x63",
+        "x64",
+        "x65",
+        "x67",
+        "x68"
+      ]
+    },
+    {
+      "id": "les-7",
+      "type": "review",
+      "title": "Review",
+      "estMinutes": 12,
+      "steps": [
+        "x12",
+        "x13",
+        "x22",
+        "x23",
+        "x28",
+        "x40",
+        "x45",
+        "x53",
+        "x57",
+        "x66",
+        "x69"
+      ]
+    }
+  ],
+  "faNotes": [
+    {
+      "topic": "Direct speech style",
+      "note": "Dutch directness is not rudeness. Persian تعارف (ta'arof) has no real counterpart: if you say \"nee, dank je\", people usually will not offer again."
+    },
+    {
+      "topic": "waar + preposition",
+      "note": "Persian که با آن becomes one Dutch word, waarmee, or splits: waar ... mee."
+    }
+  ]
 }

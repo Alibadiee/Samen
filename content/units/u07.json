@@ -885,7 +885,7 @@
    "id": "r-email",
    "title": "Bevestiging van uw afspraak",
    "genre": "email",
-   "text": "Geachte heer Karimi,\n\nHierbij bevestigen wij uw afspraak bij Tandartspraktijk De Linde.\n\nDatum: donderdag 18 september\nTijd: 15.45 uur (kwart voor vier)\nBehandeling: controle bij tandarts Bakker\n\nWilt u vijf minuten voor uw afspraak komen? Neemt u uw identiteitsbewijs en uw zorgpas mee.\n\nKunt u niet komen? Dan moet u de afspraak minstens 24 uur van tevoren afzeggen. Bel ons tussen half negen en twaalf uur. Na twaalf uur kunt u een bericht op de voicemail achterlaten. Zeg duidelijk uw naam, uw geboortedatum en uw telefoonnummer. Wij bellen u dan terug.\n\nZegt u te laat af? Dan moet u de behandeling toch betalen.\n\nOok uw vrouw, mevrouw Karimi, heeft een afspraak op donderdag, om 16.15 uur (kwart over vier). Voor haar krijgt u een aparte e-mail.\n\nLet op: vanaf 1 oktober gaan wij verhuizen. Ons nieuwe adres is Lindelaan 25. Ons telefoonnummer blijft hetzelfde. Er is bij de nieuwe praktijk plek voor fietsen, maar niet veel plek voor auto's. Komt u met de bus? Dan stopt u bij de halte Lindeplein. Van daar is het twee minuten lopen.\n\nHeeft u nog vragen? Stuur ons een e-mail. Wij antwoorden meestal binnen twee werkdagen. Voor dringende vragen belt u ons.\n\nMet vriendelijke groet,\nFleur de Wit\nAssistente Tandartspraktijk De Linde",
+   "text": "Geachte heer Karimi,\n\nHierbij bevestigen wij uw afspraak bij Tandartspraktijk De Linde.\n\nDatum: donderdag 18 september\nTijd: 15.45 uur (kwart voor vier)\nBehandeling: controle bij tandarts Bakker\n\nWilt u vijf minuten voor uw afspraak komen? Neemt u uw identiteitsbewijs en uw zorgpas mee.\n\nKunt u niet komen? Dan moet u de afspraak minstens 24 uur van tevoren afzeggen. Bel ons tussen half negen en twaalf uur. Na twaalf uur kunt u een bericht op de voicemail achterlaten. Zeg duidelijk uw naam, uw geboortedatum en uw telefoonnummer. Wij bellen u dan terug.\n\nZegt u te laat af? Dan moet u de behandeling toch betalen.\n\nOok uw vrouw, mevrouw Karimi, heeft een afspraak op donderdag, om 16.15 uur (kwart over vier). Voor haar krijgt u een aparte e-mail.\n\nLet op: vanaf 1 oktober gaan wij verhuizen. Ons nieuwe adres is Lindelaan 25. Ons telefoonnummer blijft hetzelfde. Er is bij de nieuwe praktijk plek voor fietsen, maar niet veel plek voor auto's. Komt u met de bus? Dan stapt u uit bij de halte Lindeplein. Van daar is het twee minuten lopen.\n\nHeeft u nog vragen? Stuur ons een e-mail. Wij antwoorden meestal binnen twee werkdagen. Voor dringende vragen belt u ons.\n\nMet vriendelijke groet,\nFleur de Wit\nAssistente Tandartspraktijk De Linde",
    "questions": [
     {
      "id": "r-email-q1",
@@ -987,7 +987,7 @@
    "id": "r-app",
    "title": "Berichten over de kapper",
    "genre": "message",
-   "text": "Sara: Ali, ik ga vrijdag naar de kapper. Ga je mee? Ze hebben nog een plek om half drie en een plek om drie uur.\n\nAli: Ik kan vrijdag niet. Ik heb om twee uur een gesprek met mevrouw De Vries en ik weet niet hoe lang dat gaat duren.\n\nSara: En zaterdagochtend? De kapper is dan open van negen tot één uur.\n\nAli: Zaterdag is goed. Liever niet te vroeg. Kan het om elf uur?\n\nSara: Ik ga even bellen.\n\nSara: Om elf uur is bezet. Kwart over elf kan wel.\n\nAli: Prima! Ik zet het in mijn agenda.\n\nSara: En je vergeet de tandarts donderdag niet, hè? Kwart voor vier!\n\nAli: Nee, dat vergeet ik niet. Ik ga om drie uur van mijn werk weg.\n\nSara: Mooi. Zullen we na de tandarts samen boodschappen doen? En wat gaan we daarna eten?\n\nAli: Ik ga koken! Maar na de tandarts wil ik niets hards eten. Soep is goed.\n\nSara: Prima. Vergeet ook niet je moeder te bellen. Zij is zondag jarig.\n\nAli: O ja! Ik ga haar zondagochtend om tien uur bellen. In Iran is het dan al half één.\n\nSara: Dan ga ik ook even met haar praten. Tot vanavond!",
+   "text": "Sara: Ali, ik ga vrijdag naar de kapper. Ga je mee? Ze hebben nog een plek om half drie en een plek om drie uur.\n\nAli: Ik kan vrijdag niet. Ik heb om twee uur een gesprek met mevrouw De Vries en ik weet niet hoe lang dat gaat duren.\n\nSara: En zaterdagochtend? De kapper is dan open van negen tot één uur.\n\nAli: Zaterdag is goed. Liever niet te vroeg. Kan het om elf uur?\n\nSara: Ik ga even bellen.\n\nSara: Om elf uur is bezet. Kwart over elf kan wel.\n\nAli: Prima! Ik zet het in mijn agenda.\n\nSara: En je vergeet de tandarts donderdag niet, hè? Kwart voor vier!\n\nAli: Nee, dat vergeet ik niet. Ik ga om drie uur van mijn werk weg.\n\nSara: Mooi. Zullen we na de tandarts samen boodschappen doen? En wat gaan we daarna eten?\n\nAli: Ik ga koken! Maar na de tandarts wil ik niets hards eten. Soep is goed.\n\nSara: Prima. Vergeet ook niet je moeder te bellen. Zij is zondag jarig.\n\nAli: O ja! Ik ga haar zondagochtend om tien uur bellen. In Iran is het dan al half twaalf.\n\nSara: Dan ga ik ook even met haar praten. Tot vanavond!",
    "questions": [
     {
      "id": "r-app-q1",
@@ -1394,7 +1394,8 @@
    "en": "Next week we are going to call the dentist.",
    "answers": [
     "Volgende week gaan we de tandarts bellen.",
-    "We gaan volgende week de tandarts bellen."
+    "We gaan volgende week de tandarts bellen.",
+    "We gaan de tandarts volgende week bellen."
    ]
   },
   {
@@ -1715,7 +1716,8 @@
    "answers": [
     "Ik kom om kwart over tien.",
     "Ik zal om kwart over tien komen.",
-    "Ik ga om kwart over tien komen."
+    "Ik ga om kwart over tien komen.",
+    "Om kwart over tien kom ik."
    ]
   },
   {
@@ -1732,7 +1734,9 @@
     "Kunt u mij terugbellen?",
     "Kunt u me terugbellen?",
     "Kan u mij terugbellen?",
-    "Kan u me terugbellen?"
+    "Kan u me terugbellen?",
+    "Kunt u mij even terugbellen?",
+    "Kunt u me even terugbellen?"
    ]
   },
   {
@@ -1761,7 +1765,8 @@
    "prompt": "Translate into Dutch.",
    "en": "What is your date of birth? (formal)",
    "answers": [
-    "Wat is uw geboortedatum?"
+    "Wat is uw geboortedatum?",
+    "Wanneer bent u geboren?"
    ]
   },
   {
@@ -2179,7 +2184,8 @@
    "answers": [
     "Ja, dat komt goed uit.",
     "Nee, helaas niet. Kan het in de middag?",
-    "Sorry, dan moet ik werken."
+    "Sorry, dan moet ik werken.",
+    "Ja, dat is goed."
    ]
   },
   {
@@ -2377,7 +2383,8 @@
    "question": "Hoe laat is het nu? Zeg: 2.30 uur.",
    "questionEn": "What time is it? Say 2:30.",
    "answers": [
-    "Het is half drie."
+    "Het is half drie.",
+    "Half drie."
    ]
   },
   {

@@ -1305,7 +1305,8 @@
       ],
       "en": "I am angry because I can’t do the laundry.",
       "answers": [
-        "Ik ben boos omdat ik niet kan wassen."
+        "Ik ben boos omdat ik niet kan wassen.",
+        "Ik ben boos omdat ik niet wassen kan."
       ]
     },
     {
@@ -1761,7 +1762,8 @@
       "sentence": "Ik heb gewacht, maar kwam niemand.",
       "wrong": "kwam niemand",
       "answers": [
-        "Ik heb gewacht, maar niemand kwam."
+        "Ik heb gewacht, maar niemand kwam.",
+        "Ik heb gewacht, maar er kwam niemand."
       ],
       "why": "Maar does not cause inversion."
     },
@@ -2052,7 +2054,8 @@
         "Omdat hij beschadigd is.",
         "Omdat de machine beschadigd is.",
         "Omdat de machine kapot is.",
-        "Omdat er een deuk in zit."
+        "Omdat er een deuk in zit.",
+        "Omdat ik voor een nieuwe machine heb betaald."
       ]
     },
     {
@@ -2151,7 +2154,7 @@
       "prompt": "Listen, then say it aloud.",
       "text": "Ik heb twee keer gebeld, maar niemand belde terug.",
       "en": "I called twice, but nobody called back.",
-      "focus": "Short pause before maar; eu has no Persian equivalent (deuk)."
+      "focus": "Short pause before maar; long ee in twee and keer."
     },
     {
       "id": "x70",

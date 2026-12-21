@@ -663,7 +663,7 @@
           "why": "werken takes hebben."
         }
       ],
-      "fa": "Persian also forms the past perfect-like tense with a participle + auxiliary (کرده‌ام), but Dutch splits the two parts: auxiliary second, participle last."
+      "fa": "Persian also forms its present perfect with a participle + auxiliary (کرده‌ام), but Dutch splits the two parts: auxiliary second, participle last."
     },
     {
       "id": "g-participle",
@@ -1123,7 +1123,9 @@
       "answers": [
         "Ja, ik heb een heel leuk weekend gehad.",
         "Ja, ik heb een leuk weekend gehad.",
-        "Ja, heel gezellig."
+        "Ja, heel gezellig.",
+        "Ja, het was heel gezellig.",
+        "Ja, het was een heel leuk weekend."
       ]
     },
     {
@@ -1215,7 +1217,8 @@
       "text": "Na het eten heeft Ali de ___ gedaan. Nu zijn alle borden schoon.",
       "gaps": [
         [
-          "afwas"
+          "afwas",
+          "vaat"
         ]
       ]
     },
@@ -1263,7 +1266,9 @@
       "en": "We cooked together.",
       "answers": [
         "We hebben samen gekookt.",
-        "Wij hebben samen gekookt."
+        "Wij hebben samen gekookt.",
+        "Samen hebben we gekookt.",
+        "Samen hebben wij gekookt."
       ]
     },
     {
@@ -2065,7 +2070,9 @@
         "Wat heb jij in het weekend gedaan?",
         "Wat heb je dit weekend gedaan?",
         "Wat heb je het weekend gedaan?",
-        "Wat heeft u in het weekend gedaan?"
+        "Wat heeft u in het weekend gedaan?",
+        "Wat heb je afgelopen weekend gedaan?",
+        "Wat hebben jullie in het weekend gedaan?"
       ]
     },
     {

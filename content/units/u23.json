@@ -884,7 +884,7 @@
    "id": "r-brief",
    "title": "Een sollicitatiebrief",
    "genre": "formal letter",
-   "text": "Geachte mevrouw Smit,\n\nNaar aanleiding van uw vacature op de website van Zorgthuis Utrecht solliciteer ik naar de functie van planner. De zorg voor oudere mensen vind ik belangrijk werk en ik lever daar graag een bijdrage aan.\n\nMomenteel werk ik drie dagen per week als administratief medewerker bij een klein bedrijf. Daar houd ik de agenda’s bij, beantwoord ik e-mails en help ik klanten aan de telefoon. Toen een collega lang ziek was, heb ik ook het rooster moeten maken. Dat vond ik leuk en het ging goed. Sindsdien help ik elke maand met de planning. Ik heb daarbij geleerd om duidelijk te overleggen en snel een oplossing te zoeken, ook als er iets onverwachts gebeurt.\n\nIn Iran heb ik economie gestudeerd en mijn diploma is in Nederland erkend. Ik werk nauwkeurig en zelfstandig, en ik blijf rustig als het druk is. Door een verhuizing heb ik daarna een nieuwe start moeten maken. Mijn Nederlands wordt steeds beter. Ik volg twee avonden per week een cursus en ik heb mijn examen op niveau B1 bijna gehaald.\n\nDe functie bij uw organisatie spreekt mij aan, omdat u aandacht heeft voor de cliënten en voor uw medewerkers. Ik zou graag van uw ervaren planners willen leren en ik denk dat ik goed in uw team pas.\n\nIk ben vanaf 1 mei beschikbaar en ik kan 28 tot 32 uur per week werken. Graag licht ik mijn sollicitatie toe in een persoonlijk gesprek. Mijn cv stuur ik als bijlage mee.\n\nIn afwachting van uw reactie.\n\nMet vriendelijke groet,\nSara Ahmadi",
+   "text": "Geachte mevrouw Smit,\n\nNaar aanleiding van uw vacature op de website van Zorgthuis Utrecht solliciteer ik naar de functie van planner. De zorg voor oudere mensen vind ik belangrijk werk en ik lever daar graag een bijdrage aan.\n\nMomenteel werk ik drie dagen per week als administratief medewerker bij een klein bedrijf. Daar houd ik de agenda’s bij, beantwoord ik e-mails en help ik klanten aan de telefoon. Toen een collega lang ziek was, heb ik ook het rooster moeten maken. Dat vond ik leuk en het ging goed. Sindsdien help ik elke maand met de planning. Ik heb daarbij geleerd om duidelijk te overleggen en snel een oplossing te zoeken, ook als er iets onverwachts gebeurt.\n\nIn Iran heb ik economie gestudeerd en mijn diploma is in Nederland erkend. Ik werk nauwkeurig en zelfstandig, en ik blijf rustig als het druk is. Door een verhuizing heb ik daarna een nieuwe start moeten maken. Mijn Nederlands wordt steeds beter. Ik volg twee avonden per week een cursus en ik doe binnenkort examen op niveau B1.\n\nDe functie bij uw organisatie spreekt mij aan, omdat u aandacht heeft voor de cliënten en voor uw medewerkers. Ik zou graag van uw ervaren planners willen leren en ik denk dat ik goed in uw team pas.\n\nIk ben vanaf 1 mei beschikbaar en ik kan 28 tot 32 uur per week werken. Graag licht ik mijn sollicitatie toe in een persoonlijk gesprek. Mijn cv stuur ik als bijlage mee.\n\nIn afwachting van uw reactie.\n\nMet vriendelijke groet,\nSara Ahmadi",
    "questions": [
     {
      "id": "q1",
@@ -977,7 +977,7 @@
     "Explain why you are suitable",
     "Close formally and say you would like an interview"
    ],
-   "modelAnswer": "Geachte mevrouw Smit,\n\nNaar aanleiding van uw vacature solliciteer ik naar de functie van planner. Ik heb vier jaar ervaring met administratief werk. In mijn vorige baan heb ik vaak snel een oplossing moeten zoeken, en daar ben ik goed in geworden. Ik werk nauwkeurig en zelfstandig en ik ben flexibel. Deze functie spreekt mij aan, omdat ik graag met mensen werk. Ik ben vanaf mei beschikbaar. Graag licht ik mijn sollicitatie toe in een gesprek.\n\nMet vriendelijke groet,\nAli Ahmadi",
+   "modelAnswer": "Geachte mevrouw Smit,\n\nNaar aanleiding van uw vacature solliciteer ik naar de functie van planner. Ik heb vier jaar ervaring met administratief werk. In mijn vorige baan heb ik vaak snel een oplossing moeten zoeken, en daar ben ik goed in geworden. Ik werk nauwkeurig en zelfstandig en ik ben flexibel. Deze functie spreekt mij aan, omdat ik graag met mensen werk. Ik ben vanaf mei beschikbaar. Graag licht ik mijn sollicitatie toe in een gesprek.\n\nMet vriendelijke groet,\nSara Ahmadi",
    "targetTags": [
     "politeRegister",
     "perfectHebben"
@@ -2002,7 +2002,8 @@
    "prompt": "Translate into Dutch.",
    "en": "I have had to search for a long time.",
    "answers": [
-    "Ik heb lang moeten zoeken."
+    "Ik heb lang moeten zoeken.",
+    "Ik heb lange tijd moeten zoeken."
    ]
   },
   {
@@ -2035,7 +2036,9 @@
     "Ze is begonnen met werken.",
     "Zij is begonnen met werken.",
     "Ze is begonnen te werken.",
-    "Zij is begonnen te werken."
+    "Zij is begonnen te werken.",
+    "Ze is aan het werk gegaan.",
+    "Zij is aan het werk gegaan."
    ]
   },
   {
@@ -2076,7 +2079,8 @@
     "Kunt u me uw cv toesturen?",
     "Kunt u uw cv naar mij sturen?",
     "Zou u mij uw cv kunnen sturen?",
-    "Kan u mij uw cv sturen?"
+    "Kan u mij uw cv sturen?",
+    "Kunt u uw cv naar me sturen?"
    ]
   },
   {
@@ -2231,7 +2235,9 @@
    "text": "Stuur je brief maar ___ op, dan kijk ik ernaar.",
    "gaps": [
     [
-     "even"
+     "even",
+     "eens",
+     "eventjes"
     ]
    ],
    "en": "Just send your letter and I’ll have a look."

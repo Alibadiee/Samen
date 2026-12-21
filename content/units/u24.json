@@ -512,7 +512,7 @@
    "id": "g-conditional",
    "tag": "conditional",
    "title": "The conditional with zou and zouden",
-   "explanation": "Use **zou** (singular) or **zouden** (plural) plus an infinitive at the end. *Zou* is the past of *zullen* and works much like English ‘would’.\n\n**1. Imagined situations.** The *als*-part has a simple past, the other part has *zou*: *Als ik meer tijd **had**, **zou** ik een cursus **volgen**.* When the *als*-part comes first, the main clause starts with its verb: *…, zou ik …*. With *zijn, hebben* and modals you often hear the past on both sides: *Als ik rijk was, kocht ik een huis.*\n\n**2. Wishes.** *Ik **zou** graag willen doorgroeien.*\n\n**3. Advice.** *Ik **zou** eerst even **bellen**.* *Je **zou** eerder moeten beginnen.*\n\n**4. Polite requests.** *Zou u dat kunnen herhalen?*\n\n**Looking back**, use *zou* + participle + *hebben/zijn*, or more simply *had* / *was* + participle: *Ik zou het anders gedaan hebben. = Ik had het anders gedaan.*\n\nWith two or more verbs they pile up at the end: *Zou ik thuis **kunnen werken**?*",
+   "explanation": "Use **zou** (singular) or **zouden** (plural) plus an infinitive at the end. *Zou* is the past of *zullen* and works much like English ‘would’.\n\n**1. Imagined situations.** The *als*-part has a simple past, the other part has *zou*: *Als ik meer tijd **had**, **zou** ik een cursus **volgen**.* When the *als*-part comes first, the main clause starts with its verb: *…, zou ik …*. You also often hear the simple past on both sides, without *zou*: *Als ik rijk was, kocht ik een huis.*\n\n**2. Wishes.** *Ik **zou** graag willen doorgroeien.*\n\n**3. Advice.** *Ik **zou** eerst even **bellen**.* *Je **zou** eerder moeten beginnen.*\n\n**4. Polite requests.** *Zou u dat kunnen herhalen?*\n\n**Looking back**, use *zou* + participle + *hebben/zijn*, or more simply *had* / *was* + participle: *Ik zou het anders gedaan hebben. = Ik had het anders gedaan.*\n\nWith two or more verbs they pile up at the end: *Zou ik thuis **kunnen werken**?*",
    "examples": [
     {
      "nl": "Als ik de baan kreeg, zou ik heel blij zijn.",
@@ -1077,7 +1077,8 @@
    ],
    "en": "Could you tell something about yourself?",
    "answers": [
-    "Zou u iets over uzelf kunnen vertellen?"
+    "Zou u iets over uzelf kunnen vertellen?",
+    "Zou u iets kunnen vertellen over uzelf?"
    ]
   },
   {
@@ -1132,7 +1133,9 @@
     "Mag ik soms thuiswerken?",
     "Mag ik soms thuis werken?",
     "Zou ik af en toe thuis kunnen werken?",
-    "Is het mogelijk om soms thuis te werken?"
+    "Is het mogelijk om soms thuis te werken?",
+    "Zou ik soms thuis mogen werken?",
+    "Zou ik soms mogen thuiswerken?"
    ]
   },
   {
@@ -1560,7 +1563,8 @@
    ],
    "en": "I would call first.",
    "answers": [
-    "Ik zou eerst even bellen."
+    "Ik zou eerst even bellen.",
+    "Eerst zou ik even bellen."
    ]
   },
   {
@@ -1679,7 +1683,8 @@
    "source": "Kun je je vraag herhalen?",
    "answers": [
     "Kunt u uw vraag herhalen?",
-    "Kan u uw vraag herhalen?"
+    "Kan u uw vraag herhalen?",
+    "Zou u uw vraag kunnen herhalen?"
    ]
   },
   {
@@ -1969,7 +1974,9 @@
     "Dank u wel voor het gesprek.",
     "Bedankt voor het gesprek.",
     "Hartelijk dank voor het gesprek.",
-    "Dank u voor het gesprek."
+    "Dank u voor het gesprek.",
+    "Dank u wel voor het sollicitatiegesprek.",
+    "Bedankt voor het sollicitatiegesprek."
    ]
   },
   {

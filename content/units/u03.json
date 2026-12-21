@@ -846,7 +846,7 @@
     {
      "wrong": "Ik sta op om zeven uur.",
      "right": "Ik sta om zeven uur op.",
-     "why": "The time phrase belongs between verb and prefix."
+     "why": "The time phrase normally belongs between verb and prefix."
     },
     {
      "wrong": "Ik wil vroeg sta op.",
@@ -1305,7 +1305,8 @@
    "en": "What time does the lesson start?",
    "answers": [
     "Hoe laat begint de les?",
-    "Om hoe laat begint de les?"
+    "Om hoe laat begint de les?",
+    "Hoe laat start de les?"
    ]
   },
   {
@@ -1325,7 +1326,8 @@
     "Vaak ben ik moe na het werk.",
     "Ik ben vaak moe na mijn werk.",
     "Na mijn werk ben ik vaak moe.",
-    "Ik ben na mijn werk vaak moe."
+    "Ik ben na mijn werk vaak moe.",
+    "Vaak ben ik na het werk moe."
    ]
   },
   {
@@ -1762,7 +1764,8 @@
    "en": "On Tuesday we have a Dutch lesson.",
    "answers": [
     "Op dinsdag hebben we Nederlandse les.",
-    "We hebben op dinsdag Nederlandse les."
+    "We hebben op dinsdag Nederlandse les.",
+    "Nederlandse les hebben we op dinsdag."
    ]
   },
   {
@@ -1989,7 +1992,8 @@
    "prompt": "Listen and type what you hear.",
    "audioText": "Het is kwart over twee.",
    "answers": [
-    "Het is kwart over twee."
+    "Het is kwart over twee.",
+    "Het is kwart over 2."
    ]
   },
   {
@@ -2096,7 +2100,10 @@
     "Meestal ga ik op de fiets.",
     "Meestal ga ik met de fiets.",
     "Ik ga meestal op de fiets.",
-    "Ik ga meestal met de fiets."
+    "Ik ga meestal met de fiets.",
+    "Meestal ga ik per fiets.",
+    "Meestal fiets ik.",
+    "Ik fiets meestal."
    ]
   },
   {
@@ -2126,7 +2133,9 @@
     "Eerst kook ik en daarna eten wij.",
     "Eerst kook ik en dan eten we.",
     "Eerst kook ik, daarna eten we.",
-    "Eerst kook ik en daarna gaan we eten."
+    "Eerst kook ik en daarna gaan we eten.",
+    "Eerst kook ik en dan eten wij.",
+    "Eerst ga ik koken en daarna eten we."
    ]
   },
   {
@@ -2318,7 +2327,8 @@
      "pakken"
     ],
     [
-     "een"
+     "een",
+     "één"
     ]
    ],
    "en": "I buy two cartons of milk and a loaf of bread."

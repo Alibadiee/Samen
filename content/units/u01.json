@@ -919,7 +919,7 @@
    "id": "r-note",
    "title": "A note in the letterbox",
    "genre": "message",
-   "text": "Beste nieuwe buren,\n\nWelkom in de Lindestraat! Mijn naam is Marieke de Boer en ik woon op nummer veertien. Ik woon hier al dertig jaar. Het is een rustige en gezellige straat.\n\nIk werk niet meer, dus ik ben vaak thuis. Ik heb een hond. Hij heet Bram en hij is heel lief. Mijn hobby's zijn koken en wandelen.\n\nOp zaterdagmiddag drinken we koffie met een paar buren. Hebben jullie zin om te komen? Dan leren jullie de mensen uit de straat kennen. De koffie is om drie uur, bij mij thuis. Jullie hoeven niets mee te nemen.\n\nHeb je een vraag over de straat, het afval of de winkels? Bel gerust aan of stuur een berichtje. Mijn telefoonnummer staat onder aan deze brief.\n\nTot zaterdag!\n\nGroetjes,\nMarieke",
+   "text": "Beste nieuwe buren,\n\nWelkom in de Lindestraat! Mijn naam is Marieke de Boer en ik woon op nummer veertien. Ik woon hier al dertig jaar. Het is een rustige en gezellige straat.\n\nIk werk niet meer, dus ik ben vaak thuis. Ik heb een hond. Hij heet Bram en hij is heel lief. Mijn hobby's zijn koken en wandelen.\n\nOp zaterdagmiddag drinken we koffie met een paar buren. Hebben jullie zin om te komen? Dan leren jullie de mensen uit de straat kennen. De koffie is om drie uur, bij mij thuis. Jullie hoeven niets mee te nemen.\n\nHeb je een vraag over de straat, het afval of de winkels? Bel gerust aan of stuur een berichtje. Mijn telefoonnummer staat onderaan deze brief.\n\nTot zaterdag!\n\nGroetjes,\nMarieke",
    "questions": [
     {
      "id": "q5",
@@ -1191,7 +1191,8 @@
    "prompt": "Translate into Dutch.",
    "en": "I speak a little Dutch.",
    "answers": [
-    "Ik spreek een beetje Nederlands."
+    "Ik spreek een beetje Nederlands.",
+    "Ik spreek een klein beetje Nederlands."
    ]
   },
   {
@@ -1210,7 +1211,9 @@
     "Kunt u langzamer praten?",
     "Kunt u langzamer spreken?",
     "Kan u langzaam praten?",
-    "Kan u langzaam spreken?"
+    "Kan u langzaam spreken?",
+    "Kunt u wat langzamer praten?",
+    "Kunt u wat langzamer spreken?"
    ]
   },
   {
@@ -1621,7 +1624,8 @@
    "en": "We are taking a course together.",
    "answers": [
     "We doen samen een cursus.",
-    "Samen doen we een cursus."
+    "Samen doen we een cursus.",
+    "Een cursus doen we samen."
    ]
   },
   {
@@ -2017,7 +2021,8 @@
    "en": "This is my wife, Sara.",
    "answers": [
     "Dit is mijn vrouw, Sara.",
-    "Dit is mijn vrouw Sara."
+    "Dit is mijn vrouw Sara.",
+    "Dit is Sara, mijn vrouw."
    ]
   },
   {
@@ -2132,7 +2137,10 @@
     "Wat is je beroep?",
     "Wat doe je voor werk?",
     "Wat voor werk doet u?",
-    "Wat is uw beroep?"
+    "Wat is uw beroep?",
+    "Wat voor werk doe jij?",
+    "Wat doe jij voor werk?",
+    "Wat is jouw beroep?"
    ]
   },
   {
@@ -2275,7 +2283,9 @@
     "We leren samen Nederlands.",
     "Wij leren samen Nederlands.",
     "We leren Nederlands samen.",
-    "Wij leren Nederlands samen."
+    "Wij leren Nederlands samen.",
+    "Samen leren we Nederlands.",
+    "Samen leren wij Nederlands."
    ]
   }
  ],

@@ -1171,7 +1171,8 @@
    "text": "Ik ga naar de supermarkt. Ik moet ___ doen.",
    "gaps": [
     [
-     "boodschappen"
+     "boodschappen",
+     "inkopen"
     ]
    ],
    "en": "I have to do the shopping."
@@ -1187,7 +1188,8 @@
    "text": "Vis is niet goedkoop, vis is ___.",
    "gaps": [
     [
-     "duur"
+     "duur",
+     "prijzig"
     ]
    ],
    "en": "Fish is not cheap, it is expensive."
@@ -1274,7 +1276,9 @@
     "Dat was alles, dank u.",
     "Dat was alles, dank u wel.",
     "Dat was alles, dank je wel.",
-    "Dat was het, bedankt."
+    "Dat was het, bedankt.",
+    "Dat was alles, dank je.",
+    "Dat was alles, bedankt."
    ]
   },
   {
@@ -1397,7 +1401,7 @@
     "plural"
    ],
    "prompt": "Fill in the gap.",
-   "text": "De ___ zijn niet duur. (prijs)",
+   "text": "De ___ zijn niet hoog. (prijs)",
    "gaps": [
     [
      "prijzen"
@@ -1637,7 +1641,8 @@
     "Ik koop vandaag vis op de markt.",
     "Ik koop vandaag op de markt vis.",
     "Vandaag koop ik op de markt vis.",
-    "Op de markt koop ik vandaag vis."
+    "Op de markt koop ik vandaag vis.",
+    "Vis koop ik vandaag op de markt."
    ]
   },
   {
@@ -2067,7 +2072,9 @@
    "answers": [
     "We hebben vier uien en zes eieren nodig.",
     "Wij hebben vier uien en zes eieren nodig.",
-    "We hebben 4 uien en 6 eieren nodig."
+    "We hebben 4 uien en 6 eieren nodig.",
+    "Wij hebben 4 uien en 6 eieren nodig.",
+    "We hebben vier uien nodig en zes eieren."
    ]
   },
   {
@@ -2096,7 +2103,10 @@
    "answers": [
     "Nee, dank u, dat was het.",
     "Nee, dat was het.",
-    "Nee, dank u."
+    "Nee, dank u.",
+    "Nee, dank u wel, dat was het.",
+    "Nee, dank je, dat was het.",
+    "Nee, dat was alles."
    ]
   },
   {
@@ -2155,7 +2165,10 @@
     "Wat kosten de appels?",
     "Hoeveel kosten de tomaten?",
     "Wat kosten de tomaten?",
-    "Hoeveel kosten de uien?"
+    "Hoeveel kosten de uien?",
+    "Wat kosten de uien?",
+    "Hoeveel kosten de bananen?",
+    "Wat kosten de bananen?"
    ]
   },
   {
@@ -2209,7 +2222,8 @@
    "answers": [
     "Ik doe boodschappen bij de supermarkt.",
     "Ik doe boodschappen op de markt.",
-    "Op de markt."
+    "Op de markt.",
+    "Ik doe boodschappen in de supermarkt."
    ]
   },
   {
