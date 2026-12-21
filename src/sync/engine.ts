@@ -261,7 +261,11 @@ export class SyncEngine {
     const all = await this.store.allEvents();
     const gaps = findSequenceGaps(all);
     const counts = new Map<string, SamenEvent[]>();
-    for (const e of all) counts.set(e.profileId, [...(counts.get(e.profileId) ?? []), e]);
+    for (const e of all) {
+      let list = counts.get(e.profileId);
+      if (!list) counts.set(e.profileId, (list = []));
+      list.push(e);
+    }
     const last = { ...((await this.store.getMeta('lastSnapshotCount')) ?? {}) };
     for (const [profileId, events] of counts) {
       if (events.length - (last[profileId] ?? 0) < this.o.snapshotEvery) continue;
