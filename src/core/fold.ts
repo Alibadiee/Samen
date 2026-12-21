@@ -1,0 +1,211 @@
+import { computeStreak, localDay, type StreakResult } from './days';
+import {
+  SETTING_FIELDS,
+  type ConflictField,
+  type PayloadOf,
+  type SamenEvent,
+  type SettingField,
+  type Skill,
+} from './events';
+import { compareHlc, decodeHlc } from './hlc';
+import { sortEvents } from './merge';
+import { registerNodes, resolveRegister, type RegisterNode, type RegisterState } from './registers';
+
+export type Settings = {
+  displayName: string;
+  avatar: string;
+  dailyGoalMinutes: number;
+  showPersianNotes: boolean;
+  startUnitId: string | undefined;
+  targetRetention: number;
+};
+
+export const DEFAULT_SETTINGS: Omit<Settings, 'displayName' | 'avatar'> = {
+  dailyGoalMinutes: 45,
+  showPersianNotes: true,
+  startUnitId: undefined,
+  targetRetention: 0.9,
+};
+
+export interface Conflict {
+  field: ConflictField;
+  candidates: RegisterNode<unknown>[];
+}
+
+export interface ReviewLog {
+  rating: 1 | 2 | 3 | 4;
+  wall: number;
+  durationMs: number;
+  eventId: string;
+}
+
+export interface ProfileState {
+  profileId: string;
+  exists: boolean;
+  createdWall: number | undefined;
+  settings: Settings;
+  /** Id to pass as `base` when changing a field; undefined while that field is in conflict. */
+  settingHeads: Record<SettingField, string | null | undefined>;
+  placement: PayloadOf<'placementTaken'> | undefined;
+  placementHeadId: string | null | undefined;
+  placementHistory: { eventId: string; wall: number; payload: PayloadOf<'placementTaken'> }[];
+  conflicts: Conflict[];
+  xpTotal: number;
+  xpByDay: Record<string, number>;
+  practisedDays: Set<string>;
+  minutesByDay: Record<string, number>;
+  lessons: Record<string, { unitId: string; bestScore: number; completions: number; lastWall: number }>;
+  attemptsBySkill: Record<Skill, { count: number; scoreSum: number }>;
+  errorTagCounts: Record<string, number>;
+  reviewsByCard: Record<string, ReviewLog[]>;
+  coopResults: PayloadOf<'coopResult'>[];
+  eventCount: number;
+  lastHlc: string | undefined;
+}
+
+const PRACTICE_TYPES = new Set<SamenEvent['type']>(['review', 'attempt', 'lessonCompleted', 'coopResult']);
+
+/** Rebuild one profile's state from its full event log. Pure and deterministic. */
+export function foldProfile(profileId: string, allEvents: SamenEvent[], upToHlc?: string): ProfileState {
+  let events = sortEvents(allEvents.filter((e) => e.profileId === profileId));
+  if (upToHlc) events = events.filter((e) => compareHlc(e.hlc, upToHlc) <= 0);
+  events = applyRollbacks(events);
+
+  const created = events.find((e) => e.type === 'profileCreated');
+  const state: ProfileState = {
+    profileId,
+    exists: !!created,
+    createdWall: created ? decodeHlc(created.hlc).wall : undefined,
+    settings: {
+      displayName: created?.type === 'profileCreated' ? created.payload.displayName : 'Learner',
+      avatar: created?.type === 'profileCreated' ? created.payload.avatar : 'tulip',
+      ...DEFAULT_SETTINGS,
+      ...(created?.type === 'profileCreated'
+        ? { showPersianNotes: created.payload.showPersianNotes, dailyGoalMinutes: created.payload.dailyGoalMinutes }
+        : {}),
+    },
+    settingHeads: Object.fromEntries(SETTING_FIELDS.map((f) => [f, null])) as ProfileState['settingHeads'],
+    placement: undefined,
+    placementHeadId: null,
+    placementHistory: [],
+    conflicts: [],
+    xpTotal: 0,
+    xpByDay: {},
+    practisedDays: new Set(),
+    minutesByDay: {},
+    lessons: {},
+    attemptsBySkill: {
+      listening: { count: 0, scoreSum: 0 },
+      speaking: { count: 0, scoreSum: 0 },
+      reading: { count: 0, scoreSum: 0 },
+      writing: { count: 0, scoreSum: 0 },
+      grammar: { count: 0, scoreSum: 0 },
+    },
+    errorTagCounts: {},
+    reviewsByCard: {},
+    coopResults: [],
+    eventCount: events.length,
+    lastHlc: events.at(-1)?.hlc,
+  };
+
+  for (const field of SETTING_FIELDS) {
+    const { nodes, rootId } = registerNodes(events, field, created);
+    const r: RegisterState<unknown> = resolveRegister(field, nodes, rootId);
+    if (r.value !== undefined) (state.settings as Record<string, unknown>)[field] = r.value;
+    state.settingHeads[field] = r.headId;
+    if (r.conflict) state.conflicts.push(r.conflict);
+  }
+  {
+    const { nodes } = registerNodes(events, 'placement', undefined);
+    const r = resolveRegister('placement', nodes, null);
+    state.placement = r.value as PayloadOf<'placementTaken'> | undefined;
+    state.placementHeadId = r.headId;
+    if (r.conflict) state.conflicts.push(r.conflict);
+  }
+
+  for (const e of events) {
+    const wall = decodeHlc(e.hlc).wall;
+    const day = localDay(wall, e.tz);
+    if (PRACTICE_TYPES.has(e.type)) state.practisedDays.add(day);
+    switch (e.type) {
+      case 'xpAwarded':
+        state.xpTotal += e.payload.amount;
+        state.xpByDay[day] = (state.xpByDay[day] ?? 0) + e.payload.amount;
+        break;
+      case 'placementTaken':
+        state.placementHistory.push({ eventId: e.id, wall, payload: e.payload });
+        break;
+      case 'lessonCompleted': {
+        const prev = state.lessons[e.payload.lessonId];
+        state.lessons[e.payload.lessonId] = {
+          unitId: e.payload.unitId,
+          bestScore: Math.max(prev?.bestScore ?? 0, e.payload.score),
+          completions: (prev?.completions ?? 0) + 1,
+          lastWall: wall,
+        };
+        addMinutes(state, day, e.payload.durationMs);
+        break;
+      }
+      case 'attempt': {
+        const s = state.attemptsBySkill[e.payload.skill];
+        s.count++;
+        s.scoreSum += e.payload.score;
+        for (const t of e.payload.errorTags) state.errorTagCounts[t] = (state.errorTagCounts[t] ?? 0) + 1;
+        addMinutes(state, day, e.payload.durationMs);
+        break;
+      }
+      case 'review':
+        (state.reviewsByCard[e.payload.cardId] ??= []).push({
+          rating: e.payload.rating,
+          wall,
+          durationMs: e.payload.durationMs,
+          eventId: e.id,
+        });
+        addMinutes(state, day, e.payload.durationMs);
+        break;
+      case 'coopResult':
+        state.coopResults.push(e.payload);
+        break;
+      default:
+        break;
+    }
+  }
+  return state;
+}
+
+/**
+ * "Restore to a date" is itself an event, so it syncs like everything else and nothing is deleted.
+ * Newest rollback first: it hides events between its target and itself. Older rollbacks that fall
+ * inside a hidden range are hidden too. The profile's creation is never hidden.
+ */
+export function applyRollbacks(sorted: SamenEvent[]): SamenEvent[] {
+  const rollbacks = sorted.filter((e) => e.type === 'rolledBack').reverse();
+  if (!rollbacks.length) return sorted;
+  const hidden: [string, string][] = [];
+  const isHidden = (hlc: string) => hidden.some(([from, to]) => compareHlc(hlc, from) > 0 && compareHlc(hlc, to) < 0);
+  for (const r of rollbacks) {
+    if (r.type !== 'rolledBack' || isHidden(r.hlc)) continue;
+    hidden.push([r.payload.toHlc, r.hlc]);
+  }
+  return sorted.filter((e) => e.type === 'profileCreated' || !isHidden(e.hlc));
+}
+
+function addMinutes(state: ProfileState, day: string, ms: number) {
+  state.minutesByDay[day] = (state.minutesByDay[day] ?? 0) + ms / 60_000;
+}
+
+export function profileStreak(state: ProfileState, today: string): StreakResult {
+  return computeStreak(state.practisedDays, today);
+}
+
+/** Days on which both partners practised, as a streak. */
+export function coupleStreak(a: ProfileState, b: ProfileState, today: string): StreakResult {
+  const both = new Set([...a.practisedDays].filter((d) => b.practisedDays.has(d)));
+  return computeStreak(both, today);
+}
+
+/** All profile ids that have been created in this event log. */
+export function listProfiles(events: SamenEvent[]): { profileId: string; displayName: string }[] {
+  const ids = [...new Set(events.filter((e) => e.type === 'profileCreated').map((e) => e.profileId))];
+  return ids.map((id) => ({ profileId: id, displayName: foldProfile(id, events).settings.displayName }));
+}
