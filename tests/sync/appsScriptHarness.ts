@@ -34,8 +34,9 @@ class FakeFolder {
   getId() { return this.id; }
   getUrl() { return `https://drive.google.com/drive/folders/${this.id}`; }
   isTrashed() { return this.trashed; }
-  getFoldersByName(n: string) { return iter(this.folders.filter((f) => f.name === n && !f.trashed)); }
-  getFilesByName(n: string) { return iter(this.files.filter((f) => f.name === n && !f.trashed)); }
+  // Like real DriveApp, name lookups also return items in the trash; the script must skip them.
+  getFoldersByName(n: string) { return iter(this.folders.filter((f) => f.name === n)); }
+  getFilesByName(n: string) { return iter(this.files.filter((f) => f.name === n)); }
   getFiles() { return iter(this.files); }
   getFolders() { return iter(this.folders); }
   createFolder(n: string) { const f = new FakeFolder(n, `fo${this.reg.size + 1}`, this.reg); this.folders.push(f); return f; }

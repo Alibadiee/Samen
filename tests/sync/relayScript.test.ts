@@ -35,6 +35,16 @@ describe('Apps Script relay (relay/Code.gs) through the real client', () => {
     expect(await client.list('backups')).toEqual([]);
   });
 
+  it('treats a trashed file as gone: reads miss it, a new write is visible again', async () => {
+    const { client } = setup();
+    await client.write('coop/ABCDE/meta.json', 'old');
+    await client.trash('coop/ABCDE/meta.json');
+    expect((await client.readMany(['coop/ABCDE/meta.json']))['coop/ABCDE/meta.json']).toBeNull();
+    await client.write('coop/ABCDE/meta.json', 'new');
+    expect((await client.list('coop')).map((f) => f.path)).toEqual(['coop/ABCDE/meta.json']);
+    expect((await client.readMany(['coop/ABCDE/meta.json']))['coop/ABCDE/meta.json']).toBe('new');
+  });
+
   it('rejects a wrong code, and a rotated code locks out old devices', async () => {
     const { h, client } = setup();
     const bad = new RelayClient({ url: 'https://script.google.com/x', code: 'WRONG', fetch: h.fetchShim });

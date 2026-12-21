@@ -117,11 +117,20 @@ function safeEquals_(a, b) {
   return diff === 0;
 }
 
+/** DriveApp iterators include items in the trash; a trashed file or folder counts as gone. */
+function firstLive_(it) {
+  while (it.hasNext()) {
+    var x = it.next();
+    if (!x.isTrashed()) return x;
+  }
+  return null;
+}
+
 function folderFor_(root, parts, create) {
   var folder = root;
   for (var i = 0; i < parts.length; i++) {
-    var it = folder.getFoldersByName(parts[i]);
-    if (it.hasNext()) folder = it.next();
+    var next = firstLive_(folder.getFoldersByName(parts[i]));
+    if (next) folder = next;
     else if (create) folder = folder.createFolder(parts[i]);
     else return null;
   }
@@ -133,17 +142,15 @@ function findFile_(root, path) {
   var name = parts.pop();
   var folder = folderFor_(root, parts, false);
   if (!folder) return null;
-  var it = folder.getFilesByName(name);
-  return it.hasNext() ? it.next() : null;
+  return firstLive_(folder.getFilesByName(name));
 }
 
 function writeFile_(root, path, content) {
   var parts = path.split('/');
   var name = parts.pop();
   var folder = folderFor_(root, parts, true);
-  var it = folder.getFilesByName(name);
-  if (it.hasNext()) {
-    var f = it.next();
+  var f = firstLive_(folder.getFilesByName(name));
+  if (f) {
     f.setContent(content);
     return f;
   }
