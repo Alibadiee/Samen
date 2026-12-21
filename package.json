@@ -14,7 +14,8 @@
     "test:watch": "vitest",
     "test:e2e": "playwright test",
     "docs:schemas": "tsx scripts/gen-schemas.ts",
-    "content:check": "tsx scripts/content-check.ts"
+    "content:check": "tsx scripts/content-check.ts",
+    "checker:eval": "tsx scripts/checker-eval.ts"
   },
   "dependencies": {
     "dexie": "^4.4.7",
