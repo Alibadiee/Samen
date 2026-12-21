@@ -103,6 +103,77 @@ describe('leaving a session early', () => {
   });
 });
 
+describe('lessons', () => {
+  const unit = UNITS[0]!;
+  const pickAll = (qs: { correct: number }[]) => {
+    fireEvent.click(screen.getByText('Answer questions'));
+    screen.getAllByRole('group').forEach((fs, k) => fireEvent.click(within(fs).getAllByRole('button')[qs[k]!.correct]!));
+    fireEvent.click(screen.getByText('Check answers'));
+    const cont = screen.getByText('Continue');
+    fireEvent.click(cont);
+    fireEvent.click(cont); // a double click still records the step once
+  };
+
+  it.each(unit.lessons.map((l) => l.id))('unit 1 %s plays through every step type and records it once', async (lessonId) => {
+    const { service, learning } = await setup();
+    const p = await service.createProfile('Ali', 'tulip');
+    const steps = lessonSteps(unit, lessonId);
+    mount(ctxFor(service, learning, p), <LessonRunner unitId={unit.id} lessonId={lessonId} />);
+    for (let k = 0; k < steps.length; k++) {
+      const step = steps[k]!;
+      await screen.findByRole('progressbar');
+      switch (step.kind) {
+        case 'dialogue':
+          pickAll(unit.dialogue.questions);
+          break;
+        case 'reading':
+          pickAll(unit.readings.find((r) => r.id === step.id)!.questions);
+          break;
+        case 'grammar': {
+          const btn = screen.getByText('Practise it');
+          fireEvent.click(btn);
+          fireEvent.click(btn);
+          break;
+        }
+        case 'writing': {
+          const w = unit.writing.find((x) => x.id === step.id)!;
+          fireEvent.change(screen.getByLabelText('Your text'), { target: { value: w.modelAnswer } });
+          fireEvent.click(screen.getByText('Mark my text'));
+          fireEvent.click(await screen.findByText('Continue'));
+          break;
+        }
+        case 'roleplay': {
+          fireEvent.click(screen.getByText('Start'));
+          for (let t = 0; t < 14 && !screen.queryByText('Finish'); t++) {
+            const input = (await screen.findByLabelText('Your reply')) as HTMLInputElement;
+            await waitFor(() => expect(input.disabled).toBe(false));
+            if (screen.queryByText('Finish')) break;
+            fireEvent.change(input, { target: { value: unit.roleplay.script[Math.min(t, unit.roleplay.script.length - 1)]!.expected[0] } });
+            fireEvent.click(screen.getByText('Send'));
+            await waitFor(() => expect(screen.queryByText('Finish') ?? (screen.getByLabelText('Your reply') as HTMLInputElement).value === '').toBeTruthy());
+          }
+          fireEvent.click(await screen.findByText('Finish'));
+          break;
+        }
+        case 'exercise':
+          answer(step.exercise, true);
+          fireEvent.click(screen.getByText('Continue'));
+          break;
+      }
+      if (k + 1 < steps.length) {
+        const pct = String(Math.round(((k + 1) / steps.length) * 100));
+        await waitFor(() => expect(screen.getByRole('progressbar').getAttribute('aria-valuenow')).toBe(pct));
+      }
+    }
+    expect(await screen.findByText('Lesson complete!')).toBeTruthy();
+    const st = await service.profileState(p);
+    expect(st.lessons[`${unit.id}/${lessonId}`]).toMatchObject({ completions: 1 });
+    expect(st.lessons[`${unit.id}/${lessonId}`]!.bestScore).toBeGreaterThan(0.6);
+    const recorded = Object.values(st.attemptsBySkill).reduce((n, s) => n + s.count, 0);
+    expect(recorded).toBe(steps.filter((s) => s.kind !== 'grammar').length);
+  });
+});
+
 describe('unit test', () => {
   it('answering every item right passes the unit once, with the bonus', async () => {
     const { service, learning } = await setup();

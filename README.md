@@ -1,10 +1,37 @@
 # Samen
 
-A gamified web app for two people learning Dutch together, from about A1.2 to B1. Separate progress per learner,
-placement tests, spaced repetition, AI feedback with your own keys (optional), and co-op modes. Data syncs through
-your own Google Drive with no server and no subscription.
+A gamified web app for two people learning Dutch together, from about A1.2 to B1 (Staatsexamen NT2 programme I).
+Each learner has their own progress on their own computer; progress syncs through a folder in one Google Drive,
+with no server, no sign-in in the app and no subscription. AI and neural voices are optional extras with your own keys.
 
-- Run it: `npm install && npm run dev`
-- Set up sync: [docs/SYNC-SETUP.md](docs/SYNC-SETUP.md)
-- Resume work: [docs/HANDOFF.md](docs/HANDOFF.md)
-- Architecture decisions: [docs/adr/](docs/adr/)
+## What is in it
+- **Course:** 32 units (A1.2 to B1.2), 1,280 words, 2,332 exercises of 13 kinds, a conversation, grammar, reading,
+  writing and roleplay per unit, and a unit test. Optional Persian notes.
+- **Tonight's session:** due reviews (FSRS spaced repetition), new words, practice on your own repeated mistakes,
+  then the next lesson. Sized to 20, 30, 45 or 60 minutes.
+- **Placement test** per learner (adaptive, about 30 items over five skills) and a **"Where am I?"** report with a skill
+  radar, known words, units passed and a B1 readiness score.
+- **Game layer:** XP, daily streak with freeze days, a shared "days you both practised" streak.
+- **Co-op:** word duel, grammar relay, spot the error, quiz, dictation swap and roleplay, on one laptop or two.
+- **Marking without AI:** a Dutch rule checker names the mistake (verb second, de/het, word order, endings, …).
+  With a Claude key, open answers, writing and roleplay get richer marking.
+- **Sync and safety:** append-only progress log, conflicts shown as a choice (never overwritten silently), JSON
+  backups, one tab at a time, works offline and installs as an app.
+
+## Start here
+| I want to… | Read |
+| --- | --- |
+| Put it online and set up both computers | [docs/SETUP.md](docs/SETUP.md) |
+| Connect the two computers through Google Drive | [docs/SYNC-SETUP.md](docs/SYNC-SETUP.md) |
+| Add AI or speech keys (optional) | [docs/BYOK.md](docs/BYOK.md) |
+| Know what is finished and what is not | [docs/READINESS.md](docs/READINESS.md) |
+| Continue development | [docs/HANDOFF.md](docs/HANDOFF.md), [docs/adr/](docs/adr/), [docs/SCHEMAS.md](docs/SCHEMAS.md) |
+
+## Developer quick start
+```
+npm install
+npm run dev            # http://localhost:5173
+npm test               # 207 unit, property, integration and UI tests
+npm run test:e2e       # Playwright in Chrome (builds and serves the app itself)
+npm run typecheck && npm run lint
+```

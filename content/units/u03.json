@@ -844,9 +844,9 @@
      "why": "In a main clause the prefix moves to the end."
     },
     {
-     "wrong": "Ik sta op om zeven uur.",
-     "right": "Ik sta om zeven uur op.",
-     "why": "The time phrase normally belongs between verb and prefix."
+     "wrong": "Hoe laat je staat op?",
+     "right": "Hoe laat sta je op?",
+     "why": "In a question the verb comes before je (and drops -t); the prefix still goes to the end."
     },
     {
      "wrong": "Ik wil vroeg sta op.",

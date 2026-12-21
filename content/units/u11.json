@@ -1185,7 +1185,8 @@
       "kind": "multipleChoice",
       "skill": "reading",
       "tags": [
-        "demonstrative"
+        "demonstrative",
+        "adjEnding"
       ],
       "prompt": "Choose the best answer.",
       "question": "\"Deze blauwe en die rode.\" What is missing after \"blauwe\" and \"rode\"?",
@@ -1671,7 +1672,8 @@
       "skill": "grammar",
       "tags": [
         "demonstrative",
-        "questions"
+        "questions",
+        "adjEnding"
       ],
       "prompt": "Put the words in the right order.",
       "tiles": [
@@ -2194,7 +2196,7 @@
       "kind": "speakAnswer",
       "skill": "speaking",
       "tags": [
-        "demonstrative"
+        "comparative"
       ],
       "prompt": "Answer the question aloud in a full sentence.",
       "question": "Welke kleur vind je het mooist?",
@@ -2238,7 +2240,8 @@
       "kind": "dialogueComplete",
       "skill": "speaking",
       "tags": [
-        "demonstrative"
+        "demonstrative",
+        "adjEnding"
       ],
       "prompt": "Say the missing line.",
       "lines": [

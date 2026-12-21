@@ -1,4 +1,4 @@
-import { useMemo, useState } from 'react';
+import { useMemo, useRef, useState } from 'react';
 import type { Exercise, Unit } from '../../content/schema';
 import type { GrammarTag } from '../../content/taxonomy';
 import { ProgressBar, XpBurst } from '../components/bits';
@@ -44,6 +44,13 @@ export function LessonRunner({ unitId, lessonId }: { unitId: string; lessonId: s
   const [result, setResult] = useState<{ xp: number; passedUnit: boolean; score: number } | null>(null);
   const [burst, setBurst] = useState<number | null>(null);
   const grammarFor = (tags: GrammarTag[]) => unit.grammar.find((g) => tags.includes(g.tag));
+  // Each step is recorded once, even if a Continue button is pressed twice before the next step appears.
+  const claimed = useRef(-1);
+  const claim = () => {
+    if (claimed.current >= i) return false;
+    claimed.current = i;
+    return true;
+  };
 
   const advance = async (score: number | null) => {
     const next = score === null ? scores : [...scores, score];
@@ -59,10 +66,12 @@ export function LessonRunner({ unitId, lessonId }: { unitId: string; lessonId: s
   };
 
   const onExercise = async (step: Extract<Step, { kind: 'exercise' }>, o: ExerciseOutcome) => {
+    if (!claim()) return;
     await learning.attempt(profileId, { unitId, exercise: step.exercise, score: o.score, errorTags: o.errorTags, durationMs: o.durationMs, evaluator: o.evaluator });
     await advance(o.score);
   };
   const onContent = async (step: Step, skill: 'listening' | 'reading' | 'writing' | 'speaking', tags: GrammarTag[], o: ContentOutcome) => {
+    if (!claim()) return;
     await learning.attempt(profileId, { unitId, exercise: { id: step.id, skill, tags }, score: o.score, errorTags: o.errorTags as GrammarTag[], durationMs: o.durationMs, evaluator: skill === 'writing' || skill === 'speaking' ? 'llm' : 'exact' });
     await advance(o.score);
   };
@@ -92,6 +101,7 @@ export function LessonRunner({ unitId, lessonId }: { unitId: string; lessonId: s
 
   const step = steps[i];
   if (!step) return <p>This lesson has no steps.</p>;
+  const writingTask = step.kind === 'writing' ? unit.writing.find((x) => x.id === step.id) : undefined;
   return (
     <section className="stack">
       <div className="between">
@@ -109,12 +119,9 @@ export function LessonRunner({ unitId, lessonId }: { unitId: string; lessonId: s
       <div key={`${step.id}-${i}`}>
         {step.kind === 'exercise' && <ExercisePlayer exercise={step.exercise} grammar={grammarFor(step.exercise.tags)} test={isTest} onDone={(o) => void onExercise(step, o)} />}
         {step.kind === 'dialogue' && <DialogueView d={unit.dialogue} onDone={(o) => void onContent(step, 'listening', [], o)} />}
-        {step.kind === 'grammar' && <GrammarView g={unit.grammar.find((g) => g.id === step.id)!} onDone={() => void advance(null)} />}
+        {step.kind === 'grammar' && <GrammarView g={unit.grammar.find((g) => g.id === step.id)!} onDone={() => claim() && void advance(null)} />}
         {step.kind === 'reading' && <ReadingView r={unit.readings.find((r) => r.id === step.id)!} onDone={(o) => void onContent(step, 'reading', [], o)} />}
-        {step.kind === 'writing' && (() => {
-          const w = unit.writing.find((x) => x.id === step.id)!;
-          return <WritingView w={w} onDone={(o) => void onContent(step, 'writing', w.targetTags, o)} />;
-        })()}
+        {step.kind === 'writing' && writingTask && <WritingView w={writingTask} onDone={(o) => void onContent(step, 'writing', writingTask.targetTags, o)} />}
         {step.kind === 'roleplay' && <RoleplayView rp={unit.roleplay} onDone={(o) => void onContent(step, 'speaking', [], o)} />}
       </div>
     </section>
