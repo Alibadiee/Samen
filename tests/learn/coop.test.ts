@@ -54,7 +54,7 @@ describe('two-laptop channel', () => {
     const guest = await CoopChannel.join(relay, ' abcde ');
     expect(guest.meta).toEqual(host.meta);
     await host.publish({ profileId: 'p1', displayName: 'Ali', answers: [{ itemId: 'x', correct: true, ms: 900 }], done: false, updatedAt: 1 });
-    await guest.publish({ profileId: 'p2', displayName: 'Sara', answers: [], done: true, updatedAt: 2 });
+    await guest.publish({ profileId: 'p2', displayName: 'Negar', answers: [], done: true, updatedAt: 2 });
     const seen = await host.progress();
     expect(Object.keys(seen).sort()).toEqual(['p1', 'p2']);
     expect(seen.p2!.done).toBe(true);

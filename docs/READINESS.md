@@ -25,7 +25,7 @@ API, and Azure/OpenAI speech. Each has a fallback, so none of them blocks using 
 | CI (GitHub Actions) | Runs all of the above on every push |
 
 E2E scenarios: first run and navigation; a session that earns XP which survives reload; placement test with no
-feedback; backup download and restore on a fresh browser; two computers syncing through the real `supabase/setup.sql` in Postgres (Sara's
+feedback; backup download and restore on a fresh browser; two computers syncing through the real `supabase/setup.sql` in Postgres (Negar's
 progress appears on Ali's computer); a wrong sync code; two tabs (second takes over, first steps aside); offline after
 the first visit.
 
@@ -70,7 +70,7 @@ number; a content error taught "Ik sta op om zeven uur" (acceptable Dutch) as a 
    Project URL, publishable key and sync code.
 2. **Ali, about 10 minutes:** host the app with [SETUP.md](SETUP.md), Option A (Cloudflare Pages), or run it locally
    (Option B).
-3. Pair both computers, add Ali and Sara, take the placement test on each.
+3. Pair both computers, add Ali and Negar, take the placement test on each.
 4. Optional: add an Anthropic key (and Azure Speech for pronunciation scores) with [BYOK.md](BYOK.md); set a spend
    limit in the provider's console. The first evening with keys confirms the "not yet verified" items above. If
    anything there fails, the app falls back on its own; tell Claude what the note said.

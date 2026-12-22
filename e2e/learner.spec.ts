@@ -25,7 +25,7 @@ test('first run: add a learner, visit every section, and come back after a reloa
 
 test('tonight’s session: new words are learned, XP is earned and kept after a reload', async ({ page }) => {
   const errors = watchErrors(page);
-  await addLearner(page, 'Sara');
+  await addLearner(page, 'Negar');
   await page.getByRole('button', { name: 'Start tonight’s session' }).click();
   const n = await doWordCards(page);
   expect(n).toBeGreaterThan(5);

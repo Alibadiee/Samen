@@ -9,7 +9,7 @@ import { FakeRelay } from '../../src/sync/fakeRelay';
 async function setup() {
   const svc = await SamenService.start(`learn-${Math.random()}`, { autoSyncMs: 0 });
   const learning = new Learning(svc, UNITS);
-  const p = await svc.createProfile('Sara', 'tulip');
+  const p = await svc.createProfile('Negar', 'tulip');
   return { svc, learning, p };
 }
 

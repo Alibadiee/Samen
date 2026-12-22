@@ -4,7 +4,7 @@
   "level": "B1",
   "title": "Solving problems by phone",
   "titleNl": "Problemen oplossen aan de telefoon",
-  "scenario": "Ali calls about an internet outage and Sara chases a lost parcel.",
+  "scenario": "Ali calls about an internet outage and Negar chases a lost parcel.",
   "canDo": [
     {
       "id": "cd-1",
@@ -936,7 +936,7 @@
       "id": "r-app",
       "title": "Het pakket dat er niet was",
       "genre": "message",
-      "text": "Hoi Marieke,\n\nMag ik je iets vragen? Gisteren zou er een pakket voor me komen. In de app stond dat de bezorger om half drie had aangebeld en dat niemand had opengedaan. Maar ik was de hele middag thuis! Ik had zelfs speciaal vrij genomen.\n\nVanmorgen heb ik de winkel gebeld. Eerst kreeg ik een keuzemenu en daarna moest ik een kwartier wachten. De medewerker was wel aardig. Ze zei dat het pakket waarschijnlijk bij een buurman of buurvrouw was afgegeven, maar de bezorger had geen huisnummer genoteerd. Heel handig …\n\nHeb jij misschien iets voor mij aangenomen? Het is een klein doosje met een oplader voor mijn laptop. Als ik die vrijdag niet heb, kan ik niet werken. De winkel wil een nieuwe sturen, maar dat duurt vijf werkdagen.\n\nAls je het niet hebt, ga ik vanavond even langs de andere buren. Laat je het me weten?\n\nGroetjes,\nSara",
+      "text": "Hoi Marieke,\n\nMag ik je iets vragen? Gisteren zou er een pakket voor me komen. In de app stond dat de bezorger om half drie had aangebeld en dat niemand had opengedaan. Maar ik was de hele middag thuis! Ik had zelfs speciaal vrij genomen.\n\nVanmorgen heb ik de winkel gebeld. Eerst kreeg ik een keuzemenu en daarna moest ik een kwartier wachten. De medewerker was wel aardig. Ze zei dat het pakket waarschijnlijk bij een buurman of buurvrouw was afgegeven, maar de bezorger had geen huisnummer genoteerd. Heel handig …\n\nHeb jij misschien iets voor mij aangenomen? Het is een klein doosje met een oplader voor mijn laptop. Als ik die vrijdag niet heb, kan ik niet werken. De winkel wil een nieuwe sturen, maar dat duurt vijf werkdagen.\n\nAls je het niet hebt, ga ik vanavond even langs de andere buren. Laat je het me weten?\n\nGroetjes,\nNegar",
       "questions": [
         {
           "id": "qb1",
@@ -951,7 +951,7 @@
         },
         {
           "id": "qb2",
-          "question": "Why does Sara find the app message strange?",
+          "question": "Why does Negar find the app message strange?",
           "options": [
             "She had not ordered anything",
             "She was at home all afternoon",
@@ -962,7 +962,7 @@
         },
         {
           "id": "qb3",
-          "question": "Why does Sara need the parcel by Friday?",
+          "question": "Why does Negar need the parcel by Friday?",
           "options": [
             "Without the charger she cannot work",
             "It is a birthday present",
@@ -1032,7 +1032,7 @@
         "Ask whether you could use their wifi",
         "Say what you would do in return"
       ],
-      "modelAnswer": "Hoi Marieke,\n\nOns internet doet het niet. Ik had de router al een paar keer herstart, maar dat hielp niet. De monteur komt pas vrijdag. Zou ik morgen jullie wifi mogen gebruiken? Als dat kan, zet ik op zaterdag een lekkere Perzische maaltijd voor je klaar!\n\nGroetjes,\nSara",
+      "modelAnswer": "Hoi Marieke,\n\nOns internet doet het niet. Ik had de router al een paar keer herstart, maar dat hielp niet. De monteur komt pas vrijdag. Zou ik morgen jullie wifi mogen gebruiken? Als dat kan, zet ik op zaterdag een lekkere Perzische maaltijd voor je klaar!\n\nGroetjes,\nNegar",
       "targetTags": [
         "conditional",
         "pluperfect"
@@ -2015,12 +2015,12 @@
         "pluperfect"
       ],
       "prompt": "Choose the best answer.",
-      "question": "\"Toen ik belde, had Sara de klantenservice al gemaild.\" What happened first?",
+      "question": "\"Toen ik belde, had Negar de klantenservice al gemaild.\" What happened first?",
       "options": [
         "I called",
         "Both at the same time",
-        "Customer service called Sara",
-        "Sara sent the email"
+        "Customer service called Negar",
+        "Negar sent the email"
       ],
       "correct": 3
     },
@@ -2284,10 +2284,10 @@
         "politeRegister",
         "separable"
       ],
-      "prompt": "You are the agent. Say you will put Sara through.",
+      "prompt": "You are the agent. Say you will put Negar through.",
       "lines": [
         {
-          "speaker": "Sara",
+          "speaker": "Negar",
           "nl": "Kunt u mij doorverbinden met de afdeling bezorging?"
         },
         {
@@ -2295,7 +2295,7 @@
           "nl": "___"
         },
         {
-          "speaker": "Sara",
+          "speaker": "Negar",
           "nl": "Prima, dank u wel."
         }
       ],
@@ -2490,7 +2490,7 @@
       "question": "U belt een bedrijf. Zeg wie u bent en waarom u belt.",
       "questionEn": "You call a company. Say who you are and why you are calling.",
       "answers": [
-        "Goedemorgen, u spreekt met Sara. Ik bel omdat mijn pakket niet is aangekomen.",
+        "Goedemorgen, u spreekt met Negar. Ik bel omdat mijn pakket niet is aangekomen.",
         "Goedemiddag, met Ali. Ik bel over een storing."
       ],
       "hint": "Start with: Goedemorgen, u spreekt met …"

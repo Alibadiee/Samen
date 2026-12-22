@@ -714,7 +714,7 @@
   "dialogue": {
     "id": "d-main",
     "title": "Deze trui wil ik ruilen",
-    "setting": "Sara takes a jumper back to a clothes shop.",
+    "setting": "Negar takes a jumper back to a clothes shop.",
     "speakers": [
       {
         "name": "Verkoper",
@@ -722,7 +722,7 @@
         "voice": "male"
       },
       {
-        "name": "Sara",
+        "name": "Negar",
         "role": "customer",
         "voice": "female"
       }
@@ -734,7 +734,7 @@
         "en": "Good afternoon, can I help you?"
       },
       {
-        "speaker": "Sara",
+        "speaker": "Negar",
         "nl": "Ja, graag. Ik wil deze trui ruilen. Hij is te groot.",
         "en": "Yes, please. I want to exchange this jumper. It is too big."
       },
@@ -744,7 +744,7 @@
         "en": "Do you still have the receipt?"
       },
       {
-        "speaker": "Sara",
+        "speaker": "Negar",
         "nl": "Ja, alstublieft. Ik heb hem vorige week gekocht.",
         "en": "Yes, here you are. I bought it last week."
       },
@@ -754,7 +754,7 @@
         "en": "Fine. Which size would you like?"
       },
       {
-        "speaker": "Sara",
+        "speaker": "Negar",
         "nl": "Een maat kleiner, alstublieft.",
         "en": "One size smaller, please."
       },
@@ -764,7 +764,7 @@
         "en": "Let me see. In this colour I don't have a smaller size any more."
       },
       {
-        "speaker": "Sara",
+        "speaker": "Negar",
         "nl": "O, jammer. Hebt u een andere kleur?",
         "en": "Oh, what a pity. Do you have another colour?"
       },
@@ -774,7 +774,7 @@
         "en": "Yes, this blue one and that red one."
       },
       {
-        "speaker": "Sara",
+        "speaker": "Negar",
         "nl": "De rode is mooier. Mag ik die even passen?",
         "en": "The red one is prettier. May I try that one on?"
       },
@@ -784,7 +784,7 @@
         "en": "Of course. The fitting rooms are back there."
       },
       {
-        "speaker": "Sara",
+        "speaker": "Negar",
         "nl": "Deze zit veel beter dan de grote.",
         "en": "This one fits much better than the big one."
       },
@@ -794,7 +794,7 @@
         "en": "It really suits you. It is a bit more expensive: five euros."
       },
       {
-        "speaker": "Sara",
+        "speaker": "Negar",
         "nl": "Dat is goed. Of kan ik ook mijn geld terugkrijgen?",
         "en": "That's fine. Or can I also get my money back?"
       },
@@ -804,7 +804,7 @@
         "en": "Within fourteen days, yes, with the receipt."
       },
       {
-        "speaker": "Sara",
+        "speaker": "Negar",
         "nl": "Ik neem toch de rode. Kan ik pinnen?",
         "en": "I'll take the red one after all. Can I pay by card?"
       },
@@ -814,7 +814,7 @@
         "en": "Certainly. Would you like a bag with it?"
       },
       {
-        "speaker": "Sara",
+        "speaker": "Negar",
         "nl": "Nee, dank u. Ik heb mijn eigen tas.",
         "en": "No, thank you. I have my own bag."
       }
@@ -822,7 +822,7 @@
     "questions": [
       {
         "id": "dq1",
-        "question": "Why does Sara want to exchange the jumper?",
+        "question": "Why does Negar want to exchange the jumper?",
         "options": [
           "It has a hole",
           "It is too big",
@@ -973,7 +973,7 @@
       "id": "r-app",
       "title": "Appje van Marieke",
       "genre": "message",
-      "text": "Hoi Sara!\n\nIk heb gisteren een nieuwe jas gekocht in de uitverkoop. Hij is donkerblauw en veel warmer dan mijn oude. De korting was veertig procent, dus ik kon het niet laten.\n\nThuis zag ik helaas een klein gat in de linkermouw. Nu wil ik hem ruilen. Ga je zaterdag met me mee naar de winkel? Jij bent beter in moeilijke gesprekken dan ik!\n\nDaarna drinken we koffie, ik betaal. Het nieuwe café bij de markt heeft de lekkerste appeltaart van de stad.\n\nGroetjes,\nMarieke",
+      "text": "Hoi Negar!\n\nIk heb gisteren een nieuwe jas gekocht in de uitverkoop. Hij is donkerblauw en veel warmer dan mijn oude. De korting was veertig procent, dus ik kon het niet laten.\n\nThuis zag ik helaas een klein gat in de linkermouw. Nu wil ik hem ruilen. Ga je zaterdag met me mee naar de winkel? Jij bent beter in moeilijke gesprekken dan ik!\n\nDaarna drinken we koffie, ik betaal. Het nieuwe café bij de markt heeft de lekkerste appeltaart van de stad.\n\nGroetjes,\nMarieke",
       "questions": [
         {
           "id": "mq1",
@@ -997,7 +997,7 @@
         },
         {
           "id": "mq3",
-          "question": "What does Marieke ask Sara?",
+          "question": "What does Marieke ask Negar?",
           "options": [
             "To lend her money",
             "To come to the shop on Saturday",
@@ -1048,7 +1048,7 @@
         "Say what you want (another size or money back)",
         "Ask how to send it back"
       ],
-      "modelAnswer": "Geachte heer, mevrouw,\n\nVorige week heb ik bij u een zwarte jas besteld in maat veertig. Gisteren heb ik het pakket gekregen. Helaas is de jas te strak en zijn de mouwen te kort.\n\nIk wil graag dezelfde jas in een grotere maat. Is dat niet mogelijk, dan wil ik mijn geld terug. Hoe kan ik de jas terugsturen? Is dat gratis?\n\nMet vriendelijke groet,\nSara",
+      "modelAnswer": "Geachte heer, mevrouw,\n\nVorige week heb ik bij u een zwarte jas besteld in maat veertig. Gisteren heb ik het pakket gekregen. Helaas is de jas te strak en zijn de mouwen te kort.\n\nIk wil graag dezelfde jas in een grotere maat. Is dat niet mogelijk, dan wil ik mijn geld terug. Hoe kan ik de jas terugsturen? Is dat gratis?\n\nMet vriendelijke groet,\nNegar",
       "targetTags": [
         "adjEnding",
         "comparative",
@@ -1164,7 +1164,7 @@
           "nl": "Kan ik u helpen?"
         },
         {
-          "speaker": "Sara",
+          "speaker": "Negar",
           "nl": "___"
         },
         {
@@ -1754,13 +1754,13 @@
         "perfectHebben",
         "participle"
       ],
-      "prompt": "Give the perfect form of \"terugbrengen\" for \"Sara\".",
+      "prompt": "Give the perfect form of \"terugbrengen\" for \"Negar\".",
       "verb": "terugbrengen",
-      "subject": "Sara",
+      "subject": "Negar",
       "tense": "perfect",
       "answers": [
         "heeft teruggebracht",
-        "Sara heeft teruggebracht"
+        "Negar heeft teruggebracht"
       ]
     },
     {
@@ -2043,9 +2043,9 @@
       "prompt": "Choose the best answer.",
       "question": "Marieke writes: \"Jij bent beter in moeilijke gesprekken dan ik.\" What does she mean?",
       "options": [
-        "Marieke is better than Sara.",
+        "Marieke is better than Negar.",
         "Both of them find it easy.",
-        "Sara handles difficult conversations better than she does."
+        "Negar handles difficult conversations better than she does."
       ],
       "correct": 2
     },
@@ -2216,7 +2216,7 @@
       "prompt": "Say the missing line.",
       "lines": [
         {
-          "speaker": "Sara",
+          "speaker": "Negar",
           "nl": "Deze broek is te strak."
         },
         {
@@ -2224,7 +2224,7 @@
           "nl": "___"
         },
         {
-          "speaker": "Sara",
+          "speaker": "Negar",
           "nl": "Ja, graag."
         }
       ],
@@ -2250,7 +2250,7 @@
           "nl": "Welke jas wilt u?"
         },
         {
-          "speaker": "Sara",
+          "speaker": "Negar",
           "nl": "___"
         },
         {

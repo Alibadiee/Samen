@@ -747,7 +747,7 @@
       },
       {
         "id": "qd2",
-        "question": "What did Ali and Sara do last year?",
+        "question": "What did Ali and Negar do last year?",
         "options": [
           "They bought solar panels",
           "They installed a heat pump",
@@ -965,7 +965,7 @@
         "Mention one disadvantage and answer it",
         "Finish with a conclusion (kortom …)"
       ],
-      "modelAnswer": "Geachte redactie,\n\nIn de krant las ik dat de gemeente het centrum autovrij wil maken. Ik vind dat een goed plan.\n\nTen eerste wordt de lucht schoner, omdat er minder uitstoot is. Bovendien wordt het veiliger voor kinderen en fietsers. Ook voor winkels kan het goed zijn: mensen wandelen rustiger en blijven langer.\n\nEr is natuurlijk een nadeel. Oudere mensen en winkeliers zijn bang dat het centrum slecht bereikbaar wordt. Daarom moeten er goede bussen komen en moet er vlak buiten het centrum geparkeerd kunnen worden.\n\nKortom, als de gemeente dit goed regelt, zijn de voordelen groter dan de nadelen.\n\nMet vriendelijke groet,\nSara",
+      "modelAnswer": "Geachte redactie,\n\nIn de krant las ik dat de gemeente het centrum autovrij wil maken. Ik vind dat een goed plan.\n\nTen eerste wordt de lucht schoner, omdat er minder uitstoot is. Bovendien wordt het veiliger voor kinderen en fietsers. Ook voor winkels kan het goed zijn: mensen wandelen rustiger en blijven langer.\n\nEr is natuurlijk een nadeel. Oudere mensen en winkeliers zijn bang dat het centrum slecht bereikbaar wordt. Daarom moeten er goede bussen komen en moet er vlak buiten het centrum geparkeerd kunnen worden.\n\nKortom, als de gemeente dit goed regelt, zijn de voordelen groter dan de nadelen.\n\nMet vriendelijke groet,\nNegar",
       "targetTags": [
         "passive",
         "discourse",
@@ -2176,7 +2176,7 @@
       "prompt": "Say that new pipes are being laid.",
       "lines": [
         {
-          "speaker": "Sara",
+          "speaker": "Negar",
           "nl": "Wat gaat er in onze straat gebeuren?"
         },
         {
@@ -2184,7 +2184,7 @@
           "nl": "___"
         },
         {
-          "speaker": "Sara",
+          "speaker": "Negar",
           "nl": "En hoe lang duurt dat?"
         }
       ],

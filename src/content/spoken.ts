@@ -15,7 +15,7 @@ export function lemmaLabel(l: LexemeEntry): string {
 }
 
 /** Google Chirp 3 HD voices. Main characters keep one voice through the whole course. */
-const CAST: Record<string, string> = { Ali: 'Puck', Sara: 'Leda', Marieke: 'Gacrux', Daan: 'Achird', 'Dokter Jansen': 'Charon', 'De Vries': 'Vindemiatrix', Karin: 'Aoede' };
+const CAST: Record<string, string> = { Ali: 'Puck', Negar: 'Leda', Marieke: 'Gacrux', Daan: 'Achird', 'Dokter Jansen': 'Charon', 'De Vries': 'Vindemiatrix', Karin: 'Aoede' };
 const NARRATOR = { female: 'Kore', male: 'Orus' } as const;
 
 export function castVoice(speaker?: string, voice: 'female' | 'male' = 'female'): string {

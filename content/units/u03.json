@@ -4,7 +4,7 @@
  "level": "A1.2",
  "title": "My day and the time",
  "titleNl": "Mijn dag",
- "scenario": "Sara and Daan talk at work about their daily routines; Ali writes about an ordinary day.",
+ "scenario": "Negar and Daan talk at work about their daily routines; Ali writes about an ordinary day.",
  "canDo": [
   {
    "id": "cd-1",
@@ -384,8 +384,8 @@
    "en": "to cycle",
    "fa": "دوچرخه‌سواری کردن",
    "example": {
-    "nl": "Sara fietst naar haar werk.",
-    "en": "Sara cycles to work."
+    "nl": "Negar fietst naar haar werk.",
+    "en": "Negar cycles to work."
    }
   },
   {
@@ -825,8 +825,8 @@
      "en": "I get up early."
     },
     {
-     "nl": "Sara komt om zes uur thuis.",
-     "en": "Sara comes home at six."
+     "nl": "Negar komt om zes uur thuis.",
+     "en": "Negar comes home at six."
     },
     {
      "nl": "Ali wast na het eten af.",
@@ -859,7 +859,7 @@
  "dialogue": {
   "id": "d-main",
   "title": "A long day",
-  "setting": "Sara and Daan have a coffee break at the office on Monday morning.",
+  "setting": "Negar and Daan have a coffee break at the office on Monday morning.",
   "speakers": [
    {
     "name": "Daan",
@@ -867,7 +867,7 @@
     "voice": "male"
    },
    {
-    "name": "Sara",
+    "name": "Negar",
     "role": "colleague",
     "voice": "female"
    }
@@ -875,11 +875,11 @@
   "lines": [
    {
     "speaker": "Daan",
-    "nl": "Goedemorgen, Sara. Je ziet er moe uit.",
-    "en": "Good morning, Sara. You look tired."
+    "nl": "Goedemorgen, Negar. Je ziet er moe uit.",
+    "en": "Good morning, Negar. You look tired."
    },
    {
-    "speaker": "Sara",
+    "speaker": "Negar",
     "nl": "Ja, ik ben ook moe. Ik ben vandaag al vanaf zes uur wakker.",
     "en": "Yes, I am tired. I have been awake since six today."
    },
@@ -889,7 +889,7 @@
     "en": "Since six? What time do you usually get up?"
    },
    {
-    "speaker": "Sara",
+    "speaker": "Negar",
     "nl": "Meestal sta ik om zeven uur op. En jij?",
     "en": "I usually get up at seven. And you?"
    },
@@ -899,7 +899,7 @@
     "en": "I get up at half past seven. I do not have breakfast at home."
    },
    {
-    "speaker": "Sara",
+    "speaker": "Negar",
     "nl": "Echt niet? Ik ontbijt altijd met Ali.",
     "en": "Really not? I always have breakfast with Ali."
    },
@@ -909,7 +909,7 @@
     "en": "How do you get to work?"
    },
    {
-    "speaker": "Sara",
+    "speaker": "Negar",
     "nl": "Op de fiets. Ik vertrek om kwart over acht.",
     "en": "By bike. I leave at quarter past eight."
    },
@@ -919,7 +919,7 @@
     "en": "And what do you do after work?"
    },
    {
-    "speaker": "Sara",
+    "speaker": "Negar",
     "nl": "Eerst doe ik boodschappen. Daarna koken we samen.",
     "en": "First I do the shopping. Then we cook together."
    },
@@ -929,7 +929,7 @@
     "en": "Who does the dishes?"
    },
    {
-    "speaker": "Sara",
+    "speaker": "Negar",
     "nl": "Meestal wast Ali af. En jij? Kook je zelf?",
     "en": "Ali usually does the dishes. And you? Do you cook yourself?"
    },
@@ -939,7 +939,7 @@
     "en": "Sometimes. On Monday and Wednesday I go to the gym."
    },
    {
-    "speaker": "Sara",
+    "speaker": "Negar",
     "nl": "Van hoe laat tot hoe laat?",
     "en": "From what time to what time?"
    },
@@ -949,7 +949,7 @@
     "en": "From seven to half past eight."
    },
    {
-    "speaker": "Sara",
+    "speaker": "Negar",
     "nl": "En hoe laat ga je naar bed?",
     "en": "And what time do you go to bed?"
    },
@@ -959,7 +959,7 @@
     "en": "Often not until twelve."
    },
    {
-    "speaker": "Sara",
+    "speaker": "Negar",
     "nl": "Dan slaap jij te weinig! Kom, de pauze is voorbij.",
     "en": "Then you sleep too little! Come on, the break is over."
    }
@@ -967,7 +967,7 @@
   "questions": [
    {
     "id": "q1",
-    "question": "Since what time has Sara been awake today?",
+    "question": "Since what time has Negar been awake today?",
     "options": [
      "6:00",
      "7:00",
@@ -987,7 +987,7 @@
    },
    {
     "id": "q3",
-    "question": "When does Sara leave for work?",
+    "question": "When does Negar leave for work?",
     "options": [
      "8:45",
      "7:45",
@@ -999,7 +999,7 @@
     "id": "q4",
     "question": "Who usually does the dishes?",
     "options": [
-     "Sara",
+     "Negar",
      "Ali",
      "Daan"
     ],
@@ -1022,7 +1022,7 @@
    "id": "r-mail",
    "title": "My day in Utrecht",
    "genre": "email",
-   "text": "Beste oom Reza,\n\nU vraagt hoe mijn dag eruitziet. Ik schrijf in het Nederlands, want ik wil veel oefenen!\n\nOm kwart voor zeven gaat mijn wekker. Ik sta meestal direct op. Eerst neem ik een douche en daarna kleed ik me aan. Om half acht ontbijten Sara en ik samen. We eten brood met kaas en drinken thee.\n\nOm acht uur ga ik met de fiets naar het station. De trein vertrekt om tien over acht. In Amersfoort begin ik om negen uur met werken. Om half een heb ik pauze. Dan lunch ik met mijn collega's en wandelen we een kwartier.\n\nOm half zes ben ik klaar. Ik kom ongeveer om half zeven thuis. 's Avonds koken we, en na het eten was ik af. Op dinsdag en donderdag hebben we Nederlandse les, van acht tot half tien. Daarna ben ik heel moe.\n\nOm elf uur ga ik naar bed. Hoe laat is het nu bij u?\n\nGroetjes,\nAli",
+   "text": "Beste oom Reza,\n\nU vraagt hoe mijn dag eruitziet. Ik schrijf in het Nederlands, want ik wil veel oefenen!\n\nOm kwart voor zeven gaat mijn wekker. Ik sta meestal direct op. Eerst neem ik een douche en daarna kleed ik me aan. Om half acht ontbijten Negar en ik samen. We eten brood met kaas en drinken thee.\n\nOm acht uur ga ik met de fiets naar het station. De trein vertrekt om tien over acht. In Amersfoort begin ik om negen uur met werken. Om half een heb ik pauze. Dan lunch ik met mijn collega's en wandelen we een kwartier.\n\nOm half zes ben ik klaar. Ik kom ongeveer om half zeven thuis. 's Avonds koken we, en na het eten was ik af. Op dinsdag en donderdag hebben we Nederlandse les, van acht tot half tien. Daarna ben ik heel moe.\n\nOm elf uur ga ik naar bed. Hoe laat is het nu bij u?\n\nGroetjes,\nAli",
    "questions": [
     {
      "id": "q6",
@@ -1046,7 +1046,7 @@
     },
     {
      "id": "q8",
-     "question": "When do Ali and Sara have Dutch lessons?",
+     "question": "When do Ali and Negar have Dutch lessons?",
      "options": [
       "Every evening",
       "Tuesday and Thursday",
@@ -1466,7 +1466,7 @@
     "separable"
    ],
    "prompt": "Fill in the gap.",
-   "text": "Sara ___ zich snel ___. (aankleden)",
+   "text": "Negar ___ zich snel ___. (aankleden)",
    "gaps": [
     [
      "kleedt"
@@ -1475,7 +1475,7 @@
      "aan"
     ]
    ],
-   "en": "Sara gets dressed quickly."
+   "en": "Negar gets dressed quickly."
   },
   {
    "id": "x18",
@@ -1550,7 +1550,7 @@
    ],
    "prompt": "Give the present tense form of \"lezen\".",
    "verb": "lezen",
-   "subject": "zij (Sara)",
+   "subject": "zij (Negar)",
    "tense": "present",
    "sentence": "Zij ___ de krant.",
    "answers": [
@@ -1826,9 +1826,9 @@
     "inversion"
    ],
    "prompt": "Start with \"Vandaag\".",
-   "source": "Sara komt laat thuis.",
+   "source": "Negar komt laat thuis.",
    "answers": [
-    "Vandaag komt Sara laat thuis."
+    "Vandaag komt Negar laat thuis."
    ]
   },
   {
@@ -1961,7 +1961,7 @@
     "separable"
    ],
    "prompt": "Choose the best answer.",
-   "question": "\"Sara kleedt zich aan.\" What is Sara doing?",
+   "question": "\"Negar kleedt zich aan.\" What is Negar doing?",
    "options": [
     "Getting up",
     "Getting dressed",
@@ -2152,7 +2152,7 @@
      "nl": "Hoe laat is het?"
     },
     {
-     "speaker": "Sara",
+     "speaker": "Negar",
      "nl": "___"
     },
     {
@@ -2175,14 +2175,14 @@
    "tags": [
     "separable"
    ],
-   "prompt": "Sara gets up very early. Say her line.",
+   "prompt": "Negar gets up very early. Say her line.",
    "lines": [
     {
      "speaker": "Daan",
      "nl": "Hoe laat sta je op?"
     },
     {
-     "speaker": "Sara",
+     "speaker": "Negar",
      "nl": "___"
     },
     {

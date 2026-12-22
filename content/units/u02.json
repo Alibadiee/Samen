@@ -4,7 +4,7 @@
  "level": "A1.2",
  "title": "Supermarket and market",
  "titleNl": "Boodschappen doen",
- "scenario": "Ali and Sara buy fruit and cheese at the Saturday market and then pay at the supermarket.",
+ "scenario": "Ali and Negar buy fruit and cheese at the Saturday market and then pay at the supermarket.",
  "canDo": [
   {
    "id": "cd-1",
@@ -795,7 +795,7 @@
  "dialogue": {
   "id": "d-main",
   "title": "At the Saturday market",
-  "setting": "Ali and Sara buy cheese and fruit at the market in Utrecht.",
+  "setting": "Ali and Negar buy cheese and fruit at the market in Utrecht.",
   "speakers": [
    {
     "name": "Verkoper",
@@ -803,7 +803,7 @@
     "voice": "male"
    },
    {
-    "name": "Sara",
+    "name": "Negar",
     "role": "customer",
     "voice": "female"
    },
@@ -820,7 +820,7 @@
     "en": "Good morning! Who is next?"
    },
    {
-    "speaker": "Sara",
+    "speaker": "Negar",
     "nl": "Ik. Mag ik een pond jonge kaas?",
     "en": "Me. May I have half a kilo of young cheese?"
    },
@@ -830,7 +830,7 @@
     "en": "Of course. Would you like to taste a little piece first?"
    },
    {
-    "speaker": "Sara",
+    "speaker": "Negar",
     "nl": "Ja, graag. Mmm, die is lekker.",
     "en": "Yes, please. Mmm, that is tasty."
    },
@@ -840,7 +840,7 @@
     "en": "It is a bit more than half a kilo. Is that all right?"
    },
    {
-    "speaker": "Sara",
+    "speaker": "Negar",
     "nl": "Ja, dat is goed.",
     "en": "Yes, that is fine."
    },
@@ -885,7 +885,7 @@
     "en": "No, thank you."
    },
    {
-    "speaker": "Sara",
+    "speaker": "Negar",
     "nl": "Waar is de fruitkraam? We zoeken appels en bananen.",
     "en": "Where is the fruit stall? We are looking for apples and bananas."
    },
@@ -895,7 +895,7 @@
     "en": "It is over there, next to the fish. The apples are on offer this week."
    },
    {
-    "speaker": "Sara",
+    "speaker": "Negar",
     "nl": "Fijn, dank u wel. Een prettige dag!",
     "en": "Great, thank you. Have a nice day!"
    }
@@ -903,7 +903,7 @@
   "questions": [
    {
     "id": "q1",
-    "question": "What does Sara buy first?",
+    "question": "What does Negar buy first?",
     "options": [
      "Eggs",
      "Young cheese",
@@ -1482,9 +1482,9 @@
    ],
    "prompt": "Give the present tense form of \"kopen\".",
    "verb": "kopen",
-   "subject": "Sara",
+   "subject": "Negar",
    "tense": "present",
-   "sentence": "Sara ___ appels.",
+   "sentence": "Negar ___ appels.",
    "answers": [
     "koopt"
    ]
@@ -2084,14 +2084,14 @@
    "tags": [
     "wordChoice"
    ],
-   "prompt": "Sara does not want anything else. Say her line.",
+   "prompt": "Negar does not want anything else. Say her line.",
    "lines": [
     {
      "speaker": "Verkoper",
      "nl": "Anders nog iets?"
     },
     {
-     "speaker": "Sara",
+     "speaker": "Negar",
      "nl": "___"
     },
     {

@@ -136,8 +136,8 @@
       "article": "de",
       "en": "training, study programme",
       "example": {
-        "nl": "Sara wil een opleiding volgen.",
-        "en": "Sara wants to follow a training programme."
+        "nl": "Negar wil een opleiding volgen.",
+        "en": "Negar wants to follow a training programme."
       },
       "plural": "opleidingen"
     },
@@ -545,8 +545,8 @@
       },
       "en": "to study",
       "example": {
-        "nl": "Sara heeft in Iran gestudeerd.",
-        "en": "Sara studied in Iran."
+        "nl": "Negar heeft in Iran gestudeerd.",
+        "en": "Negar studied in Iran."
       },
       "fa": "تحصیل کردن"
     },
@@ -1023,7 +1023,7 @@
       "id": "r-mail",
       "title": "Mail van Daan",
       "genre": "email",
-      "text": "Hoi Sara,\n\nMorgen ben ik er niet, omdat ik een opleiding van een dag volg. Kun jij de vergadering van tien uur voorbereiden? Het rooster en de taken staan in de bijlage. Vergeet niet om de beamer aan te zetten, want die doet er soms lang over.\n\nAls de klant belt, schrijf je zijn vraag op. Ik bel hem donderdag terug.\n\nIk heb nog één vraag. Heb je het verslag al afgemaakt? Ik moet het vrijdag inleveren en ik wil het eerst rustig lezen.\n\nAlvast bedankt! Ik neem donderdag iets lekkers voor je mee.\n\nGroet,\nDaan",
+      "text": "Hoi Negar,\n\nMorgen ben ik er niet, omdat ik een opleiding van een dag volg. Kun jij de vergadering van tien uur voorbereiden? Het rooster en de taken staan in de bijlage. Vergeet niet om de beamer aan te zetten, want die doet er soms lang over.\n\nAls de klant belt, schrijf je zijn vraag op. Ik bel hem donderdag terug.\n\nIk heb nog één vraag. Heb je het verslag al afgemaakt? Ik moet het vrijdag inleveren en ik wil het eerst rustig lezen.\n\nAlvast bedankt! Ik neem donderdag iets lekkers voor je mee.\n\nGroet,\nDaan",
       "questions": [
         {
           "id": "mq1",
@@ -1037,7 +1037,7 @@
         },
         {
           "id": "mq2",
-          "question": "What should Sara not forget to switch on?",
+          "question": "What should Negar not forget to switch on?",
           "options": [
             "The coffee machine",
             "The phone",
@@ -1047,7 +1047,7 @@
         },
         {
           "id": "mq3",
-          "question": "What does Sara do if the client calls?",
+          "question": "What does Negar do if the client calls?",
           "options": [
             "Writes down the question",
             "Cancels the meeting",
@@ -1526,7 +1526,7 @@
         "separable"
       ],
       "prompt": "Fill in the gap.",
-      "text": "Sara heeft haar laptop niet ___. (meenemen)",
+      "text": "Negar heeft haar laptop niet ___. (meenemen)",
       "gaps": [
         [
           "meegenomen"
@@ -1868,13 +1868,13 @@
         "perfectZijn",
         "participle"
       ],
-      "prompt": "Give the perfect form of \"slagen\" for \"Sara\".",
+      "prompt": "Give the perfect form of \"slagen\" for \"Negar\".",
       "verb": "slagen",
-      "subject": "Sara",
+      "subject": "Negar",
       "tense": "perfect",
       "answers": [
         "is geslaagd",
-        "Sara is geslaagd"
+        "Negar is geslaagd"
       ]
     },
     {
@@ -2335,7 +2335,7 @@
           "nl": "Ik begrijp dit formulier niet."
         },
         {
-          "speaker": "Sara",
+          "speaker": "Negar",
           "nl": "___"
         },
         {

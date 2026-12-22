@@ -191,8 +191,8 @@
       },
       "en": "to bake, fry",
       "example": {
-        "nl": "Sara heeft een taart gebakken.",
-        "en": "Sara baked a cake."
+        "nl": "Negar heeft een taart gebakken.",
+        "en": "Negar baked a cake."
       },
       "fa": "پختن"
     },
@@ -684,8 +684,8 @@
           "en": "We cleaned the kitchen."
         },
         {
-          "nl": "Sara heeft haar moeder gebeld.",
-          "en": "Sara rang her mother."
+          "nl": "Negar heeft haar moeder gebeld.",
+          "en": "Negar rang her mother."
         },
         {
           "nl": "Ze hebben een museum bezocht.",
@@ -723,15 +723,15 @@
   "dialogue": {
     "id": "d-main",
     "title": "Maandagochtend op het werk",
-    "setting": "Monday morning: Sara and their colleague Daan talk about the weekend over coffee.",
+    "setting": "Monday morning: Negar and their colleague Daan talk about the weekend over coffee.",
     "speakers": [
       {
         "name": "Daan",
-        "role": "Sara's colleague",
+        "role": "Negar's colleague",
         "voice": "male"
       },
       {
-        "name": "Sara",
+        "name": "Negar",
         "role": "office worker",
         "voice": "female"
       }
@@ -739,11 +739,11 @@
     "lines": [
       {
         "speaker": "Daan",
-        "nl": "Goedemorgen Sara! Heb je een leuk weekend gehad?",
-        "en": "Good morning, Sara! Did you have a nice weekend?"
+        "nl": "Goedemorgen Negar! Heb je een leuk weekend gehad?",
+        "en": "Good morning, Negar! Did you have a nice weekend?"
       },
       {
-        "speaker": "Sara",
+        "speaker": "Negar",
         "nl": "Ja, heel gezellig. En jij?",
         "en": "Yes, really nice. And you?"
       },
@@ -753,7 +753,7 @@
         "en": "Busy. I played a match on Saturday."
       },
       {
-        "speaker": "Sara",
+        "speaker": "Negar",
         "nl": "O, voetbal? Hebben jullie gewonnen?",
         "en": "Oh, football? Did you win?"
       },
@@ -763,7 +763,7 @@
         "en": "No, we lost three-nil."
       },
       {
-        "speaker": "Sara",
+        "speaker": "Negar",
         "nl": "Wat jammer! En zondag?",
         "en": "What a shame! And Sunday?"
       },
@@ -773,7 +773,7 @@
         "en": "On Sunday I slept in for a long time. After that I cleaned my house."
       },
       {
-        "speaker": "Sara",
+        "speaker": "Negar",
         "nl": "Dat klinkt niet spannend.",
         "en": "That doesn't sound exciting."
       },
@@ -783,7 +783,7 @@
         "en": "No, but now everything is tidy again. What did you do?"
       },
       {
-        "speaker": "Sara",
+        "speaker": "Negar",
         "nl": "Zaterdag heeft onze buurvrouw Marieke haar verjaardag gevierd.",
         "en": "On Saturday our neighbour Marieke celebrated her birthday."
       },
@@ -793,7 +793,7 @@
         "en": "Did you buy a present?"
       },
       {
-        "speaker": "Sara",
+        "speaker": "Negar",
         "nl": "Ik heb een taart gebakken. Ali heeft bloemen op de markt gekocht.",
         "en": "I baked a tart. Ali bought flowers at the market."
       },
@@ -803,7 +803,7 @@
         "en": "Lovely! Who else was there?"
       },
       {
-        "speaker": "Sara",
+        "speaker": "Negar",
         "nl": "Haar zus en een paar buren. Ik heb veel nieuwe mensen ontmoet.",
         "en": "Her sister and a few neighbours. I met lots of new people."
       },
@@ -813,7 +813,7 @@
         "en": "Did you speak Dutch?"
       },
       {
-        "speaker": "Sara",
+        "speaker": "Negar",
         "nl": "De hele avond! Marieke heeft over vroeger verteld en we hebben veel gelachen.",
         "en": "All evening! Marieke told stories about the old days and we laughed a lot."
       },
@@ -823,7 +823,7 @@
         "en": "Well done. And Sunday?"
       },
       {
-        "speaker": "Sara",
+        "speaker": "Negar",
         "nl": "Zondag heeft het geregend. We hebben niets gedaan, alleen een film gekeken.",
         "en": "It rained on Sunday. We did nothing, only watched a film."
       },
@@ -849,14 +849,14 @@
         "question": "Who bought flowers?",
         "options": [
           "Daan",
-          "Sara",
+          "Negar",
           "Ali"
         ],
         "correct": 2
       },
       {
         "id": "dq3",
-        "question": "What did Sara bring to the party?",
+        "question": "What did Negar bring to the party?",
         "options": [
           "Persian food",
           "A book",
@@ -881,7 +881,7 @@
       "id": "r-app",
       "title": "Een berichtje aan Mariekes zus",
       "genre": "message",
-      "text": "Hoi Els,\n\nWat jammer dat je zaterdag vroeg naar huis bent gegaan! Je hebt nog wat gemist. Na het eten hebben we in de tuin koffie gedronken. Sara heeft een heerlijke taart gebakken met appel en noten. Ik heb het recept gevraagd, maar ik heb het nog niet geprobeerd.\n\nAli heeft de hele avond in de keuken geholpen. Hij heeft zelfs de afwas gedaan! Dat heeft mijn man vroeger nooit gedaan. Daarna heeft Ali over hun land verteld. Ik heb veel vragen gesteld en veel geleerd.\n\nZondag heb ik lekker uitgeslapen en daarna de tuin opgeruimd. Het heeft een beetje geregend, maar dat vond ik niet erg. 's Avonds heb ik een boek gelezen.\n\nEn jij? Heb je goed geslapen na het feest? Heb je je sjaal al gevonden? Ik heb hem niet gezien.\n\nGroetjes,\nMarieke",
+      "text": "Hoi Els,\n\nWat jammer dat je zaterdag vroeg naar huis bent gegaan! Je hebt nog wat gemist. Na het eten hebben we in de tuin koffie gedronken. Negar heeft een heerlijke taart gebakken met appel en noten. Ik heb het recept gevraagd, maar ik heb het nog niet geprobeerd.\n\nAli heeft de hele avond in de keuken geholpen. Hij heeft zelfs de afwas gedaan! Dat heeft mijn man vroeger nooit gedaan. Daarna heeft Ali over hun land verteld. Ik heb veel vragen gesteld en veel geleerd.\n\nZondag heb ik lekker uitgeslapen en daarna de tuin opgeruimd. Het heeft een beetje geregend, maar dat vond ik niet erg. 's Avonds heb ik een boek gelezen.\n\nEn jij? Heb je goed geslapen na het feest? Heb je je sjaal al gevonden? Ik heb hem niet gezien.\n\nGroetjes,\nMarieke",
       "questions": [
         {
           "id": "rq1",
@@ -1111,7 +1111,7 @@
           "nl": "Heb je een leuk weekend gehad?"
         },
         {
-          "speaker": "Sara",
+          "speaker": "Negar",
           "nl": "___"
         },
         {
@@ -1400,13 +1400,13 @@
         "perfectHebben",
         "participle"
       ],
-      "prompt": "Give the perfect form of \"opruimen\" for \"Sara\".",
+      "prompt": "Give the perfect form of \"opruimen\" for \"Negar\".",
       "verb": "opruimen",
-      "subject": "Sara",
+      "subject": "Negar",
       "tense": "perfect",
       "answers": [
         "heeft opgeruimd",
-        "Sara heeft opgeruimd"
+        "Negar heeft opgeruimd"
       ]
     },
     {
@@ -1546,7 +1546,7 @@
         "participle"
       ],
       "prompt": "Fill in the gap.",
-      "text": "Sara heeft een taart ___. (bakken)",
+      "text": "Negar heeft een taart ___. (bakken)",
       "gaps": [
         [
           "gebakken"
@@ -1735,15 +1735,15 @@
         "gekocht.",
         "een",
         "heeft",
-        "Sara",
+        "Negar",
         "Marieke",
         "cadeau"
       ],
-      "en": "Sara bought a present for Marieke.",
+      "en": "Negar bought a present for Marieke.",
       "answers": [
-        "Sara heeft een cadeau voor Marieke gekocht.",
-        "Sara heeft voor Marieke een cadeau gekocht.",
-        "Voor Marieke heeft Sara een cadeau gekocht."
+        "Negar heeft een cadeau voor Marieke gekocht.",
+        "Negar heeft voor Marieke een cadeau gekocht.",
+        "Voor Marieke heeft Negar een cadeau gekocht."
       ]
     },
     {
@@ -2232,7 +2232,7 @@
           "nl": "Ik heb zaterdag gevoetbald."
         },
         {
-          "speaker": "Sara",
+          "speaker": "Negar",
           "nl": "___"
         },
         {
@@ -2311,7 +2311,7 @@
         "v2"
       ],
       "prompt": "Fill in the gap.",
-      "text": "Meestal ___ Ali op zaterdag, maar deze week heeft Sara gekookt. (koken)",
+      "text": "Meestal ___ Ali op zaterdag, maar deze week heeft Negar gekookt. (koken)",
       "gaps": [
         [
           "kookt"
@@ -2376,12 +2376,12 @@
         "reflexive"
       ],
       "prompt": "One part of this sentence is wrong. Type the correct sentence.",
-      "sentence": "Daan en Sara hebben zich goed vermaakt, maar ik heb zich verveeld.",
+      "sentence": "Daan en Negar hebben zich goed vermaakt, maar ik heb zich verveeld.",
       "wrong": "heb zich",
       "why": "Earlier grammar: the reflexive pronoun that goes with ik is me.",
       "answers": [
-        "Daan en Sara hebben zich goed vermaakt, maar ik heb me verveeld.",
-        "Daan en Sara hebben zich goed vermaakt, maar ik heb mij verveeld."
+        "Daan en Negar hebben zich goed vermaakt, maar ik heb me verveeld.",
+        "Daan en Negar hebben zich goed vermaakt, maar ik heb mij verveeld."
       ]
     },
     {

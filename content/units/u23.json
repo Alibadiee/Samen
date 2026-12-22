@@ -432,8 +432,8 @@
    "pos": "phrase",
    "en": "kind regards (formal closing)",
    "example": {
-    "nl": "Met vriendelijke groet, Sara Ahmadi",
-    "en": "Kind regards, Sara Ahmadi"
+    "nl": "Met vriendelijke groet, Negar Ahmadi",
+    "en": "Kind regards, Negar Ahmadi"
    }
   },
   {
@@ -642,10 +642,10 @@
  "dialogue": {
   "id": "d-main",
   "title": "Op zoek naar een nieuwe baan",
-  "setting": "Over coffee at work. Sara’s contract is ending and she asks her colleague Daan for advice.",
+  "setting": "Over coffee at work. Negar’s contract is ending and she asks her colleague Daan for advice.",
   "speakers": [
    {
-    "name": "Sara",
+    "name": "Negar",
     "role": "looking for a job",
     "voice": "female"
    },
@@ -658,11 +658,11 @@
   "lines": [
    {
     "speaker": "Daan",
-    "nl": "Je ziet er moe uit, Sara. Heb je slecht geslapen?",
-    "en": "You look tired, Sara. Did you sleep badly?"
+    "nl": "Je ziet er moe uit, Negar. Heb je slecht geslapen?",
+    "en": "You look tired, Negar. Did you sleep badly?"
    },
    {
-    "speaker": "Sara",
+    "speaker": "Negar",
     "nl": "Ja. Mijn contract loopt in mei af en ik heb nog niets gevonden.",
     "en": "Yes. My contract ends in May and I haven’t found anything yet."
    },
@@ -672,7 +672,7 @@
     "en": "Oh, how annoying. Have you started applying?"
    },
    {
-    "speaker": "Sara",
+    "speaker": "Negar",
     "nl": "Ik heb al vier brieven verstuurd, maar ik ben twee keer afgewezen.",
     "en": "I’ve already sent four letters, but I’ve been rejected twice."
    },
@@ -682,7 +682,7 @@
     "en": "That’s part of it. Last year I had to search for three months too."
    },
    {
-    "speaker": "Sara",
+    "speaker": "Negar",
     "nl": "Echt? Dat wist ik niet. Hoe heb je deze baan dan gevonden?",
     "en": "Really? I didn’t know that. So how did you find this job?"
    },
@@ -692,7 +692,7 @@
     "en": "Through an agency. At first I got a six-month contract."
    },
    {
-    "speaker": "Sara",
+    "speaker": "Negar",
     "nl": "Ik heb gisteren een mooie vacature gezien, voor een functie als planner.",
     "en": "Yesterday I saw a nice vacancy for a position as a planner."
    },
@@ -702,7 +702,7 @@
     "en": "Sounds good. Do you meet the requirements?"
    },
    {
-    "speaker": "Sara",
+    "speaker": "Negar",
     "nl": "Bijna. Ze vragen twee jaar ervaring en goede computervaardigheden.",
     "en": "Almost. They ask for two years’ experience and good computer skills."
    },
@@ -712,7 +712,7 @@
     "en": "You have those, don’t you? You’re very precise and you work independently."
    },
    {
-    "speaker": "Sara",
+    "speaker": "Negar",
     "nl": "Mijn Nederlands vind ik nog een probleem. Ik heb nooit een formele brief hoeven schrijven.",
     "en": "I still think my Dutch is a problem. I’ve never had to write a formal letter."
    },
@@ -722,7 +722,7 @@
     "en": "Don’t worry. Write a first version and let me check it."
    },
    {
-    "speaker": "Sara",
+    "speaker": "Negar",
     "nl": "Wat aardig! Ik stuur hem vanavond.",
     "en": "How kind! I’ll send it this evening."
    },
@@ -735,7 +735,7 @@
   "questions": [
    {
     "id": "q1",
-    "question": "Why is Sara looking for a job?",
+    "question": "Why is Negar looking for a job?",
     "options": [
      "Her contract ends in May",
      "She was dismissed",
@@ -884,11 +884,11 @@
    "id": "r-brief",
    "title": "Een sollicitatiebrief",
    "genre": "formal letter",
-   "text": "Geachte mevrouw Smit,\n\nNaar aanleiding van uw vacature op de website van Zorgthuis Utrecht solliciteer ik naar de functie van planner. De zorg voor oudere mensen vind ik belangrijk werk en ik lever daar graag een bijdrage aan.\n\nMomenteel werk ik drie dagen per week als administratief medewerker bij een klein bedrijf. Daar houd ik de agenda’s bij, beantwoord ik e-mails en help ik klanten aan de telefoon. Toen een collega lang ziek was, heb ik ook het rooster moeten maken. Dat vond ik leuk en het ging goed. Sindsdien help ik elke maand met de planning. Ik heb daarbij geleerd om duidelijk te overleggen en snel een oplossing te zoeken, ook als er iets onverwachts gebeurt.\n\nIn Iran heb ik economie gestudeerd en mijn diploma is in Nederland erkend. Ik werk nauwkeurig en zelfstandig, en ik blijf rustig als het druk is. Door een verhuizing heb ik daarna een nieuwe start moeten maken. Mijn Nederlands wordt steeds beter. Ik volg twee avonden per week een cursus en ik doe binnenkort examen op niveau B1.\n\nDe functie bij uw organisatie spreekt mij aan, omdat u aandacht heeft voor de cliënten en voor uw medewerkers. Ik zou graag van uw ervaren planners willen leren en ik denk dat ik goed in uw team pas.\n\nIk ben vanaf 1 mei beschikbaar en ik kan 28 tot 32 uur per week werken. Graag licht ik mijn sollicitatie toe in een persoonlijk gesprek. Mijn cv stuur ik als bijlage mee.\n\nIn afwachting van uw reactie.\n\nMet vriendelijke groet,\nSara Ahmadi",
+   "text": "Geachte mevrouw Smit,\n\nNaar aanleiding van uw vacature op de website van Zorgthuis Utrecht solliciteer ik naar de functie van planner. De zorg voor oudere mensen vind ik belangrijk werk en ik lever daar graag een bijdrage aan.\n\nMomenteel werk ik drie dagen per week als administratief medewerker bij een klein bedrijf. Daar houd ik de agenda’s bij, beantwoord ik e-mails en help ik klanten aan de telefoon. Toen een collega lang ziek was, heb ik ook het rooster moeten maken. Dat vond ik leuk en het ging goed. Sindsdien help ik elke maand met de planning. Ik heb daarbij geleerd om duidelijk te overleggen en snel een oplossing te zoeken, ook als er iets onverwachts gebeurt.\n\nIn Iran heb ik economie gestudeerd en mijn diploma is in Nederland erkend. Ik werk nauwkeurig en zelfstandig, en ik blijf rustig als het druk is. Door een verhuizing heb ik daarna een nieuwe start moeten maken. Mijn Nederlands wordt steeds beter. Ik volg twee avonden per week een cursus en ik doe binnenkort examen op niveau B1.\n\nDe functie bij uw organisatie spreekt mij aan, omdat u aandacht heeft voor de cliënten en voor uw medewerkers. Ik zou graag van uw ervaren planners willen leren en ik denk dat ik goed in uw team pas.\n\nIk ben vanaf 1 mei beschikbaar en ik kan 28 tot 32 uur per week werken. Graag licht ik mijn sollicitatie toe in een persoonlijk gesprek. Mijn cv stuur ik als bijlage mee.\n\nIn afwachting van uw reactie.\n\nMet vriendelijke groet,\nNegar Ahmadi",
    "questions": [
     {
      "id": "q1",
-     "question": "Which job does Sara apply for?",
+     "question": "Which job does Negar apply for?",
      "options": [
       "Planner",
       "Care worker",
@@ -898,7 +898,7 @@
     },
     {
      "id": "q2",
-     "question": "What did Sara have to do when a colleague was ill?",
+     "question": "What did Negar have to do when a colleague was ill?",
      "options": [
       "Make the schedule",
       "Visit clients",
@@ -977,7 +977,7 @@
     "Explain why you are suitable",
     "Close formally and say you would like an interview"
    ],
-   "modelAnswer": "Geachte mevrouw Smit,\n\nNaar aanleiding van uw vacature solliciteer ik naar de functie van planner. Ik heb vier jaar ervaring met administratief werk. In mijn vorige baan heb ik vaak snel een oplossing moeten zoeken, en daar ben ik goed in geworden. Ik werk nauwkeurig en zelfstandig en ik ben flexibel. Deze functie spreekt mij aan, omdat ik graag met mensen werk. Ik ben vanaf mei beschikbaar. Graag licht ik mijn sollicitatie toe in een gesprek.\n\nMet vriendelijke groet,\nSara Ahmadi",
+   "modelAnswer": "Geachte mevrouw Smit,\n\nNaar aanleiding van uw vacature solliciteer ik naar de functie van planner. Ik heb vier jaar ervaring met administratief werk. In mijn vorige baan heb ik vaak snel een oplossing moeten zoeken, en daar ben ik goed in geworden. Ik werk nauwkeurig en zelfstandig en ik ben flexibel. Deze functie spreekt mij aan, omdat ik graag met mensen werk. Ik ben vanaf mei beschikbaar. Graag licht ik mijn sollicitatie toe in een gesprek.\n\nMet vriendelijke groet,\nNegar Ahmadi",
    "targetTags": [
     "politeRegister",
     "perfectHebben"
@@ -1094,7 +1094,7 @@
      "nl": "Je kunt toch zelf een formele brief schrijven?"
     },
     {
-     "speaker": "Sara",
+     "speaker": "Negar",
      "nl": "___"
     },
     {
@@ -1217,7 +1217,7 @@
      "nl": "Heb je al een nieuwe baan?"
     },
     {
-     "speaker": "Sara",
+     "speaker": "Negar",
      "nl": "___"
     },
     {
@@ -1920,12 +1920,12 @@
     "Met",
     "vriendelijke",
     "groet,",
-    "Sara",
+    "Negar",
     "Ahmadi"
    ],
-   "en": "Kind regards, Sara Ahmadi",
+   "en": "Kind regards, Negar Ahmadi",
    "answers": [
-    "Met vriendelijke groet, Sara Ahmadi"
+    "Met vriendelijke groet, Negar Ahmadi"
    ]
   },
   {
@@ -1938,7 +1938,7 @@
    "prompt": "Ask formally when the interviews are.",
    "lines": [
     {
-     "speaker": "Sara",
+     "speaker": "Negar",
      "nl": "___"
     },
     {
@@ -2272,7 +2272,7 @@
   {
    "id": "les-1",
    "type": "dialogue",
-   "title": "Sara’s job hunt",
+   "title": "Negar’s job hunt",
    "estMinutes": 12,
    "steps": [
     "d-main",

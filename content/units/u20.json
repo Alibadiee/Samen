@@ -4,7 +4,7 @@
  "level": "A2.2",
  "title": "Plans and the future",
  "titleNl": "Plannen en de toekomst",
- "scenario": "At the end of the year Ali, Sara and Daan talk about plans: courses, exams, a new job, travel and good resolutions.",
+ "scenario": "At the end of the year Ali, Negar and Daan talk about plans: courses, exams, a new job, travel and good resolutions.",
  "canDo": [
   {
    "id": "cd-1",
@@ -726,21 +726,21 @@
  "dialogue": {
   "id": "d-main",
   "title": "Plans for the new year",
-  "setting": "It is the last working week of the year; Sara and Daan have coffee, and Ali joins them.",
+  "setting": "It is the last working week of the year; Negar and Daan have coffee, and Ali joins them.",
   "speakers": [
    {
-    "name": "Sara",
+    "name": "Negar",
     "role": "colleague",
     "voice": "female"
    },
    {
     "name": "Daan",
-    "role": "Sara's colleague",
+    "role": "Negar's colleague",
     "voice": "male"
    },
    {
     "name": "Ali",
-    "role": "Sara's husband",
+    "role": "Negar's husband",
     "voice": "male"
    }
   ],
@@ -751,7 +751,7 @@
     "en": "One more week and it's New Year already. Do you have any resolutions?"
    },
    {
-    "speaker": "Sara",
+    "speaker": "Negar",
     "nl": "Ja. Ik ga volgend jaar examen doen voor Nederlands.",
     "en": "Yes. I'm going to take a Dutch exam next year."
    },
@@ -761,7 +761,7 @@
     "en": "Great! When is that?"
    },
    {
-    "speaker": "Sara",
+    "speaker": "Negar",
     "nl": "In juni. Ik hoop dat ik in één keer slaag.",
     "en": "In June. I hope I pass first time."
    },
@@ -771,7 +771,7 @@
     "en": "I'm sure that will work out. You already speak very well."
    },
    {
-    "speaker": "Sara",
+    "speaker": "Negar",
     "nl": "Dank je. En jij? Wat ben jij van plan?",
     "en": "Thanks. And you? What are you planning?"
    },
@@ -781,7 +781,7 @@
     "en": "I think I'm going to quit smoking."
    },
    {
-    "speaker": "Sara",
+    "speaker": "Negar",
     "nl": "Dat heb je vorig jaar ook gezegd!",
     "en": "You said that last year too!"
    },
@@ -796,7 +796,7 @@
     "en": "Hi both. What are you talking about?"
    },
    {
-    "speaker": "Sara",
+    "speaker": "Negar",
     "nl": "Over onze plannen. Vertel jij eens wat jij wilt.",
     "en": "About our plans. You tell what you want."
    },
@@ -816,7 +816,7 @@
     "en": "Maybe. First we're going to save for a trip."
    },
    {
-    "speaker": "Sara",
+    "speaker": "Negar",
     "nl": "Over een paar jaar willen we misschien een koophuis.",
     "en": "In a few years we might want to buy a house."
    },
@@ -831,7 +831,7 @@
     "en": "Shall we look again next December to see what worked out?"
    },
    {
-    "speaker": "Sara",
+    "speaker": "Negar",
     "nl": "Afgesproken!",
     "en": "Deal!"
    }
@@ -839,7 +839,7 @@
   "questions": [
    {
     "id": "q1",
-    "question": "What is Sara going to do in June?",
+    "question": "What is Negar going to do in June?",
     "options": [
      "Move house",
      "Take a Dutch exam",
@@ -869,7 +869,7 @@
    },
    {
     "id": "q4",
-    "question": "What are Ali and Sara saving for first?",
+    "question": "What are Ali and Negar saving for first?",
     "options": [
      "A car",
      "A trip",
@@ -992,7 +992,7 @@
     "Say how you will keep it up",
     "Ask about your friend's plans"
    ],
-   "modelAnswer": "Hoi Nadia,\n\nLeuk dat je vraagt naar mijn plannen! Volgend jaar ga ik examen doen voor Nederlands. Ik hoop dat ik in één keer slaag. Daarna wil ik solliciteren als econoom. Ik ben ook van plan om meer te fietsen. Om dat vol te houden, ga ik samen met mijn buurvrouw. En jij? Wat ga jij doen? Zullen we elke week samen oefenen?\n\nGroetjes,\nSara",
+   "modelAnswer": "Hoi Nadia,\n\nLeuk dat je vraagt naar mijn plannen! Volgend jaar ga ik examen doen voor Nederlands. Ik hoop dat ik in één keer slaag. Daarna wil ik solliciteren als econoom. Ik ben ook van plan om meer te fietsen. Om dat vol te houden, ga ik samen met mijn buurvrouw. En jij? Wat ga jij doen? Zullen we elke week samen oefenen?\n\nGroetjes,\nNegar",
    "targetTags": [
     "gaanFuture",
     "subordinators",
@@ -2103,7 +2103,7 @@
      "nl": "Ik heb zo'n dorst."
     },
     {
-     "speaker": "Sara",
+     "speaker": "Negar",
      "nl": "___"
     },
     {
@@ -2130,7 +2130,7 @@
    "prompt": "Say the missing line.",
    "lines": [
     {
-     "speaker": "Sara",
+     "speaker": "Negar",
      "nl": "Morgen heb ik examen."
     },
     {
@@ -2138,7 +2138,7 @@
      "nl": "___"
     },
     {
-     "speaker": "Sara",
+     "speaker": "Negar",
      "nl": "Dank je wel!"
     }
    ],

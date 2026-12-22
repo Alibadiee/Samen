@@ -603,7 +603,7 @@
  "dialogue": {
   "id": "d-main",
   "title": "Het sollicitatiegesprek",
-  "setting": "Sara has an interview at Zorgthuis Utrecht for the planner job.",
+  "setting": "Negar has an interview at Zorgthuis Utrecht for the planner job.",
   "speakers": [
    {
     "name": "Mevrouw Smit",
@@ -611,7 +611,7 @@
     "voice": "female"
    },
    {
-    "name": "Sara",
+    "name": "Negar",
     "role": "candidate",
     "voice": "female"
    }
@@ -623,7 +623,7 @@
     "en": "Good morning, Mrs Ahmadi. Good to have you here. Could you tell me something about yourself?"
    },
    {
-    "speaker": "Sara",
+    "speaker": "Negar",
     "nl": "Natuurlijk. Ik heb in Iran economie gestudeerd en ik werk nu drie dagen per week als administratief medewerker.",
     "en": "Of course. I studied economics in Iran and I now work three days a week as an administrative assistant."
    },
@@ -633,7 +633,7 @@
     "en": "And why would you like to work for us?"
    },
    {
-    "speaker": "Sara",
+    "speaker": "Negar",
     "nl": "Ik vind de zorg belangrijk en ik zoek een nieuwe uitdaging. Bovendien zou ik graag willen doorgroeien.",
     "en": "I find care important and I’m looking for a new challenge. Also, I would like to advance."
    },
@@ -643,7 +643,7 @@
     "en": "What are your strong points?"
    },
    {
-    "speaker": "Sara",
+    "speaker": "Negar",
     "nl": "Ik werk nauwkeurig en ik blijf rustig. Toen een collega ziek was, heb ik het rooster gemaakt.",
     "en": "I work precisely and I stay calm. When a colleague was ill, I made the schedule."
    },
@@ -653,7 +653,7 @@
     "en": "And do you have a pitfall too?"
    },
    {
-    "speaker": "Sara",
+    "speaker": "Negar",
     "nl": "Soms wil ik te veel zelf doen. Tegenwoordig vraag ik eerder om hulp.",
     "en": "Sometimes I want to do too much myself. These days I ask for help sooner."
    },
@@ -663,7 +663,7 @@
     "en": "Suppose two staff are ill and a client is angry. What would you do?"
    },
    {
-    "speaker": "Sara",
+    "speaker": "Negar",
     "nl": "Ik zou eerst rustig naar de cliënt luisteren. Daarna zou ik met mijn leidinggevende overleggen.",
     "en": "First I would listen calmly to the client. Then I would consult my manager."
    },
@@ -673,7 +673,7 @@
     "en": "Good. Do call me je. Do you have any questions yourself?"
    },
    {
-    "speaker": "Sara",
+    "speaker": "Negar",
     "nl": "Ja. Hoe zou de eerste maand eruitzien?",
     "en": "Yes. What would the first month look like?"
    },
@@ -683,7 +683,7 @@
     "en": "A colleague will train you for two weeks. After that you do the planning yourself."
    },
    {
-    "speaker": "Sara",
+    "speaker": "Negar",
     "nl": "Dat klinkt goed. En zou ik soms thuis kunnen werken?",
     "en": "That sounds good. And could I sometimes work from home?"
    },
@@ -693,7 +693,7 @@
     "en": "After the probation period that is possible one day a week. You’ll hear from us next week."
    },
    {
-    "speaker": "Sara",
+    "speaker": "Negar",
     "nl": "Dank u wel voor het prettige gesprek. Ik ben benieuwd!",
     "en": "Thank you for the pleasant conversation. I’m keen to hear!"
    }
@@ -701,7 +701,7 @@
   "questions": [
    {
     "id": "q1",
-    "question": "What did Sara study?",
+    "question": "What did Negar study?",
     "options": [
      "Economics",
      "Nursing",
@@ -834,14 +834,14 @@
    "id": "r-mail",
    "title": "E-mail na het gesprek",
    "genre": "e-mail",
-   "text": "Onderwerp: Uw sollicitatie als planner\n\nBeste Sara,\n\nBedankt voor het prettige gesprek van vorige week. Wij hebben een goede indruk van je gekregen. Je was goed voorbereid en je gaf duidelijke voorbeelden. Vooral je antwoord over de boze cliënt vonden wij sterk.\n\nWe hebben met drie kandidaten gesproken. Na overleg met het team willen we je graag de functie van planner aanbieden. Gefeliciteerd!\n\nWe stellen het volgende voor. Je begint op maandag 3 mei en je werkt 28 uur per week. Het contract is voor een jaar, met een proeftijd van twee maanden. Het salaris is € 2.750 bruto per maand bij 36 uur, dus bij 28 uur is dat naar verhouding minder. Je krijgt reiskostenvergoeding en een gratis taalcursus.\n\nDe eerste twee weken word je ingewerkt door je nieuwe collega Fatima. Zij werkt al acht jaar bij ons en kent het systeem heel goed. Na de proeftijd mag je een dag per week thuiswerken.\n\nZou je ons vóór vrijdag kunnen laten weten of je het aanbod accepteert? Als je nog vragen hebt over de arbeidsvoorwaarden, kun je mij altijd bellen. Ik zou het leuk vinden om je snel in ons team te zien.\n\nStuur ons daarna ook een kopie van je diploma en je bankgegevens, zodat we het contract kunnen klaarmaken. Op je eerste werkdag word je om negen uur bij de balie verwacht. Dan krijg je een laptop en een korte rondleiding door het gebouw. Daarna drinken we samen koffie, zodat je alle collega’s kunt leren kennen. Neem die dag ook je identiteitsbewijs mee.\n\nMet vriendelijke groet,\nKarin Smit\nTeamleider planning, Zorgthuis Utrecht",
+   "text": "Onderwerp: Uw sollicitatie als planner\n\nBeste Negar,\n\nBedankt voor het prettige gesprek van vorige week. Wij hebben een goede indruk van je gekregen. Je was goed voorbereid en je gaf duidelijke voorbeelden. Vooral je antwoord over de boze cliënt vonden wij sterk.\n\nWe hebben met drie kandidaten gesproken. Na overleg met het team willen we je graag de functie van planner aanbieden. Gefeliciteerd!\n\nWe stellen het volgende voor. Je begint op maandag 3 mei en je werkt 28 uur per week. Het contract is voor een jaar, met een proeftijd van twee maanden. Het salaris is € 2.750 bruto per maand bij 36 uur, dus bij 28 uur is dat naar verhouding minder. Je krijgt reiskostenvergoeding en een gratis taalcursus.\n\nDe eerste twee weken word je ingewerkt door je nieuwe collega Fatima. Zij werkt al acht jaar bij ons en kent het systeem heel goed. Na de proeftijd mag je een dag per week thuiswerken.\n\nZou je ons vóór vrijdag kunnen laten weten of je het aanbod accepteert? Als je nog vragen hebt over de arbeidsvoorwaarden, kun je mij altijd bellen. Ik zou het leuk vinden om je snel in ons team te zien.\n\nStuur ons daarna ook een kopie van je diploma en je bankgegevens, zodat we het contract kunnen klaarmaken. Op je eerste werkdag word je om negen uur bij de balie verwacht. Dan krijg je een laptop en een korte rondleiding door het gebouw. Daarna drinken we samen koffie, zodat je alle collega’s kunt leren kennen. Neem die dag ook je identiteitsbewijs mee.\n\nMet vriendelijke groet,\nKarin Smit\nTeamleider planning, Zorgthuis Utrecht",
    "questions": [
     {
      "id": "q1",
      "question": "What is the result?",
      "options": [
-      "Sara is offered the job",
-      "Sara is rejected",
+      "Negar is offered the job",
+      "Negar is rejected",
       "There will be a second interview"
      ],
      "correct": 0
@@ -868,7 +868,7 @@
     },
     {
      "id": "q4",
-     "question": "What must Sara do before Friday?",
+     "question": "What must Negar do before Friday?",
      "options": [
       "Say whether she accepts",
       "Send her diploma",
@@ -923,7 +923,7 @@
     "Ask one polite question with zou",
     "Close formally"
    ],
-   "modelAnswer": "Beste mevrouw Smit,\n\nHartelijk dank voor uw e-mail. Ik ben heel blij met uw aanbod en ik neem het graag aan. Ik begin op maandag 3 mei. Ik heb nog een vraag over de taalcursus. Zou die cursus op een avond kunnen plaatsvinden? Dat zou voor mij het handigst zijn. De kopie van mijn diploma stuur ik u deze week.\n\nMet vriendelijke groet,\nSara Ahmadi",
+   "modelAnswer": "Beste mevrouw Smit,\n\nHartelijk dank voor uw e-mail. Ik ben heel blij met uw aanbod en ik neem het graag aan. Ik begin op maandag 3 mei. Ik heb nog een vraag over de taalcursus. Zou die cursus op een avond kunnen plaatsvinden? Dat zou voor mij het handigst zijn. De kopie van mijn diploma stuur ik u deze week.\n\nMet vriendelijke groet,\nNegar Ahmadi",
    "targetTags": [
     "conditional",
     "politeRegister"
@@ -1116,7 +1116,7 @@
      "nl": "Heb je nog vragen?"
     },
     {
-     "speaker": "Sara",
+     "speaker": "Negar",
      "nl": "___"
     },
     {
@@ -1177,7 +1177,7 @@
      "nl": "Een cliënt is boos. Wat zou u doen?"
     },
     {
-     "speaker": "Sara",
+     "speaker": "Negar",
      "nl": "___"
     },
     {
@@ -2097,7 +2097,7 @@
      "nl": "Hoe ziet uw ideale werkweek eruit?"
     },
     {
-     "speaker": "Sara",
+     "speaker": "Negar",
      "nl": "___"
     },
     {
@@ -2207,7 +2207,7 @@
   {
    "id": "les-1",
    "type": "dialogue",
-   "title": "Sara’s interview",
+   "title": "Negar’s interview",
    "estMinutes": 12,
    "steps": [
     "d-main",

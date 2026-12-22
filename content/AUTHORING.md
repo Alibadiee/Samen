@@ -104,6 +104,6 @@ Short, in English, Persian script allowed. Only where it helps, for example:
 | u31 | B1 | Current affairs and sustainability | modalParticles, passive, discourse |
 | u32 | B1 | Exam training (Staatsexamen NT2 I style) | mixed review of all tags; readings and writing in exam format |
 
-Recurring characters (use them so the course feels like one story): **Ali** and **Sara**, a married couple who
-moved to Utrecht; their neighbour **Marieke** (60s, friendly); Sara's colleague **Daan**; Ali's manager
+Recurring characters (use them so the course feels like one story): **Ali** and **Negar**, a married couple who
+moved to Utrecht; their neighbour **Marieke** (60s, friendly); Negar's colleague **Daan**; Ali's manager
 **mevrouw De Vries**; the GP **dokter Jansen**; shop and service staff as needed.

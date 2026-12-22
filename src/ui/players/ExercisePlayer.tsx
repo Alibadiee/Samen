@@ -26,7 +26,7 @@ interface Judged {
 }
 
 const OPEN_KINDS = new Set<Exercise['kind']>(['translate', 'transform', 'dialogueComplete', 'speakAnswer']);
-const SPEAKER_VOICE: Record<string, 'female' | 'male'> = { Sara: 'female', Marieke: 'female', 'mevrouw De Vries': 'female', Ali: 'male', Daan: 'male', 'dokter Jansen': 'male' };
+const SPEAKER_VOICE: Record<string, 'female' | 'male'> = { Negar: 'female', Marieke: 'female', 'mevrouw De Vries': 'female', Ali: 'male', Daan: 'male', 'dokter Jansen': 'male' };
 
 function judgeTyped(given: string, answers: string[], tags: GrammarTag[]): Judged {
   const r = checkAnswer(given, answers, tags);

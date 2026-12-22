@@ -74,7 +74,7 @@ describe('tonight’s session', () => {
 
   it('a card you did not know comes back once at the end', async () => {
     const { service, learning } = await setup();
-    const p = await service.createProfile('Sara', 'tulip');
+    const p = await service.createProfile('Negar', 'tulip');
     mount(ctxFor(service, learning, p), <SessionRunner minutes={10} />);
     await screen.findByText('Got it');
     const total = () => Number(/\/ (\d+)/.exec(screen.getByText(/\d+ \/ \d+/).textContent ?? '')?.[1]);
@@ -219,14 +219,14 @@ describe('co-op', () => {
   it('one laptop word duel: turns alternate, results saved for both learners', async () => {
     const { service, learning } = await setup();
     const ali = await service.createProfile('Ali', 'tulip');
-    const sara = await service.createProfile('Sara', 'tulip');
+    const negar = await service.createProfile('Negar', 'tulip');
     mount(ctxFor(service, learning, ali), <Coop />);
-    fireEvent.click(await screen.findByText('Play with Sara'));
+    fireEvent.click(await screen.findByText('Play with Negar'));
     let turns = 0;
     for (let guard = 0; guard < 100 && !screen.queryByText('Done'); guard++) {
       const ready = screen.queryByText(/is ready$/);
       if (ready) fireEvent.click(ready);
-      // Ali answers right, Sara types nonsense, so Ali wins.
+      // Ali answers right, Negar types nonsense, so Ali wins.
       const turnOf = screen.queryByText(/· Word duel/)?.textContent ?? '';
       const input = screen.queryByLabelText('Dutch') as HTMLInputElement | null;
       if (input && !input.disabled) {
@@ -245,7 +245,7 @@ describe('co-op', () => {
     expect(await screen.findByText('Ali wins! 🏆')).toBeTruthy();
     await waitFor(async () => {
       expect((await service.profileState(ali)).coopResults).toHaveLength(1);
-      expect((await service.profileState(sara)).coopResults).toHaveLength(1);
+      expect((await service.profileState(negar)).coopResults).toHaveLength(1);
     });
     const a = (await service.profileState(ali)).coopResults[0]!;
     expect(a.score).toBeGreaterThan(a.partnerScore);
@@ -259,9 +259,9 @@ describe('co-op', () => {
     await sa.pair({ url: 'https://test.supabase.co', key: 'k', code: 'c' });
     await sb.pair({ url: 'https://test.supabase.co', key: 'k', code: 'c' });
     const ali = await sa.createProfile('Ali', 'tulip');
-    const sara = await sb.createProfile('Sara', 'tulip');
+    const negar = await sb.createProfile('Negar', 'tulip');
     const A = mount(ctxFor(sa, new Learning(sa, UNITS), ali), <Coop />);
-    const B = mount(ctxFor(sb, new Learning(sb, UNITS), sara), <Coop />);
+    const B = mount(ctxFor(sb, new Learning(sb, UNITS), negar), <Coop />);
     const a = within(A.container);
     const b = within(B.container);
     fireEvent.click(await a.findByText('Start a game on two laptops'));
@@ -282,6 +282,6 @@ describe('co-op', () => {
     await play(b);
     expect(await a.findByText('A draw! 🤝', undefined, { timeout: 8000 })).toBeTruthy();
     expect(await b.findByText('A draw! 🤝', undefined, { timeout: 8000 })).toBeTruthy();
-    expect((await sa.profileState(ali)).coopResults[0]?.partnerProfileId).toBe(sara);
+    expect((await sa.profileState(ali)).coopResults[0]?.partnerProfileId).toBe(negar);
   }, 20_000);
 });

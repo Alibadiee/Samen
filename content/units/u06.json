@@ -563,7 +563,7 @@
    "id": "g-possessive",
    "tag": "possessive",
    "title": "My, your, his, her, our",
-   "explanation": "A possessive stands before a noun and says whose it is: *mijn* (my), *jouw/je* (your), *uw* (your, formal), *zijn* (his), *haar* (her), *ons/onze* (our), *jullie/je* (your, plural), *hun* (their).\n\nUse *je* when nothing is stressed: *Hoe gaat het met je moeder?* Use *jouw* for contrast: *Is dit jouw jas of mijn jas?*\n\nOnly *our* changes with the noun. Use *ons* before a singular *het*-word (*ons huis, ons kind*) and *onze* before *de*-words and all plurals (*onze dochter, onze ouders, onze huizen*).\n\nWith a name, Dutch can add -s (*Sara's broer, Mariekes hond*), but *van* is very common: *de broer van Sara*. Dutch has no suffix like Persian *-am/-at/-ash*; the possessive is a separate word in front.",
+   "explanation": "A possessive stands before a noun and says whose it is: *mijn* (my), *jouw/je* (your), *uw* (your, formal), *zijn* (his), *haar* (her), *ons/onze* (our), *jullie/je* (your, plural), *hun* (their).\n\nUse *je* when nothing is stressed: *Hoe gaat het met je moeder?* Use *jouw* for contrast: *Is dit jouw jas of mijn jas?*\n\nOnly *our* changes with the noun. Use *ons* before a singular *het*-word (*ons huis, ons kind*) and *onze* before *de*-words and all plurals (*onze dochter, onze ouders, onze huizen*).\n\nWith a name, Dutch can add -s (*Negars broer, Mariekes hond*), but *van* is very common: *de broer van Negar*. Dutch has no suffix like Persian *-am/-at/-ash*; the possessive is a separate word in front.",
    "examples": [
     {
      "nl": "Mijn ouders wonen in Iran.",
@@ -706,7 +706,7 @@
  "dialogue": {
   "id": "d-main",
   "title": "Foto’s bij de koffie",
-  "setting": "Marieke visits Ali and Sara and they look at family photos.",
+  "setting": "Marieke visits Ali and Negar and they look at family photos.",
   "speakers": [
    {
     "name": "Marieke",
@@ -714,13 +714,13 @@
     "voice": "female"
    },
    {
-    "name": "Sara",
+    "name": "Negar",
     "role": "Marieke’s neighbour",
     "voice": "female"
    },
    {
     "name": "Ali",
-    "role": "Sara’s husband",
+    "role": "Negar’s husband",
     "voice": "male"
    }
   ],
@@ -731,7 +731,7 @@
     "en": "What a nice photo! Is that your family?"
    },
    {
-    "speaker": "Sara",
+    "speaker": "Negar",
     "nl": "Ja, dat zijn mijn ouders en mijn broer.",
     "en": "Yes, those are my parents and my brother."
    },
@@ -741,7 +741,7 @@
     "en": "Do they live in the Netherlands?"
    },
    {
-    "speaker": "Sara",
+    "speaker": "Negar",
     "nl": "Nee, helaas niet. Ze wonen in Iran.",
     "en": "No, unfortunately not. They live in Iran."
    },
@@ -751,7 +751,7 @@
     "en": "That is far. Do you miss them?"
    },
    {
-    "speaker": "Sara",
+    "speaker": "Negar",
     "nl": "Ja, heel erg. Ik bel mijn moeder elke zondag.",
     "en": "Yes, very much. I call my mother every Sunday."
    },
@@ -761,7 +761,7 @@
     "en": "And who is that man with the glasses?"
    },
    {
-    "speaker": "Sara",
+    "speaker": "Negar",
     "nl": "Dat is mijn broer. Hij is niet getrouwd.",
     "en": "That is my brother. He is not married."
    },
@@ -786,7 +786,7 @@
     "en": "Do you have children yourselves?"
    },
    {
-    "speaker": "Sara",
+    "speaker": "Negar",
     "nl": "Nee, wij hebben nog geen kinderen.",
     "en": "No, we do not have children yet."
    },
@@ -801,7 +801,7 @@
     "en": "Do say je! I have two sons and four grandchildren."
    },
    {
-    "speaker": "Sara",
+    "speaker": "Negar",
     "nl": "Wonen jouw zoons in Utrecht?",
     "en": "Do your sons live in Utrecht?"
    },
@@ -816,7 +816,7 @@
     "en": "Come to my party on Saturday. Then you can see them."
    },
    {
-    "speaker": "Sara",
+    "speaker": "Negar",
     "nl": "Graag! Dat lijkt me heel gezellig.",
     "en": "With pleasure! That sounds lovely."
    }
@@ -824,7 +824,7 @@
   "questions": [
    {
     "id": "dq1",
-    "question": "Where do Sara’s parents live?",
+    "question": "Where do Negar’s parents live?",
     "options": [
      "In Utrecht",
      "In Iran",
@@ -837,7 +837,7 @@
     "question": "Who is the man with the glasses?",
     "options": [
      "Ali’s father",
-     "Sara’s brother",
+     "Negar’s brother",
      "Marieke’s son"
     ],
     "correct": 1
@@ -857,7 +857,7 @@
     "question": "Who does the little girl look like?",
     "options": [
      "Ali",
-     "Sara",
+     "Negar",
      "Marieke"
     ],
     "correct": 0
@@ -869,25 +869,25 @@
    "id": "r-email",
    "title": "Mijn familie",
    "genre": "email",
-   "text": "Beste Daan,\n\nJe vroeg naar mijn familie. Ik stuur je een foto. Wij zijn een groot gezin. Mijn vader heet Reza en hij is met pensioen. Mijn moeder, Mina, is nog niet met pensioen. Zij werkt op een school en ze is heel druk.\n\nIk heb een broer en een zus. Mijn broer is achtentwintig en hij is niet getrouwd. Hij studeert nog. Mijn zus is getrouwd en ze heeft een klein dochtertje. Het meisje heet Lina. Ze is twee jaar en ze is erg grappig.\n\nMijn oma woont bij mijn ouders in huis. Zij is al vijfentachtig, maar ze kan nog heel goed koken. Ik mis haar eten! Mijn opa is er niet meer.\n\nIn de zomer komen mijn ouders naar Nederland. Ze logeren drie weken bij ons. Dan kun je ze misschien zien. Heb jij ook broers of zussen?\n\nGroeten,\nSara",
+   "text": "Beste Daan,\n\nJe vroeg naar mijn familie. Ik stuur je een foto. Wij zijn een groot gezin. Mijn vader heet Reza en hij is met pensioen. Mijn moeder, Mina, is nog niet met pensioen. Zij werkt op een school en ze is heel druk.\n\nIk heb een broer en een zus. Mijn broer is achtentwintig en hij is niet getrouwd. Hij studeert nog. Mijn zus is getrouwd en ze heeft een klein dochtertje. Het meisje heet Lina. Ze is twee jaar en ze is erg grappig.\n\nMijn oma woont bij mijn ouders in huis. Zij is al vijfentachtig, maar ze kan nog heel goed koken. Ik mis haar eten! Mijn opa is er niet meer.\n\nIn de zomer komen mijn ouders naar Nederland. Ze logeren drie weken bij ons. Dan kun je ze misschien zien. Heb jij ook broers of zussen?\n\nGroeten,\nNegar",
    "questions": [
     {
      "id": "r-email-q1",
      "question": "Who is retired?",
      "options": [
       "Both parents",
-      "Sara’s mother",
-      "Sara’s father"
+      "Negar’s mother",
+      "Negar’s father"
      ],
      "correct": 2
     },
     {
      "id": "r-email-q2",
-     "question": "Where does Sara’s grandmother live?",
+     "question": "Where does Negar’s grandmother live?",
      "options": [
       "Alone",
-      "With Sara",
-      "With Sara’s parents"
+      "With Negar",
+      "With Negar’s parents"
      ],
      "correct": 2
     },
@@ -896,7 +896,7 @@
      "question": "What will happen in summer?",
      "options": [
       "Her sister gets married",
-      "Sara flies to Iran",
+      "Negar flies to Iran",
       "Her parents visit the Netherlands"
      ],
      "correct": 2
@@ -905,9 +905,9 @@
      "id": "r-email-q4",
      "question": "Which sentence is true?",
      "options": [
-      "Daan is Sara’s brother.",
-      "Sara’s brother is married.",
-      "Sara’s sister has a daughter."
+      "Daan is Negar’s brother.",
+      "Negar’s brother is married.",
+      "Negar’s sister has a daughter."
      ],
      "correct": 2
     }
@@ -1053,7 +1053,7 @@
     "Say what you will bring",
     "Ask one question about the party"
    ],
-   "modelAnswer": "Lieve Marieke,\n\nDank je wel voor je uitnodiging! Wij komen heel graag. Ik maak een lekker Iraans gerecht voor je feest. Komt je zoon uit Groningen ook? Tot zaterdag!\n\nGroetjes,\nSara",
+   "modelAnswer": "Lieve Marieke,\n\nDank je wel voor je uitnodiging! Wij komen heel graag. Ik maak een lekker Iraans gerecht voor je feest. Komt je zoon uit Groningen ook? Tot zaterdag!\n\nGroetjes,\nNegar",
    "targetTags": [
     "possessive",
     "adjEnding"
@@ -1802,11 +1802,11 @@
    "tags": [
     "possessive"
    ],
-   "prompt": "Replace \"van Sara\" with a possessive.",
-   "source": "De broer van Sara is jong.",
+   "prompt": "Replace \"van Negar\" with a possessive.",
+   "source": "De broer van Negar is jong.",
    "answers": [
     "Haar broer is jong.",
-    "Sara's broer is jong."
+    "Negars broer is jong."
    ]
   },
   {
@@ -1955,7 +1955,7 @@
    "question": "Marieke says: \"Mijn zoon en zijn vrouw komen.\" Whose wife is coming?",
    "options": [
     "Marieke’s wife",
-    "Sara’s wife",
+    "Negar’s wife",
     "The son’s wife"
    ],
    "correct": 2
@@ -2157,7 +2157,7 @@
      "nl": "Is dat jouw moeder op de foto?"
     },
     {
-     "speaker": "Sara",
+     "speaker": "Negar",
      "nl": "___"
     }
    ],
@@ -2237,7 +2237,7 @@
      "nl": "Hoe is je broer?"
     },
     {
-     "speaker": "Sara",
+     "speaker": "Negar",
      "nl": "___"
     }
    ],

@@ -114,10 +114,10 @@ describe('Supabase storage (supabase/setup.sql) through the real client', () => 
     const b = await SamenService.start(`sb-b-${Math.random()}`, opts);
     await a.pair({ url: URL_, key: TEST_KEY, code: sb.code.toLowerCase() });
     await b.pair({ url: URL_, key: TEST_KEY, code: sb.code });
-    const p = await a.createProfile('Sara', 'tulip');
+    const p = await a.createProfile('Negar', 'tulip');
     await a.syncNow();
     await b.syncNow();
-    expect((await b.profiles()).map((x) => x.displayName)).toEqual(['Sara']);
+    expect((await b.profiles()).map((x) => x.displayName)).toEqual(['Negar']);
     await a.changeSetting(p, 'dailyGoalMinutes', 30);
     await b.changeSetting(p, 'dailyGoalMinutes', 60);
     await a.syncNow();

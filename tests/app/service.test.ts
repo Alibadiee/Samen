@@ -54,13 +54,13 @@ describe('SamenService', () => {
   it('export then import into a fresh computer restores both profiles', async () => {
     const { a } = await pairOfComputers();
     await a.createProfile('Ali', 'tulip');
-    await a.createProfile('Sara', 'bike');
+    await a.createProfile('Negar', 'bike');
     const { json } = await a.exportBackup();
     const fresh = await SamenService.start(`svc-c-${Math.random()}`, { autoSyncMs: 0 });
     const { preview, events } = await fresh.previewBackup(json);
     expect(preview.profiles.every((p) => p.isNewProfile)).toBe(true);
     await fresh.importBackup(events, 'merge');
-    expect((await fresh.profiles()).map((p) => p.displayName).sort()).toEqual(['Ali', 'Sara']);
+    expect((await fresh.profiles()).map((p) => p.displayName).sort()).toEqual(['Ali', 'Negar']);
   });
 
   it('rejects invalid setting values before writing anything', async () => {
