@@ -14,7 +14,7 @@ export function lemmaLabel(l: LexemeEntry): string {
   return l.article ? `${l.article} ${l.lemma}` : l.lemma;
 }
 
-/** Google Chirp 3 HD voices. Main characters keep one voice through the whole course. */
+/** Google Chirp 3 HD voices, or `el:<voice id>` for ElevenLabs. Main characters keep one voice through the whole course. */
 const CAST: Record<string, string> = { Ali: 'Puck', Negar: 'Leda', Marieke: 'Gacrux', Daan: 'Achird', 'Dokter Jansen': 'Charon', 'De Vries': 'Vindemiatrix', Karin: 'Aoede' };
 const NARRATOR = { female: 'Kore', male: 'Orus' } as const;
 

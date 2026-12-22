@@ -1,12 +1,15 @@
 /**
- * Records the course with Google's Chirp 3 HD Dutch voices, once, as MP3 files in public/audio.
+ * Records the course once, as MP3 files in public/audio. The cast in src/content/spoken.ts decides the service:
+ * `el:<voice id>` is ElevenLabs, a plain name is a Google Chirp 3 HD voice.
  *
  *   npm run audio:record -- --dry-run              count what would be recorded (no key needed)
  *   npm run audio:record -- --samples              six sentences in several voices, to choose by ear (audio-samples/)
+ *   npm run audio:record -- --samples elevenlabs   the same, with the most used Dutch ElevenLabs voices
  *   npm run audio:record                           record everything that is missing, then drop recordings no longer used
  *   npm run audio:record -- --units u01,u02        only these units (nothing is dropped)
  *
- * Needs GOOGLE_TTS_KEY: a Google Cloud API key limited to the Cloud Text-to-Speech API. Safe to stop and run again.
+ * Google needs GOOGLE_TTS_KEY. ElevenLabs reads ELEVENLABS_API_KEY, or uses none when a network secret adds it (then
+ * also set NODE_USE_ENV_PROXY=1). See docs/AUDIO.md. Safe to stop and run again.
  */
 import { existsSync, mkdirSync, readdirSync, readFileSync, renameSync, rmSync, writeFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
@@ -14,6 +17,7 @@ import { fileURLToPath } from 'node:url';
 import type { Unit } from '../src/content/schema';
 import { castVoice, recordingId, spokenLines } from '../src/content/spoken';
 import { unitFiles } from './content-node';
+import { ElevenLabs, elevenText, isElevenLabs, PRICE_PER_1000 } from './elevenlabs';
 
 const root = fileURLToPath(new URL('..', import.meta.url));
 const outDir = join(root, 'public/audio');
@@ -21,8 +25,8 @@ const args = process.argv.slice(2);
 const flag = (n: string) => args.includes(`--${n}`);
 const value = (n: string) => (args.includes(`--${n}`) ? args[args.indexOf(`--${n}`) + 1] : undefined);
 
-/** Google gives 1,000,000 characters a month free for these voices; stop well before that unless told otherwise. */
-const MAX_CHARS = Number(value('max-chars') ?? 900_000);
+/** A brake on cost. The whole course is about 140,000; Google's free allowance is 1,000,000 a month. */
+const MAX_CHARS = Number(value('max-chars') ?? 200_000);
 const SLOW_RATE = 0.75;
 
 interface Job {
@@ -48,7 +52,10 @@ function collect(units: Unit[]): Map<string, Job> {
   return jobs;
 }
 
+const eleven = new ElevenLabs(process.env.ELEVENLABS_API_KEY);
+
 async function synthesize(key: string, text: string, voice: string, rate: number): Promise<Buffer> {
+  if (isElevenLabs(voice)) return eleven.synthesize(text, voice.slice(3), rate < 1);
   for (let attempt = 0; ; attempt++) {
     let res: Response;
     try {
@@ -95,11 +102,35 @@ const SAMPLES = [
 ];
 const SAMPLE_VOICES = ['Kore', 'Leda', 'Aoede', 'Gacrux', 'Puck', 'Charon', 'Orus', 'Achird'];
 
+/** Everyday lines with feeling in them, plus one plain sentence for judging pronunciation. */
+const FEELING_SAMPLES = [
+  '[cheerful] Goedemorgen, Negar! Heb je lekker geslapen?',
+  '[excited] Ik heb de baan! Echt waar, ik mag in maart beginnen!',
+  '[worried] O nee, er komt water uit het plafond. Bel jij de verhuurder?',
+  '[warm] Geeft niets, hoor. Iedereen maakt wel eens een foutje.',
+  'Mijn buurvrouw woont al dertig jaar in een smal huis aan de gracht in Utrecht.',
+];
+
+async function elevenLabsSamples() {
+  const dir = join(root, 'audio-samples/elevenlabs');
+  mkdirSync(dir, { recursive: true });
+  const voices = [];
+  for (const gender of ['female', 'male'] as const) {
+    for (const v of await eleven.dutchVoices(gender, 4)) {
+      writeFileSync(join(dir, `${v.voice_id}.mp3`), await eleven.synthesize(FEELING_SAMPLES.join('\n\n'), v.voice_id));
+      voices.push({ id: v.voice_id, name: v.name, gender, accent: v.accent });
+    }
+  }
+  writeFileSync(join(dir, 'voices.json'), `${JSON.stringify(voices, null, 1)}\n`);
+  console.log(`${voices.length} samples are in ${dir}`);
+}
+
 async function main() {
   const key = process.env.GOOGLE_TTS_KEY ?? '';
   const needKey = () => {
     if (!key) throw new Error('Set GOOGLE_TTS_KEY first. See docs/AUDIO.md.');
   };
+  if (value('samples') === 'elevenlabs') return elevenLabsSamples();
   if (flag('samples')) {
     needKey();
     const dir = join(root, 'audio-samples');
@@ -115,16 +146,20 @@ async function main() {
     .filter((u) => !only || only.includes(u.id));
   const jobs = collect(units);
   const todo = [...jobs.values()].filter((j) => !existsSync(fileOf(j.id)));
-  const chars = todo.reduce((n, j) => n + j.text.length, 0);
-  console.log(`${units.length} units, ${jobs.size} recordings, ${todo.length} still to make (${chars.toLocaleString('en')} characters).`);
+  const size = (j: Job) => (isElevenLabs(j.voice) ? elevenText(j.text, j.rate < 1) : j.text).length;
+  const count = (list: Job[]) => list.reduce((n, j) => n + size(j), 0);
+  const chars = count(todo);
+  const dollars = (count(todo.filter((j) => isElevenLabs(j.voice))) / 1000) * PRICE_PER_1000;
+  console.log(`${units.length} units, ${jobs.size} recordings, ${todo.length} still to make (${chars.toLocaleString('en')} characters${dollars ? `, about $${dollars.toFixed(2)} at ElevenLabs` : ''}).`);
   if (flag('dry-run')) return;
-  if (todo.length) needKey();
+  if (todo.some((j) => !isElevenLabs(j.voice))) needKey();
   if (chars > MAX_CHARS) throw new Error(`That is over the limit of ${MAX_CHARS} characters. Pass --max-chars to allow more.`);
 
   let done = 0;
   let failure: unknown;
   await Promise.all(
-    Array.from({ length: 6 }, async () => {
+    // ElevenLabs allows three requests at a time on pay as you go.
+    Array.from({ length: 3 }, async () => {
       for (let j = todo.shift(); j && !failure; j = todo.shift()) {
         try {
           const audio = await synthesize(key, j.text, j.voice, j.rate);
