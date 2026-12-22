@@ -595,7 +595,7 @@
   "dialogue": {
     "id": "d-main",
     "title": "Een verhuizing doorgeven",
-    "setting": "Sara has moved within the Netherlands and reports it at the municipality counter in Utrecht. She also asks about DigiD.",
+    "setting": "Negar has moved within the Netherlands and reports it at the municipality counter in Utrecht. She also asks about DigiD.",
     "speakers": [
       {
         "name": "Ambtenaar",
@@ -603,7 +603,7 @@
         "voice": "male"
       },
       {
-        "name": "Sara",
+        "name": "Negar",
         "role": "resident",
         "voice": "female"
       }
@@ -615,9 +615,9 @@
         "en": "Good morning. You have an appointment at ten?"
       },
       {
-        "speaker": "Sara",
-        "nl": "Ja, mijn naam is Sara Karimi. Ik wil mijn verhuizing doorgeven.",
-        "en": "Yes, my name is Sara Karimi. I want to report my move."
+        "speaker": "Negar",
+        "nl": "Ja, mijn naam is Negar Karimi. Ik wil mijn verhuizing doorgeven.",
+        "en": "Yes, my name is Negar Karimi. I want to report my move."
       },
       {
         "speaker": "Ambtenaar",
@@ -625,7 +625,7 @@
         "en": "Fine. May I see your ID?"
       },
       {
-        "speaker": "Sara",
+        "speaker": "Negar",
         "nl": "Natuurlijk. Hier is mijn verblijfsvergunning, en ook mijn paspoort.",
         "en": "Of course. Here is my residence permit, and also my passport."
       },
@@ -635,7 +635,7 @@
         "en": "Thank you. When did you move?"
       },
       {
-        "speaker": "Sara",
+        "speaker": "Negar",
         "nl": "Drie dagen geleden.",
         "en": "Three days ago."
       },
@@ -645,7 +645,7 @@
         "en": "Then you are in time. A move has to be reported within five days."
       },
       {
-        "speaker": "Sara",
+        "speaker": "Negar",
         "nl": "Gelukkig. Moet ik een formulier invullen?",
         "en": "Good. Do I have to fill in a form?"
       },
@@ -655,7 +655,7 @@
         "en": "Yes, this form. You only need to fill in your new address and the date."
       },
       {
-        "speaker": "Sara",
+        "speaker": "Negar",
         "nl": "Moet mijn man ook komen?",
         "en": "Does my husband have to come too?"
       },
@@ -665,7 +665,7 @@
         "en": "No, he doesn’t need to come. You can report the move for him too."
       },
       {
-        "speaker": "Sara",
+        "speaker": "Negar",
         "nl": "Fijn. Ik heb nog een vraag. Ik probeer met DigiD in te loggen, maar het lukt niet.",
         "en": "Good. I have another question. I am trying to log in with DigiD, but it doesn’t work."
       },
@@ -675,7 +675,7 @@
         "en": "Have you activated DigiD yet?"
       },
       {
-        "speaker": "Sara",
+        "speaker": "Negar",
         "nl": "Geactiveerd? Nee, ik denk het niet.",
         "en": "Activated? No, I don’t think so."
       },
@@ -685,7 +685,7 @@
         "en": "After the application, an activation code is sent by post. You have to enter it online."
       },
       {
-        "speaker": "Sara",
+        "speaker": "Negar",
         "nl": "O, die brief ligt nog op tafel!",
         "en": "Oh, that letter is still on the table!"
       },
@@ -695,7 +695,7 @@
         "en": "Then you know what to do. Would you please sign here?"
       },
       {
-        "speaker": "Sara",
+        "speaker": "Negar",
         "nl": "Ja hoor. Wordt de bevestiging ook per post gestuurd?",
         "en": "Sure. Is the confirmation sent by post too?"
       },
@@ -708,7 +708,7 @@
     "questions": [
       {
         "id": "dq1",
-        "question": "Why is Sara at the town hall?",
+        "question": "Why is Negar at the town hall?",
         "options": [
           "To report a move",
           "To get a passport",
@@ -874,7 +874,7 @@
         "Ask whether the letter has been sent",
         "Use u and close politely"
       ],
-      "modelAnswer": "Geachte heer, mevrouw, twee weken geleden heb ik een DigiD aangevraagd. Ik heb de brief met de activeringscode nog niet ontvangen. Daarom kan ik niet inloggen. Kunt u mij vertellen of de brief al is verstuurd? Mijn adres is Lindelaan 12 in Utrecht. Moet ik DigiD opnieuw aanvragen, of hoef ik alleen te wachten? Alvast bedankt voor uw hulp. Met vriendelijke groet, Sara Karimi",
+      "modelAnswer": "Geachte heer, mevrouw, twee weken geleden heb ik een DigiD aangevraagd. Ik heb de brief met de activeringscode nog niet ontvangen. Daarom kan ik niet inloggen. Kunt u mij vertellen of de brief al is verstuurd? Mijn adres is Lindelaan 12 in Utrecht. Moet ik DigiD opnieuw aanvragen, of hoef ik alleen te wachten? Alvast bedankt voor uw hulp. Met vriendelijke groet, Negar Karimi",
       "targetTags": [
         "politeRegister",
         "passive",
@@ -2047,7 +2047,7 @@
           "nl": "Waarmee kan ik u helpen?"
         },
         {
-          "speaker": "Sara",
+          "speaker": "Negar",
           "nl": "___"
         },
         {
@@ -2076,7 +2076,7 @@
       "hint": "No, it isn’t necessary.",
       "lines": [
         {
-          "speaker": "Sara",
+          "speaker": "Negar",
           "nl": "Moet mijn man ook komen?"
         },
         {
@@ -2104,7 +2104,7 @@
       "hint": "Ask when the confirmation comes.",
       "lines": [
         {
-          "speaker": "Sara",
+          "speaker": "Negar",
           "nl": "___"
         },
         {
@@ -2136,7 +2136,7 @@
           "nl": "___"
         },
         {
-          "speaker": "Sara",
+          "speaker": "Negar",
           "nl": "Ja, hier is mijn paspoort."
         }
       ],

@@ -2,6 +2,7 @@ import type { Unit } from '../content/schema';
 import { AnthropicLlm, CallBudget, createAnthropicClient, type AiUnavailableError, type MessagesParser } from './anthropicLlm';
 import type { ProviderConfig } from './keys';
 import { OfflineLlm, type LlmAdapter, type LlmTask } from './llm';
+import { loadRecordings, RecordedTts } from './recorded';
 import { AzureStt, AzureTts, browserAudioPlayer, NoStt, OpenAiStt, OpenAiTts, SilentTts, WebSpeechStt, WebSpeechTts, type AudioPlayer, type SttAdapter, type TtsAdapter } from './speech';
 
 export interface Adapters {
@@ -35,6 +36,11 @@ export async function buildAdapters(cfg: ProviderConfig, deps: AdapterDeps): Pro
   else if (cfg.tts === 'openai' && cfg.openai) tts = new OpenAiTts(cfg.openai.apiKey, player(), fetchFn);
   else if (cfg.tts === 'off') tts = new SilentTts();
   else tts = new WebSpeechTts();
+  // The course's own recordings come first; the chosen voice covers anything not recorded (free conversation).
+  if (cfg.tts !== 'off') {
+    const recordings = await loadRecordings(fetchFn);
+    if (recordings.size) tts = new RecordedTts(recordings, tts, player(), fetchFn);
+  }
   let stt: SttAdapter;
   if (cfg.stt === 'azure' && cfg.azure) stt = new AzureStt(cfg.azure, fetchFn);
   else if (cfg.stt === 'openai' && cfg.openai) stt = new OpenAiStt(cfg.openai.apiKey, fetchFn);

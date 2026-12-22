@@ -727,7 +727,7 @@
  "dialogue": {
   "id": "d-main",
   "title": "Een afspraak bij de tandarts",
-  "setting": "Ali calls the dental practice to make a check-up appointment for himself and Sara.",
+  "setting": "Ali calls the dental practice to make a check-up appointment for himself and Negar.",
   "speakers": [
    {
     "name": "Assistente",
@@ -854,7 +854,7 @@
     "options": [
      "The dentist is away",
      "Ali has to work",
-     "Sara is ill"
+     "Negar is ill"
     ],
     "correct": 1
    },
@@ -987,7 +987,7 @@
    "id": "r-app",
    "title": "Berichten over de kapper",
    "genre": "message",
-   "text": "Sara: Ali, ik ga vrijdag naar de kapper. Ga je mee? Ze hebben nog een plek om half drie en een plek om drie uur.\n\nAli: Ik kan vrijdag niet. Ik heb om twee uur een gesprek met mevrouw De Vries en ik weet niet hoe lang dat gaat duren.\n\nSara: En zaterdagochtend? De kapper is dan open van negen tot één uur.\n\nAli: Zaterdag is goed. Liever niet te vroeg. Kan het om elf uur?\n\nSara: Ik ga even bellen.\n\nSara: Om elf uur is bezet. Kwart over elf kan wel.\n\nAli: Prima! Ik zet het in mijn agenda.\n\nSara: En je vergeet de tandarts donderdag niet, hè? Kwart voor vier!\n\nAli: Nee, dat vergeet ik niet. Ik ga om drie uur van mijn werk weg.\n\nSara: Mooi. Zullen we na de tandarts samen boodschappen doen? En wat gaan we daarna eten?\n\nAli: Ik ga koken! Maar na de tandarts wil ik niets hards eten. Soep is goed.\n\nSara: Prima. Vergeet ook niet je moeder te bellen. Zij is zondag jarig.\n\nAli: O ja! Ik ga haar zondagochtend om tien uur bellen. In Iran is het dan al half twaalf.\n\nSara: Dan ga ik ook even met haar praten. Tot vanavond!",
+   "text": "Negar: Ali, ik ga vrijdag naar de kapper. Ga je mee? Ze hebben nog een plek om half drie en een plek om drie uur.\n\nAli: Ik kan vrijdag niet. Ik heb om twee uur een gesprek met mevrouw De Vries en ik weet niet hoe lang dat gaat duren.\n\nNegar: En zaterdagochtend? De kapper is dan open van negen tot één uur.\n\nAli: Zaterdag is goed. Liever niet te vroeg. Kan het om elf uur?\n\nNegar: Ik ga even bellen.\n\nNegar: Om elf uur is bezet. Kwart over elf kan wel.\n\nAli: Prima! Ik zet het in mijn agenda.\n\nNegar: En je vergeet de tandarts donderdag niet, hè? Kwart voor vier!\n\nAli: Nee, dat vergeet ik niet. Ik ga om drie uur van mijn werk weg.\n\nNegar: Mooi. Zullen we na de tandarts samen boodschappen doen? En wat gaan we daarna eten?\n\nAli: Ik ga koken! Maar na de tandarts wil ik niets hards eten. Soep is goed.\n\nNegar: Prima. Vergeet ook niet je moeder te bellen. Zij is zondag jarig.\n\nAli: O ja! Ik ga haar zondagochtend om tien uur bellen. In Iran is het dan al half twaalf.\n\nNegar: Dan ga ik ook even met haar praten. Tot vanavond!",
    "questions": [
     {
      "id": "r-app-q1",
@@ -1077,7 +1077,7 @@
     "Give a day and a time",
     "Ask if your friend can meet"
    ],
-   "modelAnswer": "Hoi Daan,\n\nVolgende week ga ik maandag naar de kapper en woensdag om half tien naar de tandarts. Donderdagavond ga ik niet werken. Kun je dan koffie drinken? Zullen we om half acht op het terras zitten?\n\nGroetjes,\nSara",
+   "modelAnswer": "Hoi Daan,\n\nVolgende week ga ik maandag naar de kapper en woensdag om half tien naar de tandarts. Donderdagavond ga ik niet werken. Kun je dan koffie drinken? Zullen we om half acht op het terras zitten?\n\nGroetjes,\nNegar",
    "targetTags": [
     "gaanFuture",
     "numbersTime"
@@ -1101,7 +1101,7 @@
     "partner": "Kapsalon Knip, met Iris.",
     "partnerEn": "Knip hair salon, this is Iris.",
     "expected": [
-     "Goedemorgen, u spreekt met Sara.",
+     "Goedemorgen, u spreekt met Negar.",
      "Goedemiddag, met Ali Karimi."
     ],
     "hintEn": "Greet and give your name."
@@ -1343,13 +1343,13 @@
     "politeRegister"
    ],
    "prompt": "Fill in the gap.",
-   "text": "Goedemorgen, u spreekt ___ Sara Karimi.",
+   "text": "Goedemorgen, u spreekt ___ Negar Karimi.",
    "gaps": [
     [
      "met"
     ]
    ],
-   "en": "Good morning, this is Sara Karimi."
+   "en": "Good morning, this is Negar Karimi."
   },
   {
    "id": "x13",
@@ -1589,9 +1589,9 @@
    ],
    "prompt": "Write the correct form of the verb.",
    "verb": "gaan",
-   "subject": "Sara",
+   "subject": "Negar",
    "tense": "present",
-   "sentence": "Sara ___ de kapper bellen.",
+   "sentence": "Negar ___ de kapper bellen.",
    "answers": [
     "gaat"
    ]
@@ -2007,7 +2007,7 @@
    "question": "How do many Dutch people answer their phone?",
    "options": [
     "With \"Wie ben je?\"",
-    "With their name: \"Met Sara.\"",
+    "With their name: \"Met Negar.\"",
     "With \"Ja?\" only"
    ],
    "correct": 1
@@ -2202,8 +2202,8 @@
      "nl": "___"
     },
     {
-     "speaker": "Sara",
-     "nl": "Sara Karimi, ik wil graag een afspraak."
+     "speaker": "Negar",
+     "nl": "Negar Karimi, ik wil graag een afspraak."
     }
    ],
    "gapIndex": 0,
@@ -2223,7 +2223,7 @@
    "prompt": "Complete the conversation.",
    "lines": [
     {
-     "speaker": "Sara",
+     "speaker": "Negar",
      "nl": "Kunt u dat herhalen?"
     },
     {

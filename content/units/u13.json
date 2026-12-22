@@ -627,10 +627,10 @@
   "dialogue": {
     "id": "d-main",
     "title": "Een vreemd woord op kantoor",
-    "setting": "Sara receives an email at work with words she does not know, and asks her colleague Daan.",
+    "setting": "Negar receives an email at work with words she does not know, and asks her colleague Daan.",
     "speakers": [
       {
-        "name": "Sara",
+        "name": "Negar",
         "role": "new employee",
         "voice": "female"
       },
@@ -642,7 +642,7 @@
     ],
     "lines": [
       {
-        "speaker": "Sara",
+        "speaker": "Negar",
         "nl": "Daan, heb je even? Ik heb een vraag over deze e-mail.",
         "en": "Daan, do you have a moment? I have a question about this email."
       },
@@ -652,7 +652,7 @@
         "en": "Sure. What is it?"
       },
       {
-        "speaker": "Sara",
+        "speaker": "Negar",
         "nl": "Hier staat vrijmibo. Weet jij wat dat betekent?",
         "en": "It says vrijmibo here. Do you know what that means?"
       },
@@ -662,7 +662,7 @@
         "en": "Oh, that is an abbreviation. It means Friday afternoon drinks."
       },
       {
-        "speaker": "Sara",
+        "speaker": "Negar",
         "nl": "Een borrel? Wat bedoel je precies?",
         "en": "A borrel? What exactly do you mean?"
       },
@@ -672,7 +672,7 @@
         "en": "Just having a drink with colleagues after work. There are snacks too."
       },
       {
-        "speaker": "Sara",
+        "speaker": "Negar",
         "nl": "Ah, duidelijk. En hoe spreek je dat woord uit?",
         "en": "Ah, clear. And how do you pronounce that word?"
       },
@@ -682,7 +682,7 @@
         "en": "Vrij-mi-bo. The stress is on vrij."
       },
       {
-        "speaker": "Sara",
+        "speaker": "Negar",
         "nl": "Dank je. Mag ik nog iets vragen? Wat betekent terugkoppelen?",
         "en": "Thanks. May I ask something else? What does terugkoppelen mean?"
       },
@@ -692,7 +692,7 @@
         "en": "It means that you tell later what the result is."
       },
       {
-        "speaker": "Sara",
+        "speaker": "Negar",
         "nl": "Dus ik moet mevrouw De Vries vertellen hoe het overleg was?",
         "en": "So I have to tell Ms De Vries how the meeting went?"
       },
@@ -702,7 +702,7 @@
         "en": "Exactly. A short message is enough."
       },
       {
-        "speaker": "Sara",
+        "speaker": "Negar",
         "nl": "Kun je dat misschien herhalen? Je praat een beetje snel.",
         "en": "Could you maybe repeat that? You talk a bit fast."
       },
@@ -712,7 +712,7 @@
         "en": "Sorry! I said: send her a short message."
       },
       {
-        "speaker": "Sara",
+        "speaker": "Negar",
         "nl": "Oké, nu snap ik het. Nederlands op kantoor is soms lastig.",
         "en": "Okay, now I get it. Dutch at the office is sometimes tricky."
       },
@@ -745,7 +745,7 @@
       },
       {
         "id": "dq3",
-        "question": "Why does Sara ask Daan to repeat?",
+        "question": "Why does Negar ask Daan to repeat?",
         "options": [
           "The office is noisy",
           "He speaks a bit fast",
@@ -755,7 +755,7 @@
       },
       {
         "id": "dq4",
-        "question": "What should Sara send to Ms De Vries?",
+        "question": "What should Negar send to Ms De Vries?",
         "options": [
           "A short message",
           "A long report",
@@ -770,7 +770,7 @@
       "id": "r-email",
       "title": "Welkom in het team",
       "genre": "email",
-      "text": "Beste Sara,\n\nFijn dat je bij ons team werkt! In deze e-mail leg ik een paar woorden uit die we op kantoor vaak gebruiken.\n\nVrijmibo: dit is de vrijdagmiddagborrel. Om vijf uur drinken we samen iets in de kantine. Je bent niet verplicht om te komen, maar het is wel gezellig.\n\nStand-up: een kort overleg van tien minuten. We staan daarbij, zodat het niet te lang duurt. Iedereen vertelt wat hij of zij die dag gaat doen.\n\nZiekmelden: ben je ziek? Bel dan voor negen uur naar mevrouw De Vries. Een e-mail of een appje is niet genoeg.\n\nVrije dagen: wil je op vakantie? Vraag je vrije dagen dan minstens twee weken van tevoren aan in het systeem.\n\nWeet je niet wat iets betekent? Vraag het gerust. Niemand vindt dat raar. Ik werk hier al vier jaar en ik moet soms ook woorden opzoeken! In de bijlage vind je een lijst met afkortingen.\n\nIk zie je maandag bij de stand-up. Dan leg ik ook uit hoe het koffieapparaat werkt.\n\nGroetjes,\nDaan",
+      "text": "Beste Negar,\n\nFijn dat je bij ons team werkt! In deze e-mail leg ik een paar woorden uit die we op kantoor vaak gebruiken.\n\nVrijmibo: dit is de vrijdagmiddagborrel. Om vijf uur drinken we samen iets in de kantine. Je bent niet verplicht om te komen, maar het is wel gezellig.\n\nStand-up: een kort overleg van tien minuten. We staan daarbij, zodat het niet te lang duurt. Iedereen vertelt wat hij of zij die dag gaat doen.\n\nZiekmelden: ben je ziek? Bel dan voor negen uur naar mevrouw De Vries. Een e-mail of een appje is niet genoeg.\n\nVrije dagen: wil je op vakantie? Vraag je vrije dagen dan minstens twee weken van tevoren aan in het systeem.\n\nWeet je niet wat iets betekent? Vraag het gerust. Niemand vindt dat raar. Ik werk hier al vier jaar en ik moet soms ook woorden opzoeken! In de bijlage vind je een lijst met afkortingen.\n\nIk zie je maandag bij de stand-up. Dan leg ik ook uit hoe het koffieapparaat werkt.\n\nGroetjes,\nDaan",
       "questions": [
         {
           "id": "rq1",
@@ -794,7 +794,7 @@
         },
         {
           "id": "rq3",
-          "question": "How should Sara report that she is ill?",
+          "question": "How should Negar report that she is ill?",
           "options": [
             "Send an email",
             "Send a text",
@@ -878,7 +878,7 @@
         "Ask what \"kliko\" means, using an indirect question",
         "Ask what you have to do on Thursday"
       ],
-      "modelAnswer": "Hoi Marieke, bedankt voor je briefje! Ik heb een vraag. Weet je wat het woord kliko betekent? Ik kan het niet goed begrijpen. En kun je uitleggen wat ik donderdag moet doen? Moet ik iets buitenzetten? Alvast bedankt! Groetjes, Sara",
+      "modelAnswer": "Hoi Marieke, bedankt voor je briefje! Ik heb een vraag. Weet je wat het woord kliko betekent? Ik kan het niet goed begrijpen. En kun je uitleggen wat ik donderdag moet doen? Moet ik iets buitenzetten? Alvast bedankt! Groetjes, Negar",
       "targetTags": [
         "questions",
         "indirectSpeech"
@@ -2018,7 +2018,7 @@
       "hint": "May I ask something?",
       "lines": [
         {
-          "speaker": "Sara",
+          "speaker": "Negar",
           "nl": "___"
         },
         {
@@ -2047,7 +2047,7 @@
       "hint": "Daan explains a meaning.",
       "lines": [
         {
-          "speaker": "Sara",
+          "speaker": "Negar",
           "nl": "___"
         },
         {
@@ -2080,7 +2080,7 @@
           "nl": "De vergadering is om kwart voor drie in kamer twaalf."
         },
         {
-          "speaker": "Sara",
+          "speaker": "Negar",
           "nl": "___"
         },
         {
@@ -2109,7 +2109,7 @@
       "hint": "Ask about pronunciation.",
       "lines": [
         {
-          "speaker": "Sara",
+          "speaker": "Negar",
           "nl": "___"
         },
         {

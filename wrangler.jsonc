@@ -1,0 +1,10 @@
+{
+  // Lets Cloudflare Workers Builds publish the built app. There is no server code, only the files in dist.
+  "name": "samen",
+  "compatibility_date": "2026-12-17",
+  // Builds the app itself, so publishing also works when Cloudflare has no build command set.
+  "build": { "command": "npm run build" },
+  "assets": { "directory": "./dist" },
+  // Cloudflare publishes a test address for every branch with `wrangler preview`, which refuses to run without this block.
+  "previews": {}
+}

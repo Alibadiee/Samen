@@ -75,15 +75,20 @@ export function Placement() {
   }
 
   return (
-    <section className="stack">
-      <div className="between">
-        <h1>Placement test</h1>
-        <span className="small muted">
+    <section className="stack runner">
+      <div className="runner-top">
+        <button type="button" onClick={() => go({ name: 'home' })}>
+          Stop
+        </button>
+        <ProgressBar value={session.answered / session.total} label="Placement progress" />
+        <span className="count small muted">
           {session.answered + 1} / {session.total}
         </span>
       </div>
-      <ProgressBar value={session.answered / session.total} label="Placement progress" />
-      <div key={session.answered}>
+      <div className="runner-title">
+        <h1>Placement test</h1>
+      </div>
+      <div key={session.answered} className="step">
         <ExercisePlayer
           exercise={item.exercise}
           test

@@ -4,7 +4,7 @@
  "level": "A1.2",
  "title": "Meeting people",
  "titleNl": "Kennismaken",
- "scenario": "Ali and Sara have just moved to Utrecht and meet their neighbour Marieke.",
+ "scenario": "Ali and Negar have just moved to Utrecht and meet their neighbour Marieke.",
  "canDo": [
   {
    "id": "cd-1",
@@ -47,8 +47,8 @@
    "en": "name",
    "fa": "نام",
    "example": {
-    "nl": "Mijn naam is Sara.",
-    "en": "My name is Sara."
+    "nl": "Mijn naam is Negar.",
+    "en": "My name is Negar."
    }
   },
   {
@@ -320,8 +320,8 @@
    "en": "to work",
    "fa": "کار کردن",
    "example": {
-    "nl": "Sara werkt bij een bank.",
-    "en": "Sara works at a bank."
+    "nl": "Negar werkt bij een bank.",
+    "en": "Negar works at a bank."
    }
   },
   {
@@ -486,8 +486,8 @@
    "en": "married",
    "fa": "متأهل",
    "example": {
-    "nl": "Ali en Sara zijn getrouwd.",
-    "en": "Ali and Sara are married."
+    "nl": "Ali en Negar zijn getrouwd.",
+    "en": "Ali and Negar are married."
    }
   },
   {
@@ -690,8 +690,8 @@
      "en": "Where do you live?"
     },
     {
-     "nl": "Sara heeft een drukke baan.",
-     "en": "Sara has a busy job."
+     "nl": "Negar heeft een drukke baan.",
+     "en": "Negar has a busy job."
     },
     {
      "nl": "Wij zijn getrouwd.",
@@ -740,8 +740,8 @@
      "en": "Today I am at home."
     },
     {
-     "nl": "Waar werkt Sara?",
-     "en": "Where does Sara work?"
+     "nl": "Waar werkt Negar?",
+     "en": "Where does Negar work?"
     },
     {
      "nl": "Spreekt u Engels?",
@@ -784,7 +784,7 @@
     "voice": "male"
    },
    {
-    "name": "Sara",
+    "name": "Negar",
     "role": "new neighbour",
     "voice": "female"
    }
@@ -807,11 +807,11 @@
    },
    {
     "speaker": "Ali",
-    "nl": "Dank u wel. En dit is mijn vrouw, Sara.",
-    "en": "Thank you. And this is my wife, Sara."
+    "nl": "Dank u wel. En dit is mijn vrouw, Negar.",
+    "en": "Thank you. And this is my wife, Negar."
    },
    {
-    "speaker": "Sara",
+    "speaker": "Negar",
     "nl": "Hallo, Marieke. Leuk je te ontmoeten.",
     "en": "Hello, Marieke. Nice to meet you."
    },
@@ -821,7 +821,7 @@
     "en": "Where do you come from?"
    },
    {
-    "speaker": "Sara",
+    "speaker": "Negar",
     "nl": "Wij komen uit Iran. Sinds mei wonen we in Utrecht.",
     "en": "We come from Iran. We have lived in Utrecht since May."
    },
@@ -846,7 +846,7 @@
     "en": "I am an engineer. I work in Amersfoort."
    },
    {
-    "speaker": "Sara",
+    "speaker": "Negar",
     "nl": "En ik werk bij een bank in Utrecht. Werk jij ook?",
     "en": "And I work at a bank in Utrecht. Do you work too?"
    },
@@ -856,7 +856,7 @@
     "en": "No, I no longer work. I was a nurse. Now I have a lot of time."
    },
    {
-    "speaker": "Sara",
+    "speaker": "Negar",
     "nl": "Heb je zin in een kopje thee?",
     "en": "Would you like a cup of tea?"
    },
@@ -884,7 +884,7 @@
    },
    {
     "id": "q2",
-    "question": "Since when have Ali and Sara lived in Utrecht?",
+    "question": "Since when have Ali and Negar lived in Utrecht?",
     "options": [
      "Since March",
      "Since last week",
@@ -1020,7 +1020,7 @@
     "Your work or what you do",
     "Say whether you will come on Saturday"
    ],
-   "modelAnswer": "Beste Marieke,\n\nDank je wel voor je brief. Ik ben Sara en mijn man heet Ali. Wij komen uit Iran en sinds mei wonen we in Utrecht. Ik werk bij een bank en Ali is ingenieur. We leren samen Nederlands. Zaterdag komen we graag koffie drinken!\n\nGroetjes,\nSara",
+   "modelAnswer": "Beste Marieke,\n\nDank je wel voor je brief. Ik ben Negar en mijn man heet Ali. Wij komen uit Iran en sinds mei wonen we in Utrecht. Ik werk bij een bank en Ali is ingenieur. We leren samen Nederlands. Zaterdag komen we graag koffie drinken!\n\nGroetjes,\nNegar",
    "targetTags": [
     "presentTense",
     "v2",
@@ -1044,7 +1044,7 @@
     "partner": "Hoi! Ik ben Daan. En jij?",
     "partnerEn": "Hi! I am Daan. And you?",
     "expected": [
-     "Hoi Daan, ik ben Sara. Aangenaam.",
+     "Hoi Daan, ik ben Negar. Aangenaam.",
      "Ik heet Ali. Leuk je te ontmoeten."
     ],
     "hintEn": "Give your name and say nice to meet you."
@@ -1305,13 +1305,13 @@
     "presentTense"
    ],
    "prompt": "Fill in the gap.",
-   "text": "Sara ___ bij een bank. (werken)",
+   "text": "Negar ___ bij een bank. (werken)",
    "gaps": [
     [
      "werkt"
     ]
    ],
-   "en": "Sara works at a bank."
+   "en": "Negar works at a bank."
   },
   {
    "id": "x14",
@@ -1353,13 +1353,13 @@
     "zijnHebben"
    ],
    "prompt": "Fill in the gap.",
-   "text": "Ali en Sara ___ getrouwd.",
+   "text": "Ali en Negar ___ getrouwd.",
    "gaps": [
     [
      "zijn"
     ]
    ],
-   "en": "Ali and Sara are married."
+   "en": "Ali and Negar are married."
   },
   {
    "id": "x17",
@@ -1484,7 +1484,7 @@
    ],
    "prompt": "Give the present tense form of \"hebben\".",
    "verb": "hebben",
-   "subject": "zij (Sara)",
+   "subject": "zij (Negar)",
    "tense": "present",
    "sentence": "Zij ___ een drukke baan.",
    "answers": [
@@ -2018,11 +2018,11 @@
     "zijnHebben"
    ],
    "prompt": "Translate into Dutch.",
-   "en": "This is my wife, Sara.",
+   "en": "This is my wife, Negar.",
    "answers": [
-    "Dit is mijn vrouw, Sara.",
-    "Dit is mijn vrouw Sara.",
-    "Dit is Sara, mijn vrouw."
+    "Dit is mijn vrouw, Negar.",
+    "Dit is mijn vrouw Negar.",
+    "Dit is Negar, mijn vrouw."
    ]
   },
   {
@@ -2062,14 +2062,14 @@
    "tags": [
     "presentTense"
    ],
-   "prompt": "Sara comes from Iran. Say her line.",
+   "prompt": "Negar comes from Iran. Say her line.",
    "lines": [
     {
      "speaker": "Daan",
      "nl": "Waar kom je vandaan?"
     },
     {
-     "speaker": "Sara",
+     "speaker": "Negar",
      "nl": "___"
     },
     {
@@ -2192,8 +2192,8 @@
    "questionEn": "What is your name?",
    "answers": [
     "Ik heet Ali.",
-    "Ik heet Sara.",
-    "Mijn naam is Sara."
+    "Ik heet Negar.",
+    "Mijn naam is Negar."
    ]
   },
   {

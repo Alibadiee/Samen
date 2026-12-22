@@ -5,7 +5,8 @@ import { foldProfile, listProfiles, type ProfileState } from '../core/fold';
 import { uuidv7 } from '../core/ids';
 import { LocalStore } from '../store/localStore';
 import { SyncEngine, type SyncReport } from '../sync/engine';
-import type { Relay } from '../sync/relay';
+import { hasAccess, RelayError, type AccessRelay, type ConnectedDevice, type Relay } from '../sync/relay';
+import { connectLink, deviceLabel, newDeviceToken, type ConnectInvite } from '../sync/connect';
 import { normaliseSupabaseUrl, SupabaseRelay, type SupabaseConfig } from '../sync/supabaseRelay';
 
 export class ConflictPendingError extends Error {
@@ -13,6 +14,9 @@ export class ConflictPendingError extends Error {
     super(`"${field}" was changed on two computers. Choose which value to keep first.`);
   }
 }
+
+/** Same as in setup.sql. Counted on this computer's clock, which may differ from the server's. */
+const INVITE_MS = 15 * 60_000;
 
 export interface ServiceOptions {
   /** Build a relay from saved pairing details. Tests inject a fake. */
@@ -66,28 +70,106 @@ export class SamenService {
     }
   }
 
+  private ownAccess = false;
+
+  /** Swap the shared sync code for this computer's own token, so it can be switched off separately. Older setups keep the code. */
+  private async useOwnAccess() {
+    if (this.ownAccess) return;
+    const cfg = await this.pairing();
+    if (!cfg) return;
+    const relay = this.makeRelay(cfg);
+    if (!hasAccess(relay)) return void (this.ownAccess = true);
+    const { device } = await relay.ping();
+    if (device === null) {
+      const token = newDeviceToken();
+      await relay.register(token, deviceLabel());
+      const own = { ...cfg, code: token, home: cfg.home ?? cfg.code };
+      await this.store.setMeta('relay', own);
+      this.connect(own);
+    }
+    this.ownAccess = true;
+  }
+
+  private async pairing(): Promise<SupabaseConfig | null> {
+    const cfg = await this.store.getMeta('relay');
+    return cfg?.key ? { ...cfg, key: cfg.key } : null;
+  }
+
+  private async access(): Promise<{ relay: AccessRelay; cfg: SupabaseConfig }> {
+    const cfg = await this.pairing();
+    const relay = cfg && this.makeRelay(cfg);
+    if (!cfg || !relay || !hasAccess(relay)) throw new RelayError('This computer is not connected yet.', false);
+    return { relay, cfg };
+  }
+
+  /** A one-time link (and short code) that connects another computer. */
+  async inviteComputer(appUrl: string): Promise<{ url: string; words: string; expires: number }> {
+    const { relay, cfg } = await this.access();
+    const i = await relay.invite();
+    return { url: connectLink(appUrl, { url: cfg.url, key: cfg.key, invite: i.link }), words: i.words, expires: Date.now() + INVITE_MS };
+  }
+
+  /** The address that opens Samen connected on any computer. Null when this computer never had the sync code. */
+  async privateAddress(appUrl: string): Promise<string | null> {
+    const cfg = await this.pairing();
+    return cfg?.home ? connectLink(appUrl, { url: cfg.url, key: cfg.key, invite: cfg.home, permanent: true }) : null;
+  }
+
+  /** Connect this computer with an invitation from the other one, or with the private address. */
+  async acceptInvite(input: ConnectInvite): Promise<void> {
+    if (this.isPaired) throw new RelayError('This computer is already connected.', false);
+    if (input.permanent) return void (await this.pair({ url: input.url, key: input.key, code: input.invite }));
+    const base = { url: normaliseSupabaseUrl(input.url), key: input.key.trim() };
+    const token = newDeviceToken();
+    const relay = this.makeRelay({ ...base, code: token });
+    if (!hasAccess(relay) || !(await relay.redeem(input.invite, token, deviceLabel()))) {
+      throw new RelayError('This link or code has expired or was already used. Make a new one on the other computer.', false);
+    }
+    const cfg = { ...base, code: token };
+    await this.store.setMeta('relay', cfg);
+    this.ownAccess = true;
+    this.connect(cfg);
+    await this.syncNow();
+    this.emit();
+  }
+
+  async connectedComputers(): Promise<ConnectedDevice[]> {
+    return (await this.access()).relay.devices();
+  }
+
+  async disconnectComputer(id: string): Promise<void> {
+    await (await this.access()).relay.disconnect(id);
+  }
+
   get isPaired() {
     return !!this.engine;
   }
 
   /** A relay for co-op games on two laptops, when this computer is paired. */
   async coopRelay(): Promise<Relay | null> {
-    const cfg = await this.store.getMeta('relay');
-    return cfg?.key ? this.makeRelay({ ...cfg, key: cfg.key }) : null;
+    const cfg = await this.pairing();
+    return cfg ? this.makeRelay(cfg) : null;
   }
 
   /** Check Supabase answers with this key and code before saving them. */
   async pair(input: SupabaseConfig): Promise<{ folderName: string }> {
-    const cfg: SupabaseConfig = { url: normaliseSupabaseUrl(input.url), key: input.key.trim(), code: input.code.trim().toUpperCase() };
+    const code = input.code.trim().toUpperCase();
+    const cfg: SupabaseConfig = { url: normaliseSupabaseUrl(input.url), key: input.key.trim(), code, home: code };
     const relay = this.makeRelay(cfg);
     const r = await relay.ping();
     await this.store.setMeta('relay', cfg);
+    this.ownAccess = false;
     this.connect(cfg);
     await this.syncNow();
     return { folderName: r.folderName };
   }
 
   async unpair() {
+    // Also remove this computer from the list. If that fails (offline), it can be removed on the other computer.
+    await this.connectedComputers()
+      .then((all) => all.find((d) => d.current))
+      .then((d) => d && this.disconnectComputer(d.id))
+      .catch(() => {});
     await this.store.setMeta('relay', null);
     if (this.timer) clearInterval(this.timer);
     this.timer = null;
@@ -105,6 +187,8 @@ export class SamenService {
     this.syncing = (async () => {
       try {
         this.lastReport = await engine.sync();
+        // Best effort: until it works, the shared code keeps working.
+        if (this.lastReport.status !== 'offline') await this.useOwnAccess().catch(() => {});
         this.emit();
         return this.lastReport;
       } finally {

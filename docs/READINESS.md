@@ -2,6 +2,9 @@
 
 Date: 2026-12-21. Code: `main` of the private Samen repository.
 
+**Update 2026-12-22:** connect links, a token per computer and recorded voices were added after this report (ADR 0009, AUDIO.md).
+Still to verify live: `setup.sql` re-run in the real Supabase project, and the recordings themselves, which are not made yet.
+
 ## Summary
 All four milestones of the approved plan are implemented and tested. The app runs fully offline with no keys: course,
 spaced repetition, rule-based marking, placement, reports, streaks, co-op and backups. Three things have only been
@@ -22,7 +25,7 @@ API, and Azure/OpenAI speech. Each has a fallback, so none of them blocks using 
 | CI (GitHub Actions) | Runs all of the above on every push |
 
 E2E scenarios: first run and navigation; a session that earns XP which survives reload; placement test with no
-feedback; backup download and restore on a fresh browser; two computers syncing through the real `supabase/setup.sql` in Postgres (Sara's
+feedback; backup download and restore on a fresh browser; two computers syncing through the real `supabase/setup.sql` in Postgres (Negar's
 progress appears on Ali's computer); a wrong sync code; two tabs (second takes over, first steps aside); offline after
 the first visit.
 
@@ -35,7 +38,7 @@ and on two laptops.
 | --- | --- |
 | A. Architecture, schemas, sync | Done. Event log with HLC, conflicts as choices, Supabase sync, snapshots, weekly backups, self-repair, migrations, read-only on newer data |
 | B. Curriculum, SRS, AI | Done. 32 units / 1,280 words / 2,332 exercises; FSRS with leech handling; planner; rule checker; adaptive placement; readiness; Claude adapters with structured outputs and offline fallback; Azure/OpenAI/Web Speech adapters; encrypted key store |
-| C. Gamified and co-op UI | Done. Today, session, course map, lessons, unit tests, placement, report with radar, trouble spots, six co-op modes on one or two laptops, settings, keys, sync, backups, conflict centre; audio playback, recording and recognition |
+| C. Gamified and co-op UI | Done. Tonight, session, canal street (course map), lessons, unit tests, placement, progress report with radar, trouble words, six co-op modes on one or two laptops, settings, keys, sync, backups, conflict centre; audio playback, recording and recognition |
 | D. Verification and docs | Done. E2E, UX/state audit (fixes below), one-tab lock, offline PWA, CI, setup/sync/BYOK/handoff guides, this report |
 
 Fixed during the final audit: double clicks could record an answer or review twice; leaving a session early lost its
@@ -67,7 +70,7 @@ number; a content error taught "Ik sta op om zeven uur" (acceptable Dutch) as a 
    Project URL, publishable key and sync code.
 2. **Ali, about 10 minutes:** host the app with [SETUP.md](SETUP.md), Option A (Cloudflare Pages), or run it locally
    (Option B).
-3. Pair both computers, add Ali and Sara, take the placement test on each.
+3. Pair both computers, add Ali and Negar, take the placement test on each.
 4. Optional: add an Anthropic key (and Azure Speech for pronunciation scores) with [BYOK.md](BYOK.md); set a spend
    limit in the provider's console. The first evening with keys confirms the "not yet verified" items above. If
    anything there fails, the app falls back on its own; tell Claude what the note said.

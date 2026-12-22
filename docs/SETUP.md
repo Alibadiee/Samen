@@ -9,12 +9,14 @@ Samen is a static website: the built files in `dist/` are all there is. Your pro
 stays in each browser and in your Supabase project. Someone else opening the website sees an empty
 app and cannot reach your data (they don't have the sync code).
 
-### Option A (recommended): Cloudflare Pages, free
-1. Sign in at <https://dash.cloudflare.com> (free account). **Workers & Pages** > **Create** > **Pages** >
-   **Connect to Git**, and pick the private `Samen` repository.
-2. Build settings: framework preset **None**, build command `npm run build`, output directory `dist`.
-   Under *Environment variables* add `NODE_VERSION` = `22`.
-3. **Save and Deploy.** You get an address like `https://samen-xyz.pages.dev`. Every push to `main` redeploys.
+### Option A (recommended): Cloudflare, free
+1. Sign in at <https://dash.cloudflare.com> (free account). **Workers & Pages** > **Create** > import the private
+   `Samen` repository from Git. Keep the project name `samen`; it must match `wrangler.jsonc`.
+2. Build command `npm run build`. Leave the deploy command as Cloudflare fills it in (`npx wrangler deploy`).
+   Optional: under *Build variables* add `VITE_SUPABASE_URL` and `VITE_SUPABASE_KEY` (the Project URL and the
+   publishable key, never the secret key). Then the first computer needs only the sync code, and others can type a short
+   code instead of opening the link.
+3. Deploy. You get an address ending in `workers.dev`. Every push to `main` redeploys.
 4. Optional: to hide the site from everyone else, add **Cloudflare Access** (Zero Trust, free for small teams) with a
    rule that only your two email addresses may open it.
 
@@ -36,30 +38,27 @@ Follow [SUPABASE-SETUP.md](SUPABASE-SETUP.md). You end up with a Project URL, a 
 
 ## 3. Each computer
 
-**Ali's computer**
-1. Open the app address in Chrome or Edge (best Dutch voices and speech recognition). Optional: install it
-   (address bar > *Install Samen*) so it opens like an app and works offline.
-2. *Who is learning tonight?* > type **Ali** > **Add**.
-3. **Settings** > **Sync**: paste the Project URL, publishable key and sync code > **Pair this computer**.
-4. **Today** > **Take the test** (placement, 15 to 20 minutes), or skip it and start at unit 1.
+**The first computer**
+1. Open the app address in Chrome or Edge. Optional: install it (address bar > *Install Samen*) so it opens like an app
+   and works offline.
+2. *Who are you?* > type your name > **Add**.
+3. **Settings** > **Connection**: fill in the values from Supabase > **Pair this computer**.
+4. **Tonight** > **Take the test** (placement, 15 to 20 minutes), or skip it and start at unit 1.
 
-**Sara's computer**
-1. Open the same app address.
-2. If Sara has used Samen before (or you are restoring): on the first screen open
-   *Already learning on another computer, or restoring?*, pair with the same three values, and her learner
-   appears. Otherwise add **Sara** as a new learner and pair under **Settings** > **Sync**.
-3. Placement test, then tonight's session.
-
-Sara never signs in anywhere. Her progress goes from her browser to the Supabase project, and from there to Ali's
-computer.
+**The second computer**
+1. On the first computer: **Settings** > **Connection** > **Copy the address** (your private address). Open it on the other
+   computer and bookmark it on both. To send access by email or chat, use **Make a connect link** instead: it works once, and
+   the other computer presses **Connect**.
+2. Samen connects and asks *Who are you?* Nobody signs in.
+3. Pick your name, or add yourself as a new learner. Then the placement test and tonight's session.
 
 ## An evening with Samen
-1. **Today** shows the streak, minutes, and tonight's plan. Pick 20, 30, 45 or 60 minutes and press
+1. **Tonight** shows the house you are working on, tonight's plan and your week together. Pick 20, 30, 45 or 60 minutes and press
    **Start tonight's session**: reviews first, then new words, then your weak points.
 2. At the end it offers the next lesson. Lessons mix the unit's conversation, grammar, reading, exercises, writing and
    roleplay. Each unit ends with a unit test (70% passes; it gives XP and a bonus).
 3. **Play together** for a co-op game, on one laptop (take turns) or two (one starts a game and reads out the code).
-4. **Where am I?** for the radar, known words and B1 readiness. With a Claude key, *Write my monthly review* gives a
+4. **Words** lists every word you have reached and how well you know it. **Our street** is the course: pick any house to see its lessons. **Progress** has the radar, known words and B1 readiness. With a Claude key, *Write my monthly review* gives a
    longer written review.
 
 ## Backups

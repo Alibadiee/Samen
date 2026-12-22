@@ -759,7 +759,7 @@
  "dialogue": {
   "id": "d-main",
   "title": "Bij de huisarts",
-  "setting": "Sara visits dokter Jansen because she has had a cough and a fever for a week.",
+  "setting": "Negar visits dokter Jansen because she has had a cough and a fever for a week.",
   "speakers": [
    {
     "name": "Dokter Jansen",
@@ -767,7 +767,7 @@
     "voice": "male"
    },
    {
-    "name": "Sara",
+    "name": "Negar",
     "role": "patient",
     "voice": "female"
    }
@@ -779,7 +779,7 @@
     "en": "Good morning, Mrs Karimi. Please take a seat."
    },
    {
-    "speaker": "Sara",
+    "speaker": "Negar",
     "nl": "Goedemorgen, dokter.",
     "en": "Good morning, doctor."
    },
@@ -789,7 +789,7 @@
     "en": "What can I do for you?"
    },
    {
-    "speaker": "Sara",
+    "speaker": "Negar",
     "nl": "Ik voel me al een week niet goed. Ik moet veel hoesten.",
     "en": "I have not felt well for a week. I have to cough a lot."
    },
@@ -799,7 +799,7 @@
     "en": "Do you also have a fever?"
    },
    {
-    "speaker": "Sara",
+    "speaker": "Negar",
     "nl": "Ja, gisteren was het negenendertig graden.",
     "en": "Yes, yesterday it was thirty-nine degrees."
    },
@@ -809,7 +809,7 @@
     "en": "And do you have pain? In your throat or on your chest?"
    },
    {
-    "speaker": "Sara",
+    "speaker": "Negar",
     "nl": "Mijn keel doet pijn. Slikken is lastig.",
     "en": "My throat hurts. Swallowing is difficult."
    },
@@ -819,7 +819,7 @@
     "en": "Are you also short of breath?"
    },
    {
-    "speaker": "Sara",
+    "speaker": "Negar",
     "nl": "Alleen als ik de trap op loop.",
     "en": "Only when I climb the stairs."
    },
@@ -834,7 +834,7 @@
     "en": "Breathe calmly in and out. Good. You can get dressed again."
    },
    {
-    "speaker": "Sara",
+    "speaker": "Negar",
     "nl": "Wat denkt u? Is het ernstig?",
     "en": "What do you think? Is it serious?"
    },
@@ -844,7 +844,7 @@
     "en": "No, your lungs sound fine. It is probably the flu."
    },
    {
-    "speaker": "Sara",
+    "speaker": "Negar",
     "nl": "Moet ik antibiotica nemen?",
     "en": "Do I have to take antibiotics?"
    },
@@ -854,7 +854,7 @@
     "en": "No, that is not necessary. You must drink a lot and rest well."
    },
    {
-    "speaker": "Sara",
+    "speaker": "Negar",
     "nl": "Mag ik morgen werken?",
     "en": "May I work tomorrow?"
    },
@@ -869,7 +869,7 @@
     "en": "Still a fever next week? Then you must come back."
    },
    {
-    "speaker": "Sara",
+    "speaker": "Negar",
     "nl": "Dank u wel, dokter.",
     "en": "Thank you, doctor."
    }
@@ -877,7 +877,7 @@
   "questions": [
    {
     "id": "dq1",
-    "question": "How long has Sara felt ill?",
+    "question": "How long has Negar felt ill?",
     "options": [
      "A week",
      "Since yesterday",
@@ -1018,13 +1018,13 @@
   },
   {
    "id": "r-sick",
-   "title": "Sara meldt zich ziek",
+   "title": "Negar meldt zich ziek",
    "genre": "email",
-   "text": "Beste Daan,\n\nIk wil me even ziek melden. Gisteren was ik bij de huisarts. Ik heb griep. Ik voel me heel moe, ik heb koorts en mijn keel doet pijn.\n\nVan de dokter moet ik rusten en veel drinken. Ik mag deze week niet naar kantoor komen. Ik hoef geen medicijnen te gebruiken, alleen paracetamol tegen de koorts.\n\nKun jij de vergadering van woensdag voor mij doen? De papieren liggen op mijn bureau. Heb je vragen? Stuur me een bericht, maar bel liever niet. Ik slaap veel.\n\nIk denk dat ik maandag weer kan werken. Ik laat het je vrijdag weten. Dan kunnen we de planning maken.\n\nIk heb ook een e-mail aan mevrouw De Vries gestuurd. Zij weet dus dat ik thuis ben. Ali zorgt goed voor mij: hij maakt soep en haalt paracetamol bij de apotheek. Onze buurvrouw Marieke komt vanmiddag ook even kijken.\n\nVrijdag moet ik de dokter bellen als ik nog koorts heb. Ik hoop dat dat niet nodig is. Volgende week wil ik weer gewoon werken, want thuis zitten is saai!\n\nAlvast bedankt voor je hulp!\n\nGroetjes,\nSara",
+   "text": "Beste Daan,\n\nIk wil me even ziek melden. Gisteren was ik bij de huisarts. Ik heb griep. Ik voel me heel moe, ik heb koorts en mijn keel doet pijn.\n\nVan de dokter moet ik rusten en veel drinken. Ik mag deze week niet naar kantoor komen. Ik hoef geen medicijnen te gebruiken, alleen paracetamol tegen de koorts.\n\nKun jij de vergadering van woensdag voor mij doen? De papieren liggen op mijn bureau. Heb je vragen? Stuur me een bericht, maar bel liever niet. Ik slaap veel.\n\nIk denk dat ik maandag weer kan werken. Ik laat het je vrijdag weten. Dan kunnen we de planning maken.\n\nIk heb ook een e-mail aan mevrouw De Vries gestuurd. Zij weet dus dat ik thuis ben. Ali zorgt goed voor mij: hij maakt soep en haalt paracetamol bij de apotheek. Onze buurvrouw Marieke komt vanmiddag ook even kijken.\n\nVrijdag moet ik de dokter bellen als ik nog koorts heb. Ik hoop dat dat niet nodig is. Volgende week wil ik weer gewoon werken, want thuis zitten is saai!\n\nAlvast bedankt voor je hulp!\n\nGroetjes,\nNegar",
    "questions": [
     {
      "id": "r-sick-q1",
-     "question": "Why does Sara write?",
+     "question": "Why does Negar write?",
      "options": [
       "To cancel a dentist appointment",
       "To ask for holiday",
@@ -1135,7 +1135,7 @@
     "Say one thing your friend does not have to do",
     "Wish them well"
    ],
-   "modelAnswer": "Hoi Marieke,\n\nHoe voel je je nu? Je moet veel thee drinken en vroeg naar bed gaan. Je hoeft zaterdag niet te koken, ik breng soep. Beterschap!\n\nGroetjes,\nSara",
+   "modelAnswer": "Hoi Marieke,\n\nHoe voel je je nu? Je moet veel thee drinken en vroeg naar bed gaan. Je hoeft zaterdag niet te koken, ik breng soep. Beterschap!\n\nGroetjes,\nNegar",
    "targetTags": [
     "reflexive",
     "modalInf"
@@ -1376,13 +1376,13 @@
     "pronouns"
    ],
    "prompt": "Fill in the gap.",
-   "text": "Ali heeft koorts. Sara belt de dokter voor ___.",
+   "text": "Ali heeft koorts. Negar belt de dokter voor ___.",
    "gaps": [
     [
      "hem"
     ]
    ],
-   "en": "Ali has a fever. Sara calls the doctor for him."
+   "en": "Ali has a fever. Negar calls the doctor for him."
   },
   {
    "id": "x11",
@@ -1946,11 +1946,11 @@
     "reflexive"
    ],
    "prompt": "One part is wrong. Correct the sentence.",
-   "sentence": "Sara voelt haar ziek.",
+   "sentence": "Negar voelt haar ziek.",
    "wrong": "haar",
    "why": "After a third person subject use zich.",
    "answers": [
-    "Sara voelt zich ziek."
+    "Negar voelt zich ziek."
    ]
   },
   {
@@ -2264,7 +2264,7 @@
    "prompt": "Complete the conversation.",
    "lines": [
     {
-     "speaker": "Sara",
+     "speaker": "Negar",
      "nl": "Moet ik thuisblijven?"
     },
     {
@@ -2293,7 +2293,7 @@
      "nl": "___"
     },
     {
-     "speaker": "Sara",
+     "speaker": "Negar",
      "nl": "Sinds maandag."
     }
    ],

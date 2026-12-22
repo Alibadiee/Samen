@@ -100,7 +100,7 @@ describe('Claude adapter (recorded responses)', () => {
     expect(await ai.hint({ prompt: 'Fill in', given: '', accepted: ['woon'], tags: ['presentTense'] })).toMatch(/verb form/);
     const ev = await ai.evaluateAnswer({ question: 'Waar woon je?', given: 'In Delft, al drie jaar.', models: ['Ik woon in Delft.'], tags: [], learner });
     expect(ev.score).toBe(1);
-    await ai.monthlyReview({ learnerName: 'Sara', stats: '20 days', errorTags: { inversion: 5 }, learner });
+    await ai.monthlyReview({ learnerName: 'Negar', stats: '20 days', errorTags: { inversion: 5 }, learner });
     expect(requests.map((r) => r.model)).toEqual([MODELS.hint, MODELS.evaluate, MODELS.review]);
     expect(requests.map((r) => r.model)).toEqual(['claude-haiku-5-5', 'claude-sonnet-5-5', 'claude-opus-5-5']);
     for (const r of requests) {

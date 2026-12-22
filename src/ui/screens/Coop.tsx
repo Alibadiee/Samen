@@ -3,9 +3,13 @@ import { checkAnswer } from '../../learn/checker';
 import { COOP_INFO, COOP_MODES, CoopChannel, makeCoopSet, scoreCoop, type CoopAnswer, type CoopItem, type CoopMode, type CoopProgress, type CoopSet } from '../../learn/coop';
 import { lessonKey } from '../../learn/planner';
 import type { ProfileState } from '../../core/fold';
-import { ProgressBar, Speak, XpBurst } from '../components/bits';
+import { Speak, XpBurst } from '../components/bits';
 import { useApp } from '../context';
+import { Dock } from '../components/Dock';
+import { Race } from '../street/Race';
+import { playSound } from '../sound';
 import { ExercisePlayer } from '../players/ExercisePlayer';
+import { useOpenGame } from '../useOpenGame';
 import { useLive } from '../useService';
 
 type Player = { profileId: string; name: string };
@@ -30,40 +34,56 @@ function ItemPlayer({ item, onAnswer }: { item: CoopItem; onAnswer: (correct: bo
     onAnswer(correct, Date.now() - start.current);
   };
   if (item.kind === 'exercise') return <ExercisePlayer exercise={item.exercise} onDone={(o) => onAnswer(o.correct, o.durationMs)} />;
+  const check = () => {
+    const r = checkAnswer(typed, item.answers);
+    playSound(r.verdict === 'wrong' ? 'wrong' : 'right');
+    setRes(r);
+  };
   return (
-    <div className="card stack">
-      <span className="badge">Dutch for… ({item.hint})</span>
-      <p className="big">{item.en}</p>
-      <input
-        type="text"
-        className={`answer ${res ? (res.verdict === 'wrong' ? 'bad' : 'good') : ''}`}
-        lang="nl"
-        aria-label="Dutch"
-        autoFocus
-        autoComplete="off"
-        spellCheck={false}
-        value={typed}
-        disabled={!!res}
-        onChange={(e) => setTyped(e.target.value)}
-        onKeyDown={(e) => {
-          if (e.key !== 'Enter') return;
-          if (!res && typed.trim()) setRes(checkAnswer(typed, item.answers));
-          else if (res) send(res.verdict !== 'wrong');
-        }}
-      />
+    <div className="card play">
+      <div className="play-body stack word">
+        <h2>Dutch for… ({item.hint})</h2>
+        <p className="big">{item.en}</p>
+        <input
+          type="text"
+          className={`answer ${res ? (res.verdict === 'wrong' ? 'bad' : 'good') : ''}`}
+          lang="nl"
+          aria-label="Dutch"
+          autoFocus
+          autoComplete="off"
+          spellCheck={false}
+          value={typed}
+          disabled={!!res}
+          onChange={(e) => setTyped(e.target.value)}
+          onKeyDown={(e) => {
+            if (e.key !== 'Enter' || res || !typed.trim()) return;
+            e.preventDefault();
+            check();
+          }}
+        />
+      </div>
       {!res ? (
-        <button type="button" className="primary" disabled={!typed.trim()} onClick={() => setRes(checkAnswer(typed, item.answers))}>
-          Check
-        </button>
+        <Dock
+          actions={
+            <button type="button" className="primary" disabled={!typed.trim()} onClick={check}>
+              Check
+            </button>
+          }
+        />
       ) : (
-        <div className={`feedback ${res.verdict === 'wrong' ? 'bad' : 'good'}`}>
-          <strong>{item.answers[0]}</strong>
-          <div className="row">
+        <Dock
+          tone={res.verdict === 'wrong' ? 'bad' : 'good'}
+          title={res.verdict === 'wrong' ? 'Not quite.' : 'Goed zo!'}
+          actions={
             <button type="button" className="primary" autoFocus onClick={() => send(res.verdict !== 'wrong')}>
               Continue
             </button>
-          </div>
-        </div>
+          }
+        >
+          <p className="nl" lang="nl">
+            {item.answers[0]}
+          </p>
+        </Dock>
       )}
     </div>
   );
@@ -74,13 +94,14 @@ function Results({ mode, players, answers, onDone }: { mode: CoopMode; players: 
   const team = COOP_INFO[mode].team;
   const winner = s.mine === s.partner ? null : s.mine > s.partner ? players[0] : players[1];
   return (
-    <div className="card center stack">
-      <h1>{team ? `Team score: ${s.team}` : winner ? `${winner.name} wins! 🏆` : 'A draw! 🤝'}</h1>
+    <div className="center stack finish">
+      <h1>{team ? `Team score: ${s.team}` : winner ? `${winner.name} wins!` : 'A draw!'}</h1>
+      <Race riders={players.map((p, k) => ({ name: p.name, done: (answers[k] ?? []).filter((a) => a.correct).length, of: Math.max(1, (answers[k] ?? []).length) }))} />
       <p>
-        {players[0]?.name}: {s.mine} · {players[1]?.name}: {s.partner}
-        {mode === 'coopQuiz' && <> · both right on {s.bothRight}</>}
+        {players[0]?.name}: {s.mine} points, {players[1]?.name}: {s.partner} points
+        {mode === 'coopQuiz' && <>, both right on {s.bothRight}</>}
       </p>
-      <button type="button" className="primary" onClick={onDone}>
+      <button type="button" className="primary big" onClick={onDone}>
         Done
       </button>
     </div>
@@ -136,8 +157,8 @@ function SameLaptop({ set, players, onFinish }: { set: CoopSet; players: Player[
           {k + 1} / {turns.length}
         </span>
       </div>
-      <ProgressBar value={k / turns.length} label="Game progress" />
-      <div key={k}>
+      <Race riders={players.map((p, n) => ({ name: p.name, done: (answers[n] ?? []).filter((a) => a.correct).length, of: turns.filter((x) => x.p === n).length }))} />
+      <div key={k} className="step">
         <ItemPlayer
           item={turn.it}
           onAnswer={(correct, ms) => {
@@ -218,13 +239,14 @@ function TwoLaptops({ channel, me, units, onFinish }: { channel: CoopChannel; me
         // Next poll will try again.
       }
     };
-    void poll();
+    // Say we are here before the first answer, so the partner sees it at once.
+    void channel.publish({ profileId: me.profileId, displayName: me.name, answers: [], done: false, updatedAt: Date.now() }).catch(() => {}).then(poll);
     const t = setInterval(() => void poll(), 3000);
     return () => {
       alive = false;
       clearInterval(t);
     };
-  }, [channel, me.profileId]);
+  }, [channel, me.profileId, me.name]);
 
   useEffect(() => {
     if (waiting && partner?.done && !finished.current) {
@@ -255,13 +277,18 @@ function TwoLaptops({ channel, me, units, onFinish }: { channel: CoopChannel; me
           You {k}/{set.items.length} · {partner ? `${partner.displayName} ${partner.answers.length}/${set.items.length}` : 'partner not joined yet'}
         </span>
       </div>
-      <ProgressBar value={k / set.items.length} label="Your progress" />
+      <Race
+        riders={[
+          { name: me.name, done: mine.filter((a) => a.correct).length, of: set.items.length },
+          ...(partner ? [{ name: partner.displayName, done: partner.answers.filter((a) => a.correct).length, of: set.items.length }] : []),
+        ]}
+      />
       {!partner && (
         <div className="card soft center">
-          On the other laptop: Co-op games, Two laptops, enter code <strong className="big">{channel.meta.code}</strong>. You can start already.
+          Your partner can press <strong>Join</strong> on the other laptop, or enter code <strong className="big">{channel.meta.code}</strong> there. You can start already.
         </div>
       )}
-      <div key={k}>
+      <div key={k} className="step">
         <ItemPlayer
           item={item}
           onAnswer={async (correct, ms) => {
@@ -278,7 +305,7 @@ function TwoLaptops({ channel, me, units, onFinish }: { channel: CoopChannel; me
   );
 }
 
-export function Coop() {
+export function Coop({ join }: { join?: string }) {
   const { learning, profileId, service, go } = useApp();
   const data = useLive(async (s) => {
     const profiles = await s.profiles();
@@ -295,6 +322,30 @@ export function Coop() {
   const [error, setError] = useState<string | null>(null);
   const [xp, setXp] = useState<number | null>(null);
   const [gameMode, setGameMode] = useState<CoopMode>('wordDuel');
+
+  const open = useOpenGame(profileId, 5_000, stage === 'pick');
+  const joinGame = async (c: string) => {
+    setError(null);
+    try {
+      const relay = await service.coopRelay();
+      setChannel(await CoopChannel.join(relay!, c));
+      setStage('remote');
+    } catch (e) {
+      setError((e as Error).message);
+    }
+  };
+  // Opened from "Join" on the Today screen.
+  const joined = useRef(false);
+  useEffect(() => {
+    if (!join || joined.current) return;
+    joined.current = true;
+    const t = setTimeout(() => void joinGame(join), 0);
+    return () => {
+      clearTimeout(t);
+      joined.current = false;
+    };
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [join]);
 
   if (!data) return null;
   const me: Player = { profileId, name: data.states[profileId]?.settings.displayName ?? 'Me' };
@@ -324,7 +375,12 @@ export function Coop() {
   if (stage === 'play' && set) {
     const Comp = set.mode === 'roleplay' ? RoleplayTogether : SameLaptop;
     return (
-      <section>
+      <section className="runner stack">
+        <div className="runner-top">
+          <button type="button" onClick={() => setStage('pick')}>
+            Stop the game
+          </button>
+        </div>
         <Comp set={set} players={players} onFinish={(ans) => void finish(set.mode, players, ans, `local-${set.seed}`, true)} />
       </section>
     );
@@ -332,7 +388,12 @@ export function Coop() {
 
   if (stage === 'remote' && channel) {
     return (
-      <section>
+      <section className="runner stack">
+        <div className="runner-top">
+          <button type="button" onClick={() => setStage('pick')}>
+            Stop the game
+          </button>
+        </div>
         <TwoLaptops
           channel={channel}
           me={me}
@@ -358,10 +419,20 @@ export function Coop() {
 
   return (
     <section className="stack">
-      <h1>Co-op games</h1>
+      <h1>Play together</h1>
+      {open && (
+        <div className="card soft between" role="status">
+          <strong>
+            {open.hostName} started a game: {COOP_INFO[open.mode].title}
+          </strong>
+          <button type="button" className="primary" onClick={() => void joinGame(open.code)}>
+            Join {open.hostName}
+          </button>
+        </div>
+      )}
       <div className="grid">
         {COOP_MODES.map((m) => (
-          <button type="button" key={m} className={`card option ${mode === m ? 'good' : ''}`} aria-pressed={mode === m} onClick={() => setMode(m)}>
+          <button type="button" key={m} className="card option" aria-pressed={mode === m} onClick={() => setMode(m)}>
             <strong>{COOP_INFO[m].title}</strong>
             <div className="small muted">{COOP_INFO[m].blurb}</div>
           </button>
@@ -396,7 +467,7 @@ export function Coop() {
                   try {
                     const relay = await service.coopRelay();
                     const up = reach(data.states[profileId]!, learning.units);
-                    const ch = await CoopChannel.host(relay!, { mode, seed: `${Date.now()}`, upToUnit: up, count: 10, hostProfileId: profileId });
+                    const ch = await CoopChannel.host(relay!, { mode, seed: `${Date.now()}`, upToUnit: up, count: 10, hostProfileId: profileId, hostName: me.name });
                     setChannel(ch);
                     setStage('remote');
                   } catch (e) {
@@ -404,23 +475,14 @@ export function Coop() {
                   }
                 }}
               >
-                Start a game and get a code
+                Start a game on two laptops
               </button>
               <div className="row">
                 <input type="text" aria-label="Game code" placeholder="Code from the other laptop" value={code} onChange={(e) => setCode(e.target.value)} style={{ maxWidth: '12rem' }} />
                 <button
                   type="button"
                   disabled={code.trim().length < 5}
-                  onClick={async () => {
-                    setError(null);
-                    try {
-                      const relay = await service.coopRelay();
-                      setChannel(await CoopChannel.join(relay!, code));
-                      setStage('remote');
-                    } catch (e) {
-                      setError((e as Error).message);
-                    }
-                  }}
+                  onClick={() => void joinGame(code)}
                 >
                   Join
                 </button>

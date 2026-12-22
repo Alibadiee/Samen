@@ -1,9 +1,14 @@
-import { useMemo, useRef, useState } from 'react';
+import { useEffect, useMemo, useRef, useState } from 'react';
 import type { Exercise, Unit } from '../../content/schema';
+import { spokenLines } from '../../content/spoken';
 import type { GrammarTag } from '../../content/taxonomy';
-import { ProgressBar, XpBurst } from '../components/bits';
+import { ProgressBar } from '../components/bits';
 import { useApp } from '../context';
 import { DialogueView, GrammarView, ReadingView, RoleplayView, WritingView, type ContentOutcome } from '../players/ContentViews';
+import { readPlace, savePlace } from '../lessonPlace';
+import { playSound } from '../sound';
+import { useLive } from '../useService';
+import { Finish, type Miss } from '../street/Finish';
 import { ExercisePlayer, type ExerciseOutcome } from '../players/ExercisePlayer';
 
 type Step =
@@ -31,18 +36,47 @@ export function lessonSteps(unit: Unit, lessonId: string): Step[] {
   return out;
 }
 
+/** What the exercise asked, in one line, for the summary. */
+function askedIn(e: Exercise): string {
+  switch (e.kind) {
+    case 'translate':
+    case 'wordOrder':
+      return e.en;
+    case 'gapFill':
+      return e.en ?? e.text.replace(/___/g, '…');
+    case 'transform':
+      return e.source;
+    case 'multipleChoice':
+    case 'listenChoose':
+    case 'speakAnswer':
+      return e.question;
+    case 'conjugate':
+      return `${e.verb}, ${e.subject}, ${e.tense}`;
+    case 'errorSpot':
+      return e.sentence;
+    default:
+      return e.prompt;
+  }
+}
+
 /** Runs one lesson, or the unit test (lessonId "test"), and records every answer. */
 export function LessonRunner({ unitId, lessonId }: { unitId: string; lessonId: string }) {
-  const { learning, profileId, go } = useApp();
+  const { learning, profileId, go, adapters } = useApp();
   const unit = learning.unit(unitId);
+  useEffect(() => void adapters.tts.prepare?.(spokenLines(unit)), [adapters.tts, unit]);
+  const me = useLive((s) => s.profileState(profileId), [profileId]);
   const isTest = lessonId === 'test';
   const lesson = unit.lessons.find((l) => l.id === lessonId);
   const steps = useMemo(() => lessonSteps(unit, lessonId), [unit, lessonId]);
-  const [i, setI] = useState(0);
-  const [scores, setScores] = useState<number[]>([]);
-  const [start] = useState(() => Date.now());
+  const [place] = useState(() => readPlace(profileId, unitId, lessonId, steps.length));
+  const [i, setI] = useState(place?.step ?? 0);
+  const [scores, setScores] = useState<number[]>(place?.scores ?? []);
+  /** Exercises answered wrong: they come back once after the last step. Their first answer is the one that counts. */
+  const [again, setAgain] = useState<string[]>(place?.again ?? []);
+  const [misses, setMisses] = useState<Miss[]>([]);
+  const [inRow, setInRow] = useState(0);
+  const [start] = useState(() => Date.now() - (place?.ms ?? 0));
   const [result, setResult] = useState<{ xp: number; passedUnit: boolean; score: number } | null>(null);
-  const [burst, setBurst] = useState<number | null>(null);
   const grammarFor = (tags: GrammarTag[]) => unit.grammar.find((g) => tags.includes(g.tag));
   // Each step is recorded once, even if a Continue button is pressed twice before the next step appears.
   const claimed = useRef(-1);
@@ -51,24 +85,33 @@ export function LessonRunner({ unitId, lessonId }: { unitId: string; lessonId: s
     claimed.current = i;
     return true;
   };
+  const queue = useMemo<Step[]>(() => [...steps, ...again.flatMap((id) => steps.filter((s) => s.kind === 'exercise' && s.id === id))], [steps, again]);
 
-  const advance = async (score: number | null) => {
-    const next = score === null ? scores : [...scores, score];
+  const advance = async (score: number | null, retry?: string) => {
+    const next = score === null || i >= steps.length ? scores : [...scores, score];
+    const back = retry && i < steps.length ? [...again, retry] : again;
     setScores(next);
-    if (i + 1 < steps.length) {
+    setAgain(back);
+    if (i + 1 < steps.length + back.length) {
+      savePlace(profileId, unitId, lessonId, { step: i + 1, of: steps.length, scores: next, again: back, ms: Date.now() - start, at: Date.now() });
       setI(i + 1);
+      globalThis.scrollTo?.({ top: 0 });
       return;
     }
     const total = next.length ? next.reduce((a, b) => a + b, 0) / next.length : 1;
     const r = await learning.completeLesson(profileId, unitId, lessonId, total, Date.now() - start);
+    savePlace(profileId, unitId, lessonId, null);
+    playSound('done');
     setResult({ ...r, score: total });
-    setBurst(r.xp);
   };
 
   const onExercise = async (step: Extract<Step, { kind: 'exercise' }>, o: ExerciseOutcome) => {
     if (!claim()) return;
     await learning.attempt(profileId, { unitId, exercise: step.exercise, score: o.score, errorTags: o.errorTags, durationMs: o.durationMs, evaluator: o.evaluator });
-    await advance(o.score);
+    setInRow(o.correct ? inRow + 1 : 0);
+    if (!o.correct && o.answer) setMisses((m) => (m.some((x) => x.id === step.id) ? m : [...m, { id: step.id, prompt: askedIn(step.exercise), answer: o.answer! }]));
+    // Speaking tasks are judged by the learner, so "Hard" there is an honest answer and not a mistake to repeat.
+    await advance(o.score, !isTest && !o.correct && step.exercise.kind !== 'shadowing' ? step.id : undefined);
   };
   const onContent = async (step: Step, skill: 'listening' | 'reading' | 'writing' | 'speaking', tags: GrammarTag[], o: ContentOutcome) => {
     if (!claim()) return;
@@ -76,53 +119,33 @@ export function LessonRunner({ unitId, lessonId }: { unitId: string; lessonId: s
     await advance(o.score);
   };
 
-  if (result) {
-    const passed = result.score >= 0.7;
-    return (
-      <section className="stack">
-        {burst !== null && <XpBurst amount={burst} onDone={() => setBurst(null)} />}
-        <div className="card center stack">
-          <h1>{isTest ? (passed ? 'Unit test passed! 🎉' : 'Unit test done') : 'Lesson complete!'}</h1>
-          <p className="big">{Math.round(result.score * 100)}%</p>
-          <p>+{result.xp} XP{result.passedUnit && ' (including the unit bonus)'}</p>
-          {isTest && !passed && <p className="muted">70% passes. Practise the weak points on the home screen and try again any time.</p>}
-          <div className="row" style={{ justifyContent: 'center' }}>
-            <button type="button" className="primary" onClick={() => go({ name: 'home' })}>
-              Home
-            </button>
-            <button type="button" onClick={() => go({ name: 'units' })}>
-              Units
-            </button>
-          </div>
-        </div>
-      </section>
-    );
-  }
+  if (result) return <Finish unitId={unitId} lessonId={lessonId} score={result.score} xp={result.xp} passedUnit={result.passedUnit} misses={misses} />;
 
-  const step = steps[i];
+  const step = queue[i];
   if (!step) return <p>This lesson has no steps.</p>;
   const writingTask = step.kind === 'writing' ? unit.writing.find((x) => x.id === step.id) : undefined;
   return (
-    <section className="stack">
-      <div className="between">
-        <div>
-          <p className="muted small">
-            Unit {unit.number} · {unit.title}
-          </p>
-          <h1>{isTest ? 'Unit test' : lesson?.title}</h1>
-        </div>
-        <button type="button" className="ghost" onClick={() => go({ name: 'home' })}>
+    <section className="stack runner">
+      <div className="runner-top">
+        <button type="button" onClick={() => go({ name: 'home' })}>
           Stop
         </button>
+        <ProgressBar value={Math.min(1, i / steps.length)} label="Lesson progress" />
+        <span className="count small muted">{i >= steps.length ? 'One more try' : steps.length > 1 ? `${i + 1} of ${steps.length}` : ''}</span>
       </div>
-      <ProgressBar value={i / steps.length} label="Lesson progress" />
-      <div key={`${step.id}-${i}`}>
+      <div className="between runner-title">
+        <h1>
+          {isTest ? 'Unit test' : lesson?.title} <span className="muted small">Unit {unit.number}</span>
+        </h1>
+        {!isTest && inRow >= 3 && <span className="badge lamp" key={inRow}>{inRow} right in a row</span>}
+      </div>
+      <div key={`${step.id}-${i}`} className="step">
         {step.kind === 'exercise' && <ExercisePlayer exercise={step.exercise} grammar={grammarFor(step.exercise.tags)} test={isTest} onDone={(o) => void onExercise(step, o)} />}
         {step.kind === 'dialogue' && <DialogueView d={unit.dialogue} onDone={(o) => void onContent(step, 'listening', [], o)} />}
         {step.kind === 'grammar' && <GrammarView g={unit.grammar.find((g) => g.id === step.id)!} onDone={() => claim() && void advance(null)} />}
         {step.kind === 'reading' && <ReadingView r={unit.readings.find((r) => r.id === step.id)!} onDone={(o) => void onContent(step, 'reading', [], o)} />}
         {step.kind === 'writing' && writingTask && <WritingView w={writingTask} onDone={(o) => void onContent(step, 'writing', writingTask.targetTags, o)} />}
-        {step.kind === 'roleplay' && <RoleplayView rp={unit.roleplay} onDone={(o) => void onContent(step, 'speaking', [], o)} />}
+        {step.kind === 'roleplay' && <RoleplayView rp={unit.roleplay} me={me?.settings.displayName} onDone={(o) => void onContent(step, 'speaking', [], o)} />}
       </div>
     </section>
   );

@@ -1,168 +1,216 @@
 import { useState } from 'react';
-import { weakTagScores } from '../../app/learning';
-import { GRAMMAR_TAGS, type GrammarTag } from '../../content/taxonomy';
+import { GRAMMAR_TAGS } from '../../content/taxonomy';
 import { localDay } from '../../core/days';
 import { coupleStreak, profileStreak } from '../../core/fold';
-import { nextLesson } from '../../learn/planner';
-import { describeSkill } from '../../learn/readiness';
+import { COOP_INFO } from '../../learn/coop';
+import { currentLesson, decorations, houses, weekEvenings, weekGoal } from '../../learn/street';
 import { ProgressBar } from '../components/bits';
+import { readPlace } from '../lessonPlace';
 import { useApp } from '../context';
+import { House, isWinter, Rider, riderLook, Scene, timeOfDay, Tree } from '../street/Scene';
+import { Week } from '../street/Week';
+import { useOpenGame } from '../useOpenGame';
 import { useLive } from '../useService';
 import { ConflictCenter } from './ConflictCenter';
+import { lessonSteps } from './LessonRunner';
 import { statusLabel } from './SyncSettings';
 
+const NUMBER = ['No', 'One', 'Two', 'Three', 'Four', 'Five', 'Six', 'Seven'];
+const plural = (n: number, one: string) => `${n} ${one}${n === 1 ? '' : 's'}`;
+
+/** Tonight: one picture of where you are, one button to begin. */
 export function Home() {
   const { learning, profileId, go, service } = useApp();
-  const [now] = useState(() => Date.now());
-  const tz = -new Date(now).getTimezoneOffset();
-  const today = localDay(now, tz);
+  const [now] = useState(() => new Date());
+  const tz = -now.getTimezoneOffset();
+  const today = localDay(now.getTime(), tz);
   const [minutes, setMinutes] = useState<number | null>(null);
+  const [asked, setAsked] = useState<{ minutes?: number }>({});
   const data = useLive(
     async (s) => {
       const state = await s.profileState(profileId);
       const others = await Promise.all((await s.profiles()).filter((p) => p.profileId !== profileId).map((p) => s.profileState(p.profileId)));
-      const report = await learning.report(profileId);
-      const { plan } = await learning.plan(profileId);
-      return { state, others, report, plan };
+      const { plan } = await learning.plan(profileId, asked.minutes);
+      return { state, partner: others[0], plan };
     },
-    [profileId],
+    [profileId, asked],
   );
+  const open = useOpenGame(profileId, 15_000);
   if (!data) return <p>Loading…</p>;
-  const { state, others, report, plan } = data;
-  const streak = profileStreak(state, today);
-  const minutesToday = state.minutesByDay[today] ?? 0;
+  const { state, partner, plan } = data;
   const goal = state.settings.dailyGoalMinutes;
   const length = minutes ?? goal;
-  const partner = others[0];
+  const lesson = currentLesson(learning.units, state);
+  const street = houses(learning.units, state, partner);
+  const at = lesson ? lesson.unit.number - 1 : street.length - 1;
+  const house = street[at]!;
+  const partnerAt = partner ? houses(learning.units, partner).findIndex((h) => h.current) : -1;
+  // Five houses with the current one fourth, so there is always something finished and something to come.
+  const from = Math.min(Math.max(0, at - 3), street.length - 5);
+  const view = street.slice(from, from + 5);
+  const left = house.lessons - house.lit;
+  const headline = !lesson ? 'Every house on the street is lit' : house.lit === 0 ? `House ${house.number} is ready to build` : `${NUMBER[left] ?? left} ${left === 1 ? 'window' : 'windows'} left on this house`;
+
+  const mineStreak = profileStreak(state, today);
   const together = partner ? coupleStreak(state, partner, today) : null;
-  const lesson = nextLesson({ units: learning.units, completedLessonIds: new Set(Object.keys(state.lessons)), startUnitId: state.placement?.startUnitId ?? state.settings.startUnitId ?? 'u01', testedOutUnitIds: state.placement?.testedOutUnitIds ?? [] });
-  const weak = Object.entries(weakTagScores(state, now)).sort((a, b) => b[1] - a[1]).slice(0, 3);
-  const due = plan.reviews.length + plan.deferredDue;
+  const fresh = !state.placement && state.xpTotal === 0 && Object.keys(state.reviewsByCard).length === 0;
+  const minutesToday = Math.round(state.minutesByDay[today] ?? 0);
+  const learners = partner ? [state, partner] : [state];
+  const evenings = weekEvenings(learners, today);
+  const target = weekGoal(learners.length);
+  const winter = isWinter(now);
+  const steps = lesson ? lessonSteps(lesson.unit, lesson.lesson.id).length : 0;
+  const place = lesson ? readPlace(profileId, lesson.unit.id, lesson.lesson.id, steps) : null;
+
+  const ride = [
+    { title: 'Warm up', what: plan.reviews.length ? plural(plan.reviews.length, 'word') + ' to review' : 'No reviews due', min: plan.minutes.reviews },
+    { title: 'New words', what: plan.newCards.length ? plural(plan.newCards.length, 'new word') : 'None tonight', min: plan.minutes.newCards },
+    { title: 'Fix one thing', what: plan.weak.length ? plan.weak.map((w) => GRAMMAR_TAGS[w.tag]).join(', ') : 'No weak points yet', min: plan.minutes.weak },
+    { title: 'Next lesson', what: plan.nextLesson?.lesson.title ?? 'All lessons done', min: plan.minutes.lesson },
+  ];
 
   return (
-    <section className="stack">
-      <div className="between">
-        <h1>Hoi {state.settings.displayName}!</h1>
-        <span className="small muted">Sync: {statusLabel(service.lastReport, service.isPaired)}</span>
-      </div>
-      {state.conflicts.length > 0 && <ConflictCenter profileId={profileId} conflicts={state.conflicts} />}
-      {!state.placement && (
-        <div className="card soft between">
-          <div>
-            <strong>Find your starting point</strong>
-            <p className="small muted">A 15-minute placement test across all five skills. You can skip units you already know.</p>
-          </div>
-          <button type="button" className="primary" onClick={() => go({ name: 'placement' })}>
-            Take the test
-          </button>
-        </div>
-      )}
-      <div className="grid">
-        <div className="card stat">
-          <span className="value flame">🔥 {streak.current}</span>
-          <span className="label">day streak{streak.frozenDays.length ? ` (${streak.frozenDays.length} freeze day${streak.frozenDays.length > 1 ? 's' : ''} used)` : ''}{!streak.practisedToday && streak.current > 0 ? ' · practise today to keep it' : ''}</span>
-        </div>
-        <div className="card stat">
-          <span className="value">{Math.round(minutesToday)}/{goal}</span>
-          <span className="label">minutes today</span>
-          <ProgressBar value={minutesToday / goal} label="Daily goal" />
-        </div>
-        <div className="card stat">
-          <span className="value">{state.xpTotal}</span>
-          <span className="label">XP · {state.xpByDay[today] ?? 0} today</span>
-        </div>
-        {together && (
-          <div className="card stat">
-            <span className="value">💞 {together.current}</span>
-            <span className="label">days you both practised</span>
-          </div>
-        )}
-      </div>
-
-      <div className="card stack">
-        <h2>Tonight</h2>
-        <p>
-          {due > 0 ? `${due} word reviews due` : 'No reviews due'} · {plan.newCards.length} new words
-          {plan.weak.length > 0 && ` · weak points: ${plan.weak.map((w) => GRAMMAR_TAGS[w.tag]).join(', ')}`}
-        </p>
-        {lesson && (
-          <p>
-            Then: <strong>{lesson.lesson.title}</strong> <span className="muted">(unit {lesson.unit.number}: {lesson.unit.title})</span>
-          </p>
-        )}
-        <div className="row" role="group" aria-label="Session length">
-          {[20, 30, 45, 60].map((m) => (
-            <button type="button" key={m} className="chip" aria-pressed={length === m} onClick={() => setMinutes(m)}>
-              {m} min
-            </button>
+    <>
+      <header className="hero" data-time={timeOfDay(now)}>
+        <Scene
+          width={1280}
+          height={460}
+          now={now}
+          align={at < 2 ? 'xMidYMax slice' : 'xMaxYMax slice'}
+          className="hero-art"
+          decor={decorations(state).earned}
+          front={
+            <>
+              {partnerAt >= from && partnerAt < from + 5 && <Rider x={530 + (partnerAt - from) * 146 + (partnerAt === at ? 74 : 40)} y={360} look={riderLook(partner!.settings.displayName, true)} />}
+              <Rider x={530 + (at - from) * 146 + (partnerAt === at ? -22 : 40)} y={360} look={riderLook(state.settings.displayName, false)} />
+            </>
+          }
+        >
+          <Tree x={486} y={350} winter={winter} scale={0.95} />
+          {view.map((h, i) => (
+            <House key={h.unitId} h={h} x={530 + i * 146} base={350} w={132} snow={winter} />
           ))}
-        </div>
-        <div className="row">
+        </Scene>
+        <div className="hero-text">
+          <h1 className="hello">Hoi {state.settings.displayName}!</h1>
+          <p className="headline">{fresh ? 'Your street starts here' : headline}</p>
+          <p>{fresh ? 'Each lesson lights a window. Seven lessons light a house, and 32 houses take you to B1.' : lesson ? `Unit ${lesson.unit.number}, ${lesson.unit.title}. Next up: ${lesson.lesson.title}.` : 'Reviews keep your Dutch strong from here.'}</p>
           <button type="button" className="primary big" onClick={() => go({ name: 'session', minutes: length })}>
             Start tonight’s session
           </button>
-          {lesson && (
-            <button type="button" onClick={() => go({ name: 'lesson', unitId: lesson.unit.id, lessonId: lesson.lesson.id })}>
-              Go straight to the lesson
-            </button>
-          )}
         </div>
-        {plan.leeches.length > 0 && (
-          <p className="small">
-            {plan.leeches.length} trouble word{plan.leeches.length > 1 ? 's' : ''} need extra attention.{' '}
-            <button type="button" className="ghost" onClick={() => go({ name: 'trouble' })}>
-              Practise them
-            </button>
-          </p>
-        )}
-      </div>
+      </header>
 
-      <div className="grid">
-        <div className="card stack">
-          <div className="between">
-            <h2>Where am I?</h2>
-            <span className="badge accent">B1 readiness {report.b1Readiness}%</span>
+      <section className="stack below-hero">
+        {open && (
+          <div className="card soft between" role="status">
+            <strong>
+              {open.hostName} started a game: {COOP_INFO[open.mode].title}
+            </strong>
+            <button type="button" className="primary" onClick={() => go({ name: 'coop', join: open.code })}>
+              Join {open.hostName}
+            </button>
           </div>
-          <ProgressBar value={report.b1Readiness / 100} label="B1 readiness" />
-          <ul className="small">
-            {report.skills.map((s) => (
-              <li key={s.skill}>{describeSkill(s)}</li>
-            ))}
-          </ul>
-          <button type="button" className="ghost" onClick={() => go({ name: 'report' })}>
-            Full report
-          </button>
-        </div>
-        <div className="card stack">
-          <h2>Together</h2>
-          {partner ? (
-            <>
-              <p>
-                {partner.settings.displayName}: 🔥 {profileStreak(partner, today).current} days · {partner.xpByDay[today] ?? 0} XP today
-              </p>
-              <p className="small muted">Play a co-op game: word duel, grammar relay, spot the error and more.</p>
-            </>
-          ) : (
-            <p className="small muted">Add your partner as a second learner (Switch learner) to unlock co-op games and the shared streak.</p>
-          )}
-          <button type="button" onClick={() => go({ name: 'coop' })}>
-            Co-op games
-          </button>
-        </div>
-      </div>
+        )}
+        {state.conflicts.length > 0 && <ConflictCenter profileId={profileId} conflicts={state.conflicts} />}
+        {fresh && (
+          <div className="start">
+            <button type="button" className="way" onClick={() => go({ name: 'lesson', unitId: lesson!.unit.id, lessonId: lesson!.lesson.id })}>
+              <strong>Start at the first house</strong>
+              <span>Meet your new neighbours. Good if you know a little Dutch or none.</span>
+            </button>
+            <button type="button" className="way" onClick={() => go({ name: 'placement' })}>
+              <strong>Find my house</strong>
+              <span>A 15-minute placement test, so you skip what you already know.</span>
+            </button>
+          </div>
+        )}
+        {!state.placement && !fresh && (
+          <div className="card soft between">
+            <div>
+              <strong>Find your starting point</strong>
+              <p className="small">A 15-minute placement test, so you skip what you already know.</p>
+            </div>
+            <button type="button" onClick={() => go({ name: 'placement' })}>
+              Take the test
+            </button>
+          </div>
+        )}
 
-      {weak.length > 0 && (
-        <div className="card">
-          <h2>Mistakes to work on</h2>
-          <ul>
-            {weak.map(([tag, n]) => (
-              <li key={tag}>
-                {GRAMMAR_TAGS[tag as GrammarTag] ?? tag} <span className="muted small">({n} recent)</span>
-              </li>
+        <div className="between">
+          <h2>Tonight’s ride</h2>
+          <div className="row" role="group" aria-label="Session length">
+            {[20, 30, 45, 60].map((m) => (
+              <button
+                type="button"
+                key={m}
+                className="chip"
+                aria-pressed={length === m}
+                onClick={() => {
+                  setMinutes(m);
+                  setAsked({ minutes: m });
+                }}
+              >
+                {m} min
+              </button>
             ))}
-          </ul>
+          </div>
         </div>
-      )}
-    </section>
+        <ol className="ride">
+          {ride.map((r) => (
+            <li key={r.title}>
+              <strong>{r.title}</strong>
+              <span>{r.what}</span>
+              {r.min > 0 && <span className="time">{r.min} min</span>}
+            </li>
+          ))}
+        </ol>
+        <div className="row">
+          {lesson && (
+            <button type="button" className="ghost" onClick={() => go({ name: 'lesson', unitId: lesson.unit.id, lessonId: lesson.lesson.id })}>
+              {place ? `Carry on with ${lesson.lesson.title}, step ${Math.min(place.step + 1, steps)} of ${steps}` : 'Go straight to the lesson'}
+            </button>
+          )}
+          {plan.leeches.length > 0 && (
+            <button type="button" className="ghost" onClick={() => go({ name: 'trouble' })}>
+              Practise {plural(plan.leeches.length, 'trouble word')}
+            </button>
+          )}
+        </div>
+
+        <div className="us">
+          <div>
+            <h2>This week</h2>
+            <p>
+              {evenings >= target ? `You reached ${target} evenings${partner ? ' between you' : ''}. Mooi!` : `${evenings} of ${target} evenings${partner ? ' between you' : ''}.`}
+            </p>
+            <Week learners={learners} today={today} />
+          </div>
+          <div>
+            <h2>{together ? 'The two of you' : 'Your streak'}</h2>
+            <p>
+              {together && together.current > 0 && <>{plural(together.current, 'day')} in a row together. </>}
+              You: {plural(mineStreak.current, 'day')} in a row{mineStreak.frozenDays.length > 0 && `, ${plural(mineStreak.frozenDays.length, 'rest day')} covered`}.
+              {!mineStreak.practisedToday && mineStreak.current > 0 && ' Practise tonight to keep it.'}
+            </p>
+            <p className="muted">
+              {partner
+                ? `${partner.settings.displayName} ${partner.practisedDays.has(today) ? `practised today, ${partner.xpByDay[today] ?? 0} XP.` : 'has not practised yet today.'}`
+                : 'Add your partner with Switch learner to build the street together.'}
+            </p>
+          </div>
+          <div>
+            <h2>Today</h2>
+            <p>
+              {minutesToday} of {goal} minutes, {state.xpByDay[today] ?? 0} XP.
+            </p>
+            <ProgressBar value={minutesToday / goal} label="Daily goal" />
+          </div>
+        </div>
+        <button type="button" className="ghost small" onClick={() => go({ name: 'settings' })}>
+          {service.isPaired ? `Connection: ${statusLabel(service.lastReport, true)}` : 'Connect your computers'}
+        </button>
+      </section>
+    </>
   );
 }

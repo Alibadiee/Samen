@@ -4,7 +4,7 @@
   "level": "B1",
   "title": "Exam training: NT2 I",
   "titleNl": "Examentraining Staatsexamen NT2 I",
-  "scenario": "Sara prepares for the state exam: exam-style reading, listening, writing and speaking tasks that review the whole course.",
+  "scenario": "Negar prepares for the state exam: exam-style reading, listening, writing and speaking tasks that review the whole course.",
   "canDo": [
     {
       "id": "cd-1",
@@ -363,8 +363,8 @@
       "article": "het",
       "en": "state exam",
       "example": {
-        "nl": "Sara doet in het voorjaar staatsexamen.",
-        "en": "Sara is taking the state exam in the spring."
+        "nl": "Negar doet in het voorjaar staatsexamen.",
+        "en": "Negar is taking the state exam in the spring."
       },
       "plural": "staatsexamens",
       "fa": "امتحان دولتی",
@@ -668,10 +668,10 @@
   "dialogue": {
     "id": "d-main",
     "title": "Getting ready for the exam",
-    "setting": "Sara asks her colleague Daan for advice; Daan has helped a friend prepare for the NT2 state exam.",
+    "setting": "Negar asks her colleague Daan for advice; Daan has helped a friend prepare for the NT2 state exam.",
     "speakers": [
       {
-        "name": "Sara",
+        "name": "Negar",
         "role": "candidate",
         "voice": "female"
       },
@@ -683,7 +683,7 @@
     ],
     "lines": [
       {
-        "speaker": "Sara",
+        "speaker": "Negar",
         "nl": "Daan, ik heb me aangemeld voor het staatsexamen. Over zes weken is het zover.",
         "en": "Daan, I have registered for the state exam. It is in six weeks."
       },
@@ -693,7 +693,7 @@
         "en": "That is great! Which programme are you doing?"
       },
       {
-        "speaker": "Sara",
+        "speaker": "Negar",
         "nl": "Programma I. Dat is op niveau B1. Ik ben alleen bang voor het onderdeel spreken.",
         "en": "Programme I. That is at level B1. I am just afraid of the speaking part."
       },
@@ -703,7 +703,7 @@
         "en": "Why? You speak Dutch here at the office all day, don't you?"
       },
       {
-        "speaker": "Sara",
+        "speaker": "Negar",
         "nl": "Ja, maar bij het examen praat je tegen een computer. Dan heb je maar heel weinig tijd.",
         "en": "Yes, but in the exam you talk to a computer. Then you only have very little time."
       },
@@ -713,7 +713,7 @@
         "en": "Then that is exactly what you should practise. Record yourself on your phone and listen to it."
       },
       {
-        "speaker": "Sara",
+        "speaker": "Negar",
         "nl": "Dat had ik nog niet bedacht. En schrijven?",
         "en": "I had not thought of that. And writing?"
       },
@@ -723,7 +723,7 @@
         "en": "Read the task twice. If there are four points, you have to mention all four."
       },
       {
-        "speaker": "Sara",
+        "speaker": "Negar",
         "nl": "Vorige keer was ik bij het oefenen het laatste punt vergeten.",
         "en": "Last time I had forgotten the last point in a practice text."
       },
@@ -733,7 +733,7 @@
         "en": "That happens very often. So always check your text."
       },
       {
-        "speaker": "Sara",
+        "speaker": "Negar",
         "nl": "En als ik bij het lezen een woord niet ken?",
         "en": "And if I do not know a word in the reading?"
       },
@@ -743,7 +743,7 @@
         "en": "Do not panic. Read the next sentence, then you usually understand it."
       },
       {
-        "speaker": "Sara",
+        "speaker": "Negar",
         "nl": "Ali wil volgend jaar ook meedoen. We oefenen nu samen, elke avond.",
         "en": "Ali wants to take part next year too. We practise together now, every evening."
       },
@@ -753,7 +753,7 @@
         "en": "Smart. And if you fail one part, you only have to retake that part."
       },
       {
-        "speaker": "Sara",
+        "speaker": "Negar",
         "nl": "Dat stelt me gerust. Ik ga mijn best doen.",
         "en": "That reassures me. I will do my best."
       },
@@ -766,7 +766,7 @@
     "questions": [
       {
         "id": "qd1",
-        "question": "Which part is Sara most worried about?",
+        "question": "Which part is Negar most worried about?",
         "options": [
           "Reading",
           "Speaking",
@@ -788,7 +788,7 @@
       },
       {
         "id": "qd3",
-        "question": "What mistake did Sara make in a practice text?",
+        "question": "What mistake did Negar make in a practice text?",
         "options": [
           "She wrote too much",
           "She forgot the last content point",
@@ -1016,7 +1016,7 @@
         "Say on which day you can",
         "Ask one question about the training"
       ],
-      "modelAnswer": "Geachte mevrouw Bos,\n\nNaar aanleiding van uw advertentie stuur ik u deze e-mail. Ik wil graag vrijwilliger worden bij het taalcafé.\n\nMijn naam is Sara en ik woon sinds vier jaar in Utrecht. Ik heb zelf Nederlands geleerd en ik weet daarom hoe moeilijk het kan zijn om te durven praten. Ik help graag andere mensen daarbij. Bovendien wil ik mijn buurt beter leren kennen.\n\nIk ben op dinsdagavond beschikbaar. Op donderdag kan ik niet, want dan werk ik. Zou u mij kunnen vertellen wanneer de training is?\n\nIk hoor graag van u.\n\nMet vriendelijke groet,\nSara",
+      "modelAnswer": "Geachte mevrouw Bos,\n\nNaar aanleiding van uw advertentie stuur ik u deze e-mail. Ik wil graag vrijwilliger worden bij het taalcafé.\n\nMijn naam is Negar en ik woon sinds vier jaar in Utrecht. Ik heb zelf Nederlands geleerd en ik weet daarom hoe moeilijk het kan zijn om te durven praten. Ik help graag andere mensen daarbij. Bovendien wil ik mijn buurt beter leren kennen.\n\nIk ben op dinsdagavond beschikbaar. Op donderdag kan ik niet, want dan werk ik. Zou u mij kunnen vertellen wanneer de training is?\n\nIk hoor graag van u.\n\nMet vriendelijke groet,\nNegar",
       "targetTags": [
         "politeRegister",
         "discourse",
@@ -1035,7 +1035,7 @@
         "Say that you cannot come and why",
         "Propose another moment"
       ],
-      "modelAnswer": "Hoi Daan,\n\nWat leuk dat je me hebt uitgenodigd! Helaas kan ik zaterdag niet komen, omdat ik de maandag daarna examen heb en nog veel moet oefenen. Zullen we volgende week samen iets gaan drinken? Dan trakteer ik. Heel veel plezier op je feestje!\n\nGroetjes,\nSara",
+      "modelAnswer": "Hoi Daan,\n\nWat leuk dat je me hebt uitgenodigd! Helaas kan ik zaterdag niet komen, omdat ik de maandag daarna examen heb en nog veel moet oefenen. Zullen we volgende week samen iets gaan drinken? Dan trakteer ik. Heel veel plezier op je feestje!\n\nGroetjes,\nNegar",
       "targetTags": [
         "verbFinal",
         "zullen",
@@ -1570,9 +1570,9 @@
       ],
       "prompt": "Give the perfect tense form of the verb.",
       "verb": "slagen",
-      "subject": "Sara",
+      "subject": "Negar",
       "tense": "perfect",
-      "sentence": "Sara ___ voor het examen ___.",
+      "sentence": "Negar ___ voor het examen ___.",
       "answers": [
         "is geslaagd"
       ],

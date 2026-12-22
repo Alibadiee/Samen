@@ -4,7 +4,7 @@
   "level": "B1",
   "title": "Telling a complex story",
   "titleNl": "Een ingewikkeld verhaal vertellen",
-  "scenario": "Sara tells how she and Ali locked themselves out and met the police.",
+  "scenario": "Negar tells how she and Ali locked themselves out and met the police.",
   "canDo": [
     {
       "id": "cd-1",
@@ -686,10 +686,10 @@
   "dialogue": {
     "id": "d-main",
     "title": "Locked out",
-    "setting": "Sara tells Marieke over coffee what happened on Saturday night.",
+    "setting": "Negar tells Marieke over coffee what happened on Saturday night.",
     "speakers": [
       {
-        "name": "Sara",
+        "name": "Negar",
         "role": "neighbour and storyteller",
         "voice": "female"
       },
@@ -702,11 +702,11 @@
     "lines": [
       {
         "speaker": "Marieke",
-        "nl": "Sara, je ziet er moe uit. Wat is er aan de hand?",
-        "en": "Sara, you look tired. What is going on?"
+        "nl": "Negar, je ziet er moe uit. Wat is er aan de hand?",
+        "en": "Negar, you look tired. What is going on?"
       },
       {
-        "speaker": "Sara",
+        "speaker": "Negar",
         "nl": "Je gelooft niet wat er zaterdagavond is gebeurd!",
         "en": "You will not believe what happened on Saturday evening!"
       },
@@ -716,12 +716,12 @@
         "en": "Tell me! I will make coffee in the meantime."
       },
       {
-        "speaker": "Sara",
+        "speaker": "Negar",
         "nl": "Het was zo: we kwamen terug van een feestje bij Daan. Het was al na middernacht.",
         "en": "It was like this: we were coming back from a party at Daan's. It was already past midnight."
       },
       {
-        "speaker": "Sara",
+        "speaker": "Negar",
         "nl": "Toen we voor de deur stonden, merkte ik dat ik geen sleutel had.",
         "en": "When we stood at the door, I noticed that I had no key."
       },
@@ -731,7 +731,7 @@
         "en": "Oh no. And Ali?"
       },
       {
-        "speaker": "Sara",
+        "speaker": "Negar",
         "nl": "Ali had zijn sleutels thuis laten liggen, want hij dacht dat ik de mijne bij me had.",
         "en": "Ali had left his keys at home, because he thought I had mine with me."
       },
@@ -741,7 +741,7 @@
         "en": "So you had locked yourselves out."
       },
       {
-        "speaker": "Sara",
+        "speaker": "Negar",
         "nl": "Precies. Ik had ze waarschijnlijk in de trein verloren. Ik raakte bijna in paniek.",
         "en": "Exactly. I had probably lost them on the train. I almost panicked."
       },
@@ -751,12 +751,12 @@
         "en": "Why did you not ring my bell?"
       },
       {
-        "speaker": "Sara",
+        "speaker": "Negar",
         "nl": "We wilden je niet wakker maken. Toen zag Ali dat het keukenraam op een kier stond.",
         "en": "We did not want to wake you. Then Ali saw that the kitchen window was slightly open."
       },
       {
-        "speaker": "Sara",
+        "speaker": "Negar",
         "nl": "Hij haalde een ladder uit de schuur en klom naar boven. En opeens stond er een agent achter ons!",
         "en": "He got a ladder from the shed and climbed up. And suddenly there was a police officer behind us!"
       },
@@ -766,7 +766,7 @@
         "en": "Unbelievable! Who had called the police?"
       },
       {
-        "speaker": "Sara",
+        "speaker": "Negar",
         "nl": "De overbuurman. Die dacht dat we inbrekers waren.",
         "en": "The neighbour across the street. He thought we were burglars."
       },
@@ -776,7 +776,7 @@
         "en": "And did the officer believe you?"
       },
       {
-        "speaker": "Sara",
+        "speaker": "Negar",
         "nl": "Eerst niet. Maar nadat Ali zijn rijbewijs had laten zien, vertrouwde hij ons.",
         "en": "Not at first. But after Ali had shown his driving licence, he trusted us."
       },
@@ -786,7 +786,7 @@
         "en": "And the keys?"
       },
       {
-        "speaker": "Sara",
+        "speaker": "Negar",
         "nl": "Die lagen gewoon in de zak van mijn andere jas. Ik had de hele tijd de verkeerde jas aan gehad.",
         "en": "They were simply in the pocket of my other coat. I had been wearing the wrong coat the whole time."
       }
@@ -799,7 +799,7 @@
           "He had lost them on the train",
           "He had given them to Daan",
           "He had locked them in the car",
-          "He thought Sara had hers"
+          "He thought Negar had hers"
         ],
         "correct": 3
       },
@@ -829,7 +829,7 @@
         "id": "qd4",
         "question": "Where were the keys?",
         "options": [
-          "In the pocket of Sara's other coat",
+          "In the pocket of Negar's other coat",
           "In the train",
           "On the kitchen table",
           "At Daan's"
@@ -1765,15 +1765,15 @@
         "indirectSpeech",
         "pluperfect"
       ],
-      "prompt": "Report it. Start with \"Sara zei dat …\".",
+      "prompt": "Report it. Start with \"Negar zei dat …\".",
       "source": "‘We hadden de sleutels vergeten.’",
       "answers": [
-        "Sara zei dat ze de sleutels hadden vergeten.",
-        "Sara zei dat ze de sleutels vergeten hadden.",
-        "Sara zei dat zij de sleutels hadden vergeten.",
-        "Sara zei dat zij de sleutels vergeten hadden.",
-        "Sara zei dat ze de sleutels waren vergeten.",
-        "Sara zei dat ze de sleutels vergeten waren."
+        "Negar zei dat ze de sleutels hadden vergeten.",
+        "Negar zei dat ze de sleutels vergeten hadden.",
+        "Negar zei dat zij de sleutels hadden vergeten.",
+        "Negar zei dat zij de sleutels vergeten hadden.",
+        "Negar zei dat ze de sleutels waren vergeten.",
+        "Negar zei dat ze de sleutels vergeten waren."
       ]
     },
     {
@@ -1912,7 +1912,7 @@
         "discourse"
       ],
       "prompt": "Choose the best answer.",
-      "question": "\"Nadat Sara had gebeld, ging ze slapen.\" What did she do first?",
+      "question": "\"Nadat Negar had gebeld, ging ze slapen.\" What did she do first?",
       "options": [
         "She went to sleep",
         "She made the call",
@@ -2107,7 +2107,7 @@
           "nl": "En wat gebeurde er toen?"
         },
         {
-          "speaker": "Sara",
+          "speaker": "Negar",
           "nl": "___"
         },
         {
@@ -2137,7 +2137,7 @@
           "nl": "Waarom had je geen sleutel?"
         },
         {
-          "speaker": "Sara",
+          "speaker": "Negar",
           "nl": "___"
         },
         {
@@ -2167,7 +2167,7 @@
           "nl": "Ben je goed thuisgekomen?"
         },
         {
-          "speaker": "Sara",
+          "speaker": "Negar",
           "nl": "___"
         },
         {
@@ -2271,8 +2271,8 @@
         "discourse"
       ],
       "prompt": "Answer aloud in Dutch.",
-      "question": "Vertel kort: wat gebeurde er toen Sara en Ali thuiskwamen?",
-      "questionEn": "Tell briefly: what happened when Sara and Ali got home?",
+      "question": "Vertel kort: wat gebeurde er toen Negar en Ali thuiskwamen?",
+      "questionEn": "Tell briefly: what happened when Negar and Ali got home?",
       "answers": [
         "Ze merkten dat ze geen sleutel hadden. Toen klom Ali via een ladder naar boven.",
         "Ze hadden zichzelf buitengesloten en de buurman belde de politie."

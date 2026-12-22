@@ -4,7 +4,7 @@
   "level": "B1",
   "title": "Dutch society and customs",
   "titleNl": "De Nederlandse samenleving en gewoontes",
-  "scenario": "Marieke explains Dutch customs to Ali and Sara: birthdays, national days, directness and the things newcomers are surprised about.",
+  "scenario": "Marieke explains Dutch customs to Ali and Negar: birthdays, national days, directness and the things newcomers are surprised about.",
   "canDo": [
     {
       "id": "cd-1",
@@ -623,7 +623,7 @@
   "dialogue": {
     "id": "d-main",
     "title": "Waarom zitten we in een kring?",
-    "setting": "Marieke invites Ali and Sara for coffee and explains some Dutch customs.",
+    "setting": "Marieke invites Ali and Negar for coffee and explains some Dutch customs.",
     "speakers": [
       {
         "name": "Marieke",
@@ -631,7 +631,7 @@
         "voice": "female"
       },
       {
-        "name": "Sara",
+        "name": "Negar",
         "role": "newcomer",
         "voice": "female"
       },
@@ -648,7 +648,7 @@
         "en": "Come in! Have a cup of coffee and a piece of cake."
       },
       {
-        "speaker": "Sara",
+        "speaker": "Negar",
         "nl": "Dank je wel. En gefeliciteerd met je verjaardag!",
         "en": "Thank you. And happy birthday!"
       },
@@ -663,7 +663,7 @@
         "en": "Yes, that is typically Dutch. And you also congratulate the family."
       },
       {
-        "speaker": "Sara",
+        "speaker": "Negar",
         "nl": "Dus ik zeg tegen je man ook gefeliciteerd? Daar moet ik aan wennen.",
         "en": "So I also say congratulations to your husband? I have to get used to that."
       },
@@ -683,7 +683,7 @@
         "en": "We are rather direct. Usually we mean nothing bad by it."
       },
       {
-        "speaker": "Sara",
+        "speaker": "Negar",
         "nl": "Bij ons is dat heel anders. Je zegt niet meteen wat je denkt.",
         "en": "In our culture it is very different. You do not say at once what you think."
       },
@@ -703,7 +703,7 @@
         "en": "Right. There children sell toys that they no longer play with."
       },
       {
-        "speaker": "Sara",
+        "speaker": "Negar",
         "nl": "En op 4 mei? Daar heb ik op het werk iets over gehoord.",
         "en": "And on 4 May? I heard something about it at work."
       },
@@ -986,7 +986,7 @@
         "Explain why it is important to you",
         "Compare with a Dutch custom"
       ],
-      "modelAnswer": "Hoi Marieke,\n\nJe vroeg naar Nowruz. Dat is het Perzische nieuwjaar en we vieren het op de eerste dag van de lente. Voor het feest maken we het huis schoon en we zetten een tafel klaar met zeven dingen waarvan de naam met een s begint. Daarna gaan we bij familie op bezoek, te beginnen bij de oudsten.\n\nVoor mij is het een feest waar ik het hele jaar naar uitkijk, omdat iedereen dan tijd voor elkaar heeft. Een beetje zoals Koningsdag: mensen zijn vrolijk en buiten. Het verschil is dat we bij Nowruz niet in een kring zitten en geen oranje dragen!\n\nKom je ook een keer?\n\nGroetjes,\nSara",
+      "modelAnswer": "Hoi Marieke,\n\nJe vroeg naar Nowruz. Dat is het Perzische nieuwjaar en we vieren het op de eerste dag van de lente. Voor het feest maken we het huis schoon en we zetten een tafel klaar met zeven dingen waarvan de naam met een s begint. Daarna gaan we bij familie op bezoek, te beginnen bij de oudsten.\n\nVoor mij is het een feest waar ik het hele jaar naar uitkijk, omdat iedereen dan tijd voor elkaar heeft. Een beetje zoals Koningsdag: mensen zijn vrolijk en buiten. Het verschil is dat we bij Nowruz niet in een kring zitten en geen oranje dragen!\n\nKom je ook een keer?\n\nGroetjes,\nNegar",
       "targetTags": [
         "relativeClause",
         "erPreposition"
@@ -2094,10 +2094,10 @@
       "tags": [
         "questions"
       ],
-      "prompt": "Ask what Sara will take along.",
+      "prompt": "Ask what Negar will take along.",
       "lines": [
         {
-          "speaker": "Sara",
+          "speaker": "Negar",
           "nl": "Ik ga zaterdag naar een verjaardag."
         },
         {
@@ -2105,7 +2105,7 @@
           "nl": "___"
         },
         {
-          "speaker": "Sara",
+          "speaker": "Negar",
           "nl": "Bloemen. Dat vindt ze altijd leuk."
         }
       ],

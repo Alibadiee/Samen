@@ -5,9 +5,10 @@ Last updated: 2026-12-21 (all four milestones built; see [READINESS.md](READINES
 ## Where things stand
 - Plan approved 2026-12-21 (Claude Doc "Dutch learning app: build plan" in the project).
 - Milestones A (architecture, sync), B (curriculum, SRS, AI), C (UI, co-op) and D (verification, docs) are implemented.
-- 208 unit/integration/UI tests and 8 Playwright E2E scenarios pass; typecheck, lint, content check and build are clean.
+- 248 unit/integration/UI tests and 10 Playwright E2E scenarios pass; typecheck, lint, content check and build are clean.
   CI runs all of it on every push (`.github/workflows/ci.yml`).
 - Sync moved from Google Apps Script to Supabase (ADR 0008).
+- 2026-12-22, upgrade stage 1 and 2: recorded voices (docs/AUDIO.md, recordings not made yet) and connect links (ADR 0009).
 - Waiting on Ali: create the Supabase project (docs/SUPABASE-SETUP.md) and choose hosting (docs/SETUP.md, Cloudflare Pages recommended).
 
 ## How to run
@@ -32,22 +33,27 @@ npm run docs:schemas     # regenerate docs/SCHEMAS.md after changing src/core/ev
 | `src/learn/` | SRS (ts-fsrs), session planner, rule checker, placement, readiness, co-op sets and channel |
 | `src/adapters/` | Claude (`anthropicLlm.ts`), offline LLM, speech (Web Speech, Azure, OpenAI), key store, registry |
 | `src/app/` | `service.ts` (data and sync API), `learning.ts` (learning API), `tabLock.ts` (one tab at a time) |
-| `src/ui/` | `App.tsx` shell and nav, `screens/`, `players/` (exercises, word cards, content views), `components/` |
+| `src/ui/` | `App.tsx` shell and nav, `screens/`, `players/` (exercises, word cards, content views), `components/`, `street/` (drawn houses, riders, faces; the state behind them is `src/learn/street.ts`) |
 | `tests/` | Vitest suites; `tests/sync/supabaseHarness.ts` runs the real `setup.sql` in PGlite as the `anon` role |
 | `e2e/` | Playwright specs; `e2e/fixtures.ts` routes the Supabase URL to the harness so two browser contexts sync for real |
 
 ## Decisions
-`docs/adr/` 0001 to 0008. The ones to read first: event log (0002), sync without sign-in (0003, transport in 0008), adapters and
+`docs/adr/` 0001 to 0009. The ones to read first: event log (0002), sync without sign-in (0003, transport in 0008), adapters and
 model routing (0005), one tab and offline (0007).
 
 ## Things that are easy to get wrong
 - Lessons are keyed `unitId/lessonId` (lesson ids repeat across units).
 - Card ids are `w:<unit>:<lexeme>:r|p`; produce cards appear only after the recognise card.
 - `setup.sql` must stay safe to re-run (keeps data and code). Change it with `create or replace`, and keep the
-  revokes: only the five `samen_*` functions are callable with the publishable key.
+  revokes: only the ten granted `samen_*` functions are callable with the publishable key.
 - Co-op games are not deleted at the end (the partner may still be reading the result); `CoopChannel.host` sweeps games
   idle for 24 hours.
 - Answers and reviews are reported once per item even on double clicks (guards in the players); keep that when editing.
+- Word help (`src/learn/glossary.ts`) comes from the course words, their forms and `src/content/coreGlosses.ts`; a word it does not know says so.
+- Where a learner stopped in a lesson (`src/ui/lessonPlace.ts`) and the sound setting stay on that computer and are not synced.
+- The course content is its own build chunk (`vite.config.ts`), so app updates leave it cached.
+- The street is worked out from recorded learning (`src/learn/street.ts`) and never stored, so it needs no sync of its own.
+- A screen with the `runner` class hides the menu (CSS `:has`). Give every such screen its own Stop button.
 - UI copy is plain English; Persian notes appear only where content has `fa` and the learner enabled them.
 
 ## Resuming after a break

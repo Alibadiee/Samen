@@ -11,8 +11,10 @@ export type Route =
   | { name: 'lesson'; unitId: string; lessonId: string }
   | { name: 'placement' }
   | { name: 'report' }
-  | { name: 'coop' }
+  | { name: 'coop'; join?: string }
+  | { name: 'words' }
   | { name: 'trouble' }
+
   | { name: 'settings' };
 
 export interface AppCtx {

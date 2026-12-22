@@ -2,14 +2,16 @@ import { useState } from 'react';
 import type { MonthlyReview } from '../../adapters/llm';
 import { GRAMMAR_TAGS, type GrammarTag } from '../../content/taxonomy';
 import { localDay } from '../../core/days';
+import { profileStreak } from '../../core/fold';
 import { describeSkill } from '../../learn/readiness';
 import { weakTagScores } from '../../app/learning';
 import { ProgressBar, SkillRadar } from '../components/bits';
+import { Calendar } from '../street/Week';
 import { useApp } from '../context';
 import { useLive } from '../useService';
 
 export function Report() {
-  const { learning, profileId, adapters, showPersian, notice } = useApp();
+  const { learning, profileId, adapters, showPersian, notice, go } = useApp();
   const [now] = useState(() => Date.now());
   const data = useLive(async (s) => ({ state: await s.profileState(profileId), report: await learning.report(profileId) }), [profileId]);
   const [review, setReview] = useState<MonthlyReview | null>(null);
@@ -21,6 +23,7 @@ export function Report() {
   const minutes30 = last30.reduce((n, d) => n + (state.minutesByDay[d] ?? 0), 0);
   const days30 = last30.filter((d) => state.practisedDays.has(d)).length;
   const weak = weakTagScores(state, now);
+  const streak = profileStreak(state, localDay(now, tz));
 
   const monthly = async () => {
     setBusy(true);
@@ -33,7 +36,29 @@ export function Report() {
 
   return (
     <section className="stack">
-      <h1>Where am I?</h1>
+      <h1>Progress</h1>
+      <div className="finish-facts">
+        <div>
+          <strong>{streak.current}</strong>
+          <span>days in a row (best {streak.longest})</span>
+        </div>
+        <div>
+          <strong>{state.xpTotal}</strong>
+          <span>XP</span>
+        </div>
+        <div>
+          <strong>{report.knownWords}</strong>
+          <span>words you know well</span>
+        </div>
+        <div>
+          <strong>{report.unitsPassed.length}</strong>
+          <span>of {learning.units.length} units passed</span>
+        </div>
+      </div>
+      <div className="card stack">
+        <h2>Your evenings</h2>
+        <Calendar state={state} today={localDay(now, tz)} />
+      </div>
       <div className="grid">
         <div className="card center">
           <SkillRadar values={report.skills} />
@@ -42,12 +67,6 @@ export function Report() {
           <h2>B1 readiness: {report.b1Readiness}%</h2>
           <ProgressBar value={report.b1Readiness / 100} label="B1 readiness" />
           <p className="small muted">Combines your skill levels (50%), known words (30%) and units passed (20%). B1 here means ready for Staatsexamen NT2 programme I.</p>
-          <p>
-            Words you know well: <strong>{report.knownWords}</strong> of {report.totalWords}
-          </p>
-          <p>
-            Units passed: <strong>{report.unitsPassed.length}</strong> of {learning.units.length}
-          </p>
           <p>
             Last 30 days: {days30} days, {Math.round(minutes30)} minutes
           </p>
@@ -70,7 +89,12 @@ export function Report() {
         )}
       </div>
       <div className="card">
-        <h2>Mistake patterns (last 30 days)</h2>
+        <div className="between">
+          <h2>Mistake patterns (last 30 days)</h2>
+          <button type="button" onClick={() => go({ name: 'trouble' })}>
+            Practise trouble words
+          </button>
+        </div>
         {Object.keys(weak).length === 0 ? (
           <p className="muted">No repeated mistakes right now.</p>
         ) : (

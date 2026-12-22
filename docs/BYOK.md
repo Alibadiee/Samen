@@ -7,7 +7,7 @@ Samen works fully without any key. Keys add quality, not features you depend on.
 | Answers marked by the built-in Dutch checker (names the mistake, e.g. "verb second") | Claude also accepts any natural answer and explains in more depth |
 | Writing gets an offline check (length, content points, corrections near the model answer) | Claude marks writing on the five-part exam rubric with corrections |
 | Roleplay follows the unit script | Claude plays the partner freely and corrects one error per turn |
-| Browser voices (Chrome/Edge have good Dutch voices) | Azure neural voices (Fenna, Maarten) or OpenAI voices |
+| Course recordings, otherwise browser voices (Edge has the best Dutch ones) | Azure neural voices (Fenna, Maarten) or OpenAI voices |
 | Browser speech recognition, word-match score | Azure recognition with pronunciation scores, or OpenAI transcription |
 
 ## Which models do what

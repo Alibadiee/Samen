@@ -756,7 +756,7 @@
  "dialogue": {
   "id": "d-main",
   "title": "Old photos",
-  "setting": "Marieke has invited Ali and Sara for coffee and shows them a photo album.",
+  "setting": "Marieke has invited Ali and Negar for coffee and shows them a photo album.",
   "speakers": [
    {
     "name": "Marieke",
@@ -764,13 +764,13 @@
     "voice": "female"
    },
    {
-    "name": "Sara",
+    "name": "Negar",
     "role": "neighbour of Marieke",
     "voice": "female"
    },
    {
     "name": "Ali",
-    "role": "Sara's husband",
+    "role": "Negar's husband",
     "voice": "male"
    }
   ],
@@ -781,7 +781,7 @@
     "en": "Look, this is me. I was six then."
    },
    {
-    "speaker": "Sara",
+    "speaker": "Negar",
     "nl": "Wat een leuke foto! Waar was dat?",
     "en": "What a nice photo! Where was that?"
    },
@@ -801,7 +801,7 @@
     "en": "Yes, every morning. I fed the chickens and then walked to school."
    },
    {
-    "speaker": "Sara",
+    "speaker": "Negar",
     "nl": "Was de school ver?",
     "en": "Was the school far?"
    },
@@ -821,7 +821,7 @@
     "en": "It wasn't always fun, you know. The teacher was very strict."
    },
    {
-    "speaker": "Sara",
+    "speaker": "Negar",
     "nl": "Kreeg je vaak straf?",
     "en": "Did you often get punished?"
    },
@@ -836,12 +836,12 @@
     "en": "And you two? What was your childhood like?"
    },
    {
-    "speaker": "Sara",
+    "speaker": "Negar",
     "nl": "Ik groeide op in een grote stad. We woonden in een flat.",
     "en": "I grew up in a big city. We lived in a flat."
    },
    {
-    "speaker": "Sara",
+    "speaker": "Negar",
     "nl": "Ik speelde vaak met mijn neefjes op het dak.",
     "en": "I often played with my cousins on the roof."
    },
@@ -889,7 +889,7 @@
    },
    {
     "id": "q3",
-    "question": "Where did Sara often play?",
+    "question": "Where did Negar often play?",
     "options": [
      "On the roof",
      "On the ditch",
@@ -1777,7 +1777,7 @@
     "imperfect"
    ],
    "prompt": "Fill in the gap.",
-   "text": "Sara speelde vaak met ___ neefjes.",
+   "text": "Negar speelde vaak met ___ neefjes.",
    "gaps": [
     [
      "haar"
@@ -2204,7 +2204,7 @@
      "nl": "Hoe kwam jij vroeger op school?"
     },
     {
-     "speaker": "Sara",
+     "speaker": "Negar",
      "nl": "___"
     },
     {
@@ -2276,7 +2276,7 @@
     "participle"
    ],
    "prompt": "Fill in the gap.",
-   "text": "Sara ___ in een grote stad opgegroeid.",
+   "text": "Negar ___ in een grote stad opgegroeid.",
    "gaps": [
     [
      "is"

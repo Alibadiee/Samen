@@ -4,7 +4,7 @@
   "level": "B1",
   "title": "Giving opinions and debating",
   "titleNl": "Je mening geven en discussiëren",
-  "scenario": "Sara, Daan and Ali discuss a plan to ban cars from the city centre and the pros and cons of working from home.",
+  "scenario": "Negar, Daan and Ali discuss a plan to ban cars from the city centre and the pros and cons of working from home.",
   "canDo": [
     {
       "id": "cd-1",
@@ -636,10 +636,10 @@
   "dialogue": {
     "id": "d-main",
     "title": "Geen auto's meer in het centrum?",
-    "setting": "In the lunch break Sara and Daan talk about a plan to close the city centre to cars. Ali joins them.",
+    "setting": "In the lunch break Negar and Daan talk about a plan to close the city centre to cars. Ali joins them.",
     "speakers": [
       {
-        "name": "Sara",
+        "name": "Negar",
         "role": "colleague",
         "voice": "female"
       },
@@ -650,13 +650,13 @@
       },
       {
         "name": "Ali",
-        "role": "Sara's husband",
+        "role": "Negar's husband",
         "voice": "male"
       }
     ],
     "lines": [
       {
-        "speaker": "Sara",
+        "speaker": "Negar",
         "nl": "Heb je het gelezen? De gemeente wil auto's in de binnenstad verbieden.",
         "en": "Have you read it? The municipality wants to ban cars in the city centre."
       },
@@ -666,7 +666,7 @@
         "en": "Yes, I saw it. Honestly, I don't think it's a good idea."
       },
       {
-        "speaker": "Sara",
+        "speaker": "Negar",
         "nl": "Waarom niet? Volgens mij wordt het centrum dan veel rustiger.",
         "en": "Why not? I think the centre will become much quieter."
       },
@@ -676,7 +676,7 @@
         "en": "Maybe, but the business owners will lose customers then."
       },
       {
-        "speaker": "Sara",
+        "speaker": "Negar",
         "nl": "Dat hangt ervan af. Als het centrum gezellig is, komen mensen graag met de fiets.",
         "en": "That depends. If the centre is pleasant, people like to come by bike."
       },
@@ -686,7 +686,7 @@
         "en": "Not everyone can cycle. My mother is eighty and always goes by car."
       },
       {
-        "speaker": "Sara",
+        "speaker": "Negar",
         "nl": "Daar heb je gelijk in. Daarom moet er een goede bus komen.",
         "en": "You're right about that. That's why there should be a good bus."
       },
@@ -696,14 +696,14 @@
         "en": "What are you talking about?"
       },
       {
-        "speaker": "Sara",
+        "speaker": "Negar",
         "nl": "Over de auto's in het centrum. Daan is tegen, terwijl ik juist voor ben.",
         "en": "About the cars in the centre. Daan is against, whereas I am actually in favour."
       },
       {
         "speaker": "Ali",
-        "nl": "Ik ben het met Sara eens. Er is nu veel overlast en de uitstoot is hoog.",
-        "en": "I agree with Sara. There is a lot of nuisance now and emissions are high."
+        "nl": "Ik ben het met Negar eens. Er is nu veel overlast en de uitstoot is hoog.",
+        "en": "I agree with Negar. There is a lot of nuisance now and emissions are high."
       },
       {
         "speaker": "Daan",
@@ -721,7 +721,7 @@
         "en": "Ban cars only on Sundays, so that the shops stay accessible during the week."
       },
       {
-        "speaker": "Sara",
+        "speaker": "Negar",
         "nl": "Dat lijkt me redelijk. Bovendien kun je het eerst een jaar proberen.",
         "en": "That seems reasonable to me. Besides, you can try it for a year first."
       },
@@ -762,7 +762,7 @@
         "question": "What is Ali's opinion?",
         "options": [
           "He agrees with Daan",
-          "He agrees with Sara",
+          "He agrees with Negar",
           "He has no opinion"
         ],
         "correct": 1
@@ -1003,7 +1003,7 @@
         "Mention one point from the other side",
         "End with a conclusion"
       ],
-      "modelAnswer": "Geachte redactie,\n\nDe gemeente wil onze straat op zondag sluiten voor auto's. Volgens mij is dat een goed idee. Ten eerste kunnen kinderen dan veilig buiten spelen. Bovendien is er veel minder lawaai, zodat de bewoners rustig in hun tuin kunnen zitten.\n\nAan de andere kant begrijp ik dat sommige mensen hun auto nodig hebben, bijvoorbeeld om familie te bezoeken. Daarom moet de gemeente een parkeerplaats in de buurt regelen.\n\nHoewel niet iedereen blij zal zijn, denk ik dat we het een half jaar moeten proberen. Kortom, ik ben voor een autovrije zondag.\n\nMet vriendelijke groet,\nSara",
+      "modelAnswer": "Geachte redactie,\n\nDe gemeente wil onze straat op zondag sluiten voor auto's. Volgens mij is dat een goed idee. Ten eerste kunnen kinderen dan veilig buiten spelen. Bovendien is er veel minder lawaai, zodat de bewoners rustig in hun tuin kunnen zitten.\n\nAan de andere kant begrijp ik dat sommige mensen hun auto nodig hebben, bijvoorbeeld om familie te bezoeken. Daarom moet de gemeente een parkeerplaats in de buurt regelen.\n\nHoewel niet iedereen blij zal zijn, denk ik dat we het een half jaar moeten proberen. Kortom, ik ben voor een autovrije zondag.\n\nMet vriendelijke groet,\nNegar",
       "targetTags": [
         "subordinators",
         "discourse"
@@ -1086,14 +1086,14 @@
         "subordinators"
       ],
       "prompt": "Fill in: hoewel, zodat or tenzij.",
-      "text": "___ het regent, gaat Sara met de fiets.",
+      "text": "___ het regent, gaat Negar met de fiets.",
       "gaps": [
         [
           "Hoewel",
           "Ofschoon"
         ]
       ],
-      "en": "Although it is raining, Sara goes by bike."
+      "en": "Although it is raining, Negar goes by bike."
     },
     {
       "id": "x02",
@@ -1136,13 +1136,13 @@
         "verbFinal"
       ],
       "prompt": "Fill in the gap.",
-      "text": "Daan is tegen het plan, terwijl Sara juist voor ___.",
+      "text": "Daan is tegen het plan, terwijl Negar juist voor ___.",
       "gaps": [
         [
           "is"
         ]
       ],
-      "en": "Daan is against the plan, whereas Sara is actually for it."
+      "en": "Daan is against the plan, whereas Negar is actually for it."
     },
     {
       "id": "x05",
@@ -1756,10 +1756,10 @@
         "subordinators"
       ],
       "prompt": "Join with \"terwijl\". Keep the order of the two ideas.",
-      "source": "Daan werkt op kantoor. Sara werkt thuis.",
+      "source": "Daan werkt op kantoor. Negar werkt thuis.",
       "answers": [
-        "Daan werkt op kantoor, terwijl Sara thuis werkt.",
-        "Daan werkt op kantoor terwijl Sara thuis werkt."
+        "Daan werkt op kantoor, terwijl Negar thuis werkt.",
+        "Daan werkt op kantoor terwijl Negar thuis werkt."
       ]
     },
     {
@@ -2126,10 +2126,10 @@
       "tags": [
         "wordChoice"
       ],
-      "prompt": "Agree with Sara.",
+      "prompt": "Agree with Negar.",
       "lines": [
         {
-          "speaker": "Sara",
+          "speaker": "Negar",
           "nl": "Zonder auto's is het centrum veel veiliger."
         },
         {
@@ -2137,7 +2137,7 @@
           "nl": "___"
         },
         {
-          "speaker": "Sara",
+          "speaker": "Negar",
           "nl": "Fijn dat we het eens zijn."
         }
       ],
