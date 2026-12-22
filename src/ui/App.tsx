@@ -148,16 +148,40 @@ function Shell({ service, profileId, onSwitch }: { service: SamenService; profil
   );
 }
 
+/** The learner chosen in this tab. Opening Samen again asks "Who are you?"; a reload does not. */
+const tabLearner = {
+  get: () => {
+    try {
+      return sessionStorage.getItem('samen.learner');
+    } catch {
+      return null;
+    }
+  },
+  set: (id: string | null) => {
+    try {
+      if (id) sessionStorage.setItem('samen.learner', id);
+      else sessionStorage.removeItem('samen.learner');
+    } catch {
+      // Storage refused: a reload asks again.
+    }
+  },
+};
+
 export function App({ service, invite }: { service: SamenService; invite?: ConnectInvite | 'broken' | null }) {
-  const [pending, setPending] = useState(invite ?? null);
+  // A private address on a connected computer has nothing left to do.
+  const [pending, setPending] = useState(() => (invite && invite !== 'broken' && invite.permanent && service.isPaired ? null : (invite ?? null)));
+  const [auto, setAuto] = useState(false);
+  const connected = useCallback(() => setPending(null), []);
   const [profileId, setProfileId] = useState<string | null | undefined>(undefined);
   useEffect(() => {
     let live = true;
-    void service.store.getMeta('activeProfileId').then(async (id) => {
+    void service.profiles().then((all) => {
       if (!live) return;
-      // A remembered learner that no longer exists (e.g. after an import) goes back to the picker.
-      const known = id ? (await service.profiles()).some((p) => p.profileId === id) : false;
-      if (live) setProfileId(known ? id : null);
+      // A learner that no longer exists (e.g. after an import) goes back to the picker.
+      const id = tabLearner.get();
+      setProfileId(all.some((p) => p.profileId === id) ? id : null);
+      // With learners already here, joining someone else's data needs a yes.
+      setAuto(all.length === 0);
     });
     const onVisible = () => document.visibilityState === 'visible' && void service.syncNow();
     document.addEventListener('visibilitychange', onVisible);
@@ -169,6 +193,7 @@ export function App({ service, invite }: { service: SamenService; invite?: Conne
   }, [service]);
   const pick = (id: string | null) => {
     setProfileId(id);
+    tabLearner.set(id);
     void service.store.setMeta('activeProfileId', id);
   };
   return (
@@ -177,7 +202,7 @@ export function App({ service, invite }: { service: SamenService; invite?: Conne
         <p>Loading…</p>
       ) : pending ? (
         <main className="main narrow">
-          <ConnectScreen invite={pending} onDone={() => setPending(null)} />
+          <ConnectScreen invite={pending} auto={auto && pending !== 'broken' && !!pending.permanent} onDone={connected} />
         </main>
       ) : profileId ? (
         <Shell key={profileId} service={service} profileId={profileId} onSwitch={() => pick(null)} />

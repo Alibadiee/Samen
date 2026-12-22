@@ -5,8 +5,10 @@ export interface ConnectInvite {
   url: string;
   /** Publishable key: public by design, it can read nothing on its own. */
   key: string;
-  /** The link's one-time secret, or the short code typed by hand. */
+  /** The link's one-time secret, the short code typed by hand, or the sync code of a private address. */
   invite: string;
+  /** From a private address: works any time, on any computer. */
+  permanent?: boolean;
 }
 
 const TOKEN_CHARS = 'ABCDEFGHJKLMNPQRSTUVWXYZ23456789';
@@ -24,24 +26,27 @@ export function deviceLabel(ua = globalThis.navigator?.userAgent ?? ''): string 
 }
 
 const PREFIX = '#connect=';
+const HOME_PREFIX = '#home=';
 
 /**
  * The details travel after "#", which browsers never send to the web host. The page removes them from the address
- * bar as soon as it opens, and the secret works once, for 15 minutes.
+ * bar as soon as it opens. The secret of a one-time link works once, for 15 minutes; a private address keeps working.
  */
 export function connectLink(appUrl: string, i: ConnectInvite): string {
+  const prefix = i.permanent ? HOME_PREFIX : PREFIX;
   const data = btoa(JSON.stringify([1, i.url, i.key, i.invite])).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '');
-  return `${appUrl.replace(/#.*$/, '')}${PREFIX}${data}`;
+  return `${appUrl.replace(/#.*$/, '')}${prefix}${data}`;
 }
 
 /** The invitation in a link's hash; null when there is none, 'broken' when it was cut off or changed. */
 export function readConnectHash(hash: string): ConnectInvite | 'broken' | null {
-  if (!hash.startsWith(PREFIX)) return null;
+  const permanent = hash.startsWith(HOME_PREFIX);
+  if (!permanent && !hash.startsWith(PREFIX)) return null;
   try {
-    const parts: unknown = JSON.parse(atob(hash.slice(PREFIX.length).replace(/-/g, '+').replace(/_/g, '/')));
+    const parts: unknown = JSON.parse(atob(hash.slice((permanent ? HOME_PREFIX : PREFIX).length).replace(/-/g, '+').replace(/_/g, '/')));
     if (Array.isArray(parts) && parts[0] === 1 && parts.length === 4 && parts.slice(1).every((x) => typeof x === 'string' && x)) {
       const [, url, key, invite] = parts as [number, string, string, string];
-      if (new URL(url).protocol === 'https:') return { url, key, invite };
+      if (new URL(url).protocol === 'https:') return { url, key, invite, ...(permanent && { permanent }) };
     }
   } catch {
     // Falls through.

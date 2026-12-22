@@ -27,10 +27,12 @@ Never use the *secret* / *service_role* key in Samen.
 ## 4. Connect the computers
 1. **First computer:** in Samen, **Settings** > **Connection** > paste the Project URL, the publishable key and the
    sync code > **Pair this computer**.
-2. **Every other computer:** on the first one press **Make a connect link**, send yourself the link, open it on the other
-   computer and press **Connect**. The link works once, for 15 minutes.
+2. **Every other computer:** open the private address, shown on the first one under **Settings** > **Connection**. It
+   works on any computer at any time, so keep it between you. Or press **Make a connect link** for a link that works
+   once, for 15 minutes.
 
 Each computer gets its own access. To cut one off, press **Disconnect** next to it in **Settings** > **Connection**.
+If that computer has the private address, also change the sync code, because the address would let it back in.
 
 Samen syncs when it opens, when you come back to its tab, every five minutes, and when you press **Sync now**.
 

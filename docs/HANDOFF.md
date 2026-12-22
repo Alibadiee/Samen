@@ -5,7 +5,7 @@ Last updated: 2026-12-21 (all four milestones built; see [READINESS.md](READINES
 ## Where things stand
 - Plan approved 2026-12-21 (Claude Doc "Dutch learning app: build plan" in the project).
 - Milestones A (architecture, sync), B (curriculum, SRS, AI), C (UI, co-op) and D (verification, docs) are implemented.
-- 220 unit/integration/UI tests and 9 Playwright E2E scenarios pass; typecheck, lint, content check and build are clean.
+- 221 unit/integration/UI tests and 10 Playwright E2E scenarios pass; typecheck, lint, content check and build are clean.
   CI runs all of it on every push (`.github/workflows/ci.yml`).
 - Sync moved from Google Apps Script to Supabase (ADR 0008).
 - 2026-12-22, upgrade stage 1 and 2: recorded voices (docs/AUDIO.md, recordings not made yet) and connect links (ADR 0009).

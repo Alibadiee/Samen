@@ -92,7 +92,7 @@ function InviteComputer() {
   const live = inv && inv.expires > now ? inv : null;
   return (
     <div className="card stack">
-      <h3>Connect another computer</h3>
+      <h3>Connect with a one-time link</h3>
       {live ? (
         <>
           <p>Open this link on the other computer. It works once, for {Math.max(1, Math.ceil((live.expires - now) / 60_000))} more minutes.</p>
@@ -127,13 +127,42 @@ function InviteComputer() {
         </>
       ) : (
         <>
-          <p>{inv ? 'That link has expired.' : 'Make a link, open it on the other computer, and it is connected.'} Nobody signs in.</p>
+          <p>{inv ? 'That link has expired.' : 'Safer to send by email or chat: it works once, on one computer, for 15 minutes.'}</p>
           <button type="button" className="primary" disabled={busy} onClick={() => void make()}>
             {busy ? 'Making the link…' : 'Make a connect link'}
           </button>
         </>
       )}
       {err && <p role="alert" className="feedback bad">{err}</p>}
+    </div>
+  );
+}
+
+function PrivateAddress() {
+  const address = useLive((s) => s.privateAddress(location.origin + location.pathname));
+  const [msg, setMsg] = useState<string | null>(null);
+  if (!address) return null;
+  return (
+    <div className="card stack">
+      <h3>Your private address</h3>
+      <p>Open this address on any laptop, at any time. Samen connects by itself and asks who you are.</p>
+      <input type="text" readOnly aria-label="Private address" value={address} onFocus={(e) => e.target.select()} />
+      <div className="row">
+        <button
+          type="button"
+          className="primary"
+          onClick={() =>
+            void navigator.clipboard.writeText(address).then(
+              () => setMsg('Copied. Save it as a bookmark on both laptops.'),
+              () => setMsg('Copying was blocked. Select the address and copy it yourself.'),
+            )
+          }
+        >
+          Copy the address
+        </button>
+      </div>
+      {msg && <p role="status">{msg}</p>}
+      <p className="small muted">Keep it between the two of you: anyone who has it can open and change your progress.</p>
     </div>
   );
 }
@@ -301,6 +330,7 @@ export function SyncSettings() {
       {report?.readOnlyReason && <p role="alert">{report.readOnlyReason}</p>}
       {relay ? (
         <>
+          <PrivateAddress />
           <InviteComputer />
           <Computers />
           <div className="row">

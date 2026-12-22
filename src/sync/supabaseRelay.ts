@@ -9,6 +9,8 @@ export interface SupabaseConfig {
   key: string;
   /** The sync code from supabase/setup.sql. */
   code: string;
+  /** The sync code, kept for the private address after `code` became this computer's own token. */
+  home?: string;
 }
 
 export interface SupabaseRelayOptions extends SupabaseConfig {

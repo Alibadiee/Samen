@@ -41,13 +41,15 @@ Follow [SUPABASE-SETUP.md](SUPABASE-SETUP.md). You end up with a Project URL, a 
 **The first computer**
 1. Open the app address in Chrome or Edge. Optional: install it (address bar > *Install Samen*) so it opens like an app
    and works offline.
-2. *Who is learning tonight?* > type your name > **Add**.
+2. *Who are you?* > type your name > **Add**.
 3. **Settings** > **Connection**: fill in the values from Supabase > **Pair this computer**.
 4. **Today** > **Take the test** (placement, 15 to 20 minutes), or skip it and start at unit 1.
 
 **The second computer**
-1. On the first computer: **Settings** > **Connection** > **Make a connect link**, and send the link.
-2. Open it on the second computer and press **Connect**. Nobody signs in.
+1. On the first computer: **Settings** > **Connection** > **Copy the address** (your private address). Open it on the other
+   computer and bookmark it on both. To send access by email or chat, use **Make a connect link** instead: it works once, and
+   the other computer presses **Connect**.
+2. Samen connects and asks *Who are you?* Nobody signs in.
 3. Pick your name, or add yourself as a new learner. Then the placement test and tonight's session.
 
 ## An evening with Samen

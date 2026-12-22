@@ -83,7 +83,7 @@ export class SamenService {
     if (device === null) {
       const token = newDeviceToken();
       await relay.register(token, deviceLabel());
-      const own = { ...cfg, code: token };
+      const own = { ...cfg, code: token, home: cfg.home ?? cfg.code };
       await this.store.setMeta('relay', own);
       this.connect(own);
     }
@@ -109,9 +109,16 @@ export class SamenService {
     return { url: connectLink(appUrl, { url: cfg.url, key: cfg.key, invite: i.link }), words: i.words, expires: Date.now() + INVITE_MS };
   }
 
-  /** Connect this computer with an invitation from the other one. */
+  /** The address that opens Samen connected on any computer. Null when this computer never had the sync code. */
+  async privateAddress(appUrl: string): Promise<string | null> {
+    const cfg = await this.pairing();
+    return cfg?.home ? connectLink(appUrl, { url: cfg.url, key: cfg.key, invite: cfg.home, permanent: true }) : null;
+  }
+
+  /** Connect this computer with an invitation from the other one, or with the private address. */
   async acceptInvite(input: ConnectInvite): Promise<void> {
     if (this.isPaired) throw new RelayError('This computer is already connected.', false);
+    if (input.permanent) return void (await this.pair({ url: input.url, key: input.key, code: input.invite }));
     const base = { url: normaliseSupabaseUrl(input.url), key: input.key.trim() };
     const token = newDeviceToken();
     const relay = this.makeRelay({ ...base, code: token });
@@ -146,7 +153,8 @@ export class SamenService {
 
   /** Check Supabase answers with this key and code before saving them. */
   async pair(input: SupabaseConfig): Promise<{ folderName: string }> {
-    const cfg: SupabaseConfig = { url: normaliseSupabaseUrl(input.url), key: input.key.trim(), code: input.code.trim().toUpperCase() };
+    const code = input.code.trim().toUpperCase();
+    const cfg: SupabaseConfig = { url: normaliseSupabaseUrl(input.url), key: input.key.trim(), code, home: code };
     const relay = this.makeRelay(cfg);
     const r = await relay.ping();
     await this.store.setMeta('relay', cfg);

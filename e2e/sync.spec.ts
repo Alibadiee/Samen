@@ -99,6 +99,47 @@ test('one link connects the second computer, once, and it can be disconnected ag
   for (const c of [aliPc, otherPc, thirdPc]) await c.close();
 });
 
+test('the private address opens Samen connected on any laptop and asks who you are', async ({ browser }) => {
+  const relay = await emulatedSupabase();
+  const aliPc = await browser.newContext();
+  const negarPc = await browser.newContext();
+  for (const c of [aliPc, negarPc]) await relay.attach(c);
+  const ali = await aliPc.newPage();
+  await addLearner(ali, 'Ali');
+  await pair(ali, relay.code);
+  await expect(ali.getByText(/^Up to date/)).toBeVisible();
+  // Still offered after this computer moved to its own access.
+  await ali.getByRole('button', { name: 'Sync now' }).click();
+  const address = await ali.getByRole('textbox', { name: 'Private address' }).inputValue();
+
+  const negar = await negarPc.newPage();
+  const errors = watchErrors(negar);
+  await negar.goto(address);
+  await expect(negar.getByRole('heading', { name: 'Who are you?' })).toBeVisible();
+  await expect(negar.getByRole('button', { name: 'Ali', exact: true })).toBeVisible();
+  expect(negar.url()).not.toContain('#');
+  await negar.getByLabel('New learner').fill('Negar');
+  await negar.getByRole('button', { name: 'Add' }).click();
+  await expect(negar.locator('.nav .who')).toContainText('Negar');
+  await negar.getByRole('button', { name: 'Settings' }).click();
+  await negar.getByRole('button', { name: 'Sync now' }).click();
+  await expect(negar.getByText(/^Up to date/)).toBeVisible();
+
+  // A reload keeps the learner; opening the address again later asks, with both names ready.
+  await negar.reload();
+  await expect(negar.locator('.nav .who')).toContainText('Negar');
+  await negar.close();
+  const later = await negarPc.newPage();
+  await later.goto(address);
+  await expect(later.getByRole('heading', { name: 'Who are you?' })).toBeVisible();
+  await expect(later.getByRole('button', { name: 'Ali', exact: true })).toBeVisible();
+  await later.getByRole('button', { name: 'Negar', exact: true }).click();
+  await expect(later.locator('.nav .who')).toContainText('Negar');
+  if (process.env.SHOT) await ali.screenshot({ path: process.env.SHOT, fullPage: true });
+  expect(errors).toEqual([]);
+  for (const c of [aliPc, negarPc]) await c.close();
+});
+
 test('a wrong sync code is explained, not silently ignored', async ({ browser }) => {
   const relay = await emulatedSupabase();
   const ctx = await browser.newContext();

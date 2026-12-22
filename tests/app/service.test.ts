@@ -26,7 +26,7 @@ describe('SamenService', () => {
   it('pairing checks the relay and saves the details', async () => {
     const { a } = await pairOfComputers();
     expect(a.isPaired).toBe(true);
-    expect(await a.store.getMeta('relay')).toEqual({ url: 'https://test.supabase.co', key: 'k', code: 'CODE' });
+    expect(await a.store.getMeta('relay')).toEqual({ url: 'https://test.supabase.co', key: 'k', code: 'CODE', home: 'CODE' });
   });
 
   it('end to end: offline edits on two computers produce a prompt, and the choice syncs', async () => {

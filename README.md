@@ -32,7 +32,7 @@ with no sign-in in the app and no subscription. AI and neural voices are optiona
 ```
 npm install
 npm run dev            # http://localhost:5173
-npm test               # 220 unit, property, integration and UI tests
+npm test               # 221 unit, property, integration and UI tests
 npm run test:e2e       # Playwright in Chrome (builds and serves the app itself)
 npm run typecheck && npm run lint
 ```

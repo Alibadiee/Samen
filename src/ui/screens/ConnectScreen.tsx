@@ -1,14 +1,32 @@
-import { useState } from 'react';
+import { useCallback, useEffect, useRef, useState } from 'react';
 import type { ConnectInvite } from '../../sync/connect';
 import { useService } from '../useService';
 
-/** Shown when Samen is opened from a connect link. Nothing is sent until the person presses Connect. */
-export function ConnectScreen({ invite, onDone }: { invite: ConnectInvite | 'broken'; onDone: () => void }) {
+/** Shown when Samen is opened from a connect link. Nothing is sent until the person presses Connect, unless `auto`. */
+export function ConnectScreen({ invite, auto, onDone }: { invite: ConnectInvite | 'broken'; auto?: boolean; onDone: () => void }) {
   const service = useService();
   const [already] = useState(() => service.isPaired);
   const [busy, setBusy] = useState(false);
   const [err, setErr] = useState<string | null>(null);
-  const problem = already ? 'This computer is already connected, so there is nothing to do.' : invite === 'broken' ? 'This link is incomplete. Copy the whole link from the other computer, or make a new one.' : null;
+  const problem = already ? 'This computer is already connected, so there is nothing to do.' : invite === 'broken' ? 'This link is incomplete. Copy the whole link from the other computer.' : null;
+  const connect = useCallback(async () => {
+    if (invite === 'broken') return;
+    setBusy(true);
+    setErr(null);
+    try {
+      await service.acceptInvite(invite);
+      onDone();
+    } catch (e) {
+      setErr((e as Error).message);
+      setBusy(false);
+    }
+  }, [invite, onDone, service]);
+  const started = useRef(false);
+  useEffect(() => {
+    if (!auto || started.current) return;
+    started.current = true;
+    void Promise.resolve().then(connect);
+  }, [auto, connect]);
   return (
     <section className="card stack center">
       <h1>{already ? 'Already connected' : 'Connect this computer'}</h1>
@@ -19,17 +37,7 @@ export function ConnectScreen({ invite, onDone }: { invite: ConnectInvite | 'bro
             type="button"
             className="primary big"
             disabled={busy}
-            onClick={async () => {
-              setBusy(true);
-              setErr(null);
-              try {
-                await service.acceptInvite(invite);
-                onDone();
-              } catch (e) {
-                setErr((e as Error).message);
-                setBusy(false);
-              }
-            }}
+            onClick={() => void connect()}
           >
             {busy ? 'Connecting…' : 'Connect'}
           </button>
