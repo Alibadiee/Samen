@@ -1,6 +1,6 @@
 import { UNITS } from '../../src/content/load';
 import { checkAnswer } from '../../src/learn/checker';
-import { COOP_GAME_TTL_MS, COOP_MODES, CoopChannel, CoopNotFoundError, makeCoopSet, newCoopCode, pointsFor, scoreCoop, seededShuffle } from '../../src/learn/coop';
+import { COOP_GAME_TTL_MS, COOP_MODES, COOP_OPEN_MS, CoopChannel, CoopNotFoundError, makeCoopSet, newCoopCode, pointsFor, scoreCoop, seededShuffle } from '../../src/learn/coop';
 import { FakeRelay } from '../../src/sync/fakeRelay';
 
 describe('co-op item sets', () => {
@@ -62,6 +62,20 @@ describe('two-laptop channel', () => {
     await expect(CoopChannel.join(relay, 'ABCDE')).rejects.toBeInstanceOf(CoopNotFoundError);
     await expect(CoopChannel.join(relay, 'bad!')).rejects.toBeInstanceOf(CoopNotFoundError);
     expect(newCoopCode(() => 0)).toBe('AAAAA');
+  });
+
+  it('offers a waiting game to the partner only, until someone joins or it gets old', async () => {
+    let clock = 1_000_000;
+    const relay = new FakeRelay(() => clock);
+    const host = await CoopChannel.host(relay, { mode: 'wordDuel', seed: 's', upToUnit: 6, count: 10, hostProfileId: 'p1', hostName: 'Ali' }, clock, 'ABCDE');
+    const hello = (profileId: string) => ({ profileId, displayName: profileId, answers: [], done: false, updatedAt: clock });
+    await host.publish(hello('p1'));
+    expect(await CoopChannel.findOpen(relay, 'p2', clock)).toEqual({ code: 'ABCDE', mode: 'wordDuel', hostName: 'Ali' });
+    expect(await CoopChannel.findOpen(relay, 'p1', clock)).toBeNull();
+    expect(await CoopChannel.findOpen(relay, 'p2', clock + COOP_OPEN_MS)).toBeNull();
+    clock += 1000;
+    await (await CoopChannel.join(relay, 'ABCDE')).publish(hello('p2'));
+    expect(await CoopChannel.findOpen(relay, 'p2', clock)).toBeNull();
   });
 
   it('sweeps games idle for more than a day when a new game starts, and keeps recent ones', async () => {

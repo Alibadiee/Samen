@@ -1,6 +1,7 @@
 import 'fake-indexeddb/auto';
 import { SamenService } from '../../src/app/service';
 import { RelayAuthError, RelayError } from '../../src/sync/relay';
+import { connectLink, deviceLabel, newDeviceToken, readConnectHash, type ConnectInvite } from '../../src/sync/connect';
 import { normaliseSupabaseUrl, SupabaseRelay } from '../../src/sync/supabaseRelay';
 import { startSupabase, TEST_KEY } from './supabaseHarness';
 
@@ -126,5 +127,93 @@ describe('Supabase storage (supabase/setup.sql) through the real client', () => 
     expect(st.conflicts.map((c) => c.field)).toEqual(['dailyGoalMinutes']);
     const backups = await sb.rpc('samen_list', { p_code: sb.code, p_prefix: 'backups' });
     expect((backups.body as unknown[]).length).toBeGreaterThan(0);
+  });
+
+  it('an invitation works once, for the link or the short code, and gives a token of its own', async () => {
+    const { sb, client } = await setup();
+    const fresh = () => new SupabaseRelay({ url: URL_, key: TEST_KEY, code: '', fetch: sb.fetchShim, sleep: async () => {} });
+    const i = await client.invite();
+    expect(i.words).toMatch(/^[a-z]+-[a-z]+-\d{3}$/);
+    const t1 = newDeviceToken();
+    expect(await fresh().redeem(i.link, t1, 'Edge on Windows')).toBe(true);
+    // The same computer may repeat it (lost answer); another one may not.
+    expect(await fresh().redeem(i.link, t1, 'Edge on Windows')).toBe(true);
+    expect(await fresh().redeem(i.link, newDeviceToken(), 'x')).toBe(false);
+    const other = new SupabaseRelay({ url: URL_, key: TEST_KEY, code: t1, fetch: sb.fetchShim });
+    await other.write('t/a.json', '1');
+    expect((await other.devices()).map((d) => [d.label, d.current])).toEqual([['Edge on Windows', true]]);
+    const j = await client.invite();
+    expect(await fresh().redeem(` ${j.words.toUpperCase().replace(/-/g, ' ')} `, newDeviceToken(), 'Mac')).toBe(true);
+    const stored = JSON.stringify((await sb.db.query('select * from samen_devices')).rows);
+    expect(stored).not.toContain(t1);
+    // Disconnecting one leaves the others alone.
+    await client.disconnect((await other.devices())[0]!.id);
+    await expect(other.ping()).rejects.toBeInstanceOf(RelayAuthError);
+    expect((await client.ping()).device).toBeNull();
+    await sb.db.query('select samen_rotate_code()');
+    expect((await sb.db.query('select * from samen_devices')).rows).toEqual([]);
+  });
+
+  it('an invitation dies after ten wrong guesses or fifteen minutes', async () => {
+    const { sb, client } = await setup();
+    const guess = (invite: string) => client.redeem(invite, newDeviceToken(), 'x');
+    const i = await client.invite();
+    for (let n = 0; n < 10; n++) expect(await guess('fiets-fiets-xxx')).toBe(false);
+    expect(await guess(i.words)).toBe(false);
+    const j = await client.invite();
+    await sb.db.query(`update samen_invites set expires = clock_timestamp() - interval '1 second'`);
+    expect(await guess(j.link)).toBe(false);
+    expect((await sb.rpc('samen_invite', { p_code: 'WRONG' })).status).toBe(400);
+    await expect(sb.asAnon(() => sb.db.query('select * from samen_invites'))).rejects.toThrow(/permission denied/);
+    await expect(sb.asAnon(() => sb.db.query('select * from samen_devices'))).rejects.toThrow(/permission denied/);
+    await expect(sb.asAnon(() => sb.db.query(`select samen_add_device_('${newDeviceToken()}', 'x')`))).rejects.toThrow(/permission denied/);
+  });
+
+  it('a computer paired with the shared code moves to its own token by itself, and invites the other', async () => {
+    const sb = await startSupabase();
+    const opts = { relayFactory: (cfg: { url: string; key: string; code: string }) => new SupabaseRelay({ ...cfg, fetch: sb.fetchShim }), autoSyncMs: 0 };
+    const a = await SamenService.start(`sb-c-${Math.random()}`, opts);
+    const b = await SamenService.start(`sb-d-${Math.random()}`, opts);
+    await a.pair({ url: URL_, key: TEST_KEY, code: sb.code });
+    expect((await a.store.getMeta('relay'))!.code).not.toBe(sb.code);
+    await a.createProfile('Ali', 'tulip');
+    await a.syncNow();
+    const { url } = await a.inviteComputer('https://samen.example/');
+    await b.acceptInvite(readConnectHash(new URL(url).hash) as ConnectInvite);
+    expect((await b.profiles()).map((p) => p.displayName)).toEqual(['Ali']);
+    expect(await a.connectedComputers()).toHaveLength(2);
+    await b.unpair();
+    expect(await a.connectedComputers()).toHaveLength(1);
+  });
+
+  it('keeps working with a Supabase project that still has the older setup', async () => {
+    const sb = await startSupabase();
+    const old = async (u: string, i: RequestInit) => {
+      if (/register|invite|redeem|devices|disconnect/.test(u)) return new Response(JSON.stringify({ code: 'PGRST202', message: 'Could not find the function' }), { status: 404 });
+      const r = await sb.fetchShim(u, i);
+      if (!u.endsWith('samen_ping') || !r.ok) return r;
+      const body = (await r.json()) as Record<string, unknown>;
+      delete body.device;
+      return new Response(JSON.stringify(body), { status: 200 });
+    };
+    const a = await SamenService.start(`sb-e-${Math.random()}`, { relayFactory: (cfg) => new SupabaseRelay({ ...cfg, fetch: old }), autoSyncMs: 0 });
+    await a.pair({ url: URL_, key: TEST_KEY, code: sb.code });
+    expect((await a.syncNow())!.status).toBe('synced');
+    expect((await a.store.getMeta('relay'))!.code).toBe(sb.code);
+    await expect(a.inviteComputer('https://samen.example/')).rejects.toThrow(/keeps your progress/);
+  });
+});
+
+describe('connect links', () => {
+  it('carry the invitation after the #, and damaged ones are recognised', () => {
+    const i = { url: URL_, key: TEST_KEY, invite: 'ABC' };
+    const link = connectLink('https://samen.example/#old', i);
+    expect(link.startsWith('https://samen.example/#connect=')).toBe(true);
+    expect(readConnectHash(new URL(link).hash)).toEqual(i);
+    expect(readConnectHash('')).toBeNull();
+    expect(readConnectHash(new URL(link).hash.slice(0, -6))).toBe('broken');
+    expect(readConnectHash(new URL(connectLink('https://x.example/', { ...i, url: 'http://evil.example' })).hash)).toBe('broken');
+    expect(deviceLabel('Mozilla/5.0 (Windows NT 10.0) Chrome/140 Safari/537 Edg/140')).toBe('Edge on Windows');
+    expect(newDeviceToken()).toMatch(/^[A-Z2-9]{32}$/);
   });
 });

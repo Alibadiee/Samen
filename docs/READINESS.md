@@ -2,6 +2,9 @@
 
 Date: 2026-12-21. Code: `main` of the private Samen repository.
 
+**Update 2026-12-22:** connect links, a token per computer and recorded voices were added after this report (ADR 0009, AUDIO.md).
+Still to verify live: `setup.sql` re-run in the real Supabase project, and the recordings themselves, which are not made yet.
+
 ## Summary
 All four milestones of the approved plan are implemented and tested. The app runs fully offline with no keys: course,
 spaced repetition, rule-based marking, placement, reports, streaks, co-op and backups. Three things have only been

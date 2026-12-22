@@ -7,6 +7,8 @@ import { nextLesson } from '../../learn/planner';
 import { describeSkill } from '../../learn/readiness';
 import { ProgressBar } from '../components/bits';
 import { useApp } from '../context';
+import { COOP_INFO } from '../../learn/coop';
+import { useOpenGame } from '../useOpenGame';
 import { useLive } from '../useService';
 import { ConflictCenter } from './ConflictCenter';
 import { statusLabel } from './SyncSettings';
@@ -27,6 +29,7 @@ export function Home() {
     },
     [profileId],
   );
+  const open = useOpenGame(profileId, 15_000);
   if (!data) return <p>Loading…</p>;
   const { state, others, report, plan } = data;
   const streak = profileStreak(state, today);
@@ -43,8 +46,20 @@ export function Home() {
     <section className="stack">
       <div className="between">
         <h1>Hoi {state.settings.displayName}!</h1>
-        <span className="small muted">Sync: {statusLabel(service.lastReport, service.isPaired)}</span>
+        <button type="button" className="ghost small" onClick={() => go({ name: 'settings' })}>
+          {service.isPaired ? `Connection: ${statusLabel(service.lastReport, true)}` : 'Connect your computers'}
+        </button>
       </div>
+      {open && (
+        <div className="card soft between" role="status">
+          <strong>
+            {open.hostName} started a game: {COOP_INFO[open.mode].title}
+          </strong>
+          <button type="button" className="primary" onClick={() => go({ name: 'coop', join: open.code })}>
+            Join {open.hostName}
+          </button>
+        </div>
+      )}
       {state.conflicts.length > 0 && <ConflictCenter profileId={profileId} conflicts={state.conflicts} />}
       {!state.placement && (
         <div className="card soft between">

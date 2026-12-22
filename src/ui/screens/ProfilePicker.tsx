@@ -47,7 +47,7 @@ export function ProfilePicker({ onPick }: { onPick: (id: string) => void }) {
       </form>
       <details className="card soft">
         <summary>Already learning on another computer, or restoring?</summary>
-        <p className="small muted">Pair this computer with your sync relay to bring your learners back, or import a backup file.</p>
+        <p className="small muted">Connect this computer to bring your learners back, or import a backup file.</p>
         <SyncSettings />
         <BackupPanel />
       </details>

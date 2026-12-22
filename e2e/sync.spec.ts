@@ -13,11 +13,11 @@ test('two computers: Sara learns on hers, her progress reaches Ali’s computer 
 
   await addLearner(ali, 'Ali');
   await pair(ali, relay.code);
-  await expect(ali.getByText(/Paired|Synced|in step/i).first()).toBeVisible();
+  await expect(ali.getByText(/^Up to date/).first()).toBeVisible();
 
   await addLearner(sara, 'Sara');
   await pair(sara, relay.code);
-  await expect(sara.getByText(/Paired|Synced|in step/i).first()).toBeVisible();
+  await expect(sara.getByText(/^Up to date/).first()).toBeVisible();
   await sara.getByRole('button', { name: 'Today' }).click();
   await sara.getByRole('button', { name: 'Start tonight’s session' }).click();
   await doWordCards(sara, 4);
@@ -29,7 +29,7 @@ test('two computers: Sara learns on hers, her progress reaches Ali’s computer 
   // Coming back to the tab syncs.
   await sara.getByRole('button', { name: 'Settings' }).click();
   await sara.getByRole('button', { name: /Sync now/ }).click();
-  await expect(sara.getByText(/Synced|in step/i).first()).toBeVisible();
+  await expect(sara.getByText(/^Up to date/).first()).toBeVisible();
 
   // Ali's computer pulls the changes: Sara is now a learner there too, with her XP, and the files are in the relay folder.
   await ali.getByRole('button', { name: /Sync now/ }).click();
@@ -45,6 +45,58 @@ test('two computers: Sara learns on hers, her progress reaches Ali’s computer 
   expect(errors).toEqual([]);
   await aliPc.close();
   await saraPc.close();
+});
+
+test('one link connects the second computer, once, and it can be disconnected again', async ({ browser }) => {
+  const relay = await emulatedSupabase();
+  const aliPc = await browser.newContext();
+  const otherPc = await browser.newContext();
+  const thirdPc = await browser.newContext();
+  for (const c of [aliPc, otherPc, thirdPc]) await relay.attach(c);
+  const ali = await aliPc.newPage();
+  const errors = watchErrors(ali);
+  await addLearner(ali, 'Ali');
+  await pair(ali, relay.code);
+  await expect(ali.getByText(/^Up to date/)).toBeVisible();
+  await ali.getByRole('button', { name: 'Make a connect link' }).click();
+  const link = await ali.getByRole('textbox', { name: 'Connect link' }).inputValue();
+
+  const other = await otherPc.newPage();
+  errors.push(...watchErrors(other));
+  await other.goto(link);
+  await expect(other.getByRole('heading', { name: 'Connect this computer' })).toBeVisible();
+  expect(other.url()).not.toContain('connect=');
+  await other.getByRole('button', { name: 'Connect', exact: true }).click();
+  // Ali's profile arrived with the connection.
+  await expect(other.getByRole('button', { name: 'Ali', exact: true })).toBeVisible();
+  await other.getByLabel('New learner').fill('Noor');
+  await other.getByRole('button', { name: 'Add' }).click();
+  await other.getByRole('button', { name: 'Settings' }).click();
+  await other.getByRole('button', { name: 'Sync now' }).click();
+  await expect(other.getByText(/^Up to date/)).toBeVisible();
+
+  const third = await thirdPc.newPage();
+  await third.goto(link);
+  await third.getByRole('button', { name: 'Connect', exact: true }).click();
+  await expect(third.getByText(/expired or was already used/)).toBeVisible();
+
+  // A game started on one computer is offered on the other.
+  await ali.getByRole('button', { name: 'Play together' }).click();
+  await ali.getByRole('button', { name: 'Start a game on two laptops' }).click();
+  await expect(ali.getByText(/can press/)).toBeVisible();
+  await other.getByRole('button', { name: 'Today' }).click();
+  await other.getByRole('button', { name: 'Join Ali' }).click();
+  await expect(ali.getByText(/Noor 0\//)).toBeVisible({ timeout: 15_000 });
+
+  await ali.getByRole('button', { name: 'Settings' }).click();
+  await ali.getByRole('button', { name: 'Disconnect', exact: true }).click();
+  await ali.getByRole('button', { name: 'Yes, disconnect it' }).click();
+  await expect(ali.getByRole('button', { name: 'Disconnect', exact: true })).toHaveCount(0);
+  await other.getByRole('button', { name: 'Settings' }).click();
+  await other.getByRole('button', { name: 'Sync now' }).click();
+  await expect(other.getByText(/this computer was disconnected/)).toBeVisible();
+  expect(errors).toEqual([]);
+  for (const c of [aliPc, otherPc, thirdPc]) await c.close();
 });
 
 test('a wrong sync code is explained, not silently ignored', async ({ browser }) => {

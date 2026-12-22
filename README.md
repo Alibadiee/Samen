@@ -23,6 +23,7 @@ with no sign-in in the app and no subscription. AI and neural voices are optiona
 | --- | --- |
 | Put it online and set up both computers | [docs/SETUP.md](docs/SETUP.md) |
 | Connect the two computers through Supabase | [docs/SUPABASE-SETUP.md](docs/SUPABASE-SETUP.md) |
+| Make or change the recorded voices | [docs/AUDIO.md](docs/AUDIO.md) |
 | Add AI or speech keys (optional) | [docs/BYOK.md](docs/BYOK.md) |
 | Know what is finished and what is not | [docs/READINESS.md](docs/READINESS.md) |
 | Continue development | [docs/HANDOFF.md](docs/HANDOFF.md), [docs/adr/](docs/adr/), [docs/SCHEMAS.md](docs/SCHEMAS.md) |
@@ -31,7 +32,7 @@ with no sign-in in the app and no subscription. AI and neural voices are optiona
 ```
 npm install
 npm run dev            # http://localhost:5173
-npm test               # 208 unit, property, integration and UI tests
+npm test               # 220 unit, property, integration and UI tests
 npm run test:e2e       # Playwright in Chrome (builds and serves the app itself)
 npm run typecheck && npm run lint
 ```

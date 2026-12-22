@@ -133,6 +133,8 @@ export interface CoopMeta {
   upToUnit: number;
   count: number;
   hostProfileId: string;
+  /** Shown on the partner's computer ("Ali started a game"). */
+  hostName?: string;
   createdAt: number;
 }
 
@@ -144,6 +146,15 @@ export interface CoopProgress {
   done: boolean;
   updatedAt: number;
 }
+
+export interface OpenGame {
+  code: string;
+  mode: CoopMode;
+  hostName: string;
+}
+
+/** A game waiting for a partner is offered on the other computer for this long. */
+export const COOP_OPEN_MS = 15 * 60 * 1000;
 
 /** A finished or abandoned game's files are removed a day after its last move. */
 export const COOP_GAME_TTL_MS = 24 * 60 * 60 * 1000;
@@ -187,6 +198,24 @@ export class CoopChannel {
     const raw = r[`coop/${c}/meta.json`];
     if (!raw) throw new CoopNotFoundError(c);
     return new CoopChannel(relay, JSON.parse(raw) as CoopMeta);
+  }
+
+  /** The newest game someone else hosts that nobody has joined yet. */
+  static async findOpen(relay: Relay, myProfileId: string, now = Date.now()): Promise<OpenGame | null> {
+    const files = await relay.list('coop');
+    const recent = files.filter((f) => f.path.endsWith('/meta.json') && now - f.modified < COOP_OPEN_MS).sort((a, b) => b.modified - a.modified);
+    if (!recent.length) return null;
+    const metas = await relay.readMany(recent.map((f) => f.path));
+    for (const f of recent) {
+      try {
+        const m = JSON.parse(metas[f.path] ?? '') as CoopMeta;
+        const joined = files.some((x) => x.path.startsWith(`coop/${m.code}/`) && x.path !== f.path && x.path !== `coop/${m.code}/${m.hostProfileId}.json`);
+        if (m.hostProfileId !== myProfileId && !joined) return { code: m.code, mode: m.mode, hostName: m.hostName ?? 'Your partner' };
+      } catch {
+        // Half-written: look again on the next check.
+      }
+    }
+    return null;
   }
 
   async publish(p: Omit<CoopProgress, 'v'>): Promise<void> {

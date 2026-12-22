@@ -264,7 +264,7 @@ describe('co-op', () => {
     const B = mount(ctxFor(sb, new Learning(sb, UNITS), sara), <Coop />);
     const a = within(A.container);
     const b = within(B.container);
-    fireEvent.click(await a.findByText('Start a game and get a code'));
+    fireEvent.click(await a.findByText('Start a game on two laptops'));
     const code = (await a.findByText((_, el) => el?.tagName === 'STRONG' && /^[A-Z0-9]{5}$/.test(el.textContent ?? ''))).textContent!;
     fireEvent.change(await b.findByLabelText('Game code'), { target: { value: code } });
     fireEvent.click(b.getByText('Join'));

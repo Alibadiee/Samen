@@ -13,7 +13,9 @@ app and cannot reach your data (they don't have the sync code).
 1. Sign in at <https://dash.cloudflare.com> (free account). **Workers & Pages** > **Create** > **Pages** >
    **Connect to Git**, and pick the private `Samen` repository.
 2. Build settings: framework preset **None**, build command `npm run build`, output directory `dist`.
-   Under *Environment variables* add `NODE_VERSION` = `22`.
+   Under *Environment variables* add `NODE_VERSION` = `22`. Optional: also add `VITE_SUPABASE_URL` and
+   `VITE_SUPABASE_KEY` (the Project URL and the publishable key, never the secret key). Then the first computer needs only
+   the sync code, and others can type a short code instead of opening the link.
 3. **Save and Deploy.** You get an address like `https://samen-xyz.pages.dev`. Every push to `main` redeploys.
 4. Optional: to hide the site from everyone else, add **Cloudflare Access** (Zero Trust, free for small teams) with a
    rule that only your two email addresses may open it.
@@ -36,22 +38,17 @@ Follow [SUPABASE-SETUP.md](SUPABASE-SETUP.md). You end up with a Project URL, a 
 
 ## 3. Each computer
 
-**Ali's computer**
-1. Open the app address in Chrome or Edge (best Dutch voices and speech recognition). Optional: install it
-   (address bar > *Install Samen*) so it opens like an app and works offline.
-2. *Who is learning tonight?* > type **Ali** > **Add**.
-3. **Settings** > **Sync**: paste the Project URL, publishable key and sync code > **Pair this computer**.
+**The first computer**
+1. Open the app address in Chrome or Edge. Optional: install it (address bar > *Install Samen*) so it opens like an app
+   and works offline.
+2. *Who is learning tonight?* > type your name > **Add**.
+3. **Settings** > **Connection**: fill in the values from Supabase > **Pair this computer**.
 4. **Today** > **Take the test** (placement, 15 to 20 minutes), or skip it and start at unit 1.
 
-**Sara's computer**
-1. Open the same app address.
-2. If Sara has used Samen before (or you are restoring): on the first screen open
-   *Already learning on another computer, or restoring?*, pair with the same three values, and her learner
-   appears. Otherwise add **Sara** as a new learner and pair under **Settings** > **Sync**.
-3. Placement test, then tonight's session.
-
-Sara never signs in anywhere. Her progress goes from her browser to the Supabase project, and from there to Ali's
-computer.
+**The second computer**
+1. On the first computer: **Settings** > **Connection** > **Make a connect link**, and send the link.
+2. Open it on the second computer and press **Connect**. Nobody signs in.
+3. Pick your name, or add yourself as a new learner. Then the placement test and tonight's session.
 
 ## An evening with Samen
 1. **Today** shows the streak, minutes, and tonight's plan. Pick 20, 30, 45 or 60 minutes and press

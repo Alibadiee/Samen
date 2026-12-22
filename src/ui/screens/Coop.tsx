@@ -6,6 +6,7 @@ import type { ProfileState } from '../../core/fold';
 import { ProgressBar, Speak, XpBurst } from '../components/bits';
 import { useApp } from '../context';
 import { ExercisePlayer } from '../players/ExercisePlayer';
+import { useOpenGame } from '../useOpenGame';
 import { useLive } from '../useService';
 
 type Player = { profileId: string; name: string };
@@ -218,13 +219,14 @@ function TwoLaptops({ channel, me, units, onFinish }: { channel: CoopChannel; me
         // Next poll will try again.
       }
     };
-    void poll();
+    // Say we are here before the first answer, so the partner sees it at once.
+    void channel.publish({ profileId: me.profileId, displayName: me.name, answers: [], done: false, updatedAt: Date.now() }).catch(() => {}).then(poll);
     const t = setInterval(() => void poll(), 3000);
     return () => {
       alive = false;
       clearInterval(t);
     };
-  }, [channel, me.profileId]);
+  }, [channel, me.profileId, me.name]);
 
   useEffect(() => {
     if (waiting && partner?.done && !finished.current) {
@@ -258,7 +260,7 @@ function TwoLaptops({ channel, me, units, onFinish }: { channel: CoopChannel; me
       <ProgressBar value={k / set.items.length} label="Your progress" />
       {!partner && (
         <div className="card soft center">
-          On the other laptop: Co-op games, Two laptops, enter code <strong className="big">{channel.meta.code}</strong>. You can start already.
+          Your partner can press <strong>Join</strong> on the other laptop, or enter code <strong className="big">{channel.meta.code}</strong> there. You can start already.
         </div>
       )}
       <div key={k}>
@@ -278,7 +280,7 @@ function TwoLaptops({ channel, me, units, onFinish }: { channel: CoopChannel; me
   );
 }
 
-export function Coop() {
+export function Coop({ join }: { join?: string }) {
   const { learning, profileId, service, go } = useApp();
   const data = useLive(async (s) => {
     const profiles = await s.profiles();
@@ -295,6 +297,30 @@ export function Coop() {
   const [error, setError] = useState<string | null>(null);
   const [xp, setXp] = useState<number | null>(null);
   const [gameMode, setGameMode] = useState<CoopMode>('wordDuel');
+
+  const open = useOpenGame(profileId, 5_000, stage === 'pick');
+  const joinGame = async (c: string) => {
+    setError(null);
+    try {
+      const relay = await service.coopRelay();
+      setChannel(await CoopChannel.join(relay!, c));
+      setStage('remote');
+    } catch (e) {
+      setError((e as Error).message);
+    }
+  };
+  // Opened from "Join" on the Today screen.
+  const joined = useRef(false);
+  useEffect(() => {
+    if (!join || joined.current) return;
+    joined.current = true;
+    const t = setTimeout(() => void joinGame(join), 0);
+    return () => {
+      clearTimeout(t);
+      joined.current = false;
+    };
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [join]);
 
   if (!data) return null;
   const me: Player = { profileId, name: data.states[profileId]?.settings.displayName ?? 'Me' };
@@ -359,6 +385,16 @@ export function Coop() {
   return (
     <section className="stack">
       <h1>Co-op games</h1>
+      {open && (
+        <div className="card soft between" role="status">
+          <strong>
+            {open.hostName} started a game: {COOP_INFO[open.mode].title}
+          </strong>
+          <button type="button" className="primary" onClick={() => void joinGame(open.code)}>
+            Join {open.hostName}
+          </button>
+        </div>
+      )}
       <div className="grid">
         {COOP_MODES.map((m) => (
           <button type="button" key={m} className={`card option ${mode === m ? 'good' : ''}`} aria-pressed={mode === m} onClick={() => setMode(m)}>
@@ -396,7 +432,7 @@ export function Coop() {
                   try {
                     const relay = await service.coopRelay();
                     const up = reach(data.states[profileId]!, learning.units);
-                    const ch = await CoopChannel.host(relay!, { mode, seed: `${Date.now()}`, upToUnit: up, count: 10, hostProfileId: profileId });
+                    const ch = await CoopChannel.host(relay!, { mode, seed: `${Date.now()}`, upToUnit: up, count: 10, hostProfileId: profileId, hostName: me.name });
                     setChannel(ch);
                     setStage('remote');
                   } catch (e) {
@@ -404,23 +440,14 @@ export function Coop() {
                   }
                 }}
               >
-                Start a game and get a code
+                Start a game on two laptops
               </button>
               <div className="row">
                 <input type="text" aria-label="Game code" placeholder="Code from the other laptop" value={code} onChange={(e) => setCode(e.target.value)} style={{ maxWidth: '12rem' }} />
                 <button
                   type="button"
                   disabled={code.trim().length < 5}
-                  onClick={async () => {
-                    setError(null);
-                    try {
-                      const relay = await service.coopRelay();
-                      setChannel(await CoopChannel.join(relay!, code));
-                      setStage('remote');
-                    } catch (e) {
-                      setError((e as Error).message);
-                    }
-                  }}
+                  onClick={() => void joinGame(code)}
                 >
                   Join
                 </button>

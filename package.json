@@ -15,11 +15,13 @@
     "test:e2e": "playwright test",
     "docs:schemas": "tsx scripts/gen-schemas.ts",
     "content:check": "tsx scripts/content-check.ts",
+    "audio:record": "tsx scripts/record-course.ts",
     "checker:eval": "tsx scripts/checker-eval.ts"
   },
   "dependencies": {
     "@anthropic-ai/sdk": "^1.24.0",
     "dexie": "^4.4.7",
+    "qrcode-generator": "^2.0.4",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
     "ts-fsrs": "^5.4.2",

@@ -1,5 +1,6 @@
-import { useMemo, useRef, useState } from 'react';
+import { useEffect, useMemo, useRef, useState } from 'react';
 import type { Exercise, Unit } from '../../content/schema';
+import { spokenLines } from '../../content/spoken';
 import type { GrammarTag } from '../../content/taxonomy';
 import { ProgressBar, XpBurst } from '../components/bits';
 import { useApp } from '../context';
@@ -33,8 +34,9 @@ export function lessonSteps(unit: Unit, lessonId: string): Step[] {
 
 /** Runs one lesson, or the unit test (lessonId "test"), and records every answer. */
 export function LessonRunner({ unitId, lessonId }: { unitId: string; lessonId: string }) {
-  const { learning, profileId, go } = useApp();
+  const { learning, profileId, go, adapters } = useApp();
   const unit = learning.unit(unitId);
+  useEffect(() => void adapters.tts.prepare?.(spokenLines(unit)), [adapters.tts, unit]);
   const isTest = lessonId === 'test';
   const lesson = unit.lessons.find((l) => l.id === lessonId);
   const steps = useMemo(() => lessonSteps(unit, lessonId), [unit, lessonId]);

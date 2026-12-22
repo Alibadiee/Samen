@@ -25,14 +25,15 @@ export function XpBurst({ amount, onDone }: { amount: number; onDone: () => void
 }
 
 /** Play Dutch text aloud. Shows the text as a fallback when no voice is available. */
-export function Speak({ text, voice, label = 'Listen', autoPlay = false, showTextOnFail = true }: { text: string; voice?: 'female' | 'male'; label?: string; autoPlay?: boolean; showTextOnFail?: boolean }) {
+export function Speak({ text, voice, speaker, label = 'Listen', autoPlay = false, showTextOnFail = true, onPlay }: { text: string; voice?: 'female' | 'male'; speaker?: string; label?: string; autoPlay?: boolean; showTextOnFail?: boolean; onPlay?: () => void }) {
   const { adapters } = useApp();
   const [failed, setFailed] = useState<string | null>(null);
   const [playing, setPlaying] = useState(false);
   const play = async (rate: number) => {
+    onPlay?.();
     setPlaying(true);
     try {
-      await adapters.tts.speak(text, { voice, rate });
+      await adapters.tts.speak(text, { voice, rate, speaker });
       setFailed(null);
     } catch (e) {
       setFailed((e as Error).message);

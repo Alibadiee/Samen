@@ -8,6 +8,8 @@ import type { SamenService } from '../app/service';
 import { UNITS } from '../content/load';
 import { Notice } from './components/bits';
 import { AppContext, type AppCtx, type Route } from './context';
+import type { ConnectInvite } from '../sync/connect';
+import { ConnectScreen } from './screens/ConnectScreen';
 import { Coop } from './screens/Coop';
 import { Home } from './screens/Home';
 import { LessonRunner } from './screens/LessonRunner';
@@ -70,7 +72,7 @@ function Screen({ route }: { route: Route }) {
     case 'report':
       return <Report />;
     case 'coop':
-      return <Coop />;
+      return <Coop key={route.join} join={route.join} />;
     case 'trouble':
       return <Trouble />;
     case 'settings':
@@ -146,7 +148,8 @@ function Shell({ service, profileId, onSwitch }: { service: SamenService; profil
   );
 }
 
-export function App({ service }: { service: SamenService }) {
+export function App({ service, invite }: { service: SamenService; invite?: ConnectInvite | 'broken' | null }) {
+  const [pending, setPending] = useState(invite ?? null);
   const [profileId, setProfileId] = useState<string | null | undefined>(undefined);
   useEffect(() => {
     let live = true;
@@ -172,6 +175,10 @@ export function App({ service }: { service: SamenService }) {
     <ServiceContext.Provider value={service}>
       {profileId === undefined ? (
         <p>Loading…</p>
+      ) : pending ? (
+        <main className="main narrow">
+          <ConnectScreen invite={pending} onDone={() => setPending(null)} />
+        </main>
       ) : profileId ? (
         <Shell key={profileId} service={service} profileId={profileId} onSwitch={() => pick(null)} />
       ) : (

@@ -1,14 +1,11 @@
 import { useRef, useState } from 'react';
 import type { LexemeEntry } from '../../content/schema';
+import { lemmaLabel } from '../../content/spoken';
 import { checkAnswer } from '../../learn/checker';
 import { gradeFromResult, produceAnswers, type CardDirection } from '../../learn/srs';
 import { IssueList, PersianNote, Speak } from '../components/bits';
 
 type Grade = 1 | 2 | 3 | 4;
-
-function lemmaLabel(l: LexemeEntry): string {
-  return l.article ? `${l.article} ${l.lemma}` : l.lemma;
-}
 
 function Details({ l }: { l: LexemeEntry }) {
   return (

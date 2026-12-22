@@ -1,4 +1,4 @@
-import { useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import type { Dialogue, GrammarPoint, Reading, Roleplay, WritingTask } from '../../content/schema';
 import type { RoleplayTurn, WritingEvaluation } from '../../adapters/llm';
 import { totalScore } from '../../adapters/llm';
@@ -69,10 +69,24 @@ export function DialogueView({ d, onDone }: { d: Dialogue; onDone: (o: ContentOu
   const [playing, setPlaying] = useState(false);
   const [stage, setStage] = useState<'read' | 'questions'>('read');
   const voiceOf = (name: string) => d.speakers.find((s) => s.name === name)?.voice ?? VOICE[name] ?? 'female';
+  // Changes when something else takes over: a single line, or leaving the screen.
+  const run = useRef(0);
+  const tts = adapters.tts;
+  useEffect(
+    () => () => {
+      run.current++;
+      tts.stop();
+    },
+    [tts],
+  );
   const playAll = async () => {
+    const mine = ++run.current;
     setPlaying(true);
     try {
-      for (const l of d.lines) await adapters.tts.speak(l.nl, { voice: voiceOf(l.speaker) });
+      for (const l of d.lines) {
+        if (run.current !== mine) break;
+        await adapters.tts.speak(l.nl, { voice: voiceOf(l.speaker), speaker: l.speaker });
+      }
     } catch {
       // Speak buttons on each line show the reason.
     } finally {
@@ -105,7 +119,7 @@ export function DialogueView({ d, onDone }: { d: Dialogue; onDone: (o: ContentOu
               <span lang="nl">{l.nl}</span>
               {showEn && <div className="en">{l.en}</div>}
             </span>
-            <Speak text={l.nl} voice={voiceOf(l.speaker)} label="" />
+            <Speak text={l.nl} voice={voiceOf(l.speaker)} speaker={l.speaker} onPlay={() => run.current++} label="" />
           </div>
         ))}
       </div>

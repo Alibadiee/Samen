@@ -85,7 +85,7 @@ a { color: var(--accent-2); }
 .center { text-align: center; }
 .stack > * + * { margin-top: 0.75rem; }
 
-button, .btn { font: inherit; border-radius: 10px; border: 1px solid var(--line); background: var(--surface); color: var(--text); padding: 0.5rem 1rem; cursor: pointer; }
+button, .btn { display: inline-block; text-decoration: none; font: inherit; border-radius: 10px; border: 1px solid var(--line); background: var(--surface); color: var(--text); padding: 0.5rem 1rem; cursor: pointer; }
 button:hover:not(:disabled) { border-color: var(--muted); }
 button:disabled { opacity: 0.5; cursor: not-allowed; }
 button.primary { background: var(--accent); border-color: var(--accent); color: #fff; font-weight: 600; }
@@ -173,3 +173,5 @@ input.answer.bad { border-color: var(--bad); background: var(--bad-soft); }
 .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
 table { border-collapse: collapse; width: 100%; }
 td, th { padding: 0.4rem 0.5rem; border-bottom: 1px solid var(--line); text-align: left; }
+
+.qr { width: 14rem; max-width: 100%; display: block; margin-top: 0.75rem; border-radius: 8px; }

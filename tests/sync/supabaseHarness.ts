@@ -14,6 +14,11 @@ const ARGS: Record<string, [string, string][]> = {
   samen_read_many: [['p_code', 'text'], ['p_paths', 'text[]']],
   samen_write: [['p_code', 'text'], ['p_path', 'text'], ['p_content', 'text']],
   samen_trash: [['p_code', 'text'], ['p_path', 'text']],
+  samen_register: [['p_code', 'text'], ['p_token', 'text'], ['p_label', 'text']],
+  samen_invite: [['p_code', 'text']],
+  samen_redeem: [['p_invite', 'text'], ['p_token', 'text'], ['p_label', 'text']],
+  samen_devices_list: [['p_code', 'text']],
+  samen_disconnect: [['p_code', 'text'], ['p_id', 'uuid']],
   samen_rotate_code: [],
 };
 
@@ -47,6 +52,8 @@ export async function startSupabase() {
   const rpc = async (fn: string, body: Record<string, unknown>) => {
     const sig = ARGS[fn];
     if (!sig) return { status: 404, body: { code: 'PGRST202', message: `Could not find the function public.${fn}` } };
+    // PostgREST only finds a function when the argument names match exactly.
+    if (Object.keys(body).some((k) => !sig.some(([name]) => name === k))) return { status: 404, body: { code: 'PGRST202', message: `Could not find the function public.${fn}` } };
     const params = sig.map(([name]) => body[name] ?? null);
     const call = sig.map(([name, type], i) => `${name} => $${i + 1}::${type}`).join(', ');
     try {
