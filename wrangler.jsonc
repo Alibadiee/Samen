@@ -1,0 +1,6 @@
+{
+  // Lets Cloudflare Workers Builds publish the built app. There is no server code, only the files in dist.
+  "name": "samen",
+  "compatibility_date": "2026-12-17",
+  "assets": { "directory": "./dist" }
+}

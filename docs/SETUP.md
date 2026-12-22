@@ -9,14 +9,14 @@ Samen is a static website: the built files in `dist/` are all there is. Your pro
 stays in each browser and in your Supabase project. Someone else opening the website sees an empty
 app and cannot reach your data (they don't have the sync code).
 
-### Option A (recommended): Cloudflare Pages, free
-1. Sign in at <https://dash.cloudflare.com> (free account). **Workers & Pages** > **Create** > **Pages** >
-   **Connect to Git**, and pick the private `Samen` repository.
-2. Build settings: framework preset **None**, build command `npm run build`, output directory `dist`.
-   Under *Environment variables* add `NODE_VERSION` = `22`. Optional: also add `VITE_SUPABASE_URL` and
-   `VITE_SUPABASE_KEY` (the Project URL and the publishable key, never the secret key). Then the first computer needs only
-   the sync code, and others can type a short code instead of opening the link.
-3. **Save and Deploy.** You get an address like `https://samen-xyz.pages.dev`. Every push to `main` redeploys.
+### Option A (recommended): Cloudflare, free
+1. Sign in at <https://dash.cloudflare.com> (free account). **Workers & Pages** > **Create** > import the private
+   `Samen` repository from Git. Keep the project name `samen`; it must match `wrangler.jsonc`.
+2. Build command `npm run build`. Leave the deploy command as Cloudflare fills it in (`npx wrangler deploy`).
+   Optional: under *Build variables* add `VITE_SUPABASE_URL` and `VITE_SUPABASE_KEY` (the Project URL and the
+   publishable key, never the secret key). Then the first computer needs only the sync code, and others can type a short
+   code instead of opening the link.
+3. Deploy. You get an address ending in `workers.dev`. Every push to `main` redeploys.
 4. Optional: to hide the site from everyone else, add **Cloudflare Access** (Zero Trust, free for small teams) with a
    rule that only your two email addresses may open it.
 
