@@ -11,6 +11,10 @@ with no sign-in in the app and no subscription. AI and neural voices are optiona
   then the next lesson. Sized to 20, 30, 45 or 60 minutes.
 - **Placement test** per learner (adaptive, about 30 items over five skills) and a **Progress** report with a skill
   radar, known words, units passed and a B1 readiness score.
+- **Lessons:** one task at a time with the answer bar at the bottom. Corrections mark the words that differ, wrong answers
+  come back once at the end, and a stopped lesson carries on where you left it.
+- **Words:** tap any Dutch word in a conversation or text for its meaning. The Words page shows how well you know each one,
+  with search and a matching game.
 - **The street:** each unit is a Dutch canal house. A lesson lights a window, the seventh opens the door, the unit test
   lights the lantern, and flower boxes appear when both of you finish it. Trouble words you master grow tulips, and games
   played together add a boat, lamps, bunting and swans. No ranking between the two of you.
@@ -35,7 +39,7 @@ with no sign-in in the app and no subscription. AI and neural voices are optiona
 ```
 npm install
 npm run dev            # http://localhost:5173
-npm test               # 232 unit, property, integration and UI tests
+npm test               # 248 unit, property, integration and UI tests
 npm run test:e2e       # Playwright in Chrome (builds and serves the app itself)
 npm run typecheck && npm run lint
 ```

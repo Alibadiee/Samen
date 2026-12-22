@@ -41,7 +41,6 @@ function Message({ title, text, action }: { title: string; text: string; action?
 
 acquireTabLock({
   async onAcquired() {
-    root.render(<p className="main">Opening Samen…</p>);
     try {
       service = await SamenService.start();
       root.render(

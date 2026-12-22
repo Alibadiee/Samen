@@ -4,9 +4,10 @@ import { addLearner, doWordCards, watchErrors } from './fixtures';
 test('first run: add a learner, visit every section, and come back after a reload', async ({ page }) => {
   const errors = watchErrors(page);
   await addLearner(page, 'Ali');
-  await expect(page.getByText('Find your starting point')).toBeVisible();
+  await expect(page.getByText('Find my house')).toBeVisible();
   const sections: [string, RegExp][] = [
     ['Our street', /Meeting people/],
+    ['Words', /words in the houses/],
     ['Play together', /One laptop/],
     ['Progress', /B1/],
     ['Settings', /Learner: Ali/],
@@ -43,7 +44,7 @@ test('tonight’s session: new words are learned, XP is earned and kept after a 
 test('placement test: thirty items without feedback, then a saved starting point', async ({ page }) => {
   const errors = watchErrors(page);
   await addLearner(page, 'Ali');
-  await page.getByRole('button', { name: 'Take the test' }).click();
+  await page.getByRole('button', { name: /Find my house/ }).click();
   await page.getByRole('button', { name: 'Start' }).click();
   for (let i = 0; i < 40; i++) {
     if (await page.getByRole('heading', { name: 'Your starting point' }).isVisible()) break;

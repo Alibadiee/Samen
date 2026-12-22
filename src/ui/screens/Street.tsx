@@ -3,8 +3,10 @@ import { localDay } from '../../core/days';
 import { lessonKey } from '../../learn/planner';
 import { decorations, houses, HOUSES_PER_STREET, NEIGHBOURHOODS, tulips, type HouseState } from '../../learn/street';
 import { profileStreak, type ProfileState } from '../../core/fold';
+import { readPlace } from '../lessonPlace';
 import { useApp } from '../context';
 import { Garden, House, isWinter, Rider, riderLook, Scene } from '../street/Scene';
+import { lessonSteps } from './LessonRunner';
 import { useLive } from '../useService';
 
 const W = 1240;
@@ -141,7 +143,7 @@ export function Street() {
 
 /** Everything in one house: its lessons, the unit test and what you can do afterwards. */
 function UnitPanel({ h, me }: { h: HouseState; me: ProfileState }) {
-  const { learning, go } = useApp();
+  const { learning, profileId, go } = useApp();
   const u = learning.unit(h.unitId);
   const test = me.lessons[lessonKey(u.id, 'test')];
   const next = u.lessons.find((l) => !me.lessons[lessonKey(u.id, l.id)]);
@@ -159,6 +161,7 @@ function UnitPanel({ h, me }: { h: HouseState; me: ProfileState }) {
       <ol className="lessons">
         {u.lessons.map((l, i) => {
           const done = !!me.lessons[lessonKey(u.id, l.id)];
+          const place = readPlace(profileId, u.id, l.id, lessonSteps(u, l.id).length);
           return (
             <li key={l.id}>
               <button type="button" className={`option lesson${done ? ' done' : ''}${next?.id === l.id && h.built ? ' next' : ''}`} onClick={() => go({ name: 'lesson', unitId: u.id, lessonId: l.id })}>
@@ -167,7 +170,7 @@ function UnitPanel({ h, me }: { h: HouseState; me: ProfileState }) {
                   {l.title}
                   <span className="muted small">
                     {' '}
-                    {l.estMinutes} min{done && ', done'}
+                    {place ? `step ${Math.min(place.step + 1, place.of)} of ${place.of}` : `${l.estMinutes} min${done ? ', done' : ''}`}
                   </span>
                 </span>
               </button>

@@ -23,7 +23,7 @@ export function SpeechInput({ expected, onResult }: { expected?: string; onResul
       <div className="row">
         <button
           type="button"
-          className="primary"
+          className="say"
           disabled={busy}
           onClick={async () => {
             setBusy(true);
@@ -58,8 +58,8 @@ export function SpeechInput({ expected, onResult }: { expected?: string; onResul
             <span className="recdot" /> Stop
           </button>
         ) : (
-          <button type="button" className="primary" disabled={busy || rec.state === 'processing'} onClick={() => void rec.start()}>
-            🎙️ Record
+          <button type="button" className="say" disabled={busy || rec.state === 'processing'} onClick={() => void rec.start()}>
+            Record yourself
           </button>
         )}
         {rec.url && <audio src={rec.url} controls aria-label="Your recording" />}

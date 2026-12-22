@@ -20,11 +20,13 @@ import { SessionRunner } from './screens/SessionRunner';
 import { Settings } from './screens/Settings';
 import { Street } from './screens/Street';
 import { Trouble } from './screens/Trouble';
+import { Words } from './screens/Words';
 import { ServiceContext, useLive } from './useService';
 
 const NAV: { route: Route; label: string }[] = [
   { route: { name: 'home' }, label: 'Tonight' },
   { route: { name: 'units' }, label: 'Our street' },
+  { route: { name: 'words' }, label: 'Words' },
   { route: { name: 'coop' }, label: 'Play together' },
   { route: { name: 'report' }, label: 'Progress' },
 ];
@@ -32,7 +34,8 @@ const NAV: { route: Route; label: string }[] = [
 /** Screens reached from the nav stay highlighted while you are inside them. */
 function navSection(r: Route): Route['name'] {
   if (r.name === 'session' || r.name === 'placement') return 'home';
-  if (r.name === 'lesson' || r.name === 'trouble') return 'units';
+  if (r.name === 'lesson') return 'units';
+  if (r.name === 'trouble') return 'words';
   return r.name;
 }
 
@@ -71,6 +74,8 @@ function Screen({ route }: { route: Route }) {
       return <Report />;
     case 'coop':
       return <Coop key={route.join} join={route.join} />;
+    case 'words':
+      return <Words />;
     case 'trouble':
       return <Trouble />;
     case 'settings':

@@ -5,7 +5,7 @@ Last updated: 2026-12-21 (all four milestones built; see [READINESS.md](READINES
 ## Where things stand
 - Plan approved 2026-12-21 (Claude Doc "Dutch learning app: build plan" in the project).
 - Milestones A (architecture, sync), B (curriculum, SRS, AI), C (UI, co-op) and D (verification, docs) are implemented.
-- 232 unit/integration/UI tests and 10 Playwright E2E scenarios pass; typecheck, lint, content check and build are clean.
+- 248 unit/integration/UI tests and 10 Playwright E2E scenarios pass; typecheck, lint, content check and build are clean.
   CI runs all of it on every push (`.github/workflows/ci.yml`).
 - Sync moved from Google Apps Script to Supabase (ADR 0008).
 - 2026-12-22, upgrade stage 1 and 2: recorded voices (docs/AUDIO.md, recordings not made yet) and connect links (ADR 0009).
@@ -49,6 +49,9 @@ model routing (0005), one tab and offline (0007).
 - Co-op games are not deleted at the end (the partner may still be reading the result); `CoopChannel.host` sweeps games
   idle for 24 hours.
 - Answers and reviews are reported once per item even on double clicks (guards in the players); keep that when editing.
+- Word help (`src/learn/glossary.ts`) comes from the course words, their forms and `src/content/coreGlosses.ts`; a word it does not know says so.
+- Where a learner stopped in a lesson (`src/ui/lessonPlace.ts`) and the sound setting stay on that computer and are not synced.
+- The course content is its own build chunk (`vite.config.ts`), so app updates leave it cached.
 - The street is worked out from recorded learning (`src/learn/street.ts`) and never stored, so it needs no sync of its own.
 - A screen with the `runner` class hides the menu (CSS `:has`). Give every such screen its own Stop button.
 - UI copy is plain English; Persian notes appear only where content has `fa` and the learner enabled them.

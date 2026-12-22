@@ -3,6 +3,11 @@ import react from '@vitejs/plugin-react';
 
 export default defineConfig({
   plugins: [react()],
+  build: {
+    // The course is most of the download and rarely changes, so app updates leave it cached.
+    chunkSizeWarningLimit: 2000,
+    rollupOptions: { output: { manualChunks: (id) => (id.includes('/content/units/') ? 'course' : undefined) } },
+  },
   test: {
     globals: true,
     environment: 'node',

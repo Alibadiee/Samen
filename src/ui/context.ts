@@ -12,7 +12,9 @@ export type Route =
   | { name: 'placement' }
   | { name: 'report' }
   | { name: 'coop'; join?: string }
+  | { name: 'words' }
   | { name: 'trouble' }
+
   | { name: 'settings' };
 
 export interface AppCtx {

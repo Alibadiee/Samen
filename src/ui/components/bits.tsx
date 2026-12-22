@@ -25,7 +25,7 @@ export function XpBurst({ amount, onDone }: { amount: number; onDone: () => void
 }
 
 /** Play Dutch text aloud. Shows the text as a fallback when no voice is available. */
-export function Speak({ text, voice, speaker, label = 'Listen', autoPlay = false, showTextOnFail = true, onPlay }: { text: string; voice?: 'female' | 'male'; speaker?: string; label?: string; autoPlay?: boolean; showTextOnFail?: boolean; onPlay?: () => void }) {
+export function Speak({ big = false, text, voice, speaker, label = 'Listen', autoPlay = false, showTextOnFail = true, onPlay }: { text: string; /** A large round button, for tasks that are about listening. */ big?: boolean; voice?: 'female' | 'male'; speaker?: string; label?: string; autoPlay?: boolean; showTextOnFail?: boolean; onPlay?: () => void }) {
   const { adapters } = useApp();
   const [failed, setFailed] = useState<string | null>(null);
   const [playing, setPlaying] = useState(false);
@@ -52,7 +52,7 @@ export function Speak({ text, voice, speaker, label = 'Listen', autoPlay = false
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [text, autoPlay]);
   return (
-    <span className="row">
+    <span className={`row speak${big ? ' big-speak' : ''}${playing ? ' playing' : ''}`}>
       <button type="button" onClick={() => void play(1)} disabled={playing} aria-label={`${label}: play`}>
         <svg className="icon" viewBox="0 0 24 24" aria-hidden="true">
           <path d="M3 9v6h4l6 5V4L7 9zM16 8.2v7.6a4.5 4.5 0 0 0 0-7.6zM16 3.6v2.2a6.9 6.9 0 0 1 0 12.4v2.2a9 9 0 0 0 0-16.8z" />

@@ -6,12 +6,15 @@ import { OfflineLlm } from '../../src/adapters/llm';
 import { NoStt, SilentTts } from '../../src/adapters/speech';
 import { Learning } from '../../src/app/learning';
 import { SamenService } from '../../src/app/service';
+import { lemmaLabel } from '../../src/content/spoken';
 import { UNITS } from '../../src/content/load';
 import { FakeRelay } from '../../src/sync/fakeRelay';
 import { AppContext, type AppCtx } from '../../src/ui/context';
+import { MatchGame } from '../../src/ui/players/MatchGame';
 import { Coop } from '../../src/ui/screens/Coop';
 import { LessonRunner, lessonSteps } from '../../src/ui/screens/LessonRunner';
 import { SessionRunner } from '../../src/ui/screens/SessionRunner';
+import { Words } from '../../src/ui/screens/Words';
 import { ServiceContext } from '../../src/ui/useService';
 import { answer } from './answer';
 
@@ -107,11 +110,13 @@ describe('lessons', () => {
   const unit = UNITS[0]!;
   const pickAll = (qs: { correct: number }[]) => {
     fireEvent.click(screen.getByText('Answer questions'));
-    screen.getAllByRole('group').forEach((fs, k) => fireEvent.click(within(fs).getAllByRole('button')[qs[k]!.correct]!));
-    fireEvent.click(screen.getByText('Check answers'));
-    const cont = screen.getByText('Continue');
-    fireEvent.click(cont);
-    fireEvent.click(cont); // a double click still records the step once
+    qs.forEach((q, k) => {
+      fireEvent.click(screen.getAllByRole('radio')[q.correct]!);
+      fireEvent.click(screen.getByText('Check'));
+      const cont = screen.getByText('Continue');
+      fireEvent.click(cont);
+      if (k === qs.length - 1) fireEvent.click(cont); // a double click still records the step once
+    });
   };
 
   it.each(unit.lessons.map((l) => l.id))('unit 1 %s plays through every step type and records it once', async (lessonId) => {
@@ -215,6 +220,81 @@ describe('unit test', () => {
   });
 });
 
+describe('coming back to a lesson', () => {
+  const unit = UNITS[0]!;
+  // A lesson that opens with a run of exercises.
+  const lesson = unit.lessons.find((l) => lessonSteps(unit, l.id).slice(0, 3).every((x) => x.kind === 'exercise'))!;
+  const steps = lessonSteps(unit, lesson.id);
+  const pct = (k: number) => String(Math.round((k / steps.length) * 100));
+  const play = async (k: number, right: boolean) => {
+    const step = steps[k]!;
+    if (step.kind !== 'exercise') throw new Error('exercise expected');
+    answer(step.exercise, right);
+    fireEvent.click(screen.getByText('Continue'));
+  };
+
+  it('carries on at the step where you stopped', async () => {
+    const { service, learning } = await setup();
+    const p = await service.createProfile('Ali', 'tulip');
+    const ctx = ctxFor(service, learning, p);
+    const first = mount(ctx, <LessonRunner unitId={unit.id} lessonId={lesson.id} />);
+    await play(0, true);
+    await waitFor(() => expect(screen.getByRole('progressbar').getAttribute('aria-valuenow')).toBe(pct(1)));
+    first.unmount();
+    mount(ctx, <LessonRunner unitId={unit.id} lessonId={lesson.id} />);
+    expect(screen.getByRole('progressbar').getAttribute('aria-valuenow')).toBe(pct(1));
+  });
+
+  it('asks a wrong answer once more at the end, and lists it', async () => {
+    const { service, learning } = await setup();
+    const p = await service.createProfile('Ali', 'tulip');
+    mount(ctxFor(service, learning, p), <LessonRunner unitId={unit.id} lessonId={lesson.id} />);
+    const wrongAt = steps.findIndex((x) => x.kind === 'exercise' && x.exercise.kind !== 'shadowing');
+    for (let k = 0; k < steps.length; k++) {
+      await play(k, k !== wrongAt);
+      await waitFor(() => expect(screen.getByRole('progressbar').getAttribute('aria-valuenow')).toBe(pct(k + 1)));
+    }
+    expect(screen.getByText('One more try')).toBeTruthy();
+    await play(wrongAt, true);
+    expect(await screen.findByText('Worth another look')).toBeTruthy();
+    // The first answer is the one that counts.
+    expect((await service.profileState(p)).lessons[`${unit.id}/${lesson.id}`]!.bestScore).toBeLessThan(1);
+  });
+});
+
+describe('your words', () => {
+  it('searches in both languages and opens a word', async () => {
+    const { service, learning } = await setup();
+    const p = await service.createProfile('Ali', 'tulip');
+    mount(ctxFor(service, learning, p), <Words />);
+    fireEvent.change(await screen.findByLabelText(/Search/), { target: { value: 'surname' } });
+    const row = screen.getByRole('button', { name: /achternaam/ });
+    fireEvent.click(row);
+    expect(row.getAttribute('aria-expanded')).toBe('true');
+    fireEvent.change(screen.getByLabelText(/Search/), { target: { value: 'zzzz' } });
+    expect(screen.queryByRole('button', { name: /achternaam/ })).toBeNull();
+  });
+
+  it('word match: a slip is counted, all pairs found pays XP once', async () => {
+    const { service, learning } = await setup();
+    const p = await service.createProfile('Ali', 'tulip');
+    const words = UNITS[0]!.lexicon.slice(0, 5);
+    mount(ctxFor(service, learning, p), <MatchGame words={words} onDone={() => {}} />);
+    const col = (name: string) => within(screen.getByRole('group', { name }));
+    const nl = (k: number) => col('Dutch').getByText((_, el) => el?.tagName === 'BUTTON' && el.textContent === lemmaLabel(words[k]!));
+    fireEvent.click(nl(0));
+    fireEvent.click(col('English').getByText(words[1]!.en));
+    await waitFor(() => expect(document.querySelector('.bad')).toBeNull(), { timeout: 2000 });
+    words.forEach((w, k) => {
+      fireEvent.click(nl(k));
+      fireEvent.click(col('English').getByText(w.en));
+    });
+    expect(await screen.findByText('All matched')).toBeTruthy();
+    expect(screen.getByText('slip')).toBeTruthy();
+    await waitFor(async () => expect((await service.profileState(p)).xpTotal).toBe(5));
+  });
+});
+
 describe('co-op', () => {
   it('one laptop word duel: turns alternate, results saved for both learners', async () => {
     const { service, learning } = await setup();
@@ -242,7 +322,7 @@ describe('co-op', () => {
       await new Promise((r) => setTimeout(r, 0));
     }
     expect(turns).toBeGreaterThanOrEqual(10);
-    expect(await screen.findByText('Ali wins! 🏆')).toBeTruthy();
+    expect(await screen.findByText('Ali wins!')).toBeTruthy();
     await waitFor(async () => {
       expect((await service.profileState(ali)).coopResults).toHaveLength(1);
       expect((await service.profileState(negar)).coopResults).toHaveLength(1);
@@ -280,8 +360,8 @@ describe('co-op', () => {
     };
     await play(a);
     await play(b);
-    expect(await a.findByText('A draw! 🤝', undefined, { timeout: 8000 })).toBeTruthy();
-    expect(await b.findByText('A draw! 🤝', undefined, { timeout: 8000 })).toBeTruthy();
+    expect(await a.findByText('A draw!', undefined, { timeout: 8000 })).toBeTruthy();
+    expect(await b.findByText('A draw!', undefined, { timeout: 8000 })).toBeTruthy();
     expect((await sa.profileState(ali)).coopResults[0]?.partnerProfileId).toBe(negar);
   }, 20_000);
 });

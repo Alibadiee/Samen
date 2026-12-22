@@ -1,5 +1,5 @@
 // Samen offline cache. Same-origin GETs only; the relay and AI/speech APIs always go to the network.
-const CACHE = 'samen-v2';
+const CACHE = 'samen-v3';
 // Recordings are named after their text and voice, so they never change and survive app updates.
 const AUDIO = 'samen-audio-v1';
 

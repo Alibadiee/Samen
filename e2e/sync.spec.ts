@@ -88,10 +88,12 @@ test('one link connects the second computer, once, and it can be disconnected ag
   await other.getByRole('button', { name: 'Join Ali' }).click();
   await expect(ali.getByText(/Noor 0\//)).toBeVisible({ timeout: 15_000 });
 
+  await ali.getByRole('button', { name: 'Stop the game' }).click();
   await ali.getByRole('button', { name: 'Settings' }).click();
   await ali.getByRole('button', { name: 'Disconnect', exact: true }).click();
   await ali.getByRole('button', { name: 'Yes, disconnect it' }).click();
   await expect(ali.getByRole('button', { name: 'Disconnect', exact: true })).toHaveCount(0);
+  await other.getByRole('button', { name: 'Stop the game' }).click();
   await other.getByRole('button', { name: 'Settings' }).click();
   await other.getByRole('button', { name: 'Sync now' }).click();
   await expect(other.getByText(/this computer was disconnected/)).toBeVisible();

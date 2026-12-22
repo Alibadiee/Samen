@@ -3,8 +3,11 @@ import { checkAnswer } from '../../learn/checker';
 import { COOP_INFO, COOP_MODES, CoopChannel, makeCoopSet, scoreCoop, type CoopAnswer, type CoopItem, type CoopMode, type CoopProgress, type CoopSet } from '../../learn/coop';
 import { lessonKey } from '../../learn/planner';
 import type { ProfileState } from '../../core/fold';
-import { ProgressBar, Speak, XpBurst } from '../components/bits';
+import { Speak, XpBurst } from '../components/bits';
 import { useApp } from '../context';
+import { Dock } from '../components/Dock';
+import { Race } from '../street/Race';
+import { playSound } from '../sound';
 import { ExercisePlayer } from '../players/ExercisePlayer';
 import { useOpenGame } from '../useOpenGame';
 import { useLive } from '../useService';
@@ -31,40 +34,56 @@ function ItemPlayer({ item, onAnswer }: { item: CoopItem; onAnswer: (correct: bo
     onAnswer(correct, Date.now() - start.current);
   };
   if (item.kind === 'exercise') return <ExercisePlayer exercise={item.exercise} onDone={(o) => onAnswer(o.correct, o.durationMs)} />;
+  const check = () => {
+    const r = checkAnswer(typed, item.answers);
+    playSound(r.verdict === 'wrong' ? 'wrong' : 'right');
+    setRes(r);
+  };
   return (
-    <div className="card stack">
-      <span className="badge">Dutch for… ({item.hint})</span>
-      <p className="big">{item.en}</p>
-      <input
-        type="text"
-        className={`answer ${res ? (res.verdict === 'wrong' ? 'bad' : 'good') : ''}`}
-        lang="nl"
-        aria-label="Dutch"
-        autoFocus
-        autoComplete="off"
-        spellCheck={false}
-        value={typed}
-        disabled={!!res}
-        onChange={(e) => setTyped(e.target.value)}
-        onKeyDown={(e) => {
-          if (e.key !== 'Enter') return;
-          if (!res && typed.trim()) setRes(checkAnswer(typed, item.answers));
-          else if (res) send(res.verdict !== 'wrong');
-        }}
-      />
+    <div className="card play">
+      <div className="play-body stack word">
+        <h2>Dutch for… ({item.hint})</h2>
+        <p className="big">{item.en}</p>
+        <input
+          type="text"
+          className={`answer ${res ? (res.verdict === 'wrong' ? 'bad' : 'good') : ''}`}
+          lang="nl"
+          aria-label="Dutch"
+          autoFocus
+          autoComplete="off"
+          spellCheck={false}
+          value={typed}
+          disabled={!!res}
+          onChange={(e) => setTyped(e.target.value)}
+          onKeyDown={(e) => {
+            if (e.key !== 'Enter' || res || !typed.trim()) return;
+            e.preventDefault();
+            check();
+          }}
+        />
+      </div>
       {!res ? (
-        <button type="button" className="primary" disabled={!typed.trim()} onClick={() => setRes(checkAnswer(typed, item.answers))}>
-          Check
-        </button>
+        <Dock
+          actions={
+            <button type="button" className="primary" disabled={!typed.trim()} onClick={check}>
+              Check
+            </button>
+          }
+        />
       ) : (
-        <div className={`feedback ${res.verdict === 'wrong' ? 'bad' : 'good'}`}>
-          <strong>{item.answers[0]}</strong>
-          <div className="row">
+        <Dock
+          tone={res.verdict === 'wrong' ? 'bad' : 'good'}
+          title={res.verdict === 'wrong' ? 'Not quite.' : 'Goed zo!'}
+          actions={
             <button type="button" className="primary" autoFocus onClick={() => send(res.verdict !== 'wrong')}>
               Continue
             </button>
-          </div>
-        </div>
+          }
+        >
+          <p className="nl" lang="nl">
+            {item.answers[0]}
+          </p>
+        </Dock>
       )}
     </div>
   );
@@ -75,13 +94,14 @@ function Results({ mode, players, answers, onDone }: { mode: CoopMode; players: 
   const team = COOP_INFO[mode].team;
   const winner = s.mine === s.partner ? null : s.mine > s.partner ? players[0] : players[1];
   return (
-    <div className="card center stack">
-      <h1>{team ? `Team score: ${s.team}` : winner ? `${winner.name} wins! 🏆` : 'A draw! 🤝'}</h1>
+    <div className="center stack finish">
+      <h1>{team ? `Team score: ${s.team}` : winner ? `${winner.name} wins!` : 'A draw!'}</h1>
+      <Race riders={players.map((p, k) => ({ name: p.name, done: (answers[k] ?? []).filter((a) => a.correct).length, of: Math.max(1, (answers[k] ?? []).length) }))} />
       <p>
-        {players[0]?.name}: {s.mine} · {players[1]?.name}: {s.partner}
-        {mode === 'coopQuiz' && <> · both right on {s.bothRight}</>}
+        {players[0]?.name}: {s.mine} points, {players[1]?.name}: {s.partner} points
+        {mode === 'coopQuiz' && <>, both right on {s.bothRight}</>}
       </p>
-      <button type="button" className="primary" onClick={onDone}>
+      <button type="button" className="primary big" onClick={onDone}>
         Done
       </button>
     </div>
@@ -137,8 +157,8 @@ function SameLaptop({ set, players, onFinish }: { set: CoopSet; players: Player[
           {k + 1} / {turns.length}
         </span>
       </div>
-      <ProgressBar value={k / turns.length} label="Game progress" />
-      <div key={k}>
+      <Race riders={players.map((p, n) => ({ name: p.name, done: (answers[n] ?? []).filter((a) => a.correct).length, of: turns.filter((x) => x.p === n).length }))} />
+      <div key={k} className="step">
         <ItemPlayer
           item={turn.it}
           onAnswer={(correct, ms) => {
@@ -257,13 +277,18 @@ function TwoLaptops({ channel, me, units, onFinish }: { channel: CoopChannel; me
           You {k}/{set.items.length} · {partner ? `${partner.displayName} ${partner.answers.length}/${set.items.length}` : 'partner not joined yet'}
         </span>
       </div>
-      <ProgressBar value={k / set.items.length} label="Your progress" />
+      <Race
+        riders={[
+          { name: me.name, done: mine.filter((a) => a.correct).length, of: set.items.length },
+          ...(partner ? [{ name: partner.displayName, done: partner.answers.filter((a) => a.correct).length, of: set.items.length }] : []),
+        ]}
+      />
       {!partner && (
         <div className="card soft center">
           Your partner can press <strong>Join</strong> on the other laptop, or enter code <strong className="big">{channel.meta.code}</strong> there. You can start already.
         </div>
       )}
-      <div key={k}>
+      <div key={k} className="step">
         <ItemPlayer
           item={item}
           onAnswer={async (correct, ms) => {
@@ -350,7 +375,12 @@ export function Coop({ join }: { join?: string }) {
   if (stage === 'play' && set) {
     const Comp = set.mode === 'roleplay' ? RoleplayTogether : SameLaptop;
     return (
-      <section>
+      <section className="runner stack">
+        <div className="runner-top">
+          <button type="button" onClick={() => setStage('pick')}>
+            Stop the game
+          </button>
+        </div>
         <Comp set={set} players={players} onFinish={(ans) => void finish(set.mode, players, ans, `local-${set.seed}`, true)} />
       </section>
     );
@@ -358,7 +388,12 @@ export function Coop({ join }: { join?: string }) {
 
   if (stage === 'remote' && channel) {
     return (
-      <section>
+      <section className="runner stack">
+        <div className="runner-top">
+          <button type="button" onClick={() => setStage('pick')}>
+            Stop the game
+          </button>
+        </div>
         <TwoLaptops
           channel={channel}
           me={me}

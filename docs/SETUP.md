@@ -58,7 +58,7 @@ Follow [SUPABASE-SETUP.md](SUPABASE-SETUP.md). You end up with a Project URL, a 
 2. At the end it offers the next lesson. Lessons mix the unit's conversation, grammar, reading, exercises, writing and
    roleplay. Each unit ends with a unit test (70% passes; it gives XP and a bonus).
 3. **Play together** for a co-op game, on one laptop (take turns) or two (one starts a game and reads out the code).
-4. **Our street** is the course: pick any house to see its lessons. **Progress** has the radar, known words and B1 readiness. With a Claude key, *Write my monthly review* gives a
+4. **Words** lists every word you have reached and how well you know it. **Our street** is the course: pick any house to see its lessons. **Progress** has the radar, known words and B1 readiness. With a Claude key, *Write my monthly review* gives a
    longer written review.
 
 ## Backups

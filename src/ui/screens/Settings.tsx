@@ -1,6 +1,7 @@
 import { useState } from 'react';
 import type { SettingField } from '../../core/events';
 import { useApp } from '../context';
+import { playSound, setSounds, soundsOn } from '../sound';
 import { useLive } from '../useService';
 import { BackupPanel } from './BackupPanel';
 import { ConflictCenter } from './ConflictCenter';
@@ -11,6 +12,7 @@ function ProfileSettings() {
   const { service, profileId, go } = useApp();
   const st = useLive((s) => s.profileState(profileId), [profileId]);
   const [err, setErr] = useState<string | null>(null);
+  const [sounds, setSoundsState] = useState(soundsOn);
   const [name, setName] = useState<string | null>(null);
   if (!st) return null;
   const change = async (field: SettingField, value: unknown) => {
@@ -40,6 +42,18 @@ function ProfileSettings() {
       </label>
       <label className="row">
         <input type="checkbox" style={{ width: 'auto' }} checked={st.settings.showPersianNotes} onChange={(e) => void change('showPersianNotes', e.target.checked)} /> Show Persian notes (فارسی)
+      </label>
+      <label className="row">
+        <input
+          type="checkbox"
+          checked={sounds}
+          onChange={(e) => {
+            setSounds(e.target.checked);
+            setSoundsState(e.target.checked);
+            playSound('right');
+          }}
+        />{' '}
+        Sounds on this computer
       </label>
       <label>
         Review strictness: aim to remember {Math.round(st.settings.targetRetention * 100)}% of words

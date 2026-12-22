@@ -6,6 +6,7 @@ import { profileStreak } from '../../core/fold';
 import { describeSkill } from '../../learn/readiness';
 import { weakTagScores } from '../../app/learning';
 import { ProgressBar, SkillRadar } from '../components/bits';
+import { Calendar } from '../street/Week';
 import { useApp } from '../context';
 import { useLive } from '../useService';
 
@@ -53,6 +54,10 @@ export function Report() {
           <strong>{report.unitsPassed.length}</strong>
           <span>of {learning.units.length} units passed</span>
         </div>
+      </div>
+      <div className="card stack">
+        <h2>Your evenings</h2>
+        <Calendar state={state} today={localDay(now, tz)} />
       </div>
       <div className="grid">
         <div className="card center">

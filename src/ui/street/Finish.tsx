@@ -2,14 +2,21 @@ import { useState } from 'react';
 import { currentLesson, houses } from '../../learn/street';
 import { lessonKey } from '../../learn/planner';
 import { PASS_SCORE } from '../../learn/readiness';
+import { Dutch } from '../components/Dutch';
 import { useApp } from '../context';
 import { useLive } from '../useService';
 import { House, isWinter, Rider, riderLook, Scene, Tree } from './Scene';
 
 const ORDINAL = ['first', 'second', 'third', 'fourth', 'fifth', 'sixth'];
 
+export interface Miss {
+  id: string;
+  prompt: string;
+  answer: string;
+}
+
 /** The house you worked on, with what this lesson added lighting up. */
-export function Finish({ unitId, lessonId, score, xp, passedUnit }: { unitId: string; lessonId: string; score: number; xp: number; passedUnit: boolean }) {
+export function Finish({ unitId, lessonId, score, xp, passedUnit, misses = [] }: { unitId: string; lessonId: string; score: number; xp: number; passedUnit: boolean; misses?: Miss[] }) {
   const { learning, profileId, go } = useApp();
   const [now] = useState(() => new Date());
   const data = useLive(
@@ -30,6 +37,8 @@ export function Finish({ unitId, lessonId, score, xp, passedUnit }: { unitId: st
   const from = Math.min(Math.max(0, at - 1), street.length - 3);
   const title = isTest ? (passed ? 'The lantern is lit' : 'Not lit yet') : !isNew ? 'Lesson done again' : h.lit >= 7 ? 'The door is open' : `The ${ORDINAL[h.lit - 1] ?? 'next'} window is lit`;
   const winter = isWinter(now);
+  const next = currentLesson(learning.units, me);
+  const testNext = !isTest && h.lit >= h.lessons && !h.lantern;
   return (
     <section className="finish">
       <div className="finish-top">
@@ -72,18 +81,35 @@ export function Finish({ unitId, lessonId, score, xp, passedUnit }: { unitId: st
       </div>
       {isNew && !isTest && h.flowers && <p className="center">You have both finished this house, so it has flower boxes now.</p>}
       <div className="row middle">
-        <button type="button" className="primary big" autoFocus onClick={() => go({ name: 'units' })}>
-          See our street
-        </button>
-        {isTest || h.lit < h.lessons || h.lantern ? null : (
-          <button type="button" className="big" onClick={() => go({ name: 'lesson', unitId, lessonId: 'test' })}>
+        {testNext ? (
+          <button type="button" className="primary big" autoFocus onClick={() => go({ name: 'lesson', unitId, lessonId: 'test' })}>
             Take the unit test
           </button>
-        )}
+        ) : next ? (
+          <button type="button" className="primary big" autoFocus onClick={() => go({ name: 'lesson', unitId: next.unit.id, lessonId: next.lesson.id })}>
+            Next: {next.lesson.title}
+          </button>
+        ) : null}
+        <button type="button" className="big" onClick={() => go({ name: 'units' })}>
+          See our street
+        </button>
         <button type="button" className="ghost" onClick={() => go({ name: 'home' })}>
-          Home
+          Done for tonight
         </button>
       </div>
+      {misses.length > 0 && (
+        <div className="misses">
+          <h2>Worth another look</h2>
+          <ul>
+            {misses.map((m) => (
+              <li key={m.id}>
+                <span className="muted">{m.prompt}</span>
+                <Dutch text={m.answer} />
+              </li>
+            ))}
+          </ul>
+        </div>
+      )}
     </section>
   );
 }
