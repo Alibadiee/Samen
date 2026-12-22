@@ -9,9 +9,12 @@ with no sign-in in the app and no subscription. AI and neural voices are optiona
   writing and roleplay per unit, and a unit test. Optional Persian notes.
 - **Tonight's session:** due reviews (FSRS spaced repetition), new words, practice on your own repeated mistakes,
   then the next lesson. Sized to 20, 30, 45 or 60 minutes.
-- **Placement test** per learner (adaptive, about 30 items over five skills) and a **"Where am I?"** report with a skill
+- **Placement test** per learner (adaptive, about 30 items over five skills) and a **Progress** report with a skill
   radar, known words, units passed and a B1 readiness score.
-- **Game layer:** XP, daily streak with freeze days, a shared "days you both practised" streak.
+- **The street:** each unit is a Dutch canal house. A lesson lights a window, the seventh opens the door, the unit test
+  lights the lantern, and flower boxes appear when both of you finish it. Trouble words you master grow tulips, and games
+  played together add a boat, lamps, bunting and swans. No ranking between the two of you.
+- **Streaks:** XP, daily streak with rest days, days practised together, and a shared goal of six evenings a week.
 - **Co-op:** word duel, grammar relay, spot the error, quiz, dictation swap and roleplay, on one laptop or two.
 - **Marking without AI:** a Dutch rule checker names the mistake (verb second, de/het, word order, endings, …).
   With a Claude key, open answers, writing and roleplay get richer marking.
@@ -32,7 +35,7 @@ with no sign-in in the app and no subscription. AI and neural voices are optiona
 ```
 npm install
 npm run dev            # http://localhost:5173
-npm test               # 225 unit, property, integration and UI tests
+npm test               # 232 unit, property, integration and UI tests
 npm run test:e2e       # Playwright in Chrome (builds and serves the app itself)
 npm run typecheck && npm run lint
 ```

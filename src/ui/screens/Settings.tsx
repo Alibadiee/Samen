@@ -57,7 +57,7 @@ function ProfileSettings() {
 
 export function Settings() {
   return (
-    <section>
+    <section className="settings">
       <h1>Settings</h1>
       <ProfileSettings />
       <SyncSettings />

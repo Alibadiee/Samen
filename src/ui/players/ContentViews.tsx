@@ -6,6 +6,7 @@ import { PASS_MARK, RUBRIC_CRITERIA } from '../../adapters/rubric';
 import { PersianNote, Speak } from '../components/bits';
 import { SpeechInput } from '../components/SpeechInput';
 import { useApp } from '../context';
+import { Portrait } from '../street/Portrait';
 
 export interface ContentOutcome {
   score: number;
@@ -100,7 +101,7 @@ export function DialogueView({ d, onDone }: { d: Dialogue; onDone: (o: ContentOu
       <p className="muted">{d.setting}</p>
       <div className="row">
         <button type="button" onClick={() => void playAll()} disabled={playing}>
-          ▶ Play the conversation
+          Play the conversation
         </button>
         <button type="button" className="chip" aria-pressed={showEn} onClick={() => setShowEn(!showEn)}>
           English
@@ -113,12 +114,13 @@ export function DialogueView({ d, onDone }: { d: Dialogue; onDone: (o: ContentOu
       </div>
       <div className="dialogue">
         {d.lines.map((l, i) => (
-          <div className="line" key={i}>
-            <span className="who">{l.speaker}</span>
-            <span>
+          <div className={`line${d.speakers.findIndex((s) => s.name === l.speaker) % 2 ? ' right' : ''}`} key={i}>
+            <Portrait name={l.speaker} voice={voiceOf(l.speaker)} />
+            <div className="bubble them">
+              <div className="who">{l.speaker}</div>
               <span lang="nl">{l.nl}</span>
               {showEn && <div className="en">{l.en}</div>}
-            </span>
+            </div>
             <Speak text={l.nl} voice={voiceOf(l.speaker)} speaker={l.speaker} onPlay={() => run.current++} label="" />
           </div>
         ))}
@@ -348,7 +350,7 @@ export function RoleplayView({ rp, onDone }: { rp: Roleplay; onDone: (o: Content
       </p>
       <ul className="small">
         {rp.goals.map((g, i) => (
-          <li key={i}>{goals.includes(i) ? '✅' : '⬜'} {g}</li>
+          <li key={i}>{goals.includes(i) ? <s>{g}</s> : g}</li>
         ))}
       </ul>
       {history.length === 0 ? (
@@ -364,7 +366,7 @@ export function RoleplayView({ rp, onDone }: { rp: Roleplay; onDone: (o: Content
                 {showEn && h.en && <div className="small muted">{h.en}</div>}
                 {h.correction && (
                   <div className="small">
-                    ✏️ <s>{h.correction.original}</s> → <strong>{h.correction.corrected}</strong> <span className="muted">{h.correction.explanation}</span>
+                    <s>{h.correction.original}</s> → <strong>{h.correction.corrected}</strong> <span className="muted">{h.correction.explanation}</span>
                   </div>
                 )}
               </div>

@@ -165,7 +165,7 @@ describe('lessons', () => {
         await waitFor(() => expect(screen.getByRole('progressbar').getAttribute('aria-valuenow')).toBe(pct));
       }
     }
-    expect(await screen.findByText('Lesson complete!')).toBeTruthy();
+    expect(await screen.findByText('Lesson complete, unit 1.')).toBeTruthy();
     const st = await service.profileState(p);
     expect(st.lessons[`${unit.id}/${lessonId}`]).toMatchObject({ completions: 1 });
     expect(st.lessons[`${unit.id}/${lessonId}`]!.bestScore).toBeGreaterThan(0.6);
@@ -190,7 +190,7 @@ describe('unit test', () => {
         await waitFor(() => expect(screen.getByRole('progressbar').getAttribute('aria-valuenow')).toBe(pct));
       }
     }
-    expect(await screen.findByText('Unit test passed! 🎉')).toBeTruthy();
+    expect(await screen.findByText('The lantern is lit')).toBeTruthy();
     expect(screen.getByText(/including the unit bonus/)).toBeTruthy();
     const st = await service.profileState(p);
     expect(st.lessons[`${unit.id}/test`]?.bestScore).toBeGreaterThanOrEqual(0.9);
@@ -210,8 +210,8 @@ describe('unit test', () => {
       expect(screen.queryByText('Not quite.')).toBeNull();
       if (k + 1 < n) await waitFor(() => expect(screen.getByRole('progressbar').getAttribute('aria-valuenow')).toBe(String(Math.round(((k + 1) / n) * 100))));
     }
-    expect(await screen.findByText('Unit test done')).toBeTruthy();
-    expect(screen.getByText(/70% passes/)).toBeTruthy();
+    expect(await screen.findByText('Not lit yet')).toBeTruthy();
+    expect(screen.getByText(/You need 70% to pass/)).toBeTruthy();
   });
 });
 

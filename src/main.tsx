@@ -4,6 +4,9 @@ import { App } from './ui/App';
 import { SamenService } from './app/service';
 import { readConnectHash } from './sync/connect';
 import { acquireTabLock } from './app/tabLock';
+import '@fontsource-variable/figtree/wght.css';
+import '@fontsource-variable/figtree/wght-italic.css';
+import '@fontsource-variable/gabarito/wght.css';
 import './ui/base.css';
 
 // Offline support in the built app (not in dev, where it would cache stale modules).

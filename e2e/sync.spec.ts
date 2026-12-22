@@ -18,7 +18,7 @@ test('two computers: Negar learns on hers, her progress reaches Ali’s computer
   await addLearner(negar, 'Negar');
   await pair(negar, relay.code);
   await expect(negar.getByText(/^Up to date/).first()).toBeVisible();
-  await negar.getByRole('button', { name: 'Today' }).click();
+  await negar.getByRole('button', { name: 'Tonight' }).click();
   await negar.getByRole('button', { name: 'Start tonight’s session' }).click();
   await doWordCards(negar, 4);
   await negar.getByRole('button', { name: 'Finish early' }).click();
@@ -84,7 +84,7 @@ test('one link connects the second computer, once, and it can be disconnected ag
   await ali.getByRole('button', { name: 'Play together' }).click();
   await ali.getByRole('button', { name: 'Start a game on two laptops' }).click();
   await expect(ali.getByText(/can press/)).toBeVisible();
-  await other.getByRole('button', { name: 'Today' }).click();
+  await other.getByRole('button', { name: 'Tonight' }).click();
   await other.getByRole('button', { name: 'Join Ali' }).click();
   await expect(ali.getByText(/Noor 0\//)).toBeVisible({ timeout: 15_000 });
 

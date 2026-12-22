@@ -1,4 +1,4 @@
-import { useMemo, useRef, useState, type ReactNode } from 'react';
+import { useEffect, useMemo, useRef, useState, type ReactNode } from 'react';
 import type { SpeechResult } from '../../adapters/speech';
 import type { Exercise, GrammarPoint } from '../../content/schema';
 import type { GrammarTag } from '../../content/taxonomy';
@@ -156,6 +156,7 @@ export function ExercisePlayer({ exercise: e, grammar, test = false, onDone }: {
                   {p}
                   {i < parts.length - 1 && (
                     <input
+                      type="text"
                       aria-label={`Gap ${i + 1}`}
                       className={inputClass}
                       style={{ display: 'inline-block', width: `${Math.max(6, (e.gaps[i]![0]!.length + 3))}ch`, margin: '0 0.25rem' }}
@@ -244,7 +245,7 @@ export function ExercisePlayer({ exercise: e, grammar, test = false, onDone }: {
           <div className="stack">
             {e.kind === 'listenChoose' && <Speak text={e.audioText} autoPlay={!test} showTextOnFail />}
             <p className="big">{e.question}</p>
-            <div className="options" role="radiogroup">
+            <div className="options numbered" role="radiogroup">
               {e.options.map((o, i) => (
                 <button
                   type="button"
@@ -252,7 +253,7 @@ export function ExercisePlayer({ exercise: e, grammar, test = false, onDone }: {
                   aria-checked={picked === i}
                   key={i}
                   disabled={disabled}
-                  className={`option ${judged ? (i === e.correct ? 'good' : picked === i ? 'bad' : '') : picked === i ? 'chip' : ''}`}
+                  className={`option ${judged ? (i === e.correct ? 'good' : picked === i ? 'bad' : '') : ''}`}
                   aria-pressed={picked === i}
                   onClick={() => setPicked(i)}
                 >
@@ -339,6 +340,23 @@ export function ExercisePlayer({ exercise: e, grammar, test = false, onDone }: {
         );
     }
   })();
+
+  // Number keys pick an answer, Enter checks it.
+  const choices = e.kind === 'multipleChoice' || e.kind === 'listenChoose' ? e.options.length : 0;
+  useEffect(() => {
+    if (!choices || disabled) return;
+    const onDigit = (ev: KeyboardEvent) => {
+      if (ev.ctrlKey || ev.metaKey || ev.altKey || ev.target instanceof HTMLInputElement) return;
+      const n = Number(ev.key);
+      if (n >= 1 && n <= choices) setPicked(n - 1);
+      else if (ev.key === 'Enter' && ev.target === document.body && picked !== null) {
+        ev.preventDefault();
+        submit();
+      }
+    };
+    window.addEventListener('keydown', onDigit);
+    return () => window.removeEventListener('keydown', onDigit);
+  });
 
   const canSubmit = (() => {
     switch (e.kind) {

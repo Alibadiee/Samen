@@ -6,12 +6,11 @@ test('first run: add a learner, visit every section, and come back after a reloa
   await addLearner(page, 'Ali');
   await expect(page.getByText('Find your starting point')).toBeVisible();
   const sections: [string, RegExp][] = [
-    ['Course map', /Meeting people/],
-    ['Trouble spots', /Trouble spots|nothing to fix|No trouble/i],
-    ['Play together', /Co-op games/],
-    ['Where am I?', /B1/],
+    ['Our street', /Meeting people/],
+    ['Play together', /One laptop/],
+    ['Progress', /B1/],
     ['Settings', /Learner: Ali/],
-    ['Today', /Hoi Ali!/],
+    ['Tonight', /Hoi Ali!/],
   ];
   for (const [nav, expected] of sections) {
     await page.getByRole('navigation').getByRole('button', { name: nav }).click();
@@ -37,7 +36,7 @@ test('tonight’s session: new words are learned, XP is earned and kept after a 
   await page.reload();
   await expect(page.locator('.nav .who')).toContainText(`${xp} XP`);
   // The streak started today.
-  await expect(page.getByRole('main')).toContainText('🔥 1');
+  await expect(page.getByRole('main')).toContainText('You: 1 day in a row');
   expect(errors).toEqual([]);
 });
 

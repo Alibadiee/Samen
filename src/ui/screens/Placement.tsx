@@ -75,12 +75,17 @@ export function Placement() {
   }
 
   return (
-    <section className="stack">
+    <section className="stack runner">
       <div className="between">
         <h1>Placement test</h1>
-        <span className="small muted">
-          {session.answered + 1} / {session.total}
-        </span>
+        <div className="row">
+          <span className="small muted">
+            {session.answered + 1} / {session.total}
+          </span>
+          <button type="button" onClick={() => go({ name: 'home' })}>
+            Stop
+          </button>
+        </div>
       </div>
       <ProgressBar value={session.answered / session.total} label="Placement progress" />
       <div key={session.answered}>

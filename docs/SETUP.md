@@ -43,7 +43,7 @@ Follow [SUPABASE-SETUP.md](SUPABASE-SETUP.md). You end up with a Project URL, a 
    and works offline.
 2. *Who are you?* > type your name > **Add**.
 3. **Settings** > **Connection**: fill in the values from Supabase > **Pair this computer**.
-4. **Today** > **Take the test** (placement, 15 to 20 minutes), or skip it and start at unit 1.
+4. **Tonight** > **Take the test** (placement, 15 to 20 minutes), or skip it and start at unit 1.
 
 **The second computer**
 1. On the first computer: **Settings** > **Connection** > **Copy the address** (your private address). Open it on the other
@@ -53,12 +53,12 @@ Follow [SUPABASE-SETUP.md](SUPABASE-SETUP.md). You end up with a Project URL, a 
 3. Pick your name, or add yourself as a new learner. Then the placement test and tonight's session.
 
 ## An evening with Samen
-1. **Today** shows the streak, minutes, and tonight's plan. Pick 20, 30, 45 or 60 minutes and press
+1. **Tonight** shows the house you are working on, tonight's plan and your week together. Pick 20, 30, 45 or 60 minutes and press
    **Start tonight's session**: reviews first, then new words, then your weak points.
 2. At the end it offers the next lesson. Lessons mix the unit's conversation, grammar, reading, exercises, writing and
    roleplay. Each unit ends with a unit test (70% passes; it gives XP and a bonus).
 3. **Play together** for a co-op game, on one laptop (take turns) or two (one starts a game and reads out the code).
-4. **Where am I?** for the radar, known words and B1 readiness. With a Claude key, *Write my monthly review* gives a
+4. **Our street** is the course: pick any house to see its lessons. **Progress** has the radar, known words and B1 readiness. With a Claude key, *Write my monthly review* gives a
    longer written review.
 
 ## Backups

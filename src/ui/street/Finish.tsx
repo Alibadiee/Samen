@@ -1,0 +1,110 @@
+import { useState } from 'react';
+import { currentLesson, houses } from '../../learn/street';
+import { lessonKey } from '../../learn/planner';
+import { PASS_SCORE } from '../../learn/readiness';
+import { useApp } from '../context';
+import { useLive } from '../useService';
+import { House, isWinter, Rider, riderLook, Scene, Tree } from './Scene';
+
+const ORDINAL = ['first', 'second', 'third', 'fourth', 'fifth', 'sixth'];
+
+/** The house you worked on, with what this lesson added lighting up. */
+export function Finish({ unitId, lessonId, score, xp, passedUnit }: { unitId: string; lessonId: string; score: number; xp: number; passedUnit: boolean }) {
+  const { learning, profileId, go } = useApp();
+  const [now] = useState(() => new Date());
+  const data = useLive(
+    async (s) => {
+      const all = await Promise.all((await s.profiles()).map(async (p) => ({ id: p.profileId, st: await s.profileState(p.profileId) })));
+      return { me: all.find((p) => p.id === profileId)!.st, partner: all.find((p) => p.id !== profileId)?.st };
+    },
+    [profileId],
+  );
+  if (!data) return null;
+  const { me, partner } = data;
+  const isTest = lessonId === 'test';
+  const passed = score >= PASS_SCORE;
+  const isNew = isTest ? passedUnit : me.lessons[lessonKey(unitId, lessonId)]?.completions === 1;
+  const street = houses(learning.units, me, partner);
+  const at = street.findIndex((h) => h.unitId === unitId);
+  const h = { ...street[at]!, built: true, skipped: false };
+  const from = Math.min(Math.max(0, at - 1), street.length - 3);
+  const title = isTest ? (passed ? 'The lantern is lit' : 'Not lit yet') : !isNew ? 'Lesson done again' : h.lit >= 7 ? 'The door is open' : `The ${ORDINAL[h.lit - 1] ?? 'next'} window is lit`;
+  const winter = isWinter(now);
+  return (
+    <section className="finish">
+      <div className="finish-top">
+        <h1>{title}</h1>
+        <p>{isTest ? (passed ? `You passed the test of unit ${h.number}.` : 'You need 70% to pass. Try again any time.') : `Lesson complete, unit ${h.number}.`}</p>
+      </div>
+      <Scene
+        width={1000}
+        height={500}
+        now={now}
+        className="finish-art"
+        front={
+          <>
+            <Rider x={300} y={400} look={riderLook(me.settings.displayName, false)} scale={1.15} arrive />
+            {partner && <Rider x={640} y={400} look={riderLook(partner.settings.displayName, true)} scale={1.15} />}
+          </>
+        }
+      >
+        <Tree x={170} y={390} winter={winter} />
+        <Tree x={840} y={390} winter={winter} scale={1.1} />
+        {street.slice(from, from + 3).map((s, i) => (
+          <House key={s.unitId} h={s.unitId === unitId ? h : s} x={236 + i * 182} base={390} w={164} snow={winter} fresh={s.unitId === unitId && isNew ? (isTest ? 7 : h.lit - 1) : undefined} />
+        ))}
+      </Scene>
+      <div className="finish-facts">
+        <div>
+          <strong>{Math.round(score * 100)}%</strong>
+          <span>right</span>
+        </div>
+        <div>
+          <strong>+{xp}</strong>
+          <span>{passedUnit ? 'XP, including the unit bonus' : 'XP'}</span>
+        </div>
+        <div>
+          <strong>
+            {h.lit}/{h.lessons}
+          </strong>
+          <span>lessons on this house</span>
+        </div>
+      </div>
+      {isNew && !isTest && h.flowers && <p className="center">You have both finished this house, so it has flower boxes now.</p>}
+      <div className="row middle">
+        <button type="button" className="primary big" autoFocus onClick={() => go({ name: 'units' })}>
+          See our street
+        </button>
+        {isTest || h.lit < h.lessons || h.lantern ? null : (
+          <button type="button" className="big" onClick={() => go({ name: 'lesson', unitId, lessonId: 'test' })}>
+            Take the unit test
+          </button>
+        )}
+        <button type="button" className="ghost" onClick={() => go({ name: 'home' })}>
+          Home
+        </button>
+      </div>
+    </section>
+  );
+}
+
+/** You arriving at the house you are working on: the end of a practice session. */
+export function Arrival() {
+  const { learning, profileId } = useApp();
+  const [now] = useState(() => new Date());
+  const me = useLive((s) => s.profileState(profileId), [profileId]);
+  if (!me) return null;
+  const street = houses(learning.units, me);
+  const unit = currentLesson(learning.units, me)?.unit;
+  const from = Math.min(Math.max(0, (unit ? unit.number : street.length) - 2), street.length - 3);
+  const winter = isWinter(now);
+  return (
+    <Scene width={1000} height={500} now={now} className="finish-art" front={<Rider x={300} y={400} look={riderLook(me.settings.displayName, false)} scale={1.15} arrive />}>
+      <Tree x={170} y={390} winter={winter} />
+      <Tree x={840} y={390} winter={winter} scale={1.1} />
+      {street.slice(from, from + 3).map((h, i) => (
+        <House key={h.unitId} h={h} x={236 + i * 182} base={390} w={164} snow={winter} />
+      ))}
+    </Scene>
+  );
+}

@@ -42,7 +42,7 @@ export function SpeechInput({ expected, onResult }: { expected?: string; onResul
               <span className="recdot" /> Listening… speak now
             </>
           ) : (
-            '🎙️ Say it'
+            'Say it'
           )}
         </button>
         {err && <span className="small" role="alert">{err}</span>}

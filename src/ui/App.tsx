@@ -18,23 +18,21 @@ import { ProfilePicker } from './screens/ProfilePicker';
 import { Report } from './screens/Report';
 import { SessionRunner } from './screens/SessionRunner';
 import { Settings } from './screens/Settings';
+import { Street } from './screens/Street';
 import { Trouble } from './screens/Trouble';
-import { UnitMap } from './screens/UnitMap';
 import { ServiceContext, useLive } from './useService';
 
 const NAV: { route: Route; label: string }[] = [
-  { route: { name: 'home' }, label: 'Today' },
-  { route: { name: 'units' }, label: 'Course map' },
-  { route: { name: 'trouble' }, label: 'Trouble spots' },
+  { route: { name: 'home' }, label: 'Tonight' },
+  { route: { name: 'units' }, label: 'Our street' },
   { route: { name: 'coop' }, label: 'Play together' },
-  { route: { name: 'report' }, label: 'Where am I?' },
-  { route: { name: 'settings' }, label: 'Settings' },
+  { route: { name: 'report' }, label: 'Progress' },
 ];
 
 /** Screens reached from the nav stay highlighted while you are inside them. */
 function navSection(r: Route): Route['name'] {
   if (r.name === 'session' || r.name === 'placement') return 'home';
-  if (r.name === 'lesson') return 'units';
+  if (r.name === 'lesson' || r.name === 'trouble') return 'units';
   return r.name;
 }
 
@@ -64,7 +62,7 @@ function Screen({ route }: { route: Route }) {
     case 'session':
       return <SessionRunner minutes={route.minutes} />;
     case 'units':
-      return <UnitMap />;
+      return <Street />;
     case 'lesson':
       return <LessonRunner key={`${route.unitId}/${route.lessonId}`} unitId={route.unitId} lessonId={route.lessonId} />;
     case 'placement':
@@ -124,15 +122,20 @@ function Shell({ service, profileId, onSwitch }: { service: SamenService; profil
       <div className="app">
         <nav className="nav" aria-label="Main">
           <span className="brand">Samen</span>
-          {NAV.map((n) => (
-            <button key={n.route.name} type="button" aria-current={section === n.route.name ? 'page' : undefined} onClick={() => go(n.route)}>
-              {n.label}
-            </button>
-          ))}
+          <div className="tabs">
+            {NAV.map((n) => (
+              <button key={n.route.name} type="button" aria-current={section === n.route.name ? 'page' : undefined} onClick={() => go(n.route)}>
+                {n.label}
+              </button>
+            ))}
+          </div>
           <span className="spacer" />
           <span className="who">
             {st.settings.displayName} · {st.xpTotal} XP
           </span>
+          <button type="button" aria-current={section === 'settings' ? 'page' : undefined} onClick={() => go({ name: 'settings' })}>
+            Settings
+          </button>
           <button type="button" onClick={onSwitch}>
             Switch learner
           </button>

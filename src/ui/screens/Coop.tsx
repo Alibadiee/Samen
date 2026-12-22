@@ -384,7 +384,7 @@ export function Coop({ join }: { join?: string }) {
 
   return (
     <section className="stack">
-      <h1>Co-op games</h1>
+      <h1>Play together</h1>
       {open && (
         <div className="card soft between" role="status">
           <strong>
@@ -397,7 +397,7 @@ export function Coop({ join }: { join?: string }) {
       )}
       <div className="grid">
         {COOP_MODES.map((m) => (
-          <button type="button" key={m} className={`card option ${mode === m ? 'good' : ''}`} aria-pressed={mode === m} onClick={() => setMode(m)}>
+          <button type="button" key={m} className="card option" aria-pressed={mode === m} onClick={() => setMode(m)}>
             <strong>{COOP_INFO[m].title}</strong>
             <div className="small muted">{COOP_INFO[m].blurb}</div>
           </button>

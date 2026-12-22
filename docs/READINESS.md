@@ -38,7 +38,7 @@ and on two laptops.
 | --- | --- |
 | A. Architecture, schemas, sync | Done. Event log with HLC, conflicts as choices, Supabase sync, snapshots, weekly backups, self-repair, migrations, read-only on newer data |
 | B. Curriculum, SRS, AI | Done. 32 units / 1,280 words / 2,332 exercises; FSRS with leech handling; planner; rule checker; adaptive placement; readiness; Claude adapters with structured outputs and offline fallback; Azure/OpenAI/Web Speech adapters; encrypted key store |
-| C. Gamified and co-op UI | Done. Today, session, course map, lessons, unit tests, placement, report with radar, trouble spots, six co-op modes on one or two laptops, settings, keys, sync, backups, conflict centre; audio playback, recording and recognition |
+| C. Gamified and co-op UI | Done. Tonight, session, canal street (course map), lessons, unit tests, placement, progress report with radar, trouble words, six co-op modes on one or two laptops, settings, keys, sync, backups, conflict centre; audio playback, recording and recognition |
 | D. Verification and docs | Done. E2E, UX/state audit (fixes below), one-tab lock, offline PWA, CI, setup/sync/BYOK/handoff guides, this report |
 
 Fixed during the final audit: double clicks could record an answer or review twice; leaving a session early lost its

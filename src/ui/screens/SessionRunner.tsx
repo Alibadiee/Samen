@@ -1,14 +1,16 @@
 import { useEffect, useRef, useState } from 'react';
 import { XP } from '../../app/learning';
 import type { Exercise } from '../../content/schema';
+import { GRAMMAR_TAGS, type GrammarTag } from '../../content/taxonomy';
 import { lexemeForCard, type SessionPlan } from '../../learn/planner';
 import { parseCardId } from '../../learn/srs';
 import { ProgressBar, XpBurst } from '../components/bits';
 import { useApp } from '../context';
 import { ExercisePlayer } from '../players/ExercisePlayer';
+import { Arrival } from '../street/Finish';
 import { WordCard } from '../players/WordCard';
 
-type Item = { kind: 'card'; cardId: string; isNew: boolean; again?: boolean } | { kind: 'exercise'; unitId: string; exercise: Exercise; tag: string };
+type Item = { kind: 'card'; cardId: string; isNew: boolean; again?: boolean } | { kind: 'exercise'; unitId: string; exercise: Exercise; tag: GrammarTag };
 
 function itemsOf(plan: SessionPlan): Item[] {
   return [
@@ -71,8 +73,9 @@ export function SessionRunner({ minutes }: { minutes: number }) {
     return (
       <section className="stack">
         {burst !== null && burst > 0 && <XpBurst amount={burst} onDone={() => setBurst(null)} />}
-        <div className="card center stack">
-          <h1>{queue.length ? 'Practice done! 💪' : 'Nothing due right now'}</h1>
+        <div className="center stack">
+          <Arrival />
+          <h1>{queue.length ? 'Practice done!' : 'Nothing due right now'}</h1>
           {queue.length > 0 && (
             <p>
               {right} of {queue.length} right · +{xp} XP
@@ -84,7 +87,7 @@ export function SessionRunner({ minutes }: { minutes: number }) {
               <p>
                 Next: <strong>{plan.nextLesson.lesson.title}</strong> (unit {plan.nextLesson.unit.number}, about {plan.nextLesson.lesson.estMinutes} min)
               </p>
-              <div className="row" style={{ justifyContent: 'center' }}>
+              <div className="row middle">
                 <button type="button" className="primary big" onClick={() => go({ name: 'lesson', unitId: plan.nextLesson!.unit.id, lessonId: plan.nextLesson!.lesson.id })}>
                   Start the lesson
                 </button>
@@ -104,14 +107,12 @@ export function SessionRunner({ minutes }: { minutes: number }) {
   }
 
   const item = queue[i]!;
-  const label = item.kind === 'card' ? (item.isNew ? 'New words' : 'Review') : `Weak point: ${item.tag}`;
+  const label = item.kind === 'card' ? (item.isNew ? 'New words' : 'Review') : `Weak point: ${GRAMMAR_TAGS[item.tag]}`;
   return (
-    <section className="stack">
-      <div className="between">
-        <h1>Tonight’s practice</h1>
+    <section className="stack runner">
+      <div className="runner-top">
         <button
           type="button"
-          className="ghost"
           onClick={async () => {
             setFinished(true);
             if (xp > 0) await learning.awardXp(profileId, xp, 'Practice session');
@@ -120,14 +121,15 @@ export function SessionRunner({ minutes }: { minutes: number }) {
         >
           Finish early
         </button>
+        <ProgressBar value={i / queue.length} label="Session progress" />
       </div>
+      <h1>Tonight’s practice</h1>
       <div className="between small muted">
         <span>{label}</span>
         <span>
           {i + 1} / {queue.length} · {xp} XP
         </span>
       </div>
-      <ProgressBar value={i / queue.length} label="Session progress" />
       <div key={`${i}`}>
         {item.kind === 'card' &&
           (() => {
