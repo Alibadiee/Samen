@@ -1,15 +1,15 @@
 /**
  * Records the course once, as MP3 files in public/audio. The cast in src/content/spoken.ts decides the service:
- * `el:<voice id>` is ElevenLabs, a plain name is a Google Chirp 3 HD voice.
+ * `el:<voice id>` is ElevenLabs, `gm:<name>` a Google Gemini voice, a plain name a Google Chirp 3 HD voice.
  *
  *   npm run audio:record -- --dry-run              count what would be recorded (no key needed)
- *   npm run audio:record -- --samples              six sentences in several voices, to choose by ear (audio-samples/)
- *   npm run audio:record -- --samples elevenlabs   the same, with the most used Dutch ElevenLabs voices
+ *   npm run audio:record -- --samples google       lines with feeling, in Chirp 3 HD and Gemini voices (audio-samples/)
+ *   npm run audio:record -- --samples elevenlabs   the same lines in the most used Dutch ElevenLabs voices
  *   npm run audio:record                           record everything that is missing, then drop recordings no longer used
  *   npm run audio:record -- --units u01,u02        only these units (nothing is dropped)
  *
- * Google needs GOOGLE_TTS_KEY. ElevenLabs reads ELEVENLABS_API_KEY, or uses none when a network secret adds it (then
- * also set NODE_USE_ENV_PROXY=1). See docs/AUDIO.md. Safe to stop and run again.
+ * Keys come from GOOGLE_TTS_KEY and ELEVENLABS_API_KEY. Leave them unset when a network secret adds the key (then set
+ * NODE_USE_ENV_PROXY=1). See docs/AUDIO.md. Safe to stop and run again.
  */
 import { existsSync, mkdirSync, readdirSync, readFileSync, renameSync, rmSync, writeFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
@@ -54,15 +54,31 @@ function collect(units: Unit[]): Map<string, Job> {
 
 const eleven = new ElevenLabs(process.env.ELEVENLABS_API_KEY);
 
-async function synthesize(key: string, text: string, voice: string, rate: number): Promise<Buffer> {
+const GEMINI_MODEL = 'gemini-2.5-pro-tts';
+const GEMINI_PROMPT = 'You are a native speaker from the Netherlands. Speak natural, clearly pronounced Dutch, with the feeling that fits the words.';
+
+function googleRequest(text: string, voice: string, rate: number, prompt = GEMINI_PROMPT) {
+  if (!voice.startsWith('gm:')) {
+    return { input: { text }, voice: { languageCode: 'nl-NL', name: `nl-NL-Chirp3-HD-${voice}` }, audioConfig: { audioEncoding: 'MP3', speakingRate: rate } };
+  }
+  return {
+    input: { text, prompt: rate < 1 ? `${prompt} Speak slowly, for a beginner.` : prompt },
+    voice: { languageCode: 'nl-NL', name: voice.slice(3), modelName: GEMINI_MODEL },
+    audioConfig: { audioEncoding: 'MP3' },
+  };
+}
+
+const googleKey = process.env.GOOGLE_TTS_KEY;
+
+async function synthesize(text: string, voice: string, rate: number, prompt?: string): Promise<Buffer> {
   if (isElevenLabs(voice)) return eleven.synthesize(text, voice.slice(3), rate < 1);
   for (let attempt = 0; ; attempt++) {
     let res: Response;
     try {
       res = await fetch('https://texttospeech.googleapis.com/v1/text:synthesize', {
         method: 'POST',
-        headers: { 'content-type': 'application/json', 'x-goog-api-key': key },
-        body: JSON.stringify({ input: { text }, voice: { languageCode: 'nl-NL', name: `nl-NL-Chirp3-HD-${voice}` }, audioConfig: { audioEncoding: 'MP3', speakingRate: rate } }),
+        headers: { 'content-type': 'application/json', ...(googleKey && { 'x-goog-api-key': googleKey }) },
+        body: JSON.stringify(googleRequest(text, voice, rate, prompt)),
       });
     } catch (e) {
       if (attempt >= 6) throw e;
@@ -92,16 +108,6 @@ function onDisk(): string[] {
     .sort();
 }
 
-const SAMPLES = [
-  'Goedemorgen! Hoe gaat het met jullie?',
-  'Ik heb gisteren een nieuwe fiets gekocht.',
-  'Zullen we morgen samen koffie gaan drinken?',
-  'Mijn buurvrouw woont al dertig jaar in Utrecht.',
-  'Omdat het regende, zijn we met de trein gegaan.',
-  'Kunt u dat alstublieft nog een keer herhalen?',
-];
-const SAMPLE_VOICES = ['Kore', 'Leda', 'Aoede', 'Gacrux', 'Puck', 'Charon', 'Orus', 'Achird'];
-
 /** Everyday lines with feeling in them, plus one plain sentence for judging pronunciation. */
 const FEELING_SAMPLES = [
   '[cheerful] Goedemorgen, Negar! Heb je lekker geslapen?',
@@ -125,20 +131,35 @@ async function elevenLabsSamples() {
   console.log(`${voices.length} samples are in ${dir}`);
 }
 
-async function main() {
-  const key = process.env.GOOGLE_TTS_KEY ?? '';
-  const needKey = () => {
-    if (!key) throw new Error('Set GOOGLE_TTS_KEY first. See docs/AUDIO.md.');
-  };
-  if (value('samples') === 'elevenlabs') return elevenLabsSamples();
-  if (flag('samples')) {
-    needKey();
-    const dir = join(root, 'audio-samples');
-    mkdirSync(dir, { recursive: true });
-    for (const v of SAMPLE_VOICES) writeFileSync(join(dir, `${v}.mp3`), await synthesize(key, SAMPLES.join(' '), v, 1));
-    console.log(`Samples are in ${dir}`);
-    return;
+async function googleSamples() {
+  const dir = join(root, 'audio-samples/google');
+  mkdirSync(dir, { recursive: true });
+  // Neither service is told the feeling in the text itself: Chirp has no such control, and Gemini takes it as directions.
+  const text = FEELING_SAMPLES.map((l) => l.replace(/^\[.*?\] /, '')).join('\n\n');
+  const feelings = FEELING_SAMPLES.map((l, i) => `paragraph ${i + 1} ${/^\[(.*?)\]/.exec(l)?.[1] ?? 'neutral'}`).join(', ');
+  let failed = false;
+  for (const model of ['', 'gm:']) {
+    for (const name of ['Kore', 'Leda', 'Puck', 'Orus']) {
+      try {
+        const audio = await synthesize(text, model + name, 1, `${GEMINI_PROMPT} Say ${feelings}.`);
+        writeFileSync(join(dir, `${model ? 'gemini' : 'chirp'}-${name}.mp3`), audio);
+      } catch (e) {
+        // A key can allow one model and not the other.
+        console.error(`${model ? 'Gemini' : 'Chirp'}: ${(e as Error).message}`);
+        failed = true;
+        break;
+      }
+    }
   }
+  console.log(`Samples are in ${dir}`);
+  if (failed) process.exitCode = 1;
+}
+
+async function main() {
+  const samples = value('samples');
+  if (samples === 'elevenlabs') return elevenLabsSamples();
+  if (samples === 'google') return googleSamples();
+  if (flag('samples')) throw new Error('Use --samples google or --samples elevenlabs.');
 
   const only = value('units')?.split(',');
   const units = unitFiles()
@@ -152,7 +173,6 @@ async function main() {
   const dollars = (count(todo.filter((j) => isElevenLabs(j.voice))) / 1000) * PRICE_PER_1000;
   console.log(`${units.length} units, ${jobs.size} recordings, ${todo.length} still to make (${chars.toLocaleString('en')} characters${dollars ? `, about $${dollars.toFixed(2)} at ElevenLabs` : ''}).`);
   if (flag('dry-run')) return;
-  if (todo.some((j) => !isElevenLabs(j.voice))) needKey();
   if (chars > MAX_CHARS) throw new Error(`That is over the limit of ${MAX_CHARS} characters. Pass --max-chars to allow more.`);
 
   let done = 0;
@@ -162,7 +182,7 @@ async function main() {
     Array.from({ length: 3 }, async () => {
       for (let j = todo.shift(); j && !failure; j = todo.shift()) {
         try {
-          const audio = await synthesize(key, j.text, j.voice, j.rate);
+          const audio = await synthesize(j.text, j.voice, j.rate);
           mkdirSync(dirname(fileOf(j.id)), { recursive: true });
           // Written under another name first, so a stopped run never leaves half a recording.
           writeFileSync(`${fileOf(j.id)}.part`, audio);

@@ -21,15 +21,20 @@ The key is read from `ELEVENLABS_API_KEY`. In a Claude cloud environment, save i
 Native Dutch voices come from the Voice Library, which ElevenLabs does not open to its free plan through the API. Whether
 added credits lift that is not documented; if not, one month of the Starter plan does.
 
-## With Google (free, less expressive)
+## With Google
+Two kinds of voices. **Chirp 3 HD** is free for a course this size but takes no directions. **Gemini** (`gm:<name>` in the
+cast) follows directions about feeling and pace, has no free tier, and costs roughly $5 for the course. Google's docs ask
+for an account login for Gemini voices, so an API key may be refused; `--samples google` shows which ones a key allows.
+
 1. In [Google Cloud](https://console.cloud.google.com), create a project and turn on **Cloud Text-to-Speech API**
    (billing must be on; the first 1 million characters a month are free, and the whole course is about 140,000).
 2. **APIs & Services** > **Credentials** > **Create credentials** > **API key**, then restrict it to the
    Cloud Text-to-Speech API. Never commit the key.
-3. Run, with the key in `GOOGLE_TTS_KEY`:
+3. Run, with the key in `GOOGLE_TTS_KEY`, or saved as a network secret for `texttospeech.googleapis.com` with the header
+   `x-goog-api-key` and `NODE_USE_ENV_PROXY=1` set:
    ```
    npm run audio:record -- --dry-run     # what is missing, no key needed
-   npm run audio:record -- --samples     # the same sentences in eight voices, in audio-samples/
+   npm run audio:record -- --samples google   # the same lines in Chirp 3 HD and Gemini voices
    npm run audio:record                  # record what is missing
    ```
 4. Commit `public/audio`.
