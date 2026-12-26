@@ -648,7 +648,7 @@
  "dialogue": {
   "id": "d-main",
   "title": "Hoe was de vakantie?",
-  "setting": "Ali and Sara come back from a holiday and chat with their neighbour Marieke over the fence.",
+  "setting": "Ali and Negar come back from a holiday and chat with their neighbour Marieke over the fence.",
   "speakers": [
    {
     "name": "Marieke",
@@ -661,7 +661,7 @@
     "voice": "male"
    },
    {
-    "name": "Sara",
+    "name": "Negar",
     "role": "wife",
     "voice": "female"
    }
@@ -683,7 +683,7 @@
     "en": "Texel, lovely! Did you have nice weather?"
    },
    {
-    "speaker": "Sara",
+    "speaker": "Negar",
     "nl": "De eerste dagen wel. Het was zonnig en twintig graden.",
     "en": "The first days, yes. It was sunny and twenty degrees."
    },
@@ -698,7 +698,7 @@
     "en": "Oh yes, it was very windy here too. My fence is broken."
    },
    {
-    "speaker": "Sara",
+    "speaker": "Negar",
     "nl": "Ach, wat vervelend. Is er veel schade?",
     "en": "Oh, how annoying. Is there much damage?"
    },
@@ -713,7 +713,7 @@
     "en": "Luckily we had a cottage with a stove."
    },
    {
-    "speaker": "Sara",
+    "speaker": "Negar",
     "nl": "En er was een klein museum in het dorp.",
     "en": "And there was a small museum in the village."
    },
@@ -728,7 +728,7 @@
     "en": "At the weekend, yes. There were lots of tourists."
    },
    {
-    "speaker": "Sara",
+    "speaker": "Negar",
     "nl": "Door de week was het heerlijk rustig.",
     "en": "During the week it was wonderfully quiet."
    },
@@ -751,7 +751,7 @@
   "questions": [
    {
     "id": "dq1",
-    "question": "Where did Ali and Sara go?",
+    "question": "Where did Ali and Negar go?",
     "options": [
      "To Zeeland",
      "To Texel",
@@ -796,7 +796,7 @@
    "id": "r-message",
    "title": "Bericht uit Zeeland",
    "genre": "message",
-   "text": "Hoi Daan,\n\nGroetjes uit Zeeland! We zijn hier sinds zaterdag en we hebben het heel gezellig. We huren een klein huisje vlak bij het strand. Er is een keukentje, er zijn twee slaapkamers en er is zelfs een tuintje.\n\nDe eerste dag was het weer niet zo best. Er was veel wind en het regende de hele middag. We hadden gelukkig een paar spelletjes bij ons. 's Avonds aten we pannenkoeken in een restaurantje in het dorp.\n\nGisteren was het heel anders! De zon scheen en het was vierentwintig graden. We waren de hele dag op het strand. Het water was nog best koud, maar Ali ging toch zwemmen. Ik bleef lekker op mijn handdoek met een ijsje en een boek.\n\nMorgen wordt het weer slechter. Volgens het weerbericht zijn er buien en onweer. Misschien gaan we dan naar Middelburg. Daar is een mooie oude kerk en er zijn leuke winkeltjes.\n\nVrijdag komen we terug. Maandag ben ik weer op kantoor, met een kleurtje!\n\nLiefs,\nSara",
+   "text": "Hoi Daan,\n\nGroetjes uit Zeeland! We zijn hier sinds zaterdag en we hebben het heel gezellig. We huren een klein huisje vlak bij het strand. Er is een keukentje, er zijn twee slaapkamers en er is zelfs een tuintje.\n\nDe eerste dag was het weer niet zo best. Er was veel wind en het regende de hele middag. We hadden gelukkig een paar spelletjes bij ons. 's Avonds aten we pannenkoeken in een restaurantje in het dorp.\n\nGisteren was het heel anders! De zon scheen en het was vierentwintig graden. We waren de hele dag op het strand. Het water was nog best koud, maar Ali ging toch zwemmen. Ik bleef lekker op mijn handdoek met een ijsje en een boek.\n\nMorgen wordt het weer slechter. Volgens het weerbericht zijn er buien en onweer. Misschien gaan we dan naar Middelburg. Daar is een mooie oude kerk en er zijn leuke winkeltjes.\n\nVrijdag komen we terug. Maandag ben ik weer op kantoor, met een kleurtje!\n\nLiefs,\nNegar",
    "questions": [
     {
      "id": "rq1",
@@ -830,7 +830,7 @@
     },
     {
      "id": "rq4",
-     "question": "When does Sara go back to work?",
+     "question": "When does Negar go back to work?",
      "options": [
       "Friday",
       "Saturday",
@@ -904,7 +904,7 @@
     "Mention one thing that was there (er was / er waren)",
     "Use at least one diminutive"
    ],
-   "modelAnswer": "Hoi Daan, vorige week was ik in Limburg. We hadden een klein huisje in een rustig dorp. Het weer was eerst slecht: er was veel regen en het was koud. Zaterdag scheen de zon en we zaten op een terrasje. Er waren veel toeristen, maar het was heel gezellig. Tot maandag! Groetjes, Sara",
+   "modelAnswer": "Hoi Daan, vorige week was ik in Limburg. We hadden een klein huisje in een rustig dorp. Het weer was eerst slecht: er was veel regen en het was koud. Zaterdag scheen de zon en we zaten op een terrasje. Er waren veel toeristen, maar het was heel gezellig. Tot maandag! Groetjes, Negar",
    "targetTags": [
     "imperfect",
     "erUses",
@@ -2046,7 +2046,7 @@
      "nl": "Hoe was je weekend?"
     },
     {
-     "speaker": "Sara",
+     "speaker": "Negar",
      "nl": "___"
     },
     {
@@ -2130,7 +2130,7 @@
    "hint": "Rain is coming.",
    "lines": [
     {
-     "speaker": "Sara",
+     "speaker": "Negar",
      "nl": "Wat zegt het weerbericht?"
     },
     {
@@ -2138,7 +2138,7 @@
      "nl": "___"
     },
     {
-     "speaker": "Sara",
+     "speaker": "Negar",
      "nl": "Dan neem ik een paraplu mee."
     }
    ],

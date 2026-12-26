@@ -752,11 +752,11 @@
       "id": "r-email",
       "title": "Klacht over de bezorging",
       "genre": "letter",
-      "text": "Geachte heer, mevrouw,\n\nOp 3 november heb ik bij uw webwinkel een eettafel en vier stoelen besteld. Het bestelnummer is 55102. Op de website stond dat u de meubels binnen twee weken zou bezorgen.\n\nIk schrijf u omdat ik niet tevreden ben. De bezorging was pas na vier weken, en ik had twee keer voor niets een dag vrij genomen. Niemand heeft mij gebeld om te zeggen dat het later werd. Toen de meubels eindelijk kwamen, was één stoel beschadigd: er zit een lange kras op de rugleuning en een poot is los. Daarom kunnen we de stoel niet gebruiken.\n\nIk heb op 2 december de klantenservice gebeld. De medewerker beloofde dat iemand mij zou terugbellen, maar dat is niet gebeurd.\n\nIk wil graag dat u de stoel binnen veertien dagen vervangt. Ook vraag ik een vergoeding voor de late bezorging, want ik heb twee vrije dagen verloren. Als u de stoel niet kunt vervangen, wil ik mijn geld terug.\n\nIn de bijlage vindt u twee foto's van de schade en de factuur.\n\nIk wacht op uw reactie.\n\nMet vriendelijke groet,\nSara Karimi",
+      "text": "Geachte heer, mevrouw,\n\nOp 3 november heb ik bij uw webwinkel een eettafel en vier stoelen besteld. Het bestelnummer is 55102. Op de website stond dat u de meubels binnen twee weken zou bezorgen.\n\nIk schrijf u omdat ik niet tevreden ben. De bezorging was pas na vier weken, en ik had twee keer voor niets een dag vrij genomen. Niemand heeft mij gebeld om te zeggen dat het later werd. Toen de meubels eindelijk kwamen, was één stoel beschadigd: er zit een lange kras op de rugleuning en een poot is los. Daarom kunnen we de stoel niet gebruiken.\n\nIk heb op 2 december de klantenservice gebeld. De medewerker beloofde dat iemand mij zou terugbellen, maar dat is niet gebeurd.\n\nIk wil graag dat u de stoel binnen veertien dagen vervangt. Ook vraag ik een vergoeding voor de late bezorging, want ik heb twee vrije dagen verloren. Als u de stoel niet kunt vervangen, wil ik mijn geld terug.\n\nIn de bijlage vindt u twee foto's van de schade en de factuur.\n\nIk wacht op uw reactie.\n\nMet vriendelijke groet,\nNegar Karimi",
       "questions": [
         {
           "id": "rq1",
-          "question": "What did Sara order?",
+          "question": "What did Negar order?",
           "options": [
             "A washing machine",
             "A table and four chairs",
@@ -869,7 +869,7 @@
         "Say what you want the shop to do",
         "Close politely"
       ],
-      "modelAnswer": "Geachte heer, mevrouw, op 5 maart heb ik bij u een lamp besteld. Het bestelnummer is 12345. Gisteren is het pakket aangekomen, maar de lamp is helaas kapot. Ik ben niet tevreden, omdat de doos ook beschadigd was. Ik wil graag een nieuwe lamp, want ik heb voor een goede lamp betaald. Kunt u dit zo snel mogelijk regelen? Met vriendelijke groet, Sara Karimi",
+      "modelAnswer": "Geachte heer, mevrouw, op 5 maart heb ik bij u een lamp besteld. Het bestelnummer is 12345. Gisteren is het pakket aangekomen, maar de lamp is helaas kapot. Ik ben niet tevreden, omdat de doos ook beschadigd was. Ik wil graag een nieuwe lamp, want ik heb voor een goede lamp betaald. Kunt u dit zo snel mogelijk regelen? Met vriendelijke groet, Negar Karimi",
       "targetTags": [
         "omdatWant",
         "coordinators",

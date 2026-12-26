@@ -13,7 +13,7 @@ snapshots and weekly backups) does not depend on where the files live.
   functions over Supabase's REST RPC endpoint (`SupabaseRelay`, plain `fetch`, no SDK).
 - Tables have RLS on, no policies and no grants; the publishable key can only call the five functions, and each call
   must carry the sync code (stored as a SHA-256 hash, set by `supabase/setup.sql`, rotated with `samen_rotate_code()`).
-- No Supabase Auth: pairing stays "address + key + code", so Sara never signs in anywhere.
+- No Supabase Auth: pairing stays "address + key + code", so Negar never signs in anywhere.
 - Old Apps Script pairings are dropped on start; the computer pairs again.
 - Tests run the real `setup.sql` in PGlite (Postgres in WebAssembly) as the `anon` role, in unit tests and E2E.
 

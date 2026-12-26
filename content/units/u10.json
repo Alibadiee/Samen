@@ -1509,13 +1509,13 @@
         "perfectZijn",
         "participle"
       ],
-      "prompt": "Give the perfect form of \"uitstappen\" for \"Sara\".",
+      "prompt": "Give the perfect form of \"uitstappen\" for \"Negar\".",
       "verb": "uitstappen",
-      "subject": "Sara",
+      "subject": "Negar",
       "tense": "perfect",
       "answers": [
         "is uitgestapt",
-        "Sara is uitgestapt"
+        "Negar is uitgestapt"
       ]
     },
     {
@@ -1687,7 +1687,7 @@
         "perfectZijn"
       ],
       "prompt": "Fill in the gap.",
-      "text": "Sara ___ naar haar werk gefietst.",
+      "text": "Negar ___ naar haar werk gefietst.",
       "gaps": [
         [
           "is"
@@ -1982,11 +1982,11 @@
         "perfectHebben"
       ],
       "prompt": "One part of this sentence is wrong. Type the correct sentence.",
-      "sentence": "Sara is de bus gemist.",
+      "sentence": "Negar is de bus gemist.",
       "wrong": "is",
       "why": "missen takes hebben.",
       "answers": [
-        "Sara heeft de bus gemist."
+        "Negar heeft de bus gemist."
       ]
     },
     {
@@ -2309,7 +2309,7 @@
       "prompt": "Say the missing line.",
       "lines": [
         {
-          "speaker": "Sara",
+          "speaker": "Negar",
           "nl": "Waarom ben je zo laat?"
         },
         {
@@ -2317,7 +2317,7 @@
           "nl": "___"
         },
         {
-          "speaker": "Sara",
+          "speaker": "Negar",
           "nl": "Wat vervelend!"
         }
       ],

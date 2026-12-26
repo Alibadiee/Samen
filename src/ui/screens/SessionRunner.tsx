@@ -1,14 +1,18 @@
-import { useEffect, useRef, useState } from 'react';
+import { useCallback, useEffect, useRef, useState } from 'react';
 import { XP } from '../../app/learning';
-import type { Exercise } from '../../content/schema';
+import type { Exercise, LexemeEntry } from '../../content/schema';
+import { GRAMMAR_TAGS, type GrammarTag } from '../../content/taxonomy';
 import { lexemeForCard, type SessionPlan } from '../../learn/planner';
 import { parseCardId } from '../../learn/srs';
 import { ProgressBar, XpBurst } from '../components/bits';
+import { Lemma } from '../components/Lemma';
 import { useApp } from '../context';
 import { ExercisePlayer } from '../players/ExercisePlayer';
+import { Arrival } from '../street/Finish';
+import { playSound } from '../sound';
 import { WordCard } from '../players/WordCard';
 
-type Item = { kind: 'card'; cardId: string; isNew: boolean; again?: boolean } | { kind: 'exercise'; unitId: string; exercise: Exercise; tag: string };
+type Item = { kind: 'card'; cardId: string; isNew: boolean; again?: boolean } | { kind: 'exercise'; unitId: string; exercise: Exercise; tag: GrammarTag };
 
 function itemsOf(plan: SessionPlan): Item[] {
   return [
@@ -26,19 +30,36 @@ export function SessionRunner({ minutes }: { minutes: number }) {
   const [i, setI] = useState(0);
   const [xp, setXp] = useState(0);
   const [right, setRight] = useState(0);
+  const [answered, setAnswered] = useState(0);
   const [burst, setBurst] = useState<number | null>(null);
   const [finished, setFinished] = useState(false);
   // XP earned so far, kept in a ref so leaving the screen mid-session (nav, switch learner) still banks it.
-  const pendingXp = useRef(0);
-  useEffect(() => {
-    pendingXp.current = finished ? 0 : xp;
-  }, [xp, finished]);
-  useEffect(
-    () => () => {
-      if (pendingXp.current > 0) void learning.awardXp(profileId, pendingXp.current, 'Practice session (left early)');
+  // Closing the laptop or the tab banks it too; `banked` is what has been paid already.
+  const earned = useRef(0);
+  const banked = useRef(0);
+  const bank = useCallback(
+    async (total: number, reason = 'Practice session') => {
+      const due = total - banked.current;
+      if (due <= 0) return;
+      banked.current = total;
+      await learning.awardXp(profileId, due, reason);
     },
     [learning, profileId],
   );
+  useEffect(() => {
+    earned.current = xp;
+  }, [xp]);
+  useEffect(() => {
+    const leave = () => void bank(earned.current, 'Practice session (left early)');
+    const onHide = () => document.visibilityState === 'hidden' && leave();
+    document.addEventListener('visibilitychange', onHide);
+    return () => {
+      document.removeEventListener('visibilitychange', onHide);
+      leave();
+    };
+  }, [bank]);
+  /** Words met or missed tonight, to look back at when the session is done. */
+  const [met, setMet] = useState<{ lexeme: LexemeEntry; missed: boolean }[]>([]);
 
   useEffect(() => {
     let alive = true;
@@ -56,13 +77,15 @@ export function SessionRunner({ minutes }: { minutes: number }) {
     const q = requeue ? [...queue, requeue] : queue;
     setQueue(q);
     setXp((x) => x + gained);
+    setAnswered((a) => a + 1);
     if (ok) setRight((r) => r + 1);
     if (i + 1 < q.length) setI(i + 1);
     else {
       setFinished(true);
       const total = xp + gained;
-      if (total > 0) await learning.awardXp(profileId, total, 'Practice session');
+      await bank(total);
       setBurst(total);
+      playSound('done');
     }
   };
 
@@ -71,11 +94,12 @@ export function SessionRunner({ minutes }: { minutes: number }) {
     return (
       <section className="stack">
         {burst !== null && burst > 0 && <XpBurst amount={burst} onDone={() => setBurst(null)} />}
-        <div className="card center stack">
-          <h1>{queue.length ? 'Practice done! 💪' : 'Nothing due right now'}</h1>
-          {queue.length > 0 && (
+        <div className="center stack">
+          <Arrival />
+          <h1>{queue.length ? 'Practice done!' : 'Nothing due right now'}</h1>
+          {answered > 0 && (
             <p>
-              {right} of {queue.length} right · +{xp} XP
+              {right} of {answered} right · +{xp} XP
             </p>
           )}
           {plan.deferredDue > 0 && <p className="muted">{plan.deferredDue} reviews were left for tomorrow so tonight stays manageable.</p>}
@@ -84,7 +108,7 @@ export function SessionRunner({ minutes }: { minutes: number }) {
               <p>
                 Next: <strong>{plan.nextLesson.lesson.title}</strong> (unit {plan.nextLesson.unit.number}, about {plan.nextLesson.lesson.estMinutes} min)
               </p>
-              <div className="row" style={{ justifyContent: 'center' }}>
+              <div className="row middle">
                 <button type="button" className="primary big" onClick={() => go({ name: 'lesson', unitId: plan.nextLesson!.unit.id, lessonId: plan.nextLesson!.lesson.id })}>
                   Start the lesson
                 </button>
@@ -98,43 +122,61 @@ export function SessionRunner({ minutes }: { minutes: number }) {
               Home
             </button>
           )}
+          {met.length > 0 && (
+            <div className="misses">
+              <h2>Your words tonight</h2>
+              <ul className="met-words">
+                {[...met].sort((a, b) => Number(b.missed) - Number(a.missed)).map(({ lexeme, missed }) => (
+                  <li key={lexeme.id}>
+                    <strong>
+                      <Lemma l={lexeme} />
+                    </strong>
+                    <span className="muted">{lexeme.en}</span>
+                    {missed && <span className="small">will come back soon</span>}
+                  </li>
+                ))}
+              </ul>
+            </div>
+          )}
         </div>
       </section>
     );
   }
 
   const item = queue[i]!;
-  const label = item.kind === 'card' ? (item.isNew ? 'New words' : 'Review') : `Weak point: ${item.tag}`;
+  const found = item.kind === 'card' ? lexemeForCard(learning.units, item.cardId) : undefined;
+  const ref = item.kind === 'card' ? parseCardId(item.cardId) : null;
+  const label = item.kind === 'card' ? (item.isNew ? 'New words' : 'Review') : `Weak point: ${GRAMMAR_TAGS[item.tag]}`;
   return (
-    <section className="stack">
-      <div className="between">
-        <h1>Tonight’s practice</h1>
+    <section className="stack runner">
+      <div className="runner-top">
         <button
           type="button"
-          className="ghost"
           onClick={async () => {
             setFinished(true);
-            if (xp > 0) await learning.awardXp(profileId, xp, 'Practice session');
+            await bank(xp);
             setBurst(xp);
           }}
         >
           Finish early
         </button>
+        <ProgressBar value={i / queue.length} label="Session progress" />
       </div>
-      <div className="between small muted">
-        <span>{label}</span>
-        <span>
+      <div className="between runner-title">
+        <h1>
+          Tonight’s practice <span className="muted small">{label}</span>
+        </h1>
+        <span className="small muted">
           {i + 1} / {queue.length} · {xp} XP
         </span>
       </div>
-      <ProgressBar value={i / queue.length} label="Session progress" />
-      <div key={`${i}`}>
-        {item.kind === 'card' &&
-          (() => {
-            const found = lexemeForCard(learning.units, item.cardId);
-            const ref = parseCardId(item.cardId);
-            if (!found || !ref) return <button type="button" onClick={() => void next(0, false)}>Skip (word not found)</button>;
-            return (
+      <div key={`${i}`} className="step">
+        {item.kind === 'card' && !(found && ref) && (
+          <button type="button" onClick={() => void next(0, false)}>
+            Skip (word not found)
+          </button>
+        )}
+        {item.kind === 'card' && found && ref && (
               <WordCard
                 lexeme={found.lexeme}
                 direction={ref.direction}
@@ -143,11 +185,11 @@ export function SessionRunner({ minutes }: { minutes: number }) {
                   // A card you didn't know comes back once at the end of the session (FSRS's short learning step).
                   await learning.review(profileId, item.cardId, g, ms);
                   const ok = g >= 3;
+                  if (g === 1 || (item.isNew && !item.again)) setMet((m) => [...m.filter((x) => x.lexeme !== found.lexeme), { lexeme: found.lexeme, missed: g === 1 }]);
                   await next(ok ? XP.reviewCorrect : 0, ok, g === 1 && !item.again ? { ...item, again: true, isNew: false } : undefined);
                 }}
               />
-            );
-          })()}
+        )}
         {item.kind === 'exercise' && (
           <ExercisePlayer
             exercise={item.exercise}

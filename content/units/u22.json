@@ -626,7 +626,7 @@
  "dialogue": {
   "id": "d-main",
   "title": "Een uitnodiging van de buurvrouw",
-  "setting": "Marieke stops Sara and Ali in the street to invite them to her 65th birthday.",
+  "setting": "Marieke stops Negar and Ali in the street to invite them to her 65th birthday.",
   "speakers": [
    {
     "name": "Marieke",
@@ -634,7 +634,7 @@
     "voice": "female"
    },
    {
-    "name": "Sara",
+    "name": "Negar",
     "role": "guest",
     "voice": "female"
    },
@@ -647,11 +647,11 @@
   "lines": [
    {
     "speaker": "Marieke",
-    "nl": "Hé, Sara, Ali! Hebben jullie even?",
-    "en": "Hi Sara, Ali! Have you got a moment?"
+    "nl": "Hé, Negar, Ali! Hebben jullie even?",
+    "en": "Hi Negar, Ali! Have you got a moment?"
    },
    {
-    "speaker": "Sara",
+    "speaker": "Negar",
     "nl": "Natuurlijk. Wat is er?",
     "en": "Of course. What is it?"
    },
@@ -671,7 +671,7 @@
     "en": "At three o’clock. Just come in, the door will be open."
    },
    {
-    "speaker": "Sara",
+    "speaker": "Negar",
     "nl": "Ik verheug me erop. Zullen we iets meenemen?",
     "en": "I’m looking forward to it. Shall we bring something?"
    },
@@ -681,7 +681,7 @@
     "en": "Just bring yourselves. Well, maybe a few of those tasty Persian snacks."
    },
    {
-    "speaker": "Sara",
+    "speaker": "Negar",
     "nl": "Dat doe ik graag. Komen er veel mensen?",
     "en": "I’d love to. Are many people coming?"
    },
@@ -701,7 +701,7 @@
     "en": "Exactly! She’s looking forward to seeing you again."
    },
    {
-    "speaker": "Sara",
+    "speaker": "Negar",
     "nl": "Wacht even, ik vergis me. Zaterdag heb ik tot vier uur cursus.",
     "en": "Hold on, I’ve made a mistake. On Saturday I have a course until four."
    },
@@ -712,8 +712,8 @@
    },
    {
     "speaker": "Ali",
-    "nl": "Dan kom ik vast om drie uur en Sara komt daarna.",
-    "en": "Then I’ll come at three and Sara will come afterwards."
+    "nl": "Dan kom ik vast om drie uur en Negar komt daarna.",
+    "en": "Then I’ll come at three and Negar will come afterwards."
    },
    {
     "speaker": "Marieke",
@@ -734,7 +734,7 @@
    },
    {
     "id": "q2",
-    "question": "What may Sara bring?",
+    "question": "What may Negar bring?",
     "options": [
      "Drinks",
      "Persian snacks",
@@ -744,7 +744,7 @@
    },
    {
     "id": "q3",
-    "question": "Why will Sara come later?",
+    "question": "Why will Negar come later?",
     "options": [
      "She has a course until four",
      "She has to work late",
@@ -874,7 +874,7 @@
     "Offer to help or ask a question",
     "Use at least two particles such as even, toch or wel"
    ],
-   "modelAnswer": "Hallo allemaal, bedankt voor de uitnodiging! Wij komen heel graag en ik verheug me er echt op. Mijn man maakt een grote rijstsalade en ik neem een paar hapjes mee. We kunnen om drie uur wel even helpen met de slingers, hoor. Na afloop kunnen we ook mee opruimen. Is er eigenlijk nog iets anders nodig? Groetjes, Sara",
+   "modelAnswer": "Hallo allemaal, bedankt voor de uitnodiging! Wij komen heel graag en ik verheug me er echt op. Mijn man maakt een grote rijstsalade en ik neem een paar hapjes mee. We kunnen om drie uur wel even helpen met de slingers, hoor. Na afloop kunnen we ook mee opruimen. Is er eigenlijk nog iets anders nodig? Groetjes, Negar",
    "targetTags": [
     "reflexive",
     "modalParticles"
@@ -969,9 +969,9 @@
    "audioText": "Wacht even, ik vergis me. Zaterdag heb ik tot vier uur cursus.",
    "question": "What is the problem?",
    "options": [
-    "Sara has a course on Saturday",
-    "Sara lost the address",
-    "Sara is ill"
+    "Negar has a course on Saturday",
+    "Negar lost the address",
+    "Negar is ill"
    ],
    "correct": 0
   },
@@ -1593,10 +1593,10 @@
     "perfectHebben"
    ],
    "prompt": "One thing is wrong. Write the sentence correctly.",
-   "sentence": "Sara is zich vergist.",
+   "sentence": "Negar is zich vergist.",
    "wrong": "is",
    "answers": [
-    "Sara heeft zich vergist."
+    "Negar heeft zich vergist."
    ],
    "why": "Reflexive verbs take hebben."
   },
@@ -2073,7 +2073,7 @@
      "nl": "Dus je komt vrijdag?"
     },
     {
-     "speaker": "Sara",
+     "speaker": "Negar",
      "nl": "___"
     },
     {

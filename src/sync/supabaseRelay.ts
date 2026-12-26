@@ -1,4 +1,4 @@
-import { assertPath, RelayAuthError, RelayError, type Relay, type RelayFile } from './relay';
+import { assertPath, RelayAuthError, RelayError, type AccessRelay, type ConnectedDevice, type Invite, type RelayFile } from './relay';
 
 type FetchLike = (url: string, init: RequestInit) => Promise<Response>;
 
@@ -9,6 +9,8 @@ export interface SupabaseConfig {
   key: string;
   /** The sync code from supabase/setup.sql. */
   code: string;
+  /** The sync code, kept for the private address after `code` became this computer's own token. */
+  home?: string;
 }
 
 export interface SupabaseRelayOptions extends SupabaseConfig {
@@ -34,7 +36,7 @@ export function normaliseSupabaseUrl(raw: string): string {
  * Stores the sync files in Supabase through the functions in supabase/setup.sql (PostgREST RPC).
  * Same contract as before: list, readMany, write, trash. The sync engine, conflict handling and backups are unchanged.
  */
-export class SupabaseRelay implements Relay {
+export class SupabaseRelay implements AccessRelay {
   private readonly fetchFn: FetchLike;
   private readonly base: string;
   private readonly timeoutMs: number;
@@ -73,7 +75,7 @@ export class SupabaseRelay implements Relay {
       res = await this.fetchFn(`${this.base}/rest/v1/rpc/${fn}`, {
         method: 'POST',
         headers: { 'Content-Type': 'application/json', apikey: this.opts.key.trim(), Authorization: `Bearer ${this.opts.key.trim()}` },
-        body: JSON.stringify({ p_code: this.opts.code, ...args }),
+        body: JSON.stringify(fn === 'samen_redeem' ? args : { p_code: this.opts.code, ...args }),
         signal: ctrl.signal,
       });
     } catch (err) {
@@ -93,7 +95,7 @@ export class SupabaseRelay implements Relay {
     if (message.includes('samen:unauthorized')) throw new RelayAuthError();
     if (message.includes('samen:not-set-up')) throw new RelayError('The Supabase project is not set up yet. Run supabase/setup.sql in its SQL Editor.', false);
     if (res.status === 404 || /Could not find the function|PGRST202/.test(text)) {
-      throw new RelayError('Samen’s functions are missing in this Supabase project. Run supabase/setup.sql in its SQL Editor.', false);
+      throw new RelayError('This Supabase project needs the newest setup. Run supabase/setup.sql in its SQL Editor again; it keeps your progress.', false);
     }
     if (res.status === 401 || /Invalid API key|No API key/i.test(text)) throw new RelayError('Supabase refused the key. Copy the publishable key again.', false);
     if (message.includes('samen:too-large')) throw new RelayError('A sync file is too large for Supabase.', false);
@@ -102,8 +104,30 @@ export class SupabaseRelay implements Relay {
   }
 
   async ping() {
-    const r = await this.call<{ folderName: string; serverTime: number }>('samen_ping', {});
-    return { folderName: r.folderName, serverTime: Number(r.serverTime) };
+    const r = await this.call<{ folderName: string; serverTime: number; device?: string | null }>('samen_ping', {});
+    return { folderName: r.folderName, serverTime: Number(r.serverTime), device: r.device };
+  }
+
+  async register(token: string, label: string): Promise<void> {
+    await this.call('samen_register', { p_token: token, p_label: label });
+  }
+
+  async invite(): Promise<Invite> {
+    const r = await this.call<Invite>('samen_invite', {});
+    return { link: r.link, words: r.words, expires: Number(r.expires) };
+  }
+
+  /** False when the invitation is wrong, used or too old. */
+  async redeem(invite: string, token: string, label: string): Promise<boolean> {
+    return (await this.call<{ ok: boolean }>('samen_redeem', { p_invite: invite, p_token: token, p_label: label })).ok;
+  }
+
+  async devices(): Promise<ConnectedDevice[]> {
+    return (await this.call<ConnectedDevice[]>('samen_devices_list', {})).map((d) => ({ ...d, lastSeen: Number(d.lastSeen) }));
+  }
+
+  async disconnect(id: string): Promise<void> {
+    await this.call('samen_disconnect', { p_id: id });
   }
 
   async list(prefix: string): Promise<RelayFile[]> {

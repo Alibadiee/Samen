@@ -1,11 +1,15 @@
-import { useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import type { Dialogue, GrammarPoint, Reading, Roleplay, WritingTask } from '../../content/schema';
 import type { RoleplayTurn, WritingEvaluation } from '../../adapters/llm';
 import { totalScore } from '../../adapters/llm';
 import { PASS_MARK, RUBRIC_CRITERIA } from '../../adapters/rubric';
+import { playSound } from '../sound';
+import { Dock } from '../components/Dock';
+import { Dutch, LocalWords } from '../components/Dutch';
 import { PersianNote, Speak } from '../components/bits';
 import { SpeechInput } from '../components/SpeechInput';
 import { useApp } from '../context';
+import { Portrait } from '../street/Portrait';
 
 export interface ContentOutcome {
   score: number;
@@ -15,103 +19,173 @@ export interface ContentOutcome {
 
 type Question = { id: string; question: string; options: string[]; correct: number };
 
-/** Multiple-choice questions after a dialogue or reading. */
+/** Questions about a dialogue or reading, one at a time. */
 function Questions({ questions, onDone }: { questions: Question[]; onDone: (score: number) => void }) {
-  const [answers, setAnswers] = useState<(number | null)[]>(questions.map(() => null));
+  const [k, setK] = useState(0);
+  const [right, setRight] = useState(0);
+  const [picked, setPicked] = useState<number | null>(null);
   const [checked, setChecked] = useState(false);
-  const right = questions.filter((q, i) => answers[i] === q.correct).length;
+  const q = questions[k]!;
+  const ok = picked === q.correct;
+  const check = () => {
+    playSound(ok ? 'right' : 'wrong');
+    if (ok) setRight(right + 1);
+    setChecked(true);
+  };
+  const next = () => {
+    if (k + 1 >= questions.length) return onDone(right / questions.length);
+    setK(k + 1);
+    setPicked(null);
+    setChecked(false);
+  };
+  useEffect(() => {
+    if (checked) return;
+    const onKey = (e: KeyboardEvent) => {
+      const n = Number(e.key);
+      if (n >= 1 && n <= q.options.length) setPicked(n - 1);
+    };
+    window.addEventListener('keydown', onKey);
+    return () => window.removeEventListener('keydown', onKey);
+  }, [checked, q]);
   return (
-    <div className="stack">
-      <h3>Questions</h3>
-      {questions.map((q, i) => (
-        <fieldset key={q.id}>
-          <legend>{q.question}</legend>
-          <div className="options">
-            {q.options.map((o, k) => (
-              <button
-                type="button"
-                key={k}
-                className={`option ${checked ? (k === q.correct ? 'good' : answers[i] === k ? 'bad' : '') : ''}`}
-                aria-pressed={answers[i] === k}
-                disabled={checked}
-                onClick={() => setAnswers(answers.map((a, x) => (x === i ? k : a)))}
-              >
-                {o}
-              </button>
-            ))}
-          </div>
-        </fieldset>
-      ))}
+    <>
+      <div className="play-body stack" key={q.id}>
+        <p className="muted small">
+          Question {k + 1} of {questions.length}
+        </p>
+        <h2>{q.question}</h2>
+        <div className="options numbered" role="radiogroup" aria-label={q.question}>
+          {q.options.map((o, i) => (
+            <button type="button" role="radio" key={i} className={`option ${checked ? (i === q.correct ? 'good' : picked === i ? 'bad' : '') : ''}`} aria-checked={picked === i} disabled={checked} onClick={() => setPicked(i)}>
+              {o}
+            </button>
+          ))}
+        </div>
+      </div>
       {!checked ? (
-        <button type="button" className="primary" disabled={answers.includes(null)} onClick={() => setChecked(true)}>
-          Check answers
-        </button>
+        <Dock
+          actions={
+            <button type="button" className="primary" disabled={picked === null} onClick={check}>
+              Check
+            </button>
+          }
+        />
       ) : (
-        <div className={`feedback ${right === questions.length ? 'good' : 'warn'}`}>
-          {right} of {questions.length} right.
-          <div className="row">
-            <button type="button" className="primary" autoFocus onClick={() => onDone(right / questions.length)}>
+        <Dock
+          tone={ok ? 'good' : 'bad'}
+          title={ok ? 'Goed zo!' : 'Not quite.'}
+          actions={
+            <button type="button" className="primary" autoFocus onClick={next}>
               Continue
             </button>
-          </div>
-        </div>
+          }
+        >
+          {!ok && (
+            <p>
+              Answer: <strong>{q.options[q.correct]}</strong>
+            </p>
+          )}
+        </Dock>
       )}
-    </div>
+    </>
   );
 }
-
-const VOICE: Record<string, 'female' | 'male'> = {};
 
 export function DialogueView({ d, onDone }: { d: Dialogue; onDone: (o: ContentOutcome) => void }) {
   const { adapters } = useApp();
   const [start] = useState(() => Date.now());
   const [showEn, setShowEn] = useState(false);
   const [playing, setPlaying] = useState(false);
+  const [hidden, setHidden] = useState(false);
+  /** The line being spoken. */
+  const [at, setAt] = useState<number | null>(null);
+  const [problem, setProblem] = useState<string | null>(null);
   const [stage, setStage] = useState<'read' | 'questions'>('read');
-  const voiceOf = (name: string) => d.speakers.find((s) => s.name === name)?.voice ?? VOICE[name] ?? 'female';
+  const voiceOf = (name: string) => d.speakers.find((s) => s.name === name)?.voice ?? 'female';
+  // Changes when something else takes over: a single line, or leaving the screen.
+  const run = useRef(0);
+  const tts = adapters.tts;
+  useEffect(
+    () => () => {
+      run.current++;
+      tts.stop();
+    },
+    [tts],
+  );
+  const lines = useRef<HTMLDivElement>(null);
   const playAll = async () => {
+    const mine = ++run.current;
     setPlaying(true);
+    setProblem(null);
     try {
-      for (const l of d.lines) await adapters.tts.speak(l.nl, { voice: voiceOf(l.speaker) });
-    } catch {
-      // Speak buttons on each line show the reason.
+      for (const [i, l] of d.lines.entries()) {
+        if (run.current !== mine) break;
+        setAt(i);
+        lines.current?.children[i]?.scrollIntoView?.({ block: 'center', behavior: 'smooth' });
+        await adapters.tts.speak(l.nl, { voice: voiceOf(l.speaker), speaker: l.speaker });
+      }
+    } catch (e) {
+      setProblem((e as Error).message);
+      setHidden(false);
     } finally {
-      setPlaying(false);
+      if (run.current === mine) {
+        setPlaying(false);
+        setAt(null);
+      }
     }
   };
-  if (stage === 'questions') return <div className="card"><Questions questions={d.questions} onDone={(s) => onDone({ score: s, durationMs: Date.now() - start, errorTags: [] })} /></div>;
+  const stopAll = () => {
+    run.current++;
+    setPlaying(false);
+    setAt(null);
+    adapters.tts.stop();
+  };
+  if (stage === 'questions')
+    return (
+      <div className="card play">
+        <Questions questions={d.questions} onDone={(s) => onDone({ score: s, durationMs: Date.now() - start, errorTags: [] })} />
+      </div>
+    );
   return (
-    <div className="card stack">
-      <h2>{d.title}</h2>
-      <p className="muted">{d.setting}</p>
-      <div className="row">
-        <button type="button" onClick={() => void playAll()} disabled={playing}>
-          ▶ Play the conversation
-        </button>
-        <button type="button" className="chip" aria-pressed={showEn} onClick={() => setShowEn(!showEn)}>
-          English
-        </button>
-        {playing && (
-          <button type="button" className="ghost" onClick={() => adapters.tts.stop()}>
-            Stop
+    <div className="card play">
+      <div className="play-body stack">
+        <div>
+          <h2>{d.title}</h2>
+          <p className="muted">{d.setting}</p>
+        </div>
+        <div className="row">
+          <button type="button" onClick={() => (playing ? stopAll() : void playAll())}>
+            {playing ? 'Stop' : 'Play the conversation'}
           </button>
-        )}
+          <button type="button" className="chip" aria-pressed={hidden} onClick={() => setHidden(!hidden)}>
+            Listen first
+          </button>
+          <button type="button" className="chip" aria-pressed={showEn} onClick={() => setShowEn(!showEn)}>
+            English
+          </button>
+        </div>
+        {problem ? <p className="small muted">{problem}</p> : <p className="small muted">{hidden ? 'The text is hidden. Play it, see what you catch, then turn this off.' : 'Tap any word to see what it means.'}</p>}
+        <div className={`dialogue${at !== null ? ' following' : ''}`} ref={lines}>
+          {d.lines.map((l, i) => (
+            <div className={`line${d.speakers.findIndex((s) => s.name === l.speaker) % 2 ? ' right' : ''}${at === i ? ' now' : ''}`} key={i}>
+              <Portrait name={l.speaker} voice={voiceOf(l.speaker)} />
+              <div className="bubble them">
+                <div className="who">{l.speaker}</div>
+                {hidden ? <span className="hush" role="img" aria-label="Hidden text" style={{ width: `${Math.min(16, l.nl.length / 3)}em` }} /> : <Dutch text={l.nl} />}
+                {showEn && !hidden && <div className="en">{l.en}</div>}
+              </div>
+              <Speak text={l.nl} voice={voiceOf(l.speaker)} speaker={l.speaker} onPlay={() => run.current++} showTextOnFail={false} label="" />
+            </div>
+          ))}
+        </div>
       </div>
-      <div className="dialogue">
-        {d.lines.map((l, i) => (
-          <div className="line" key={i}>
-            <span className="who">{l.speaker}</span>
-            <span>
-              <span lang="nl">{l.nl}</span>
-              {showEn && <div className="en">{l.en}</div>}
-            </span>
-            <Speak text={l.nl} voice={voiceOf(l.speaker)} label="" />
-          </div>
-        ))}
-      </div>
-      <button type="button" className="primary" onClick={() => setStage('questions')}>
-        Answer questions
-      </button>
+      <Dock
+        actions={
+          <button type="button" className="primary" onClick={() => (stopAll(), setStage('questions'))}>
+            Answer questions
+          </button>
+        }
+      />
     </div>
   );
 }
@@ -128,25 +202,87 @@ function Md({ text }: { text: string }) {
   );
 }
 
+/** One block of an explanation: a paragraph, a list (lines that start with "- ") or a small table (lines that start with "|"). */
+function MdBlock({ text }: { text: string }) {
+  const lines = text.split('\n').filter((l) => l.trim());
+  const groups: { kind: 'text' | 'list' | 'table'; lines: string[] }[] = [];
+  for (const l of lines) {
+    const kind = /^\s*- /.test(l) ? 'list' : /^\s*\|/.test(l) ? 'table' : 'text';
+    const last = groups.at(-1);
+    if (last?.kind === kind && kind !== 'text') last.lines.push(l);
+    else groups.push({ kind, lines: [l] });
+  }
+  const cells = (l: string) => l.trim().replace(/^\||\|$/g, '').split('|').map((c) => c.trim());
+  return (
+    <>
+      {groups.map((g, i) => {
+        if (g.kind === 'list')
+          return (
+            <ul key={i}>
+              {g.lines.map((l, k) => (
+                <li key={k}>
+                  <Md text={l.replace(/^\s*- /, '')} />
+                </li>
+              ))}
+            </ul>
+          );
+        if (g.kind === 'table') {
+          const [head, ...rows] = g.lines.filter((l) => !/^[\s|:-]+$/.test(l)).map(cells);
+          return (
+            <table key={i} className="rule">
+              <thead>
+                <tr>
+                  {head!.map((c, k) => (
+                    <th key={k}>
+                      <Md text={c} />
+                    </th>
+                  ))}
+                </tr>
+              </thead>
+              <tbody>
+                {rows.map((r, n) => (
+                  <tr key={n}>
+                    {r.map((c, k) => (
+                      <td key={k}>
+                        <Md text={c} />
+                      </td>
+                    ))}
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          );
+        }
+        return (
+          <p key={i}>
+            <Md text={g.lines[0]!} />
+          </p>
+        );
+      })}
+    </>
+  );
+}
+
 export function GrammarView({ g, onDone }: { g: GrammarPoint; onDone: () => void }) {
   return (
-    <div className="card stack">
+    <div className="card play">
+      <div className="play-body stack grammar">
       <span className="badge accent">Grammar</span>
       <h2>{g.title}</h2>
       {g.explanation.split(/\n\n+/).map((para, i) => (
-        <p key={i}>
-          <Md text={para} />
-        </p>
+        <MdBlock key={i} text={para} />
       ))}
       <h3>Examples</h3>
       <table>
         <tbody>
           {g.examples.map((x, i) => (
             <tr key={i}>
-              <td lang="nl">
-                <strong>{x.nl}</strong>
+              <td>
+                <strong>
+                  <Dutch text={x.nl} />
+                </strong>
+                <div className="muted small">{x.en}</div>
               </td>
-              <td className="muted">{x.en}</td>
               <td>
                 <Speak text={x.nl} label="" />
               </td>
@@ -155,17 +291,24 @@ export function GrammarView({ g, onDone }: { g: GrammarPoint; onDone: () => void
         </tbody>
       </table>
       <h3>Common mistakes</h3>
-      <ul>
+      <ul className="mistakes">
         {g.commonErrors.map((c, i) => (
           <li key={i}>
-            <s>{c.wrong}</s> → <strong>{c.right}</strong> <span className="muted">{c.why}</span>
+            <s lang="nl">{c.wrong}</s>
+            <strong lang="nl">{c.right}</strong>
+            <span className="muted small">{c.why}</span>
           </li>
         ))}
       </ul>
       <PersianNote text={g.fa} />
-      <button type="button" className="primary" onClick={onDone}>
-        Practise it
-      </button>
+      </div>
+      <Dock
+        actions={
+          <button type="button" className="primary" onClick={onDone}>
+            Practise it
+          </button>
+        }
+      />
     </div>
   );
 }
@@ -174,39 +317,60 @@ export function ReadingView({ r, onDone }: { r: Reading; onDone: (o: ContentOutc
   const [start] = useState(() => Date.now());
   const [stage, setStage] = useState<'read' | 'questions'>('read');
   const [gloss, setGloss] = useState(false);
+  const text = (
+    <LocalWords value={r.glossary}>
+      <article className="paper">
+        {r.text.split(/\n+/).map((para, i) => (
+          <p key={i}>
+            <Dutch text={para} />
+          </p>
+        ))}
+      </article>
+    </LocalWords>
+  );
+  if (stage === 'questions')
+    return (
+      <div className="card play">
+        <details className="reread">
+          <summary>Read the text again</summary>
+          {text}
+        </details>
+        <Questions questions={r.questions} onDone={(s) => onDone({ score: s, durationMs: Date.now() - start, errorTags: [] })} />
+      </div>
+    );
   return (
-    <div className="card stack">
-      <div className="between">
-        <h2>{r.title}</h2>
-        <span className="badge">{r.genre}</span>
-      </div>
-      <div lang="nl" style={{ whiteSpace: 'pre-wrap', fontSize: '1.08rem' }}>
-        {r.text}
-      </div>
-      <div className="row">
-        <Speak text={r.text} label="Read aloud" />
-        {r.glossary.length > 0 && (
-          <button type="button" className="chip" aria-pressed={gloss} onClick={() => setGloss(!gloss)}>
-            Word help
-          </button>
+    <div className="card play">
+      <div className="play-body stack">
+        <div>
+          <h2>{r.title}</h2>
+          <p className="small muted">Tap any word to see what it means.</p>
+        </div>
+        {text}
+        <div className="row">
+          <Speak text={r.text} label="Read aloud" showTextOnFail={false} />
+          {r.glossary.length > 0 && (
+            <button type="button" className="chip" aria-pressed={gloss} onClick={() => setGloss(!gloss)}>
+              Word help
+            </button>
+          )}
+        </div>
+        {gloss && (
+          <ul className="small">
+            {r.glossary.map((x, i) => (
+              <li key={i}>
+                <strong lang="nl">{x.nl}</strong>: {x.en}
+              </li>
+            ))}
+          </ul>
         )}
       </div>
-      {gloss && (
-        <ul className="small">
-          {r.glossary.map((x, i) => (
-            <li key={i}>
-              <strong lang="nl">{x.nl}</strong>: {x.en}
-            </li>
-          ))}
-        </ul>
-      )}
-      {stage === 'read' ? (
-        <button type="button" className="primary" onClick={() => setStage('questions')}>
-          Answer questions
-        </button>
-      ) : (
-        <Questions questions={r.questions} onDone={(s) => onDone({ score: s, durationMs: Date.now() - start, errorTags: [] })} />
-      )}
+      <Dock
+        actions={
+          <button type="button" className="primary" onClick={() => setStage('questions')}>
+            Answer questions
+          </button>
+        }
+      />
     </div>
   );
 }
@@ -227,8 +391,9 @@ export function WritingView({ w, onDone }: { w: WritingTask; onDone: (o: Content
     setBusy(false);
   };
   return (
-    <div className="card stack">
-      <span className="badge accent">Writing · {w.register}</span>
+    <div className="card play">
+      <div className="play-body stack">
+      <span className="badge accent">Writing, {w.register}</span>
       <p className="big">{w.prompt}</p>
       {w.promptNl && <p lang="nl">{w.promptNl}</p>}
       <ul>
@@ -240,13 +405,7 @@ export function WritingView({ w, onDone }: { w: WritingTask; onDone: (o: Content
       <p className={`small ${words < w.minWords || words > w.maxWords ? 'muted' : ''}`}>
         {words} words (aim for {w.minWords} to {w.maxWords})
       </p>
-      {!ev ? (
-        <div className="row">
-          <button type="button" className="primary" disabled={busy || words < 3} onClick={() => void mark()}>
-            {busy ? 'Marking…' : 'Mark my text'}
-          </button>
-        </div>
-      ) : (
+      {ev && (
         <div className="stack">
           <div className={`feedback ${totalScore(ev) >= PASS_MARK ? 'good' : 'warn'}`}>
             <p>
@@ -283,16 +442,30 @@ export function WritingView({ w, onDone }: { w: WritingTask; onDone: (o: Content
             Model answer
           </button>
           {showModel && <p lang="nl" className="card soft" style={{ whiteSpace: 'pre-wrap' }}>{w.modelAnswer}</p>}
-          <button type="button" className="primary" onClick={() => onDone({ score: totalScore(ev), durationMs: Date.now() - start, errorTags: ev.corrections.map((c) => c.tag) })}>
-            Continue
-          </button>
         </div>
       )}
+      </div>
+      <Dock
+        actions={
+          ev ? (
+            <button type="button" className="primary" onClick={() => onDone({ score: totalScore(ev), durationMs: Date.now() - start, errorTags: ev.corrections.map((c) => c.tag) })}>
+              Continue
+            </button>
+          ) : (
+            <button type="button" className="primary" disabled={busy || words < 3} onClick={() => void mark()}>
+              {busy ? 'Marking…' : 'Mark my text'}
+            </button>
+          )
+        }
+      />
     </div>
   );
 }
 
-export function RoleplayView({ rp, onDone }: { rp: Roleplay; onDone: (o: ContentOutcome) => void }) {
+/** A role as written in the course, ready to stand in a sentence. */
+const bare = (role: string) => role.replace(/\.$/, '').replace(/^(You are|The|An?) /, (w) => (w === 'You are ' ? '' : w.toLowerCase()));
+
+export function RoleplayView({ rp, me = '', onDone }: { rp: Roleplay; /** The learner's name, for their portrait. */ me?: string; onDone: (o: ContentOutcome) => void }) {
   const { adapters, showPersian } = useApp();
   const [start] = useState(() => Date.now());
   const [history, setHistory] = useState<{ role: 'partner' | 'learner'; text: string; en?: string; correction?: RoleplayTurn['correction'] }[]>([]);
@@ -325,62 +498,75 @@ export function RoleplayView({ rp, onDone }: { rp: Roleplay; onDone: (o: Content
     void next(h);
   };
 
+  const partner = /\b(woman|mrs|assistant|receptionist|neighbour|Marieke|Negar|Karin)\b/i.test(rp.partnerRole) ? 'female' : 'male';
+  const known = /Marieke|Negar|Ali|Daan|Karin/.exec(rp.partnerRole)?.[0] ?? rp.partnerRole;
   return (
-    <div className="card stack">
-      <span className="badge accent">Roleplay {adapters.llm.name === 'anthropic' ? '· with Claude' : '· scripted'}</span>
-      <p>{rp.setting}</p>
-      <p className="small">
-        You: <strong>{rp.learnerRole}</strong> · Partner: {rp.partnerRole}
-      </p>
-      <ul className="small">
-        {rp.goals.map((g, i) => (
-          <li key={i}>{goals.includes(i) ? '✅' : '⬜'} {g}</li>
-        ))}
-      </ul>
-      {history.length === 0 ? (
-        <button type="button" className="primary" disabled={busy} onClick={() => void next([])}>
-          Start
-        </button>
-      ) : (
-        <>
-          <div className="chat" aria-live="polite">
-            {history.map((h, i) => (
-              <div key={i} className={`bubble ${h.role === 'partner' ? 'them' : 'me'}`}>
-                <span lang="nl">{h.text}</span>
-                {showEn && h.en && <div className="small muted">{h.en}</div>}
-                {h.correction && (
-                  <div className="small">
-                    ✏️ <s>{h.correction.original}</s> → <strong>{h.correction.corrected}</strong> <span className="muted">{h.correction.explanation}</span>
+    <div className="card play">
+      <div className="play-body stack">
+        <div>
+          <h2>{rp.setting}</h2>
+          <p className="muted">
+            Your part: {bare(rp.learnerRole)}. The other part: {bare(rp.partnerRole)}
+            {adapters.llm.name === 'anthropic' ? ', played by Claude.' : '.'}
+          </p>
+        </div>
+        <ul className="goals">
+          {rp.goals.map((g, i) => (
+            <li key={i} className={goals.includes(i) ? 'met' : ''}>
+              {g}
+              {goals.includes(i) && <span className="sr-only"> (done)</span>}
+            </li>
+          ))}
+        </ul>
+        {history.length > 0 && (
+          <>
+            <div className="dialogue" aria-live="polite">
+              {history.map((h, i) => (
+                <div key={i} className={`line${h.role === 'partner' ? '' : ' right'}`}>
+                  <Portrait name={h.role === 'partner' ? known : me} voice={partner} />
+                  <div className={`bubble ${h.role === 'partner' ? 'them' : 'me'}`}>
+                    {h.role === 'partner' ? <Dutch text={h.text} /> : <span lang="nl">{h.text}</span>}
+                    {showEn && h.en && <div className="en">{h.en}</div>}
+                    {h.correction && (
+                      <div className="small">
+                        <s>{h.correction.original}</s> <strong>{h.correction.corrected}</strong> <span className="muted">{h.correction.explanation}</span>
+                      </div>
+                    )}
                   </div>
-                )}
-              </div>
-            ))}
-          </div>
-          <div className="row">
-            <button type="button" className="chip" aria-pressed={showEn} onClick={() => setShowEn(!showEn)}>
-              English
-            </button>
-            {scriptHint && !done && <span className="small muted">Idea: {scriptHint}</span>}
-          </div>
-          {!done ? (
-            <div className="stack">
-              <div className="row">
-                <input type="text" lang="nl" aria-label="Your reply" value={input} disabled={busy} onChange={(e) => setInput(e.target.value)} onKeyDown={(e) => e.key === 'Enter' && send(input)} style={{ flex: 1 }} />
-                <button type="button" className="primary" disabled={busy || !input.trim()} onClick={() => send(input)}>
-                  Send
-                </button>
-              </div>
-              <SpeechInput onResult={(r) => setInput(r.text)} />
+                </div>
+              ))}
+              {busy && <span className="hush" aria-label="Your partner is answering" role="img" style={{ width: '4em' }} />}
             </div>
-          ) : (
+            <div className="row">
+              <button type="button" className="chip" aria-pressed={showEn} onClick={() => setShowEn(!showEn)}>
+                English
+              </button>
+              {scriptHint && !done && <span className="small muted">Idea: {scriptHint}</span>}
+            </div>
+          </>
+        )}
+        {history.length > 0 && !done && <SpeechInput onResult={(r) => setInput(r.text)} />}
+      </div>
+      <Dock
+        actions={
+          history.length === 0 ? (
+            <button type="button" className="primary" disabled={busy} onClick={() => void next([])}>
+              Start
+            </button>
+          ) : done ? (
             <button type="button" className="primary" onClick={() => onDone({ score: Math.max(0.3, goals.length / rp.goals.length - errors.length * 0.05), durationMs: Date.now() - start, errorTags: errors })}>
               Finish
             </button>
-          )}
-        </>
-      )}
+          ) : (
+            <>
+              <input type="text" lang="nl" aria-label="Your reply" placeholder="Your reply" value={input} disabled={busy} onChange={(e) => setInput(e.target.value)} onKeyDown={(e) => e.key === 'Enter' && send(input)} style={{ flex: 1 }} />
+              <button type="button" className="primary" disabled={busy || !input.trim()} onClick={() => send(input)}>
+                Send
+              </button>
+            </>
+          )
+        }
+      />
     </div>
   );
 }
-
-

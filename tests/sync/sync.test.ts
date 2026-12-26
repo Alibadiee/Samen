@@ -36,7 +36,7 @@ describe('sync engine with the fake relay', () => {
     const a = await device(relay, clock);
     const b = await device(relay, clock);
     const ali = await createProfile(a.store, 'Ali');
-    const wife = await createProfile(b.store, 'Sara');
+    const wife = await createProfile(b.store, 'Negar');
     await practise(a.store, ali, 10, clock);
     await practise(b.store, wife, 7, clock, 8);
     expect((await a.engine.sync()).status).toBe('synced');

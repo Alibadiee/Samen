@@ -4,7 +4,7 @@
   "level": "B1",
   "title": "Bank, insurance and bills",
   "titleNl": "Bank, verzekering en rekeningen",
-  "scenario": "Ali finds a double charge on his bank statement, and Sara compares health insurance and deals with bills and reminders.",
+  "scenario": "Ali finds a double charge on his bank statement, and Negar compares health insurance and deals with bills and reminders.",
   "canDo": [
     {
       "id": "cd-1",

@@ -15,11 +15,13 @@
     "test:e2e": "playwright test",
     "docs:schemas": "tsx scripts/gen-schemas.ts",
     "content:check": "tsx scripts/content-check.ts",
+    "audio:record": "tsx scripts/record-course.ts",
     "checker:eval": "tsx scripts/checker-eval.ts"
   },
   "dependencies": {
     "@anthropic-ai/sdk": "^1.24.0",
     "dexie": "^4.4.7",
+    "qrcode-generator": "^2.0.4",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
     "ts-fsrs": "^5.4.2",
@@ -28,6 +30,8 @@
   "devDependencies": {
     "@electric-sql/pglite": "^0.6.4",
     "@eslint/js": "^10.0.1",
+    "@fontsource-variable/figtree": "^5.3.1",
+    "@fontsource-variable/gabarito": "^5.3.1",
     "@playwright/test": "^1.63.0",
     "@testing-library/jest-dom": "^8.0.0",
     "@testing-library/react": "^16.3.3",

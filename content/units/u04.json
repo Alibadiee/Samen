@@ -4,7 +4,7 @@
  "level": "A1.2",
  "title": "Home and neighbourhood",
  "titleNl": "Huis en buurt",
- "scenario": "Ali asks neighbour Marieke the way in the new neighbourhood, and Sara describes their apartment.",
+ "scenario": "Ali asks neighbour Marieke the way in the new neighbourhood, and Negar describes their apartment.",
  "canDo": [
   {
    "id": "cd-1",
@@ -946,8 +946,8 @@
    },
    {
     "speaker": "Ali",
-    "nl": "Is er ook een parkeerplaats? Sara komt met de auto.",
-    "en": "Is there also a car park? Sara is coming by car."
+    "nl": "Is er ook een parkeerplaats? Negar komt met de auto.",
+    "en": "Is there also a car park? Negar is coming by car."
    },
    {
     "speaker": "Marieke",
@@ -990,7 +990,7 @@
     "id": "q2",
     "question": "What should Ali do at the traffic light?",
     "options": [
-     "Wait for Sara",
+     "Wait for Negar",
      "Turn right",
      "Cross the street and turn left"
     ],
@@ -2213,7 +2213,7 @@
    "prompt": "Say where the keys are.",
    "lines": [
     {
-     "speaker": "Sara",
+     "speaker": "Negar",
      "nl": "Waar zijn de sleutels?"
     },
     {
@@ -2221,7 +2221,7 @@
      "nl": "___"
     },
     {
-     "speaker": "Sara",
+     "speaker": "Negar",
      "nl": "O ja, daar!"
     }
    ],

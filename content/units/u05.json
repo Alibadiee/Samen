@@ -698,7 +698,7 @@
  "dialogue": {
   "id": "d-main",
   "title": "Samen iets drinken",
-  "setting": "Ali and Sara sit down at a café terrace in the centre of Utrecht and order.",
+  "setting": "Ali and Negar sit down at a café terrace in the centre of Utrecht and order.",
   "speakers": [
    {
     "name": "Ali",
@@ -706,7 +706,7 @@
     "voice": "male"
    },
    {
-    "name": "Sara",
+    "name": "Negar",
     "role": "customer",
     "voice": "female"
    },
@@ -718,7 +718,7 @@
   ],
   "lines": [
    {
-    "speaker": "Sara",
+    "speaker": "Negar",
     "nl": "Kijk, er is nog een tafel op het terras.",
     "en": "Look, there is still a table on the terrace."
    },
@@ -733,7 +733,7 @@
     "en": "Good afternoon. Would you like something to drink?"
    },
    {
-    "speaker": "Sara",
+    "speaker": "Negar",
     "nl": "Ja, graag. Mag ik een verse muntthee?",
     "en": "Yes, please. May I have a fresh mint tea?"
    },
@@ -763,7 +763,7 @@
     "en": "Yes, I will bring the menu in a moment."
    },
    {
-    "speaker": "Sara",
+    "speaker": "Negar",
     "nl": "Wat neem jij? De appeltaart is hier lekker.",
     "en": "What are you having? The apple pie is good here."
    },
@@ -773,7 +773,7 @@
     "en": "Then I will have apple pie. With whipped cream!"
    },
    {
-    "speaker": "Sara",
+    "speaker": "Negar",
     "nl": "Ik wil graag een broodje, maar geen vlees.",
     "en": "I would like a sandwich, but no meat."
    },
@@ -783,7 +783,7 @@
     "en": "You can choose a cheese sandwich or an egg sandwich."
    },
    {
-    "speaker": "Sara",
+    "speaker": "Negar",
     "nl": "Een broodje kaas, alstublieft.",
     "en": "A cheese sandwich, please."
    },
@@ -813,7 +813,7 @@
     "en": "Of course. That is sixteen euros fifty altogether."
    },
    {
-    "speaker": "Sara",
+    "speaker": "Negar",
     "nl": "Dank u wel. Het was heel lekker.",
     "en": "Thank you. It was very nice."
    }
@@ -821,7 +821,7 @@
   "questions": [
    {
     "id": "dq1",
-    "question": "Where do Ali and Sara sit?",
+    "question": "Where do Ali and Negar sit?",
     "options": [
      "At the bar",
      "Inside by the window",
@@ -831,7 +831,7 @@
    },
    {
     "id": "dq2",
-    "question": "What does Sara drink?",
+    "question": "What does Negar drink?",
     "options": [
      "Fresh mint tea",
      "Juice",
@@ -841,7 +841,7 @@
    },
    {
     "id": "dq3",
-    "question": "What does Sara not want on her sandwich?",
+    "question": "What does Negar not want on her sandwich?",
     "options": [
      "Egg",
      "Cheese",
@@ -948,7 +948,7 @@
    "id": "r-app",
    "title": "Een bericht van Marieke",
    "genre": "message",
-   "text": "Hoi Sara en Ali,\n\nZaterdag ben ik jarig! Ik word vijfenzestig. Willen jullie met mij eten? Ik wil graag naar het Italiaanse restaurant bij de kerk. Je kunt daar heerlijke pasta en pizza eten, en ze hebben ook veel vegetarische gerechten.\n\nIk heb een tafel gereserveerd om half zeven. Kunnen jullie dan? Jullie mogen ook later komen, dat is geen probleem. Jullie hoeven geen cadeau te kopen. Een gezellige avond is genoeg.\n\nIk betaal het eten. Het toetje mogen jullie zelf kiezen!\n\nHet restaurant is dicht bij ons huis, dus we kunnen samen lopen. Willen jullie om zes uur bij mij een drankje drinken? Dan gaan we daarna samen naar het restaurant.\n\nLaten jullie even weten of jullie kunnen?\n\nGroetjes,\nMarieke",
+   "text": "Hoi Negar en Ali,\n\nZaterdag ben ik jarig! Ik word vijfenzestig. Willen jullie met mij eten? Ik wil graag naar het Italiaanse restaurant bij de kerk. Je kunt daar heerlijke pasta en pizza eten, en ze hebben ook veel vegetarische gerechten.\n\nIk heb een tafel gereserveerd om half zeven. Kunnen jullie dan? Jullie mogen ook later komen, dat is geen probleem. Jullie hoeven geen cadeau te kopen. Een gezellige avond is genoeg.\n\nIk betaal het eten. Het toetje mogen jullie zelf kiezen!\n\nHet restaurant is dicht bij ons huis, dus we kunnen samen lopen. Willen jullie om zes uur bij mij een drankje drinken? Dan gaan we daarna samen naar het restaurant.\n\nLaten jullie even weten of jullie kunnen?\n\nGroetjes,\nMarieke",
    "questions": [
     {
      "id": "r-app-q1",
@@ -974,7 +974,7 @@
      "id": "r-app-q3",
      "question": "Who pays for the food?",
      "options": [
-      "Ali and Sara",
+      "Ali and Negar",
       "Everyone pays separately",
       "Marieke"
      ],
@@ -1035,7 +1035,7 @@
     "Mention something you cannot or do not want to eat",
     "Ask a question about the evening"
    ],
-   "modelAnswer": "Hoi Marieke,\n\nDank je wel voor je bericht! Wij willen heel graag komen. Ali kan om half zeven, maar ik moet eerst werken. Ik kan om zeven uur komen. Ik eet geen vlees, maar dat is geen probleem in een Italiaans restaurant. Kunnen we daar buiten zitten?\n\nGroetjes,\nSara",
+   "modelAnswer": "Hoi Marieke,\n\nDank je wel voor je bericht! Wij willen heel graag komen. Ali kan om half zeven, maar ik moet eerst werken. Ik kan om zeven uur komen. Ik eet geen vlees, maar dat is geen probleem in een Italiaans restaurant. Kunnen we daar buiten zitten?\n\nGroetjes,\nNegar",
    "targetTags": [
     "modalInf",
     "nietGeen"

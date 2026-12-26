@@ -4,7 +4,7 @@
  "level": "A2.2",
  "title": "Renting and repairs",
  "titleNl": "Huren en repareren",
- "scenario": "Ali and Sara's shower leaks and mould appears. They report it to the housing corporation and arrange a plumber.",
+ "scenario": "Ali and Negar's shower leaks and mould appears. They report it to the housing corporation and arrange a plumber.",
  "canDo": [
   {
    "id": "cd-1",
@@ -648,7 +648,7 @@
  "dialogue": {
   "id": "d-main",
   "title": "A call about a leak",
-  "setting": "Sara calls the housing corporation about water coming from the shower.",
+  "setting": "Negar calls the housing corporation about water coming from the shower.",
   "speakers": [
    {
     "name": "Medewerker",
@@ -656,7 +656,7 @@
     "voice": "male"
    },
    {
-    "name": "Sara",
+    "name": "Negar",
     "role": "tenant",
     "voice": "female"
    }
@@ -668,7 +668,7 @@
     "en": "De Linde housing association, good morning."
    },
    {
-    "speaker": "Sara",
+    "speaker": "Negar",
     "nl": "Goedemorgen. Ik bel over een lekkage in onze badkamer.",
     "en": "Good morning. I'm calling about a leak in our bathroom."
    },
@@ -678,7 +678,7 @@
     "en": "How annoying. May I have your address?"
    },
    {
-    "speaker": "Sara",
+    "speaker": "Negar",
     "nl": "Kanaalstraat twaalf, in Utrecht. Wij zijn de huurders.",
     "en": "Twelve Kanaalstraat, in Utrecht. We're the tenants."
    },
@@ -688,7 +688,7 @@
     "en": "Where exactly is the water coming from?"
    },
    {
-    "speaker": "Sara",
+    "speaker": "Negar",
     "nl": "Van onder de douche. Er ligt water op de vloer in de gang.",
     "en": "From under the shower. There's water on the floor in the hall."
    },
@@ -698,7 +698,7 @@
     "en": "Since when have you had this problem?"
    },
    {
-    "speaker": "Sara",
+    "speaker": "Negar",
     "nl": "Sinds gisteravond. We kunnen de douche niet meer gebruiken.",
     "en": "Since last night. We can't use the shower any more."
    },
@@ -708,7 +708,7 @@
     "en": "Have you turned off the main tap?"
    },
    {
-    "speaker": "Sara",
+    "speaker": "Negar",
     "nl": "Nee, waar zit die?",
     "en": "No, where is it?"
    },
@@ -718,7 +718,7 @@
     "en": "Usually in the meter cupboard, next to the front door. Please turn it off."
    },
    {
-    "speaker": "Sara",
+    "speaker": "Negar",
     "nl": "Oké. Komt er vandaag nog iemand?",
     "en": "OK. Is someone coming today?"
    },
@@ -728,7 +728,7 @@
     "en": "I'll send a plumber who can come this afternoon between two and four."
    },
    {
-    "speaker": "Sara",
+    "speaker": "Negar",
     "nl": "Fijn. Moeten we daarvoor betalen?",
     "en": "Good. Do we have to pay for it?"
    },
@@ -738,7 +738,7 @@
     "en": "No, this repair is on us. You don't have to pay for it."
    },
    {
-    "speaker": "Sara",
+    "speaker": "Negar",
     "nl": "En op de muur zit ook schimmel. Kan hij daar ook naar kijken?",
     "en": "There's mould on the wall too. Can they look at that as well?"
    },
@@ -748,7 +748,7 @@
     "en": "I'll add it. They'll definitely look at it."
    },
    {
-    "speaker": "Sara",
+    "speaker": "Negar",
     "nl": "Dank u wel. Dan wacht ik op hem.",
     "en": "Thank you. I'll wait for them then."
    }
@@ -788,7 +788,7 @@
     "id": "q4",
     "question": "Who pays for the repair?",
     "options": [
-     "Sara",
+     "Negar",
      "The housing association",
      "The plumber"
     ],

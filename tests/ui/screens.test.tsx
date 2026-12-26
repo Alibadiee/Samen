@@ -5,7 +5,10 @@ import { SamenService } from '../../src/app/service';
 import { App } from '../../src/ui/App';
 import { FakeRelay } from '../../src/sync/fakeRelay';
 
-afterEach(cleanup);
+afterEach(() => {
+  cleanup();
+  sessionStorage.clear();
+});
 
 describe('app shell', () => {
   it('creates a learner, shows home, and lets you switch', async () => {
@@ -15,7 +18,7 @@ describe('app shell', () => {
     fireEvent.click(screen.getByText('Add'));
     expect(await screen.findByText('Hoi Ali!')).toBeTruthy();
     fireEvent.click(screen.getByText('Switch learner'));
-    expect(await screen.findByText('Who is learning tonight?')).toBeTruthy();
+    expect(await screen.findByText('Who are you?')).toBeTruthy();
     expect(await screen.findByRole('button', { name: 'Ali' })).toBeTruthy();
   });
 
@@ -24,6 +27,18 @@ describe('app shell', () => {
     render(<App service={service} />);
     fireEvent.click(await screen.findByText(/Already learning on another computer/));
     expect(screen.getByLabelText('Supabase project URL')).toBeTruthy();
+  });
+
+  it('a private address asks first when this computer already has its own learners', async () => {
+    const relay = new FakeRelay();
+    const service = await SamenService.start(`ui-h-${Math.random()}`, { relayFactory: () => relay, autoSyncMs: 0 });
+    await service.createProfile('Ali', 'tulip');
+    render(<App service={service} invite={{ url: 'https://test.supabase.co', key: 'k', invite: 'CODE', permanent: true }} />);
+    const connect = await screen.findByRole('button', { name: 'Connect' });
+    expect(service.isPaired).toBe(false);
+    fireEvent.click(connect);
+    expect(await screen.findByText('Who are you?')).toBeTruthy();
+    expect(service.isPaired).toBe(true);
   });
 
   it('shows a conflict prompt and resolves it with one click', async () => {
@@ -41,6 +56,7 @@ describe('app shell', () => {
     await b.syncNow();
     await a.syncNow();
     render(<App service={a} />);
+    fireEvent.click(await screen.findByRole('button', { name: /^Ali/ }));
     const keep = await screen.findByText(/Keep “Ali B”/);
     fireEvent.click(keep);
     // Home hides the conflict card once nothing is left to choose.
@@ -56,6 +72,7 @@ describe('app shell', () => {
     const service = await SamenService.start(`ui-p-${Math.random()}`, { relayFactory: () => relay, autoSyncMs: 0 });
     await service.createProfile('Ali', 'tulip');
     render(<App service={service} />);
+    fireEvent.click(await screen.findByRole('button', { name: 'Ali' }));
     fireEvent.click(await screen.findByText('Settings'));
     fireEvent.change(await screen.findByLabelText('Supabase project URL'), { target: { value: 'https://abcd.supabase.co' } });
     fireEvent.change(screen.getByLabelText('Publishable key'), { target: { value: 'sb_publishable_x' } });

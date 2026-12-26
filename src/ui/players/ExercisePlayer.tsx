@@ -1,9 +1,14 @@
-import { useMemo, useRef, useState, type ReactNode } from 'react';
+import { useEffect, useMemo, useRef, useState, type ReactNode } from 'react';
 import type { SpeechResult } from '../../adapters/speech';
 import type { Exercise, GrammarPoint } from '../../content/schema';
 import type { GrammarTag } from '../../content/taxonomy';
 import { matchAnswer } from '../../content/text';
 import { checkAnswer, type CheckIssue } from '../../learn/checker';
+import { playSound } from '../sound';
+import { diffWords } from '../../learn/diff';
+import { Dock } from '../components/Dock';
+import { Dutch } from '../components/Dutch';
+import { Portrait } from '../street/Portrait';
 import { IssueList, PersianNote, Speak } from '../components/bits';
 import { PronunciationView, SpeechInput } from '../components/SpeechInput';
 import { useApp } from '../context';
@@ -14,6 +19,8 @@ export interface ExerciseOutcome {
   errorTags: GrammarTag[];
   evaluator: 'rule' | 'llm' | 'self' | 'exact';
   durationMs: number;
+  /** What a right answer looks like, for the summary after the lesson. */
+  answer?: string;
 }
 
 interface Judged {
@@ -26,7 +33,7 @@ interface Judged {
 }
 
 const OPEN_KINDS = new Set<Exercise['kind']>(['translate', 'transform', 'dialogueComplete', 'speakAnswer']);
-const SPEAKER_VOICE: Record<string, 'female' | 'male'> = { Sara: 'female', Marieke: 'female', 'mevrouw De Vries': 'female', Ali: 'male', Daan: 'male', 'dokter Jansen': 'male' };
+const SPEAKER_VOICE: Record<string, 'female' | 'male'> = { Negar: 'female', Marieke: 'female', 'De Vries': 'female', Karin: 'female', Ali: 'male', Daan: 'male', 'Dokter Jansen': 'male' };
 
 function judgeTyped(given: string, answers: string[], tags: GrammarTag[]): Judged {
   const r = checkAnswer(given, answers, tags);
@@ -62,9 +69,12 @@ export function ExercisePlayer({ exercise: e, grammar, test = false, onDone }: {
   };
 
   const finish = (j: Judged) => {
-    const outcome: ExerciseOutcome = { score: j.score, correct: j.correct, errorTags: j.correct ? [] : [...new Set(j.issues.flatMap((i) => i.tags.slice(0, 2)))], evaluator: j.evaluator, durationMs: Date.now() - started.current };
+    const outcome: ExerciseOutcome = { score: j.score, correct: j.correct, errorTags: j.correct ? [] : [...new Set(j.issues.flatMap((i) => i.tags.slice(0, 2)))], evaluator: j.evaluator, durationMs: Date.now() - started.current, answer: j.closest };
     if (test) report(outcome);
-    else setJudged(j);
+    else {
+      playSound(j.correct ? 'right' : 'wrong');
+      setJudged(j);
+    }
   };
 
   const answerOf = (): string => {
@@ -140,7 +150,7 @@ export function ExercisePlayer({ exercise: e, grammar, test = false, onDone }: {
   };
   const cont = () => {
     if (!judged) return;
-    report({ score: judged.score, correct: judged.correct, errorTags: judged.correct ? [] : [...new Set(judged.issues.flatMap((i) => i.tags.slice(0, 2)))], evaluator: judged.evaluator, durationMs: Date.now() - started.current });
+    report({ score: judged.score, correct: judged.correct, errorTags: judged.correct ? [] : [...new Set(judged.issues.flatMap((i) => i.tags.slice(0, 2)))], evaluator: judged.evaluator, durationMs: Date.now() - started.current, answer: judged.closest });
   };
   const inputClass = `answer ${judged ? (judged.correct ? 'good' : 'bad') : ''}`;
 
@@ -156,6 +166,7 @@ export function ExercisePlayer({ exercise: e, grammar, test = false, onDone }: {
                   {p}
                   {i < parts.length - 1 && (
                     <input
+                      type="text"
                       aria-label={`Gap ${i + 1}`}
                       className={inputClass}
                       style={{ display: 'inline-block', width: `${Math.max(6, (e.gaps[i]![0]!.length + 3))}ch`, margin: '0 0.25rem' }}
@@ -215,7 +226,9 @@ export function ExercisePlayer({ exercise: e, grammar, test = false, onDone }: {
       case 'transform':
         return (
           <div className="stack">
-            <p className="nl">{e.source}</p>
+            <p className="nl">
+              <Dutch text={e.source} />
+            </p>
             <TypedInput value={text} setValue={setText} className={inputClass} disabled={disabled} onKey={onKey} label="New sentence" />
           </div>
         );
@@ -242,9 +255,9 @@ export function ExercisePlayer({ exercise: e, grammar, test = false, onDone }: {
       case 'listenChoose':
         return (
           <div className="stack">
-            {e.kind === 'listenChoose' && <Speak text={e.audioText} autoPlay={!test} showTextOnFail />}
+            {e.kind === 'listenChoose' && <Speak big text={e.audioText} autoPlay={!test} showTextOnFail />}
             <p className="big">{e.question}</p>
-            <div className="options" role="radiogroup">
+            <div className="options numbered" role="radiogroup">
               {e.options.map((o, i) => (
                 <button
                   type="button"
@@ -252,7 +265,7 @@ export function ExercisePlayer({ exercise: e, grammar, test = false, onDone }: {
                   aria-checked={picked === i}
                   key={i}
                   disabled={disabled}
-                  className={`option ${judged ? (i === e.correct ? 'good' : picked === i ? 'bad' : '') : picked === i ? 'chip' : ''}`}
+                  className={`option ${judged ? (i === e.correct ? 'good' : picked === i ? 'bad' : '') : ''}`}
                   aria-pressed={picked === i}
                   onClick={() => setPicked(i)}
                 >
@@ -265,7 +278,7 @@ export function ExercisePlayer({ exercise: e, grammar, test = false, onDone }: {
       case 'dictation':
         return (
           <div className="stack">
-            <Speak text={e.audioText} autoPlay={!test} showTextOnFail={false} />
+            <Speak big text={e.audioText} autoPlay={!test} showTextOnFail={false} />
             <TypedInput value={text} setValue={setText} className={inputClass} disabled={disabled} onKey={onKey} label="What you heard" />
             {!adapters.tts.available() && <p className="small muted">No Dutch voice here, so this works as a copy-and-check: ask your partner to read it aloud: “{e.audioText}”.</p>}
           </div>
@@ -273,11 +286,14 @@ export function ExercisePlayer({ exercise: e, grammar, test = false, onDone }: {
       case 'dialogueComplete':
         return (
           <div className="stack">
-            <div className="chat">
+            <div className="dialogue">
               {e.lines.map((l, i) => (
-                <div key={i} className={`bubble ${i === e.gapIndex ? 'me' : 'them'}`}>
-                  <strong>{l.speaker}: </strong>
-                  {i === e.gapIndex ? <span className="gap">&nbsp;?&nbsp;</span> : l.nl}
+                <div key={i} className={`line${i === e.gapIndex ? ' right' : ''}`}>
+                  <Portrait name={l.speaker} voice={SPEAKER_VOICE[l.speaker]} />
+                  <div className={`bubble ${i === e.gapIndex ? 'me' : 'them'}`}>
+                    <div className="who">{l.speaker}</div>
+                    {i === e.gapIndex ? <span className="gap">{text || <>&nbsp;?&nbsp;</>}</span> : <Dutch text={l.nl} />}
+                  </div>
                 </div>
               ))}
             </div>
@@ -288,7 +304,9 @@ export function ExercisePlayer({ exercise: e, grammar, test = false, onDone }: {
       case 'shadowing':
         return (
           <div className="stack">
-            <p className="nl">{e.text}</p>
+            <p className="nl">
+              <Dutch text={e.text} />
+            </p>
             <p className="muted">{e.en}</p>
             <p className="small">Focus: {e.focus}</p>
             <Speak text={e.text} autoPlay={!test} />
@@ -315,7 +333,7 @@ export function ExercisePlayer({ exercise: e, grammar, test = false, onDone }: {
       case 'minimalPair':
         return (
           <div className="stack">
-            <Speak text={e.pair[e.say]} autoPlay={!test} showTextOnFail={false} label="Listen to one word" />
+            <Speak text={e.pair[e.say]} autoPlay={!test} showTextOnFail={false} big label="Listen to one word" />
             <p className="small">Focus: {e.focus}</p>
             <div className="options">
               {e.pair.map((o, i) => (
@@ -329,9 +347,14 @@ export function ExercisePlayer({ exercise: e, grammar, test = false, onDone }: {
       case 'speakAnswer':
         return (
           <div className="stack">
-            <Speak text={e.question} autoPlay={!test} />
-            <p className="nl">{e.question}</p>
-            <p className="muted small">{e.questionEn}</p>
+            <div className="line">
+              <Portrait name="Marieke" size={64} />
+              <div className="bubble them">
+                <Dutch className="nl" text={e.question} />
+                <div className="en">{e.questionEn}</div>
+              </div>
+              <Speak text={e.question} autoPlay={!test} label="" />
+            </div>
             {!disabled && <SpeechInput expected={e.answers[0]} onResult={(r) => (setText(r.text), setSpeech(r))} />}
             <TypedInput value={text} setValue={setText} className={inputClass} disabled={disabled} onKey={onKey} label="Your answer (spoken or typed)" />
             {speech && <PronunciationView result={speech} />}
@@ -339,6 +362,23 @@ export function ExercisePlayer({ exercise: e, grammar, test = false, onDone }: {
         );
     }
   })();
+
+  // Number keys pick an answer, Enter checks it.
+  const choices = e.kind === 'multipleChoice' || e.kind === 'listenChoose' ? e.options.length : 0;
+  useEffect(() => {
+    if (!choices || disabled) return;
+    const onDigit = (ev: KeyboardEvent) => {
+      if (ev.ctrlKey || ev.metaKey || ev.altKey || ev.target instanceof HTMLInputElement) return;
+      const n = Number(ev.key);
+      if (n >= 1 && n <= choices) setPicked(n - 1);
+      else if (ev.key === 'Enter' && ev.target === document.body && picked !== null) {
+        ev.preventDefault();
+        submit();
+      }
+    };
+    window.addEventListener('keydown', onDigit);
+    return () => window.removeEventListener('keydown', onDigit);
+  });
 
   const canSubmit = (() => {
     switch (e.kind) {
@@ -357,66 +397,114 @@ export function ExercisePlayer({ exercise: e, grammar, test = false, onDone }: {
     }
   })();
 
+  // Typed sentences are compared word by word; choices and single words show the answer only.
+  const typed = e.kind !== 'multipleChoice' && e.kind !== 'listenChoose' && e.kind !== 'minimalPair' && e.kind !== 'shadowing';
+  const diff = judged && !judged.correct && judged.closest && typed && answerOf().trim() ? diffWords(answerOf(), judged.closest) : null;
+  // Nothing in common: marking every word says nothing.
+  const showDiff = diff && diff.given.length > 1 && diff.given.some((w) => !w.changed);
+
+  // The marked words already show what is missing or extra, and an answer that is mostly different needs the model, not a list.
+  const wrongWords = diff?.model.filter((w) => w.changed).length ?? 0;
+  const issues = !judged ? [] : diff && wrongWords > Math.max(2, diff.model.length / 2) ? [] : showDiff ? judged.issues.filter((x) => !/ is (missing|not needed)\.$/.test(x.message)) : judged.issues;
+
   return (
-    <div className="card stack" onKeyDown={e.kind === 'wordOrder' || e.kind === 'multipleChoice' ? onKey : undefined}>
-      <div className="between">
-        <h2 style={{ margin: 0 }}>{e.prompt}</h2>
-        <span className="badge">{e.skill}</span>
+    <div className="card play" onKeyDown={e.kind === 'wordOrder' || e.kind === 'multipleChoice' ? onKey : undefined}>
+      <div className="play-body stack">
+        <h2>{e.prompt}</h2>
+        {body}
+        {!test && <PersianNote text={e.fa} />}
+        {hint && !judged && <p className="feedback warn">{hint}</p>}
       </div>
-      {body}
-      {!test && <PersianNote text={e.fa} />}
-      {!judged && e.kind !== 'shadowing' && (
-        <div className="row">
-          <button type="button" className="primary" disabled={!canSubmit} onClick={submit}>
-            Check
-          </button>
-          {!test && (
-            <button type="button" className="ghost" onClick={() => void askHint()} disabled={hint === '…'}>
-              Hint
-            </button>
-          )}
-          {test && (
-            <button type="button" className="ghost" onClick={() => report({ score: 0, correct: false, errorTags: [], evaluator: 'exact', durationMs: Date.now() - started.current })}>
-              I don’t know
-            </button>
-          )}
-        </div>
-      )}
-      {hint && !judged && <p className="feedback warn">{hint}</p>}
-      {judged && (
-        <div className={`feedback ${judged.correct ? 'good' : 'bad'}`} role="status">
-          <strong>{judged.correct ? (judged.score < 1 ? 'Almost!' : 'Goed zo!') : 'Not quite.'}</strong>
+      {judged ? (
+        <Dock
+          tone={judged.correct ? 'good' : 'bad'}
+          title={judged.correct ? (judged.score < 1 ? 'Almost!' : 'Goed zo!') : 'Not quite.'}
+          actions={
+            <>
+              {!judged.correct && (
+                <button type="button" className="ghost" onClick={() => setJudged({ ...judged, correct: true, score: 1, issues: [], evaluator: 'self', note: 'Marked right by you.' })}>
+                  I was right
+                </button>
+              )}
+              {!judged.correct && OPEN_KINDS.has(e.kind) && adapters.llm.name === 'anthropic' && (
+                <button type="button" className="ghost" disabled={asking} onClick={() => void askClaude()}>
+                  {asking ? 'Asking Claude…' : 'Ask Claude to mark it'}
+                </button>
+              )}
+              <button type="button" className="primary" onClick={cont} autoFocus>
+                Continue
+              </button>
+            </>
+          }
+        >
           {judged.note && <p>{judged.note}</p>}
-          {!judged.correct && judged.closest && (
-            <p>
-              Answer: <strong>{judged.closest}</strong>
+          {showDiff && (
+            <p className="diff">
+              You wrote: <Marked words={diff.given} as="given" />
             </p>
           )}
-          <IssueList issues={judged.issues} />
-          <div className="row" style={{ marginTop: '0.5rem' }}>
-            <button type="button" className="primary" onClick={cont} autoFocus>
-              Continue
-            </button>
-            {!judged.correct && (
-              <button type="button" className="ghost" onClick={() => setJudged({ ...judged, correct: true, score: 1, issues: [], evaluator: 'self', note: 'Marked right by you.' })}>
-                I was right
-              </button>
-            )}
-            {!judged.correct && OPEN_KINDS.has(e.kind) && adapters.llm.name === 'anthropic' && (
-              <button type="button" className="ghost" disabled={asking} onClick={() => void askClaude()}>
-                {asking ? 'Asking Claude…' : 'Ask Claude to mark it'}
-              </button>
-            )}
-          </div>
-        </div>
+          {!judged.correct && judged.closest && (
+            <p className="diff">
+              Answer: <strong>{showDiff ? <Marked words={diff.model} as="model" /> : judged.closest}</strong>
+            </p>
+          )}
+          <IssueList issues={issues} />
+        </Dock>
+      ) : (
+        e.kind !== 'shadowing' && (
+          <Dock
+            actions={
+              <>
+                {test ? (
+                  <button type="button" className="ghost" onClick={() => report({ score: 0, correct: false, errorTags: [], evaluator: 'exact', durationMs: Date.now() - started.current })}>
+                    I don’t know
+                  </button>
+                ) : (
+                  <button type="button" className="ghost" onClick={() => void askHint()} disabled={hint === '…'}>
+                    Hint
+                  </button>
+                )}
+                <button type="button" className="primary" disabled={!canSubmit} onClick={submit}>
+                  Check
+                </button>
+              </>
+            }
+          />
+        )
       )}
     </div>
   );
 }
 
-function TypedInput({ value, setValue, className, disabled, onKey, label }: { value: string; setValue: (v: string) => void; className: string; disabled: boolean; onKey: (e: React.KeyboardEvent) => void; label: string }) {
+function Marked({ words, as }: { words: { text: string; changed: boolean }[]; as: 'given' | 'model' }) {
   return (
-    <input
+    <span lang="nl">
+      {words.map((w, i) => (
+        <span key={i}>
+          {i > 0 && ' '}
+          {w.changed ? as === 'given' ? <s>{w.text}</s> : <mark>{w.text}</mark> : w.text}
+        </span>
+      ))}
+    </span>
+  );
+}
+
+function TypedInput({ value, setValue, className, disabled, onKey, label }: { value: string; setValue: (v: string) => void; className: string; disabled: boolean; onKey: (e: React.KeyboardEvent) => void; label: string }) {
+  const field = useRef<HTMLInputElement>(null);
+  const insert = (c: string) => {
+    const el = field.current!;
+    const at = el.selectionStart ?? value.length;
+    setValue(value.slice(0, at) + c + value.slice(el.selectionEnd ?? at));
+    // Put the cursor back after the letter once React has written the new value.
+    requestAnimationFrame(() => {
+      el.focus();
+      el.setSelectionRange(at + 1, at + 1);
+    });
+  };
+  return (
+    <div>
+      <input
+        ref={field}
       type="text"
       aria-label={label}
       placeholder={label}
@@ -430,7 +518,15 @@ function TypedInput({ value, setValue, className, disabled, onKey, label }: { va
       onKeyDown={onKey}
       onChange={(ev) => setValue(ev.target.value)}
     />
+      {!disabled && (
+        <div className="accents" role="group" aria-label="Accented letters">
+          {['é', 'ë', 'ï', 'ö', 'ü', 'è'].map((c) => (
+            <button type="button" key={c} tabIndex={-1} onClick={() => insert(c)}>
+              {c}
+            </button>
+          ))}
+        </div>
+      )}
+    </div>
   );
 }
-
-export { SPEAKER_VOICE };

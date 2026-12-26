@@ -8,7 +8,10 @@ import type { SamenService } from '../app/service';
 import { UNITS } from '../content/load';
 import { Notice } from './components/bits';
 import { AppContext, type AppCtx, type Route } from './context';
+import type { ConnectInvite } from '../sync/connect';
+import { ConnectScreen } from './screens/ConnectScreen';
 import { Coop } from './screens/Coop';
+import { Friends } from './screens/Friends';
 import { Home } from './screens/Home';
 import { LessonRunner } from './screens/LessonRunner';
 import { Placement } from './screens/Placement';
@@ -16,23 +19,24 @@ import { ProfilePicker } from './screens/ProfilePicker';
 import { Report } from './screens/Report';
 import { SessionRunner } from './screens/SessionRunner';
 import { Settings } from './screens/Settings';
+import { Street } from './screens/Street';
 import { Trouble } from './screens/Trouble';
-import { UnitMap } from './screens/UnitMap';
+import { Words } from './screens/Words';
 import { ServiceContext, useLive } from './useService';
 
 const NAV: { route: Route; label: string }[] = [
-  { route: { name: 'home' }, label: 'Today' },
-  { route: { name: 'units' }, label: 'Course map' },
-  { route: { name: 'trouble' }, label: 'Trouble spots' },
+  { route: { name: 'home' }, label: 'Tonight' },
+  { route: { name: 'units' }, label: 'Our street' },
+  { route: { name: 'words' }, label: 'Words' },
   { route: { name: 'coop' }, label: 'Play together' },
-  { route: { name: 'report' }, label: 'Where am I?' },
-  { route: { name: 'settings' }, label: 'Settings' },
+  { route: { name: 'report' }, label: 'Progress' },
 ];
 
 /** Screens reached from the nav stay highlighted while you are inside them. */
 function navSection(r: Route): Route['name'] {
   if (r.name === 'session' || r.name === 'placement') return 'home';
   if (r.name === 'lesson') return 'units';
+  if (r.name === 'trouble') return 'words';
   return r.name;
 }
 
@@ -41,7 +45,7 @@ function memoryStorage(): KeyValueStorage {
   return { getItem: (k) => m.get(k) ?? null, setItem: (k, v) => void m.set(k, v), removeItem: (k) => void m.delete(k) };
 }
 
-function browserStorage(): KeyValueStorage {
+export function browserStorage(): KeyValueStorage {
   try {
     const s = globalThis.localStorage;
     s.setItem('samen.probe', '1');
@@ -55,14 +59,14 @@ function browserStorage(): KeyValueStorage {
 
 const OFFLINE: Adapters = { llm: new OfflineLlm(), tts: new WebSpeechTts(), stt: new WebSpeechStt() };
 
-function Screen({ route }: { route: Route }) {
+function Screen({ route, signedIn }: { route: Route; signedIn: boolean }) {
   switch (route.name) {
     case 'home':
       return <Home />;
     case 'session':
       return <SessionRunner minutes={route.minutes} />;
     case 'units':
-      return <UnitMap />;
+      return <Street />;
     case 'lesson':
       return <LessonRunner key={`${route.unitId}/${route.lessonId}`} unitId={route.unitId} lessonId={route.lessonId} />;
     case 'placement':
@@ -70,7 +74,9 @@ function Screen({ route }: { route: Route }) {
     case 'report':
       return <Report />;
     case 'coop':
-      return <Coop />;
+      return signedIn ? <Friends key={route.join} join={route.join} /> : <Coop key={route.join} join={route.join} />;
+    case 'words':
+      return <Words />;
     case 'trouble':
       return <Trouble />;
     case 'settings':
@@ -78,12 +84,13 @@ function Screen({ route }: { route: Route }) {
   }
 }
 
-function Shell({ service, profileId, onSwitch }: { service: SamenService; profileId: string; onSwitch: () => void }) {
+export function Shell({ service, profileId, storage, welcome, onSwitch }: { service: SamenService; profileId: string; storage?: KeyValueStorage; welcome?: string; onSwitch?: () => void }) {
   const [route, setRoute] = useState<Route>({ name: 'home' });
-  const [notes, setNotes] = useState<string[]>([]);
-  const [keys] = useState(() => new KeyStore(browserStorage()));
+  const [notes, setNotes] = useState<string[]>(welcome ? [welcome] : []);
+  const [keys] = useState(() => new KeyStore(storage ?? browserStorage()));
   const [adapters, setAdapters] = useState<Adapters>(OFFLINE);
   const learning = useMemo(() => new Learning(service, UNITS), [service]);
+  const signedIn = !!service.account;
   const st = useLive((s) => s.profileState(profileId), [profileId]);
 
   const notice = useCallback((text: string) => setNotes((n) => (n.includes(text) ? n : [...n, text].slice(-3))), []);
@@ -122,39 +129,71 @@ function Shell({ service, profileId, onSwitch }: { service: SamenService; profil
       <div className="app">
         <nav className="nav" aria-label="Main">
           <span className="brand">Samen</span>
-          {NAV.map((n) => (
-            <button key={n.route.name} type="button" aria-current={section === n.route.name ? 'page' : undefined} onClick={() => go(n.route)}>
-              {n.label}
-            </button>
-          ))}
+          <div className="tabs">
+            {NAV.map((n) => (
+              <button key={n.route.name} type="button" aria-current={section === n.route.name ? 'page' : undefined} onClick={() => go(n.route)}>
+                {n.label}
+              </button>
+            ))}
+          </div>
           <span className="spacer" />
           <span className="who">
             {st.settings.displayName} · {st.xpTotal} XP
           </span>
-          <button type="button" onClick={onSwitch}>
-            Switch learner
+          <button type="button" aria-current={section === 'settings' ? 'page' : undefined} onClick={() => go({ name: 'settings' })}>
+            Settings
           </button>
+          {onSwitch && (
+            <button type="button" onClick={onSwitch}>
+              Switch learner
+            </button>
+          )}
         </nav>
         <main className="main">
           {notes.map((t) => (
             <Notice key={t} text={t} onClose={() => setNotes((n) => n.filter((x) => x !== t))} />
           ))}
-          <Screen route={route} />
+          <Screen route={route} signedIn={signedIn} />
         </main>
       </div>
     </AppContext.Provider>
   );
 }
 
-export function App({ service }: { service: SamenService }) {
+/** The learner chosen in this tab. Opening Samen again asks "Who are you?"; a reload does not. */
+const tabLearner = {
+  get: () => {
+    try {
+      return sessionStorage.getItem('samen.learner');
+    } catch {
+      return null;
+    }
+  },
+  set: (id: string | null) => {
+    try {
+      if (id) sessionStorage.setItem('samen.learner', id);
+      else sessionStorage.removeItem('samen.learner');
+    } catch {
+      // Storage refused: a reload asks again.
+    }
+  },
+};
+
+export function App({ service, invite }: { service: SamenService; invite?: ConnectInvite | 'broken' | null }) {
+  // A private address on a connected computer has nothing left to do.
+  const [pending, setPending] = useState(() => (invite && invite !== 'broken' && invite.permanent && service.isPaired ? null : (invite ?? null)));
+  const [auto, setAuto] = useState(false);
+  const connected = useCallback(() => setPending(null), []);
   const [profileId, setProfileId] = useState<string | null | undefined>(undefined);
   useEffect(() => {
     let live = true;
-    void service.store.getMeta('activeProfileId').then(async (id) => {
+    void service.profiles().then((all) => {
       if (!live) return;
-      // A remembered learner that no longer exists (e.g. after an import) goes back to the picker.
-      const known = id ? (await service.profiles()).some((p) => p.profileId === id) : false;
-      if (live) setProfileId(known ? id : null);
+      // A learner that no longer exists (e.g. after an import) goes back to the picker.
+      const id = tabLearner.get();
+      setProfileId(all.some((p) => p.profileId === id) ? id : null);
+      // With learners already here, joining someone else's data needs a yes.
+      setAuto(all.length === 0);
     });
     const onVisible = () => document.visibilityState === 'visible' && void service.syncNow();
     document.addEventListener('visibilitychange', onVisible);
@@ -166,12 +205,17 @@ export function App({ service }: { service: SamenService }) {
   }, [service]);
   const pick = (id: string | null) => {
     setProfileId(id);
+    tabLearner.set(id);
     void service.store.setMeta('activeProfileId', id);
   };
   return (
     <ServiceContext.Provider value={service}>
       {profileId === undefined ? (
         <p>Loading…</p>
+      ) : pending ? (
+        <main className="main narrow">
+          <ConnectScreen invite={pending} auto={auto && pending !== 'broken' && !!pending.permanent} onDone={connected} />
+        </main>
       ) : profileId ? (
         <Shell key={profileId} service={service} profileId={profileId} onSwitch={() => pick(null)} />
       ) : (

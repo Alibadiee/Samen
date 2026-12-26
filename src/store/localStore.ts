@@ -1,3 +1,4 @@
+import type { Person } from '../account/client';
 import { HlcClock } from '../core/hlc';
 import { EventFactory } from '../core/factory';
 import type { SamenEvent } from '../core/events';
@@ -23,6 +24,8 @@ export interface MetaShape {
   /** Events at which a snapshot was last written, per profile. */
   lastSnapshotCount: Record<string, number>;
   activeProfileId: string | null;
+  /** Friends as last seen, for a signed-in account. */
+  people: Person[];
 }
 
 const DEFAULTS: Omit<MetaShape, 'deviceId' | 'clock'> = {
@@ -35,6 +38,7 @@ const DEFAULTS: Omit<MetaShape, 'deviceId' | 'clock'> = {
   lastBackupAt: null,
   lastSnapshotCount: {},
   activeProfileId: null,
+  people: [],
 };
 
 export class ReadOnlyError extends Error {}
@@ -196,6 +200,12 @@ export class LocalStore {
       .where('[profileId+deviceId+seq]')
       .between([profileId, this.deviceId, fromSeq], [profileId, this.deviceId, toSeq], true, true)
       .toArray();
+  }
+
+  /** Is there anything here that has not reached the account or the shared storage yet? */
+  async hasUnsent(): Promise<boolean> {
+    const sent = (await this.getMeta('uploadedSeq')) ?? {};
+    return Object.entries(this.lastSeq).some(([p, seq]) => seq > (sent[p] ?? 0));
   }
 
   async close() {

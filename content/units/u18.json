@@ -4,7 +4,7 @@
  "level": "A2.2",
  "title": "Pharmacy and hospital",
  "titleNl": "Bij de apotheek en in het ziekenhuis",
- "scenario": "Ali collects medicine at the pharmacy, and Sara has a small procedure at the hospital: instructions, times and what to do before and after.",
+ "scenario": "Ali collects medicine at the pharmacy, and Negar has a small procedure at the hospital: instructions, times and what to do before and after.",
  "canDo": [
   {
    "id": "cd-1",
@@ -665,7 +665,7 @@
  "dialogue": {
   "id": "d-main",
   "title": "At the pharmacy",
-  "setting": "Ali collects a new prescription for Sara at the pharmacy counter.",
+  "setting": "Ali collects a new prescription for Negar at the pharmacy counter.",
   "speakers": [
    {
     "name": "Apothekersassistent",
@@ -686,8 +686,8 @@
    },
    {
     "speaker": "Ali",
-    "nl": "Ik kom medicijnen ophalen voor mijn vrouw, Sara Ahmadi.",
-    "en": "I've come to collect medicine for my wife, Sara Ahmadi."
+    "nl": "Ik kom medicijnen ophalen voor mijn vrouw, Negar Ahmadi.",
+    "en": "I've come to collect medicine for my wife, Negar Ahmadi."
    },
    {
     "speaker": "Apothekersassistent",
@@ -773,7 +773,7 @@
   "questions": [
    {
     "id": "q1",
-    "question": "How often must Sara take a capsule?",
+    "question": "How often must Negar take a capsule?",
     "options": [
      "Once a day",
      "Twice a day",
@@ -822,7 +822,7 @@
    "questions": [
     {
      "id": "q1",
-     "question": "Does Sara need to fast?",
+     "question": "Does Negar need to fast?",
      "options": [
       "Yes, from midnight",
       "No, she can eat a light breakfast",
@@ -930,7 +930,7 @@
     "Ask for a new date or say when you can",
     "Ask one question about the preparation"
    ],
-   "modelAnswer": "Geachte heer, mevrouw,\n\nIk heb op donderdag 14 januari om 9.30 uur een afspraak op de afdeling dagbehandeling. Helaas kan ik dan niet komen, omdat ik voor mijn werk naar Groningen moet. Kan de afspraak naar de week daarna? Ik kan op maandag en dinsdag. Ik heb ook een vraag: mag ik zelf naar huis fietsen als de ingreep klaar is?\n\nMet vriendelijke groet,\nSara Ahmadi",
+   "modelAnswer": "Geachte heer, mevrouw,\n\nIk heb op donderdag 14 januari om 9.30 uur een afspraak op de afdeling dagbehandeling. Helaas kan ik dan niet komen, omdat ik voor mijn werk naar Groningen moet. Kan de afspraak naar de week daarna? Ik kan op maandag en dinsdag. Ik heb ook een vraag: mag ik zelf naar huis fietsen als de ingreep klaar is?\n\nMet vriendelijke groet,\nNegar Ahmadi",
    "targetTags": [
     "timeClauses",
     "politeRegister",
@@ -2170,7 +2170,7 @@
     "perfectZijn"
    ],
    "prompt": "Fill in the gap.",
-   "text": "Sara ___ gisteren naar het ziekenhuis geweest.",
+   "text": "Negar ___ gisteren naar het ziekenhuis geweest.",
    "gaps": [
     [
      "is"

@@ -17,7 +17,7 @@ export function Trouble() {
     return (
       <section className="card stack">
         <h1>Trouble words</h1>
-        <p>{leeches.length ? 'Done for now. These words come back in normal reviews once you know them again.' : 'No trouble words. 🎉'}</p>
+        <p>{leeches.length ? 'Done for now. These words come back in normal reviews once you know them again.' : 'No trouble words right now.'}</p>
         <button type="button" className="primary" onClick={() => go({ name: 'home' })}>
           Home
         </button>

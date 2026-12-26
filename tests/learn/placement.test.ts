@@ -119,7 +119,7 @@ describe('readiness report', () => {
     const d = makeDevice();
     const p = newProfileId();
     const events: SamenEvent[] = [
-      d.factory.create(p, 'profileCreated', { displayName: 'Sara', avatar: 'tulip', showPersianNotes: true, dailyGoalMinutes: 40 }),
+      d.factory.create(p, 'profileCreated', { displayName: 'Negar', avatar: 'tulip', showPersianNotes: true, dailyGoalMinutes: 40 }),
       d.factory.create(p, 'placementTaken', {
         perSkill: {
           grammar: { level: 'A2.1', confidence: 0.8 },

@@ -631,16 +631,16 @@
  "dialogue": {
   "id": "d-main",
   "title": "Rijdt de trein morgen?",
-  "setting": "Wednesday evening at home. Sara reads a news alert about a strike; their neighbour Marieke drops by.",
+  "setting": "Wednesday evening at home. Negar reads a news alert about a strike; their neighbour Marieke drops by.",
   "speakers": [
    {
-    "name": "Sara",
+    "name": "Negar",
     "role": "Ali’s wife",
     "voice": "female"
    },
    {
     "name": "Ali",
-    "role": "Sara’s husband",
+    "role": "Negar’s husband",
     "voice": "male"
    },
    {
@@ -651,7 +651,7 @@
   ],
   "lines": [
    {
-    "speaker": "Sara",
+    "speaker": "Negar",
     "nl": "Ali, heb je het nieuws al gezien?",
     "en": "Ali, have you seen the news yet?"
    },
@@ -661,7 +661,7 @@
     "en": "No, I only read the headlines today. What happened?"
    },
    {
-    "speaker": "Sara",
+    "speaker": "Negar",
     "nl": "Ik krijg net een melding dat de treinen morgen staken.",
     "en": "I just got an alert that the trains are on strike tomorrow."
    },
@@ -671,7 +671,7 @@
     "en": "Really? Do you know whether all trains are cancelled?"
    },
    {
-    "speaker": "Sara",
+    "speaker": "Negar",
     "nl": "Dat staat er niet. Er staat alleen dat het personeel in Utrecht staakt.",
     "en": "It doesn’t say. It only says that the staff in Utrecht are striking."
    },
@@ -686,7 +686,7 @@
     "en": "Good evening! Sorry to come so late. I’m bringing your parcel."
    },
    {
-    "speaker": "Sara",
+    "speaker": "Negar",
     "nl": "Dank je wel, Marieke. Heb jij iets gehoord over de staking?",
     "en": "Thank you, Marieke. Have you heard anything about the strike?"
    },
@@ -706,7 +706,7 @@
     "en": "A journalist said there are no trains until twelve."
    },
    {
-    "speaker": "Sara",
+    "speaker": "Negar",
     "nl": "Is dat wel zeker? Op internet staat zo veel nepnieuws.",
     "en": "Is that certain? There’s so much fake news on the internet."
    },
@@ -721,7 +721,7 @@
     "en": "Then I’ll ask mevrouw De Vries if I may work from home tomorrow."
    },
    {
-    "speaker": "Sara",
+    "speaker": "Negar",
     "nl": "Goed idee. En kijk ook even hoe laat de eerste trein gaat.",
     "en": "Good idea. And also check what time the first train leaves."
    },
@@ -764,7 +764,7 @@
    },
    {
     "id": "q4",
-    "question": "Why does Sara doubt the information at first?",
+    "question": "Why does Negar doubt the information at first?",
     "options": [
      "There is a lot of fake news online",
      "Marieke often jokes",
@@ -872,7 +872,7 @@
     "Say what you don’t know yet (use of)",
     "Say what you will do tomorrow"
    ],
-   "modelAnswer": "Hoi Daan, heb je het al gehoord? Ik las net in de krant dat de treinen morgen tot twaalf uur niet rijden. Volgens het artikel staakt het personeel omdat ze meer salaris willen. Ik weet nog niet of de treinen ’s middags wel op tijd rijden. Ik vraag me ook af hoe druk het op de weg wordt. Ik denk dat ik morgen thuis werk. Wat ga jij doen? Groetjes, Sara",
+   "modelAnswer": "Hoi Daan, heb je het al gehoord? Ik las net in de krant dat de treinen morgen tot twaalf uur niet rijden. Volgens het artikel staakt het personeel omdat ze meer salaris willen. Ik weet nog niet of de treinen ’s middags wel op tijd rijden. Ik vraag me ook af hoe druk het op de weg wordt. Ik denk dat ik morgen thuis werk. Wat ga jij doen? Groetjes, Negar",
    "targetTags": [
     "indirectSpeech",
     "subordinators"
@@ -1040,7 +1040,7 @@
    "prompt": "Answer that you heard the buses are running.",
    "lines": [
     {
-     "speaker": "Sara",
+     "speaker": "Negar",
      "nl": "Heb je iets gehoord over de staking?"
     },
     {
@@ -1048,7 +1048,7 @@
      "nl": "___"
     },
     {
-     "speaker": "Sara",
+     "speaker": "Negar",
      "nl": "Gelukkig!"
     }
    ],
@@ -1608,8 +1608,8 @@
     "indirectSpeech"
    ],
    "prompt": "Listen and choose the answer.",
-   "audioText": "Sara vraagt of Ali het journaal wil opnemen, omdat zij laat thuis is.",
-   "question": "What does Sara ask?",
+   "audioText": "Negar vraagt of Ali het journaal wil opnemen, omdat zij laat thuis is.",
+   "question": "What does Negar ask?",
    "options": [
     "Whether Ali will record the news",
     "Whether Ali is home late",
@@ -1757,10 +1757,10 @@
    "tags": [
     "indirectSpeech"
    ],
-   "prompt": "Tell Sara what the newspaper says about the weather on Friday.",
+   "prompt": "Tell Negar what the newspaper says about the weather on Friday.",
    "lines": [
     {
-     "speaker": "Sara",
+     "speaker": "Negar",
      "nl": "Wat staat er in de krant over vrijdag?"
     },
     {
@@ -1768,7 +1768,7 @@
      "nl": "___"
     },
     {
-     "speaker": "Sara",
+     "speaker": "Negar",
      "nl": "Dan blijf ik thuis."
     }
    ],

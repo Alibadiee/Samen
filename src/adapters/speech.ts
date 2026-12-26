@@ -11,11 +11,20 @@ import { levenshtein } from '../learn/checker';
 export type VoiceGender = 'female' | 'male';
 type Fetch = typeof fetch;
 
+export interface SpeakOptions {
+  voice?: VoiceGender;
+  rate?: number;
+  speaker?: string;
+}
+
 export interface TtsAdapter {
   readonly name: 'webspeech' | 'azure' | 'openai' | 'silent';
   available(): boolean;
-  speak(text: string, opts?: { voice?: VoiceGender; rate?: number }): Promise<void>;
+  /** `speaker` is the character's name, used to pick that character's own recorded voice. */
+  speak(text: string, opts?: SpeakOptions): Promise<void>;
   stop(): void;
+  /** Fetch recordings ahead of time so they play at once and work offline. */
+  prepare?(lines: { text: string; voice?: VoiceGender; speaker?: string; slow?: boolean }[]): Promise<void>;
 }
 
 export interface WordScore {
@@ -135,6 +144,7 @@ export interface AudioPlayer {
 
 export function browserAudioPlayer(): AudioPlayer {
   let current: HTMLAudioElement | undefined;
+  let finish: (() => void) | undefined;
   return {
     play(blob, rate) {
       this.stop();
@@ -143,17 +153,21 @@ export function browserAudioPlayer(): AudioPlayer {
       a.playbackRate = rate;
       current = a;
       return new Promise((resolve, reject) => {
-        a.onended = () => {
+        // Stopping counts as finished, so a waiting button or conversation is released.
+        finish = () => {
           URL.revokeObjectURL(url);
           resolve();
         };
+        a.onended = finish;
         a.onerror = () => reject(new SpeechError('Could not play the audio.', 'unsupported'));
-        a.play().catch(reject);
+        a.play().catch((e: Error) => (e.name === 'AbortError' ? resolve() : reject(e)));
       });
     },
     stop() {
       current?.pause();
       current = undefined;
+      finish?.();
+      finish = undefined;
     },
   };
 }
@@ -178,6 +192,17 @@ class BlobCache {
 
 // ---------- Web Speech ----------
 
+const FEMALE = /female|fenna|colette|claire|ellen|dena|hanna|anna|lotte/i;
+const MALE = /\bmale\b|maarten|xander|frank|arnaud|ruben/i;
+
+/** How good a Dutch voice is likely to sound: natural (online) voices first, Netherlands before Belgium, then the asked gender. */
+export function voiceScore(v: Pick<SpeechSynthesisVoice, 'name' | 'lang'>, want: VoiceGender): number {
+  const quality = /natural|neural|online/i.test(v.name) ? 100 : /premium|enhanced|verbeterd/i.test(v.name) ? 60 : /google/i.test(v.name) ? 40 : 0;
+  const region = /^nl[-_]NL/i.test(v.lang) ? 50 : 0;
+  const is = FEMALE.test(v.name) ? 'female' : MALE.test(v.name) ? 'male' : null;
+  return quality + region + (is === null ? 0 : is === want ? 20 : -20);
+}
+
 export class WebSpeechTts implements TtsAdapter {
   readonly name = 'webspeech' as const;
   constructor(private readonly synth: SpeechSynthesis | undefined = typeof speechSynthesis === 'undefined' ? undefined : speechSynthesis) {}
@@ -190,18 +215,28 @@ export class WebSpeechTts implements TtsAdapter {
     return this.voices().length > 0;
   }
 
-  speak(text: string, opts: { voice?: VoiceGender; rate?: number } = {}): Promise<void> {
+  /** Browsers load their voice list in the background; give it a moment the first time. */
+  private async loaded(): Promise<SpeechSynthesisVoice[]> {
+    const s = this.synth;
+    if (s && !s.getVoices().length && typeof s.addEventListener === 'function') {
+      await new Promise<void>((resolve) => {
+        const t = setTimeout(resolve, 1000);
+        s.addEventListener('voiceschanged', () => (clearTimeout(t), resolve()), { once: true });
+      });
+    }
+    return this.voices();
+  }
+
+  async speak(text: string, opts: SpeakOptions = {}): Promise<void> {
     const synth = this.synth;
-    const voices = this.voices();
-    if (!synth || !voices.length) return Promise.reject(new SpeechError('No Dutch voice in this browser. Install one or add a speech key in Settings.', 'unsupported'));
-    const nl = voices.filter((v) => /nl-NL/i.test(v.lang));
-    const pool = nl.length ? nl : voices;
-    const female = /female|fenna|colette|xander|claire|ellen|anna/i;
-    const pick = opts.voice === 'male' ? pool.find((v) => !female.test(v.name)) : pool.find((v) => female.test(v.name));
+    const voices = await this.loaded();
+    if (!synth || !voices.length) throw new SpeechError('No Dutch voice in this browser. Try Microsoft Edge, or add a speech key in Settings.', 'unsupported');
+    const want = opts.voice ?? 'female';
+    const best = voices.reduce((a, b) => (voiceScore(b, want) > voiceScore(a, want) ? b : a));
     synth.cancel();
     const u = new SpeechSynthesisUtterance(text);
     u.lang = 'nl-NL';
-    u.voice = pick ?? pool[0]!;
+    u.voice = best;
     u.rate = opts.rate ?? 1;
     return new Promise((resolve, reject) => {
       u.onend = () => resolve();
@@ -321,7 +356,7 @@ export class AzureTts implements TtsAdapter {
     return blob;
   }
 
-  async speak(text: string, opts: { voice?: VoiceGender; rate?: number } = {}): Promise<void> {
+  async speak(text: string, opts: SpeakOptions = {}): Promise<void> {
     await this.player.play(await this.synth(text, opts.voice), opts.rate ?? 1);
   }
 
@@ -442,7 +477,7 @@ export class OpenAiTts implements TtsAdapter {
     return blob;
   }
 
-  async speak(text: string, opts: { voice?: VoiceGender; rate?: number } = {}): Promise<void> {
+  async speak(text: string, opts: SpeakOptions = {}): Promise<void> {
     await this.player.play(await this.synth(text, opts.voice), opts.rate ?? 1);
   }
 

@@ -4,14 +4,14 @@ import { addLearner, doWordCards, watchErrors } from './fixtures';
 test('first run: add a learner, visit every section, and come back after a reload', async ({ page }) => {
   const errors = watchErrors(page);
   await addLearner(page, 'Ali');
-  await expect(page.getByText('Find your starting point')).toBeVisible();
+  await expect(page.getByText('Find my house')).toBeVisible();
   const sections: [string, RegExp][] = [
-    ['Course map', /Meeting people/],
-    ['Trouble spots', /Trouble spots|nothing to fix|No trouble/i],
-    ['Play together', /Co-op games/],
-    ['Where am I?', /B1/],
+    ['Our street', /Meeting people/],
+    ['Words', /words in the houses/],
+    ['Play together', /One laptop/],
+    ['Progress', /B1/],
     ['Settings', /Learner: Ali/],
-    ['Today', /Hoi Ali!/],
+    ['Tonight', /Hoi Ali!/],
   ];
   for (const [nav, expected] of sections) {
     await page.getByRole('navigation').getByRole('button', { name: nav }).click();
@@ -25,7 +25,7 @@ test('first run: add a learner, visit every section, and come back after a reloa
 
 test('tonight’s session: new words are learned, XP is earned and kept after a reload', async ({ page }) => {
   const errors = watchErrors(page);
-  await addLearner(page, 'Sara');
+  await addLearner(page, 'Negar');
   await page.getByRole('button', { name: 'Start tonight’s session' }).click();
   const n = await doWordCards(page);
   expect(n).toBeGreaterThan(5);
@@ -37,14 +37,14 @@ test('tonight’s session: new words are learned, XP is earned and kept after a 
   await page.reload();
   await expect(page.locator('.nav .who')).toContainText(`${xp} XP`);
   // The streak started today.
-  await expect(page.getByRole('main')).toContainText('🔥 1');
+  await expect(page.getByRole('main')).toContainText('You: 1 day in a row');
   expect(errors).toEqual([]);
 });
 
 test('placement test: thirty items without feedback, then a saved starting point', async ({ page }) => {
   const errors = watchErrors(page);
   await addLearner(page, 'Ali');
-  await page.getByRole('button', { name: 'Take the test' }).click();
+  await page.getByRole('button', { name: /Find my house/ }).click();
   await page.getByRole('button', { name: 'Start' }).click();
   for (let i = 0; i < 40; i++) {
     if (await page.getByRole('heading', { name: 'Your starting point' }).isVisible()) break;
