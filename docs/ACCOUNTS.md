@@ -12,15 +12,16 @@ Supabase dashboard > **SQL Editor** > **New query** > paste all of [`supabase/ac
 ## 2. Create the Google sign-in
 In <https://console.cloud.google.com>, in any project (a new one named "Samen" is fine):
 1. **Google Auth Platform** > **Get started**: app name *Samen*, your email, audience **External**.
-2. **Audience** > **Publish app**, so that people other than you can sign in. Samen asks only for name and email address.
+2. **Branding**: home page `YOUR-ADDRESS/`, privacy policy `YOUR-ADDRESS/privacy`, **Save**. Then **Audience** > **Publish
+   app**, so that people other than you can sign in. Until it is published, only the people under *Test users* can.
 3. **Clients** > **Create client** > type **Web application**:
    - Authorised JavaScript origins: `YOUR-ADDRESS`
    - Authorised redirect URIs: `YOUR-ADDRESS/` (the same address **with** a slash at the end)
-4. Copy the **Client ID** (ends in `.apps.googleusercontent.com`) and the **Client secret**.
+4. Copy the **Client ID** (ends in `.apps.googleusercontent.com`). Samen does not need the Client secret.
 
 ## 3. Switch it on in Supabase
-**Authentication** > **Sign In / Providers** > **Google** > enable, paste the Client ID and the Client secret, **Save**.
-The secret goes only here. Never put it in Samen, Cloudflare or a chat.
+**Authentication** > **Sign In / Providers** > **Google** > enable, paste the Client ID, leave the Client secret empty,
+**Save**.
 
 ## 4. Tell Samen about it
 Three values, all public by design: the Supabase **Project URL**, the **publishable key**, and the Google **Client ID**.

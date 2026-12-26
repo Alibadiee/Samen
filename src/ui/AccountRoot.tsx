@@ -310,7 +310,7 @@ export function AccountRoot({ deps, google, invite }: { deps: AccountDeps; googl
             <GoogleMark />
             Continue with Google
           </button>
-          <p className="small muted">Your progress is saved to your own account, on every laptop and phone where you sign in. Samen sees only your name and email address.</p>
+          <p className="small muted">Your progress is saved to your own account, on every laptop and phone where you sign in. Samen gets only your name, email address and profile picture. <a href="/privacy.html">Privacy</a></p>
           {stage.olderHere && (
             <>
               <p>The progress already on this computer comes along: after signing in, Samen asks which learner is you.</p>
