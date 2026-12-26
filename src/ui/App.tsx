@@ -7,6 +7,7 @@ import { Learning } from '../app/learning';
 import type { SamenService } from '../app/service';
 import { UNITS } from '../content/load';
 import { Notice } from './components/bits';
+import { GameInvite } from './components/GameInvite';
 import { AppContext, type AppCtx, type Route } from './context';
 import type { ConnectInvite } from '../sync/connect';
 import { ConnectScreen } from './screens/ConnectScreen';
@@ -153,6 +154,7 @@ export function Shell({ service, profileId, storage, welcome, onSwitch }: { serv
           {notes.map((t) => (
             <Notice key={t} text={t} onClose={() => setNotes((n) => n.filter((x) => x !== t))} />
           ))}
+          {signedIn && route.name !== 'home' && route.name !== 'coop' && <GameInvite />}
           <Screen route={route} signedIn={signedIn} />
         </main>
       </div>

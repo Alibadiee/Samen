@@ -179,9 +179,16 @@ test('invite by link, share the street, and play without codes, live and later',
 
   // Ali starts; Negar sees it on her phone's first screen and joins with one tap.
   await expect(a.page.getByText(/Your partner · in Samen now/)).toBeVisible({ timeout: 15_000 });
+  await expect(a.page.getByText('In Samen now: you, Negar')).toBeVisible();
   await shot(a.page, 'friends');
-  await a.page.getByRole('button', { name: 'Play with Negar' }).click();
+  await a.page.getByRole('button', { name: 'Play with Negar now' }).click();
   await expect(a.page.getByText(/sees your game when they open Samen/)).toBeVisible();
+  // The invitation also reaches her outside the play screen.
+  await n.page.getByRole('button', { name: 'Words' }).click();
+  await expect(n.page.getByText('Ali wants to play Word duel')).toBeVisible({ timeout: 20_000 });
+  await shot(n.page, 'invite-phone');
+  await n.page.getByRole('button', { name: 'Later' }).click();
+  await expect(n.page.getByText('Ali wants to play Word duel')).toBeHidden();
   await n.page.getByRole('button', { name: 'Tonight' }).click();
   await n.page.getByRole('button', { name: 'Join Ali' }).click();
   await expect(a.page.getByText(/Negar 0\/10/)).toBeVisible({ timeout: 15_000 });
@@ -201,6 +208,12 @@ test('invite by link, share the street, and play without codes, live and later',
   await playAll(n.page);
   await expect(n.page.getByText(/Ali: \d+ points|Negar: \d+ points/).first()).toBeVisible({ timeout: 15_000 });
   await expect(a.page.getByRole('heading', { name: 'Last games' })).toBeVisible({ timeout: 15_000 });
+  // Alone, the same games work without anyone else.
+  await a.page.getByRole('button', { name: 'Play alone' }).click();
+  await playAll(a.page);
+  await expect(a.page.getByRole('heading', { name: '0 of 10 right' })).toBeVisible();
+  await a.page.getByRole('button', { name: 'Done' }).click();
+  await expect(a.page.getByRole('heading', { name: 'Play together' })).toBeVisible();
   await a.page.getByRole('button', { name: 'Settings' }).click();
   await a.page.getByRole('button', { name: 'Sync now' }).click();
   await expect(a.page.locator('.nav .who')).not.toContainText('· 0 XP');

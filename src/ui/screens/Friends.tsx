@@ -7,7 +7,7 @@ import { useApp } from '../context';
 import { Portrait } from '../street/Portrait';
 import { useFriends } from '../useFriends';
 import { useLive } from '../useService';
-import { Results, RoleplayTogether, SameLaptop, TwoLaptops, type PlayChannel, type Player } from './Coop';
+import { Results, RoleplayTogether, SameLaptop, Solo, SoloResults, TwoLaptops, type PlayChannel, type Player } from './Coop';
 
 const ITEMS = 10;
 
@@ -83,6 +83,7 @@ function PersonCard({ p, hasPartner, canPlayApart, onPlay, onPlayHere, onChanged
           <h3>{p.name}</h3>
           <p className="small muted">
             {p.partner ? 'Your partner · ' : ''}
+            {p.online && <span className="dot" aria-hidden="true" />}
             {p.online ? 'in Samen now' : 'not in Samen now'} · house {p.unit}
           </p>
         </div>
@@ -90,13 +91,14 @@ function PersonCard({ p, hasPartner, canPlayApart, onPlay, onPlayHere, onChanged
       <div className="row">
         {canPlayApart && (
           <button type="button" className="primary" onClick={onPlay}>
-            Play with {p.name}
+            {p.online ? `Play with ${p.name} now` : `Send ${p.name} a game`}
           </button>
         )}
         <button type="button" className={canPlayApart ? '' : 'primary'} onClick={onPlayHere}>
           Play on this device
         </button>
       </div>
+      {canPlayApart && !p.online && <p className="small muted">You play your half now. {p.name} plays the other half within 48 hours.</p>}
       {!p.partner && p.askedByThem && (
         <div className="card soft stack">
           <p>
@@ -155,9 +157,29 @@ function outcome(g: Game): string {
   return COOP_INFO[g.meta.mode].team ? `team score ${s.team}` : `you ${s.mine}, ${g.friendName} ${s.partner}`;
 }
 
+/** Who is in Samen at this moment. */
+function HereNow({ people }: { people: Person[] | null }) {
+  if (!people?.length) return null;
+  const here = people.filter((p) => p.online).map((p) => p.name);
+  return (
+    <p className="here-now" role="status">
+      {here.length > 0 ? (
+        <>
+          <span className="dot" aria-hidden="true" />
+          <strong>In Samen now:</strong> you, {here.join(', ')}
+        </>
+      ) : (
+        <>No friends are in Samen right now. You can play on your own, or start a game that a friend finishes later.</>
+      )}
+    </p>
+  );
+}
+
 type Stage =
   | { name: 'pick' }
   | { name: 'apart'; game: Game; initial: CoopAnswer[] }
+  | { name: 'solo'; set: CoopSet }
+  | { name: 'soloResults'; answers: CoopAnswer[] }
   | { name: 'here'; friend: Person; set: CoopSet; meta: GameMeta }
   | { name: 'results'; mode: CoopMode; players: Player[]; answers: CoopAnswer[][] };
 
@@ -216,6 +238,43 @@ export function Friends({ join }: { join?: string }) {
       <section>
         {xp !== null && <XpBurst amount={xp} onDone={() => setXp(null)} />}
         <Results mode={stage.mode} players={stage.players} answers={stage.answers} onDone={back} />
+      </section>
+    );
+  }
+
+  const startSolo = () => {
+    setXp(null);
+    setStage({ name: 'solo', set: makeCoopSet(mode, learning.units, reach(st, learning.units), crypto.randomUUID(), ITEMS) });
+  };
+
+  if (stage.name === 'solo') {
+    const { set } = stage;
+    return (
+      <section className="runner stack">
+        <div className="runner-top">
+          <button type="button" onClick={back}>
+            Stop the game
+          </button>
+        </div>
+        <Solo
+          key={set.seed}
+          set={set}
+          me={me}
+          onFinish={(answers) => {
+            setStage({ name: 'soloResults', answers });
+            const right = answers.filter((a) => a.correct).length;
+            if (right > 0) learning.soloResult(profileId, set.mode, right).then(setXp, (e: Error) => notice(e.message));
+          }}
+        />
+      </section>
+    );
+  }
+
+  if (stage.name === 'soloResults') {
+    return (
+      <section>
+        {xp !== null && <XpBurst amount={xp} onDone={() => setXp(null)} />}
+        <SoloResults me={me} answers={stage.answers} onAgain={startSolo} onDone={back} />
       </section>
     );
   }
@@ -301,6 +360,7 @@ export function Friends({ join }: { join?: string }) {
   return (
     <section className="stack">
       <h1>Play together</h1>
+      <HereNow people={people} />
       {error && <p role="alert" className="feedback bad">{error}</p>}
       {unfinished.map((g) => {
         const mineDone = g.mine?.done;
@@ -333,14 +393,26 @@ export function Friends({ join }: { join?: string }) {
         ))}
       </div>
       <h2>With whom?</h2>
-      {mode === 'roleplay' && <p className="small muted">Roleplay is for sitting together, on one device.</p>}
+      {mode === 'roleplay' ? (
+        <p className="small muted">Roleplay is for sitting together, on one device.</p>
+      ) : (
+        <div className="card between">
+          <div>
+            <strong>On your own</strong>
+            <p className="small muted">{ITEMS} questions, 1 XP for each right answer.</p>
+          </div>
+          <button type="button" onClick={startSolo}>
+            Play alone
+          </button>
+        </div>
+      )}
       {people === null ? (
         <p>Loading…</p>
       ) : people.length === 0 ? (
         <p>Nobody here yet. Invite someone below, and their name appears here once they sign in.</p>
       ) : (
         <ul className="friends">
-          {people.map((p) => (
+          {[...people].sort((x, y) => Number(y.online) - Number(x.online)).map((p) => (
             <PersonCard key={p.id} p={p} hasPartner={hasPartner} canPlayApart={mode !== 'roleplay'} onPlay={() => void start(p)} onPlayHere={() => startHere(p)} onChanged={refresh} />
           ))}
         </ul>

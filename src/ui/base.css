@@ -444,3 +444,6 @@ td, th { padding: 0.4rem 0.5rem; border-bottom: 1px solid var(--line); text-alig
 .google:hover { background: #f4f6fa; }
 .friends { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 20rem), 1fr)); gap: 1rem; }
 .friends h3, .friends p { margin: 0; }
+.here-now { margin: 0; }
+.dot { display: inline-block; width: 0.65rem; height: 0.65rem; margin-right: 0.45rem; border-radius: 50%; background: var(--good); }
+.game-invite { margin-bottom: 1rem; }

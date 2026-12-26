@@ -100,6 +100,55 @@ export function Results({ mode, players, answers, onDone }: { mode: CoopMode; pl
   );
 }
 
+/** Playing alone: the same items, against your own score. */
+export function Solo({ set, me, onFinish }: { set: CoopSet; me: Player; onFinish: (answers: CoopAnswer[]) => void }) {
+  const [answers, setAnswers] = useState<CoopAnswer[]>([]);
+  const k = answers.length;
+  const item = set.items[k];
+  if (!item) return null;
+  return (
+    <div className="stack">
+      <div className="between small muted">
+        <span>{COOP_INFO[set.mode].title}, on your own</span>
+        <span>
+          {k + 1} / {set.items.length}
+        </span>
+      </div>
+      <Race riders={[{ name: me.name, done: answers.filter((a) => a.correct).length, of: set.items.length }]} />
+      <div key={k} className="step">
+        <ItemPlayer
+          item={item}
+          onAnswer={(correct, ms) => {
+            const next = [...answers, { itemId: item.id, correct, ms }];
+            if (next.length >= set.items.length) onFinish(next);
+            else setAnswers(next);
+          }}
+        />
+      </div>
+    </div>
+  );
+}
+
+export function SoloResults({ me, answers, onAgain, onDone }: { me: Player; answers: CoopAnswer[]; onAgain: () => void; onDone: () => void }) {
+  const right = answers.filter((a) => a.correct).length;
+  return (
+    <div className="center stack finish">
+      <h1>
+        {right} of {answers.length} right
+      </h1>
+      <Race riders={[{ name: me.name, done: right, of: Math.max(1, answers.length) }]} />
+      <div className="row">
+        <button type="button" className="primary big" onClick={onAgain}>
+          Play again
+        </button>
+        <button type="button" onClick={onDone}>
+          Done
+        </button>
+      </div>
+    </div>
+  );
+}
+
 /** One laptop: take turns. */
 export function SameLaptop({ set, players, onFinish }: { set: CoopSet; players: Player[]; onFinish: (answers: CoopAnswer[][]) => void }) {
   const duel = !COOP_INFO[set.mode].team;

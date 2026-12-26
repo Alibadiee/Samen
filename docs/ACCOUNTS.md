@@ -56,7 +56,7 @@ in Supabase, is only read. Practice done later without an account on that laptop
 - **Settings** > **Your account**: switch account, sign out on all devices, or delete the account. Signing out removes the
   account's data from that device; practice that was not sent yet is kept for the next sign-in.
 - Keys for Claude and voices stay on each device and are kept apart per account.
-- Unfinished games end after 48 hours.
+- **Play together** shows which friends are in Samen now. You can play with them, send a game to someone who is away, or play alone (1 XP for each right answer). Unfinished games end after 48 hours.
 
 | What you see | What to do |
 | --- | --- |
