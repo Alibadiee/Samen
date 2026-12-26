@@ -19,7 +19,7 @@ export default defineConfig({
     {
       command: 'npx vite build && npx vite preview --port 4179 --strictPort',
       url: 'http://localhost:4179',
-      env: { VITE_SUPABASE_URL: '', VITE_SUPABASE_KEY: '', VITE_GOOGLE_CLIENT_ID: '' },
+      env: { VITE_SUPABASE_URL: '', VITE_SUPABASE_KEY: '' },
       reuseExistingServer: !process.env.CI,
       timeout: 120_000,
     },
@@ -27,7 +27,7 @@ export default defineConfig({
       // The same app with accounts switched on (e2e/accounts.spec.ts).
       command: 'npx vite build --outDir dist-accounts && npx vite preview --outDir dist-accounts --port 4180 --strictPort --bypass-lock',
       url: 'http://localhost:4180',
-      env: { VITE_SUPABASE_URL: 'https://e2etest.supabase.co', VITE_SUPABASE_KEY: 'sb_publishable_test', VITE_GOOGLE_CLIENT_ID: 'e2e.apps.googleusercontent.com' },
+      env: { VITE_SUPABASE_URL: 'https://e2etest.supabase.co', VITE_SUPABASE_KEY: 'sb_publishable_test' },
       reuseExistingServer: !process.env.CI,
       timeout: 120_000,
     },

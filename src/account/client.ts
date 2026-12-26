@@ -1,17 +1,33 @@
 import type { CoopAnswer, CoopMode } from '../learn/coop';
 import { assertPath, RelayAuthError, RelayError, type Relay, type RelayFile } from '../sync/relay';
 import type { Auth, FetchLike } from './auth';
+import { knownMessage, OLD_SETUP } from './messages';
 import type { StreetCard } from './street';
 
 export interface Me {
   member: boolean;
   profileId?: string | null;
   name?: string;
+  /** May manage everyone's accounts. */
+  admin?: boolean;
   /** Learners on a shared laptop that belong to someone else's account. */
   taken?: string[];
 }
 
 export type JoinResult = { ok: true; friend?: string } | { ok: false; reason: 'invite' | 'own-invite' | 'code' | 'uninvited' };
+
+/** One account, as the person who manages Samen sees it. */
+export interface AccountRow {
+  id: string;
+  username: string | null;
+  name: string;
+  admin: boolean;
+  me: boolean;
+  created: number;
+  /** Has opened Samen and chosen a learner. */
+  started: boolean;
+  lastSeen: number;
+}
 
 export interface Person {
   id: string;
@@ -53,19 +69,6 @@ export interface Game {
   /** This person has collected the result. */
   seen: boolean;
 }
-
-const MESSAGES: Record<string, string> = {
-  'samen:too-large': 'A sync file is too large.',
-  'samen:account-full': 'Your online storage is full. Your progress is still saved on this device.',
-  'samen:invalid-path': 'Invalid sync file name.',
-  'samen:not-member': 'This account has not joined Samen yet.',
-  'samen:profile-taken': 'That learner already belongs to another account.',
-  'samen:profile-set': 'This account already has a learner.',
-  'samen:not-friends': 'You are not connected any more.',
-  'samen:has-partner': 'One of you already has a partner.',
-  'samen:no-game': 'That game is over or was taken back.',
-  'samen:too-many-games': 'There are already ten open games between you. Finish one first.',
-};
 
 /** Everything the app asks of the server for a signed-in person (supabase/accounts.sql). Also the sync engine's storage. */
 export class AccountClient implements Relay {
@@ -121,10 +124,10 @@ export class AccountClient implements Relay {
     }
     if (res.ok) return body as T;
     const message = String((body as { message?: string } | null)?.message ?? '');
-    const known = Object.keys(MESSAGES).find((k) => message.includes(k));
-    if (known) throw new RelayError(MESSAGES[known]!, false);
+    const known = knownMessage(message);
+    if (known) throw new RelayError(known, false);
     if (res.status === 401 || message.includes('samen:signed-out') || /JWT/i.test(message)) throw new ExpiredError();
-    if (res.status === 404 || text.includes('PGRST202')) throw new RelayError('The Supabase project needs the newest setup. Run supabase/accounts.sql in its SQL Editor.', false);
+    if (res.status === 404 || text.includes('PGRST202')) throw new RelayError(OLD_SETUP, false);
     throw new RelayError(`Server error (HTTP ${res.status})${message ? `: ${message}` : ''}`, res.status >= 500 || res.status === 429);
   }
 
@@ -133,6 +136,17 @@ export class AccountClient implements Relay {
   join = (name: string, by: { invite?: string; code?: string } = {}) => this.call<JoinResult>('acct_join', { p_name: name, p_invite: by.invite ?? null, p_code: by.code ?? null });
   setProfile = async (profileId: string) => void (await this.call('acct_set_profile', { p_profile: profileId }));
   deleteMe = async () => void (await this.call('acct_delete_me'));
+
+  changeLogin = async (current: string, username: string, password?: string) =>
+    void (await this.call('acct_change_login', { p_current: current, p_username: username, p_password: password || null }, 0));
+
+  // Managing accounts (admins only)
+  accounts = () => this.call<AccountRow[]>('acct_admin_people');
+  addAccount = async (name: string, username: string, password: string) =>
+    void (await this.call('acct_admin_add', { p_name: name, p_username: username, p_password: password }, 0));
+  editAccount = async (id: string, username: string, password?: string) =>
+    void (await this.call('acct_admin_edit', { p_id: id, p_username: username, p_password: password || null }, 0));
+  deleteAccount = async (id: string) => void (await this.call('acct_admin_delete', { p_id: id }, 0));
 
   // Storage for the sync engine
   async ping() {

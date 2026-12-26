@@ -1,5 +1,5 @@
 import { useCallback, useEffect, useMemo, useRef, useState, type ReactNode } from 'react';
-import type { Auth, GoogleReturn } from '../account/auth';
+import type { Auth } from '../account/auth';
 import type { AccountClient } from '../account/client';
 import { AccountHub, scopedStorage } from '../account/hub';
 import { moveHistory } from '../account/move';
@@ -11,6 +11,7 @@ import { RelayError } from '../sync/relay';
 import type { ConnectInvite } from '../sync/connect';
 import { AccountContext, type AccountActions } from './accountContext';
 import { App, Shell } from './App';
+import { PasswordField, UsernameField } from './components/LoginFields';
 import { House, isWinter, Rider, riderLook, Scene, Tree } from './street/Scene';
 import { Portrait } from './street/Portrait';
 import { ServiceContext } from './useService';
@@ -24,9 +25,6 @@ export interface AccountDeps {
   openAccount: (userId: string, hub: AccountHub) => Promise<SamenService>;
   /** Close one of the above; `erase` also removes its data from this device. */
   close: (s: SamenService, erase?: boolean) => Promise<void>;
-  goTo: (url: string) => void;
-  /** Samen's own address, as registered with Google. */
-  home: string;
 }
 
 const JOIN = 'samen.join';
@@ -38,12 +36,14 @@ function newLearner(storage: ListableStorage, profileId: string): string | null 
 }
 const movedKey = (profileId: string) => `samen.moved.${profileId}`;
 
-/** An invite link waits here while its owner is away at Google. */
+/** An invite link waits here until its receiver has an account or is signed in. */
 export function rememberInvite(storage: ListableStorage, hash: string): boolean {
   const secret = /^#join=([0-9a-f]{32})$/.exec(hash)?.[1];
   if (secret) storage.setItem(JOIN, secret);
   return !!secret;
 }
+
+const connected = (friend: string) => `You and ${friend} are connected. Find ${friend} under Play together.`;
 
 interface OlderLearner {
   profileId: string;
@@ -54,8 +54,7 @@ interface OlderLearner {
 
 type Stage =
   | { name: 'busy'; text: string }
-  | { name: 'signIn'; error?: string; olderHere: boolean; invited: boolean }
-  | { name: 'notInvited'; reason: string | null }
+  | { name: 'signIn'; error?: string; olderHere: boolean; invited: boolean; code?: string }
   | { name: 'whichOne'; learners: OlderLearner[] }
   | { name: 'stillAway' }
   | { name: 'trouble'; error: string }
@@ -65,7 +64,8 @@ type Stage =
 const REASONS: Record<string, string> = {
   invite: 'This invite link was already used or is more than 14 days old. Ask your friend for a new one.',
   'own-invite': 'That is your own invite link. Send it to a friend.',
-  code: 'That sync code is not right.',
+  code: 'This computer’s older connection is no longer valid. Ask for an invite link.',
+  uninvited: 'You need an invite link to make an account.',
 };
 
 function Frame({ children }: { children: ReactNode }) {
@@ -88,7 +88,7 @@ function Frame({ children }: { children: ReactNode }) {
 }
 
 /** Samen with accounts: signs people in, brings older progress along, and opens the app. */
-export function AccountRoot({ deps, google, invite }: { deps: AccountDeps; google: GoogleReturn | null; invite?: ConnectInvite | 'broken' | null }) {
+export function AccountRoot({ deps, invite }: { deps: AccountDeps; invite?: ConnectInvite | 'broken' | null }) {
   const { auth, client, storage } = deps;
   const [stage, setStage] = useState<Stage>({ name: 'busy', text: 'Loading…' });
   const older = useRef<SamenService | null>(null);
@@ -150,14 +150,16 @@ export function AccountRoot({ deps, google, invite }: { deps: AccountDeps; googl
   const signInStage = useCallback(
     async (error?: string) => {
       const from = await openOlder();
-      setStage({ name: 'signIn', olderHere: !!from && (await from.profiles()).length > 0, invited: !!storage.getItem(JOIN), ...(error && { error }) });
+      // A laptop that shared the older storage may make accounts without an invite.
+      const code = (await from?.store.getMeta('relay'))?.code;
+      setStage({ name: 'signIn', olderHere: !!from && (await from.profiles()).length > 0, invited: !!storage.getItem(JOIN), ...(code && { code }), ...(error && { error }) });
     },
     [openOlder, storage],
   );
 
   /** Everything after signing in. Safe to start again at any point. */
   const enter = useCallback(
-    async (typedCode?: string) => {
+    async (greeting?: string) => {
       const session = auth.session;
       const secret = storage.getItem(JOIN);
       if (!session || (session.ended && (!session.profileId || secret))) return signInStage();
@@ -174,24 +176,17 @@ export function AccountRoot({ deps, google, invite }: { deps: AccountDeps; googl
           return await openApp(session.profileId);
         }
         setStage({ name: 'busy', text: 'Opening your account…' });
-        let welcome: string | undefined;
+        let welcome = greeting;
         if (secret) {
           const r = await client.join(session.user.name, { invite: secret });
           storage.removeItem(JOIN);
-          if (r.ok && r.friend) welcome = `You and ${r.friend} are connected. Find ${r.friend} under Play together.`;
-          if (!r.ok) {
-            const me = await client.me();
-            if (!me.member) return setStage({ name: 'notInvited', reason: REASONS[r.reason] ?? null });
-            welcome = REASONS[r.reason];
-          }
+          if (r.ok && r.friend) welcome = connected(r.friend);
+          if (!r.ok) welcome = REASONS[r.reason];
         }
-        let me = await client.me();
+        const me = await client.me();
         if (!me.member) {
-          const from = await openOlder();
-          const code = typedCode ?? (await from?.store.getMeta('relay'))?.code;
-          const r = await client.join(session.user.name, code ? { code } : {});
-          if (!r.ok) return setStage({ name: 'notInvited', reason: typedCode ? (REASONS[r.reason] ?? null) : null });
-          me = await client.me();
+          await auth.signOut();
+          return signInStage('This account is not in Samen any more.');
         }
         if (me.profileId) {
           await bringAlong(me.profileId);
@@ -216,23 +211,13 @@ export function AccountRoot({ deps, google, invite }: { deps: AccountDeps; googl
     [auth, bringAlong, client, openApp, openOlder, signInStage, storage],
   );
 
-  // Once, also in React's strict mode: Google's answer can be used only one time.
+  // Once, also in React's strict mode.
   const started = useRef(false);
   useEffect(() => {
     if (started.current) return;
     started.current = true;
-    void (async () => {
-      if (google) {
-        setStage({ name: 'busy', text: 'Signing you in…' });
-        try {
-          await auth.finishGoogle(google);
-        } catch (e) {
-          if (!auth.session) return signInStage((e as Error).message);
-        }
-      }
-      await enter();
-    })();
-  }, [auth, enter, google, signInStage]);
+    void enter();
+  }, [enter]);
 
   const service = stage.name === 'ready' ? stage.service : null;
   useEffect(() => {
@@ -243,12 +228,35 @@ export function AccountRoot({ deps, google, invite }: { deps: AccountDeps; googl
     return () => document.removeEventListener('visibilitychange', sync);
   }, [service]);
 
-  const toGoogle = useCallback(async () => deps.goTo(await auth.googleUrl(deps.home)), [auth, deps]);
+  const signIn = async (username: string, password: string) => {
+    await auth.signIn(username, password);
+    await enter();
+  };
+  const register = async (username: string, password: string, code?: string) => {
+    const secret = storage.getItem(JOIN);
+    const r = await auth.register(username, password, secret ? { invite: secret } : { ...(code && { code }) });
+    if (!r.ok) throw new Error(REASONS[r.reason]);
+    storage.removeItem(JOIN);
+    try {
+      await auth.signIn(username, password);
+    } catch {
+      return signInStage('Your account is ready, but signing in did not work yet. Sign in with your new username and password.');
+    }
+    await enter(r.friend && connected(r.friend));
+  };
   const actions = useMemo<AccountActions | null>(
     () =>
       service && {
-        email: auth.session?.user.email ?? '',
-        signInAgain: toGoogle,
+        username: auth.session?.user.username ?? '',
+        client,
+        signInAgain: async (password) => {
+          await auth.signIn(auth.session!.user.username, password);
+          await service.syncNow();
+        },
+        changeLogin: async (current, username, password) => {
+          await client.changeLogin(current, username, password);
+          auth.rememberUsername(username);
+        },
         signOut: async ({ everywhere, evenIfUnsent } = {}) => {
           await service.syncNow();
           const unsent = await service.store.hasUnsent();
@@ -266,7 +274,7 @@ export function AccountRoot({ deps, google, invite }: { deps: AccountDeps; googl
           await signInStage('Your account and everything in it is deleted.');
         },
       },
-    [auth, client, deps, service, signInStage, toGoogle],
+    [auth, client, deps, service, signInStage],
   );
   const keyStorage = useMemo(() => (service && auth.session ? scopedStorage(storage, auth.session.user.id) : undefined), [auth, service, storage]);
 
@@ -304,13 +312,9 @@ export function AccountRoot({ deps, google, invite }: { deps: AccountDeps; googl
       return (
         <Frame>
           <h1>Welkom bij Samen</h1>
-          <p className="welcome-line">{stage.invited ? 'You are invited to learn Dutch together. Sign in to begin.' : 'Learn Dutch together, one lit window at a time.'}</p>
-          {stage.error && <p role="alert" className="feedback bad">{stage.error}</p>}
-          <button type="button" className="google" onClick={() => void toGoogle()}>
-            <GoogleMark />
-            Continue with Google
-          </button>
-          <p className="small muted">Your progress is saved to your own account, on every laptop and phone where you sign in. Samen gets only your name, email address and profile picture. <a href="/privacy.html">Privacy</a></p>
+          <p className="welcome-line">{stage.invited ? 'You are invited to learn Dutch together.' : 'Learn Dutch together, one lit window at a time.'}</p>
+          <SignIn key={`${stage.invited} ${stage.error}`} error={stage.error} canCreate={stage.invited || !!stage.code} startCreating={stage.invited} onSignIn={signIn} onCreate={(u, p) => register(u, p, stage.code)} />
+          <p className="small muted">Your progress is saved to your own account, on every laptop and phone where you sign in. <a href="/privacy.html">Privacy</a></p>
           {stage.olderHere && (
             <>
               <p>The progress already on this computer comes along: after signing in, Samen asks which learner is you.</p>
@@ -326,12 +330,6 @@ export function AccountRoot({ deps, google, invite }: { deps: AccountDeps; googl
               </button>
             </>
           )}
-        </Frame>
-      );
-    case 'notInvited':
-      return (
-        <Frame>
-          <NotInvited reason={stage.reason} email={auth.session?.user.email ?? ''} onCode={(c) => void enter(c)} onOther={() => void auth.signOut().then(() => signInStage())} />
         </Frame>
       );
     case 'whichOne':
@@ -368,46 +366,46 @@ export function AccountRoot({ deps, google, invite }: { deps: AccountDeps; googl
   }
 }
 
-function GoogleMark() {
+function SignIn(p: { error?: string; canCreate: boolean; startCreating: boolean; onSignIn: (username: string, password: string) => Promise<void>; onCreate: (username: string, password: string) => Promise<void> }) {
+  const [creating, setCreating] = useState(p.startCreating);
+  const [username, setUsername] = useState('');
+  const [password, setPassword] = useState('');
+  const [error, setError] = useState(p.error);
+  const [busy, setBusy] = useState(false);
   return (
-    <svg viewBox="0 0 48 48" width="22" height="22" aria-hidden="true">
-      <path fill="#EA4335" d="M24 9.5c3.5 0 6.7 1.2 9.2 3.6l6.9-6.9C35.9 2.4 30.5 0 24 0 14.6 0 6.5 5.4 2.6 13.2l8 6.2C12.4 13.7 17.7 9.5 24 9.5z" />
-      <path fill="#4285F4" d="M47 24.6c0-1.6-.2-3.1-.4-4.6H24v9h12.9c-.6 3-2.2 5.5-4.8 7.2l7.7 6C44.4 38 47 32 47 24.6z" />
-      <path fill="#FBBC05" d="M10.5 28.6a14.5 14.5 0 0 1 0-9.2l-8-6.2a24 24 0 0 0 0 21.6l8-6.2z" />
-      <path fill="#34A853" d="M24 48c6.5 0 11.9-2.1 15.900-5.800l-7.700-6c-2.200 1.500-4.900 2.300-8.200 2.300-6.300 0-11.600-4.200-13.500-9.900l-8 6.200C6.500 42.600 14.600 48 24 48z" />
-    </svg>
-  );
-}
-
-function NotInvited({ reason, email, onCode, onOther }: { reason: string | null; email: string; onCode: (code: string) => void; onOther: () => void }) {
-  const [code, setCode] = useState('');
-  return (
-    <>
-      <h1>You need an invite</h1>
-      {reason && <p role="alert" className="feedback bad">{reason}</p>}
-      <p>
-        {email} is not in Samen yet. Ask a friend who uses Samen for an invite link: they find it under <strong>Play together</strong>.
-      </p>
-      <p>Already learning with Samen on a laptop? Sign in on that laptop first. After that, this device works too.</p>
-      <button type="button" onClick={onOther}>
-        Use another Google account
+    <form
+      className="card stack sign-in"
+      onSubmit={(e) => {
+        e.preventDefault();
+        setBusy(true);
+        setError(undefined);
+        void (creating ? p.onCreate : p.onSignIn)(username, password)
+          .catch((err: unknown) => setError((err as Error).message))
+          .finally(() => setBusy(false));
+      }}
+    >
+      <h2>{creating ? 'Make your account' : 'Sign in'}</h2>
+      {error && <p role="alert" className="feedback bad">{error}</p>}
+      <UsernameField value={username} onChange={setUsername} hint={creating} />
+      <PasswordField label="Password" value={password} onChange={setPassword} isNew={creating} />
+      <button type="submit" className="primary" disabled={busy}>
+        {creating ? 'Make my account' : 'Sign in'}
       </button>
-      <details>
-        <summary>I have the old sync code</summary>
-        <form
-          onSubmit={(e) => {
-            e.preventDefault();
-            onCode(code.trim());
+      {p.canCreate ? (
+        <button
+          type="button"
+          className="ghost"
+          onClick={() => {
+            setCreating(!creating);
+            setError(undefined);
           }}
         >
-          <label>
-            Sync code
-            <input type="text" value={code} onChange={(e) => setCode(e.target.value)} autoComplete="off" spellCheck={false} required />
-          </label>
-          <button type="submit">Continue</button>
-        </form>
-      </details>
-    </>
+          {creating ? 'I already have an account' : 'I am new, make an account'}
+        </button>
+      ) : (
+        <p className="small muted">New here, or forgot your password? Ask the person who invited you to Samen.</p>
+      )}
+    </form>
   );
 }
 

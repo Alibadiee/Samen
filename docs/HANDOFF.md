@@ -9,8 +9,8 @@ Last updated: 2026-12-21 (all four milestones built; see [READINESS.md](READINES
   CI runs all of it on every push (`.github/workflows/ci.yml`).
 - Sync moved from Google Apps Script to Supabase (ADR 0008).
 - 2026-12-22, upgrade stage 1 and 2: recorded voices (docs/AUDIO.md, recordings not made yet) and connect links (ADR 0009).
-- 2026-12-26, accounts (docs/ACCOUNTS.md, ADR 0010): Google sign-in, private storage per person, moving older progress, friends,
-  partners, games without codes. Off until the three public build values are set. Not yet tried against real Google and Supabase.
+- 2026-12-26, accounts (docs/ACCOUNTS.md, ADR 0010 and 0011): usernames and passwords, managing accounts, private storage per person, moving older progress, friends,
+  partners, games without codes. Off until the two public build values are set.
 - Waiting on Ali: create the Supabase project (docs/SUPABASE-SETUP.md) and choose hosting (docs/SETUP.md, Cloudflare Pages recommended).
 
 ## How to run
@@ -32,7 +32,7 @@ npm run docs:schemas     # regenerate docs/SCHEMAS.md after changing src/core/ev
 | `src/core/` | Events and schemas (`events.ts`, start here), HLC, merge, conflict registers, fold to state, backups, migrations |
 | `src/store/` | IndexedDB (Dexie), device identity, sequence counter |
 | `src/sync/` | Sync engine, `supabaseRelay.ts` (client), fake relay; `supabase/setup.sql` is the database setup |
-| `src/account/` | Accounts: `auth.ts` (Google, session), `client.ts` (server calls), `hub.ts` (friends, games, after each sync), `move.ts` (older progress), `street.ts` (what a partner sees). SQL in `supabase/accounts.sql`; emulator in `tests/account/harness.ts` |
+| `src/account/` | Accounts: `auth.ts` (sign-in, session), `client.ts` (server calls), `hub.ts` (friends, games, after each sync), `move.ts` (older progress), `street.ts` (what a partner sees). SQL in `supabase/accounts.sql`; emulator in `tests/account/harness.ts` |
 | `src/learn/` | SRS (ts-fsrs), session planner, rule checker, placement, readiness, co-op sets and channel |
 | `src/adapters/` | Claude (`anthropicLlm.ts`), offline LLM, speech (Web Speech, Azure, OpenAI), key store, registry |
 | `src/app/` | `service.ts` (data and sync API), `learning.ts` (learning API), `tabLock.ts` (one tab at a time) |

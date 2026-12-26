@@ -21,6 +21,7 @@ export const XP = {
   lesson: (score: number) => 20 + Math.round(10 * score),
   unitTestPassed: 50,
   coop: 15,
+  soloRight: 1,
 } as const;
 
 /**
@@ -141,6 +142,13 @@ export class Learning {
       f.create(profileId, 'coopResult', { sessionId: r.sessionId, mode: r.mode, partnerProfileId: r.partnerProfileId, score: Math.max(0, r.score), partnerScore: Math.max(0, r.partnerScore) }),
       f.create(profileId, 'xpAwarded', { amount: xp, reason: `Co-op ${r.mode}` }),
     ]);
+    return xp;
+  }
+
+  /** XP for a game played alone: one for each right answer. */
+  async soloResult(profileId: string, mode: CoopMode, right: number): Promise<number> {
+    const xp = right * XP.soloRight;
+    await this.awardXp(profileId, xp, `Solo ${mode}`);
     return xp;
   }
 

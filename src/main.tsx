@@ -1,7 +1,7 @@
 import { StrictMode } from 'react';
 import { createRoot } from 'react-dom/client';
 import Dexie from 'dexie';
-import { Auth, readGoogleReturn } from './account/auth';
+import { Auth } from './account/auth';
 import { AccountClient } from './account/client';
 import { accountConfig, type AccountConfig } from './account/config';
 import type { ListableStorage } from './account/places';
@@ -39,9 +39,8 @@ const storage: ListableStorage = {
     }
   },
 };
-// Coming back from Google, or opened from a friend's invite link: also out of the address bar at once.
-let google = readGoogleReturn(location.hash);
-if (google || rememberInvite(storage, location.hash)) history.replaceState(null, '', location.pathname + location.search);
+// Opened from an invite link: also out of the address bar at once.
+if (rememberInvite(storage, location.hash)) history.replaceState(null, '', location.pathname + location.search);
 
 function accountDeps(config: AccountConfig): AccountDeps {
   const auth = new Auth(config, storage);
@@ -62,8 +61,6 @@ function accountDeps(config: AccountConfig): AccountDeps {
       await s.shutdown();
       if (erase) await Dexie.delete(name);
     },
-    goTo: (url) => location.assign(url),
-    home: `${location.origin}/`,
   };
 }
 
@@ -94,7 +91,7 @@ acquireTabLock({
       if (config) {
         root.render(
           <StrictMode>
-            <AccountRoot deps={accountDeps(config)} google={google} invite={invite} />
+            <AccountRoot deps={accountDeps(config)} invite={invite} />
           </StrictMode>,
         );
       } else {
@@ -107,7 +104,6 @@ acquireTabLock({
         );
       }
       invite = null;
-      google = null;
     } catch (err) {
       root.render(<p role="alert">Samen could not open its local database: {(err as Error).message}</p>);
     }
