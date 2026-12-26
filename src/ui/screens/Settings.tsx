@@ -3,6 +3,7 @@ import type { SettingField } from '../../core/events';
 import { useApp } from '../context';
 import { playSound, setSounds, soundsOn } from '../sound';
 import { useLive } from '../useService';
+import { AccountPanel } from './AccountPanel';
 import { BackupPanel } from './BackupPanel';
 import { ConflictCenter } from './ConflictCenter';
 import { KeysPanel } from './KeysPanel';
@@ -70,11 +71,12 @@ function ProfileSettings() {
 }
 
 export function Settings() {
+  const { service } = useApp();
   return (
     <section className="settings">
       <h1>Settings</h1>
       <ProfileSettings />
-      <SyncSettings />
+      {service.account ? <AccountPanel /> : <SyncSettings />}
       <KeysPanel />
       <BackupPanel />
     </section>

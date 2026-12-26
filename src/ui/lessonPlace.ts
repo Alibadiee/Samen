@@ -1,4 +1,4 @@
-/** Where a learner stopped in a lesson, kept on this computer until the lesson is finished. */
+/** Where a learner stopped in a lesson, until it is finished. Signed in, it follows them to other devices (src/account/places.ts). */
 export interface LessonPlace {
   step: number;
   of: number;
@@ -26,8 +26,8 @@ export function readPlace(profileId: string, unitId: string, lessonId: string, o
 
 export function savePlace(profileId: string, unitId: string, lessonId: string, place: LessonPlace | null) {
   try {
-    if (place) localStorage.setItem(key(profileId, unitId, lessonId), JSON.stringify(place));
-    else localStorage.removeItem(key(profileId, unitId, lessonId));
+    // A finished lesson leaves a dated mark, so an older place on another device does not come back.
+    localStorage.setItem(key(profileId, unitId, lessonId), JSON.stringify(place ?? { at: Date.now(), gone: true }));
   } catch {
     // Storage refused: the lesson starts again next time.
   }

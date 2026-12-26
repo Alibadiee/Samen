@@ -6,6 +6,7 @@ import type { LocalStore } from '../store/localStore';
 import { RelayAuthError, RelayError, type Relay, type RelayFile } from './relay';
 
 export const CHUNK_SIZE = 500;
+const MAX_BACKUP_BYTES = 15 * 1024 * 1024;
 const EVENTS_RE = /^profiles\/([0-9a-f-]{36})\/events\/([0-9a-f-]{36})\/(\d{6})\.jsonl$/;
 const SNAPSHOT_RE = /^profiles\/([0-9a-f-]{36})\/snapshots\/([^/]+)\.json$/;
 
@@ -293,7 +294,10 @@ export class SyncEngine {
     if (!all.length) return;
     const now = new Date(this.o.now());
     const backup = await createBackup(all, this.store.deviceId, now);
-    await this.relay.write(`backups/${backupFileName(this.store.deviceId, now)}`, JSON.stringify(backup));
+    const text = JSON.stringify(backup);
+    // Past what one file may hold, the event files are the only online copy; downloading a backup still works.
+    if (byteLength(text) > MAX_BACKUP_BYTES) return this.store.setMeta('lastBackupAt', this.o.now());
+    await this.relay.write(`backups/${backupFileName(this.store.deviceId, now)}`, text);
     report.filesWritten++;
     await this.store.setMeta('lastBackupAt', this.o.now());
     const existing = (await this.relay.list('backups')).sort((a, b) => (a.path < b.path ? 1 : -1));

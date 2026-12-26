@@ -6,3 +6,4 @@ test-results
 *.local
 audio-samples
 *.part
+dist-accounts

@@ -1,3 +1,4 @@
+import type { AccountHub } from '../account/hub';
 import { createBackup, previewImport, readBackup, type ImportPreview } from '../core/backup';
 import type { ConflictField, SettingField, SamenEvent } from '../core/events';
 import { SettingValueSchemas } from '../core/events';
@@ -22,7 +23,12 @@ export interface ServiceOptions {
   /** Build a relay from saved pairing details. Tests inject a fake. */
   relayFactory?: (cfg: SupabaseConfig) => Relay;
   autoSyncMs?: number;
+  /** Signed in: sync with this account instead of the shared storage. */
+  account?: AccountHub;
 }
+
+/** Practising is sent soon after it happens, so another device is up to date when you pick it up. */
+const SEND_AFTER_MS = 20_000;
 
 /**
  * The one object the UI talks to. Wraps the local store, the sync engine and backups,
@@ -38,11 +44,33 @@ export class SamenService {
     readonly store: LocalStore,
     private readonly opts: ServiceOptions,
   ) {
-    store.subscribe(() => this.emit());
+    store.subscribe(() => {
+      this.emit();
+      if (opts.account && opts.autoSyncMs !== 0) this.sendSoon();
+    });
+  }
+
+  /** Set when someone is signed in. */
+  get account(): AccountHub | null {
+    return this.opts.account ?? null;
+  }
+
+  private soon: ReturnType<typeof setTimeout> | null = null;
+  private sendSoon() {
+    if (this.soon) return;
+    this.soon = setTimeout(() => {
+      this.soon = null;
+      void this.syncNow();
+    }, SEND_AFTER_MS);
   }
 
   static async start(dbName = 'samen', opts: ServiceOptions = {}) {
     const s = new SamenService(await LocalStore.open(dbName), opts);
+    if (opts.account) {
+      // Event files are the whole history already, so an account keeps no snapshots and only two weekly backups.
+      s.run(new SyncEngine(s.store, opts.account.client, { snapshotEvery: Infinity, keepBackups: 2 }));
+      return s;
+    }
     const relay = await s.store.getMeta('relay');
     // Pairings from before the switch to Supabase (Apps Script, no key) are dropped; the computer pairs again.
     if (relay && 'key' in relay && relay.key) s.connect(relay as SupabaseConfig);
@@ -54,6 +82,10 @@ export class SamenService {
     this.listeners.add(fn);
     return () => this.listeners.delete(fn);
   }
+  /** Tell the screens to read again. */
+  changed() {
+    this.emit();
+  }
   private emit() {
     for (const fn of this.listeners) fn();
   }
@@ -63,7 +95,11 @@ export class SamenService {
   }
 
   private connect(cfg: SupabaseConfig) {
-    this.engine = new SyncEngine(this.store, this.makeRelay(cfg));
+    this.run(new SyncEngine(this.store, this.makeRelay(cfg)));
+  }
+
+  private run(engine: SyncEngine) {
+    this.engine = engine;
     if (this.opts.autoSyncMs !== 0) {
       if (this.timer) clearInterval(this.timer);
       this.timer = setInterval(() => void this.syncNow(), this.opts.autoSyncMs ?? 5 * 60_000);
@@ -188,7 +224,9 @@ export class SamenService {
       try {
         this.lastReport = await engine.sync();
         // Best effort: until it works, the shared code keeps working.
-        if (this.lastReport.status !== 'offline') await this.useOwnAccess().catch(() => {});
+        if (this.opts.account) {
+          if (!this.lastReport.issues.some((i) => i.kind === 'offline' || i.kind === 'auth')) await this.opts.account.afterSync();
+        } else if (this.lastReport.status !== 'offline') await this.useOwnAccess().catch(() => {});
         this.emit();
         return this.lastReport;
       } finally {
@@ -206,8 +244,14 @@ export class SamenService {
     return foldProfile(profileId, await this.store.eventsForProfile(profileId));
   }
 
-  async createProfile(displayName: string, avatar: string): Promise<string> {
-    const profileId = uuidv7();
+  /** The person sharing the street: the other learner here, or the partner's account. */
+  async partnerState(profileId: string): Promise<ProfileState | undefined> {
+    if (this.opts.account) return this.opts.account.partner();
+    const other = (await this.profiles()).find((p) => p.profileId !== profileId);
+    return other && this.profileState(other.profileId);
+  }
+
+  async createProfile(displayName: string, avatar: string, profileId = uuidv7()): Promise<string> {
     await this.store.record((f) => [
       f.create(profileId, 'profileCreated', { displayName, avatar, showPersianNotes: true, dailyGoalMinutes: 45 }),
     ]);
@@ -256,6 +300,8 @@ export class SamenService {
   stop() {
     if (this.timer) clearInterval(this.timer);
     this.timer = null;
+    if (this.soon) clearTimeout(this.soon);
+    this.soon = null;
   }
 
   /** Stop syncing, let a running sync finish, and close the database (IndexedDB completes pending writes first). */

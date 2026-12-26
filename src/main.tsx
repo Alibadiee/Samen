@@ -1,6 +1,12 @@
 import { StrictMode } from 'react';
 import { createRoot } from 'react-dom/client';
-import { App } from './ui/App';
+import Dexie from 'dexie';
+import { Auth, readGoogleReturn } from './account/auth';
+import { AccountClient } from './account/client';
+import { accountConfig, type AccountConfig } from './account/config';
+import type { ListableStorage } from './account/places';
+import { AccountRoot, rememberInvite, type AccountDeps } from './ui/AccountRoot';
+import { App, browserStorage } from './ui/App';
 import { SamenService } from './app/service';
 import { readConnectHash } from './sync/connect';
 import { acquireTabLock } from './app/tabLock';
@@ -18,10 +24,52 @@ if (import.meta.env.PROD && 'serviceWorker' in navigator) {
 let invite = readConnectHash(location.hash);
 if (invite) history.replaceState(null, '', location.pathname + location.search);
 // Opening a link in a tab that already runs Samen only changes the hash, so load it afresh.
-window.addEventListener('hashchange', () => readConnectHash(location.hash) && location.reload());
+window.addEventListener('hashchange', () => (readConnectHash(location.hash) || location.hash.startsWith('#join=')) && location.reload());
+
+const kept = browserStorage();
+const storage: ListableStorage = {
+  getItem: (k) => kept.getItem(k),
+  setItem: (k, v) => kept.setItem(k, v),
+  removeItem: (k) => kept.removeItem(k),
+  keys: () => {
+    try {
+      return Object.keys(localStorage);
+    } catch {
+      return [];
+    }
+  },
+};
+// Coming back from Google, or opened from a friend's invite link: also out of the address bar at once.
+let google = readGoogleReturn(location.hash);
+if (google || rememberInvite(storage, location.hash)) history.replaceState(null, '', location.pathname + location.search);
+
+function accountDeps(config: AccountConfig): AccountDeps {
+  const auth = new Auth(config, storage);
+  const open = async (name: string, opts: Parameters<typeof SamenService.start>[1]) => {
+    const s = await SamenService.start(name, opts);
+    running.add(s);
+    return s;
+  };
+  return {
+    auth,
+    client: new AccountClient(auth),
+    storage,
+    openOlder: async () => ((await Dexie.exists('samen')) || invite ? open('samen', {}) : null),
+    openAccount: (userId, hub) => open(`samen-${userId}`, { account: hub }),
+    close: async (s, erase) => {
+      running.delete(s);
+      const { name } = s.store.db;
+      await s.shutdown();
+      if (erase) await Dexie.delete(name);
+    },
+    goTo: (url) => location.assign(url),
+    home: `${location.origin}/`,
+  };
+}
 
 const root = createRoot(document.getElementById('root')!);
-let service: SamenService | null = null;
+/** Every open database, closed before another tab takes over. */
+const running = new Set<SamenService>();
 
 function Message({ title, text, action }: { title: string; text: string; action?: { label: string; run: () => void } }) {
   return (
@@ -42,13 +90,24 @@ function Message({ title, text, action }: { title: string; text: string; action?
 acquireTabLock({
   async onAcquired() {
     try {
-      service = await SamenService.start();
-      root.render(
-        <StrictMode>
-          <App service={service} invite={invite} />
-        </StrictMode>,
-      );
+      const config = accountConfig();
+      if (config) {
+        root.render(
+          <StrictMode>
+            <AccountRoot deps={accountDeps(config)} google={google} invite={invite} />
+          </StrictMode>,
+        );
+      } else {
+        const service = await SamenService.start();
+        running.add(service);
+        root.render(
+          <StrictMode>
+            <App service={service} invite={invite} />
+          </StrictMode>,
+        );
+      }
       invite = null;
+      google = null;
     } catch (err) {
       root.render(<p role="alert">Samen could not open its local database: {(err as Error).message}</p>);
     }
@@ -64,9 +123,7 @@ acquireTabLock({
   },
   async onReleasing() {
     root.render(<Message title="Samen moved to another tab" text="You can close this tab. Your progress is saved." action={{ label: 'Reload here', run: () => location.reload() }} />);
-    if (service) {
-      await service.shutdown();
-      service = null;
-    }
+    for (const s of running) await s.shutdown();
+    running.clear();
   },
 });

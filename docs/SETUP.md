@@ -1,5 +1,8 @@
 # Setting up Samen
 
+**Signing in with Google, on laptops and phones: see [ACCOUNTS.md](ACCOUNTS.md).** The steps below are for hosting, and for the older
+way of connecting computers with a sync code.
+
 Three steps: put the app somewhere both computers can open it, set up sync once, then add each learner.
 About 20 minutes in total.
 

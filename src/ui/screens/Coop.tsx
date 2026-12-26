@@ -1,8 +1,7 @@
-import { useEffect, useMemo, useRef, useState } from 'react';
+import { useEffect, useMemo, useRef, useState, type ReactNode } from 'react';
 import { checkAnswer } from '../../learn/checker';
-import { COOP_INFO, COOP_MODES, CoopChannel, makeCoopSet, scoreCoop, type CoopAnswer, type CoopItem, type CoopMode, type CoopProgress, type CoopSet } from '../../learn/coop';
-import { lessonKey } from '../../learn/planner';
-import type { ProfileState } from '../../core/fold';
+import { COOP_INFO, COOP_MODES, CoopChannel, makeCoopSet, scoreCoop, type CoopAnswer, type CoopItem, type CoopMeta, type CoopMode, type CoopProgress, type CoopSet } from '../../learn/coop';
+import { reach } from '../../account/street';
 import { Speak, XpBurst } from '../components/bits';
 import { useApp } from '../context';
 import { Dock } from '../components/Dock';
@@ -12,14 +11,7 @@ import { ExercisePlayer } from '../players/ExercisePlayer';
 import { useOpenGame } from '../useOpenGame';
 import { useLive } from '../useService';
 
-type Player = { profileId: string; name: string };
-
-/** The furthest unit a learner has reached (start unit, lessons done, units skipped). */
-function reach(st: ProfileState, units: readonly { id: string; number: number; lessons: { id: string }[] }[]): number {
-  let n = units.find((u) => u.id === (st.placement?.startUnitId ?? 'u01'))?.number ?? 1;
-  for (const u of units) if (u.lessons.some((l) => st.lessons[lessonKey(u.id, l.id)])) n = Math.max(n, u.number);
-  return n;
-}
+export type Player = { profileId: string; name: string };
 
 /** Answer one co-op item: a word (typed Dutch) or a course exercise. */
 function ItemPlayer({ item, onAnswer }: { item: CoopItem; onAnswer: (correct: boolean, ms: number) => void }) {
@@ -89,7 +81,7 @@ function ItemPlayer({ item, onAnswer }: { item: CoopItem; onAnswer: (correct: bo
   );
 }
 
-function Results({ mode, players, answers, onDone }: { mode: CoopMode; players: Player[]; answers: CoopAnswer[][]; onDone: () => void }) {
+export function Results({ mode, players, answers, onDone }: { mode: CoopMode; players: Player[]; answers: CoopAnswer[][]; onDone: () => void }) {
   const s = scoreCoop(mode, answers[0] ?? [], answers[1] ?? []);
   const team = COOP_INFO[mode].team;
   const winner = s.mine === s.partner ? null : s.mine > s.partner ? players[0] : players[1];
@@ -109,7 +101,7 @@ function Results({ mode, players, answers, onDone }: { mode: CoopMode; players: 
 }
 
 /** One laptop: take turns. */
-function SameLaptop({ set, players, onFinish }: { set: CoopSet; players: Player[]; onFinish: (answers: CoopAnswer[][]) => void }) {
+export function SameLaptop({ set, players, onFinish }: { set: CoopSet; players: Player[]; onFinish: (answers: CoopAnswer[][]) => void }) {
   const duel = !COOP_INFO[set.mode].team;
   // Duels: every item is answered by both, in turn. Team modes: items alternate between players.
   const turns = useMemo(() => (duel ? set.items.flatMap((it) => [0, 1].map((p) => ({ it, p }))) : set.items.map((it, k) => ({ it, p: k % 2 }))), [set, duel]);
@@ -177,7 +169,7 @@ function SameLaptop({ set, players, onFinish }: { set: CoopSet; players: Player[
 }
 
 /** Roleplay together on one laptop: one reads the partner lines, the other answers; then swap. */
-function RoleplayTogether({ set, players, onFinish }: { set: CoopSet; players: Player[]; onFinish: (answers: CoopAnswer[][]) => void }) {
+export function RoleplayTogether({ set, players, onFinish }: { set: CoopSet; players: Player[]; onFinish: (answers: CoopAnswer[][]) => void }) {
   const rp = set.roleplay!.roleplay;
   const [round, setRound] = useState(0);
   const [line, setLine] = useState(0);
@@ -219,11 +211,32 @@ function RoleplayTogether({ set, players, onFinish }: { set: CoopSet; players: P
   );
 }
 
-/** Two laptops: both play the same items, progress shared through the relay. */
-function TwoLaptops({ channel, me, units, onFinish }: { channel: CoopChannel; me: Player; units: Parameters<typeof makeCoopSet>[1]; onFinish: (mine: CoopAnswer[], partner: CoopProgress | undefined) => void }) {
+/** A game on two devices, whichever way it travels. */
+export interface PlayChannel {
+  meta: Pick<CoopMeta, 'mode' | 'seed' | 'upToUnit' | 'count'> & { code?: string };
+  publish(p: Omit<CoopProgress, 'v'>): Promise<void>;
+  progress(): Promise<Record<string, CoopProgress>>;
+}
+
+interface TwoLaptopsProps {
+  channel: PlayChannel;
+  me: Player;
+  units: Parameters<typeof makeCoopSet>[1];
+  /** Answers given before, when carrying on with a game. */
+  initial?: CoopAnswer[];
+  /** Shown while the other person has not joined. */
+  invited?: ReactNode;
+  /** The other person may finish later: what to say, instead of asking to wait. */
+  later?: ReactNode;
+  onFinish: (mine: CoopAnswer[], partner: CoopProgress | undefined) => void;
+}
+
+/** Two devices: both play the same items and see each other's progress. */
+export function TwoLaptops({ channel, me, units, initial = [], invited, later, onFinish }: TwoLaptopsProps) {
   const set = useMemo(() => makeCoopSet(channel.meta.mode, units, channel.meta.upToUnit, channel.meta.seed, channel.meta.count), [channel, units]);
-  const [k, setK] = useState(0);
-  const [mine, setMine] = useState<CoopAnswer[]>([]);
+  const [k, setK] = useState(initial.length);
+  const [mine, setMine] = useState<CoopAnswer[]>(initial);
+  const first = useRef(initial);
   const [partner, setPartner] = useState<CoopProgress | undefined>();
   const [waiting, setWaiting] = useState(false);
   const finished = useRef(false);
@@ -240,7 +253,7 @@ function TwoLaptops({ channel, me, units, onFinish }: { channel: CoopChannel; me
       }
     };
     // Say we are here before the first answer, so the partner sees it at once.
-    void channel.publish({ profileId: me.profileId, displayName: me.name, answers: [], done: false, updatedAt: Date.now() }).catch(() => {}).then(poll);
+    void channel.publish({ profileId: me.profileId, displayName: me.name, answers: first.current, done: false, updatedAt: Date.now() }).catch(() => {}).then(poll);
     const t = setInterval(() => void poll(), 3000);
     return () => {
       alive = false;
@@ -259,10 +272,11 @@ function TwoLaptops({ channel, me, units, onFinish }: { channel: CoopChannel; me
   if (waiting || !item) {
     return (
       <div className="card center stack">
-        <h2>Waiting for {partner?.displayName ?? 'your partner'}…</h2>
-        <p className="small muted">{partner ? `${partner.answers.length} of ${set.items.length} answered` : 'Not joined yet'}</p>
+        <h2>{later ? 'Your half is done' : <>Waiting for {partner?.displayName ?? 'your partner'}…</>}</h2>
+        {later && <p>{later}</p>}
+        <p className="small muted">{partner ? `${partner.displayName}: ${partner.answers.length} of ${set.items.length} answered` : 'Not joined yet'}</p>
         <button type="button" className="ghost" onClick={() => !finished.current && ((finished.current = true), onFinish(mine, partner))}>
-          Don’t wait
+          {later ? 'Done for now' : 'Don’t wait'}
         </button>
       </div>
     );
@@ -271,7 +285,8 @@ function TwoLaptops({ channel, me, units, onFinish }: { channel: CoopChannel; me
     <div className="stack">
       <div className="between small muted">
         <span>
-          Code {channel.meta.code} · {COOP_INFO[channel.meta.mode].title}
+          {channel.meta.code && `Code ${channel.meta.code} · `}
+          {COOP_INFO[channel.meta.mode].title}
         </span>
         <span>
           You {k}/{set.items.length} · {partner ? `${partner.displayName} ${partner.answers.length}/${set.items.length}` : 'partner not joined yet'}
@@ -285,7 +300,11 @@ function TwoLaptops({ channel, me, units, onFinish }: { channel: CoopChannel; me
       />
       {!partner && (
         <div className="card soft center">
-          Your partner can press <strong>Join</strong> on the other laptop, or enter code <strong className="big">{channel.meta.code}</strong> there. You can start already.
+          {invited ?? (
+            <>
+              Your partner can press <strong>Join</strong> on the other laptop, or enter code <strong className="big">{channel.meta.code}</strong> there. You can start already.
+            </>
+          )}
         </div>
       )}
       <div key={k} className="step">

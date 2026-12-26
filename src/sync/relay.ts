@@ -45,8 +45,8 @@ export function hasAccess(r: Relay): r is AccessRelay {
 }
 
 export class RelayAuthError extends Error {
-  constructor() {
-    super('The sync code was rejected. Pair this computer again.');
+  constructor(message = 'The sync code was rejected. Pair this computer again.') {
+    super(message);
   }
 }
 

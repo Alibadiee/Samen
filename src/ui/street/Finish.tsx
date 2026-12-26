@@ -21,8 +21,7 @@ export function Finish({ unitId, lessonId, score, xp, passedUnit, misses = [] }:
   const [now] = useState(() => new Date());
   const data = useLive(
     async (s) => {
-      const all = await Promise.all((await s.profiles()).map(async (p) => ({ id: p.profileId, st: await s.profileState(p.profileId) })));
-      return { me: all.find((p) => p.id === profileId)!.st, partner: all.find((p) => p.id !== profileId)?.st };
+      return { me: await s.profileState(profileId), partner: await s.partnerState(profileId) };
     },
     [profileId],
   );

@@ -9,6 +9,7 @@ import { readPlace } from '../lessonPlace';
 import { useApp } from '../context';
 import { House, isWinter, Rider, riderLook, Scene, timeOfDay, Tree } from '../street/Scene';
 import { Week } from '../street/Week';
+import { useFriends } from '../useFriends';
 import { useOpenGame } from '../useOpenGame';
 import { useLive } from '../useService';
 import { ConflictCenter } from './ConflictCenter';
@@ -29,13 +30,14 @@ export function Home() {
   const data = useLive(
     async (s) => {
       const state = await s.profileState(profileId);
-      const others = await Promise.all((await s.profiles()).filter((p) => p.profileId !== profileId).map((p) => s.profileState(p.profileId)));
       const { plan } = await learning.plan(profileId, asked.minutes);
-      return { state, partner: others[0], plan };
+      return { state, partner: await s.partnerState(profileId), plan };
     },
     [profileId, asked],
   );
-  const open = useOpenGame(profileId, 15_000);
+  const open = useOpenGame(profileId, 15_000, !service.account);
+  const { games } = useFriends(15_000);
+  const waiting = games.find((g) => !g.hosting && !g.mine?.done);
   if (!data) return <p>Loading…</p>;
   const { state, partner, plan } = data;
   const goal = state.settings.dailyGoalMinutes;
@@ -109,6 +111,16 @@ export function Home() {
             </strong>
             <button type="button" className="primary" onClick={() => go({ name: 'coop', join: open.code })}>
               Join {open.hostName}
+            </button>
+          </div>
+        )}
+        {waiting && (
+          <div className="card soft between" role="status">
+            <strong>
+              {waiting.friendName} wants to play {COOP_INFO[waiting.meta.mode].title}
+            </strong>
+            <button type="button" className="primary" onClick={() => go({ name: 'coop', join: waiting.id })}>
+              Join {waiting.friendName}
             </button>
           </div>
         )}
@@ -196,7 +208,9 @@ export function Home() {
             <p className="muted">
               {partner
                 ? `${partner.settings.displayName} ${partner.practisedDays.has(today) ? `practised today, ${partner.xpByDay[today] ?? 0} XP.` : 'has not practised yet today.'}`
-                : 'Add your partner with Switch learner to build the street together.'}
+                : service.account
+                  ? 'Invite someone under Play together to build the street with a partner.'
+                  : 'Add your partner with Switch learner to build the street together.'}
             </p>
           </div>
           <div>
@@ -208,7 +222,7 @@ export function Home() {
           </div>
         </div>
         <button type="button" className="ghost small" onClick={() => go({ name: 'settings' })}>
-          {service.isPaired ? `Connection: ${statusLabel(service.lastReport, true)}` : 'Connect your computers'}
+          {service.account ? `Your account: ${statusLabel(service.lastReport, true)}` : service.isPaired ? `Connection: ${statusLabel(service.lastReport, true)}` : 'Connect your computers'}
         </button>
       </section>
     </>

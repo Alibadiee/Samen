@@ -11,6 +11,7 @@ import { AppContext, type AppCtx, type Route } from './context';
 import type { ConnectInvite } from '../sync/connect';
 import { ConnectScreen } from './screens/ConnectScreen';
 import { Coop } from './screens/Coop';
+import { Friends } from './screens/Friends';
 import { Home } from './screens/Home';
 import { LessonRunner } from './screens/LessonRunner';
 import { Placement } from './screens/Placement';
@@ -44,7 +45,7 @@ function memoryStorage(): KeyValueStorage {
   return { getItem: (k) => m.get(k) ?? null, setItem: (k, v) => void m.set(k, v), removeItem: (k) => void m.delete(k) };
 }
 
-function browserStorage(): KeyValueStorage {
+export function browserStorage(): KeyValueStorage {
   try {
     const s = globalThis.localStorage;
     s.setItem('samen.probe', '1');
@@ -58,7 +59,7 @@ function browserStorage(): KeyValueStorage {
 
 const OFFLINE: Adapters = { llm: new OfflineLlm(), tts: new WebSpeechTts(), stt: new WebSpeechStt() };
 
-function Screen({ route }: { route: Route }) {
+function Screen({ route, signedIn }: { route: Route; signedIn: boolean }) {
   switch (route.name) {
     case 'home':
       return <Home />;
@@ -73,7 +74,7 @@ function Screen({ route }: { route: Route }) {
     case 'report':
       return <Report />;
     case 'coop':
-      return <Coop key={route.join} join={route.join} />;
+      return signedIn ? <Friends key={route.join} join={route.join} /> : <Coop key={route.join} join={route.join} />;
     case 'words':
       return <Words />;
     case 'trouble':
@@ -83,12 +84,13 @@ function Screen({ route }: { route: Route }) {
   }
 }
 
-function Shell({ service, profileId, onSwitch }: { service: SamenService; profileId: string; onSwitch: () => void }) {
+export function Shell({ service, profileId, storage, welcome, onSwitch }: { service: SamenService; profileId: string; storage?: KeyValueStorage; welcome?: string; onSwitch?: () => void }) {
   const [route, setRoute] = useState<Route>({ name: 'home' });
-  const [notes, setNotes] = useState<string[]>([]);
-  const [keys] = useState(() => new KeyStore(browserStorage()));
+  const [notes, setNotes] = useState<string[]>(welcome ? [welcome] : []);
+  const [keys] = useState(() => new KeyStore(storage ?? browserStorage()));
   const [adapters, setAdapters] = useState<Adapters>(OFFLINE);
   const learning = useMemo(() => new Learning(service, UNITS), [service]);
+  const signedIn = !!service.account;
   const st = useLive((s) => s.profileState(profileId), [profileId]);
 
   const notice = useCallback((text: string) => setNotes((n) => (n.includes(text) ? n : [...n, text].slice(-3))), []);
@@ -141,15 +143,17 @@ function Shell({ service, profileId, onSwitch }: { service: SamenService; profil
           <button type="button" aria-current={section === 'settings' ? 'page' : undefined} onClick={() => go({ name: 'settings' })}>
             Settings
           </button>
-          <button type="button" onClick={onSwitch}>
-            Switch learner
-          </button>
+          {onSwitch && (
+            <button type="button" onClick={onSwitch}>
+              Switch learner
+            </button>
+          )}
         </nav>
         <main className="main">
           {notes.map((t) => (
             <Notice key={t} text={t} onClose={() => setNotes((n) => n.filter((x) => x !== t))} />
           ))}
-          <Screen route={route} />
+          <Screen route={route} signedIn={signedIn} />
         </main>
       </div>
     </AppContext.Provider>
