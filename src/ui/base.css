@@ -440,8 +440,9 @@ td, th { padding: 0.4rem 0.5rem; border-bottom: 1px solid var(--line); text-alig
 .qr { width: 14rem; max-width: 100%; display: block; margin-top: 0.75rem; border-radius: 8px; }
 
 /* Accounts */
-.google { display: flex; align-items: center; justify-content: center; gap: 0.8rem; width: 100%; max-width: 26rem; margin-inline: auto; padding: 1rem 1.4rem; font-size: 1.15rem; font-weight: 650; background: #fff; color: #1f1f1f; border: 1px solid #747775; border-radius: 14px; }
-.google:hover { background: #f4f6fa; }
+.sign-in { width: 100%; max-width: 26rem; margin-inline: auto; }
+.sign-in h2, .accounts h3, .accounts p { margin: 0; }
+.accounts { list-style: none; margin: 0; padding: 0; display: grid; gap: 0.8rem; }
 .friends { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 20rem), 1fr)); gap: 1rem; }
 .friends h3, .friends p { margin: 0; }
 .here-now { margin: 0; }

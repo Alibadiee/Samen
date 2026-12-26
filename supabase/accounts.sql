@@ -1,7 +1,8 @@
--- Samen accounts: sign in with Google, private progress per person, friends and games.
+-- Samen accounts: sign in with a username and password, private progress per person, friends and games.
 --
 -- Run: Supabase dashboard > SQL Editor > New query > paste this whole file > Run. Running it again is safe and keeps
 -- everything. It does not touch the older sync-code storage (setup.sql), which keeps working while people move over.
+-- As long as nobody manages Samen yet, the result is a one-time link to make the first account, which can manage the others.
 --
 -- How it is protected: every table is locked (row level security on, no policies, no grants), so neither the publishable
 -- key nor a signed-in person can read a table directly. The app goes through the acct_* functions. Each one works out
@@ -32,6 +33,12 @@ create table if not exists public.samen_account_files (
   primary key (owner, path)
 );
 
+-- Added with usernames. Supabase Auth keeps the password (hashed) and wants an email address, so the username is stored
+-- there as "username@samen.invalid", an address that can never receive mail.
+alter table public.samen_members add column if not exists username text unique;
+-- May see, add, change and delete accounts.
+alter table public.samen_members add column if not exists admin boolean not null default false;
+
 -- One row per pair of friends. Both saying yes to "partner" makes them partners.
 create table if not exists public.samen_links (
   a uuid not null references public.samen_members (user_id) on delete cascade,
@@ -50,6 +57,9 @@ create table if not exists public.samen_friend_invites (
   inviter uuid not null references public.samen_members (user_id) on delete cascade,
   expires timestamptz not null
 );
+
+-- An invite without an inviter is the owner's link: it makes an account that manages the others.
+alter table public.samen_friend_invites alter column inviter drop not null;
 
 create table if not exists public.samen_games (
   id uuid primary key default gen_random_uuid(),
@@ -130,6 +140,64 @@ begin
   return found_;
 end $$;
 
+create or replace function public.acct_admin_() returns uuid
+language plpgsql stable security definer set search_path = public as $$
+declare uid uuid := acct_member_();
+begin
+  if not (select admin from samen_members where user_id = uid) then raise exception 'samen:not-admin'; end if;
+  return uid;
+end $$;
+
+-- ---------- usernames and passwords (not callable from the app) ----------
+
+-- A sign-in that cannot be used yet: it has no password.
+create or replace function public.acct_new_user_() returns uuid
+language plpgsql security definer set search_path = public as $$
+declare uid uuid := gen_random_uuid();
+begin
+  -- Supabase Auth cannot read empty (null) tokens, so they are ''.
+  insert into auth.users (instance_id, id, aud, role, email, encrypted_password, email_confirmed_at, raw_app_meta_data, raw_user_meta_data,
+      created_at, updated_at, confirmation_token, recovery_token, email_change_token_new, email_change)
+    values ('00000000-0000-0000-0000-000000000000', uid, 'authenticated', 'authenticated', uid || '@samen.invalid', '', now(),
+      '{"provider": "email", "providers": ["email"]}', '{}', now(), now(), '', '', '', '');
+  return uid;
+end $$;
+
+-- Give a member this username and, unless it is null, this password.
+create or replace function public.acct_set_login_(p_user uuid, p_username text, p_password text) returns void
+language plpgsql security definer set search_path = public, extensions as $$
+declare
+  clean text := lower(trim(p_username));
+  mail text := clean || '@samen.invalid';
+begin
+  if clean is null or clean !~ '^[a-z0-9][a-z0-9._-]{2,29}$' then raise exception 'samen:username-form'; end if;
+  -- Longer than 72 bytes would be cut off silently.
+  if p_password is not null and (length(p_password) < 8 or octet_length(p_password) > 72) then raise exception 'samen:password-form'; end if;
+  -- Someone who signed up around Samen has no account in it and cannot keep a username from others.
+  delete from auth.users u where u.email = mail and u.id <> p_user and not exists (select 1 from samen_members where user_id = u.id);
+  begin
+    update samen_members set username = clean where user_id = p_user;
+    update auth.users set email = mail, email_confirmed_at = coalesce(email_confirmed_at, now()), updated_at = now(),
+      encrypted_password = case when p_password is null then encrypted_password else crypt(p_password, gen_salt('bf', 10)) end
+      where id = p_user;
+  exception when unique_violation then
+    raise exception 'samen:username-taken';
+  end;
+  delete from auth.identities where user_id = p_user and provider = 'email';
+  insert into auth.identities (provider_id, user_id, identity_data, provider, last_sign_in_at, created_at, updated_at)
+    values (p_user::text, p_user, jsonb_build_object('sub', p_user, 'email', mail, 'email_verified', true, 'phone_verified', false), 'email', now(), now(), now());
+end $$;
+
+-- The owner's link, for whoever can open the SQL Editor. One use, 14 days; making a new one ends the last one.
+create or replace function public.acct_owner_link_() returns text
+language plpgsql security definer set search_path = public as $$
+declare secret text := replace(gen_random_uuid()::text, '-', '');
+begin
+  delete from samen_friend_invites where inviter is null;
+  insert into samen_friend_invites (secret_hash, inviter, expires) values (acct_hash_(secret), null, clock_timestamp() + interval '14 days');
+  return '/#join=' || secret;
+end $$;
+
 -- ---------- joining ----------
 
 create or replace function public.acct_me() returns jsonb
@@ -141,25 +209,24 @@ begin
   select * into m from samen_members where user_id = uid;
   if m.user_id is null then return jsonb_build_object('member', false); end if;
   update samen_members set last_seen = clock_timestamp() where user_id = uid;
-  return jsonb_build_object('member', true, 'profileId', m.profile_id, 'name', m.name,
+  return jsonb_build_object('member', true, 'profileId', m.profile_id, 'name', m.name, 'admin', m.admin,
     -- Learners on a shared laptop that someone else has already taken.
-    'taken', case when m.household then coalesce((select jsonb_agg(o.profile_id) from samen_members o
-      where o.household and o.user_id <> uid and o.profile_id is not null), '[]'::jsonb) else '[]'::jsonb end);
+    'taken', coalesce((select jsonb_agg(o.profile_id) from samen_members o where o.user_id <> uid and o.profile_id is not null
+      and ((m.household and o.household) or acct_linked_(uid, o.user_id))), '[]'::jsonb));
 end $$;
 
--- Joining needs one of: a friend's invite link, the older sync code (or a connected computer's own access), or being the
--- very first person in a project that never had a sync code. Answers {"ok": false} instead of raising, so the app can explain.
-create or replace function public.acct_join(p_name text, p_invite text default null, p_code text default null) returns jsonb
+-- Joining needs one of: a friend's invite link, the owner's link, or the older sync code (or a connected computer's own
+-- access). Answers {"ok": false} instead of raising, so the app can explain.
+create or replace function public.acct_join_(uid uuid, p_name text, p_invite text, p_code text) returns jsonb
 language plpgsql security definer set search_path = public as $$
 declare
-  uid uuid := acct_uid_();
   inv samen_friend_invites;
   is_member boolean;
   home boolean := false;
   others uuid[];
   friend text;
 begin
-  -- One at a time, so two first sign-ins cannot both be "the first person".
+  -- One at a time, so two people of one household who join together still become partners.
   perform pg_advisory_xact_lock(727001);
   is_member := exists (select 1 from samen_members where user_id = uid);
 
@@ -168,8 +235,12 @@ begin
     if inv.secret_hash is null then return jsonb_build_object('ok', false, 'reason', 'invite'); end if;
     if inv.inviter = uid then return jsonb_build_object('ok', false, 'reason', 'own-invite'); end if;
     if not is_member then insert into samen_members (user_id, name) values (uid, acct_name_(p_name)); end if;
-    insert into samen_links (a, b) values (least(uid, inv.inviter), greatest(uid, inv.inviter)) on conflict do nothing;
     delete from samen_friend_invites where secret_hash = inv.secret_hash;
+    if inv.inviter is null then
+      update samen_members set admin = true where user_id = uid;
+      return jsonb_build_object('ok', true);
+    end if;
+    insert into samen_links (a, b) values (least(uid, inv.inviter), greatest(uid, inv.inviter)) on conflict do nothing;
     select name into friend from samen_members where user_id = inv.inviter;
     return jsonb_build_object('ok', true, 'friend', friend);
   end if;
@@ -183,7 +254,7 @@ begin
     exception when others then
       return jsonb_build_object('ok', false, 'reason', 'code');
     end;
-  elsif acct_has_code_() or exists (select 1 from samen_members) then
+  else
     return jsonb_build_object('ok', false, 'reason', 'uninvited');
   end if;
 
@@ -195,6 +266,45 @@ begin
       insert into samen_links (a, b, asked_a, asked_b) values (least(uid, others[1]), greatest(uid, others[1]), true, true)
         on conflict (a, b) do nothing;
     end if;
+  end if;
+  return jsonb_build_object('ok', true);
+end $$;
+
+-- Someone who already has an account opens a friend's invite link.
+create or replace function public.acct_join(p_name text, p_invite text default null, p_code text default null) returns jsonb
+language sql security definer set search_path = public as $$ select acct_join_(acct_uid_(), p_name, p_invite, p_code) $$;
+
+-- Make an account. The only function a visitor may call, so nothing stays behind unless the invite or code is right.
+create or replace function public.acct_register(p_username text, p_password text, p_invite text default null, p_code text default null) returns jsonb
+language plpgsql security definer set search_path = public as $$
+declare
+  uid uuid;
+  joined jsonb;
+begin
+  if p_password is null then raise exception 'samen:password-form'; end if;
+  begin
+    uid := acct_new_user_();
+    joined := acct_join_(uid, initcap(trim(p_username)), p_invite, p_code);
+    if not (joined ->> 'ok')::boolean then raise exception 'samen:undo'; end if;
+    perform acct_set_login_(uid, p_username, p_password);
+  exception when raise_exception then
+    if sqlerrm <> 'samen:undo' then raise; end if;
+  end;
+  return joined;
+end $$;
+
+-- Change my own username or password. My other devices have to sign in again after a new password.
+create or replace function public.acct_change_login(p_current text, p_username text, p_password text default null) returns jsonb
+language plpgsql security definer set search_path = public, extensions as $$
+declare uid uuid := acct_member_();
+begin
+  if not exists (select 1 from auth.users where id = uid and encrypted_password <> '' and encrypted_password = crypt(p_current, encrypted_password)) then
+    raise exception 'samen:wrong-password';
+  end if;
+  perform acct_set_login_(uid, p_username, p_password);
+  if p_password is not null then
+    delete from auth.sessions where user_id = uid
+      and id::text is distinct from nullif(current_setting('request.jwt.claims', true), '')::jsonb ->> 'session_id';
   end if;
   return jsonb_build_object('ok', true);
 end $$;
@@ -223,6 +333,55 @@ declare uid uuid := acct_uid_();
 begin
   delete from samen_members where user_id = uid;
   delete from auth.users where id = uid;
+  return jsonb_build_object('ok', true);
+end $$;
+
+-- ---------- managing accounts (admins only) ----------
+
+create or replace function public.acct_admin_people() returns jsonb
+language plpgsql security definer set search_path = public as $$
+declare uid uuid := acct_admin_();
+begin
+  return (select jsonb_agg(jsonb_build_object('id', m.user_id, 'username', m.username, 'name', m.name, 'admin', m.admin, 'me', m.user_id = uid,
+      'created', acct_ms_(m.created), 'started', m.profile_id is not null, 'lastSeen', acct_ms_(m.last_seen)) order by m.created, m.user_id)
+    from samen_members m);
+end $$;
+
+-- The new person starts as a friend of the admin, so they can play together at once.
+create or replace function public.acct_admin_add(p_name text, p_username text, p_password text) returns jsonb
+language plpgsql security definer set search_path = public as $$
+declare
+  me uuid := acct_admin_();
+  uid uuid;
+begin
+  if p_password is null then raise exception 'samen:password-form'; end if;
+  uid := acct_new_user_();
+  update auth.users set raw_user_meta_data = jsonb_build_object('name', acct_name_(p_name)) where id = uid;
+  insert into samen_members (user_id, name) values (uid, acct_name_(p_name));
+  perform acct_set_login_(uid, p_username, p_password);
+  insert into samen_links (a, b) values (least(me, uid), greatest(me, uid));
+  return jsonb_build_object('ok', true);
+end $$;
+
+-- A new password ends every sign-in the person has.
+create or replace function public.acct_admin_edit(p_id uuid, p_username text, p_password text default null) returns jsonb
+language plpgsql security definer set search_path = public as $$
+declare me uuid := acct_admin_();
+begin
+  if p_id = me or not exists (select 1 from samen_members where user_id = p_id) then raise exception 'samen:no-account'; end if;
+  perform acct_set_login_(p_id, p_username, p_password);
+  if p_password is not null then delete from auth.sessions where user_id = p_id; end if;
+  return jsonb_build_object('ok', true);
+end $$;
+
+-- The person's account, progress, friends and games. An admin removes their own account with acct_delete_me.
+create or replace function public.acct_admin_delete(p_id uuid) returns jsonb
+language plpgsql security definer set search_path = public as $$
+declare me uuid := acct_admin_();
+begin
+  if p_id = me or not exists (select 1 from samen_members where user_id = p_id) then raise exception 'samen:no-account'; end if;
+  delete from samen_members where user_id = p_id;
+  delete from auth.users where id = p_id;
   return jsonb_build_object('ok', true);
 end $$;
 
@@ -441,7 +600,7 @@ begin
   return jsonb_build_object('ok', true);
 end $$;
 
--- ---------- permissions: signed-in people may call the app's functions, and nothing else ----------
+-- ---------- permissions: signed-in people may call the app's functions, visitors only acct_register, and nothing else ----------
 do $$
 declare f record;
 begin
@@ -451,10 +610,14 @@ begin
     if f.proname not like '%\_' then
       execute format('grant execute on function %s to authenticated', f.sig);
     end if;
+    if f.proname = 'acct_register' then
+      execute format('grant execute on function %s to anon', f.sig);
+    end if;
   end loop;
 end $$;
 
 -- Make the new functions visible to the app at once.
 notify pgrst, 'reload schema';
 
-select 'Samen accounts are ready.' as result;
+select 'Samen accounts are ready.' || case when exists (select 1 from public.samen_members where admin) then ''
+  else ' To make the first account, open Samen''s address with this behind it (once, within 14 days): ' || public.acct_owner_link_() end as result;

@@ -1,22 +1,14 @@
 import type { Browser, BrowserContext, Page } from '@playwright/test';
 import { expect, test } from '@playwright/test';
-import { fakeIdToken, startProject } from '../tests/account/harness';
+import { PASSWORD, startProject } from '../tests/account/harness';
 import { doWordCards, pair, SUPABASE_URL, watchErrors } from './fixtures';
 
-/** The build with accounts on (playwright.config.ts). Google and Supabase are emulated; the SQL is the real one. */
+/** The build with accounts on (playwright.config.ts). Supabase is emulated; the SQL is the real one. */
 const APP = 'http://localhost:4180/';
 type Project = Awaited<ReturnType<typeof startProject>>;
 
-async function googleAs(ctx: BrowserContext, who: { email: string; name: string }) {
-  await ctx.route('https://accounts.google.com/**', async (route) => {
-    const q = new URL(route.request().url()).searchParams;
-    const back = `${q.get('redirect_uri')}#state=${q.get('state')}&id_token=${fakeIdToken(who.email, who.name, q.get('nonce')!)}`;
-    await route.fulfill({ contentType: 'text/html', body: `<script>location.replace(${JSON.stringify(back)})</script>` });
-  });
-}
-
-/** A device whose browser is signed in to one Google account. */
-async function device(browser: Browser, p: Project, who: { email: string; name: string }, phone = false): Promise<{ ctx: BrowserContext; page: Page; errors: string[] }> {
+/** A fresh browser on a laptop or phone. */
+async function device(browser: Browser, p: Project, phone = false): Promise<{ ctx: BrowserContext; page: Page; errors: string[] }> {
   const ctx = await browser.newContext({ baseURL: APP, ...(phone && { viewport: { width: 390, height: 844 }, isMobile: true, hasTouch: true }) });
   await ctx.route(`${SUPABASE_URL}/**`, async (route) => {
     const req = route.request();
@@ -26,14 +18,20 @@ async function device(browser: Browser, p: Project, who: { email: string; name: 
     const res = await p.fetchShim(req.url(), { method: 'POST', headers: await req.allHeaders(), body: req.postData() ?? '{}' });
     await route.fulfill({ status: res.status, ...(res.status !== 204 && { contentType: 'application/json', body: await res.text() }), headers: cors });
   });
-  await googleAs(ctx, who);
   const page = await ctx.newPage();
   return { ctx, page, errors: watchErrors(page) };
 }
 
-const ALI = { email: 'ali@example.com', name: 'Ali Test' };
-const NEGAR = { email: 'negar@example.com', name: 'Negar Test' };
-const signIn = (page: Page) => page.getByRole('button', { name: 'Continue with Google' }).click();
+const signIn = async (page: Page, username: string, password = PASSWORD) => {
+  await page.getByLabel('Username').fill(username);
+  await page.getByLabel('Password').fill(password);
+  await page.getByRole('button', { name: 'Sign in' }).click();
+};
+const makeAccount = async (page: Page, username: string) => {
+  await page.getByLabel('Username').fill(username);
+  await page.getByLabel('Password').fill(PASSWORD);
+  await page.getByRole('button', { name: 'Make my account' }).click();
+};
 const shot = async (page: Page, name: string) => {
   if (process.env.SHOTS) await page.screenshot({ path: `${process.env.SHOTS}/${name}.png` });
 };
@@ -75,7 +73,7 @@ const restore = (page: Page, data: Awaited<ReturnType<typeof dump>>) =>
 test('older progress moves to an account, opens on a phone, and the laptop can change hands', async ({ browser }) => {
   const p = await startProject();
   // Before accounts: Ali and Negar on one laptop, connected with the sync code.
-  const old = await device(browser, p, ALI);
+  const old = await device(browser, p);
   await old.page.goto('http://localhost:4179/');
   await old.page.getByLabel('New learner').fill('Negar');
   await old.page.getByRole('button', { name: 'Add' }).click();
@@ -93,23 +91,24 @@ test('older progress moves to an account, opens on a phone, and the laptop can c
   const data = await dump(old.page);
   await old.ctx.close();
 
-  const laptop = await device(browser, p, ALI);
+  const laptop = await device(browser, p);
   await laptop.page.goto('/icon-192.png');
   await restore(laptop.page, data);
   await laptop.page.goto('/');
   await expect(laptop.page.getByText(/progress already on this computer comes along/)).toBeVisible();
   await shot(laptop.page, 'sign-in');
-  await signIn(laptop.page);
+  await laptop.page.getByRole('button', { name: 'I am new, make an account' }).click();
+  await makeAccount(laptop.page, 'ali');
   await expect(laptop.page.getByRole('heading', { name: 'Which one is you?' })).toBeVisible();
   await shot(laptop.page, 'which-one');
   await laptop.page.getByRole('button', { name: 'Ali', exact: true }).click();
   await laptop.page.getByRole('button', { name: 'Yes, I am Ali' }).click();
   await expect(laptop.page.locator('.nav .who')).toHaveText(who!);
 
-  // The phone needs only the same Google account.
-  const phone = await device(browser, p, ALI, true);
+  // The phone needs only the username and password.
+  const phone = await device(browser, p, true);
   await phone.page.goto('/');
-  await signIn(phone.page);
+  await signIn(phone.page, 'ali');
   await expect(phone.page.getByRole('heading', { name: 'Hoi Ali!' })).toBeVisible();
   await expect(phone.page.locator('.nav .who')).toHaveText(who!);
   await shot(phone.page, 'tonight-phone');
@@ -121,19 +120,19 @@ test('older progress moves to an account, opens on a phone, and the laptop can c
   p.state.offline = false;
 
   // Someone not invited gets no further than the door.
-  const stranger = await device(browser, p, { email: 'x@example.com', name: 'X' });
+  const stranger = await device(browser, p);
   await stranger.page.goto('/');
-  await signIn(stranger.page);
-  await expect(stranger.page.getByRole('heading', { name: 'You need an invite' })).toBeVisible();
+  await expect(stranger.page.getByRole('button', { name: /make an account/ })).toHaveCount(0);
+  await signIn(stranger.page, 'ali', 'not the password');
+  await expect(stranger.page.getByRole('alert')).toHaveText('That username or password is not right.');
 
   // Ali signs out and nothing of Ali's account stays; Negar takes the laptop and only her own learner is offered.
   await laptop.page.getByRole('button', { name: 'Settings' }).click();
   await laptop.page.getByRole('button', { name: 'Switch account or sign out' }).click();
-  await expect(laptop.page.getByRole('button', { name: 'Continue with Google' })).toBeVisible();
+  await expect(laptop.page.getByRole('heading', { name: 'Sign in' })).toBeVisible();
   expect((await laptop.page.evaluate(() => indexedDB.databases())).map((d) => d.name)).toEqual(['samen']);
-  await laptop.ctx.unroute('https://accounts.google.com/**');
-  await googleAs(laptop.ctx, NEGAR);
-  await signIn(laptop.page);
+  await laptop.page.getByRole('button', { name: 'I am new, make an account' }).click();
+  await makeAccount(laptop.page, 'negar');
   await expect(laptop.page.getByRole('button', { name: 'Negar', exact: true })).toBeVisible();
   await expect(laptop.page.getByRole('button', { name: 'Ali', exact: true })).toHaveCount(0);
   await laptop.page.getByRole('button', { name: 'Negar', exact: true }).click();
@@ -147,9 +146,9 @@ test('older progress moves to an account, opens on a phone, and the laptop can c
 
 test('invite by link, share the street, and play without codes, live and later', async ({ browser }) => {
   const p = await startProject({ older: false });
-  const a = await device(browser, p, ALI);
-  await a.page.goto('/');
-  await signIn(a.page);
+  const a = await device(browser, p);
+  await a.page.goto(`/#join=${p.owner}`);
+  await makeAccount(a.page, 'ali');
   await a.page.getByLabel('Your name').fill('Ali');
   await a.page.getByRole('button', { name: 'Start learning' }).click();
   await expect(a.page.getByRole('heading', { name: 'Hoi Ali!' })).toBeVisible();
@@ -158,12 +157,12 @@ test('invite by link, share the street, and play without codes, live and later',
   await a.page.getByRole('button', { name: 'Make an invite link' }).click();
   const link = await a.page.getByRole('textbox', { name: 'Invite link' }).inputValue();
 
-  const n = await device(browser, p, NEGAR, true);
+  const n = await device(browser, p, true);
   await n.page.goto(link);
   await expect(n.page.getByText(/You are invited/)).toBeVisible();
   expect(n.page.url()).not.toContain('join');
   await shot(n.page, 'sign-in-phone');
-  await signIn(n.page);
+  await makeAccount(n.page, 'negar');
   await n.page.getByLabel('Your name').fill('Negar');
   await n.page.getByRole('button', { name: 'Start learning' }).click();
   await expect(n.page.getByRole('heading', { name: 'Hoi Negar!' })).toBeVisible();
@@ -221,4 +220,62 @@ test('invite by link, share the street, and play without codes, live and later',
   expect([...a.errors, ...n.errors]).toEqual([]);
   await a.ctx.close();
   await n.ctx.close();
+});
+
+test('the person who manages Samen adds, changes and deletes accounts', async ({ browser }) => {
+  const p = await startProject({ older: false });
+  const a = await device(browser, p);
+  await a.page.goto(`/#join=${p.owner}`);
+  await makeAccount(a.page, 'ali');
+  await a.page.getByRole('button', { name: 'Start learning' }).click();
+  await a.page.getByRole('button', { name: 'Settings' }).click();
+  await a.page.getByRole('button', { name: 'Add an account' }).click();
+  const form = a.page.getByRole('form', { name: 'New account' });
+  await form.getByLabel('Name', { exact: true }).fill('Negar');
+  await form.getByLabel('Username').fill('negar');
+  await form.getByLabel('First password').fill(PASSWORD);
+  await form.getByRole('button', { name: 'Add account' }).click();
+  const row = a.page.getByRole('listitem', { name: 'Negar' });
+  await expect(row).toContainText('has not started yet');
+
+  const n = await device(browser, p, true);
+  await n.page.goto('/');
+  await shot(n.page, 'sign-in-phone-plain');
+  await signIn(n.page, 'negar');
+  await expect(n.page.getByLabel('Your name')).toHaveValue('Negar');
+  await n.page.getByRole('button', { name: 'Start learning' }).click();
+  await expect(n.page.getByRole('heading', { name: 'Hoi Negar!' })).toBeVisible();
+  // Closing the browser does not sign out.
+  await n.page.reload();
+  await expect(n.page.getByRole('heading', { name: 'Hoi Negar!' })).toBeVisible();
+  await n.page.getByRole('button', { name: 'Settings' }).click();
+  await expect(n.page.getByText(/Signed in as/)).toContainText('negar');
+  await expect(n.page.getByRole('heading', { name: /Everyone’s accounts/ })).toHaveCount(0);
+
+  // Negar chooses her own password; later she forgets it and Ali sets a new one.
+  await n.page.getByText('Change username or password').click();
+  await n.page.getByLabel('Current password').fill(PASSWORD);
+  await n.page.getByLabel(/New password/).fill('mijn-eigen-woord');
+  await n.page.getByRole('button', { name: 'Save', exact: true }).click();
+  await expect(n.page.getByText(/^Saved/)).toBeVisible();
+  if (process.env.SHOTS) await a.page.getByRole('region', { name: 'Everyone’s accounts' }).screenshot({ path: `${process.env.SHOTS}/accounts-list.png` });
+  await row.getByRole('button', { name: 'Change' }).click();
+  await row.getByLabel(/New password/).fill('nieuw-van-ali');
+  await row.getByRole('button', { name: 'Save' }).click();
+  await expect(row.getByRole('button', { name: 'Change' })).toBeVisible();
+  for (const t of p.access.values()) t.until = 0;
+  await n.page.getByRole('button', { name: 'Sync now' }).click();
+  await n.page.getByLabel('Password', { exact: true }).fill('nieuw-van-ali');
+  await n.page.getByRole('button', { name: 'Sign in again' }).click();
+  await expect(n.page.getByText(/^Up to date/)).toBeVisible();
+
+  await row.getByRole('button', { name: 'Delete' }).click();
+  await row.getByRole('button', { name: 'Delete Negar’s account' }).click();
+  await expect(row).toHaveCount(0);
+  const again = await device(browser, p);
+  await again.page.goto('/');
+  await signIn(again.page, 'negar', 'nieuw-van-ali');
+  await expect(again.page.getByRole('alert')).toHaveText('That username or password is not right.');
+  expect(a.errors).toEqual([]);
+  for (const d of [a, n, again]) await d.ctx.close();
 });

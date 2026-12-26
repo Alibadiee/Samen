@@ -11,8 +11,8 @@ import { UNITS } from '../../src/content/load';
 import { houses } from '../../src/learn/street';
 import { SupabaseRelay } from '../../src/sync/supabaseRelay';
 import { accountConfig } from '../../src/account/config';
-import { readGoogleReturn } from '../../src/account/auth';
-import { PROJECT, startProject, memory } from './harness';
+import { Auth } from '../../src/account/auth';
+import { CONFIG, PASSWORD, PROJECT, startProject, memory } from './harness';
 import { TEST_KEY } from '../sync/supabaseHarness';
 
 // Each test starts its own Postgres, which is slow on a busy machine.
@@ -24,10 +24,9 @@ type SignedIn = Awaited<ReturnType<Project['signIn']>>;
 /** Ali first (with the sync code), then a friend through his link. */
 async function friends() {
   const p = await startProject();
-  const ali = await p.signIn('ali@example.com', 'Ali A');
-  expect(await ali.client.join('Ali', { code: p.code })).toEqual({ ok: true });
-  const noor = await p.signIn('noor@example.com', 'Noor N');
-  expect(await noor.client.join('Noor', { invite: (await ali.client.invite()).secret })).toEqual({ ok: true, friend: 'Ali' });
+  const ali = await p.register('ali', { code: p.code });
+  const noor = await p.register('noor', { invite: (await ali.client.invite()).secret });
+  expect(noor.joined).toEqual({ ok: true, friend: 'Ali' });
   return { p, ali, noor, aliId: ali.auth.session!.user.id, noorId: noor.auth.session!.user.id };
 }
 
@@ -44,34 +43,38 @@ const meta = { v: 1 as const, mode: 'wordDuel' as const, seed: 's', upToUnit: 1,
 const right = { answers: [{ itemId: 'a', correct: true, ms: 1000 }], done: true };
 
 describe('who gets in', () => {
-  it('needs an invite or the sync code', async () => {
+  it('needs an invite or the sync code, and leaves nothing behind without one', async () => {
     const p = await startProject();
-    const stranger = await p.signIn('x@example.com', 'X');
-    expect(await stranger.client.me()).toEqual({ member: false });
-    expect(await stranger.client.join('X')).toEqual({ ok: false, reason: 'uninvited' });
-    expect(await stranger.client.join('X', { code: 'WRONG' })).toEqual({ ok: false, reason: 'code' });
-    expect(await stranger.client.join('X', { invite: 'nope' })).toEqual({ ok: false, reason: 'invite' });
-    await expect(stranger.client.list('')).rejects.toThrow(/not joined/);
+    const { auth } = p.visitor();
+    expect(await auth.register('x', PASSWORD, {})).toEqual({ ok: false, reason: 'uninvited' });
+    expect(await auth.register('xan', PASSWORD, { code: 'WRONG' })).toEqual({ ok: false, reason: 'code' });
+    expect(await auth.register('xan', PASSWORD, { invite: 'nope' })).toEqual({ ok: false, reason: 'invite' });
+    expect((await p.db.query('select 1 from auth.users')).rows).toEqual([]);
+    await expect(auth.signIn('xan', PASSWORD)).rejects.toThrow('That username or password is not right.');
   });
 
-  it('or being the first person in a project that never had a sync code', async () => {
-    const fresh = await startProject({ older: false });
-    const first = await fresh.signIn('a@example.com', 'A');
-    expect(await first.client.join('A')).toEqual({ ok: true });
-    const second = await fresh.signIn('b@example.com', 'B');
-    expect(await second.client.join('B')).toEqual({ ok: false, reason: 'uninvited' });
+  it('the owner’s link makes the first account, once, and that account manages the others', async () => {
+    const p = await startProject({ older: false });
+    expect(await p.visitor().auth.register('early', PASSWORD, {})).toEqual({ ok: false, reason: 'uninvited' });
+    const ali = await p.register('Ali', { invite: p.owner });
+    expect(ali.auth.session!.user).toMatchObject({ username: 'ali', name: 'Ali' });
+    expect(await ali.client.me()).toMatchObject({ member: true, admin: true });
+    expect(await p.visitor().auth.register('second', PASSWORD, { invite: p.owner })).toEqual({ ok: false, reason: 'invite' });
+    // Running the script again offers no new link while someone manages Samen.
+    const again = await p.db.exec(readFileSync(new URL('../../supabase/accounts.sql', import.meta.url), 'utf8'));
+    expect(again.at(-1)!.rows).toEqual([{ result: 'Samen accounts are ready.' }]);
   });
 
   it('an invite link works once and not for yourself', async () => {
     const { p, ali } = await friends();
     const { secret } = await ali.client.invite();
     expect(await ali.client.join('Ali', { invite: secret })).toEqual({ ok: false, reason: 'own-invite' });
-    const b = await p.signIn('b@example.com', 'B');
-    expect(await b.client.join('B', { invite: secret })).toEqual({ ok: true, friend: 'Ali' });
-    const c = await p.signIn('c@example.com', 'C');
-    expect(await c.client.join('C', { invite: secret })).toEqual({ ok: false, reason: 'invite' });
+    // Someone who already has an account only becomes a friend.
+    const bo = await p.register('bob', { code: p.code });
+    expect(await bo.client.join('Bob', { invite: secret })).toEqual({ ok: true, friend: 'Ali' });
+    expect(await p.visitor().auth.register('cas', PASSWORD, { invite: secret })).toEqual({ ok: false, reason: 'invite' });
     await p.db.exec(`insert into samen_friend_invites select acct_hash_('old'), '${ali.auth.session!.user.id}', now() - interval '1 minute'`);
-    expect(await c.client.join('C', { invite: 'old' })).toEqual({ ok: false, reason: 'invite' });
+    expect(await p.visitor().auth.register('cas', PASSWORD, { invite: 'old' })).toEqual({ ok: false, reason: 'invite' });
   });
 
   it('running the script again keeps everything', async () => {
@@ -80,6 +83,94 @@ describe('who gets in', () => {
     await p.db.exec(readFileSync(new URL('../../supabase/accounts.sql', import.meta.url), 'utf8'));
     expect(await ali.client.people()).toHaveLength(1);
     expect(await ali.client.readMany(['profiles/a.txt'])).toEqual({ 'profiles/a.txt': 'x' });
+  });
+});
+
+describe('usernames and passwords', () => {
+  it('a username is unique whatever the capitals, and both have a form', async () => {
+    const { p } = await friends();
+    const by = { code: p.code };
+    const reg = (u: string, w = PASSWORD) => p.visitor().auth.register(u, w, by);
+    await expect(reg('ALI')).rejects.toThrow('already taken');
+    for (const bad of ['al', 'علی رضا', 'a b c', '.ali', 'x'.repeat(31)]) await expect(reg(bad)).rejects.toThrow(/3 to 30/);
+    for (const bad of ['short', 'é'.repeat(40)]) await expect(reg('mina', bad)).rejects.toThrow(/at least 8/);
+    expect((await p.db.query('select 1 from auth.users')).rows).toHaveLength(2);
+    await expect(p.signIn('ali', 'something else')).rejects.toThrow('That username or password is not right.');
+    expect((await p.signIn(' Ali ')).auth.session!.user.username).toBe('ali');
+  });
+
+  it('a sign-up made around Samen cannot keep a username', async () => {
+    const { p } = await friends();
+    await p.db.exec(`insert into auth.users (id, email) values (gen_random_uuid(), 'mina@samen.invalid')`);
+    expect((await p.register('mina', { code: p.code })).joined.ok).toBe(true);
+  });
+
+  it('changing your own needs the current password and signs out the other devices, not this one', async () => {
+    const { p, ali } = await friends();
+    const phone = await p.signIn('ali');
+    await expect(ali.client.changeLogin('wrong one', 'ali', 'nieuw-wachtwoord')).rejects.toThrow(/current password/);
+    await expect(ali.client.changeLogin(PASSWORD, 'noor')).rejects.toThrow('already taken');
+    await ali.client.changeLogin(PASSWORD, 'alireza', 'nieuw-wachtwoord');
+    for (const a of p.access.values()) a.until = 0;
+    expect((await ali.client.me()).member).toBe(true);
+    await expect(phone.client.me()).rejects.toThrow(/signed out/);
+    await expect(p.signIn('ali')).rejects.toThrow(/not right/);
+    await p.signIn('alireza', 'nieuw-wachtwoord');
+  });
+});
+
+describe('managing accounts', () => {
+  async function managed() {
+    const p = await startProject();
+    const ali = await p.register('ali', { invite: p.owner });
+    await ali.client.addAccount('Negar', 'negar', PASSWORD);
+    const negar = await p.signIn('negar');
+    return { p, ali, negar, id: negar.auth.session!.user.id };
+  }
+
+  it('the admin adds someone, who can sign in and play with them at once', async () => {
+    const { ali, negar, id } = await managed();
+    expect(negar.auth.session!.user.name).toBe('Negar');
+    expect(await negar.client.me()).toMatchObject({ member: true, admin: false, profileId: null });
+    expect(await ali.client.people()).toMatchObject([{ id, name: 'Negar' }]);
+    expect(await ali.client.accounts()).toMatchObject([
+      { username: 'ali', admin: true, me: true },
+      { username: 'negar', name: 'Negar', admin: false, me: false, started: false },
+    ]);
+    await expect(ali.client.addAccount('N', 'negar', PASSWORD)).rejects.toThrow('already taken');
+    expect(await ali.client.accounts()).toHaveLength(2);
+  });
+
+  it('a new username keeps the sign-in; a new password ends it', async () => {
+    const { p, ali, negar, id } = await managed();
+    const expire = () => p.access.forEach((a) => (a.until = 0));
+    await ali.client.editAccount(id, 'negar.a');
+    expire();
+    expect((await negar.client.me()).member).toBe(true);
+    await p.signIn('negar.a');
+    await ali.client.editAccount(id, 'negar.a', 'nieuw-wachtwoord');
+    expire();
+    await expect(negar.client.me()).rejects.toThrow(/signed out/);
+    await p.signIn('negar.a', 'nieuw-wachtwoord');
+  });
+
+  it('deleting removes everything of theirs and only theirs', async () => {
+    const { p, ali, negar, id } = await managed();
+    await negar.client.write('profiles/x.txt', 'x');
+    await ali.client.write('profiles/x.txt', 'x');
+    await ali.client.deleteAccount(id);
+    await expect(p.signIn('negar')).rejects.toThrow(/not right/);
+    await expect(negar.client.list('')).rejects.toThrow(/not in Samen any more/);
+    expect((await p.db.query('select owner from samen_account_files')).rows).toEqual([{ owner: ali.auth.session!.user.id }]);
+    await expect(ali.client.deleteAccount(ali.auth.session!.user.id)).rejects.toThrow(/not there/);
+    await expect(ali.client.editAccount(id, 'negar')).rejects.toThrow(/not there/);
+  });
+
+  it('nobody else can', async () => {
+    const { ali, negar } = await managed();
+    const aliId = ali.auth.session!.user.id;
+    for (const tried of [negar.client.accounts(), negar.client.addAccount('X', 'xan', PASSWORD), negar.client.editAccount(aliId, 'ali', PASSWORD), negar.client.deleteAccount(aliId)])
+      await expect(tried).rejects.toThrow(/Only the person who manages/);
   });
 });
 
@@ -94,13 +185,13 @@ describe('privacy', () => {
     expect(await ali.client.readMany(['profiles/p/secret.txt'])).toEqual({ 'profiles/p/secret.txt': 'ali' });
   });
 
-  it('tables and helpers are closed to visitors and signed-in people; visitors can call nothing', async () => {
+  it('tables and helpers are closed to visitors and signed-in people; visitors can only ask for an account', async () => {
     const { p, aliId } = await friends();
     const fns = (await p.db.query<{ proname: string }>(`select proname from pg_proc where proname like 'acct\\_%'`)).rows.map((r) => r.proname);
     expect(fns.length).toBeGreaterThan(25);
     for (const fn of fns) {
       const may = async (role: string) => (await p.db.query<{ ok: boolean }>(`select bool_and(has_function_privilege($1, oid, 'execute')) as ok from pg_proc where proname = $2`, [role, fn])).rows[0]!.ok;
-      expect([fn, await may('anon')]).toEqual([fn, false]);
+      expect([fn, await may('anon')]).toEqual([fn, fn === 'acct_register']);
       expect([fn, await may('authenticated')]).toEqual([fn, !fn.endsWith('_')]);
     }
     const tables = (await p.db.query<{ tablename: string }>(`select tablename from pg_tables where schemaname = 'public' and tablename like 'samen%'`)).rows;
@@ -130,8 +221,7 @@ describe('privacy', () => {
 
   it('one partner each, and strangers cannot be asked', async () => {
     const { p, ali, noor, aliId, noorId } = await friends();
-    const c = await p.signIn('c@example.com', 'C');
-    await c.client.join('C', { invite: (await ali.client.invite()).secret });
+    const c = await p.register('ccc', { invite: (await ali.client.invite()).secret });
     const cId = c.auth.session!.user.id;
     await expect(c.client.partner(noorId, true)).rejects.toThrow(/not connected/);
     await expect(c.client.startGame(noorId, meta)).rejects.toThrow(/not connected/);
@@ -163,7 +253,7 @@ describe('staying signed in', () => {
 
   it('signing out everywhere ends the other device, which keeps its work and says so', async () => {
     const { p, ali } = await friends();
-    const phone = await p.signIn('ali@example.com', 'Ali A');
+    const phone = await p.signIn('ali');
     const id = randomUUID();
     await phone.client.setProfile(id);
     const { service } = await device(phone, id, 'Ali');
@@ -188,18 +278,15 @@ describe('staying signed in', () => {
     expect((await ali.client.me()).member).toBe(true);
   });
 
-  it('refuses an answer from Google that was not asked for here', async () => {
-    const p = await startProject();
-    const { auth } = await p.signIn('a@example.com', 'A');
-    await expect(auth.finishGoogle({ idToken: 'x', state: 'y' })).rejects.toThrow(/not started here/);
-    expect(readGoogleReturn('#state=s&id_token=t')).toEqual({ idToken: 't', state: 's' });
-    expect(readGoogleReturn('#error=access_denied&state=s')).toEqual({ error: 'access_denied', state: 's' });
-    expect(readGoogleReturn('#home=abc')).toBeNull();
+  it('a sign-in from before usernames asks to sign in again', () => {
+    const storage = memory();
+    storage.setItem('samen.session', JSON.stringify({ access: 'a', refresh: 'r', expiresAt: 0, user: { id: 'x', email: 'a@example.com', name: 'A' } }));
+    expect(new Auth(CONFIG, storage).session).toBeNull();
   });
 
-  it('accounts need all three public values', () => {
-    expect(accountConfig({ VITE_SUPABASE_URL: 'https://a.supabase.co/', VITE_SUPABASE_KEY: 'k' })).toBeNull();
-    expect(accountConfig({ VITE_SUPABASE_URL: 'https://a.supabase.co/', VITE_SUPABASE_KEY: 'k', VITE_GOOGLE_CLIENT_ID: 'g' })).toEqual({ url: 'https://a.supabase.co', key: 'k', googleClientId: 'g' });
+  it('accounts need both public values', () => {
+    expect(accountConfig({ VITE_SUPABASE_URL: 'https://a.supabase.co/' })).toBeNull();
+    expect(accountConfig({ VITE_SUPABASE_URL: 'https://a.supabase.co/', VITE_SUPABASE_KEY: 'k' })).toEqual({ url: 'https://a.supabase.co', key: 'k' });
   });
 });
 
@@ -214,7 +301,7 @@ describe('two devices of one person', () => {
     ali.storage.setItem(`samen.place.${id}.u01/les-2`, JSON.stringify(place));
     expect((await laptop.service.syncNow())!.status).toBe('synced');
 
-    const onPhone = await p.signIn('ali@example.com', 'Ali A');
+    const onPhone = await p.signIn('ali');
     const phone = await device(onPhone, id);
     expect((await phone.service.syncNow())!.status).toBe('synced');
     expect((await phone.service.profileState(id)).xpTotal).toBeGreaterThan(0);
@@ -266,8 +353,7 @@ describe('moving older progress', () => {
     const oldFiles = (await p.db.query('select path, content from samen_files order by path')).rows;
 
     // A connected laptop's own access is enough to join.
-    const ali = await p.signIn('ali@example.com', 'Ali A');
-    expect(await ali.client.join('Ali', { code: (await one.store.getMeta('relay'))!.code })).toEqual({ ok: true });
+    const ali = await p.register('ali', { code: (await one.store.getMeta('relay'))!.code });
     await ali.client.setProfile(aliP);
     const { events } = await moveHistory(one, ali.client, aliP);
     expect(events).toBeGreaterThan(300);
@@ -281,8 +367,7 @@ describe('moving older progress', () => {
     expect((await p.db.query(`select path, content from samen_files where path not like 'backups/%' order by path`)).rows).toEqual(oldFiles.filter((f) => !(f as { path: string }).path.startsWith('backups/')));
 
     // Negar signs in: partners at once, Ali's learner is taken, and hers can't be claimed by someone else.
-    const negar = await p.signIn('negar@example.com', 'Negar N');
-    await negar.client.join('Negar', { code: p.code });
+    const negar = await p.register('negar', { code: p.code });
     expect((await negar.client.me()).taken).toEqual([aliP]);
     await expect(negar.client.setProfile(aliP)).rejects.toThrow(/belongs to another/);
     await negar.client.setProfile(negarP);
@@ -301,8 +386,7 @@ describe('moving older progress', () => {
     const p = await startProject();
     const one = await olderLaptop(p);
     const id = await one.createProfile('Ali', 'tulip');
-    const ali = await p.signIn('ali@example.com', 'Ali A');
-    await ali.client.join('Ali', { code: p.code });
+    const ali = await p.register('ali', { code: p.code });
     p.state.offline = true;
     await expect(moveHistory(one, ali.client, id)).rejects.toThrow(/internet connection/);
     p.state.offline = false;
@@ -338,7 +422,7 @@ describe('games between friends', () => {
     const st = await A.service.profileState(a);
     expect(st.coopResults).toHaveLength(1);
     expect(st.coopResults[0]).toMatchObject({ sessionId: g.id, partnerProfileId: n });
-    const phone = await device(await p.signIn('ali@example.com', 'Ali A'), a);
+    const phone = await device(await p.signIn('ali'), a);
     await phone.service.syncNow();
     expect((await phone.service.profileState(a)).coopResults).toHaveLength(1);
     // A finished side is final.
@@ -351,8 +435,7 @@ describe('games between friends', () => {
     const g = await ali.client.startGame(noorId, meta, right, right);
     expect((await noor.client.games())[0]).toMatchObject({ id: g.id, seen: false, mine: right });
     await expect(ali.client.startGame(noorId, meta, null, right)).rejects.toThrow(/not-finished/);
-    const c = await p.signIn('c@example.com', 'C');
-    await c.client.join('C', { invite: (await ali.client.invite()).secret });
+    const c = await p.register('ccc', { invite: (await ali.client.invite()).secret });
     await expect(c.client.game(g.id)).rejects.toThrow(/over or was taken back/);
     await expect(c.client.putGame(g.id, right)).rejects.toThrow(/over or was taken back/);
     expect(await c.client.collectGame(g.id)).toBe(false);

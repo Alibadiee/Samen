@@ -1,6 +1,6 @@
-# 0010: Accounts with Google sign-in, friends and games
+# 0010: Accounts, friends and games
 
-Date: 2026-12-26. Status: accepted. Replaces the sign-in-free access of 0008 and 0009 once accounts are configured.
+Date: 2026-12-26. Status: accepted; sign-in changed to usernames on the same day, see 0011. Replaces the sign-in-free access of 0008 and 0009 once accounts are configured.
 
 ## Context
 Ali asked for an easy sign-in for himself, Negar and others, private data per person, the same account on laptop and phone,
