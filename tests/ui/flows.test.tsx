@@ -120,6 +120,32 @@ describe('the evening', () => {
     expect(ctx.go).toHaveBeenCalledWith({ name: 'home' });
   });
 
+  it('pressing twice after the break does not skip the block after it', async () => {
+    const { service, learning } = await setup();
+    const p = await service.createProfile('Ali', 'tulip');
+    storeEvening(p, { ...newEvening(learning.today(), 60, 0, Date.now()), block: 3, ms: 31 * 60_000 });
+    mount(ctxFor(service, learning, p), <EveningRunner />);
+    const b = await screen.findByText('Carry on');
+    fireEvent.click(b);
+    fireEvent.click(b);
+    expect(await screen.findByText('New neighbours', { exact: false, selector: 'h1' })).toBeTruthy();
+    expect(evening(p).block).toBe(4);
+  });
+
+  it('an evening that went on on another device is taken over, and an idle screen does not overtake it', async () => {
+    const { service, learning } = await setup();
+    const p = await service.createProfile('Negar', 'tulip');
+    const view = mount(ctxFor(service, learning, p), <EveningRunner />);
+    await screen.findByText('Got it');
+    const other = { ...newEvening(learning.today(), 60, 0, Date.now()), block: 8, ms: 59 * 60_000, answered: 4, right: 4 };
+    storeEvening(p, other, Date.now() + 1000);
+    service.changed();
+    expect(await screen.findByText('That was your evening')).toBeTruthy();
+    storeEvening(p, { ...other, ms: 61 * 60_000 }, Date.now() + 60_000);
+    view.unmount();
+    expect(evening(p).ms).toBe(61 * 60_000);
+  });
+
   it('acting out a conversation: your lines in English, then the Dutch, and it is recorded once', async () => {
     const { service, learning } = await setup();
     const p = await service.createProfile('Negar', 'tulip');

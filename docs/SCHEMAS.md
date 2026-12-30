@@ -693,6 +693,9 @@ See [ADR 0002](adr/0002-event-log.md) for why.
               "type": "integer",
               "minimum": 0,
               "maximum": 14400000
+            },
+            "half": {
+              "type": "boolean"
             }
           },
           "required": [

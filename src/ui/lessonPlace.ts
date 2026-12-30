@@ -45,12 +45,14 @@ export function loadEvening(profileId: string, day: string, now: number): Evenin
   }
 }
 
-export function storeEvening(profileId: string, e: Evening) {
+/** Returns the stamp it was kept with: the newest one wins between devices. */
+export function storeEvening(profileId: string, e: Evening, at = Date.now()): number {
   try {
-    localStorage.setItem(eveningKey(profileId), JSON.stringify({ ...e, at: Date.now() }));
+    localStorage.setItem(eveningKey(profileId), JSON.stringify({ ...e, at }));
   } catch {
     // Storage refused: the evening is not resumed after a reload.
   }
+  return at;
 }
 
 const key = (profileId: string, unitId: string, lessonId: string) => `samen.place.${profileId}.${unitId}/${lessonId}`;

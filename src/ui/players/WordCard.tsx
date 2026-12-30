@@ -17,7 +17,7 @@ export function WordDetails({ l }: { l: LexemeEntry }) {
       {l.plural && <p>Plural: {l.plural}</p>}
       {l.verb && (
         <p>
-          {l.verb.present3} · {l.verb.pastSg}/{l.verb.pastPl} · {l.verb.aux === 'zijn' ? 'is' : 'heeft'} {l.verb.participle}
+          {l.verb.present3} · {l.verb.pastSg}/{l.verb.pastPl} · {l.verb.aux === 'zijn' ? 'is' : l.verb.aux === 'hebben' ? 'heeft' : 'heeft of is'} {l.verb.participle}
           {l.verb.separablePrefix && <span className="badge" style={{ marginLeft: 6 }}>separable</span>}
           {l.verb.irregular && <span className="badge warn" style={{ marginLeft: 6 }}>irregular</span>}
         </p>

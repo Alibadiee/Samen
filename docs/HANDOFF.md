@@ -11,6 +11,7 @@ Last updated: 2026-12-21 (all four milestones built; see [READINESS.md](READINES
 - 2026-12-22, upgrade stage 1 and 2: recorded voices (docs/AUDIO.md, recordings not made yet) and connect links (ADR 0009).
 - 2026-12-26, accounts (docs/ACCOUNTS.md, ADR 0010 and 0011): usernames and passwords, managing accounts, private storage per person, moving older progress, friends,
   partners, games without codes. Off until the two public build values are set.
+- 2026-12-30, the one-hour evening (ADR 0012): blocks on a clock, resume anywhere, lesson parts, half-lit windows, speaking parts, ten minutes for two; no codes in view for accounts.
 - Waiting on Ali: create the Supabase project (docs/SUPABASE-SETUP.md) and choose hosting (docs/SETUP.md, Cloudflare Pages recommended).
 
 ## How to run
@@ -33,7 +34,7 @@ npm run docs:schemas     # regenerate docs/SCHEMAS.md after changing src/core/ev
 | `src/store/` | IndexedDB (Dexie), device identity, sequence counter |
 | `src/sync/` | Sync engine, `supabaseRelay.ts` (client), fake relay; `supabase/setup.sql` is the database setup |
 | `src/account/` | Accounts: `auth.ts` (sign-in, session), `client.ts` (server calls), `hub.ts` (friends, games, after each sync), `move.ts` (older progress), `street.ts` (what a partner sees). SQL in `supabase/accounts.sql`; emulator in `tests/account/harness.ts` |
-| `src/learn/` | SRS (ts-fsrs), session planner, rule checker, placement, readiness, co-op sets and channel |
+| `src/learn/` | SRS (ts-fsrs), the evening (`evening.ts`), lesson parts (`lesson.ts`), course order (`planner.ts`), rule checker, placement, readiness, co-op sets and channel |
 | `src/adapters/` | Claude (`anthropicLlm.ts`), offline LLM, speech (Web Speech, Azure, OpenAI), key store, registry |
 | `src/app/` | `service.ts` (data and sync API), `learning.ts` (learning API), `tabLock.ts` (one tab at a time) |
 | `src/ui/` | `App.tsx` shell and nav, `screens/`, `players/` (exercises, word cards, content views), `components/`, `street/` (drawn houses, riders, faces; the state behind them is `src/learn/street.ts`) |
@@ -41,19 +42,20 @@ npm run docs:schemas     # regenerate docs/SCHEMAS.md after changing src/core/ev
 | `e2e/` | Playwright specs; `e2e/fixtures.ts` routes the Supabase URL to the harness so two browser contexts sync for real |
 
 ## Decisions
-`docs/adr/` 0001 to 0010. The ones to read first: event log (0002), sync without sign-in (0003, transport in 0008), adapters and
+`docs/adr/` 0001 to 0012. The ones to read first: event log (0002), sync without sign-in (0003, transport in 0008), adapters and
 model routing (0005), one tab and offline (0007).
 
 ## Things that are easy to get wrong
 - Lessons are keyed `unitId/lessonId` (lesson ids repeat across units).
-- Card ids are `w:<unit>:<lexeme>:r|p`; produce cards appear only after the recognise card.
+- Card ids are `w:<unit>:<lexeme>:r|p`; a new word gets both, first by choosing its meaning, then by typing it.
 - `setup.sql` must stay safe to re-run (keeps data and code). Change it with `create or replace`, and keep the
   revokes: only the ten granted `samen_*` functions are callable with the publishable key.
 - Co-op games are not deleted at the end (the partner may still be reading the result); `CoopChannel.host` sweeps games
   idle for 24 hours.
 - Answers and reviews are reported once per item even on double clicks (guards in the players); keep that when editing.
 - Word help (`src/learn/glossary.ts`) comes from the course words, their forms and `src/content/coreGlosses.ts`; a word it does not know says so.
-- Where a learner stopped in a lesson (`src/ui/lessonPlace.ts`) and the sound setting stay on that computer and are not synced.
+- Where a learner stopped in a lesson (`src/ui/lessonPlace.ts`) is synced for accounts (`src/account/places.ts`); the sound setting stays on that device.
+- The evening's clock is tested with `e2e/evenings.spec.ts` (two evenings; `NIGHTS=14` before a release).
 - The course content is its own build chunk (`vite.config.ts`), so app updates leave it cached.
 - The street is worked out from recorded learning (`src/learn/street.ts`) and never stored, so it needs no sync of its own.
 - A screen with the `runner` class hides the menu (CSS `:has`). Give every such screen its own Stop button.

@@ -72,6 +72,7 @@ test('placement test: thirty items without feedback, then a saved starting point
 test('backup: download on one computer, restore on a fresh one', async ({ page, browser }) => {
   await addLearner(page, 'Ali');
   await page.getByRole('button', { name: 'Settings' }).click();
+  await page.getByText(/^Advanced/).click();
   const [download] = await Promise.all([page.waitForEvent('download'), page.getByRole('button', { name: 'Download backup' }).click()]);
   const file = await download.path();
   const fresh = await browser.newContext();

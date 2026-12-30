@@ -61,12 +61,16 @@ export function EveningRunner() {
   const [shown, setShown] = useState<Evening | null>(null);
   const [view, setView] = useState<View>({ kind: 'loading' });
   const alive = useRef(true);
+  /** Stamp of what this screen kept last, and whether time went by since. */
+  const kept = useRef(0);
+  const sinceKept = useRef(0);
 
   const update = useCallback(
     (change: Partial<Evening>, show = true) => {
       if (!ev.current) return;
       ev.current = { ...ev.current, ...change };
-      storeEvening(profileId, ev.current);
+      kept.current = storeEvening(profileId, ev.current);
+      sinceKept.current = 0;
       if (show) setShown(ev.current);
     },
     [profileId],
@@ -81,12 +85,14 @@ export function EveningRunner() {
   }, [learning, profileId, update]);
   useEffect(() => {
     alive.current = true;
-    const onHide = () => document.visibilityState === 'hidden' && update({}, false);
+    // Only when something happened here: a screen left open must not overtake the evening going on on another device.
+    const keep = () => sinceKept.current > 0 && update({}, false);
+    const onHide = () => document.visibilityState === 'hidden' && keep();
     document.addEventListener('visibilitychange', onHide);
     return () => {
       alive.current = false;
       document.removeEventListener('visibilitychange', onHide);
-      update({}, false);
+      keep();
       void bank();
     };
   }, [bank, update]);
@@ -122,11 +128,20 @@ export function EveningRunner() {
     }
   }, [bank, learning, profileId, service, update]);
 
-  const leaveBlock = async () => {
-    update({ block: nextBlock(ev.current!) });
-    await bank();
-    await open();
+  // A second press while the next task is being fetched must not skip a block.
+  const moving = useRef(false);
+  const move = async (toNext: boolean) => {
+    if (moving.current) return;
+    moving.current = true;
+    try {
+      if (toNext) update({ block: nextBlock(ev.current!) });
+      await bank();
+      await open();
+    } finally {
+      moving.current = false;
+    }
   };
+  const leaveBlock = () => move(true);
 
   useEffect(() => {
     let on = true;
@@ -135,7 +150,9 @@ export function EveningRunner() {
       const day = learning.today();
       const st = await service.profileState(profileId);
       if (!on) return;
-      ev.current = loadEvening(profileId, day, now) ?? newEvening(day, st.settings.dailyGoalMinutes, st.xpTotal, now);
+      const found = loadEvening(profileId, day, now);
+      kept.current = found?.at ?? 0;
+      ev.current = found ?? newEvening(day, st.settings.dailyGoalMinutes, st.xpTotal, now);
       setShown(ev.current);
       await open();
     })();
@@ -144,15 +161,29 @@ export function EveningRunner() {
     };
   }, [learning, open, profileId, service]);
 
-  const sinceShown = useRef(0);
+  // The evening went on on another device and came in with a sync: carry on from there.
+  useEffect(
+    () => {
+      const stop = service.subscribe(() => {
+        const e = loadEvening(profileId, learning.today(), Date.now());
+        if (!ev.current || !e || e.at <= kept.current) return;
+        kept.current = e.at;
+        sinceKept.current = 0;
+        ev.current = e;
+        setShown(e);
+        void open();
+      });
+      return () => void stop();
+    },
+    [learning, open, profileId, service],
+  );
+
   usePracticeTime((ms) => {
     const e = ev.current;
     if (!e || e.done) return;
     ev.current = { ...e, ms: e.ms + ms };
-    sinceShown.current += ms;
-    if (sinceShown.current < 5_000) return;
-    sinceShown.current = 0;
-    update({});
+    sinceKept.current += ms;
+    if (sinceKept.current >= 5_000) update({});
   });
 
   if (!shown || view.kind === 'loading') return <p>Getting your evening ready…</p>;
@@ -166,7 +197,7 @@ export function EveningRunner() {
         e={shown}
         onMore={() => {
           update(tenMore(ev.current!));
-          void open();
+          void move(false);
         }}
       />
     );
@@ -187,7 +218,7 @@ export function EveningRunner() {
           onFixed: (id) => update({ misses: ev.current!.misses.filter((x) => x !== id) }),
           onFinished: (id) => update({ lessons: [...ev.current!.lessons.filter((x) => x !== id), id] }),
           onLeave: () => void leaveBlock(),
-          onCarryOn: () => void (mustLeave(ev.current!, 'part') ? leaveBlock() : open()),
+          onCarryOn: () => void move(mustLeave(ev.current!, 'part')),
         }}
       />
     );

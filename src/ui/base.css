@@ -67,6 +67,7 @@ a { color: var(--accent-2); }
 .nav button { background: none; border: 0; padding: 0.5rem 0.85rem; border-radius: 10px; }
 .nav button:hover { background: var(--surface-2); }
 .nav button[aria-current='page'] { background: var(--accent-2); color: var(--bg); font-weight: 650; }
+.nav .short { display: none; }
 .nav .spacer { flex: 1; }
 .nav .who { font-size: 0.95rem; color: var(--muted); white-space: nowrap; }
 .main { padding: 0.75rem 2rem 4rem; max-width: 80rem; margin: 0 auto; }
@@ -89,7 +90,8 @@ a { color: var(--accent-2); }
 .runner h1 { font-size: 1.5rem; margin: 0; }
 @media (max-width: 860px) {
   .nav { padding: 0.6rem 1rem; }
-  .nav .who { display: none; }
+  .nav .who, .nav .long { display: none; }
+  .nav .short { display: inline; }
   .nav .tabs { position: fixed; inset: auto 0 0; z-index: 20; background: var(--surface); border-top: 1px solid var(--line); padding: 0.4rem 0.4rem calc(0.4rem + env(safe-area-inset-bottom)); display: grid; grid-template-columns: repeat(5, 1fr); }
   .nav .tabs button { padding: 0.7rem 0; font-size: 0.8rem; white-space: nowrap; }
   .nav > button { padding: 0.45rem 0.6rem; font-size: 0.92rem; }
@@ -102,6 +104,9 @@ a { color: var(--accent-2); }
 .grid { display: grid; gap: 1rem; grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr)); }
 .grid > .card { margin: 0; }
 .card.option { display: flex; flex-direction: column; justify-content: flex-start; gap: 0.2rem; }
+.settings > details { margin: 1.25rem 0 0; }
+.settings > details > summary { font: 650 1.1rem var(--display); cursor: pointer; padding: 0.6rem 0; }
+.settings :is(details > section, details > fieldset, details > div) { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 1.1rem 1.25rem; margin: 0.75rem 0 0; }
 .settings > :is(section, fieldset) { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 1.1rem 1.25rem; margin: 1.25rem 0 0; }
 details > summary { cursor: pointer; }
 details[open] > summary { margin-bottom: 0.6rem; }

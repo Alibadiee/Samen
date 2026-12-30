@@ -32,7 +32,7 @@ export function BackupPanel() {
     if (!pending) return;
     await service.importBackup(pending.events, mode);
     setPending(null);
-    setMsg(mode === 'merge' ? 'Backup merged.' : 'This computer now matches the backup.');
+    setMsg(mode === 'merge' ? 'Backup merged.' : 'This device now matches the backup.');
   };
 
   return (

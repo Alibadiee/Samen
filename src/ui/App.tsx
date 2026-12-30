@@ -26,11 +26,11 @@ import { Trouble } from './screens/Trouble';
 import { Words } from './screens/Words';
 import { ServiceContext, useLive } from './useService';
 
-const NAV: { route: Route; label: string }[] = [
+const NAV: { route: Route; label: string; /** On a phone, where five have to fit. */ short?: string }[] = [
   { route: { name: 'home' }, label: 'Tonight' },
-  { route: { name: 'units' }, label: 'Our street' },
+  { route: { name: 'units' }, label: 'Our street', short: 'Street' },
   { route: { name: 'words' }, label: 'Words' },
-  { route: { name: 'coop' }, label: 'Play together' },
+  { route: { name: 'coop' }, label: 'Play together', short: 'Play' },
   { route: { name: 'report' }, label: 'Progress' },
 ];
 
@@ -149,8 +149,9 @@ export function Shell({ service, profileId, storage, welcome, onSwitch, onSignIn
           <span className="brand">Samen</span>
           <div className="tabs">
             {NAV.map((n) => (
-              <button key={n.route.name} type="button" aria-current={section === n.route.name ? 'page' : undefined} onClick={() => go(n.route)}>
-                {n.label}
+              <button key={n.route.name} type="button" aria-label={n.label} aria-current={section === n.route.name ? 'page' : undefined} onClick={() => go(n.route)}>
+                <span className={n.short ? 'long' : undefined}>{n.label}</span>
+                {n.short && <span className="short">{n.short}</span>}
               </button>
             ))}
           </div>
