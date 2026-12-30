@@ -1,0 +1,58 @@
+import type { Page } from '@playwright/test';
+
+/**
+ * Does the next thing on the screen, whatever task it is, the way a learner would: read, pick, type, check, go on.
+ * Answers are guesses; `right` decides whether a wrong one is then marked "I was right", so evenings have a mix of both.
+ * Returns the kind of task, or null when there was nothing to press yet.
+ */
+export function doNext(page: Page, right: boolean): Promise<string | null> {
+  return page.evaluate((right) => {
+    const main = document.querySelector('main')!;
+    const shown = (e: Element) => (e as HTMLElement).offsetParent !== null || getComputedStyle(e).position === 'fixed';
+    const buttons = [...main.querySelectorAll('button')].filter((b) => !b.disabled && shown(b));
+    const by = (...texts: string[]) => buttons.find((b) => texts.includes(b.textContent!.trim()));
+    const press = (b: HTMLElement, kind: string) => {
+      b.dispatchEvent(new PointerEvent('pointerdown', { bubbles: true }));
+      b.click();
+      return kind;
+    };
+    const type = (el: HTMLInputElement | HTMLTextAreaElement, text: string) => {
+      const proto = el instanceof HTMLTextAreaElement ? HTMLTextAreaElement.prototype : HTMLInputElement.prototype;
+      Object.getOwnPropertyDescriptor(proto, 'value')!.set!.call(el, text);
+      el.dispatchEvent(new Event('input', { bubbles: true }));
+    };
+    const block = main.querySelector('[aria-label="Your evening"]')?.getAttribute('aria-valuetext')?.split(', ')[1] ?? '';
+
+    const iWasRight = by('I was right');
+    if (iWasRight && right) press(iWasRight, '');
+    const simple = by('Got it', 'Carry on', 'Practise it', 'Show the text', 'Answer questions', 'Show meaning', 'I said it, show me', 'Said it', 'Finish', 'Start');
+    if (simple) return press(simple, `${block}: ${simple.textContent!.trim()}`);
+    const known = by(right ? 'Knew it' : 'Didn’t know');
+    if (known) return press(known, `${block}: review`);
+    const cont = [...main.querySelectorAll('button')].find((b) => b.textContent!.trim() === 'Continue' && !b.disabled);
+    if (cont) return press(cont, `${block}: continue`);
+    const role = buttons.find((b) => b.classList.contains('role'));
+    if (role) return press(role, `${block}: act`);
+    const rate = by(right ? 'OK' : 'Hard');
+    if (rate) return press(rate, `${block}: shadowing`);
+
+    const area = main.querySelector('textarea');
+    const mark = by('Mark my text');
+    if (mark) return press(mark, `${block}: writing`);
+    if (area && !area.value) return type(area, 'Hallo, ik ben Ali. Ik woon in Utrecht en ik leer elke avond Nederlands met mijn vrouw.'), `${block}: writing`;
+    const send = by('Send');
+    if (send) return press(send, `${block}: roleplay`);
+    const reply = main.querySelector<HTMLInputElement>('input[aria-label="Your reply"]');
+    if (reply && !reply.disabled && !reply.value) return type(reply, 'Ja, dat is goed. Dank u wel.'), `${block}: roleplay`;
+
+    const check = by('Check');
+    const tile = buttons.find((b) => b.closest('[aria-label="Words"]'));
+    if (tile) return press(tile, `${block}: order`);
+    if (check) return press(check, `${block}: check`);
+    const empty = [...main.querySelectorAll<HTMLInputElement>('input[type="text"]')].filter((i) => !i.disabled && !i.value);
+    if (empty.length) return empty.forEach((i) => type(i, 'dat weet ik niet')), `${block}: type`;
+    const options = [...main.querySelectorAll<HTMLButtonElement>('.option')].filter((b) => !b.disabled);
+    if (options.length) return press(options[0]!, `${block}: choose`);
+    return null;
+  }, right);
+}

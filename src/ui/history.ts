@@ -19,7 +19,6 @@ export function readRoute(state: unknown, who: string): Route | null {
   const r = e?.samen;
   if (!r || e.who !== who || !NAMES.has(r.name)) return null;
   if (r.name === 'lesson' && (typeof r.unitId !== 'string' || typeof r.lessonId !== 'string')) return null;
-  if (r.name === 'session' && typeof r.minutes !== 'number') return null;
   // A game that was joined is opened again from the list of games.
   return r.name === 'coop' ? { name: 'coop' } : r;
 }

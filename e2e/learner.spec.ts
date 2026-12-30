@@ -1,5 +1,5 @@
 import { expect, test } from '@playwright/test';
-import { addLearner, doWordCards, watchErrors } from './fixtures';
+import { addLearner, learnFiveWords, watchErrors } from './fixtures';
 
 test('first run: add a learner, visit every section, and come back after a reload', async ({ page }) => {
   const errors = watchErrors(page);
@@ -23,20 +23,25 @@ test('first run: add a learner, visit every section, and come back after a reloa
   expect(errors).toEqual([]);
 });
 
-test('tonight’s session: new words are learned, XP is earned and kept after a reload', async ({ page }) => {
+test('tonight’s evening: new words are learned, XP is earned, and it carries on after a reload', async ({ page }) => {
   const errors = watchErrors(page);
   await addLearner(page, 'Negar');
-  await page.getByRole('button', { name: 'Start tonight’s session' }).click();
-  const n = await doWordCards(page);
-  expect(n).toBeGreaterThan(5);
-  await expect(page.getByText('Practice done!')).toBeVisible();
-  await expect(page.getByText('Start the lesson')).toBeVisible();
-  const xpOf = async () => Number(/(\d+) XP/.exec((await page.locator('.nav .who').textContent()) ?? '')?.[1]);
-  await expect.poll(xpOf).toBeGreaterThan(0);
-  const xp = await xpOf();
+  await page.getByRole('button', { name: '60 min' }).click();
+  await page.getByRole('button', { name: 'Start tonight’s hour' }).click();
+  await learnFiveWords(page);
+  const evening = page.getByRole('progressbar', { name: 'Your evening' });
+  await expect(evening).toHaveAttribute('aria-valuemax', '60');
+  // A reload carries on with the next words.
+  await expect(page.getByRole('button', { name: 'Got it' })).toBeVisible();
+  const word = await page.locator('.headword').textContent();
   await page.reload();
-  await expect(page.locator('.nav .who')).toContainText(`${xp} XP`);
-  // The streak started today.
+  await expect(page.locator('.headword')).toHaveText(word!);
+  await page.getByRole('button', { name: 'Stop', exact: true }).click();
+  await expect(page.locator('.nav .who')).toContainText('10 XP');
+  await expect(page.getByRole('button', { name: 'Carry on with tonight' })).toBeVisible();
+  // The length is remembered, and the streak started today.
+  await page.reload();
+  await expect(page.getByRole('button', { name: '60 min' })).toHaveAttribute('aria-pressed', 'true');
   await expect(page.getByRole('main')).toContainText('You: 1 day in a row');
   expect(errors).toEqual([]);
 });
@@ -87,7 +92,7 @@ test('works offline after the first visit (installable app with an offline cache
   await context.setOffline(true);
   await page.reload();
   await expect(page.getByRole('heading', { name: 'Hoi Ali!' })).toBeVisible();
-  await page.getByRole('button', { name: 'Start tonight’s session' }).click();
+  await page.getByRole('button', { name: /^Start tonight/ }).click();
   await expect(page.getByRole('button', { name: 'Got it' })).toBeVisible();
   await context.setOffline(false);
   const manifest = await page.evaluate(async () => (await fetch('/manifest.webmanifest')).json());

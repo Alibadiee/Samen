@@ -105,7 +105,8 @@ export function DialogueView({ d, saved, onKeep, onDone }: { d: Dialogue; onDone
   const [start] = useState(() => Date.now());
   const [showEn, setShowEn] = useState(false);
   const [playing, setPlaying] = useState(false);
-  const [hidden, setHidden] = useState(false);
+  // The ears go first, where there is a voice.
+  const [hidden, setHidden] = useState(() => adapters.tts.available());
   /** The line being spoken. */
   const [at, setAt] = useState<number | null>(null);
   const [problem, setProblem] = useState<string | null>(null);
@@ -173,7 +174,7 @@ export function DialogueView({ d, saved, onKeep, onDone }: { d: Dialogue; onDone
             English
           </button>
         </div>
-        {problem ? <p className="small muted">{problem}</p> : <p className="small muted">{hidden ? 'The text is hidden. Play it, see what you catch, then turn this off.' : 'Tap any word to see what it means.'}</p>}
+        {problem ? <p className="small muted">{problem}</p> : <p className="small muted">{hidden ? 'Listen first: play it and see what you catch. Then read along.' : 'Tap any word to see what it means.'}</p>}
         <div className={`dialogue${at !== null ? ' following' : ''}`} ref={lines}>
           {d.lines.map((l, i) => (
             <div className={`line${d.speakers.findIndex((s) => s.name === l.speaker) % 2 ? ' right' : ''}${at === i ? ' now' : ''}`} key={i}>
@@ -190,7 +191,11 @@ export function DialogueView({ d, saved, onKeep, onDone }: { d: Dialogue; onDone
       </div>
       <Dock
         actions={
-          <button type="button" className="primary" onClick={() => (stopAll(), onKeep?.({ questions: true, k: 0, right: 0 }), setStage('questions'))}>
+          hidden ? (
+            <button type="button" className="primary" onClick={() => setHidden(false)}>
+              Show the text
+            </button>
+          ) : <button type="button" className="primary" onClick={() => (stopAll(), onKeep?.({ questions: true, k: 0, right: 0 }), setStage('questions'))}>
             Answer questions
           </button>
         }

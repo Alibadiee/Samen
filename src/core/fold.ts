@@ -55,7 +55,7 @@ export interface ProfileState {
   practisedDays: Set<string>;
   minutesByDay: Record<string, number>;
   /** Keyed by "<unitId>/<lessonId>": lesson ids repeat across units. */
-  lessons: Record<string, { unitId: string; bestScore: number; completions: number; lastWall: number }>;
+  lessons: Record<string, { unitId: string; bestScore: number; completions: number; lastWall: number; /** Finished well enough to light its window. */ lit: boolean }>;
   attemptsBySkill: Record<Skill, { count: number; scoreSum: number }>;
   errorTagCounts: Record<string, number>;
   /** Per grammar tag, recent practice outcomes (newest last, at most 60): for weak-point detection that forgets old mistakes. */
@@ -67,6 +67,9 @@ export interface ProfileState {
   eventCount: number;
   lastHlc: string | undefined;
 }
+
+/** Reading explanations and moving between tasks, at most this much per lesson: a screen left open is not practice. */
+const MAX_BETWEEN_MS = 15 * 60_000;
 
 const PRACTICE_TYPES = new Set<SamenEvent['type']>(['review', 'attempt', 'lessonCompleted', 'coopResult']);
 
@@ -130,6 +133,8 @@ export function foldProfile(profileId: string, allEvents: SamenEvent[], upToHlc?
     if (r.conflict) state.conflicts.push(r.conflict);
   }
 
+  /** Answer time per unit since its last finished lesson. */
+  const sinceLesson: Record<string, number> = {};
   for (const e of events) {
     const wall = decodeHlc(e.hlc).wall;
     const day = localDay(wall, e.tz);
@@ -151,8 +156,12 @@ export function foldProfile(profileId: string, allEvents: SamenEvent[], upToHlc?
           bestScore: Math.max(prev?.bestScore ?? 0, e.payload.score),
           completions: (prev?.completions ?? 0) + 1,
           lastWall: wall,
+          lit: !!prev?.lit || !e.payload.half,
         };
-        addMinutes(state, day, e.payload.durationMs);
+        // The answers of this lesson have been counted one by one; only the time between them is added here.
+        const counted = sinceLesson[e.payload.unitId] ?? 0;
+        sinceLesson[e.payload.unitId] = 0;
+        addMinutes(state, day, Math.min(MAX_BETWEEN_MS, Math.max(0, e.payload.durationMs - counted)));
         break;
       }
       case 'attempt': {
@@ -167,6 +176,8 @@ export function foldProfile(profileId: string, allEvents: SamenEvent[], upToHlc?
           if (h.length > 60) h.shift();
         }
         addMinutes(state, day, e.payload.durationMs);
+        const unitId = e.payload.exerciseId.split('/')[0]!;
+        sinceLesson[unitId] = (sinceLesson[unitId] ?? 0) + e.payload.durationMs;
         break;
       }
       case 'review':

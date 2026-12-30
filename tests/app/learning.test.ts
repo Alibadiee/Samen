@@ -2,6 +2,7 @@ import 'fake-indexeddb/auto';
 import { Learning, weakTagScores, XP } from '../../src/app/learning';
 import { SamenService } from '../../src/app/service';
 import { UNITS } from '../../src/content/load';
+import { nextWork, outline, workFor } from '../../src/learn/evening';
 import { PlacementSession } from '../../src/learn/placement';
 import { lessonKey } from '../../src/learn/planner';
 import { FakeRelay } from '../../src/sync/fakeRelay';
@@ -14,31 +15,53 @@ async function setup() {
 }
 
 describe('Learning', () => {
-  it('a first plan introduces words and the first lesson', async () => {
+  it('a first evening introduces words and the first lesson', async () => {
     const { learning, p } = await setup();
-    const { plan } = await learning.plan(p, 45);
-    expect(plan.newCards.length).toBeGreaterThan(5);
-    expect(plan.reviews).toEqual([]);
-    expect(plan.nextLesson?.unit.id).toBe('u01');
+    const t = await learning.tonight(p);
+    expect(t.fresh).toHaveLength(10);
+    expect(t.due).toEqual([]);
+    expect(workFor(t, 0)?.unit.id).toBe('u01');
+    expect(outline(t, 60).parts).toMatchObject({ warm: 0 });
   });
 
-  it('reviews become cards that are not new any more and count towards the daily limit', async () => {
+  it('words met today count towards the ten a day', async () => {
     const { learning, p } = await setup();
-    const { plan } = await learning.plan(p, 45);
-    for (const id of plan.newCards) await learning.review(p, id, 3, 4000);
-    const again = await learning.plan(p, 45);
-    for (const id of plan.newCards) expect(again.plan.newCards).not.toContain(id);
-    // Produce cards of the words just seen become available.
-    expect(again.plan.newCards.some((c) => c.endsWith(':p'))).toBe(true);
+    const t = await learning.tonight(p);
+    for (const w of t.fresh.slice(0, 4)) await learning.review(p, `${w.id}:r`, 3, 4000);
+    const again = await learning.tonight(p);
+    expect(again.fresh).toHaveLength(6);
+    // Words chosen but not typed yet come first.
+    expect(again.fresh.slice(0, 4).every((w) => !w.r && w.p)).toBe(true);
+  });
+
+  it('a lesson with too many mistakes half lights its window; doing better later lights it and pays the difference', async () => {
+    const { learning, svc, p } = await setup();
+    const first = await learning.completeLesson(p, 'u01', 'les-1', 0.2, 60_000);
+    expect(first).toEqual({ xp: 10, passedUnit: false, newlyLit: false });
+    expect((await svc.profileState(p)).lessons['u01/les-1']?.lit).toBe(false);
+    expect(await learning.completeLesson(p, 'u01', 'les-1', 0.2, 1000, true)).toMatchObject({ xp: 0 });
+    expect(await learning.completeLesson(p, 'u01', 'les-1', 0.8, 1000, true)).toEqual({ xp: 15, passedUnit: false, newlyLit: true });
+    // Once lit, always lit.
+    await learning.completeLesson(p, 'u01', 'les-1', 0.1, 1000);
+    expect((await svc.profileState(p)).lessons['u01/les-1']?.lit).toBe(true);
+  });
+
+  it('time in a lesson is counted once: its answers, and the reading in between', async () => {
+    const { learning, svc, p } = await setup();
+    const ex = UNITS[0]!.exercises[0]!;
+    for (let i = 0; i < 3; i++) await learning.attempt(p, { unitId: 'u01', exercise: ex, score: 1, errorTags: [], durationMs: 60_000, evaluator: 'exact' });
+    await learning.completeLesson(p, 'u01', 'les-1', 1, 300_000);
+    expect(Object.values((await svc.profileState(p)).minutesByDay)[0]).toBeCloseTo(5);
   });
 
   it('completing lessons moves the plan on and awards XP; passing the unit test adds a bonus once', async () => {
     const { learning, svc, p } = await setup();
     const u1 = UNITS[0]!;
     for (const l of u1.lessons) await learning.completeLesson(p, 'u01', l.id, 0.9, 600_000);
-    expect((await learning.plan(p)).plan.nextLesson?.unit.id).toBe('u02');
+    expect(nextWork(UNITS, (await learning.tonight(p)).st)).toMatchObject({ unit: { id: 'u01' }, lessonId: 'test' });
     const first = await learning.completeLesson(p, 'u01', 'test', 0.8, 900_000);
-    expect(first).toEqual({ xp: XP.lesson(0.8) + XP.unitTestPassed, passedUnit: true });
+    expect(first).toEqual({ xp: XP.lesson(0.8) + XP.unitTestPassed, passedUnit: true, newlyLit: false });
+    expect(nextWork(UNITS, (await learning.tonight(p)).st)?.unit.id).toBe('u02');
     const second = await learning.completeLesson(p, 'u01', 'test', 0.9, 900_000);
     expect(second.passedUnit).toBe(false);
     const st = await svc.profileState(p);
@@ -53,7 +76,7 @@ describe('Learning', () => {
     for (let i = 0; i < 4; i++) await learning.attempt(p, { unitId: 'u01', exercise: ex, score: 0, errorTags: ['v2'], durationMs: 20_000, evaluator: 'rule' });
     let st = await svc.profileState(p);
     expect(weakTagScores(st, Date.now()).v2).toBe(4);
-    expect((await learning.plan(p)).plan.weak[0]?.tag).toBe('v2');
+    expect((await learning.tonight(p)).weak[0]).toBe('v2');
     for (let i = 0; i < 4; i++) await learning.attempt(p, { unitId: 'u01', exercise: ex, score: 1, errorTags: [], durationMs: 10_000, evaluator: 'exact' });
     st = await svc.profileState(p);
     expect(weakTagScores(st, Date.now()).v2).toBe(2);
@@ -67,9 +90,9 @@ describe('Learning', () => {
     const s = new PlacementSession(UNITS, 'p');
     for (let i = s.next(); i; i = s.next()) s.answer(i.position <= 10);
     await learning.savePlacement(p, s);
-    const { plan, state } = await learning.plan(p);
-    expect(state.placement?.startUnitId).toBe(s.result().startUnitId);
-    expect(plan.nextLesson?.unit.id).toBe(s.result().startUnitId);
+    const { st } = await learning.tonight(p);
+    expect(st.placement?.startUnitId).toBe(s.result().startUnitId);
+    expect(nextWork(UNITS, st)?.unit.id).toBe(s.result().startUnitId);
     const r = await learning.report(p);
     expect(r.skills.every((x) => x.basis !== 'none')).toBe(true);
   });

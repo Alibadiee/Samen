@@ -12,8 +12,11 @@ import { FakeRelay } from '../../src/sync/fakeRelay';
 import { AppContext, type AppCtx } from '../../src/ui/context';
 import { MatchGame } from '../../src/ui/players/MatchGame';
 import { Coop } from '../../src/ui/screens/Coop';
-import { LessonRunner, lessonSteps } from '../../src/ui/screens/LessonRunner';
-import { SessionRunner } from '../../src/ui/screens/SessionRunner';
+import { lessonSteps } from '../../src/learn/lesson';
+import { LessonRunner } from '../../src/ui/screens/LessonRunner';
+import { newEvening, type Evening } from '../../src/learn/evening';
+import { storeEvening } from '../../src/ui/lessonPlace';
+import { EveningRunner } from '../../src/ui/screens/EveningRunner';
 import { Words } from '../../src/ui/screens/Words';
 import { ServiceContext } from '../../src/ui/useService';
 import { answer } from './answer';
@@ -48,67 +51,106 @@ function mount(ctx: AppCtx, node: ReactNode) {
   );
 }
 
-describe('tonight’s session', () => {
-  it('a new learner meets new words, rates them, and earns XP that is saved', async () => {
+const evening = (p: string) => JSON.parse(localStorage.getItem(`samen.place.${p}.evening`)!) as Evening;
+
+describe('the evening', () => {
+  /** Meet, choose and type the first group of five words. */
+  async function firstGroup(wrongAt = -1) {
+    const words = UNITS[0]!.lexicon.slice(0, 5);
+    for (const w of words) {
+      await waitFor(() => expect(document.querySelector('.headword')?.textContent).toBe(lemmaLabel(w)));
+      const b = screen.getByText('Got it');
+      fireEvent.click(b);
+      fireEvent.click(b);
+    }
+    for (const [k, w] of words.entries()) {
+      await waitFor(() => expect(document.querySelector('.options')).toBeTruthy());
+      await waitFor(() => expect(document.querySelector('.headword')?.textContent).toBe(lemmaLabel(w)));
+      const options = within(document.querySelector('.options') as HTMLElement).getAllByRole('button');
+      expect(options).toHaveLength(4);
+      fireEvent.click(options.find((o) => (o.textContent === w.en) !== (k === wrongAt))!);
+      const c = screen.getByText('Continue');
+      fireEvent.click(c);
+      // A double click is recorded once.
+      fireEvent.click(c);
+    }
+    for (const w of words) {
+      await waitFor(() => expect(screen.queryByLabelText('Dutch word')).toBeTruthy());
+      await waitFor(() => expect(document.querySelector('.headword')?.textContent).toBe(w.en));
+      fireEvent.change(screen.getByLabelText('Dutch word'), { target: { value: lemmaLabel(w) } });
+      fireEvent.click(screen.getByText('Check'));
+      fireEvent.click(screen.getByText('Continue'));
+    }
+    return words;
+  }
+
+  it('a new learner starts with words: meet five, choose their meaning, type them; XP is kept when leaving', async () => {
     const { service, learning } = await setup();
     const p = await service.createProfile('Ali', 'tulip');
-    mount(ctxFor(service, learning, p), <SessionRunner minutes={30} />);
-    await screen.findByText('Tonight’s practice');
-    let rated = 0;
-    const position = () => screen.queryByText(/\d+ \/ \d+ ·/)?.textContent;
-    for (let guard = 0; guard < 100 && !screen.queryByText(/Practice done!/); guard++) {
-      const at = position();
-      if (screen.queryByText('Got it')) fireEvent.click(screen.getByText('Got it'));
-      fireEvent.click(screen.getByText('Show meaning'));
-      // A double click is recorded once.
-      fireEvent.click(screen.getByText('Knew it'));
-      fireEvent.click(screen.getByText('Knew it'));
-      rated++;
-      await waitFor(() => expect(screen.queryByText(/Practice done!/) ?? position() !== at).toBeTruthy());
-    }
-    expect(screen.getByText(/Practice done!/)).toBeTruthy();
-    expect(rated).toBeGreaterThan(5);
+    const view = mount(ctxFor(service, learning, p), <EveningRunner />);
+    await screen.findByText('New words');
+    await firstGroup();
+    await waitFor(async () => expect(Object.keys((await service.profileState(p)).reviewsByCard)).toHaveLength(10));
     const st = await service.profileState(p);
-    expect(Object.keys(st.reviewsByCard)).toHaveLength(rated);
-    await waitFor(async () => expect((await service.profileState(p)).xpTotal).toBeGreaterThan(0));
-    // The next lesson is offered at the end.
-    expect(screen.getByText('Start the lesson')).toBeTruthy();
+    expect(Object.values(st.reviewsByCard).every((r) => r.length === 1)).toBe(true);
+    await waitFor(() => expect(evening(p)).toMatchObject({ answered: 10, right: 10 }));
+    expect(evening(p).words).toHaveLength(5);
+    view.unmount();
+    await waitFor(async () => expect((await service.profileState(p)).xpTotal).toBe(10));
+
+    // Back again, also after a reload: the evening goes on with the next five words.
+    mount(ctxFor(service, learning, p), <EveningRunner />);
+    await waitFor(() => expect(document.querySelector('.headword')?.textContent).toBe(lemmaLabel(UNITS[0]!.lexicon[5]!)));
+    expect(evening(p).words).toHaveLength(5);
   });
 
-  it('a card you did not know comes back once at the end', async () => {
+  it('when the time is up the evening ends by itself, and ten more minutes go on with the lesson', async () => {
     const { service, learning } = await setup();
     const p = await service.createProfile('Negar', 'tulip');
-    mount(ctxFor(service, learning, p), <SessionRunner minutes={10} />);
-    await screen.findByText('Got it');
-    const total = () => Number(/\/ (\d+)/.exec(screen.getByText(/\d+ \/ \d+/).textContent ?? '')?.[1]);
-    const before = total();
-    fireEvent.click(screen.getByText('Got it'));
-    fireEvent.click(screen.getByText('Show meaning'));
-    fireEvent.click(screen.getByText('Didn’t know'));
-    await waitFor(() => expect(total()).toBe(before + 1));
+    storeEvening(p, { ...newEvening(learning.today(), 60, 0, Date.now()), block: 1, ms: 57.9 * 60_000, answered: 12, right: 9 });
+    const ctx = ctxFor(service, learning, p);
+    mount(ctx, <EveningRunner />);
+    expect(await screen.findByText('That was your evening')).toBeTruthy();
+    expect(screen.getByText('75%')).toBeTruthy();
+    expect(evening(p).done).toBe(true);
+    fireEvent.click(screen.getByText('Ten more minutes'));
+    expect(await screen.findByText('New neighbours', { exact: false, selector: 'h1' })).toBeTruthy();
+    expect(evening(p)).toMatchObject({ done: false, more: 10 });
+    fireEvent.click(screen.getByText('Stop'));
+    expect(ctx.go).toHaveBeenCalledWith({ name: 'home' });
   });
-});
 
-describe('leaving a session early', () => {
-  it('keeps the XP earned so far', async () => {
+  it('acting out a conversation: your lines in English, then the Dutch, and it is recorded once', async () => {
     const { service, learning } = await setup();
-    const p = await service.createProfile('Ali', 'tulip');
-    const view = mount(ctxFor(service, learning, p), <SessionRunner minutes={30} />);
-    for (let k = 0; k < 2; k++) {
-      fireEvent.click(await screen.findByText('Got it'));
-      const at = screen.getByText(/\d+ \/ \d+ ·/).textContent;
-      fireEvent.click(screen.getByText('Show meaning'));
-      fireEvent.click(screen.getByText('Knew it'));
-      await waitFor(() => expect(screen.getByText(/\d+ \/ \d+ ·/).textContent).not.toBe(at));
+    const p = await service.createProfile('Negar', 'tulip');
+    const u = UNITS[0]!;
+    await learning.attempt(p, { unitId: 'u01', exercise: { id: u.dialogue.id, skill: 'listening', tags: [] }, score: 1, errorTags: [], durationMs: 1000, evaluator: 'exact' });
+    storeEvening(p, { ...newEvening(learning.today(), 60, 0, Date.now()), block: 5, ms: 44 * 60_000 });
+    const ctx = ctxFor(service, learning, p);
+    ctx.adapters.tts.speak = async () => {};
+    mount(ctx, <EveningRunner />);
+    fireEvent.click(await screen.findByText('Be Negar'));
+    const mine = u.dialogue.lines.filter((l) => l.speaker === 'Negar').slice(0, 6);
+    for (const l of mine) {
+      fireEvent.click(await screen.findByText('I said it, show me', undefined, { timeout: 15_000 }));
+      expect(screen.getAllByText(l.en).length).toBeGreaterThan(0);
+      fireEvent.click(screen.getByText('Said it'));
     }
-    view.unmount();
-    await waitFor(async () => expect((await service.profileState(p)).xpTotal).toBeGreaterThan(0));
-  });
+    fireEvent.click(await screen.findByText('Continue'));
+    await waitFor(async () => expect((await service.profileState(p)).exerciseLastWall[`u01/${u.dialogue.id}-role`]).toBeGreaterThan(0));
+    expect((await service.profileState(p)).attemptsBySkill.speaking).toEqual({ count: 1, scoreSum: 1 });
+  }, 60_000);
 });
 
 describe('lessons', () => {
   const unit = UNITS[0]!;
+  const carryOn = () => {
+    const b = screen.queryByText('Carry on');
+    if (b) fireEvent.click(b);
+  };
   const pickAll = (qs: { correct: number }[]) => {
+    const show = screen.queryByText('Show the text');
+    if (show) fireEvent.click(show);
     fireEvent.click(screen.getByText('Answer questions'));
     qs.forEach((q, k) => {
       fireEvent.click(screen.getAllByRole('radio')[q.correct]!);
@@ -168,9 +210,10 @@ describe('lessons', () => {
       if (k + 1 < steps.length) {
         const pct = String(Math.round(((k + 1) / steps.length) * 100));
         await waitFor(() => expect(screen.getByRole('progressbar').getAttribute('aria-valuenow')).toBe(pct));
+        carryOn();
       }
     }
-    expect(await screen.findByText('Lesson complete, unit 1.')).toBeTruthy();
+    expect(await screen.findByText('Lesson complete, unit 1.', { exact: false })).toBeTruthy();
     const st = await service.profileState(p);
     expect(st.lessons[`${unit.id}/${lessonId}`]).toMatchObject({ completions: 1 });
     expect(st.lessons[`${unit.id}/${lessonId}`]!.bestScore).toBeGreaterThan(0.6);
@@ -229,6 +272,8 @@ describe('coming back to a lesson', () => {
   const play = async (k: number, right: boolean) => {
     const step = steps[k]!;
     if (step.kind !== 'exercise') throw new Error('exercise expected');
+    const pause = screen.queryByText('Carry on');
+    if (pause) fireEvent.click(pause);
     answer(step.exercise, right);
     fireEvent.click(screen.getByText('Continue'));
   };
@@ -254,11 +299,45 @@ describe('coming back to a lesson', () => {
       await play(k, k !== wrongAt);
       await waitFor(() => expect(screen.getByRole('progressbar').getAttribute('aria-valuenow')).toBe(pct(k + 1)));
     }
+    expect(screen.getByText('Now the ones you missed')).toBeTruthy();
     expect(screen.getByText('One more try')).toBeTruthy();
     await play(wrongAt, true);
     expect(await screen.findByText('Worth another look')).toBeTruthy();
-    // The first answer is the one that counts.
+    // The first answer counts in full, putting it right for half.
     expect((await service.profileState(p)).lessons[`${unit.id}/${lesson.id}`]!.bestScore).toBeLessThan(1);
+  });
+
+  it('mostly wrong: the window is half lit, and trying the missed ones again lights it', async () => {
+    const { service, learning } = await setup();
+    const p = await service.createProfile('Ali', 'tulip');
+    mount(ctxFor(service, learning, p), <LessonRunner unitId={unit.id} lessonId={lesson.id} />);
+    for (let k = 0; k < steps.length; k++) {
+      await play(k, false);
+      await waitFor(() => expect(screen.getByRole('progressbar').getAttribute('aria-valuenow')).toBe(pct(k + 1)));
+    }
+    const missed = steps.flatMap((x, k) => (x.kind === 'exercise' && x.exercise.kind !== 'shadowing' ? [k] : []));
+    const round = async (right: boolean) => {
+      for (const k of missed) {
+        await waitFor(() => {
+          const pause = screen.queryByText('Carry on');
+          if (pause) fireEvent.click(pause);
+          expect(screen.queryByText(steps[k]!.kind === 'exercise' ? (steps[k] as { exercise: { prompt: string } }).exercise.prompt : '')).toBeTruthy();
+          expect(screen.queryByText('Continue')).toBeNull();
+        });
+        await play(k, right);
+      }
+    };
+    await round(false);
+    expect(await screen.findByText(/ window is half lit$/)).toBeTruthy();
+    const xp = (await service.profileState(p)).xpTotal;
+    expect(xp).toBeLessThan(10);
+    fireEvent.click(screen.getByText(/^Try the \d+ missed ones again$/));
+    await round(true);
+    await screen.findByText(/Lesson complete/);
+    const l = (await service.profileState(p)).lessons[`${unit.id}/${lesson.id}`]!;
+    expect(l.completions).toBe(2);
+    expect(l.bestScore).toBeGreaterThan(0.45);
+    expect((await service.profileState(p)).xpTotal).toBeGreaterThan(xp);
   });
 });
 

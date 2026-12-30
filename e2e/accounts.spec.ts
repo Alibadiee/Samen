@@ -1,39 +1,9 @@
-import type { Browser, BrowserContext, Page } from '@playwright/test';
+import type { Page } from '@playwright/test';
 import { expect, test } from '@playwright/test';
 import { PASSWORD, startProject } from '../tests/account/harness';
-import { doWordCards, pair, SUPABASE_URL, watchErrors } from './fixtures';
+import { learnFiveWords, pair } from './fixtures';
+import { APP, device, makeAccount, signIn, syncNow } from './project';
 
-/** The build with accounts on (playwright.config.ts). Supabase is emulated; the SQL is the real one. */
-const APP = 'http://localhost:4180/';
-type Project = Awaited<ReturnType<typeof startProject>>;
-
-/** A fresh browser on a laptop or phone. */
-async function device(browser: Browser, p: Project, phone = false): Promise<{ ctx: BrowserContext; page: Page; errors: string[] }> {
-  const ctx = await browser.newContext({ baseURL: APP, ...(phone && { viewport: { width: 390, height: 844 }, isMobile: true, hasTouch: true }) });
-  await ctx.route(`${SUPABASE_URL}/**`, async (route) => {
-    const req = route.request();
-    if (p.state.offline) return route.abort('internetdisconnected');
-    const cors = { 'access-control-allow-origin': '*', 'access-control-allow-headers': '*', 'access-control-allow-methods': 'POST, OPTIONS' };
-    if (req.method() === 'OPTIONS') return route.fulfill({ status: 204, headers: cors });
-    const res = await p.fetchShim(req.url(), { method: 'POST', headers: await req.allHeaders(), body: req.postData() ?? '{}' });
-    await route.fulfill({ status: res.status, ...(res.status !== 204 && { contentType: 'application/json', body: await res.text() }), headers: cors });
-  });
-  const page = await ctx.newPage();
-  return { ctx, page, errors: watchErrors(page) };
-}
-
-const signIn = async (page: Page, username: string, password = PASSWORD) => {
-  await page.getByLabel('Username').fill(username);
-  await page.getByLabel('Password').fill(password);
-  await page.getByRole('button', { name: 'Sign in' }).click();
-};
-const makeAccount = async (page: Page, username: string) => {
-  await page.getByLabel('Username').fill(username);
-  await page.getByLabel('Password').fill(PASSWORD);
-  await page.getByRole('button', { name: 'Make my account' }).click();
-};
-/** Coming back to the tab sends and fetches; there is no button for it. */
-const syncNow = (page: Page) => page.evaluate(() => void document.dispatchEvent(new Event('visibilitychange')));
 const shot = async (page: Page, name: string) => {
   if (process.env.SHOTS) await page.screenshot({ path: `${process.env.SHOTS}/${name}.png` });
 };
@@ -82,10 +52,9 @@ test('older progress moves to an account, opens on a phone, and the laptop can c
   await old.page.getByRole('button', { name: 'Switch learner' }).click();
   await old.page.getByLabel('New learner').fill('Ali');
   await old.page.getByRole('button', { name: 'Add' }).click();
-  await old.page.getByRole('button', { name: 'Start tonight’s session' }).click();
-  await doWordCards(old.page, 3);
-  await old.page.getByRole('button', { name: 'Finish early' }).click();
-  await expect(old.page.getByText('Practice done!')).toBeVisible();
+  await old.page.getByRole('button', { name: /^Start tonight/ }).click();
+  await learnFiveWords(old.page);
+  await old.page.getByRole('button', { name: 'Stop', exact: true }).click();
   await pair(old.page, p.code);
   await expect(old.page.getByText(/^Up to date/).first()).toBeVisible();
   const who = await old.page.locator('.nav .who').textContent();

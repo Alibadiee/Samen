@@ -1,3 +1,4 @@
+import { paintedHouse } from '../learn/street';
 import { useCallback, useEffect, useMemo, useRef, useState, type ReactNode } from 'react';
 import type { Auth } from '../account/auth';
 import type { AccountClient } from '../account/client';
@@ -80,7 +81,7 @@ function Frame({ children }: { children: ReactNode }) {
           <Tree x={130} y={286} winter={winter} scale={0.8} />
           <Tree x={880} y={286} winter={winter} scale={0.8} />
           {[1, 2, 3, 4, 5].map((n) => (
-            <House key={n} h={{ unitId: `w${n}`, number: n, lit: 7 - (n % 3), lessons: 7, lantern: n % 2 === 0, flowers: n === 2 || n === 4, skipped: false, current: false, built: true }} x={200 + n * 104 - 104} base={286} w={94} snow={winter} />
+            <House key={n} h={paintedHouse(`w${n}`, n, 7 - (n % 3), { lantern: n % 2 === 0, flowers: n === 2 || n === 4 })} x={200 + n * 104 - 104} base={286} w={94} snow={winter} />
           ))}
         </Scene>
         {children}

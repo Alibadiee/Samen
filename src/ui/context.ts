@@ -6,12 +6,12 @@ import type { Adapters } from '../adapters/registry';
 
 export type Route =
   | { name: 'home' }
-  | { name: 'session'; minutes: number }
+  | { name: 'session' }
   | { name: 'units' }
   | { name: 'lesson'; unitId: string; lessonId: string }
   | { name: 'placement' }
   | { name: 'report' }
-  | { name: 'coop'; join?: string }
+  | { name: 'coop'; /** A game to join. */ join?: string; /** A friend to start tonight's ten minutes with. */ play?: string; /** Opened from the end of an evening: goes back there. */ evening?: boolean }
   | { name: 'words' }
   | { name: 'trouble' }
   | { name: 'settings' };

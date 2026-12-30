@@ -19,7 +19,7 @@ import { LessonRunner } from './screens/LessonRunner';
 import { Placement } from './screens/Placement';
 import { ProfilePicker } from './screens/ProfilePicker';
 import { Report } from './screens/Report';
-import { SessionRunner } from './screens/SessionRunner';
+import { EveningRunner } from './screens/EveningRunner';
 import { Settings } from './screens/Settings';
 import { Street } from './screens/Street';
 import { Trouble } from './screens/Trouble';
@@ -66,7 +66,7 @@ function Screen({ route, signedIn }: { route: Route; signedIn: boolean }) {
     case 'home':
       return <Home />;
     case 'session':
-      return <SessionRunner minutes={route.minutes} />;
+      return <EveningRunner />;
     case 'units':
       return <Street />;
     case 'lesson':
@@ -76,7 +76,7 @@ function Screen({ route, signedIn }: { route: Route; signedIn: boolean }) {
     case 'report':
       return <Report />;
     case 'coop':
-      return signedIn ? <Friends key={route.join} join={route.join} /> : <Coop key={route.join} join={route.join} />;
+      return signedIn ? <Friends key={route.join ?? route.play} join={route.join} play={route.play} evening={route.evening} /> : <Coop key={route.join} join={route.join} />;
     case 'words':
       return <Words />;
     case 'trouble':

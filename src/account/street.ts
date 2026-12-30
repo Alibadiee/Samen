@@ -9,6 +9,8 @@ export interface StreetCard {
   name: string;
   /** Lessons finished, as "<unit>/<lesson>". Unit tests are listed only when passed. */
   lessons: string[];
+  /** The ones among them whose window is only half lit. */
+  half?: string[];
   startUnitId?: string;
   testedOutUnitIds?: string[];
   days: string[];
@@ -22,6 +24,7 @@ const XP_DAYS_KEPT = 31;
 
 export function streetCard(st: ProfileState): StreetCard {
   const start = st.placement?.startUnitId ?? st.settings.startUnitId;
+  const half = Object.entries(st.lessons).filter(([k, l]) => !k.endsWith('/test') && !l.lit).map(([k]) => k).sort();
   return {
     v: 1,
     name: st.settings.displayName,
@@ -29,6 +32,7 @@ export function streetCard(st: ProfileState): StreetCard {
       .filter(([k, l]) => !k.endsWith('/test') || l.bestScore >= PASS_SCORE)
       .map(([k]) => k)
       .sort(),
+    ...(half.length && { half }),
     ...(start && { startUnitId: start }),
     ...(st.placement?.testedOutUnitIds.length && { testedOutUnitIds: st.placement.testedOutUnitIds }),
     days: [...st.practisedDays].sort().slice(-DAYS_KEPT),
@@ -47,7 +51,7 @@ export function cardState(profileId: string, card: StreetCard): ProfileState {
     placement: card.testedOutUnitIds?.length
       ? { perSkill: {} as never, startUnitId: card.startUnitId ?? 'u01', testedOutUnitIds: card.testedOutUnitIds, base: null }
       : undefined,
-    lessons: Object.fromEntries(card.lessons.map((k) => [k, { unitId: k.split('/')[0]!, bestScore: 1, completions: 1, lastWall: 0 }])),
+    lessons: Object.fromEntries(card.lessons.map((k) => [k, { unitId: k.split('/')[0]!, bestScore: 1, completions: 1, lastWall: 0, lit: !card.half?.includes(k) }])),
     practisedDays: new Set(card.days),
     xpByDay: card.xpByDay,
     xpTotal: card.xpTotal,

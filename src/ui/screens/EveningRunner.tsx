@@ -1,0 +1,417 @@
+import { useCallback, useEffect, useRef, useState, type ReactNode } from 'react';
+import { XP } from '../../app/learning';
+import { GRAMMAR_TAGS } from '../../content/taxonomy';
+import { BLOCK_NAMES, blockEnds, blockOf, blocksOf, itemsFor, mustLeave, newEvening, nextBlock, roleId, tenMore, totalMinutes, workFor, type Evening, type Item } from '../../learn/evening';
+import { lessonSteps, STEP_SECONDS } from '../../learn/lesson';
+import { lexemeForCard } from '../../learn/planner';
+import { parseCardId } from '../../learn/srs';
+import { Lemma } from '../components/Lemma';
+import { useApp } from '../context';
+import { loadEvening, readPlace, storeEvening } from '../lessonPlace';
+import { ExercisePlayer, type ExerciseOutcome } from '../players/ExercisePlayer';
+import { ChooseMeaning, MeetWord } from '../players/NewWord';
+import { RolePart } from '../players/RolePart';
+import { WordCard } from '../players/WordCard';
+import { playSound } from '../sound';
+import { Arrival } from '../street/Finish';
+import { usePracticeTime } from '../usePracticeTime';
+import { useLive } from '../useService';
+import { LessonRunner } from './LessonRunner';
+import { PlayAfter } from './PlayAfter';
+
+const MIN = 60_000;
+
+/** The whole evening as one line: a stretch for each block, filling as the time goes. */
+export function EveningTop({ e, onStop }: { e: Evening; onStop: () => void }) {
+  const blocks = blocksOf(e);
+  const total = totalMinutes(e);
+  const gone = Math.min(total, Math.floor(e.ms / MIN));
+  const now = blockOf(e);
+  return (
+    <div className="runner-top evening-top">
+      <button type="button" onClick={onStop}>
+        Stop
+      </button>
+      <div className="stretches" role="progressbar" aria-label="Your evening" aria-valuemin={0} aria-valuemax={total} aria-valuenow={gone} aria-valuetext={`${gone} of ${total} minutes, ${BLOCK_NAMES[now.kind]}`}>
+        {blocks.map((b, i) => {
+          if (!b.minutes) return null;
+          const from = blockEnds(e, i) - b.minutes * MIN;
+          // What an earlier block left over is used by the next one, so the line simply follows the clock.
+          const part = Math.max(0, Math.min(1, (e.ms - from) / (b.minutes * MIN)));
+          return (
+            <span key={b.kind} style={{ flex: b.minutes }}>
+              <span style={{ width: `${part * 100}%` }} />
+            </span>
+          );
+        })}
+      </div>
+      <span className="count small muted">
+        {gone} of {total} min
+      </span>
+    </div>
+  );
+}
+
+type View = { kind: 'loading' } | { kind: 'break' } | { kind: 'wrap' } | { kind: 'lesson'; unitId: string; lessonId: string; n: number } | { kind: 'items'; items: Item[]; i: number };
+
+/** The evening from the first word to the last: one screen that carries on by itself until the time is up. */
+export function EveningRunner() {
+  const { learning, profileId, go, service } = useApp();
+  const ev = useRef<Evening | null>(null);
+  const [shown, setShown] = useState<Evening | null>(null);
+  const [view, setView] = useState<View>({ kind: 'loading' });
+  const alive = useRef(true);
+
+  const update = useCallback(
+    (change: Partial<Evening>, show = true) => {
+      if (!ev.current) return;
+      ev.current = { ...ev.current, ...change };
+      storeEvening(profileId, ev.current);
+      if (show) setShown(ev.current);
+    },
+    [profileId],
+  );
+
+  // XP for words and questions is added up in the evening itself, so it survives a locked phone, and written now and then.
+  const bank = useCallback(async () => {
+    const due = ev.current?.owed ?? 0;
+    if (!due) return;
+    update({ owed: 0 }, false);
+    await learning.awardXp(profileId, due, 'Evening practice');
+  }, [learning, profileId, update]);
+  useEffect(() => {
+    alive.current = true;
+    const onHide = () => document.visibilityState === 'hidden' && update({}, false);
+    document.addEventListener('visibilitychange', onHide);
+    return () => {
+      alive.current = false;
+      document.removeEventListener('visibilitychange', onHide);
+      update({}, false);
+      void bank();
+    };
+  }, [bank, update]);
+
+  const lessons = useRef(0);
+  /** Show what the current block has to do; a block with nothing to do is passed over. */
+  const open = useCallback(async () => {
+    for (;;) {
+      const e = ev.current!;
+      const { kind } = blockOf(e);
+      if (kind === 'wrap') {
+        await bank();
+        if (!alive.current) return;
+        if (!e.done) playSound('done');
+        update({ done: true });
+        setView({ kind: 'wrap' });
+        service.nudge(true);
+        return;
+      }
+      if (kind === 'break') return setView({ kind: 'break' });
+      const t = await learning.tonight(profileId);
+      if (!alive.current) return;
+      const w = kind === 'lesson' || kind === 'more' || kind === 'extra' ? workFor(t, e.lessons.length) : undefined;
+      if (w) {
+        const steps = lessonSteps(w.unit, w.lessonId);
+        const first = steps[readPlace(profileId, w.unit.id, w.lessonId, steps.length)?.step ?? 0];
+        if (!mustLeave(e, 'part', first ? STEP_SECONDS[first.kind] * 1000 : 0)) return setView({ kind: 'lesson', unitId: w.unit.id, lessonId: w.lessonId, n: lessons.current++ });
+      } else {
+        const items = itemsFor(kind, t, e);
+        if (items.length && !mustLeave(e, 'part')) return setView({ kind: 'items', items, i: 0 });
+      }
+      update({ block: nextBlock(ev.current!) });
+    }
+  }, [bank, learning, profileId, service, update]);
+
+  const leaveBlock = async () => {
+    update({ block: nextBlock(ev.current!) });
+    await bank();
+    await open();
+  };
+
+  useEffect(() => {
+    let on = true;
+    void (async () => {
+      const now = Date.now();
+      const day = learning.today();
+      const st = await service.profileState(profileId);
+      if (!on) return;
+      ev.current = loadEvening(profileId, day, now) ?? newEvening(day, st.settings.dailyGoalMinutes, st.xpTotal, now);
+      setShown(ev.current);
+      await open();
+    })();
+    return () => {
+      on = false;
+    };
+  }, [learning, open, profileId, service]);
+
+  const sinceShown = useRef(0);
+  usePracticeTime((ms) => {
+    const e = ev.current;
+    if (!e || e.done) return;
+    ev.current = { ...e, ms: e.ms + ms };
+    sinceShown.current += ms;
+    if (sinceShown.current < 5_000) return;
+    sinceShown.current = 0;
+    update({});
+  });
+
+  if (!shown || view.kind === 'loading') return <p>Getting your evening ready…</p>;
+  const stop = () => go({ name: 'home' });
+  const top = <EveningTop e={shown} onStop={stop} />;
+  const kind = blockOf(shown).kind;
+
+  if (view.kind === 'wrap')
+    return (
+      <Wrap
+        e={shown}
+        onMore={() => {
+          update(tenMore(ev.current!));
+          void open();
+        }}
+      />
+    );
+  if (view.kind === 'break') return <Break top={top} onDone={() => void leaveBlock()} />;
+  if (view.kind === 'lesson')
+    return (
+      <LessonRunner
+        key={`${view.unitId}/${view.lessonId}/${view.n}`}
+        unitId={view.unitId}
+        lessonId={view.lessonId}
+        evening={{
+          top,
+          leave: (at, nextMs) => mustLeave(ev.current!, at, nextMs),
+          onStep: ({ id, ok }) => {
+            const e = ev.current!;
+            update({ answered: e.answered + 1, right: e.right + (ok ? 1 : 0), misses: ok ? e.misses : [...e.misses.filter((x) => x !== id), id].slice(-40) });
+          },
+          onFixed: (id) => update({ misses: ev.current!.misses.filter((x) => x !== id) }),
+          onFinished: (id) => update({ lessons: [...ev.current!.lessons.filter((x) => x !== id), id] }),
+          onLeave: () => void leaveBlock(),
+          onCarryOn: () => void (mustLeave(ev.current!, 'part') ? leaveBlock() : open()),
+        }}
+      />
+    );
+
+  const { items, i } = view;
+  const item = items[i]!;
+  const next = async (ok: boolean, extra?: { xp?: number; again?: Item; miss?: string; fixed?: string; word?: string; uncounted?: boolean }) => {
+    const e = ev.current!;
+    let misses = e.misses;
+    if (extra?.miss) misses = [...misses.filter((x) => x !== extra.miss), extra.miss].slice(-40);
+    if (extra?.fixed) misses = misses.filter((x) => x !== extra.fixed);
+    update({
+      misses,
+      owed: e.owed + (extra?.xp ?? 0),
+      ...(!extra?.uncounted && { answered: e.answered + 1, right: e.right + (ok ? 1 : 0) }),
+      ...(extra?.word && !e.words.includes(extra.word) && { words: [...e.words, extra.word] }),
+    });
+    const all = extra?.again ? [...items, extra.again] : items;
+    const coming = all[i + 1];
+    // Words just met are asked before the block ends, even if that takes a little longer.
+    const midGroup = coming?.kind === 'learn' && coming.step !== 'meet';
+    const late = midGroup ? ev.current!.ms >= blockEnds(ev.current!) + 2 * MIN : mustLeave(ev.current!, 'part');
+    if (!coming || late) return leaveBlock();
+    setView({ kind: 'items', items: all, i: i + 1 });
+    globalThis.scrollTo?.({ top: 0 });
+  };
+
+  const label =
+    item.kind === 'exercise' && item.fixes ? 'You missed this one earlier' : item.kind === 'exercise' && item.tag ? GRAMMAR_TAGS[item.tag] : item.kind === 'card' ? (item.again ? 'Once more' : 'Review') : kind === 'lesson' || kind === 'more' || kind === 'extra' ? 'A mix of what you know' : '';
+  return (
+    <section className="stack runner">
+      {top}
+      <div className="between runner-title">
+        <h1>
+          {kind === 'lesson' || kind === 'more' || kind === 'extra' ? 'Practice' : BLOCK_NAMES[kind]} <span className="muted small">{label}</span>
+        </h1>
+        {kind === 'warm' && item.kind === 'card' && !item.again && <span className="small muted">{plural(items.slice(i).filter((x) => x.kind === 'card' && !x.again).length, 'word')} to go</span>}
+      </div>
+      <div key={i} className="step">
+        <ItemView item={item} next={next} />
+      </div>
+    </section>
+  );
+}
+
+const plural = (n: number, one: string) => `${n} ${one}${n === 1 ? '' : 's'}`;
+
+type Next = (ok: boolean, extra?: { xp?: number; again?: Item; miss?: string; fixed?: string; word?: string; uncounted?: boolean }) => Promise<void>;
+
+function ItemView({ item, next }: { item: Item; next: Next }) {
+  const { learning, profileId } = useApp();
+  // Each task is recorded once, however often its button is pressed.
+  const taken = useRef(false);
+  const once = async (record: () => Promise<void>, then: () => Promise<void>) => {
+    if (taken.current) return;
+    taken.current = true;
+    await record();
+    await then();
+  };
+  const skip = (
+    <button type="button" onClick={() => void next(false, { uncounted: true })}>
+      Skip (not found)
+    </button>
+  );
+  if (item.kind === 'exercise') {
+    const unit = learning.unit(item.unitId);
+    const id = `${item.unitId}/${item.exercise.id}`;
+    return (
+      <ExercisePlayer
+        exercise={item.exercise}
+        level={unit.level}
+        grammar={unit.grammar.find((g) => item.exercise.tags.includes(g.tag))}
+        onDone={(o: ExerciseOutcome) =>
+          void once(
+            () => learning.attempt(profileId, { unitId: item.unitId, exercise: item.exercise, score: o.score, errorTags: o.errorTags, durationMs: o.durationMs, evaluator: o.evaluator }),
+            () => next(o.correct, { xp: XP.attempt(o.score), ...(o.correct ? { fixed: item.fixes ?? id } : item.exercise.kind !== 'shadowing' && !item.fixes && { miss: id }) }),
+          )
+        }
+      />
+    );
+  }
+  if (item.kind === 'role') {
+    const unit = learning.unit(item.unitId);
+    return (
+      <RolePart
+        d={unit.dialogue}
+        onDone={(o) =>
+          void once(
+            async () => {
+              if (o) await learning.attempt(profileId, { unitId: unit.id, exercise: { id: roleId(unit), skill: 'speaking', tags: [] }, score: o.score, errorTags: [], durationMs: o.durationMs, evaluator: 'self' });
+            },
+            () => (o ? next(o.score >= 0.5, { xp: 4 }) : next(false, { uncounted: true })),
+          )
+        }
+      />
+    );
+  }
+  if (item.kind === 'learn') {
+    const found = lexemeForCard(learning.units, `${item.word}:r`);
+    if (!found) return skip;
+    if (item.step === 'meet') return <MeetWord lexeme={found.lexeme} onDone={() => void once(async () => {}, () => next(true, { uncounted: true, word: item.word }))} />;
+    if (item.step === 'choose')
+      return (
+        <ChooseMeaning
+          lexeme={found.lexeme}
+          unit={found.unit.lexicon}
+          onRated={(g, ms) => {
+            const cardId = `${item.word}:r`;
+            void once(() => learning.review(profileId, cardId, g, ms), () => next(g === 3, { word: item.word, ...(g === 3 ? { xp: XP.reviewCorrect } : { again: { kind: 'card', cardId, again: true } }) }));
+          }}
+        />
+      );
+  }
+  const cardId = item.kind === 'card' ? item.cardId : `${item.word}:p`;
+  const found = lexemeForCard(learning.units, cardId);
+  const ref = parseCardId(cardId);
+  if (!found || !ref) return skip;
+  return (
+    <WordCard
+      lexeme={found.lexeme}
+      direction={ref.direction}
+      isNew={false}
+      onRated={(g, ms) => {
+        // A word learnt a minute ago is never "easy" yet.
+        const rating = item.kind === 'learn' && g === 4 ? 3 : g;
+        const again = g === 1 && !(item.kind === 'card' && item.again);
+        void once(() => learning.review(profileId, cardId, rating, ms), () => next(g >= 3, { xp: g >= 3 ? XP.reviewCorrect : 0, ...(again && { again: { kind: 'card', cardId, again: true } }) }));
+      }}
+    />
+  );
+}
+
+const PAUSES = ['Stand up and stretch.', 'Get a glass of water.', 'Look out of the window for a moment.', 'Tell each other one new word.'];
+
+function Break({ top, onDone }: { top: ReactNode; onDone: () => void }) {
+  const [tip] = useState(() => PAUSES[new Date().getDate() % PAUSES.length]);
+  const [left, setLeft] = useState(120);
+  useEffect(() => {
+    const t = setInterval(() => setLeft((s) => Math.max(0, s - 1)), 1000);
+    return () => clearInterval(t);
+  }, []);
+  return (
+    <section className="stack runner">
+      {top}
+      <div className="card play">
+        <div className="play-body stack center pause">
+          <h1>Two minutes off</h1>
+          <p className="big">{tip}</p>
+          <p className="clock" role="timer">
+            {left ? `${Math.floor(left / 60)}:${String(left % 60).padStart(2, '0')}` : 'Ready when you are'}
+          </p>
+        </div>
+        <div className="dock">
+          <div className="dock-actions">
+            <button type="button" className="primary" autoFocus onClick={onDone}>
+              Carry on
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+  );
+}
+
+/** The end of the evening: what it brought, and a choice between stopping and ten minutes more. */
+function Wrap({ e, onMore }: { e: Evening; onMore: () => void }) {
+  const { learning, profileId, go } = useApp();
+  const st = useLive((s) => s.profileState(profileId), [profileId]);
+  if (!st) return <p>Loading…</p>;
+  const words = e.words.flatMap((id) => {
+    const l = lexemeForCard(learning.units, `${id}:r`)?.lexeme;
+    const missed = ['r', 'p'].some((d) => st.reviewsByCard[`${id}:${d}`]?.some((r) => r.rating === 1));
+    return l ? [{ id, l, missed }] : [];
+  });
+  return (
+    <section className="finish">
+      <div className="finish-top">
+        <h1>That was your evening</h1>
+        <p>{e.lessons.length ? `${plural(e.lessons.length, 'lesson')} finished. ` : ''}Tomorrow starts with the words you met tonight.</p>
+      </div>
+      <Arrival />
+      <div className="finish-facts">
+        <div>
+          <strong>{Math.max(1, Math.round(e.ms / MIN))}</strong>
+          <span>minutes</span>
+        </div>
+        {e.answered > 0 && (
+          <div>
+            <strong>{Math.round((e.right / e.answered) * 100)}%</strong>
+            <span>right</span>
+          </div>
+        )}
+        <div>
+          <strong>+{Math.max(0, st.xpTotal - e.startXp)}</strong>
+          <span>XP</span>
+        </div>
+      </div>
+      <div className="row middle">
+        <button type="button" className="primary big" autoFocus onClick={() => go({ name: 'home' })}>
+          Done for tonight
+        </button>
+        <button type="button" className="big" onClick={onMore}>
+          Ten more minutes
+        </button>
+      </div>
+      <PlayAfter />
+      {words.length > 0 && (
+        <div className="misses">
+          <h2>New words tonight</h2>
+          <ul className="met-words">
+            {words
+              .sort((a, b) => Number(b.missed) - Number(a.missed))
+              .map(({ id, l, missed }) => (
+                <li key={id}>
+                  <strong>
+                    <Lemma l={l} />
+                  </strong>
+                  <span className="muted">{l.en}</span>
+                  {missed && <span className="small">will come back soon</span>}
+                </li>
+              ))}
+          </ul>
+        </div>
+      )}
+    </section>
+  );
+}

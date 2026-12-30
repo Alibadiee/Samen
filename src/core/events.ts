@@ -89,6 +89,8 @@ export const LessonCompletedPayload = z.object({
   unitId: z.string().min(1),
   score: z.number().min(0).max(1),
   durationMs: z.number().int().min(0).max(4 * 3_600_000),
+  /** Finished with too many mistakes: the window is only half lit (added later; without it a lesson is fully lit). */
+  half: z.boolean().optional(),
 });
 
 export const XpAwardedPayload = z.object({

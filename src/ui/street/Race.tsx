@@ -1,3 +1,4 @@
+import { paintedHouse } from '../../learn/street';
 import { useState } from 'react';
 import { House, isWinter, Rider, riderLook, Scene, Tree } from './Scene';
 
@@ -5,7 +6,7 @@ import { House, isWinter, Rider, riderLook, Scene, Tree } from './Scene';
 export function Race({ riders }: { riders: { name: string; done: number; of: number }[] }) {
   const [now] = useState(() => new Date());
   const winter = isWinter(now);
-  const home = { unitId: 'home', number: 1, lit: 7, lessons: 7, lantern: true, flowers: true, skipped: false, current: false, built: true };
+  const home = paintedHouse('home', 1, 7, { lantern: true, flowers: true });
   return (
     <div className="race">
       <Scene

@@ -11,7 +11,7 @@ import { IssueList, PersianNote, Speak } from '../components/bits';
 
 type Grade = 1 | 2 | 3 | 4;
 
-function Details({ l }: { l: LexemeEntry }) {
+export function WordDetails({ l }: { l: LexemeEntry }) {
   return (
     <div className="stack small">
       {l.plural && <p>Plural: {l.plural}</p>}
@@ -73,7 +73,7 @@ export function WordCard({ lexeme: l, direction, isNew, onRated }: { lexeme: Lex
           </p>
           <p className="big">{l.en}</p>
           <Speak text={lemmaLabel(l)} autoPlay />
-          <Details l={l} />
+          <WordDetails l={l} />
         </div>
         <Dock
           actions={
@@ -98,7 +98,7 @@ export function WordCard({ lexeme: l, direction, isNew, onRated }: { lexeme: Lex
           {stage === 'reveal' && (
             <>
               <p className="big">{l.en}</p>
-              <Details l={l} />
+              <WordDetails l={l} />
             </>
           )}
         </div>

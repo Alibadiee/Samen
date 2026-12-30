@@ -35,7 +35,7 @@ describe('the street', () => {
     await learning.completeLesson(ali, u.id, 'test', 0.5, 1000);
     let me = await service.profileState(ali);
     let partner = await service.profileState(negar);
-    expect(houses(UNITS, me, partner)[0]).toMatchObject({ lit: 7, lantern: false, flowers: false });
+    expect(houses(UNITS, me, partner)[0]).toMatchObject({ lit: 7, done: 7, lantern: false, flowers: false });
 
     await learning.completeLesson(ali, u.id, 'test', 0.8, 1000);
     for (const l of u.lessons) await learning.completeLesson(negar, u.id, l.id, 0.9, 1000);
