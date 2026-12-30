@@ -272,7 +272,7 @@ test('the person who manages Samen adds, changes and deletes accounts', async ({
   await n.page.getByLabel('Current password').fill(PASSWORD);
   await n.page.getByLabel(/New password/).fill('mijn-eigen-woord');
   await n.page.getByRole('button', { name: 'Save', exact: true }).click();
-  await expect(n.page.getByText(/^Saved/)).toBeVisible();
+  await expect(n.page.getByRole('status').filter({ hasText: /^Saved\. / })).toBeVisible();
   if (process.env.SHOTS) await a.page.getByRole('region', { name: 'Everyone’s accounts' }).screenshot({ path: `${process.env.SHOTS}/accounts-list.png` });
   await row.getByRole('button', { name: 'Change' }).click();
   await row.getByLabel(/New password/).fill('nieuw-van-ali');

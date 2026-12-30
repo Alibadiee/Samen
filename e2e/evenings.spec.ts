@@ -82,6 +82,10 @@ async function nearTheEnd(page: Page) {
   await expect(page.getByRole('heading', { name: 'That was your evening' })).toBeVisible();
 }
 
+// Only the headings of the game's last screens: exercises can hold words like "wonen" too.
+const RESULT = /wins!$|^A draw!$|^Team score/;
+const OVER = new RegExp(`${RESULT.source}|^Your half is done$`);
+
 test('two devices finish an evening together with ten minutes for two', async ({ browser }) => {
   const p = await startProject({ older: false });
   const a = await device(browser, p);
@@ -106,10 +110,10 @@ test('two devices finish an evening together with ten minutes for two', async ({
   const play = async (page: Page, done: () => Promise<boolean>) => {
     for (let i = 0; i < 200 && !(await done()); i++) if (!(await doNext(page, i % 3 > 0))) await page.waitForTimeout(100);
   };
-  const over = (page: Page) => () => page.getByText(/(won|wins|draw|Team score|Your half is done)/i).first().isVisible();
+  const over = (page: Page) => () => page.getByRole('heading', { name: OVER }).isVisible();
   await Promise.all([play(a.page, over(a.page)), play(n.page, over(n.page))]);
   for (const { page } of [a, n]) {
-    await expect(page.getByText(/wins!|draw|Team score/i).first()).toBeVisible({ timeout: 20_000 });
+    await expect(page.getByRole('heading', { name: RESULT })).toBeVisible({ timeout: 20_000 });
     await page.getByRole('button', { name: 'Done', exact: true }).click();
     await expect(page.getByRole('heading', { name: 'That was your evening' })).toBeVisible();
   }
