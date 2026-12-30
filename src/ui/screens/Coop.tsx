@@ -374,7 +374,7 @@ export function TwoLaptops({ channel, me, units, initial = [], invited, later, o
 }
 
 export function Coop({ join }: { join?: string }) {
-  const { learning, profileId, service, go } = useApp();
+  const { learning, profileId, service, go, onSignIn } = useApp();
   const data = useLive(async (s) => {
     const profiles = await s.profiles();
     const states = Object.fromEntries(await Promise.all(profiles.map(async (p) => [p.profileId, await s.profileState(p.profileId)] as const)));
@@ -519,6 +519,7 @@ export function Coop({ join }: { join?: string }) {
             ))
           )}
         </div>
+        {!onSignIn && (
         <div className="card stack">
           <h2>Two laptops</h2>
           {!service.isPaired ? (
@@ -559,6 +560,7 @@ export function Coop({ join }: { join?: string }) {
           )}
           {error && <p role="alert" className="feedback bad">{error}</p>}
         </div>
+        )}
       </div>
       <button type="button" className="ghost" onClick={() => go({ name: 'home' })}>
         Back

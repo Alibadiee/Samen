@@ -71,12 +71,24 @@ function ProfileSettings() {
 }
 
 export function Settings() {
-  const { service } = useApp();
+  const { service, onSignIn } = useApp();
   return (
     <section className="settings">
       <h1>Settings</h1>
       <ProfileSettings />
-      {service.account ? <AccountPanel /> : <SyncSettings />}
+      {service.account ? (
+        <AccountPanel />
+      ) : onSignIn ? (
+        <section className="stack" aria-label="Account">
+          <h2>Your account</h2>
+          <p>You are practising without an account, so your progress is only on this device. With a username and password it is on every phone and laptop.</p>
+          <button type="button" className="primary" onClick={onSignIn}>
+            Sign in
+          </button>
+        </section>
+      ) : (
+        <SyncSettings />
+      )}
       <KeysPanel />
       <BackupPanel />
     </section>

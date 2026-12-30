@@ -8,7 +8,6 @@ import { Learning } from '../app/learning';
 import type { SamenService } from '../app/service';
 import { UNITS } from '../content/load';
 import { RelayError } from '../sync/relay';
-import type { ConnectInvite } from '../sync/connect';
 import { AccountContext, type AccountActions } from './accountContext';
 import { App, Shell } from './App';
 import { PasswordField, UsernameField } from './components/LoginFields';
@@ -42,6 +41,9 @@ export function rememberInvite(storage: ListableStorage, hash: string): boolean 
   if (secret) storage.setItem(JOIN, secret);
   return !!secret;
 }
+
+/** How long opening waits for what was done on another device. */
+const NEWEST_WAIT_MS = 2_500;
 
 const connected = (friend: string) => `You and ${friend} are connected. Find ${friend} under Play together.`;
 
@@ -88,7 +90,7 @@ function Frame({ children }: { children: ReactNode }) {
 }
 
 /** Samen with accounts: signs people in, brings older progress along, and opens the app. */
-export function AccountRoot({ deps, invite }: { deps: AccountDeps; invite?: ConnectInvite | 'broken' | null }) {
+export function AccountRoot({ deps }: { deps: AccountDeps }) {
   const { auth, client, storage } = deps;
   const [stage, setStage] = useState<Stage>({ name: 'busy', text: 'Loading…' });
   const older = useRef<SamenService | null>(null);
@@ -134,7 +136,10 @@ export function AccountRoot({ deps, invite }: { deps: AccountDeps; invite?: Conn
             const problem = r?.issues.find((i) => i.kind === 'offline' || i.kind === 'auth' || i.kind === 'error');
             return setStage(problem && 'message' in problem ? { name: 'trouble', error: problem.message } : { name: 'stillAway' });
           }
-        } else void service.syncNow();
+        } else {
+          // Start from the newest progress when the connection is quick; otherwise open with what is here.
+          await Promise.race([service.syncNow(), new Promise((r) => setTimeout(r, NEWEST_WAIT_MS))]);
+        }
       } catch (e) {
         await deps.close(service);
         throw e;
@@ -301,7 +306,7 @@ export function AccountRoot({ deps, invite }: { deps: AccountDeps; invite?: Conn
         </ServiceContext.Provider>
       );
     case 'older':
-      return <App service={stage.service} invite={invite} />;
+      return <App service={stage.service} onSignIn={() => void signInStage()} />;
     case 'busy':
       return (
         <main className="main narrow">

@@ -32,6 +32,8 @@ const makeAccount = async (page: Page, username: string) => {
   await page.getByLabel('Password').fill(PASSWORD);
   await page.getByRole('button', { name: 'Make my account' }).click();
 };
+/** Coming back to the tab sends and fetches; there is no button for it. */
+const syncNow = (page: Page) => page.evaluate(() => void document.dispatchEvent(new Event('visibilitychange')));
 const shot = async (page: Page, name: string) => {
   if (process.env.SHOTS) await page.screenshot({ path: `${process.env.SHOTS}/${name}.png` });
 };
@@ -214,12 +216,56 @@ test('invite by link, share the street, and play without codes, live and later',
   await a.page.getByRole('button', { name: 'Done' }).click();
   await expect(a.page.getByRole('heading', { name: 'Play together' })).toBeVisible();
   await a.page.getByRole('button', { name: 'Settings' }).click();
-  await a.page.getByRole('button', { name: 'Sync now' }).click();
+  await syncNow(a.page);
   await expect(a.page.locator('.nav .who')).not.toContainText('· 0 XP');
   await shot(a.page, 'account');
   expect([...a.errors, ...n.errors]).toEqual([]);
   await a.ctx.close();
   await n.ctx.close();
+});
+
+test('back, reload and the phone all keep your place, without a code', async ({ browser }) => {
+  const p = await startProject({ older: false });
+  const a = await device(browser, p);
+  await a.page.goto(`/#join=${p.owner}`);
+  await makeAccount(a.page, 'ali');
+  await a.page.getByLabel('Your name').fill('Ali');
+  await a.page.getByRole('button', { name: 'Start learning' }).click();
+  await a.page.getByRole('button', { name: 'Words' }).click();
+  await a.page.getByRole('button', { name: 'Progress' }).click();
+  await a.page.goBack();
+  await expect(a.page.getByRole('heading', { name: 'Your words' })).toBeVisible();
+  await a.page.reload();
+  await expect(a.page.getByRole('heading', { name: 'Your words' })).toBeVisible();
+  await a.page.goBack();
+  await expect(a.page.getByRole('heading', { name: 'Hoi Ali!' })).toBeVisible();
+
+  // Stop in the middle of the questions about the first conversation.
+  await a.page.getByRole('button', { name: 'Our street' }).click();
+  await a.page.getByRole('button', { name: /New neighbours/ }).click();
+  await a.page.getByRole('button', { name: 'Answer questions' }).click();
+  await a.page.getByRole('radio').first().click();
+  await a.page.getByRole('button', { name: 'Check' }).click();
+  await a.page.getByRole('button', { name: 'Continue' }).click();
+  await expect(a.page.getByText('Question 2 of 4')).toBeVisible();
+  await a.page.reload();
+  await expect(a.page.getByText('Question 2 of 4')).toBeVisible();
+  await syncNow(a.page);
+  await expect.poll(() => p.db.query('select 1 from samen_account_files where path like $1', ['%places%']).then((r) => r.rows.length)).toBe(1);
+
+  const phone = await device(browser, p, true);
+  await phone.page.goto('/');
+  await signIn(phone.page, 'ali');
+  await phone.page.getByRole('button', { name: /^Carry on/ }).click();
+  await expect(phone.page.getByText('Question 2 of 4')).toBeVisible();
+  // Leaving a lesson does not leave it in the way of Back.
+  await phone.page.getByRole('button', { name: 'Stop', exact: true }).click();
+  await expect(phone.page.getByRole('heading', { name: 'Hoi Ali!' })).toBeVisible();
+  await phone.page.getByRole('button', { name: 'Settings' }).click();
+  await expect(phone.page.getByText(/sync|code\b/i)).toHaveCount(0);
+  expect([...a.errors, ...phone.errors]).toEqual([]);
+  await a.ctx.close();
+  await phone.ctx.close();
 });
 
 test('the person who manages Samen adds, changes and deletes accounts', async ({ browser }) => {
@@ -264,10 +310,10 @@ test('the person who manages Samen adds, changes and deletes accounts', async ({
   await row.getByRole('button', { name: 'Save' }).click();
   await expect(row.getByRole('button', { name: 'Change' })).toBeVisible();
   for (const t of p.access.values()) t.until = 0;
-  await n.page.getByRole('button', { name: 'Sync now' }).click();
+  await syncNow(n.page);
   await n.page.getByLabel('Password', { exact: true }).fill('nieuw-van-ali');
   await n.page.getByRole('button', { name: 'Sign in again' }).click();
-  await expect(n.page.getByText(/^Up to date/)).toBeVisible();
+  await expect(n.page.getByText(/^Saved/).first()).toBeVisible();
 
   await row.getByRole('button', { name: 'Delete' }).click();
   await row.getByRole('button', { name: 'Delete Negar’s account' }).click();

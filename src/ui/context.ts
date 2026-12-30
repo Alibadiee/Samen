@@ -14,7 +14,6 @@ export type Route =
   | { name: 'coop'; join?: string }
   | { name: 'words' }
   | { name: 'trouble' }
-
   | { name: 'settings' };
 
 export interface AppCtx {
@@ -26,6 +25,8 @@ export interface AppCtx {
   profileId: string;
   showPersian: boolean;
   go: (r: Route) => void;
+  /** Set when someone practises without an account in a Samen that has accounts. */
+  onSignIn?: () => void;
   /** Note shown when an AI call fell back to offline marking. */
   notice: (text: string) => void;
 }

@@ -64,6 +64,13 @@ export class SamenService {
     }, SEND_AFTER_MS);
   }
 
+  /** Something kept outside the event log changed (the place in a lesson, a draft). `now` when it should not wait. */
+  nudge(now = false) {
+    if (!this.opts.account || this.opts.autoSyncMs === 0) return;
+    if (now) void this.syncNow();
+    this.sendSoon();
+  }
+
   static async start(dbName = 'samen', opts: ServiceOptions = {}) {
     const s = new SamenService(await LocalStore.open(dbName), opts);
     if (opts.account) {

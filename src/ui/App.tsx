@@ -1,4 +1,4 @@
-import { useCallback, useEffect, useMemo, useState } from 'react';
+import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { KeyStore, type KeyValueStorage } from '../adapters/keys';
 import { OfflineLlm } from '../adapters/llm';
 import { buildAdapters, type Adapters } from '../adapters/registry';
@@ -9,6 +9,7 @@ import { UNITS } from '../content/load';
 import { Notice } from './components/bits';
 import { GameInvite } from './components/GameInvite';
 import { AppContext, type AppCtx, type Route } from './context';
+import { readRoute, writeRoute } from './history';
 import type { ConnectInvite } from '../sync/connect';
 import { ConnectScreen } from './screens/ConnectScreen';
 import { Coop } from './screens/Coop';
@@ -85,8 +86,9 @@ function Screen({ route, signedIn }: { route: Route; signedIn: boolean }) {
   }
 }
 
-export function Shell({ service, profileId, storage, welcome, onSwitch }: { service: SamenService; profileId: string; storage?: KeyValueStorage; welcome?: string; onSwitch?: () => void }) {
-  const [route, setRoute] = useState<Route>({ name: 'home' });
+export function Shell({ service, profileId, storage, welcome, onSwitch, onSignIn }: { service: SamenService; profileId: string; storage?: KeyValueStorage; welcome?: string; onSwitch?: () => void; onSignIn?: () => void }) {
+  const [route, setRoute] = useState<Route>(() => readRoute(globalThis.history?.state, profileId) ?? { name: 'home' });
+  const at = useRef(route);
   const [notes, setNotes] = useState<string[]>(welcome ? [welcome] : []);
   const [keys] = useState(() => new KeyStore(storage ?? browserStorage()));
   const [adapters, setAdapters] = useState<Adapters>(OFFLINE);
@@ -116,13 +118,28 @@ export function Shell({ service, profileId, storage, welcome, onSwitch }: { serv
     return () => clearTimeout(t);
   }, [reloadAdapters]);
 
-  const go = useCallback((r: Route) => {
-    setRoute(r);
-    globalThis.scrollTo?.({ top: 0 });
-  }, []);
+  const go = useCallback(
+    (r: Route) => {
+      writeRoute(at.current, r, profileId);
+      at.current = r;
+      setRoute(r);
+      globalThis.scrollTo?.({ top: 0 });
+    },
+    [profileId],
+  );
+  useEffect(() => {
+    writeRoute(at.current, at.current, profileId);
+    const onPop = (e: PopStateEvent) => {
+      const r = readRoute(e.state, profileId) ?? { name: 'home' };
+      at.current = r;
+      setRoute(r);
+    };
+    window.addEventListener('popstate', onPop);
+    return () => window.removeEventListener('popstate', onPop);
+  }, [profileId]);
 
   if (!st) return <p>Loading…</p>;
-  const ctx: AppCtx = { service, learning, adapters, keys, reloadAdapters, profileId, showPersian: st.settings.showPersianNotes, go, notice };
+  const ctx: AppCtx = { service, learning, adapters, keys, reloadAdapters, profileId, showPersian: st.settings.showPersianNotes, go, notice, ...(onSignIn && { onSignIn }) };
   const section = navSection(route);
 
   return (
@@ -181,7 +198,7 @@ const tabLearner = {
   },
 };
 
-export function App({ service, invite }: { service: SamenService; invite?: ConnectInvite | 'broken' | null }) {
+export function App({ service, invite, onSignIn }: { service: SamenService; invite?: ConnectInvite | 'broken' | null; /** Set where accounts exist: the way to one, instead of the older sync code. */ onSignIn?: () => void }) {
   // A private address on a connected computer has nothing left to do.
   const [pending, setPending] = useState(() => (invite && invite !== 'broken' && invite.permanent && service.isPaired ? null : (invite ?? null)));
   const [auto, setAuto] = useState(false);
@@ -219,7 +236,7 @@ export function App({ service, invite }: { service: SamenService; invite?: Conne
           <ConnectScreen invite={pending} auto={auto && pending !== 'broken' && !!pending.permanent} onDone={connected} />
         </main>
       ) : profileId ? (
-        <Shell key={profileId} service={service} profileId={profileId} onSwitch={() => pick(null)} />
+        <Shell key={profileId} service={service} profileId={profileId} onSwitch={() => pick(null)} {...(onSignIn && { onSignIn })} />
       ) : (
         <main className="main narrow">
           <ProfilePicker onPick={pick} />

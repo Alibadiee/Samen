@@ -193,6 +193,7 @@ export function SessionRunner({ minutes }: { minutes: number }) {
         {item.kind === 'exercise' && (
           <ExercisePlayer
             exercise={item.exercise}
+            level={learning.unit(item.unitId).level}
             grammar={learning.unit(item.unitId).grammar.find((g) => g.tag === item.tag)}
             onDone={async (o) => {
               await learning.attempt(profileId, { unitId: item.unitId, exercise: item.exercise, score: o.score, errorTags: o.errorTags, durationMs: o.durationMs, evaluator: o.evaluator });

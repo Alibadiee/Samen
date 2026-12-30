@@ -46,7 +46,7 @@ function judgeTyped(given: string, answers: string[], tags: GrammarTag[]): Judge
  * Plays one exercise of any kind. In test mode (placement, unit test) there is no feedback and no hint:
  * the answer is marked and passed on at once.
  */
-export function ExercisePlayer({ exercise: e, grammar, test = false, onDone }: { exercise: Exercise; grammar?: GrammarPoint; test?: boolean; onDone: (o: ExerciseOutcome) => void }) {
+export function ExercisePlayer({ exercise: e, grammar, level = 'A2', test = false, onDone }: { exercise: Exercise; /** The unit's level, for marking by Claude. */ level?: string; grammar?: GrammarPoint; test?: boolean; onDone: (o: ExerciseOutcome) => void }) {
   const { adapters, notice } = useApp();
   const [startedAt] = useState(() => Date.now());
   const started = useRef(startedAt);
@@ -127,7 +127,7 @@ export function ExercisePlayer({ exercise: e, grammar, test = false, onDone }: {
     if (!('answers' in e)) return;
     setAsking(true);
     const q = e.kind === 'translate' ? e.en : e.kind === 'transform' ? `${e.prompt}: ${e.source}` : e.kind === 'speakAnswer' ? e.question : e.prompt;
-    const r = await adapters.llm.evaluateAnswer({ question: q, given: answerOf(), models: e.answers, tags: e.tags, learner: { level: 'A2', knownLemmas: [], showPersian: false } });
+    const r = await adapters.llm.evaluateAnswer({ question: q, given: answerOf(), models: e.answers, tags: e.tags, learner: { level, knownLemmas: [], showPersian: false } });
     setAsking(false);
     if (adapters.llm.name === 'offline') notice('Claude is not set up, so the built-in checker marked this.');
     setJudged({

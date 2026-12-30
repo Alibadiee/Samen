@@ -8,7 +8,12 @@ export interface LessonPlace {
   /** Time spent before this visit. */
   ms: number;
   at: number;
+  /** Progress inside the current step: the question reached, a text being written, a conversation. */
+  inner?: Inner;
 }
+
+/** What a longer step needs to carry on: a reading, a text, a roleplay. Kept small, because it is synced. */
+export type Inner = Record<string, unknown>;
 
 const DAY = 86_400_000;
 const key = (profileId: string, unitId: string, lessonId: string) => `samen.place.${profileId}.${unitId}/${lessonId}`;
@@ -17,7 +22,7 @@ export function readPlace(profileId: string, unitId: string, lessonId: string, o
   try {
     const p = JSON.parse(localStorage.getItem(key(profileId, unitId, lessonId)) ?? 'null') as LessonPlace | null;
     // A lesson that changed, or that was left a fortnight ago, is better started afresh.
-    if (!p || p.of !== of || p.step <= 0 || p.step > of || !Array.isArray(p.scores) || !Array.isArray(p.again) || Date.now() - p.at > 14 * DAY) return null;
+    if (!p || p.of !== of || p.step < 0 || (p.step === 0 && !p.inner) || p.step > of || !Array.isArray(p.scores) || !Array.isArray(p.again) || Date.now() - p.at > 14 * DAY) return null;
     return p;
   } catch {
     return null;

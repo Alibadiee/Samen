@@ -5,7 +5,7 @@ import type { GrammarTag } from '../../content/taxonomy';
 import { ProgressBar } from '../components/bits';
 import { useApp } from '../context';
 import { DialogueView, GrammarView, ReadingView, RoleplayView, WritingView, type ContentOutcome } from '../players/ContentViews';
-import { readPlace, savePlace } from '../lessonPlace';
+import { readPlace, savePlace, type Inner } from '../lessonPlace';
 import { playSound } from '../sound';
 import { useLive } from '../useService';
 import { Finish, type Miss } from '../street/Finish';
@@ -61,7 +61,7 @@ function askedIn(e: Exercise): string {
 
 /** Runs one lesson, or the unit test (lessonId "test"), and records every answer. */
 export function LessonRunner({ unitId, lessonId }: { unitId: string; lessonId: string }) {
-  const { learning, profileId, go, adapters } = useApp();
+  const { learning, profileId, go, adapters, service } = useApp();
   const unit = learning.unit(unitId);
   useEffect(() => void adapters.tts.prepare?.(spokenLines(unit)), [adapters.tts, unit]);
   const me = useLive((s) => s.profileState(profileId), [profileId]);
@@ -87,6 +87,14 @@ export function LessonRunner({ unitId, lessonId }: { unitId: string; lessonId: s
   };
   const queue = useMemo<Step[]>(() => [...steps, ...again.flatMap((id) => steps.filter((s) => s.kind === 'exercise' && s.id === id))], [steps, again]);
 
+  /** Keep the place inside a longer step, so a phone can carry on in the middle of a text. */
+  const keepInner = (inner: Inner) => {
+    if (i >= steps.length) return;
+    savePlace(profileId, unitId, lessonId, { step: i, of: steps.length, scores, again, ms: Date.now() - start, at: Date.now(), inner });
+    service.nudge();
+  };
+  const inner = i === (place?.step ?? 0) ? place?.inner : undefined;
+
   const advance = async (score: number | null, retry?: string) => {
     const next = score === null || i >= steps.length ? scores : [...scores, score];
     const back = retry && i < steps.length ? [...again, retry] : again;
@@ -101,6 +109,7 @@ export function LessonRunner({ unitId, lessonId }: { unitId: string; lessonId: s
     const total = next.length ? next.reduce((a, b) => a + b, 0) / next.length : 1;
     const r = await learning.completeLesson(profileId, unitId, lessonId, total, Date.now() - start);
     savePlace(profileId, unitId, lessonId, null);
+    service.nudge(true);
     playSound('done');
     setResult({ ...r, score: total });
   };
@@ -140,12 +149,12 @@ export function LessonRunner({ unitId, lessonId }: { unitId: string; lessonId: s
         {!isTest && inRow >= 3 && <span className="badge lamp" key={inRow}>{inRow} right in a row</span>}
       </div>
       <div key={`${step.id}-${i}`} className="step">
-        {step.kind === 'exercise' && <ExercisePlayer exercise={step.exercise} grammar={grammarFor(step.exercise.tags)} test={isTest} onDone={(o) => void onExercise(step, o)} />}
-        {step.kind === 'dialogue' && <DialogueView d={unit.dialogue} onDone={(o) => void onContent(step, 'listening', [], o)} />}
+        {step.kind === 'exercise' && <ExercisePlayer exercise={step.exercise} grammar={grammarFor(step.exercise.tags)} level={unit.level} test={isTest} onDone={(o) => void onExercise(step, o)} />}
+        {step.kind === 'dialogue' && <DialogueView d={unit.dialogue} saved={inner} onKeep={keepInner} onDone={(o) => void onContent(step, 'listening', [], o)} />}
         {step.kind === 'grammar' && <GrammarView g={unit.grammar.find((g) => g.id === step.id)!} onDone={() => claim() && void advance(null)} />}
-        {step.kind === 'reading' && <ReadingView r={unit.readings.find((r) => r.id === step.id)!} onDone={(o) => void onContent(step, 'reading', [], o)} />}
-        {step.kind === 'writing' && writingTask && <WritingView w={writingTask} onDone={(o) => void onContent(step, 'writing', writingTask.targetTags, o)} />}
-        {step.kind === 'roleplay' && <RoleplayView rp={unit.roleplay} me={me?.settings.displayName} onDone={(o) => void onContent(step, 'speaking', [], o)} />}
+        {step.kind === 'reading' && <ReadingView r={unit.readings.find((r) => r.id === step.id)!} saved={inner} onKeep={keepInner} onDone={(o) => void onContent(step, 'reading', [], o)} />}
+        {step.kind === 'writing' && writingTask && <WritingView w={writingTask} level={unit.level} saved={inner} onKeep={keepInner} onDone={(o) => void onContent(step, 'writing', writingTask.targetTags, o)} />}
+        {step.kind === 'roleplay' && <RoleplayView rp={unit.roleplay} level={unit.level} saved={inner} onKeep={keepInner} me={me?.settings.displayName} onDone={(o) => void onContent(step, 'speaking', [], o)} />}
       </div>
     </section>
   );

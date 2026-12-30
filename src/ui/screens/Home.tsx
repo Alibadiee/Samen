@@ -5,6 +5,7 @@ import { coupleStreak, profileStreak } from '../../core/fold';
 import { COOP_INFO } from '../../learn/coop';
 import { currentLesson, decorations, houses, weekEvenings, weekGoal } from '../../learn/street';
 import { ProgressBar } from '../components/bits';
+import { HomeScreenTip } from '../components/HomeScreenTip';
 import { readPlace } from '../lessonPlace';
 import { useApp } from '../context';
 import { House, isWinter, Rider, riderLook, Scene, timeOfDay, Tree } from '../street/Scene';
@@ -14,14 +15,14 @@ import { useOpenGame } from '../useOpenGame';
 import { useLive } from '../useService';
 import { ConflictCenter } from './ConflictCenter';
 import { lessonSteps } from './LessonRunner';
-import { statusLabel } from './SyncSettings';
+import { savedLabel, statusLabel } from './SyncSettings';
 
 const NUMBER = ['No', 'One', 'Two', 'Three', 'Four', 'Five', 'Six', 'Seven'];
 const plural = (n: number, one: string) => `${n} ${one}${n === 1 ? '' : 's'}`;
 
 /** Tonight: one picture of where you are, one button to begin. */
 export function Home() {
-  const { learning, profileId, go, service } = useApp();
+  const { learning, profileId, go, service, onSignIn } = useApp();
   const [now] = useState(() => new Date());
   const tz = -now.getTimezoneOffset();
   const today = localDay(now.getTime(), tz);
@@ -221,8 +222,9 @@ export function Home() {
             <ProgressBar value={minutesToday / goal} label="Daily goal" />
           </div>
         </div>
-        <button type="button" className="ghost small" onClick={() => go({ name: 'settings' })}>
-          {service.account ? `Your account: ${statusLabel(service.lastReport, true)}` : service.isPaired ? `Connection: ${statusLabel(service.lastReport, true)}` : 'Connect your computers'}
+        {service.account && <HomeScreenTip />}
+        <button type="button" className="ghost small" onClick={() => (onSignIn ? onSignIn() : go({ name: 'settings' }))}>
+          {service.account ? savedLabel(service.lastReport) : onSignIn ? 'Sign in to keep your progress on every device' : service.isPaired ? `Connection: ${statusLabel(service.lastReport, true)}` : 'Connect your computers'}
         </button>
       </section>
     </>
