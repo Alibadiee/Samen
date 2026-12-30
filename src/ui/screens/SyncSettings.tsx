@@ -11,6 +11,13 @@ export function statusLabel(r: SyncReport | null, paired: boolean): string {
   return { synced: 'Up to date', needsAttention: 'Needs attention', offline: 'Offline, saved here', readOnly: 'Update needed', notConfigured: 'Not connected' }[r.status];
 }
 
+/** The same, for someone with an account: whether the work is safe, and nothing about how. */
+export function savedLabel(r: SyncReport | null): string {
+  if (!r) return 'Saving…';
+  if (r.issues.some((i) => i.kind === 'auth')) return 'Saved here. Sign in again to send it';
+  return { synced: 'Saved', needsAttention: 'Saved. See Settings', offline: 'Saved here, will send later', readOnly: 'Reload Samen to update it', notConfigured: 'Saved here' }[r.status];
+}
+
 /** "just now", "5 minutes ago", "yesterday". */
 export function ago(then: number, now: number): string {
   const min = Math.round((now - then) / 60_000);

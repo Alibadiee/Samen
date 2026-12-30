@@ -87,7 +87,7 @@ export function KeysPanel() {
     <fieldset>
       <legend>AI and speech keys (optional)</legend>
       <p className="small muted">
-        Everything works without keys. Keys stay on this computer only: not synced, not in backups. See docs/BYOK.md for what each one adds and what it costs.
+        Everything works without keys. Keys stay on this device only and are not in backups.
       </p>
       <p className="small">
         Now using: AI <strong>{adapters.llm.name === 'anthropic' ? 'Claude' : 'offline checker'}</strong> · voice <strong>{adapters.tts.name}</strong>

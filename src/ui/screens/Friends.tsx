@@ -1,7 +1,7 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import type { Game, GameMeta, Person } from '../../account/client';
 import { reach } from '../../account/street';
-import { COOP_INFO, COOP_MODES, makeCoopSet, scoreCoop, type CoopAnswer, type CoopMode, type CoopProgress, type CoopSet } from '../../learn/coop';
+import { COOP_INFO, COOP_MODES, makeCoopSet, scoreCoop, TOGETHER_ITEMS, togetherMode, type CoopAnswer, type CoopMode, type CoopProgress, type CoopSet } from '../../learn/coop';
 import { XpBurst } from '../components/bits';
 import { useApp } from '../context';
 import { Portrait } from '../street/Portrait';
@@ -184,7 +184,7 @@ type Stage =
   | { name: 'results'; mode: CoopMode; players: Player[]; answers: CoopAnswer[][] };
 
 /** Play together, signed in: tap a friend and a game. The other person can join now or finish later. */
-export function Friends({ join }: { join?: string }) {
+export function Friends({ join, play, evening }: { join?: string; play?: string; evening?: boolean }) {
   const { service, learning, profileId, go, notice } = useApp();
   const hub = service.account!;
   const st = useLive((s) => s.profileState(profileId), [profileId]);
@@ -199,6 +199,7 @@ export function Friends({ join }: { join?: string }) {
     setStage({ name: 'apart', game, initial: hub.myAnswers(game) });
   };
   const back = () => {
+    if (evening) return go({ name: 'session' });
     setStage({ name: 'pick' });
     void refresh();
   };
@@ -211,6 +212,23 @@ export function Friends({ join }: { join?: string }) {
     hub.client.game(join).then(open, (e: Error) => setError(e.message));
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [join]);
+
+  // Ten minutes for two, from the end of the evening. Someone who was quicker already has a game waiting: then that one.
+  useEffect(() => {
+    if (!play || !st || joined.current) return;
+    joined.current = true;
+    const mode = togetherMode(learning.today());
+    Promise.all([hub.client.games(), hub.refreshPeople()])
+      .then(([all, known]) => {
+        const waiting = all.find((g) => g.friendId === play && !g.mine?.done);
+        if (waiting) return waiting;
+        const friend = known.find((p) => p.id === play);
+        if (!friend) throw new Error('That friend is not in your list any more.');
+        return hub.client.startGame(friend.id, { v: 1, mode, seed: crypto.randomUUID(), upToUnit: Math.min(reach(st, learning.units), friend.unit), count: TOGETHER_ITEMS });
+      })
+      .then(open, (e: Error) => setError(e.message));
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [play, !!st]);
 
   const gameId = stage.name === 'apart' ? stage.game.id : null;
   const channel = useMemo<PlayChannel | null>(() => {

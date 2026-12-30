@@ -1,3 +1,4 @@
+import { readFileSync } from 'node:fs';
 import type { BrowserContext, Page } from '@playwright/test';
 import { expect } from '@playwright/test';
 import { startSupabase, TEST_KEY } from '../tests/sync/supabaseHarness';
@@ -36,21 +37,27 @@ export async function addLearner(page: Page, name: string) {
   await expect(page.getByRole('heading', { name: `Hoi ${name}!` })).toBeVisible();
 }
 
-/** Work through new-word cards, answering "Knew it", for up to `max` cards or until the session ends. */
-export async function doWordCards(page: Page, max = 100) {
-  for (let i = 0; i < max; i++) {
-    const done = page.getByText(/Practice done!|Nothing due right now/);
-    const gotIt = page.getByRole('button', { name: 'Got it' });
-    const show = page.getByRole('button', { name: 'Show meaning' });
-    // The plan loads asynchronously: wait until a card (or the end screen) is on screen before deciding.
-    await expect(done.or(gotIt).or(show)).toBeVisible();
-    if (await done.isVisible()) return i;
-    if (await gotIt.isVisible()) await gotIt.click();
-    await show.click();
-    await page.getByRole('button', { name: 'Knew it' }).click();
-    await page.waitForFunction((n) => !document.body.textContent?.includes(`${n} / `) || document.body.textContent.includes('Practice done!'), i + 1);
+const lexicon = JSON.parse(readFileSync(new URL('../content/units/u01.json', import.meta.url), 'utf8')).lexicon as { lemma: string; article?: string; en: string }[];
+
+/** Learn the first group of five new words of a new learner: meet them, choose the meaning, type them. */
+export async function learnFiveWords(page: Page) {
+  const word = page.locator('.headword');
+  for (let i = 0; i < 5; i++) {
+    await expect(word).toContainText(lexicon[i]!.lemma);
+    await page.getByRole('button', { name: 'Got it' }).click();
   }
-  return max;
+  for (let i = 0; i < 5; i++) {
+    await expect(word).toContainText(lexicon[i]!.lemma);
+    await page.locator('.options').getByText(lexicon[i]!.en, { exact: true }).click();
+    await page.getByRole('button', { name: 'Continue' }).click();
+  }
+  for (let i = 0; i < 5; i++) {
+    await expect(word).toHaveText(lexicon[i]!.en);
+    const l = lexicon[i]!;
+    await page.getByLabel('Dutch word').fill(l.article ? `${l.article} ${l.lemma}` : l.lemma);
+    await page.getByRole('button', { name: 'Check' }).click();
+    await page.getByRole('button', { name: 'Continue' }).click();
+  }
 }
 
 export async function pair(page: Page, code: string) {

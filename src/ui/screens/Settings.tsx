@@ -38,8 +38,8 @@ function ProfileSettings() {
         />
       </label>
       <label>
-        Daily goal: {st.settings.dailyGoalMinutes} minutes
-        <input type="range" min={10} max={120} step={5} value={st.settings.dailyGoalMinutes} onChange={(e) => void change('dailyGoalMinutes', Number(e.target.value))} />
+        Your evening: {st.settings.dailyGoalMinutes} minutes
+        <input type="range" min={20} max={90} step={5} value={st.settings.dailyGoalMinutes} onChange={(e) => void change('dailyGoalMinutes', Number(e.target.value))} />
       </label>
       <label className="row">
         <input type="checkbox" style={{ width: 'auto' }} checked={st.settings.showPersianNotes} onChange={(e) => void change('showPersianNotes', e.target.checked)} /> Show Persian notes (فارسی)
@@ -54,12 +54,7 @@ function ProfileSettings() {
             playSound('right');
           }}
         />{' '}
-        Sounds on this computer
-      </label>
-      <label>
-        Review strictness: aim to remember {Math.round(st.settings.targetRetention * 100)}% of words
-        <input type="range" min={0.8} max={0.97} step={0.01} value={st.settings.targetRetention} onChange={(e) => void change('targetRetention', Number(e.target.value))} />
-        <span className="small muted">Higher means more reviews. 90% suits most learners.</span>
+        Sounds on this device
       </label>
       <button type="button" onClick={() => go({ name: 'placement' })}>
         Retake the placement test
@@ -70,15 +65,59 @@ function ProfileSettings() {
   );
 }
 
+/** How often words come back. */
+function Reviews() {
+  const { service, profileId } = useApp();
+  const st = useLive((s) => s.profileState(profileId), [profileId]);
+  const [err, setErr] = useState<string | null>(null);
+  if (!st) return null;
+  return (
+    <div>
+      <label>
+        Aim to remember {Math.round(st.settings.targetRetention * 100)}% of words
+        <input
+          type="range"
+          min={0.8}
+          max={0.97}
+          step={0.01}
+          value={st.settings.targetRetention}
+          onChange={(e) => {
+            setErr(null);
+            service.changeSetting(profileId, 'targetRetention', Number(e.target.value)).catch((x: Error) => setErr(x.message));
+          }}
+        />
+        <span className="small muted">Higher means more reviews. 90% suits most learners.</span>
+      </label>
+      {err && <p role="alert" className="feedback bad">{err}</p>}
+    </div>
+  );
+}
+
 export function Settings() {
-  const { service } = useApp();
+  const { service, onSignIn } = useApp();
   return (
     <section className="settings">
       <h1>Settings</h1>
       <ProfileSettings />
-      {service.account ? <AccountPanel /> : <SyncSettings />}
-      <KeysPanel />
-      <BackupPanel />
+      {service.account ? (
+        <AccountPanel />
+      ) : onSignIn ? (
+        <section className="stack" aria-label="Account">
+          <h2>Your account</h2>
+          <p>You are practising without an account, so your progress is only on this device. With a username and password it is on every phone and laptop.</p>
+          <button type="button" className="primary" onClick={onSignIn}>
+            Sign in
+          </button>
+        </section>
+      ) : (
+        <SyncSettings />
+      )}
+      <details>
+        <summary>Advanced: reviews, AI and speech keys, backups</summary>
+        <Reviews />
+        <KeysPanel />
+        <BackupPanel />
+      </details>
     </section>
   );
 }

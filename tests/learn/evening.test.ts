@@ -1,0 +1,251 @@
+import { UNITS } from '../../src/content/load';
+import { foldProfile, type ProfileState } from '../../src/core/fold';
+import { weakTagScores } from '../../src/app/learning';
+import { blockOf, blocksFor, itemsFor, mustLeave, newEvening, nextBlock, nextWork, workFor, practiceEnds, readEvening, resize, tenMore, tonightOf, type BlockKind, type Evening, type Item } from '../../src/learn/evening';
+import { lessonSteps, partEnds, PART_STEPS, STEP_SECONDS } from '../../src/learn/lesson';
+import { lessonKey, lexemeForCard } from '../../src/learn/planner';
+
+const DAY = 86_400_000;
+const MIN = 60_000;
+const T0 = Date.UTC(2027, 0, 4, 18);
+
+function rng(seed: number) {
+  return () => {
+    seed = (seed + 0x6d2b79f5) | 0;
+    let t = Math.imul(seed ^ (seed >>> 15), 1 | seed);
+    t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t;
+    return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+  };
+}
+
+describe('the blocks of an evening', () => {
+  it.each([20, 30, 45, 60, 90])('%i minutes add up', (m) => {
+    expect(blocksFor(m).reduce((n, b) => n + b.minutes, 0)).toBeCloseTo(m);
+  });
+
+  it('a block that is over early gives its time to the next', () => {
+    // The first evening has nothing to review: the warm-up is left at once and the new words may take its time.
+    const e = { ...newEvening('2027-01-04', 60, 0, T0), block: 1, ms: 10 * MIN };
+    expect(blockOf(e).kind).toBe('words');
+    expect(mustLeave(e, 'task')).toBe(false);
+    expect(mustLeave({ ...e, ms: 17 * MIN }, 'task')).toBe(true);
+  });
+
+  it('a lesson stops at the end of a part near its time, or a little later between two tasks', () => {
+    const e = { ...newEvening('2027-01-04', 60, 0, T0), block: 2 };
+    const end = 8 + 8 + 15;
+    const wide = (56 / 56) * end; // the long evening is not stretched at sixty minutes
+    expect(mustLeave({ ...e, ms: (wide - 0.5) * MIN }, 'part')).toBe(true);
+    expect(mustLeave({ ...e, ms: (wide + 1) * MIN }, 'task')).toBe(false);
+    expect(mustLeave({ ...e, ms: (wide + 2) * MIN }, 'task')).toBe(true);
+  });
+
+  it('ten more minutes are ten minutes from now', () => {
+    const e = { ...newEvening('2027-01-04', 60, 0, T0), block: 8, ms: 59 * MIN, done: true };
+    const m = tenMore(e);
+    expect(blockOf(m).kind).toBe('extra');
+    expect(m.done).toBe(false);
+    expect(practiceEnds(m) / MIN).toBeCloseTo(69);
+    expect(practiceEnds(tenMore({ ...m, ms: 70 * MIN })) / MIN).toBeCloseTo(80);
+  });
+
+  it('another length keeps the kind of block', () => {
+    const e = { ...newEvening('2027-01-04', 60, 0, T0), block: 5, ms: 40 * MIN };
+    expect(blockOf(resize(e, 30)).kind).toBe('speak');
+    expect(blockOf(resize({ ...e, block: 3 }, 30)).kind).toBe('lesson');
+  });
+
+  it('is read back the same evening, also past midnight, and not when damaged', () => {
+    const e = newEvening('2027-01-04', 60, 0, T0);
+    expect(readEvening(JSON.parse(JSON.stringify(e)), '2027-01-04', T0 + 5 * 3_600_000)).toEqual(e);
+    expect(readEvening(e, '2027-01-05', T0 + 2 * 3_600_000)).toEqual(e);
+    expect(readEvening({ ...e, done: true }, '2027-01-05', T0 + 2 * 3_600_000)).toBeNull();
+    expect(readEvening(e, '2027-01-05', T0 + 20 * 3_600_000)).toBeNull();
+    for (const bad of [null, {}, { ...e, block: 40 }, { ...e, misses: 'x' }, { ...e, ms: '3' }]) expect(readEvening(bad, '2027-01-04', T0)).toBeNull();
+  });
+});
+
+describe('parts of a lesson', () => {
+  it('no part is longer than twelve steps, and none ends on an explanation', () => {
+    for (const u of UNITS)
+      for (const l of u.lessons) {
+        const steps = lessonSteps(u, l.id);
+        const ends = partEnds(steps);
+        expect(ends.at(-1)).toBe(steps.length);
+        ends.forEach((end, i) => {
+          const from = ends[i - 1] ?? 0;
+          expect(end - from, `${u.id}/${l.id}`).toBeGreaterThan(0);
+          expect(end - from, `${u.id}/${l.id}`).toBeLessThanOrEqual(PART_STEPS);
+          if (end < steps.length) expect(steps[end - 1]!.kind).not.toBe('grammar');
+        });
+      }
+  });
+});
+
+/** Evenings with a simulated learner, driven by the same rules as the screen. */
+function simulate(nights: number, minutes: number, skip: (day: number) => boolean = () => false, accuracy = 0.8) {
+  const random = rng(7);
+  const st: ProfileState = foldProfile('p', []);
+  const places = new Map<string, number>();
+  const log: { day: number; minutes: number; kinds: BlockKind[]; words: number; due: number; lessons: number; idle: number }[] = [];
+  let n = 0;
+  for (let day = 0; day < nights; day++) {
+    if (skip(day)) continue;
+    const dayStart = T0 + day * DAY - 18 * 3_600_000;
+    let e: Evening = newEvening(`d${day}`, minutes, 0, T0);
+    const now = () => T0 + day * DAY + e.ms;
+    const tonight = () => tonightOf(UNITS, st, now(), dayStart, weakTagScores(st, now()));
+    const spend = (s: number) => (e = { ...e, ms: e.ms + s * (0.7 + random() * 0.6) * 1000 });
+    const attempt = (id: string, tags: readonly string[], ok: boolean) => {
+      st.exerciseLastWall[id] = now();
+      for (const t of tags) {
+        const h = (st.tagHistory[t] ??= []);
+        h.push({ wall: now(), ok });
+        if (h.length > 60) h.shift();
+      }
+    };
+    const review = (cardId: string, ok: boolean) => (st.reviewsByCard[cardId] ??= []).push({ rating: ok ? 3 : 1, wall: now(), durationMs: 9000, eventId: String(n++) });
+    const row = { day, minutes: 0, kinds: [] as BlockKind[], words: 0, due: tonight().due.length, lessons: 0, idle: 0 };
+    e = { ...e, block: 0 };
+    for (let guard = 0; guard < 40 && blockOf(e).kind !== 'wrap'; guard++) {
+      const { kind } = blockOf(e);
+      const from = e.ms;
+      if (kind === 'break') spend(110);
+      else if (kind === 'lesson' || kind === 'more' || kind === 'extra') {
+        for (let stop = false; !stop; ) {
+          const w = workFor(tonight(), row.lessons);
+          if (!w) {
+            row.idle++;
+            for (const it of itemsFor(kind, tonight(), e)) {
+              if (mustLeave(e, 'part') || it.kind !== 'exercise') break;
+              spend(40);
+              attempt(`${it.unitId}/${it.exercise.id}`, it.exercise.tags, random() < accuracy);
+            }
+            break;
+          }
+          const steps = lessonSteps(w.unit, w.lessonId);
+          const ends = partEnds(steps);
+          const key = lessonKey(w.unit.id, w.lessonId);
+          let i = places.get(key) ?? 0;
+          if (mustLeave(e, 'part', STEP_SECONDS[steps[i]!.kind] * 1000)) break;
+          while (i < steps.length) {
+            const s = steps[i]!;
+            spend(STEP_SECONDS[s.kind]);
+            if (s.kind !== 'grammar') attempt(`${w.unit.id}/${s.id}`, s.kind === 'exercise' ? s.exercise.tags : [], random() < accuracy);
+            i++;
+            if (i < steps.length && mustLeave(e, ends.includes(i) ? 'part' : 'task', STEP_SECONDS[steps[i]!.kind] * 1000)) {
+              stop = true;
+              break;
+            }
+          }
+          if (i < steps.length) places.set(key, i);
+          else {
+            places.delete(key);
+            st.lessons[key] = { unitId: w.unit.id, bestScore: 0.8, completions: 1, lastWall: now(), lit: true };
+            row.lessons++;
+          }
+        }
+      } else {
+        const items: Item[] = itemsFor(kind, tonight(), e);
+        for (const it of items) {
+          if (mustLeave(e, 'task')) break;
+          if (it.kind === 'card') {
+            spend(11);
+            review(it.cardId, random() < 0.88);
+          } else if (it.kind === 'learn') {
+            spend(it.step === 'meet' ? 14 : 10);
+            if (it.step === 'choose') {
+              row.words++;
+              review(`${it.word}:r`, random() < 0.9);
+            }
+            if (it.step === 'type') review(`${it.word}:p`, random() < 0.75);
+          } else if (it.kind === 'role') {
+            spend(200);
+            const u = UNITS.find((x) => x.id === it.unitId)!;
+            attempt(`${u.id}/${u.dialogue.id}-role`, [], true);
+          } else {
+            spend(40);
+            attempt(`${it.unitId}/${it.exercise.id}`, it.exercise.tags, random() < accuracy);
+          }
+        }
+      }
+      if (e.ms > from) row.kinds.push(kind);
+      e = { ...e, block: nextBlock(e) };
+    }
+    spend(90);
+    row.minutes = e.ms / MIN;
+    log.push(row);
+  }
+  if (process.env.SIM_DEBUG) for (const r of log) console.log(r.day, r.minutes.toFixed(1), r.kinds.join(' '), 'due', r.due, 'words', r.words, 'lessons', r.lessons, 'mix', r.idle);
+  return { log, st };
+}
+
+describe('simulated evenings', () => {
+  it('sixty minutes are fifty-five to sixty-five, from the first night on', () => {
+    const { log, st } = simulate(45, 60);
+    for (const r of log) {
+      expect(r.minutes, `night ${r.day + 1}`).toBeGreaterThanOrEqual(55);
+      expect(r.minutes, `night ${r.day + 1}`).toBeLessThanOrEqual(65);
+    }
+    // Every evening has a lesson and something to say aloud, and the words keep coming.
+    expect(log.every((r) => r.kinds.includes('lesson') || r.kinds.includes('more'))).toBe(true);
+    expect(log.slice(1).filter((r) => r.kinds.includes('speak')).length).toBeGreaterThan(40);
+    expect(Object.keys(st.lessons).length).toBeGreaterThan(50);
+    expect(Math.max(...log.map((r) => r.words))).toBeLessThanOrEqual(10);
+  }, 120_000);
+
+  it.each([20, 30, 45])('%i minutes are kept within five', (m) => {
+    for (const r of simulate(12, m).log) expect(Math.abs(r.minutes - m), `night ${r.day + 1}`).toBeLessThanOrEqual(5);
+  }, 60_000);
+
+  it('after two weeks away the words are caught up before new ones come', () => {
+    const { log } = simulate(75, 45, (d) => d >= 40 && d < 54);
+    const back = log.filter((r) => r.day >= 54);
+    expect(back[0]!.due).toBeGreaterThan(30);
+    expect(back.findIndex((r) => r.words > 0)).toBeGreaterThan(0);
+    expect(back.findIndex((r) => r.words > 0)).toBeLessThan(12);
+    for (const r of back) expect(r.minutes).toBeLessThanOrEqual(49);
+  }, 120_000);
+});
+
+describe('what an evening chooses', () => {
+  const at = (st: ProfileState) => tonightOf(UNITS, st, T0, T0 - 18 * 3_600_000, weakTagScores(st, T0));
+
+  it('new words come in groups of five: meet, choose, type', () => {
+    const items = itemsFor('words', at(foldProfile('p', [])), { misses: [] }) as Extract<Item, { kind: 'learn' }>[];
+    expect(items).toHaveLength(30);
+    expect(items.slice(0, 15).map((i) => i.step).join()).toBe([...Array(5).fill('meet'), ...Array(5).fill('choose'), ...Array(5).fill('type')].join());
+    expect(lexemeForCard(UNITS, `${items[0]!.word}:r`)?.lexeme).toBe(UNITS[0]!.lexicon[0]);
+  });
+
+  it('a word that was chosen but not typed yet only has to be typed', () => {
+    const st = foldProfile('p', []);
+    const id = `w:u01:${UNITS[0]!.lexicon[0]!.id}`;
+    st.reviewsByCard[`${id}:r`] = [{ rating: 3, wall: T0 - DAY, durationMs: 1, eventId: 'a' }];
+    const items = itemsFor('words', at(st), { misses: [] }).filter((i) => i.kind === 'learn' && i.word === id);
+    expect(items).toEqual([{ kind: 'learn', step: 'type', word: id }]);
+  });
+
+  it('a mistake comes back as another question on the same point, and weak points are never empty after practising them', () => {
+    const st = foldProfile('p', []);
+    const missed = UNITS[0]!.exercises.find((x) => x.tags.length > 0)!;
+    const tag = missed.tags[0]!;
+    const [fix] = itemsFor('fix', at(st), { misses: [`u01/${missed.id}`] });
+    expect(fix).toMatchObject({ kind: 'exercise', fixes: `u01/${missed.id}` });
+    // Everything on the point was seen yesterday: the ones seen longest ago come back.
+    for (const x of UNITS[0]!.exercises) st.exerciseLastWall[`u01/${x.id}`] = T0 - DAY;
+    st.tagHistory[tag] = Array(5).fill({ wall: T0 - DAY, ok: false });
+    expect(itemsFor('fix', at(st), { misses: [] }).length).toBeGreaterThan(0);
+  });
+
+  it('after the seven lessons comes the unit test, and after the last house the older lessons', () => {
+    const st = foldProfile('p', []);
+    const done = (k: string, wall: number) => (st.lessons[k] = { unitId: k.split('/')[0]!, bestScore: 1, completions: 1, lastWall: wall, lit: true });
+    for (const l of UNITS[0]!.lessons) done(`u01/${l.id}`, T0);
+    expect(nextWork(UNITS, st)).toMatchObject({ unit: { id: 'u01' }, lessonId: 'test' });
+    done('u01/test', T0);
+    expect(nextWork(UNITS, st)).toMatchObject({ unit: { id: 'u02' }, lessonId: UNITS[1]!.lessons[0]!.id });
+    for (const u of UNITS) for (const l of [...u.lessons.map((x) => x.id), 'test']) done(`${u.id}/${l}`, T0 + u.number);
+    expect(nextWork(UNITS, st)).toMatchObject({ again: true, unit: { id: 'u23' } });
+  });
+});

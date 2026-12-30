@@ -16,7 +16,7 @@ export interface Miss {
 }
 
 /** The house you worked on, with what this lesson added lighting up. */
-export function Finish({ unitId, lessonId, score, xp, passedUnit, misses = [] }: { unitId: string; lessonId: string; score: number; xp: number; passedUnit: boolean; misses?: Miss[] }) {
+export function Finish({ unitId, lessonId, score, xp, passedUnit, newlyLit = false, misses = [], onRetry, retries = 0, onCarryOn }: { unitId: string; lessonId: string; score: number; xp: number; passedUnit: boolean; newlyLit?: boolean; misses?: Miss[]; /** Offered when the window is only half lit. */ onRetry?: () => void; retries?: number; /** In the evening: back to it, instead of the ways on from a single lesson. */ onCarryOn?: () => void }) {
   const { learning, profileId, go } = useApp();
   const [now] = useState(() => new Date());
   const data = useLive(
@@ -29,20 +29,23 @@ export function Finish({ unitId, lessonId, score, xp, passedUnit, misses = [] }:
   const { me, partner } = data;
   const isTest = lessonId === 'test';
   const passed = score >= PASS_SCORE;
-  const isNew = isTest ? passedUnit : me.lessons[lessonKey(unitId, lessonId)]?.completions === 1;
+  const isNew = isTest ? passedUnit : newlyLit || me.lessons[lessonKey(unitId, lessonId)]?.completions === 1;
   const street = houses(learning.units, me, partner);
   const at = street.findIndex((h) => h.unitId === unitId);
   const h = { ...street[at]!, built: true, skipped: false };
   const from = Math.min(Math.max(0, at - 1), street.length - 3);
-  const title = isTest ? (passed ? 'The lantern is lit' : 'Not lit yet') : !isNew ? 'Lesson done again' : h.lit >= 7 ? 'The door is open' : `The ${ORDINAL[h.lit - 1] ?? 'next'} window is lit`;
+  const at7 = learning.unit(unitId).lessons.findIndex((l) => l.id === lessonId);
+  const half = !isTest && h.windows[at7] === 'half';
+  const spot = at7 === 6 ? 'door' : `${ORDINAL[at7] ?? 'next'} window`;
+  const title = isTest ? (passed ? 'The lantern is lit' : 'Not lit yet') : half ? `The ${spot} is half lit` : !isNew ? 'Lesson done again' : at7 === 6 ? 'The door is open' : `The ${spot} is lit`;
   const winter = isWinter(now);
   const next = currentLesson(learning.units, me);
-  const testNext = !isTest && h.lit >= h.lessons && !h.lantern;
+  const testNext = !isTest && h.done >= h.lessons && !h.lantern;
   return (
     <section className="finish">
       <div className="finish-top">
         <h1>{title}</h1>
-        <p>{isTest ? (passed ? `You passed the test of unit ${h.number}.` : 'You need 70% to pass. Try again any time.') : `Lesson complete, unit ${h.number}.`}</p>
+        <p>{isTest ? (passed ? `You passed the test of unit ${h.number}.` : 'You need 70% to pass. Try again any time.') : half ? `Lesson complete, unit ${h.number}. From 70% on it is fully lit.` : `Lesson complete, unit ${h.number}.`}</p>
       </div>
       <Scene
         width={1000}
@@ -59,13 +62,13 @@ export function Finish({ unitId, lessonId, score, xp, passedUnit, misses = [] }:
         <Tree x={170} y={390} winter={winter} />
         <Tree x={840} y={390} winter={winter} scale={1.1} />
         {street.slice(from, from + 3).map((s, i) => (
-          <House key={s.unitId} h={s.unitId === unitId ? h : s} x={236 + i * 182} base={390} w={164} snow={winter} fresh={s.unitId === unitId && isNew ? (isTest ? 7 : h.lit - 1) : undefined} />
+          <House key={s.unitId} h={s.unitId === unitId ? h : s} x={236 + i * 182} base={390} w={164} snow={winter} fresh={s.unitId === unitId && isNew ? (isTest ? 7 : at7) : undefined} />
         ))}
       </Scene>
       <div className="finish-facts">
         <div>
           <strong>{Math.round(score * 100)}%</strong>
-          <span>right</span>
+          <span>{isTest ? 'right' : 'score'}</span>
         </div>
         <div>
           <strong>+{xp}</strong>
@@ -73,14 +76,23 @@ export function Finish({ unitId, lessonId, score, xp, passedUnit, misses = [] }:
         </div>
         <div>
           <strong>
-            {h.lit}/{h.lessons}
+            {h.done}/{h.lessons}
           </strong>
           <span>lessons on this house</span>
         </div>
       </div>
       {isNew && !isTest && h.flowers && <p className="center">You have both finished this house, so it has flower boxes now.</p>}
       <div className="row middle">
-        {testNext ? (
+        {onRetry && (
+          <button type="button" className={onCarryOn ? 'big' : 'primary big'} onClick={onRetry}>
+            {retries === 1 ? 'Try the missed one again' : `Try the ${retries} missed ones again`}
+          </button>
+        )}
+        {onCarryOn ? (
+          <button type="button" className="primary big" autoFocus onClick={onCarryOn}>
+            Carry on
+          </button>
+        ) : testNext ? (
           <button type="button" className="primary big" autoFocus onClick={() => go({ name: 'lesson', unitId, lessonId: 'test' })}>
             Take the unit test
           </button>
@@ -89,12 +101,16 @@ export function Finish({ unitId, lessonId, score, xp, passedUnit, misses = [] }:
             Next: {next.lesson.title}
           </button>
         ) : null}
-        <button type="button" className="big" onClick={() => go({ name: 'units' })}>
-          See our street
-        </button>
-        <button type="button" className="ghost" onClick={() => go({ name: 'home' })}>
-          Done for tonight
-        </button>
+        {!onCarryOn && (
+          <>
+            <button type="button" className="big" onClick={() => go({ name: 'units' })}>
+              See our street
+            </button>
+            <button type="button" className="ghost" onClick={() => go({ name: 'home' })}>
+              Done for tonight
+            </button>
+          </>
+        )}
       </div>
       {misses.length > 0 && (
         <div className="misses">

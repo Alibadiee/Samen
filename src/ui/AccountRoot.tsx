@@ -1,3 +1,4 @@
+import { paintedHouse } from '../learn/street';
 import { useCallback, useEffect, useMemo, useRef, useState, type ReactNode } from 'react';
 import type { Auth } from '../account/auth';
 import type { AccountClient } from '../account/client';
@@ -8,7 +9,6 @@ import { Learning } from '../app/learning';
 import type { SamenService } from '../app/service';
 import { UNITS } from '../content/load';
 import { RelayError } from '../sync/relay';
-import type { ConnectInvite } from '../sync/connect';
 import { AccountContext, type AccountActions } from './accountContext';
 import { App, Shell } from './App';
 import { PasswordField, UsernameField } from './components/LoginFields';
@@ -42,6 +42,9 @@ export function rememberInvite(storage: ListableStorage, hash: string): boolean 
   if (secret) storage.setItem(JOIN, secret);
   return !!secret;
 }
+
+/** How long opening waits for what was done on another device. */
+const NEWEST_WAIT_MS = 2_500;
 
 const connected = (friend: string) => `You and ${friend} are connected. Find ${friend} under Play together.`;
 
@@ -78,7 +81,7 @@ function Frame({ children }: { children: ReactNode }) {
           <Tree x={130} y={286} winter={winter} scale={0.8} />
           <Tree x={880} y={286} winter={winter} scale={0.8} />
           {[1, 2, 3, 4, 5].map((n) => (
-            <House key={n} h={{ unitId: `w${n}`, number: n, lit: 7 - (n % 3), lessons: 7, lantern: n % 2 === 0, flowers: n === 2 || n === 4, skipped: false, current: false, built: true }} x={200 + n * 104 - 104} base={286} w={94} snow={winter} />
+            <House key={n} h={paintedHouse(`w${n}`, n, 7 - (n % 3), { lantern: n % 2 === 0, flowers: n === 2 || n === 4 })} x={200 + n * 104 - 104} base={286} w={94} snow={winter} />
           ))}
         </Scene>
         {children}
@@ -88,7 +91,7 @@ function Frame({ children }: { children: ReactNode }) {
 }
 
 /** Samen with accounts: signs people in, brings older progress along, and opens the app. */
-export function AccountRoot({ deps, invite }: { deps: AccountDeps; invite?: ConnectInvite | 'broken' | null }) {
+export function AccountRoot({ deps }: { deps: AccountDeps }) {
   const { auth, client, storage } = deps;
   const [stage, setStage] = useState<Stage>({ name: 'busy', text: 'Loading…' });
   const older = useRef<SamenService | null>(null);
@@ -134,7 +137,10 @@ export function AccountRoot({ deps, invite }: { deps: AccountDeps; invite?: Conn
             const problem = r?.issues.find((i) => i.kind === 'offline' || i.kind === 'auth' || i.kind === 'error');
             return setStage(problem && 'message' in problem ? { name: 'trouble', error: problem.message } : { name: 'stillAway' });
           }
-        } else void service.syncNow();
+        } else {
+          // Start from the newest progress when the connection is quick; otherwise open with what is here.
+          await Promise.race([service.syncNow(), new Promise((r) => setTimeout(r, NEWEST_WAIT_MS))]);
+        }
       } catch (e) {
         await deps.close(service);
         throw e;
@@ -301,7 +307,7 @@ export function AccountRoot({ deps, invite }: { deps: AccountDeps; invite?: Conn
         </ServiceContext.Provider>
       );
     case 'older':
-      return <App service={stage.service} invite={invite} />;
+      return <App service={stage.service} onSignIn={() => void signInStage()} />;
     case 'busy':
       return (
         <main className="main narrow">

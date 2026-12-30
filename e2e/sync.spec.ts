@@ -1,5 +1,5 @@
 import { expect, test } from '@playwright/test';
-import { addLearner, doWordCards, emulatedSupabase, pair, watchErrors } from './fixtures';
+import { addLearner, learnFiveWords, emulatedSupabase, pair, watchErrors } from './fixtures';
 
 test('two computers: Negar learns on hers, her progress reaches Ali’s computer through Supabase', async ({ browser }) => {
   const relay = await emulatedSupabase();
@@ -19,10 +19,9 @@ test('two computers: Negar learns on hers, her progress reaches Ali’s computer
   await pair(negar, relay.code);
   await expect(negar.getByText(/^Up to date/).first()).toBeVisible();
   await negar.getByRole('button', { name: 'Tonight' }).click();
-  await negar.getByRole('button', { name: 'Start tonight’s session' }).click();
-  await doWordCards(negar, 4);
-  await negar.getByRole('button', { name: 'Finish early' }).click();
-  await expect(negar.getByText('Practice done!')).toBeVisible();
+  await negar.getByRole('button', { name: /^Start tonight/ }).click();
+  await learnFiveWords(negar);
+  await negar.getByRole('button', { name: 'Stop', exact: true }).click();
   const xpOf = async () => Number(/(\d+) XP/.exec((await negar.locator('.nav .who').textContent()) ?? '')?.[1]);
   await expect.poll(xpOf).toBeGreaterThan(0);
   const negarXp = await xpOf();

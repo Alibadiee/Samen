@@ -1,3 +1,4 @@
+import { paintedHouse } from '../../learn/street';
 import { useState } from 'react';
 import { House, isWinter, Rider, riderLook, Scene, Tree } from '../street/Scene';
 import { useLive, useService } from '../useService';
@@ -44,7 +45,7 @@ export function ProfilePicker({ onPick }: { onPick: (id: string) => void }) {
         <Tree x={130} y={286} winter={winter} scale={0.8} />
         <Tree x={880} y={286} winter={winter} scale={0.8} />
         {[1, 2, 3, 4, 5].map((n) => (
-          <House key={n} h={{ unitId: `w${n}`, number: n, lit: 7 - (n % 3), lessons: 7, lantern: n % 2 === 0, flowers: n === 2 || n === 4, skipped: false, current: false, built: true }} x={200 + n * 104 - 104} base={286} w={94} snow={winter} />
+          <House key={n} h={paintedHouse(`w${n}`, n, 7 - (n % 3), { lantern: n % 2 === 0, flowers: n === 2 || n === 4 })} x={200 + n * 104 - 104} base={286} w={94} snow={winter} />
         ))}
       </Scene>
       {profiles?.length === 0 && <p className="welcome-line">Welkom bij Samen. Learn Dutch together, one lit window at a time.</p>}

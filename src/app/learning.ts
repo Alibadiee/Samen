@@ -3,10 +3,11 @@ import type { GrammarTag } from '../content/taxonomy';
 import type { Skill } from '../core/events';
 import type { ProfileState } from '../core/fold';
 import { localDay } from '../core/days';
-import { lessonKey, planSession, type SessionPlan } from '../learn/planner';
+import { lessonKey } from '../learn/planner';
+import { tonightOf, type Tonight } from '../learn/evening';
 import type { PlacementSession } from '../learn/placement';
 import type { CoopMode } from '../learn/coop';
-import { readiness, type ReadinessReport } from '../learn/readiness';
+import { PASS_SCORE, readiness, type ReadinessReport } from '../learn/readiness';
 import { cardStates, type CardState } from '../learn/srs';
 import type { SamenService } from './service';
 
@@ -18,7 +19,9 @@ const DAY = 86_400_000;
 export const XP = {
   reviewCorrect: 1,
   attempt: (score: number) => Math.round(2 * score),
-  lesson: (score: number) => 20 + Math.round(10 * score),
+  /** Mostly for what went right. Doing a lesson again pays the difference with the best time before, and at least this. */
+  lesson: (score: number) => 5 + Math.round(25 * score),
+  lessonAgain: 5,
   unitTestPassed: 50,
   coop: 15,
   soloRight: 1,
@@ -57,29 +60,18 @@ export class Learning {
     return cardStates(state.reviewsByCard, state.settings.targetRetention, this.now());
   }
 
-  async plan(profileId: string, minutes?: number): Promise<{ plan: SessionPlan; state: ProfileState }> {
-    const state = await this.service.profileState(profileId);
+  /** What there is to practise tonight. */
+  async tonight(profileId: string): Promise<Tonight> {
+    const st = await this.service.profileState(profileId);
     const now = this.now();
     const tz = this.tzMinutes();
-    // Start of today in the learner's time zone.
     const dayStart = Date.parse(`${localDay(now, tz)}T00:00:00Z`) - tz * 60_000;
-    const firstReviewWall = new Map<string, number>();
-    for (const [id, logs] of Object.entries(state.reviewsByCard)) if (logs.length) firstReviewWall.set(id, Math.min(...logs.map((l) => l.wall)));
-    const recent = new Set(Object.entries(state.exerciseLastWall).filter(([, w]) => w >= now - 3 * DAY).map(([id]) => id));
-    const plan = planSession({
-      now,
-      dayStart,
-      minutes: minutes ?? state.settings.dailyGoalMinutes,
-      units: this.units,
-      cards: this.cards(state),
-      firstReviewWall,
-      completedLessonIds: new Set(Object.keys(state.lessons)),
-      startUnitId: state.placement?.startUnitId ?? state.settings.startUnitId ?? this.units[0]!.id,
-      testedOutUnitIds: state.placement?.testedOutUnitIds ?? [],
-      errorTagCounts: weakTagScores(state, now),
-      recentExerciseIds: recent,
-    });
-    return { plan, state };
+    return tonightOf(this.units, st, now, dayStart, weakTagScores(st, now));
+  }
+
+  /** The learner's day now, as yyyy-mm-dd. */
+  today(): string {
+    return localDay(this.now(), this.tzMinutes());
   }
 
   async review(profileId: string, cardId: string, rating: 1 | 2 | 3 | 4, durationMs: number): Promise<void> {
@@ -104,17 +96,19 @@ export class Learning {
   }
 
   /** Finish a lesson (or the unit test, lessonId "test") and award XP in the same write. */
-  async completeLesson(profileId: string, unitId: string, lessonId: string, score: number, durationMs: number, extraXp = 0): Promise<{ xp: number; passedUnit: boolean }> {
+  async completeLesson(profileId: string, unitId: string, lessonId: string, score: number, durationMs: number, /** Straight after the first try, to fix the mistakes: only the improvement pays. */ sameSitting = false): Promise<{ xp: number; passedUnit: boolean; newlyLit: boolean }> {
     const state = await this.service.profileState(profileId);
     const isTest = lessonId === 'test';
-    const passedBefore = (state.lessons[lessonKey(unitId, 'test')]?.bestScore ?? 0) >= 0.7;
-    const passedUnit = isTest && score >= 0.7 && !passedBefore;
-    const xp = XP.lesson(score) + (passedUnit ? XP.unitTestPassed : 0) + extraXp;
+    const passedBefore = (state.lessons[lessonKey(unitId, 'test')]?.bestScore ?? 0) >= PASS_SCORE;
+    const passedUnit = isTest && score >= PASS_SCORE && !passedBefore;
+    const before = state.lessons[lessonKey(unitId, lessonId)];
+    const gain = before ? Math.max(sameSitting ? 0 : XP.lessonAgain, XP.lesson(score) - XP.lesson(before.bestScore)) : XP.lesson(score);
+    const xp = gain + (passedUnit ? XP.unitTestPassed : 0);
     await this.service.store.record((f) => [
-      f.create(profileId, 'lessonCompleted', { lessonId, unitId, score: Math.max(0, Math.min(1, score)), durationMs: Math.min(4 * 3_600_000, Math.round(durationMs)) }),
+      f.create(profileId, 'lessonCompleted', { lessonId, unitId, score: Math.max(0, Math.min(1, score)), durationMs: Math.min(4 * 3_600_000, Math.max(0, Math.round(durationMs))), ...(!isTest && score < PASS_SCORE && { half: true }) }),
       f.create(profileId, 'xpAwarded', { amount: xp, reason: isTest ? `Unit test ${unitId}` : `Lesson ${unitId}/${lessonId}` }),
     ]);
-    return { xp, passedUnit };
+    return { xp, passedUnit, newlyLit: !isTest && score >= PASS_SCORE && !before?.lit };
   }
 
   async awardXp(profileId: string, amount: number, reason: string): Promise<void> {

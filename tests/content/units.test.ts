@@ -9,7 +9,7 @@ describe('course content', () => {
   }, 60_000);
 });
 
-import { lessonSteps } from '../../src/ui/screens/LessonRunner';
+import { lessonSteps } from '../../src/learn/lesson';
 import { UNITS } from '../../src/content/load';
 
 describe('lessons', () => {

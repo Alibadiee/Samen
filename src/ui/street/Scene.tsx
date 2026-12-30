@@ -50,7 +50,7 @@ export function House({ h, x, base, w = 124, snow = false, fresh, onClick }: { h
   const rh = (height - 62) / 3;
   const wh = rh - 16;
   const dw = w * 0.22;
-  const pane = (i: number) => (h.skipped ? 'pane curtain' : i < h.lit ? `pane lit${fresh === i ? ' fresh' : ''}` : 'pane');
+  const pane = (i: number) => (h.skipped ? 'pane curtain' : h.windows[i] === 'dark' || !h.windows[i] ? 'pane' : `pane ${h.windows[i]}${fresh === i ? ' fresh' : ''}`);
   return (
     <g onClick={onClick}>
       <path d={`${outline}Z`} fill={WALL[colour]} />
@@ -78,7 +78,7 @@ export function House({ h, x, base, w = 124, snow = false, fresh, onClick }: { h
         );
       })}
       <rect x={m - dw / 2 - 3} y={base - 42} width={dw + 6} height={42} fill={trim} />
-      <rect x={m - dw / 2} y={base - 38} width={dw} height={38} className={h.lit >= 7 ? `pane lit${fresh === 6 ? ' fresh' : ''}` : 'door'} />
+      <rect x={m - dw / 2} y={base - 38} width={dw} height={38} className={h.windows[6] && h.windows[6] !== 'dark' ? pane(6) : 'door'} />
     </g>
   );
 }

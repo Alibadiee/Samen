@@ -32,7 +32,7 @@ export function BackupPanel() {
     if (!pending) return;
     await service.importBackup(pending.events, mode);
     setPending(null);
-    setMsg(mode === 'merge' ? 'Backup merged.' : 'This computer now matches the backup.');
+    setMsg(mode === 'merge' ? 'Backup merged.' : 'This device now matches the backup.');
   };
 
   return (
@@ -65,7 +65,7 @@ export function BackupPanel() {
             Replace this computer's data
           </button>
           <p>
-            <small>Replace only changes this computer. The other computer keeps its copy and syncs it back; to undo progress everywhere, use Restore to a date.</small>
+            <small>Replace only changes this computer. Your other devices keep their copy and bring it back; to undo progress everywhere, use Restore to a date.</small>
           </p>
           <button type="button" onClick={() => setPending(null)}>
             Cancel

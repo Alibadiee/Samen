@@ -9,6 +9,14 @@ import { produceAnswers } from './srs';
 export const COOP_MODES = ['wordDuel', 'grammarRelay', 'spotTheError', 'coopQuiz', 'dictationSwap', 'roleplay'] as const;
 export type CoopMode = (typeof COOP_MODES)[number];
 
+/** Questions in the ten minutes for two at the end of an evening. */
+export const TOGETHER_ITEMS = 20;
+/** Another game each evening, the same one on both devices. Roleplay needs one device, so it is not in the row. */
+export function togetherMode(day: string): CoopMode {
+  const modes = COOP_MODES.filter((m) => m !== 'roleplay');
+  return modes[Math.floor(Date.parse(`${day}T00:00:00Z`) / 86_400_000) % modes.length]!;
+}
+
 export const COOP_INFO: Record<CoopMode, { title: string; blurb: string; team: boolean }> = {
   wordDuel: { title: 'Word duel', blurb: 'English word, type the Dutch with de/het. Fastest right answer scores more.', team: false },
   grammarRelay: { title: 'Grammar relay', blurb: 'Take turns: each right answer passes the baton. One team score.', team: true },

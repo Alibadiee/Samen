@@ -1,37 +1,9 @@
-import type { Browser, BrowserContext, Page } from '@playwright/test';
+import type { Page } from '@playwright/test';
 import { expect, test } from '@playwright/test';
 import { PASSWORD, startProject } from '../tests/account/harness';
-import { doWordCards, pair, SUPABASE_URL, watchErrors } from './fixtures';
+import { learnFiveWords, pair } from './fixtures';
+import { APP, device, makeAccount, signIn, syncNow } from './project';
 
-/** The build with accounts on (playwright.config.ts). Supabase is emulated; the SQL is the real one. */
-const APP = 'http://localhost:4180/';
-type Project = Awaited<ReturnType<typeof startProject>>;
-
-/** A fresh browser on a laptop or phone. */
-async function device(browser: Browser, p: Project, phone = false): Promise<{ ctx: BrowserContext; page: Page; errors: string[] }> {
-  const ctx = await browser.newContext({ baseURL: APP, ...(phone && { viewport: { width: 390, height: 844 }, isMobile: true, hasTouch: true }) });
-  await ctx.route(`${SUPABASE_URL}/**`, async (route) => {
-    const req = route.request();
-    if (p.state.offline) return route.abort('internetdisconnected');
-    const cors = { 'access-control-allow-origin': '*', 'access-control-allow-headers': '*', 'access-control-allow-methods': 'POST, OPTIONS' };
-    if (req.method() === 'OPTIONS') return route.fulfill({ status: 204, headers: cors });
-    const res = await p.fetchShim(req.url(), { method: 'POST', headers: await req.allHeaders(), body: req.postData() ?? '{}' });
-    await route.fulfill({ status: res.status, ...(res.status !== 204 && { contentType: 'application/json', body: await res.text() }), headers: cors });
-  });
-  const page = await ctx.newPage();
-  return { ctx, page, errors: watchErrors(page) };
-}
-
-const signIn = async (page: Page, username: string, password = PASSWORD) => {
-  await page.getByLabel('Username').fill(username);
-  await page.getByLabel('Password').fill(password);
-  await page.getByRole('button', { name: 'Sign in' }).click();
-};
-const makeAccount = async (page: Page, username: string) => {
-  await page.getByLabel('Username').fill(username);
-  await page.getByLabel('Password').fill(PASSWORD);
-  await page.getByRole('button', { name: 'Make my account' }).click();
-};
 const shot = async (page: Page, name: string) => {
   if (process.env.SHOTS) await page.screenshot({ path: `${process.env.SHOTS}/${name}.png` });
 };
@@ -80,10 +52,9 @@ test('older progress moves to an account, opens on a phone, and the laptop can c
   await old.page.getByRole('button', { name: 'Switch learner' }).click();
   await old.page.getByLabel('New learner').fill('Ali');
   await old.page.getByRole('button', { name: 'Add' }).click();
-  await old.page.getByRole('button', { name: 'Start tonight’s session' }).click();
-  await doWordCards(old.page, 3);
-  await old.page.getByRole('button', { name: 'Finish early' }).click();
-  await expect(old.page.getByText('Practice done!')).toBeVisible();
+  await old.page.getByRole('button', { name: /^Start tonight/ }).click();
+  await learnFiveWords(old.page);
+  await old.page.getByRole('button', { name: 'Stop', exact: true }).click();
   await pair(old.page, p.code);
   await expect(old.page.getByText(/^Up to date/).first()).toBeVisible();
   const who = await old.page.locator('.nav .who').textContent();
@@ -214,12 +185,56 @@ test('invite by link, share the street, and play without codes, live and later',
   await a.page.getByRole('button', { name: 'Done' }).click();
   await expect(a.page.getByRole('heading', { name: 'Play together' })).toBeVisible();
   await a.page.getByRole('button', { name: 'Settings' }).click();
-  await a.page.getByRole('button', { name: 'Sync now' }).click();
+  await syncNow(a.page);
   await expect(a.page.locator('.nav .who')).not.toContainText('· 0 XP');
   await shot(a.page, 'account');
   expect([...a.errors, ...n.errors]).toEqual([]);
   await a.ctx.close();
   await n.ctx.close();
+});
+
+test('back, reload and the phone all keep your place, without a code', async ({ browser }) => {
+  const p = await startProject({ older: false });
+  const a = await device(browser, p);
+  await a.page.goto(`/#join=${p.owner}`);
+  await makeAccount(a.page, 'ali');
+  await a.page.getByLabel('Your name').fill('Ali');
+  await a.page.getByRole('button', { name: 'Start learning' }).click();
+  await a.page.getByRole('button', { name: 'Words' }).click();
+  await a.page.getByRole('button', { name: 'Progress' }).click();
+  await a.page.goBack();
+  await expect(a.page.getByRole('heading', { name: 'Your words' })).toBeVisible();
+  await a.page.reload();
+  await expect(a.page.getByRole('heading', { name: 'Your words' })).toBeVisible();
+  await a.page.goBack();
+  await expect(a.page.getByRole('heading', { name: 'Hoi Ali!' })).toBeVisible();
+
+  // Stop in the middle of the questions about the first conversation.
+  await a.page.getByRole('button', { name: 'Our street' }).click();
+  await a.page.getByRole('button', { name: /New neighbours/ }).click();
+  await a.page.getByRole('button', { name: 'Answer questions' }).click();
+  await a.page.getByRole('radio').first().click();
+  await a.page.getByRole('button', { name: 'Check' }).click();
+  await a.page.getByRole('button', { name: 'Continue' }).click();
+  await expect(a.page.getByText('Question 2 of 4')).toBeVisible();
+  await a.page.reload();
+  await expect(a.page.getByText('Question 2 of 4')).toBeVisible();
+  await syncNow(a.page);
+  await expect.poll(() => p.db.query('select 1 from samen_account_files where path like $1', ['%places%']).then((r) => r.rows.length)).toBe(1);
+
+  const phone = await device(browser, p, true);
+  await phone.page.goto('/');
+  await signIn(phone.page, 'ali');
+  await phone.page.getByRole('button', { name: /^Carry on/ }).click();
+  await expect(phone.page.getByText('Question 2 of 4')).toBeVisible();
+  // Leaving a lesson does not leave it in the way of Back.
+  await phone.page.getByRole('button', { name: 'Stop', exact: true }).click();
+  await expect(phone.page.getByRole('heading', { name: 'Hoi Ali!' })).toBeVisible();
+  await phone.page.getByRole('button', { name: 'Settings' }).click();
+  await expect(phone.page.getByText(/sync|code\b/i)).toHaveCount(0);
+  expect([...a.errors, ...phone.errors]).toEqual([]);
+  await a.ctx.close();
+  await phone.ctx.close();
 });
 
 test('the person who manages Samen adds, changes and deletes accounts', async ({ browser }) => {
@@ -257,17 +272,17 @@ test('the person who manages Samen adds, changes and deletes accounts', async ({
   await n.page.getByLabel('Current password').fill(PASSWORD);
   await n.page.getByLabel(/New password/).fill('mijn-eigen-woord');
   await n.page.getByRole('button', { name: 'Save', exact: true }).click();
-  await expect(n.page.getByText(/^Saved/)).toBeVisible();
+  await expect(n.page.getByRole('status').filter({ hasText: /^Saved\. / })).toBeVisible();
   if (process.env.SHOTS) await a.page.getByRole('region', { name: 'Everyone’s accounts' }).screenshot({ path: `${process.env.SHOTS}/accounts-list.png` });
   await row.getByRole('button', { name: 'Change' }).click();
   await row.getByLabel(/New password/).fill('nieuw-van-ali');
   await row.getByRole('button', { name: 'Save' }).click();
   await expect(row.getByRole('button', { name: 'Change' })).toBeVisible();
   for (const t of p.access.values()) t.until = 0;
-  await n.page.getByRole('button', { name: 'Sync now' }).click();
+  await syncNow(n.page);
   await n.page.getByLabel('Password', { exact: true }).fill('nieuw-van-ali');
   await n.page.getByRole('button', { name: 'Sign in again' }).click();
-  await expect(n.page.getByText(/^Up to date/)).toBeVisible();
+  await expect(n.page.getByText(/^Saved/).first()).toBeVisible();
 
   await row.getByRole('button', { name: 'Delete' }).click();
   await row.getByRole('button', { name: 'Delete Negar’s account' }).click();

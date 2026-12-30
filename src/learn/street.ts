@@ -16,8 +16,12 @@ export const NEIGHBOURHOODS = ['Oudegracht', 'Lombok', 'Wittevrouwen', 'Oog in A
 export interface HouseState {
   unitId: string;
   number: number;
-  /** Lessons finished, 0 to 7: six windows and the door. */
+  /** One per lesson: six windows and the door. Half: finished, but with too many mistakes to light it fully. */
+  windows: ('lit' | 'half' | 'dark')[];
+  /** Fully lit windows. */
   lit: number;
+  /** Lessons finished, lit or half lit. */
+  done: number;
   lessons: number;
   /** The unit test is passed. */
   lantern: boolean;
@@ -28,6 +32,12 @@ export interface HouseState {
   current: boolean;
   /** Reached: the house stands. Later houses are only outlined. */
   built: boolean;
+}
+
+/** A house for a picture, with this many windows lit. */
+export function paintedHouse(id: string, number: number, lit: number, extra: Partial<HouseState> = {}): HouseState {
+  const windows = Array.from({ length: 7 }, (_, i) => (i < lit ? 'lit' : 'dark') as 'lit' | 'dark');
+  return { unitId: id, number, windows, lit, done: lit, lessons: 7, lantern: false, flowers: false, skipped: false, current: false, built: true, ...extra };
 }
 
 const lessonsDone = (u: Unit, st: ProfileState) => u.lessons.filter((l) => st.lessons[lessonKey(u.id, l.id)]).length;
@@ -47,17 +57,24 @@ export function houses(units: readonly Unit[], me: ProfileState, partner?: Profi
   const startId = me.placement?.startUnitId ?? me.settings.startUnitId ?? 'u01';
   const start = units.find((u) => u.id === startId)?.number ?? 1;
   return units.map((u) => {
-    const lit = lessonsDone(u, me);
+    const windows = u.lessons.map((l) => {
+      const x = me.lessons[lessonKey(u.id, l.id)];
+      return !x ? 'dark' : x.lit ? 'lit' : 'half';
+    });
+    const lit = windows.filter((w) => w === 'lit').length;
+    const done = windows.filter((w) => w !== 'dark').length;
     return {
       unitId: u.id,
       number: u.number,
+      windows,
       lit,
+      done,
       lessons: u.lessons.length,
       lantern: (me.lessons[lessonKey(u.id, 'test')]?.bestScore ?? 0) >= PASS_SCORE,
-      flowers: !!partner && lit === u.lessons.length && lessonsDone(u, partner) === u.lessons.length,
-      skipped: lit === 0 && (tested.has(u.id) || u.number < start),
+      flowers: !!partner && done === u.lessons.length && lessonsDone(u, partner) === u.lessons.length,
+      skipped: done === 0 && (tested.has(u.id) || u.number < start),
       current: now?.id === u.id,
-      built: lit > 0 || !now || u.number <= now.number || tested.has(u.id),
+      built: done > 0 || !now || u.number <= now.number || tested.has(u.id),
     };
   });
 }

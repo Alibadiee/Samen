@@ -1,0 +1,466 @@
+import type { Exercise, Lesson, Unit } from '../content/schema';
+import type { GrammarTag } from '../content/taxonomy';
+import type { ProfileState } from '../core/fold';
+import { currentLesson } from './street';
+import { lessonKey, openedUnits, WEAK_TAG_MIN_ERRORS } from './planner';
+import { cardStates, unitWordCards, type CardState } from './srs';
+
+/**
+ * One evening, from the first word to the last. The learner picks how long it lasts; each block ends at a time on that
+ * clock, not after a number of tasks, so a block that has little to do gives its time to the next one and the evening
+ * always fills the time that was asked for.
+ */
+export type BlockKind = 'warm' | 'words' | 'lesson' | 'break' | 'more' | 'speak' | 'fix' | 'extra' | 'wrap';
+
+export interface Block {
+  kind: BlockKind;
+  /** Planned minutes. */
+  minutes: number;
+}
+
+export const BLOCK_NAMES: Record<BlockKind, string> = {
+  warm: 'Warm up',
+  words: 'New words',
+  lesson: 'Lesson',
+  break: 'Short break',
+  more: 'Second part',
+  speak: 'Speak',
+  fix: 'Fix mistakes',
+  extra: 'One more part',
+  wrap: 'Look back',
+};
+
+const LONG: Block[] = [
+  { kind: 'warm', minutes: 8 },
+  { kind: 'words', minutes: 8 },
+  { kind: 'lesson', minutes: 15 },
+  { kind: 'break', minutes: 2 },
+  { kind: 'more', minutes: 10 },
+  { kind: 'speak', minutes: 10 },
+  { kind: 'fix', minutes: 5 },
+  { kind: 'extra', minutes: 0 },
+  { kind: 'wrap', minutes: 2 },
+];
+const SHORT: Block[] = [
+  { kind: 'warm', minutes: 5 },
+  { kind: 'words', minutes: 5 },
+  { kind: 'lesson', minutes: 12 },
+  { kind: 'speak', minutes: 5 },
+  { kind: 'fix', minutes: 2 },
+  { kind: 'extra', minutes: 0 },
+  { kind: 'wrap', minutes: 1 },
+];
+/** From this length on there is a break and a second lesson part. */
+export const LONG_FROM = 45;
+
+/** The blocks of an evening of this many minutes. The break and the look back keep their length; the rest stretches. */
+export function blocksFor(minutes: number): Block[] {
+  const base = minutes >= LONG_FROM ? LONG : SHORT;
+  const fixed = (b: Block) => b.kind === 'break' || b.kind === 'wrap';
+  const kept = base.filter(fixed).reduce((n, b) => n + b.minutes, 0);
+  const rest = base.reduce((n, b) => n + b.minutes, 0) - kept;
+  const scale = Math.max(0, minutes - kept) / rest;
+  return base.map((b) => (fixed(b) ? b : { ...b, minutes: b.minutes * scale }));
+}
+
+/** An evening in progress. Kept on the device and synced with the places in lessons, so it carries on anywhere. */
+export interface Evening {
+  v: 1;
+  day: string;
+  minutes: number;
+  /** Minutes added after the look back. */
+  more: number;
+  /** Position in blocksFor(minutes). */
+  block: number;
+  /** Time spent practising so far. */
+  ms: number;
+  answered: number;
+  right: number;
+  /** New words met tonight, as card ids without the direction. */
+  words: string[];
+  /** Exercises answered wrong tonight and not yet put right, as "<unit>/<exercise>". */
+  misses: string[];
+  /** Lessons finished tonight. */
+  lessons: string[];
+  startXp: number;
+  /** XP earned and not yet written down. */
+  owed: number;
+  done: boolean;
+  at: number;
+}
+
+const MIN = 60_000;
+
+export function newEvening(day: string, minutes: number, startXp: number, now: number): Evening {
+  return { v: 1, day, minutes, more: 0, block: 0, ms: 0, answered: 0, right: 0, words: [], misses: [], lessons: [], startXp, owed: 0, done: false, at: now };
+}
+
+/** Tonight's evening as it was kept. One that runs past midnight is still tonight's. */
+export function readEvening(raw: unknown, day: string, now: number): Evening | null {
+  const e = raw as Partial<Evening> | null;
+  if (!e || e.v !== 1 || [e.minutes, e.more, e.block, e.ms, e.answered, e.right, e.startXp, e.owed, e.at].some((n) => typeof n !== 'number')) return null;
+  if (e.day !== day && (e.done || now - e.at! > 3 * 60 * MIN)) return null;
+  if (!Array.isArray(e.words) || !Array.isArray(e.misses) || !Array.isArray(e.lessons)) return null;
+  return blocksFor(e.minutes!)[e.block!] ? (e as Evening) : null;
+}
+
+type Clock = Pick<Evening, 'minutes' | 'more' | 'block'>;
+
+/** The blocks of this evening, with the minutes that were added to it. */
+export const blocksOf = (e: Clock): Block[] => blocksFor(e.minutes).map((b) => (b.kind === 'extra' ? { ...b, minutes: b.minutes + e.more } : b));
+export const blockOf = (e: Clock): Block => blocksOf(e)[e.block]!;
+export const totalMinutes = (e: Clock) => e.minutes + e.more;
+
+/** When a block should be over, on the clock of the evening. */
+export function blockEnds(e: Clock, block = e.block): number {
+  return blocksOf(e).slice(0, block + 1).reduce((n, b) => n + b.minutes, 0) * MIN;
+}
+
+/** When practising stops and the look back begins. */
+export const practiceEnds = (e: Clock) => blockEnds(e, blocksFor(e.minutes).length - 2);
+
+/** Ten more minutes after the look back, whenever it was reached. */
+export function tenMore(e: Evening): Evening {
+  const short = e.ms / MIN + 10 - practiceEnds(e) / MIN;
+  return { ...e, more: Math.max(1, Math.round(e.more + short)), block: blocksFor(e.minutes).length - 2, done: false };
+}
+
+/** The same evening with another length: it goes on in the same kind of block. */
+export function resize(e: Evening, minutes: number): Evening {
+  if (minutes === e.minutes) return e;
+  const kind = blockOf(e).kind;
+  const blocks = blocksFor(minutes);
+  const same = blocks.findIndex((b) => b.kind === kind);
+  return { ...e, minutes, block: same >= 0 ? same : blocks.findIndex((b) => b.kind === 'lesson') };
+}
+
+/**
+ * Whether to leave the block now. `at` is where the learner stands: between two tasks, or at the end of a lesson part,
+ * which is the better place to stop. A lesson may run on for two minutes to get there. `nextMs` is how long the next
+ * task usually takes, so a long text is not begun in the last minute.
+ */
+export function mustLeave(e: Evening, at: 'task' | 'part', nextMs = 0): boolean {
+  const { kind } = blockOf(e);
+  if (kind === 'wrap') return false;
+  if (e.ms + nextMs / 2 >= practiceEnds(e)) return true;
+  const end = blockEnds(e);
+  if (kind === 'lesson' || kind === 'more') return e.ms >= (at === 'part' ? end - MIN : end + 2 * MIN);
+  return e.ms >= end;
+}
+
+/** The next block with enough time left on the clock to be worth starting. The look back always comes. */
+export function nextBlock(e: Evening): number {
+  const blocks = blocksOf(e);
+  for (let i = e.block + 1; i < blocks.length - 1; i++) {
+    const { kind } = blocks[i]!;
+    if (e.ms >= practiceEnds(e)) break;
+    // A break only when there was something to rest from.
+    if (kind === 'break' && e.ms < 15 * MIN) continue;
+    const least = kind === 'break' || kind === 'fix' ? 1 : kind === 'lesson' || kind === 'more' || kind === 'extra' ? 3 : 2;
+    if (blockEnds(e, i) - e.ms >= least * MIN) return i;
+  }
+  return blocks.length - 1;
+}
+
+export interface Work {
+  unit: Unit;
+  lessonId: string;
+  lesson?: Lesson;
+  again?: boolean;
+}
+
+/** The next lesson, the test of a unit just finished, or, after the last house, the lesson done longest ago. */
+export function nextWork(units: readonly Unit[], st: ProfileState): Work | undefined {
+  const next = currentLesson(units, st);
+  const doneAll = (u: Unit) => u.lessons.every((l) => st.lessons[lessonKey(u.id, l.id)]);
+  const before = next ? units.filter((u) => u.number < next.unit.number).at(-1) : units.at(-1);
+  if (before && doneAll(before) && !st.lessons[lessonKey(before.id, 'test')]) return { unit: before, lessonId: 'test' };
+  if (next) return { unit: next.unit, lessonId: next.lesson.id, lesson: next.lesson };
+  const done = units
+    .flatMap((unit) => unit.lessons.map((lesson) => ({ unit, lesson, lessonId: lesson.id, again: true, last: st.lessons[lessonKey(unit.id, lesson.id)]?.lastWall ?? 0 })))
+    // The exam levels are what needs keeping up.
+    .filter((x) => x.unit.level === 'B1')
+    .sort((a, b) => a.last - b.last || a.unit.number - b.unit.number);
+  return done[0];
+}
+
+/**
+ * What a lesson block of the evening works on. An hour has room for more lessons than ten new words a night can keep up
+ * with. So the first lesson of an evening always comes, and more of them only while the words of the unit keep pace.
+ * Otherwise lessons with a half-lit window are done again, and without any there is a mix of practice (undefined).
+ * Outside the evening every lesson can be opened at any time.
+ */
+export function workFor(t: Tonight, doneTonight: number): Work | undefined {
+  const next = nextWork(t.units, t.st);
+  if (!next || next.again || doneTonight === 0) return next;
+  const met = (u: Unit) => {
+    const words = unitWordCards(u).filter(({ ref }) => ref.direction === 'r');
+    return words.filter(({ ref }) => t.cards.has(ref.cardId)).length / words.length;
+  };
+  const at = next.unit.lessons.filter((l) => t.st.lessons[lessonKey(next.unit.id, l.id)]).length;
+  const before = t.units.filter((u) => u.number < next.unit.number && u.lessons.some((l) => t.st.lessons[lessonKey(u.id, l.id)])).at(-1);
+  if (at > 0 ? met(next.unit) >= (at - 1) / 8 : !before || met(before) >= 0.75) return next;
+  return opened(t.units, t.st)
+    .flatMap((unit) => unit.lessons.map((lesson) => ({ unit, lesson, lessonId: lesson.id, again: true, done: t.st.lessons[lessonKey(unit.id, lesson.id)] })))
+    .filter((x) => x.done && !x.done.lit && x.done.lastWall < t.dayStart)
+    .sort((a, b) => a.done!.lastWall - b.done!.lastWall)[0];
+}
+
+export function opened(units: readonly Unit[], st: ProfileState): Unit[] {
+  return openedUnits({
+    units,
+    completedLessonIds: new Set(Object.keys(st.lessons)),
+    startUnitId: st.placement?.startUnitId ?? st.settings.startUnitId ?? units[0]!.id,
+    testedOutUnitIds: st.placement?.testedOutUnitIds ?? [],
+  });
+}
+
+export interface Picked {
+  unitId: string;
+  exercise: Exercise;
+}
+
+/** Exercises from the units reached, not answered since `since`: the ones done longest ago first, then new ones. */
+export function pickExercises(units: readonly Unit[], st: ProfileState, since: number, want: (e: Exercise) => boolean, max: number): Picked[] {
+  const last = (p: Picked) => st.exerciseLastWall[`${p.unitId}/${p.exercise.id}`] ?? Infinity;
+  return opened(units, st)
+    .flatMap((u) => u.exercises.filter(want).map((exercise) => ({ unitId: u.id, exercise })))
+    .filter((p) => !(last(p) >= since && last(p) !== Infinity))
+    .map((p, i) => ({ p, i, last: last(p) }))
+    .sort((a, b) => (a.last === b.last ? a.i - b.i : a.last - b.last))
+    .slice(0, max)
+    .map((x) => x.p);
+}
+
+export const isSpeaking = (e: Exercise) => e.kind === 'shadowing' || e.kind === 'speakAnswer' || (e.kind === 'dialogueComplete' && e.skill === 'speaking');
+export const isEarOrMouth = (e: Exercise) => isSpeaking(e) || e.kind === 'listenChoose' || e.kind === 'dictation' || e.kind === 'minimalPair';
+
+/** For each mistake of tonight, another question on the same point; the same question only when there is no other. */
+export function fixesFor(units: readonly Unit[], st: ProfileState, misses: readonly string[], since: number, max = 10): (Picked & { fixes: string })[] {
+  const used = new Set<string>();
+  const out: (Picked & { fixes: string })[] = [];
+  for (const id of misses.slice(-max)) {
+    const [unitId, exId] = id.split('/') as [string, string];
+    const missed = units.find((u) => u.id === unitId)?.exercises.find((e) => e.id === exId);
+    if (!missed) continue;
+    const tag = missed.tags[0];
+    const other = pickExercises(units, st, since, (e) => e.kind !== 'shadowing' && !!tag && e.tags.includes(tag), 40).find((p) => !used.has(`${p.unitId}/${p.exercise.id}`));
+    const pick = other ?? { unitId, exercise: missed };
+    used.add(`${pick.unitId}/${pick.exercise.id}`);
+    out.push({ ...pick, fixes: id });
+  }
+  return out;
+}
+
+const DAY = 86_400_000;
+
+/**
+ * Grammar points due for a refresh, longest overdue first. Like the words, a point that goes well comes back later:
+ * after two weeks, one week or two days, by how the last answers on it went.
+ */
+export function grammarDue(st: ProfileState, now: number): GrammarTag[] {
+  return Object.entries(st.tagHistory)
+    .flatMap(([tag, all]) => {
+      if (all.length < 3) return [];
+      const recent = all.slice(-8);
+      const ok = recent.filter((h) => h.ok).length / recent.length;
+      const over = now - all.at(-1)!.wall - (ok >= 0.85 ? 14 : ok >= 0.65 ? 7 : 2) * DAY;
+      return over >= 0 ? [{ tag: tag as GrammarTag, over }] : [];
+    })
+    .sort((a, b) => b.over - a.over || (a.tag < b.tag ? -1 : 1))
+    .map((x) => x.tag);
+}
+
+/** Words learnt together in one group. */
+export const WORD_GROUP = 5;
+/** New words a day. Each is learnt in both directions. */
+export const NEW_WORDS_PER_DAY = 10;
+
+export interface NewWord {
+  /** "w:<unit>:<lexeme>", the card id without its direction. */
+  id: string;
+  /** The directions still to learn. */
+  r: boolean;
+  p: boolean;
+}
+
+/** Words of the opened units that miss a card, in teaching order. */
+export function newWords(units: readonly Unit[], st: ProfileState, cards: ReadonlyMap<string, CardState>, max: number): NewWord[] {
+  const out: NewWord[] = [];
+  // Units the placement test skipped come last: most of their words are known.
+  const tested = new Set(st.placement?.testedOutUnitIds ?? []);
+  const all = opened(units, st);
+  for (const u of [...all.filter((x) => !tested.has(x.id)), ...all.filter((x) => tested.has(x.id))]) {
+    for (const { ref } of unitWordCards(u)) {
+      if (ref.direction !== 'r') continue;
+      if (out.length >= max) return out;
+      const id = ref.cardId.replace(/:r$/, '');
+      const r = !cards.has(`${id}:r`);
+      const p = !cards.has(`${id}:p`);
+      if (r || p) out.push({ id, r, p });
+    }
+  }
+  return out;
+}
+
+/** How long this learner takes for one review, from the last ones; twelve seconds until there are enough. */
+export function reviewSeconds(st: ProfileState): number {
+  const all = Object.values(st.reviewsByCard).flat();
+  if (all.length < 30) return 12;
+  const recent = all.sort((a, b) => a.wall - b.wall).slice(-200).map((r) => r.durationMs / 1000).sort((a, b) => a - b);
+  // A little for reading the answer and moving on.
+  return Math.min(30, Math.max(5, recent[Math.floor(recent.length / 2)]! + 3));
+}
+
+/** Everything the evening chooses from, worked out from the learner's progress so far. */
+export interface Tonight {
+  units: readonly Unit[];
+  st: ProfileState;
+  now: number;
+  /** Start of the learner's day. */
+  dayStart: number;
+  cards: Map<string, CardState>;
+  /** Words to review, the ones closest to being forgotten first. Trouble words have their own practice. */
+  due: string[];
+  /** Those that were waiting before tonight. */
+  waiting: number;
+  leeches: string[];
+  /** New words for tonight. */
+  fresh: NewWord[];
+  /** Weak grammar points, weakest first. */
+  weak: GrammarTag[];
+}
+
+/** With more words than this still waiting, no new ones are added: after a break the evenings catch up first. */
+export const BACKLOG = 20;
+
+export function tonightOf(units: readonly Unit[], st: ProfileState, now: number, dayStart: number, weakScores: Readonly<Record<string, number>>): Tonight {
+  const cards = cardStates(st.reviewsByCard, st.settings.targetRetention, now);
+  const all = [...cards.values()];
+  const due = all
+    .filter((c) => c.isDue && !c.isLeech)
+    .sort((a, b) => a.retrievability - b.retrievability || a.card.due.getTime() - b.card.due.getTime() || (a.cardId < b.cardId ? -1 : 1))
+    .map((c) => c.cardId);
+  const today = new Set<string>();
+  for (const [id, logs] of Object.entries(st.reviewsByCard)) if (logs.length && Math.min(...logs.map((l) => l.wall)) >= dayStart) today.add(id.slice(0, -2));
+  return {
+    units,
+    st,
+    now,
+    dayStart,
+    cards,
+    due,
+    waiting: due.filter((id) => (cards.get(id)!.card.last_review?.getTime() ?? 0) < dayStart).length,
+    leeches: all.filter((c) => c.isLeech).map((c) => c.cardId).sort(),
+    fresh: newWords(units, st, cards, Math.max(0, NEW_WORDS_PER_DAY - today.size)),
+    weak: Object.entries(weakScores)
+      .filter(([, n]) => n >= WEAK_TAG_MIN_ERRORS)
+      .sort((a, b) => b[1] - a[1] || (a[0] < b[0] ? -1 : 1))
+      .slice(0, 2)
+      .map(([tag]) => tag as GrammarTag),
+  };
+}
+
+export type Item =
+  | { kind: 'card'; cardId: string; again?: boolean }
+  | { kind: 'learn'; step: 'meet' | 'choose' | 'type'; word: string }
+  | { kind: 'exercise'; unitId: string; exercise: Exercise; /** The mistake of tonight this puts right. */ fixes?: string; tag?: GrammarTag }
+  | { kind: 'role'; unitId: string };
+
+/** Usual time for one task, for planning only. */
+export const itemSeconds = (i: Item, review = 12) => (i.kind === 'card' ? review : i.kind === 'learn' ? (i.step === 'meet' ? 14 : 10) : i.kind === 'role' ? 200 : 35);
+
+/** Id of "say a part" of a unit's conversation, as it is recorded. */
+export const roleId = (unit: Unit) => `${unit.dialogue.id}-role`;
+
+/** The conversation to act out: one that was heard in its lesson, the newest not yet acted, else the one acted longest ago. */
+function roleFor(t: Tonight): Unit | undefined {
+  const at = (u: Unit, id: string) => t.st.exerciseLastWall[`${u.id}/${id}`];
+  return opened(t.units, t.st)
+    .filter((u) => at(u, u.dialogue.id) !== undefined && (at(u, roleId(u)) ?? 0) < t.dayStart)
+    .sort((a, b) => (at(a, roleId(a)) ?? 0) - (at(b, roleId(b)) ?? 0) || b.number - a.number)[0];
+}
+
+/** New words in groups of five: meet them, choose the meaning, then type them. */
+export function learnItems(words: readonly NewWord[]): Item[] {
+  const out: Item[] = [];
+  for (let i = 0; i < words.length; i += WORD_GROUP) {
+    const group = words.slice(i, i + WORD_GROUP);
+    const add = (step: 'meet' | 'choose' | 'type', of: NewWord[]) => out.push(...of.map((w): Item => ({ kind: 'learn', step, word: w.id })));
+    add('meet', group.filter((w) => w.r));
+    add('choose', group.filter((w) => w.r));
+    add('type', group.filter((w) => w.p));
+  }
+  return out;
+}
+
+const cardItem = (cardId: string): Item => ({ kind: 'card', cardId });
+
+/** What a block has to do. More than fits: the clock ends the block. Lessons, the break and the look back have no list. */
+export function itemsFor(kind: BlockKind, t: Tonight, e: Pick<Evening, 'misses'>): Item[] {
+  switch (kind) {
+    case 'warm': {
+      const grammar = grammarDue(t.st, t.now)
+        .slice(0, 4)
+        .flatMap((tag) => pickExercises(t.units, t.st, t.dayStart, (x) => x.skill === 'grammar' && x.tags.includes(tag), 1).map((p): Item => ({ kind: 'exercise', ...p, tag })));
+      // One grammar question after every six words, so both get their turn however long the list is.
+      const out: Item[] = [];
+      t.due.forEach((id, i) => {
+        out.push(cardItem(id));
+        if (i % 6 === 5 && grammar.length) out.push(grammar.shift()!);
+      });
+      return [...out, ...grammar];
+    }
+    case 'words':
+      return t.waiting > BACKLOG ? t.due.map(cardItem) : [...learnItems(t.fresh), ...t.due.map(cardItem)];
+    case 'speak': {
+      const role = roleFor(t);
+      const of = (want: (x: Exercise) => boolean, max: number) => pickExercises(t.units, t.st, t.dayStart, want, max).map((p): Item => ({ kind: 'exercise', ...p }));
+      return [...(role ? [{ kind: 'role', unitId: role.id } as Item] : []), ...of(isSpeaking, 12), ...of((x) => isEarOrMouth(x) && !isSpeaking(x), 12)];
+    }
+    case 'fix':
+      return [
+        ...fixesFor(t.units, t.st, e.misses, t.dayStart).map((p): Item => ({ kind: 'exercise', ...p })),
+        ...t.weak.flatMap((tag) => pickExercises(t.units, t.st, t.dayStart, (x) => x.kind !== 'shadowing' && x.tags.includes(tag), 4).map((p): Item => ({ kind: 'exercise', ...p, tag }))),
+      ];
+    case 'lesson':
+    case 'more':
+    case 'extra':
+      // Between two units: what was practised longest ago.
+      return pickExercises(t.units, t.st, t.dayStart, (x) => x.kind !== 'shadowing', 40).map((p): Item => ({ kind: 'exercise', ...p }));
+    default:
+      return [];
+  }
+}
+
+export interface Outline {
+  minutes: number;
+  reviews: number;
+  words: number;
+  weak: GrammarTag[];
+  work: Work | undefined;
+  role: boolean;
+  /** Estimated minutes for each part, adding up to the evening. */
+  parts: { warm: number; words: number; lesson: number; speak: number; fix: number };
+}
+
+/** The evening ahead, for the first screen. A part with little to do leaves its time to the lesson. */
+export function outline(t: Tonight, minutes: number): Outline {
+  const blocks = blocksFor(minutes);
+  const planned = (k: BlockKind) => blocks.find((b) => b.kind === k)?.minutes ?? 0;
+  const pace = reviewSeconds(t.st);
+  const need = (k: BlockKind) => itemsFor(k, t, { misses: [] }).reduce((n, i) => n + itemSeconds(i, pace), 0) / 60;
+  const warm = Math.round(Math.min(planned('warm'), need('warm')));
+  const words = Math.round(Math.min(planned('words'), need('words')));
+  const speak = Math.round(Math.min(planned('speak'), need('speak')));
+  const fix = Math.round(planned('fix'));
+  return {
+    minutes,
+    reviews: t.due.length,
+    words: itemsFor('words', t, { misses: [] }).filter((i) => i.kind === 'learn' && i.step === 'type').length,
+    weak: t.weak,
+    work: workFor(t, 0),
+    role: itemsFor('speak', t, { misses: [] })[0]?.kind === 'role',
+    parts: { warm, words, speak, fix, lesson: minutes - warm - words - speak - fix },
+  };
+}

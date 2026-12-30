@@ -6,7 +6,7 @@ import { profileStreak, type ProfileState } from '../../core/fold';
 import { readPlace } from '../lessonPlace';
 import { useApp } from '../context';
 import { Garden, House, isWinter, Rider, riderLook, Scene } from '../street/Scene';
-import { lessonSteps } from './LessonRunner';
+import { lessonSteps } from '../../learn/lesson';
 import { useLive } from '../useService';
 
 const W = 1240;
@@ -18,8 +18,8 @@ const plural = (n: number, one: string, many = `${one}s`) => `${n} ${n === 1 ? o
 function describe(h: HouseState): string {
   if (h.skipped) return 'skipped';
   if (h.lantern) return h.flowers ? 'finished by you both' : 'finished';
-  if (h.lit === h.lessons) return 'only the unit test left';
-  return h.lit ? `${h.lit} of ${h.lessons} lessons` : h.current ? 'start here' : '';
+  if (h.done === h.lessons) return 'only the unit test left';
+  return h.done ? `${h.done} of ${h.lessons} lessons` : h.current ? 'start here' : '';
 }
 
 /** The course map: 32 houses along the canal, in four neighbourhoods of Utrecht. */
@@ -56,7 +56,7 @@ export function Street() {
     <section className="stack wide">
       <h1>Our street</h1>
       <p className="lead">
-        {finished ? `${plural(finished, 'house')} of ${mine.length} finished.` : `${mine.length} houses to build together.`} Each lesson lights a window, the seventh opens the door, and the unit test lights the lantern in the gable.
+        {finished ? `${plural(finished, 'house')} of ${mine.length} finished.` : `${mine.length} houses to build together.`} Each lesson lights a window (70% or more lights it fully), the seventh opens the door, and the unit test lights the lantern in the gable.
         {partner && ' Flower boxes appear when you have both finished a house.'}
       </p>
       {places.map((p) => {
@@ -160,16 +160,17 @@ function UnitPanel({ h, me }: { h: HouseState; me: ProfileState }) {
       <ol className="lessons">
         {u.lessons.map((l, i) => {
           const done = !!me.lessons[lessonKey(u.id, l.id)];
+          const half = h.windows[i] === 'half';
           const place = readPlace(profileId, u.id, l.id, lessonSteps(u, l.id).length);
           return (
             <li key={l.id}>
-              <button type="button" className={`option lesson${done ? ' done' : ''}${next?.id === l.id && h.built ? ' next' : ''}`} onClick={() => go({ name: 'lesson', unitId: u.id, lessonId: l.id })}>
+              <button type="button" className={`option lesson${done ? (half ? ' done half' : ' done') : ''}${next?.id === l.id && h.built ? ' next' : ''}`} onClick={() => go({ name: 'lesson', unitId: u.id, lessonId: l.id })}>
                 <span className={`pip${i === 6 ? ' tall' : ''}`} aria-hidden="true" />
                 <span>
                   {l.title}
                   <span className="muted small">
                     {' '}
-                    {place ? `step ${Math.min(place.step + 1, place.of)} of ${place.of}` : `${l.estMinutes} min${done ? ', done' : ''}`}
+                    {place ? `step ${Math.min(place.step + 1, place.of)} of ${place.of}` : `${l.estMinutes} min${half ? ', half lit: do it again to light the window' : done ? ', done' : ''}`}
                   </span>
                 </span>
               </button>

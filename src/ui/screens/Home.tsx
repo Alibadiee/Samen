@@ -1,11 +1,13 @@
-import { useState } from 'react';
+import { useEffect, useState } from 'react';
 import { GRAMMAR_TAGS } from '../../content/taxonomy';
 import { localDay } from '../../core/days';
 import { coupleStreak, profileStreak } from '../../core/fold';
 import { COOP_INFO } from '../../learn/coop';
+import { BACKLOG, newEvening, outline, resize, tenMore, totalMinutes } from '../../learn/evening';
 import { currentLesson, decorations, houses, weekEvenings, weekGoal } from '../../learn/street';
 import { ProgressBar } from '../components/bits';
-import { readPlace } from '../lessonPlace';
+import { HomeScreenTip } from '../components/HomeScreenTip';
+import { loadEvening, readPlace, storeEvening, takeOwed } from '../lessonPlace';
 import { useApp } from '../context';
 import { House, isWinter, Rider, riderLook, Scene, timeOfDay, Tree } from '../street/Scene';
 import { Week } from '../street/Week';
@@ -13,35 +15,48 @@ import { useFriends } from '../useFriends';
 import { useOpenGame } from '../useOpenGame';
 import { useLive } from '../useService';
 import { ConflictCenter } from './ConflictCenter';
-import { lessonSteps } from './LessonRunner';
-import { statusLabel } from './SyncSettings';
+import { lessonSteps } from '../../learn/lesson';
+import { savedLabel, statusLabel } from './SyncSettings';
 
 const NUMBER = ['No', 'One', 'Two', 'Three', 'Four', 'Five', 'Six', 'Seven'];
 const plural = (n: number, one: string) => `${n} ${one}${n === 1 ? '' : 's'}`;
 
 /** Tonight: one picture of where you are, one button to begin. */
 export function Home() {
-  const { learning, profileId, go, service } = useApp();
+  const { learning, profileId, go, service, onSignIn } = useApp();
   const [now] = useState(() => new Date());
   const tz = -now.getTimezoneOffset();
   const today = localDay(now.getTime(), tz);
+  useEffect(() => void learning.awardXp(profileId, takeOwed(profileId), 'Evening practice'), [learning, profileId]);
   const [minutes, setMinutes] = useState<number | null>(null);
-  const [asked, setAsked] = useState<{ minutes?: number }>({});
   const data = useLive(
     async (s) => {
       const state = await s.profileState(profileId);
-      const { plan } = await learning.plan(profileId, asked.minutes);
-      return { state, partner: await s.partnerState(profileId), plan };
+      return { state, partner: await s.partnerState(profileId), tonight: await learning.tonight(profileId) };
     },
-    [profileId, asked],
+    [profileId],
   );
   const open = useOpenGame(profileId, 15_000, !service.account);
   const { games } = useFriends(15_000);
   const waiting = games.find((g) => !g.hosting && !g.mine?.done);
   if (!data) return <p>Loading…</p>;
-  const { state, partner, plan } = data;
+  const { state, partner, tonight } = data;
   const goal = state.settings.dailyGoalMinutes;
-  const length = minutes ?? goal;
+  const evening = loadEvening(profileId, today, now.getTime());
+  const length = minutes ?? evening?.minutes ?? goal;
+  const plan = outline(tonight, length);
+  const lengths = [...new Set([20, 30, 45, 60, length])].sort((a, b) => a - b);
+  /** The length is remembered for the next evenings too. */
+  const choose = (m: number) => {
+    setMinutes(m);
+    if (evening && !evening.done) storeEvening(profileId, resize(evening, m));
+    // Two devices can disagree about it; the question about that is on this screen already, and tonight goes on with this length.
+    service.changeSetting(profileId, 'dailyGoalMinutes', m).catch(() => {});
+  };
+  const begin = () => {
+    storeEvening(profileId, evening ? (evening.done ? tenMore(evening) : evening) : newEvening(today, length, state.xpTotal, now.getTime()));
+    go({ name: 'session' });
+  };
   const lesson = currentLesson(learning.units, state);
   const street = houses(learning.units, state, partner);
   const at = lesson ? lesson.unit.number - 1 : street.length - 1;
@@ -56,7 +71,7 @@ export function Home() {
   const mineStreak = profileStreak(state, today);
   const together = partner ? coupleStreak(state, partner, today) : null;
   const fresh = !state.placement && state.xpTotal === 0 && Object.keys(state.reviewsByCard).length === 0;
-  const minutesToday = Math.round(state.minutesByDay[today] ?? 0);
+  const minutesToday = Math.round(Math.max(state.minutesByDay[today] ?? 0, evening ? evening.ms / 60_000 : 0));
   const learners = partner ? [state, partner] : [state];
   const evenings = weekEvenings(learners, today);
   const target = weekGoal(learners.length);
@@ -64,12 +79,16 @@ export function Home() {
   const steps = lesson ? lessonSteps(lesson.unit, lesson.lesson.id).length : 0;
   const place = lesson ? readPlace(profileId, lesson.unit.id, lesson.lesson.id, steps) : null;
 
+  const { work, parts } = plan;
   const ride = [
-    { title: 'Warm up', what: plan.reviews.length ? plural(plan.reviews.length, 'word') + ' to review' : 'No reviews due', min: plan.minutes.reviews },
-    { title: 'New words', what: plan.newCards.length ? plural(plan.newCards.length, 'new word') : 'None tonight', min: plan.minutes.newCards },
-    { title: 'Fix one thing', what: plan.weak.length ? plan.weak.map((w) => GRAMMAR_TAGS[w.tag]).join(', ') : 'No weak points yet', min: plan.minutes.weak },
-    { title: 'Next lesson', what: plan.nextLesson?.lesson.title ?? 'All lessons done', min: plan.minutes.lesson },
+    { title: 'Warm up', what: plan.reviews ? `${plural(plan.reviews, 'word')} to review` : 'Nothing to review yet', min: parts.warm },
+    { title: 'New words', what: plan.words ? plural(plan.words, 'new word') : tonight.waiting > BACKLOG ? 'First the words that are waiting' : 'You had them all today', min: parts.words },
+    { title: 'Lesson', what: !work ? 'A mix of what you know' : work.lessonId === 'test' ? `Test of unit ${work.unit.number}` : work.lesson!.title, min: parts.lesson },
+    { title: 'Speak', what: plan.role ? 'Act out a conversation' : 'Say it aloud', min: parts.speak },
+    { title: 'Fix mistakes', what: plan.weak.length ? plan.weak.map((w) => GRAMMAR_TAGS[w]).join(', ') : 'What goes wrong tonight', min: parts.fix },
   ];
+  const gone = evening ? Math.round(evening.ms / 60_000) : 0;
+  const startLabel = !evening ? length === 60 ? 'Start tonight’s hour' : `Start tonight’s ${length} minutes` : evening.done ? 'Ten more minutes' : 'Carry on with tonight';
 
   return (
     <>
@@ -97,9 +116,10 @@ export function Home() {
           <h1 className="hello">Hoi {state.settings.displayName}!</h1>
           <p className="headline">{fresh ? 'Your street starts here' : headline}</p>
           <p>{fresh ? 'Each lesson lights a window. Seven lessons light a house, and 32 houses take you to B1.' : lesson ? `Unit ${lesson.unit.number}, ${lesson.unit.title}. Next up: ${lesson.lesson.title}.` : 'Reviews keep your Dutch strong from here.'}</p>
-          <button type="button" className="primary big" onClick={() => go({ name: 'session', minutes: length })}>
-            Start tonight’s session
+          <button type="button" className="primary big" onClick={begin}>
+            {startLabel}
           </button>
+          {evening && <p className="small">{evening.done ? `You practised ${gone} minutes tonight. Mooi!` : `${gone} of ${totalMinutes(evening)} minutes done.`}</p>}
         </div>
       </header>
 
@@ -152,16 +172,13 @@ export function Home() {
         <div className="between">
           <h2>Tonight’s ride</h2>
           <div className="row" role="group" aria-label="Session length">
-            {[20, 30, 45, 60].map((m) => (
+            {lengths.map((m) => (
               <button
                 type="button"
                 key={m}
                 className="chip"
                 aria-pressed={length === m}
-                onClick={() => {
-                  setMinutes(m);
-                  setAsked({ minutes: m });
-                }}
+                onClick={() => choose(m)}
               >
                 {m} min
               </button>
@@ -183,9 +200,9 @@ export function Home() {
               {place ? `Carry on with ${lesson.lesson.title}, step ${Math.min(place.step + 1, steps)} of ${steps}` : 'Go straight to the lesson'}
             </button>
           )}
-          {plan.leeches.length > 0 && (
+          {tonight.leeches.length > 0 && (
             <button type="button" className="ghost" onClick={() => go({ name: 'trouble' })}>
-              Practise {plural(plan.leeches.length, 'trouble word')}
+              Practise {plural(tonight.leeches.length, 'trouble word')}
             </button>
           )}
         </div>
@@ -216,13 +233,14 @@ export function Home() {
           <div>
             <h2>Today</h2>
             <p>
-              {minutesToday} of {goal} minutes, {state.xpByDay[today] ?? 0} XP.
+              {minutesToday} of {length} minutes, {state.xpByDay[today] ?? 0} XP.
             </p>
-            <ProgressBar value={minutesToday / goal} label="Daily goal" />
+            <ProgressBar value={minutesToday / length} label="Daily goal" />
           </div>
         </div>
-        <button type="button" className="ghost small" onClick={() => go({ name: 'settings' })}>
-          {service.account ? `Your account: ${statusLabel(service.lastReport, true)}` : service.isPaired ? `Connection: ${statusLabel(service.lastReport, true)}` : 'Connect your computers'}
+        {service.account && <HomeScreenTip />}
+        <button type="button" className="ghost small" onClick={() => (onSignIn ? onSignIn() : go({ name: 'settings' }))}>
+          {service.account ? savedLabel(service.lastReport) : onSignIn ? 'Sign in to keep your progress on every device' : service.isPaired ? `Connection: ${statusLabel(service.lastReport, true)}` : 'Connect your computers'}
         </button>
       </section>
     </>

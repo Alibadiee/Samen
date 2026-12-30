@@ -3,7 +3,10 @@ import { useAccount } from '../accountContext';
 import { PasswordField, UsernameField } from '../components/LoginFields';
 import { useLive, useService } from '../useService';
 import { ManageAccounts } from './ManageAccounts';
-import { ago, issueText, statusLabel, useNow } from './SyncSettings';
+import { ago, issueText, savedLabel, useNow } from './SyncSettings';
+
+const OFFLINE_TEXT =
+  'Samen cannot reach your account right now. Your work is safe on this device and is sent by itself later. If your internet works and nobody opened Samen for a week, its free database may be asleep: the person who manages Samen can wake it on supabase.com.';
 
 export function AccountPanel() {
   const service = useService();
@@ -33,15 +36,15 @@ export function AccountPanel() {
     <section aria-label="Account" className="stack">
       <h2>Your account</h2>
       <p>
-        Signed in as <strong>{username}</strong>. Sign in with the same username on your phone or another laptop, and your progress is there too. This browser stays signed in.
+        Signed in as <strong>{username}</strong>. Sign in with the same username and password on any phone or laptop, and you carry on where you stopped. This browser stays signed in.
       </p>
       <p>
-        <strong>{statusLabel(report, true)}</strong>
-        {lastSync ? `, last synced ${ago(lastSync, now)}` : ''}
+        <strong>{savedLabel(report)}</strong>
+        {lastSync ? `, ${ago(lastSync, now)}` : ''}
       </p>
       {report?.issues.map((i, k) => (
         <p key={k} role="status">
-          {i.kind === 'auth' ? i.message : i.kind === 'offline' ? `No connection right now (${i.message}). Your work is saved here and will be sent later.` : issueText(i)}
+          {i.kind === 'auth' ? i.message : i.kind === 'offline' ? OFFLINE_TEXT : issueText(i)}
         </p>
       ))}
       {report?.readOnlyReason && <p role="alert">{report.readOnlyReason}</p>}
@@ -63,11 +66,6 @@ export function AccountPanel() {
         </form>
       )}
       <div className="row">
-        {!ended && (
-          <button type="button" disabled={busy} onClick={() => void run(() => service.syncNow())}>
-            Sync now
-          </button>
-        )}
         <button type="button" disabled={busy} onClick={() => void run(async () => setUnsent(!(await account.signOut())))}>
           Switch account or sign out
         </button>

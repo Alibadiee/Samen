@@ -53,7 +53,7 @@ function accountDeps(config: AccountConfig): AccountDeps {
     auth,
     client: new AccountClient(auth),
     storage,
-    openOlder: async () => ((await Dexie.exists('samen')) || invite ? open('samen', {}) : null),
+    openOlder: async () => ((await Dexie.exists('samen')) ? open('samen', {}) : null),
     openAccount: (userId, hub) => open(`samen-${userId}`, { account: hub }),
     close: async (s, erase) => {
       running.delete(s);
@@ -91,7 +91,7 @@ acquireTabLock({
       if (config) {
         root.render(
           <StrictMode>
-            <AccountRoot deps={accountDeps(config)} invite={invite} />
+            <AccountRoot deps={accountDeps(config)} />
           </StrictMode>,
         );
       } else {

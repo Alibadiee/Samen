@@ -9,6 +9,7 @@ import { Dutch, LocalWords } from '../components/Dutch';
 import { PersianNote, Speak } from '../components/bits';
 import { SpeechInput } from '../components/SpeechInput';
 import { useApp } from '../context';
+import type { Inner } from '../lessonPlace';
 import { Portrait } from '../street/Portrait';
 
 export interface ContentOutcome {
@@ -17,12 +18,19 @@ export interface ContentOutcome {
   errorTags: string[];
 }
 
+/** A step that can be left in the middle: what was kept, and how to keep more. */
+interface Kept {
+  saved?: Inner;
+  onKeep?: (inner: Inner) => void;
+}
+const keptNumber = (v: unknown, max: number) => (typeof v === 'number' && Number.isInteger(v) && v >= 0 && v <= max ? v : 0);
+
 type Question = { id: string; question: string; options: string[]; correct: number };
 
 /** Questions about a dialogue or reading, one at a time. */
-function Questions({ questions, onDone }: { questions: Question[]; onDone: (score: number) => void }) {
-  const [k, setK] = useState(0);
-  const [right, setRight] = useState(0);
+function Questions({ questions, saved, onKeep, onDone }: { questions: Question[]; onDone: (score: number) => void } & Kept) {
+  const [k, setK] = useState(() => keptNumber(saved?.k, questions.length - 1));
+  const [right, setRight] = useState(() => keptNumber(saved?.right, keptNumber(saved?.k, questions.length - 1)));
   const [picked, setPicked] = useState<number | null>(null);
   const [checked, setChecked] = useState(false);
   const q = questions[k]!;
@@ -34,6 +42,7 @@ function Questions({ questions, onDone }: { questions: Question[]; onDone: (scor
   };
   const next = () => {
     if (k + 1 >= questions.length) return onDone(right / questions.length);
+    onKeep?.({ questions: true, k: k + 1, right });
     setK(k + 1);
     setPicked(null);
     setChecked(false);
@@ -91,16 +100,17 @@ function Questions({ questions, onDone }: { questions: Question[]; onDone: (scor
   );
 }
 
-export function DialogueView({ d, onDone }: { d: Dialogue; onDone: (o: ContentOutcome) => void }) {
+export function DialogueView({ d, saved, onKeep, onDone }: { d: Dialogue; onDone: (o: ContentOutcome) => void } & Kept) {
   const { adapters } = useApp();
   const [start] = useState(() => Date.now());
   const [showEn, setShowEn] = useState(false);
   const [playing, setPlaying] = useState(false);
-  const [hidden, setHidden] = useState(false);
+  // The ears go first, where there is a voice.
+  const [hidden, setHidden] = useState(() => adapters.tts.available());
   /** The line being spoken. */
   const [at, setAt] = useState<number | null>(null);
   const [problem, setProblem] = useState<string | null>(null);
-  const [stage, setStage] = useState<'read' | 'questions'>('read');
+  const [stage, setStage] = useState<'read' | 'questions'>(saved?.questions ? 'questions' : 'read');
   const voiceOf = (name: string) => d.speakers.find((s) => s.name === name)?.voice ?? 'female';
   // Changes when something else takes over: a single line, or leaving the screen.
   const run = useRef(0);
@@ -143,7 +153,7 @@ export function DialogueView({ d, onDone }: { d: Dialogue; onDone: (o: ContentOu
   if (stage === 'questions')
     return (
       <div className="card play">
-        <Questions questions={d.questions} onDone={(s) => onDone({ score: s, durationMs: Date.now() - start, errorTags: [] })} />
+        <Questions questions={d.questions} saved={saved} onKeep={onKeep} onDone={(s) => onDone({ score: s, durationMs: Date.now() - start, errorTags: [] })} />
       </div>
     );
   return (
@@ -164,7 +174,7 @@ export function DialogueView({ d, onDone }: { d: Dialogue; onDone: (o: ContentOu
             English
           </button>
         </div>
-        {problem ? <p className="small muted">{problem}</p> : <p className="small muted">{hidden ? 'The text is hidden. Play it, see what you catch, then turn this off.' : 'Tap any word to see what it means.'}</p>}
+        {problem ? <p className="small muted">{problem}</p> : <p className="small muted">{hidden ? 'Listen first: play it and see what you catch. Then read along.' : 'Tap any word to see what it means.'}</p>}
         <div className={`dialogue${at !== null ? ' following' : ''}`} ref={lines}>
           {d.lines.map((l, i) => (
             <div className={`line${d.speakers.findIndex((s) => s.name === l.speaker) % 2 ? ' right' : ''}${at === i ? ' now' : ''}`} key={i}>
@@ -181,7 +191,11 @@ export function DialogueView({ d, onDone }: { d: Dialogue; onDone: (o: ContentOu
       </div>
       <Dock
         actions={
-          <button type="button" className="primary" onClick={() => (stopAll(), setStage('questions'))}>
+          hidden ? (
+            <button type="button" className="primary" onClick={() => setHidden(false)}>
+              Show the text
+            </button>
+          ) : <button type="button" className="primary" onClick={() => (stopAll(), onKeep?.({ questions: true, k: 0, right: 0 }), setStage('questions'))}>
             Answer questions
           </button>
         }
@@ -313,9 +327,9 @@ export function GrammarView({ g, onDone }: { g: GrammarPoint; onDone: () => void
   );
 }
 
-export function ReadingView({ r, onDone }: { r: Reading; onDone: (o: ContentOutcome) => void }) {
+export function ReadingView({ r, saved, onKeep, onDone }: { r: Reading; onDone: (o: ContentOutcome) => void } & Kept) {
   const [start] = useState(() => Date.now());
-  const [stage, setStage] = useState<'read' | 'questions'>('read');
+  const [stage, setStage] = useState<'read' | 'questions'>(saved?.questions ? 'questions' : 'read');
   const [gloss, setGloss] = useState(false);
   const text = (
     <LocalWords value={r.glossary}>
@@ -335,7 +349,7 @@ export function ReadingView({ r, onDone }: { r: Reading; onDone: (o: ContentOutc
           <summary>Read the text again</summary>
           {text}
         </details>
-        <Questions questions={r.questions} onDone={(s) => onDone({ score: s, durationMs: Date.now() - start, errorTags: [] })} />
+        <Questions questions={r.questions} saved={saved} onKeep={onKeep} onDone={(s) => onDone({ score: s, durationMs: Date.now() - start, errorTags: [] })} />
       </div>
     );
   return (
@@ -366,7 +380,7 @@ export function ReadingView({ r, onDone }: { r: Reading; onDone: (o: ContentOutc
       </div>
       <Dock
         actions={
-          <button type="button" className="primary" onClick={() => setStage('questions')}>
+          <button type="button" className="primary" onClick={() => (onKeep?.({ questions: true, k: 0, right: 0 }), setStage('questions'))}>
             Answer questions
           </button>
         }
@@ -375,17 +389,17 @@ export function ReadingView({ r, onDone }: { r: Reading; onDone: (o: ContentOutc
   );
 }
 
-export function WritingView({ w, onDone }: { w: WritingTask; onDone: (o: ContentOutcome) => void }) {
+export function WritingView({ w, level = 'A2', saved, onKeep, onDone }: { w: WritingTask; level?: string; onDone: (o: ContentOutcome) => void } & Kept) {
   const { adapters, notice, showPersian } = useApp();
   const [start] = useState(() => Date.now());
-  const [text, setText] = useState('');
+  const [text, setText] = useState(typeof saved?.text === 'string' ? saved.text : '');
   const [busy, setBusy] = useState(false);
   const [ev, setEv] = useState<WritingEvaluation | null>(null);
   const [showModel, setShowModel] = useState(false);
   const words = text.trim() ? text.trim().split(/\s+/).length : 0;
   const mark = async () => {
     setBusy(true);
-    const r = await adapters.llm.evaluateWriting({ task: w, text, learner: { level: 'A2', knownLemmas: [], showPersian } });
+    const r = await adapters.llm.evaluateWriting({ task: w, text, learner: { level, knownLemmas: [], showPersian } });
     if (adapters.llm.name === 'offline') notice('Writing was checked offline. Add an Anthropic key in Settings for full marking.');
     setEv(r);
     setBusy(false);
@@ -401,7 +415,7 @@ export function WritingView({ w, onDone }: { w: WritingTask; onDone: (o: Content
           <li key={i}>{c}</li>
         ))}
       </ul>
-      <textarea lang="nl" aria-label="Your text" value={text} disabled={!!ev} onChange={(e) => setText(e.target.value)} spellCheck={false} />
+      <textarea lang="nl" aria-label="Your text" value={text} disabled={!!ev} onChange={(e) => (setText(e.target.value), onKeep?.({ text: e.target.value.slice(0, 6000) }))} spellCheck={false} />
       <p className={`small ${words < w.minWords || words > w.maxWords ? 'muted' : ''}`}>
         {words} words (aim for {w.minWords} to {w.maxWords})
       </p>
@@ -465,27 +479,44 @@ export function WritingView({ w, onDone }: { w: WritingTask; onDone: (o: Content
 /** A role as written in the course, ready to stand in a sentence. */
 const bare = (role: string) => role.replace(/\.$/, '').replace(/^(You are|The|An?) /, (w) => (w === 'You are ' ? '' : w.toLowerCase()));
 
-export function RoleplayView({ rp, me = '', onDone }: { rp: Roleplay; /** The learner's name, for their portrait. */ me?: string; onDone: (o: ContentOutcome) => void }) {
+type Turn = { role: 'partner' | 'learner'; text: string; en?: string; correction?: RoleplayTurn['correction'] };
+interface KeptTalk {
+  history: Turn[];
+  goals: number[];
+  errors: string[];
+  done: boolean;
+}
+
+export function RoleplayView({ rp, level = 'A2', me = '', saved, onKeep, onDone }: { rp: Roleplay; level?: string; /** The learner's name, for their portrait. */ me?: string; onDone: (o: ContentOutcome) => void } & Kept) {
+  // Kept after each answer of the other part, so a conversation always resumes at your turn.
+  const kept = Array.isArray(saved?.history) ? (saved as unknown as KeptTalk) : null;
   const { adapters, showPersian } = useApp();
   const [start] = useState(() => Date.now());
-  const [history, setHistory] = useState<{ role: 'partner' | 'learner'; text: string; en?: string; correction?: RoleplayTurn['correction'] }[]>([]);
-  const [goals, setGoals] = useState<number[]>([]);
-  const [done, setDone] = useState(false);
+  const [history, setHistory] = useState<Turn[]>(kept?.history ?? []);
+  const [goals, setGoals] = useState<number[]>(kept?.goals ?? []);
+  const [done, setDone] = useState(kept?.done ?? false);
   const [input, setInput] = useState('');
   const [busy, setBusy] = useState(false);
   const [showEn, setShowEn] = useState(false);
-  const [errors, setErrors] = useState<string[]>([]);
+  const [errors, setErrors] = useState<string[]>(kept?.errors ?? []);
   const turnNo = history.filter((h) => h.role === 'learner').length;
   const scriptHint = rp.script[turnNo - (history.at(-1)?.role === 'partner' ? 0 : 1)]?.hintEn;
 
   const next = async (h: typeof history) => {
     setBusy(true);
-    const t = await adapters.llm.roleplayTurn({ roleplay: rp, history: h.map(({ role, text }) => ({ role, text })), learner: { level: 'A2', knownLemmas: [], showPersian } });
+    const t = await adapters.llm.roleplayTurn({ roleplay: rp, history: h.map(({ role, text }) => ({ role, text })), learner: { level, knownLemmas: [], showPersian } });
     const withCorrection = t.correction && h.length ? h.map((x, i) => (i === h.length - 1 ? { ...x, correction: t.correction } : x)) : h;
-    if (t.correction) setErrors((e) => [...e, t.correction!.tag]);
-    setHistory([...withCorrection, { role: 'partner', text: t.reply, en: t.replyEn }]);
-    setGoals(t.goalsMet);
-    setDone(t.done || withCorrection.filter((x) => x.role === 'learner').length >= 12);
+    const now: KeptTalk = {
+      history: [...withCorrection, { role: 'partner', text: t.reply, en: t.replyEn }],
+      goals: t.goalsMet,
+      errors: t.correction ? [...errors, t.correction.tag] : errors,
+      done: t.done || withCorrection.filter((x) => x.role === 'learner').length >= 12,
+    };
+    setErrors(now.errors);
+    setHistory(now.history);
+    setGoals(now.goals);
+    setDone(now.done);
+    onKeep?.({ ...now });
     setBusy(false);
     void adapters.tts.speak(t.reply).catch(() => {});
   };
