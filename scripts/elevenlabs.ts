@@ -1,4 +1,4 @@
-/** ElevenLabs calls for scripts/record-course.ts. The chosen voices are in VOICE_IDS in src/content/spoken.ts. */
+/** ElevenLabs calls for scripts/record-course.ts. The chosen voices are in VOICES in src/content/spoken.ts. */
 
 const API = 'https://api.elevenlabs.io/v1';
 /**

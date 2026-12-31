@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState } from 'react';
 import type { Dialogue, GrammarPoint, Reading, Roleplay, WritingTask } from '../../content/schema';
+import { rolePartner } from '../../content/spoken';
 import type { RoleplayTurn, WritingEvaluation } from '../../adapters/llm';
 import { totalScore } from '../../adapters/llm';
 import { PASS_MARK, RUBRIC_CRITERIA } from '../../adapters/rubric';
@@ -491,6 +492,7 @@ export function RoleplayView({ rp, level = 'A2', me = '', saved, onKeep, onDone 
   // Kept after each answer of the other part, so a conversation always resumes at your turn.
   const kept = Array.isArray(saved?.history) ? (saved as unknown as KeptTalk) : null;
   const { adapters, showPersian } = useApp();
+  const partner = rolePartner(rp);
   const [start] = useState(() => Date.now());
   const [history, setHistory] = useState<Turn[]>(kept?.history ?? []);
   const [goals, setGoals] = useState<number[]>(kept?.goals ?? []);
@@ -518,7 +520,7 @@ export function RoleplayView({ rp, level = 'A2', me = '', saved, onKeep, onDone 
     setDone(now.done);
     onKeep?.({ ...now });
     setBusy(false);
-    void adapters.tts.speak(t.reply).catch(() => {});
+    void adapters.tts.speak(t.reply, partner).catch(() => {});
   };
 
   const send = (text: string) => {
@@ -529,8 +531,6 @@ export function RoleplayView({ rp, level = 'A2', me = '', saved, onKeep, onDone 
     void next(h);
   };
 
-  const partner = /\b(woman|mrs|assistant|receptionist|neighbour|Marieke|Negar|Karin)\b/i.test(rp.partnerRole) ? 'female' : 'male';
-  const known = /Marieke|Negar|Ali|Daan|Karin/.exec(rp.partnerRole)?.[0] ?? rp.partnerRole;
   return (
     <div className="card play">
       <div className="play-body stack">
@@ -554,7 +554,7 @@ export function RoleplayView({ rp, level = 'A2', me = '', saved, onKeep, onDone 
             <div className="dialogue" aria-live="polite">
               {history.map((h, i) => (
                 <div key={i} className={`line${h.role === 'partner' ? '' : ' right'}`}>
-                  <Portrait name={h.role === 'partner' ? known : me} voice={partner} />
+                  <Portrait name={h.role === 'partner' ? partner.speaker : me} voice={partner.voice} />
                   <div className={`bubble ${h.role === 'partner' ? 'them' : 'me'}`}>
                     {h.role === 'partner' ? <Dutch text={h.text} /> : <span lang="nl">{h.text}</span>}
                     {showEn && h.en && <div className="en">{h.en}</div>}

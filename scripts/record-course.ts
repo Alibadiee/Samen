@@ -1,10 +1,10 @@
 /**
- * Records the course once with ElevenLabs, as MP3 files in public/audio. The voices are in VOICE_IDS in
+ * Records the course once with ElevenLabs, as MP3 files in public/audio. Who speaks with which voice is in
  * src/content/spoken.ts.
  *
  *   npm run audio:record -- --dry-run            what is still to be made, and what it costs (no key needed)
  *   npm run audio:record -- --samples            the same lines in the most used Dutch voices, in both models (audio-samples/)
- *   npm run audio:record -- --max-dollars 5      record until this much is spent, the most useful lines first
+ *   npm run audio:record -- --max-dollars 5      record until this much is spent, from the first unit on
  *   npm run audio:record                         record everything that is missing, then drop recordings no longer used
  *
  * Add `--model turbo` for the cheaper model. The key comes from ELEVENLABS_API_KEY. Leave it unset when a network secret
@@ -15,7 +15,7 @@ import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { PHRASES } from '../src/content/phrases';
 import type { Unit } from '../src/content/schema';
-import { cardLines, castVoice, recordingId, roleOf, spokenLines, VOICE_IDS, type Role, type SpokenLine } from '../src/content/spoken';
+import { cardLines, castVoice, recordingId, spokenLines, type SpokenLine } from '../src/content/spoken';
 import { unitFiles } from './content-node';
 import { ElevenLabs, MODELS, type Model } from './elevenlabs';
 
@@ -31,21 +31,22 @@ const LIMIT = 30;
 interface Job {
   id: string;
   text: string;
-  role: Role;
+  voice: string;
+  /** The unit it first comes up in. */
+  part: string;
 }
 
-/** Phrases and then the units in order, so a small budget covers what comes up first. Extra example sentences come last. */
+/** The everyday phrases and then unit by unit, so a small budget makes the first lessons complete. */
 function collect(units: Unit[]): Job[] {
   const jobs = new Map<string, Job>();
-  const extra = new Set([...PHRASES, ...units.flatMap((u) => u.lexicon)].flatMap((l) => (l.more ?? []).map((x) => x.nl)));
-  const all: SpokenLine[] = [...PHRASES.flatMap(cardLines), ...units.flatMap(spokenLines)];
-  const isExtra = (l: SpokenLine) => !l.speaker && extra.has(l.text);
-  for (const l of [...all.filter((x) => !isExtra(x)), ...all.filter(isExtra)]) {
-    const id = recordingId(l.text, castVoice(l.speaker, l.voice));
-    const same = jobs.get(id);
-    if (same && same.text !== l.text) throw new Error(`Two texts share the id ${id}`);
-    if (!same) jobs.set(id, { id, text: l.text, role: roleOf(l.speaker, l.voice) });
-  }
+  const parts: [string, SpokenLine[]][] = [['phrases', PHRASES.flatMap(cardLines)], ...units.map((u): [string, SpokenLine[]] => [u.id, spokenLines(u)])];
+  for (const [part, lines] of parts)
+    for (const l of lines) {
+      const id = recordingId(l);
+      const same = jobs.get(id);
+      if (same && same.text !== l.text) throw new Error(`Two texts share the id ${id}`);
+      if (!same) jobs.set(id, { id, text: l.text, voice: castVoice(l), part });
+    }
   return [...jobs.values()];
 }
 
@@ -96,10 +97,8 @@ async function main() {
   console.log(`${jobs.length} recordings, ${missing.length} still to make: ${chars.toLocaleString('en')} characters, $${cost(missing, 'v4').toFixed(2)} with v4 or $${cost(missing, 'turbo').toFixed(2)} with v4 Turbo, without tax.`);
   let spent = 0;
   const todo = budget === undefined ? [...missing] : missing.filter((j) => (spent += cost([j], model)) <= budget);
-  if (budget !== undefined) console.log(`$${budget} covers ${todo.length} of them with ${MODELS[model].id}.`);
+  if (budget !== undefined) console.log(`$${budget} covers ${todo.length} of them with ${MODELS[model].id}, up to ${todo.at(-1)?.part ?? 'none'}.`);
   if (flag('dry-run')) return;
-  const silent = [...new Set(todo.map((j) => j.role))].filter((r) => !VOICE_IDS[r]);
-  if (silent.length) throw new Error(`Choose a voice first for: ${silent.join(', ')} (VOICE_IDS in src/content/spoken.ts).`);
   if (budget === undefined && cost(todo, model) > LIMIT) throw new Error(`That costs more than $${LIMIT}. Pass --max-dollars to allow it.`);
 
   const complete = todo.length === missing.length;
@@ -110,7 +109,7 @@ async function main() {
     Array.from({ length: 3 }, async () => {
       for (let j = todo.shift(); j && !failure; j = todo.shift()) {
         try {
-          const audio = await eleven.synthesize(j.text, VOICE_IDS[j.role], model);
+          const audio = await eleven.synthesize(j.text, j.voice, model);
           mkdirSync(dirname(fileOf(j.id)), { recursive: true });
           // Written under another name first, so a stopped run never leaves half a recording.
           writeFileSync(`${fileOf(j.id)}.part`, audio);

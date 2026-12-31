@@ -1,5 +1,5 @@
 import { useEffect, useMemo, useRef, useState, type ReactNode } from 'react';
-import { lemmaLabel } from '../../content/spoken';
+import { lemmaLabel, rolePartner } from '../../content/spoken';
 import { checkAnswer, goodEnough, type CheckResult } from '../../learn/checker';
 import { compareCards, COOP_INFO, COOP_MODES, CoopChannel, makeCoopSet, scoreCoop, type CardItem, type CoopAnswer, type CoopItem, type CoopMeta, type CoopMode, type CoopProgress, type CoopSet } from '../../learn/coop';
 import { reach } from '../../account/street';
@@ -432,7 +432,7 @@ function RoleplayTogether({ set, players, onFinish }: OneDeviceProps) {
         <strong>{partner.name}</strong> plays: {rp.partnerRole}. <strong>{learner.name}</strong> plays: {rp.learnerRole}.
       </p>
       <div className="bubble them">
-        <strong>{partner.name} says:</strong> <span lang="nl">{s.partner}</span> <Speak text={s.partner} label="" />
+        <strong>{partner.name} says:</strong> <span lang="nl">{s.partner}</span> <Speak text={s.partner} {...rolePartner(rp)} label="" />
       </div>
       <p className="small">
         {learner.name}, answer aloud. Idea: {s.hintEn}

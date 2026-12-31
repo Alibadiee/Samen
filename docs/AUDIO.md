@@ -16,17 +16,20 @@ costs nothing. The whole course is about 242,000 characters, two example sentenc
 | `v4` (most expressive) | $0.08 | about $19.40 |
 | `turbo` (v4 Turbo) | $0.04 | about $9.70 |
 
-`--max-dollars 5` records the most useful lines first (phrases, words with their first sentence, lessons, unit by unit) and
-stops there; the next run carries on. The extra example sentences come last.
+`--max-dollars 5` records the everyday phrases and then unit by unit, says up to which unit the money goes, and stops
+there; the next run carries on. Lines without a recording keep the browser voice.
+
+## Who sounds like whom
+Seven Dutch voices take turns, for variety. A loose line (a word, an example, an exercise) gets one of them by its text, so
+it sounds the same on every screen. Negar, Marieke, Ali and Daan each keep one voice, and everyone else in a conversation
+has a voice that none of them has. It is all in `castVoice` in `src/content/spoken.ts`.
 
 ## Making the recordings
 1. Add credits in ElevenLabs under **Subscription** > **ElevenAPI**, and make a key under **Developers** > **API Keys**
    with a credit limit. Never commit the key, and never paste it in a chat.
 2. The key is read from `ELEVENLABS_API_KEY`. In a Claude cloud environment, save it as a network secret for
    `api.elevenlabs.io` with the header `xi-api-key` instead, and run with `NODE_USE_ENV_PROXY=1`.
-3. `npm run audio:record -- --samples` makes samples of the most used Dutch voices, in both models, in `audio-samples/`.
-4. Put the chosen voice ids in `VOICE_IDS` in `src/content/spoken.ts`. Recording refuses to start before that.
-5. `npm run audio:record -- --dry-run` shows what is missing and the price; without `--dry-run` it records. Add
+3. `npm run audio:record -- --dry-run` shows what is missing and the price; without `--dry-run` it records. Add
    `--model turbo` for the cheaper model. Then commit `public/audio`.
 
 Native Dutch voices come from the Voice Library, which ElevenLabs does not open to its free plan through the API. Whether
@@ -35,7 +38,8 @@ added credits lift that is not documented; if not, one month of the Starter plan
 The run can be stopped and repeated: it makes only what is missing, and removes recordings no longer used.
 
 ## Changing things
-- **Who sounds like whom:** `VOICE_IDS` in `src/content/spoken.ts`.
+- **Other voices:** `npm run audio:record -- --samples` makes samples of the most used Dutch voices, in both models, in
+  `audio-samples/`. Put the ids in `VOICES` in `src/content/spoken.ts` and record again.
 - **What is spoken:** `spokenLines` in the same file. If a screen says something new, add it there.
 - **Course text changed:** run `npm run audio:record` again. A recording's name comes from its text and voice, so a
   changed sentence never plays old audio.
