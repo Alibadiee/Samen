@@ -13,6 +13,7 @@ Last updated: 2026-12-21 (all four milestones built; see [READINESS.md](READINES
   partners, games without codes. Off until the two public build values are set.
 - 2026-12-30, the one-hour evening (ADR 0012): blocks on a clock, resume anywhere, lesson parts, half-lit windows, speaking parts, ten minutes for two; no codes in view for accounts.
 - 2026-12-31, flashcards (ADR 0013): new words as cards to swipe, everyday phrases, two more examples a word, stars, small slips accepted, flashcards for two; voices only from ElevenLabs, not recorded yet.
+- 2026-12-31, characters (ADR 0014): eight animated stories, lesson conversations acted out, a character beside the flashcards, mouths in step with the voice.
 - Waiting on Ali: create the Supabase project (docs/SUPABASE-SETUP.md) and choose hosting (docs/SETUP.md, Cloudflare Pages recommended).
 
 ## How to run
@@ -32,6 +33,7 @@ npm run docs:schemas     # regenerate docs/SCHEMAS.md after changing src/core/ev
 | --- | --- |
 | `content/units/u01.json … u32.json` | The course. Schema in `src/content/schema.ts`, validated by `content:check` and tests |
 | `content/phrases.json` | Everyday phrases by theme, taught three an evening |
+| `content/stories.json` | The animated stories, with stage directions. Schema in `src/content/stories.ts` |
 | `src/core/` | Events and schemas (`events.ts`, start here), HLC, merge, conflict registers, fold to state, backups, migrations |
 | `src/store/` | IndexedDB (Dexie), device identity, sequence counter |
 | `src/sync/` | Sync engine, `supabaseRelay.ts` (client), fake relay; `supabase/setup.sql` is the database setup |
@@ -40,11 +42,12 @@ npm run docs:schemas     # regenerate docs/SCHEMAS.md after changing src/core/ev
 | `src/adapters/` | Claude (`anthropicLlm.ts`), offline LLM, speech (Web Speech, Azure, OpenAI), key store, registry |
 | `src/app/` | `service.ts` (data and sync API), `learning.ts` (learning API), `tabLock.ts` (one tab at a time) |
 | `src/ui/` | `App.tsx` shell and nav, `screens/`, `players/` (exercises, word cards, content views), `components/`, `street/` (drawn houses, riders, faces; the state behind them is `src/learn/street.ts`) |
+| `src/ui/cast/` | The characters: people, places and things on the stage, mouths (`live.ts`, `mouth.ts`), who does what in a line (`act.ts`) |
 | `tests/` | Vitest suites; `tests/sync/supabaseHarness.ts` runs the real `setup.sql` in PGlite as the `anon` role |
 | `e2e/` | Playwright specs; `e2e/fixtures.ts` routes the Supabase URL to the harness so two browser contexts sync for real |
 
 ## Decisions
-`docs/adr/` 0001 to 0013. The ones to read first: event log (0002), sync without sign-in (0003, transport in 0008), adapters and
+`docs/adr/` 0001 to 0014. The ones to read first: event log (0002), sync without sign-in (0003, transport in 0008), adapters and
 model routing (0005), one tab and offline (0007).
 
 ## Things that are easy to get wrong

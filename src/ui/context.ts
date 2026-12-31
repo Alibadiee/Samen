@@ -15,6 +15,7 @@ export type Route =
   | { name: 'words' }
   | { name: 'trouble' }
   | { name: 'saved' }
+  | { name: 'stories'; /** The story to play; without it, all of them. */ id?: string }
   | { name: 'settings' };
 
 export interface AppCtx {

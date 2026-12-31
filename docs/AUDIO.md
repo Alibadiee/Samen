@@ -16,7 +16,7 @@ costs nothing. The whole course is about 242,000 characters, two example sentenc
 | `v4` (most expressive) | $0.08 | about $19.40 |
 | `turbo` (v4 Turbo) | $0.04 | about $9.70 |
 
-`--max-dollars 5` records the everyday phrases and then unit by unit, says up to which unit the money goes, and stops
+`--max-dollars 5` records the everyday phrases, the little stories and then unit by unit, says up to which unit the money goes, and stops
 there; the next run carries on. Lines without a recording keep the browser voice.
 
 ## Who sounds like whom

@@ -99,3 +99,26 @@ test('works offline after the first visit (installable app with an offline cache
   const manifest = await page.evaluate(async () => (await fetch('/manifest.webmanifest')).json());
   expect(manifest.short_name).toBe('Samen');
 });
+
+test('a little story: the characters act it out line by line, then questions and XP', async ({ page }) => {
+  const errors = watchErrors(page);
+  await addLearner(page, 'Ali');
+  await page.getByRole('button', { name: 'Watch the story' }).click();
+  await page.getByRole('button', { name: 'Play the story' }).click();
+  await expect(page.locator('.says')).toContainText('Hoi Marieke! Wat doe jij hier?');
+  // The word that is said is marked, and the speaker talks.
+  await expect(page.locator('.says .sounds')).toBeVisible();
+  await expect(page.locator('.person.talking')).toHaveCount(1);
+  for (let i = 1; i < 11; i++) await page.getByRole('button', { name: 'Next line' }).click();
+  await expect(page.locator('.says')).toContainText('En hij zegt niet eens dank je wel!');
+  await page.getByRole('button', { name: 'Answer questions' }).click();
+  for (const a of ['Syrup waffles', 'You take it', 'The gull']) {
+    await page.getByRole('radio', { name: a }).click();
+    await page.getByRole('button', { name: 'Check' }).click();
+    await page.getByRole('button', { name: 'Continue' }).click();
+  }
+  await page.getByRole('button', { name: 'All stories' }).click();
+  await expect(page.getByText('Watched')).toHaveCount(1);
+  await expect(page.getByText('Ali · 5 XP')).toBeVisible();
+  expect(errors).toEqual([]);
+});

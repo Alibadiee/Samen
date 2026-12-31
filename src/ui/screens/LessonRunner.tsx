@@ -7,6 +7,7 @@ import { PASS_SCORE } from '../../learn/readiness';
 import { ProgressBar } from '../components/bits';
 import { useApp } from '../context';
 import { Dock } from '../components/Dock';
+import { byPhone, placeOfUnit } from '../cast/places';
 import { DialogueView, GrammarView, ReadingView, RoleplayView, WritingView, type ContentOutcome } from '../players/ContentViews';
 import { readPlace, savePlace, type Inner } from '../lessonPlace';
 import { playSound } from '../sound';
@@ -225,7 +226,7 @@ export function LessonRunner({ unitId, lessonId, evening }: { unitId: string; le
       </div>
       <div key={`${step.id}-${i}`} className="step">
         {step.kind === 'exercise' && <ExercisePlayer exercise={step.exercise} grammar={grammarFor(step.exercise.tags)} level={unit.level} test={isTest} onDone={(o) => void onExercise(step, o)} />}
-        {step.kind === 'dialogue' && <DialogueView d={unit.dialogue} saved={inner} onKeep={keepInner} onDone={(o) => void onContent(step, 'listening', [], o)} />}
+        {step.kind === 'dialogue' && <DialogueView d={unit.dialogue} scene={{ place: placeOfUnit(unit.number), phone: byPhone(unit.number) }} saved={inner} onKeep={keepInner} onDone={(o) => void onContent(step, 'listening', [], o)} />}
         {step.kind === 'grammar' && <GrammarView g={unit.grammar.find((g) => g.id === step.id)!} onDone={() => claim() && void advance(null)} />}
         {step.kind === 'reading' && <ReadingView r={unit.readings.find((r) => r.id === step.id)!} saved={inner} onKeep={keepInner} onDone={(o) => void onContent(step, 'reading', [], o)} />}
         {step.kind === 'writing' && writingTask && <WritingView w={writingTask} level={unit.level} saved={inner} onKeep={keepInner} onDone={(o) => void onContent(step, 'writing', writingTask.targetTags, o)} />}

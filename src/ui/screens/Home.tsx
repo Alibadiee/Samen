@@ -15,6 +15,8 @@ import { useFriends } from '../useFriends';
 import { useOpenGame } from '../useOpenGame';
 import { useLive } from '../useService';
 import { ConflictCenter } from './ConflictCenter';
+import { nextStory } from '../watched';
+import { StoryPicture } from './Stories';
 import { lessonSteps } from '../../learn/lesson';
 import { savedLabel, statusLabel } from './SyncSettings';
 
@@ -25,6 +27,7 @@ const plural = (n: number, one: string) => `${n} ${one}${n === 1 ? '' : 's'}`;
 export function Home() {
   const { learning, profileId, go, service, onSignIn } = useApp();
   const [now] = useState(() => new Date());
+  const [story] = useState(() => nextStory(profileId));
   const tz = -now.getTimezoneOffset();
   const today = localDay(now.getTime(), tz);
   useEffect(() => void learning.awardXp(profileId, takeOwed(profileId), 'Evening practice'), [learning, profileId]);
@@ -205,6 +208,24 @@ export function Home() {
               Practise {plural(tonight.leeches.length, 'trouble word')}
             </button>
           )}
+        </div>
+
+        <div className="card story-tonight">
+          <StoryPicture story={story} />
+          <div>
+            <h2>A little story</h2>
+            <p>
+              <strong lang="nl">{story.title}</strong>. {story.setting}
+            </p>
+            <div className="row">
+              <button type="button" className="say" onClick={() => go({ name: 'stories', id: story.id })}>
+                Watch the story
+              </button>
+              <button type="button" className="ghost" onClick={() => go({ name: 'stories' })}>
+                All stories
+              </button>
+            </div>
+          </div>
         </div>
 
         <div className="us">

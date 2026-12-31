@@ -1,36 +1,6 @@
-/** Drawn faces for the people in the course. Anyone not listed gets a look based on their name. */
+import { lookOf } from '../cast/look';
 
-interface Look {
-  bg: string;
-  skin: string;
-  hair: string;
-  style: 'short' | 'long' | 'bob' | 'bun' | 'bald';
-  top: string;
-  glasses?: boolean;
-  beard?: boolean;
-}
-
-const CAST: Record<string, Look> = {
-  Negar: { bg: '#fde6ea', skin: '#e9b48f', hair: '#2a1d1a', style: 'long', top: '#2f8a6f' },
-  Ali: { bg: '#e4f0f8', skin: '#dba27c', hair: '#2a1d1a', style: 'short', top: '#c94a34', beard: true },
-  Marieke: { bg: '#fff2cc', skin: '#f1bf9f', hair: '#e9e6e1', style: 'bob', top: '#2f6f73', glasses: true },
-  Daan: { bg: '#e3f1e6', skin: '#f3c7a6', hair: '#d9a441', style: 'short', top: '#1f4fa3' },
-  'Dokter Jansen': { bg: '#e4f0f8', skin: '#f0bd9c', hair: '#8c8c8c', style: 'bald', top: '#ffffff', glasses: true },
-  'De Vries': { bg: '#fde6ea', skin: '#f3c7a6', hair: '#7a4a2a', style: 'bun', top: '#46507a' },
-  Karin: { bg: '#e3f1e6', skin: '#8d5a3b', hair: '#1d1512', style: 'bun', top: '#d98a3d' },
-};
-const HAIR = ['#2a1d1a', '#7a4a2a', '#d9a441', '#a3512b'];
-const SKIN = ['#f3c7a6', '#e9b48f', '#b97a52', '#8d5a3b'];
-const TOP = ['#1f4fa3', '#7a2f3b', '#2f6f73', '#46507a'];
-const BG = ['#e4f0f8', '#fde6ea', '#fff2cc', '#e3f1e6'];
-
-function lookOf(name: string, voice?: 'female' | 'male'): Look {
-  if (CAST[name]) return CAST[name];
-  let n = 0;
-  for (const c of name) n = (n * 31 + c.charCodeAt(0)) >>> 0;
-  return { bg: BG[n % 4]!, skin: SKIN[(n >> 2) % 4]!, hair: HAIR[(n >> 4) % 4]!, style: voice === 'male' ? 'short' : n % 2 ? 'bob' : 'long', top: TOP[(n >> 6) % 4]! };
-}
-
+/** A drawn face in a circle. */
 export function Portrait({ name, voice, size = 44 }: { name: string; voice?: 'female' | 'male'; size?: number }) {
   const l = lookOf(name, voice);
   return (

@@ -1,4 +1,4 @@
-import { useEffect, useState } from 'react';
+import { createContext, useContext, useEffect, useState } from 'react';
 import type { CheckIssue } from '../../learn/checker';
 import { useApp } from '../context';
 
@@ -24,11 +24,15 @@ export function XpBurst({ amount, onDone }: { amount: number; onDone: () => void
   );
 }
 
+/** The voice of the character beside a flashcard, for everything on that card. */
+export const CardVoice = createContext<'female' | 'male' | undefined>(undefined);
+
 /** A small round button that says a line, for places with several of them. */
 export function Listen({ text }: { text: string }) {
   const { adapters } = useApp();
+  const voice = useContext(CardVoice);
   return (
-    <button type="button" className="listen" aria-label={`Listen: ${text}`} onClick={() => void adapters.tts.speak(text).catch(() => {})}>
+    <button type="button" className="listen" aria-label={`Listen: ${text}`} onClick={() => void adapters.tts.speak(text, { voice }).catch(() => {})}>
       <SoundIcon />
     </button>
   );
@@ -43,13 +47,14 @@ const SoundIcon = () => (
 /** Play Dutch text aloud. Shows the text as a fallback when no voice is available. */
 export function Speak({ big = false, text, voice, speaker, label = 'Listen', autoPlay = false, showTextOnFail = true, onPlay }: { text: string; /** A large round button, for tasks that are about listening. */ big?: boolean; voice?: 'female' | 'male'; speaker?: string; label?: string; autoPlay?: boolean; showTextOnFail?: boolean; onPlay?: () => void }) {
   const { adapters } = useApp();
+  const cardVoice = useContext(CardVoice);
   const [failed, setFailed] = useState<string | null>(null);
   const [playing, setPlaying] = useState(false);
   const play = async (rate: number) => {
     onPlay?.();
     setPlaying(true);
     try {
-      await adapters.tts.speak(text, { voice, rate, speaker });
+      await adapters.tts.speak(text, { voice: voice ?? cardVoice, rate, speaker });
       setFailed(null);
     } catch (e) {
       setFailed((e as Error).message);

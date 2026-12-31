@@ -18,6 +18,8 @@ import { WordCard } from '../players/WordCard';
 import { playSound } from '../sound';
 import { Arrival } from '../street/Finish';
 import { usePracticeTime } from '../usePracticeTime';
+import { StoryPlayer } from '../players/StoryPlayer';
+import { nextStory } from '../watched';
 import { useLive } from '../useService';
 import { LessonRunner } from './LessonRunner';
 import { PlayAfter } from './PlayAfter';
@@ -364,12 +366,16 @@ function ItemView({ item, next, onMet }: { item: Item; next: Next; /** A new wor
 const PAUSES = ['Stand up and stretch.', 'Get a glass of water.', 'Look out of the window for a moment.', 'Tell each other one new word.'];
 
 function Break({ top, onDone }: { top: ReactNode; onDone: () => void }) {
+  const { profileId } = useApp();
+  const [story] = useState(() => nextStory(profileId));
+  const [watching, setWatching] = useState(false);
   const [tip] = useState(() => PAUSES[new Date().getDate() % PAUSES.length]);
   const [left, setLeft] = useState(120);
   useEffect(() => {
     const t = setInterval(() => setLeft((s) => Math.max(0, s - 1)), 1000);
     return () => clearInterval(t);
   }, []);
+  if (watching) return <StoryPlayer story={story} onClose={() => setWatching(false)} onDone={onDone} doneLabel="Carry on" />;
   return (
     <section className="stack runner">
       {top}
@@ -383,6 +389,9 @@ function Break({ top, onDone }: { top: ReactNode; onDone: () => void }) {
         </div>
         <div className="dock">
           <div className="dock-actions">
+            <button type="button" onClick={() => setWatching(true)}>
+              Watch a little story
+            </button>
             <button type="button" className="primary" autoFocus onClick={onDone}>
               Carry on
             </button>

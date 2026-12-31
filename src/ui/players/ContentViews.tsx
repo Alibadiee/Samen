@@ -1,9 +1,13 @@
-import { useEffect, useRef, useState } from 'react';
+import { useEffect, useMemo, useRef, useState } from 'react';
 import type { Dialogue, GrammarPoint, Reading, Roleplay, WritingTask } from '../../content/schema';
 import { rolePartner } from '../../content/spoken';
 import type { RoleplayTurn, WritingEvaluation } from '../../adapters/llm';
 import { totalScore } from '../../adapters/llm';
 import { PASS_MARK, RUBRIC_CRITERIA } from '../../adapters/rubric';
+import type { Place } from '../../content/stories';
+import { stageAt } from '../cast/act';
+import { useSpeaking } from '../cast/live';
+import { Stage } from '../cast/Stage';
 import { playSound } from '../sound';
 import { Dock } from '../components/Dock';
 import { Dutch, LocalWords } from '../components/Dutch';
@@ -29,7 +33,7 @@ const keptNumber = (v: unknown, max: number) => (typeof v === 'number' && Number
 type Question = { id: string; question: string; options: string[]; correct: number };
 
 /** Questions about a dialogue or reading, one at a time. */
-function Questions({ questions, saved, onKeep, onDone }: { questions: Question[]; onDone: (score: number) => void } & Kept) {
+export function Questions({ questions, saved, onKeep, onDone }: { questions: Question[]; onDone: (score: number) => void } & Kept) {
   const [k, setK] = useState(() => keptNumber(saved?.k, questions.length - 1));
   const [right, setRight] = useState(() => keptNumber(saved?.right, keptNumber(saved?.k, questions.length - 1)));
   const [picked, setPicked] = useState<number | null>(null);
@@ -101,7 +105,7 @@ function Questions({ questions, saved, onKeep, onDone }: { questions: Question[]
   );
 }
 
-export function DialogueView({ d, saved, onKeep, onDone }: { d: Dialogue; onDone: (o: ContentOutcome) => void } & Kept) {
+export function DialogueView({ d, scene, saved, onKeep, onDone }: { d: Dialogue; /** Where the characters act it out. */ scene?: { place: Place; phone?: boolean }; onDone: (o: ContentOutcome) => void } & Kept) {
   const { adapters } = useApp();
   const [start] = useState(() => Date.now());
   const [showEn, setShowEn] = useState(false);
@@ -123,6 +127,13 @@ export function DialogueView({ d, saved, onKeep, onDone }: { d: Dialogue; onDone
     },
     [tts],
   );
+  const speaking = useSpeaking();
+  const voices = useMemo(() => Object.fromEntries(d.speakers.map((s) => [s.name, s.voice])), [d]);
+  const cast = useMemo(() => {
+    const spots = d.speakers.length === 2 ? [180, 460] : [120, 320, 520];
+    const start = Object.fromEntries(d.speakers.map((s, i) => [s.name, { x: spots[i]!, ...(scene?.phone && { hold: 'phone' as const }) }]));
+    return stageAt({ start, lines: d.lines }, at ?? -1);
+  }, [d, at, scene?.phone]);
   const lines = useRef<HTMLDivElement>(null);
   const playAll = async () => {
     const mine = ++run.current;
@@ -164,6 +175,11 @@ export function DialogueView({ d, saved, onKeep, onDone }: { d: Dialogue; onDone
           <h2>{d.title}</h2>
           <p className="muted">{d.setting}</p>
         </div>
+        {scene && (
+          <div className="act">
+            <Stage place={scene.place} cast={cast} voices={voices} line={speaking} label={`${d.speakers.map((s) => s.name).join(', ')} talking`} />
+          </div>
+        )}
         <div className="row">
           <button type="button" onClick={() => (playing ? stopAll() : void playAll())}>
             {playing ? 'Stop' : 'Play the conversation'}

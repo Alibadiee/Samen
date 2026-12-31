@@ -4,8 +4,10 @@ import { lemmaLabel } from '../../content/spoken';
 import { Dock } from '../components/Dock';
 import { Dutch } from '../components/Dutch';
 import { Lemma } from '../components/Lemma';
-import { Speak } from '../components/bits';
+import { CardVoice, Speak } from '../components/bits';
 import { Star } from '../components/Star';
+import { Teacher, teacherFor } from '../cast/Teacher';
+import { useApp } from '../context';
 import { FlipCard } from './FlipCard';
 import { WordBack } from './WordCard';
 
@@ -20,6 +22,7 @@ export interface DeckCard {
  * press takes you to the next card. "Show again" puts a card at the end of the pile.
  */
 export function Deck({ cards, badge, onPassed, onDone }: { cards: DeckCard[]; badge: (l: LexemeEntry) => string; /** Once for each card, when it leaves the pile. */ onPassed?: (id: string, again: boolean, ms: number) => void; onDone: () => void }) {
+  const { adapters } = useApp();
   const [pile, setPile] = useState(() => cards.map((_, i) => i));
   const [k, setK] = useState(0);
   const [flipped, setFlipped] = useState(false);
@@ -56,9 +59,13 @@ export function Deck({ cards, badge, onPassed, onDone }: { cards: DeckCard[]; ba
   if (!card) return null;
   const { lexeme: l, id } = card;
   const left = pile.length - k;
+  const face = teacherFor(adapters.tts, lemmaLabel(l));
   return (
     <div className="card play">
       <div className="play-body deck">
+        <CardVoice value={face.gender}>
+            <div className="teach">
+              <Teacher tts={adapters.tts} face={face} word={lemmaLabel(l)} doing={flipped ? 'explain' : 'meet'} />
         <div className="table" data-left={Math.min(3, left)}>
           <FlipCard
             key={k}
@@ -81,6 +88,8 @@ export function Deck({ cards, badge, onPassed, onDone }: { cards: DeckCard[]; ba
             back={<WordBack l={l} />}
           />
         </div>
+            </div>
+        </CardVoice>
         <p className="small muted center deck-help">
           {left === 1 ? 'Last card' : `${left} cards`}. Tap to turn. Swipe right or up for the next one, left to see it again.
         </p>
