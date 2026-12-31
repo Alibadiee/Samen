@@ -111,6 +111,11 @@ export class Learning {
     return { xp, passedUnit, newlyLit: !isTest && score >= PASS_SCORE && !before?.lit };
   }
 
+  /** Save a word or phrase to the learner's own list, or take it off. */
+  async star(profileId: string, item: string, on: boolean): Promise<void> {
+    await this.service.store.record((f) => [f.create(profileId, 'starred', { item, on })]);
+  }
+
   async awardXp(profileId: string, amount: number, reason: string): Promise<void> {
     if (amount <= 0) return;
     await this.service.store.record((f) => [f.create(profileId, 'xpAwarded', { amount: Math.min(10_000, Math.round(amount)), reason })]);

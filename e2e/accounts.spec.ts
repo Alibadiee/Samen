@@ -155,19 +155,19 @@ test('invite by link, share the street, and play without codes, live and later',
   await expect(a.page.getByText(/sees your game when they open Samen/)).toBeVisible();
   // The invitation also reaches her outside the play screen.
   await n.page.getByRole('button', { name: 'Words' }).click();
-  await expect(n.page.getByText('Ali wants to play Word duel')).toBeVisible({ timeout: 20_000 });
+  await expect(n.page.getByText('Ali wants to play Flashcards for two')).toBeVisible({ timeout: 20_000 });
   await shot(n.page, 'invite-phone');
   await n.page.getByRole('button', { name: 'Later' }).click();
-  await expect(n.page.getByText('Ali wants to play Word duel')).toBeHidden();
+  await expect(n.page.getByText('Ali wants to play Flashcards for two')).toBeHidden();
   await n.page.getByRole('button', { name: 'Tonight' }).click();
   await n.page.getByRole('button', { name: 'Join Ali' }).click();
   await expect(a.page.getByText(/Negar 0\/10/)).toBeVisible({ timeout: 15_000 });
 
   const playAll = async (page: Page) => {
     for (let i = 0; i < 10; i++) {
-      await page.getByRole('textbox').fill('weet ik niet');
-      await page.getByRole('button', { name: /Check/ }).click();
-      await page.getByRole('button', { name: /Next|Continue/ }).click();
+      await expect(page.getByText(new RegExp(`^(You ${i}/10|${i + 1} / 10)`))).toBeVisible();
+      await page.getByRole('button', { name: 'Turn over' }).click();
+      await page.getByRole('button', { name: 'Not yet' }).click();
     }
   };
   // Ali finishes and leaves; Negar finishes later; both have the game.

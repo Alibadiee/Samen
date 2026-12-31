@@ -49,7 +49,17 @@
    "example": {
     "nl": "In de ochtend drink ik thee.",
     "en": "In the morning I drink tea."
-   }
+   },
+   "more": [
+    {
+     "nl": "Ik douche elke ochtend.",
+     "en": "I shower every morning."
+    },
+    {
+     "nl": "Ik sta elke ochtend om zeven uur op.",
+     "en": "I get up every morning at seven."
+    }
+   ]
   },
   {
    "id": "l-middag",
@@ -62,7 +72,17 @@
    "example": {
     "nl": "In de middag werk ik thuis.",
     "en": "In the afternoon I work from home."
-   }
+   },
+   "more": [
+    {
+     "nl": "'s Middags drink ik thee.",
+     "en": "In the afternoon I drink tea."
+    },
+    {
+     "nl": "Vanmiddag heb ik vrij.",
+     "en": "I am off this afternoon."
+    }
+   ]
   },
   {
    "id": "l-avond",
@@ -75,7 +95,17 @@
    "example": {
     "nl": "In de avond leren we Nederlands.",
     "en": "In the evening we study Dutch."
-   }
+   },
+   "more": [
+    {
+     "nl": "'s Avonds koken we samen.",
+     "en": "In the evening we cook together."
+    },
+    {
+     "nl": "Tot ziens en een fijne avond!",
+     "en": "Goodbye and have a nice evening!"
+    }
+   ]
   },
   {
    "id": "l-nacht",
@@ -88,7 +118,17 @@
    "example": {
     "nl": "Ik werk niet in de nacht.",
     "en": "I do not work at night."
-   }
+   },
+   "more": [
+    {
+     "nl": "Ik slaap zeven uur per nacht.",
+     "en": "I sleep seven hours a night."
+    },
+    {
+     "nl": "Hij werkt in de nacht.",
+     "en": "He works at night."
+    }
+   ]
   },
   {
    "id": "l-klok",
@@ -101,7 +141,17 @@
    "example": {
     "nl": "De klok loopt goed.",
     "en": "The clock is right."
-   }
+   },
+   "more": [
+    {
+     "nl": "De klok hangt aan de muur.",
+     "en": "The clock hangs on the wall."
+    },
+    {
+     "nl": "Kijk even op de klok.",
+     "en": "Have a look at the clock."
+    }
+   ]
   },
   {
    "id": "l-wekker",
@@ -114,7 +164,17 @@
    "example": {
     "nl": "Mijn wekker gaat om zeven uur.",
     "en": "My alarm goes off at seven."
-   }
+   },
+   "more": [
+    {
+     "nl": "Ik zet de wekker op zeven uur.",
+     "en": "I set the alarm for seven o'clock."
+    },
+    {
+     "nl": "Hoor je de wekker niet?",
+     "en": "Don't you hear the alarm?"
+    }
+   ]
   },
   {
    "id": "l-kwartier",
@@ -127,7 +187,17 @@
    "example": {
     "nl": "Het is een kwartier fietsen.",
     "en": "It is a quarter of an hour by bike."
-   }
+   },
+   "more": [
+    {
+     "nl": "Ik ben er over een kwartier.",
+     "en": "I will be there in a quarter of an hour."
+    },
+    {
+     "nl": "De pauze duurt een kwartier.",
+     "en": "The break lasts fifteen minutes."
+    }
+   ]
   },
   {
    "id": "l-ontbijt",
@@ -140,7 +210,17 @@
    "example": {
     "nl": "Het ontbijt staat op tafel.",
     "en": "Breakfast is on the table."
-   }
+   },
+   "more": [
+    {
+     "nl": "Daarna ontbijt ik.",
+     "en": "After that I have breakfast."
+    },
+    {
+     "nl": "Ik ontbijt altijd thuis.",
+     "en": "I always have breakfast at home."
+    }
+   ]
   },
   {
    "id": "l-lunch",
@@ -153,7 +233,17 @@
    "example": {
     "nl": "De lunch is om half een.",
     "en": "Lunch is at half past twelve."
-   }
+   },
+   "more": [
+    {
+     "nl": "Ik lunch met mijn collega.",
+     "en": "I have lunch with my colleague."
+    },
+    {
+     "nl": "Wat eet je bij de lunch?",
+     "en": "What do you eat for lunch?"
+    }
+   ]
   },
   {
    "id": "l-avondeten",
@@ -165,7 +255,17 @@
    "example": {
     "nl": "Het avondeten is klaar.",
     "en": "Dinner is ready."
-   }
+   },
+   "more": [
+    {
+     "nl": "Wat doe je na het avondeten?",
+     "en": "What do you do after dinner?"
+    },
+    {
+     "nl": "Na het avondeten kijken we tv.",
+     "en": "After dinner we watch TV."
+    }
+   ]
   },
   {
    "id": "l-douche",
@@ -178,7 +278,17 @@
    "example": {
     "nl": "Ik neem een warme douche.",
     "en": "I take a warm shower."
-   }
+   },
+   "more": [
+    {
+     "nl": "Ik douche elke ochtend.",
+     "en": "I shower every morning."
+    },
+    {
+     "nl": "Daarna neem ik een douche.",
+     "en": "After that I take a shower."
+    }
+   ]
   },
   {
    "id": "l-fiets",
@@ -191,7 +301,17 @@
    "example": {
     "nl": "Ik ga op de fiets naar mijn werk.",
     "en": "I go to work by bike."
-   }
+   },
+   "more": [
+    {
+     "nl": "Meestal ga ik op de fiets.",
+     "en": "Usually I go by bike."
+    },
+    {
+     "nl": "Op de fiets. Ik vertrek om kwart over acht.",
+     "en": "By bike. I leave at quarter past eight."
+    }
+   ]
   },
   {
    "id": "l-bus",
@@ -204,7 +324,17 @@
    "example": {
     "nl": "De bus vertrekt om acht uur.",
     "en": "The bus leaves at eight."
-   }
+   },
+   "more": [
+    {
+     "nl": "Meestal ga ik met de bus.",
+     "en": "I usually go by bus."
+    },
+    {
+     "nl": "De bus komt over vijf minuten.",
+     "en": "The bus is coming in five minutes."
+    }
+   ]
   },
   {
    "id": "l-pauze",
@@ -217,7 +347,17 @@
    "example": {
     "nl": "We hebben om tien uur pauze.",
     "en": "We have a break at ten."
-   }
+   },
+   "more": [
+    {
+     "nl": "Dan slaap jij te weinig! Kom, de pauze is voorbij.",
+     "en": "Then you sleep too little! Come on, the break is over."
+    },
+    {
+     "nl": "Hoe laat heb jij pauze?",
+     "en": "What time is your break?"
+    }
+   ]
   },
   {
    "id": "l-les",
@@ -230,7 +370,17 @@
    "example": {
     "nl": "De les begint om zeven uur.",
     "en": "The lesson starts at seven."
-   }
+   },
+   "more": [
+    {
+     "nl": "Hoe laat begint de les?",
+     "en": "What time does the lesson start?"
+    },
+    {
+     "nl": "Om negen uur. De les begint weer!",
+     "en": "At nine. The lesson is starting again!"
+    }
+   ]
   },
   {
    "id": "l-sportschool",
@@ -243,7 +393,17 @@
    "example": {
     "nl": "Daan gaat naar de sportschool.",
     "en": "Daan goes to the gym."
-   }
+   },
+   "more": [
+    {
+     "nl": "Soms. Op maandag en woensdag ga ik naar de sportschool.",
+     "en": "Sometimes. On Monday and Wednesday I go to the gym."
+    },
+    {
+     "nl": "Ik ga twee keer per week naar de sportschool.",
+     "en": "I go to the gym twice a week."
+    }
+   ]
   },
   {
    "id": "l-krant",
@@ -256,7 +416,17 @@
    "example": {
     "nl": "Ik lees de krant.",
     "en": "I read the newspaper."
-   }
+   },
+   "more": [
+    {
+     "nl": "Mijn vader leest elke dag de krant.",
+     "en": "My father reads the newspaper every day."
+    },
+    {
+     "nl": "De krant ligt op tafel.",
+     "en": "The newspaper is on the table."
+    }
+   ]
   },
   {
    "id": "l-bed",
@@ -269,7 +439,17 @@
    "example": {
     "nl": "Om elf uur ga ik naar bed.",
     "en": "At eleven I go to bed."
-   }
+   },
+   "more": [
+    {
+     "nl": "En hoe laat ga je naar bed?",
+     "en": "And what time do you go to bed?"
+    },
+    {
+     "nl": "De kinderen liggen al in bed.",
+     "en": "The children are already in bed."
+    }
+   ]
   },
   {
    "id": "l-opstaan",
@@ -289,7 +469,17 @@
    "example": {
     "nl": "Ik sta om zeven uur op.",
     "en": "I get up at seven."
-   }
+   },
+   "more": [
+    {
+     "nl": "Ik wil morgen vroeg opstaan.",
+     "en": "I want to get up early tomorrow."
+    },
+    {
+     "nl": "Ik moet morgen vroeg opstaan.",
+     "en": "I have to get up early tomorrow."
+    }
+   ]
   },
   {
    "id": "l-douchen",
@@ -308,7 +498,17 @@
    "example": {
     "nl": "Ik douche elke ochtend.",
     "en": "I shower every morning."
-   }
+   },
+   "more": [
+    {
+     "nl": "Eerst ga ik douchen.",
+     "en": "First I take a shower."
+    },
+    {
+     "nl": "Ik douche altijd 's ochtends.",
+     "en": "I always shower in the morning."
+    }
+   ]
   },
   {
    "id": "l-aankleden",
@@ -329,7 +529,17 @@
    "example": {
     "nl": "Ik kleed me snel aan.",
     "en": "I get dressed quickly."
-   }
+   },
+   "more": [
+    {
+     "nl": "Na het douchen kleed ik me aan.",
+     "en": "After my shower I get dressed."
+    },
+    {
+     "nl": "Kun je de baby aankleden?",
+     "en": "Can you dress the baby?"
+    }
+   ]
   },
   {
    "id": "l-ontbijten",
@@ -348,7 +558,17 @@
    "example": {
     "nl": "We ontbijten om half acht.",
     "en": "We have breakfast at half past seven."
-   }
+   },
+   "more": [
+    {
+     "nl": "Hoe laat ontbijten jullie?",
+     "en": "What time do you have breakfast?"
+    },
+    {
+     "nl": "Ik ontbijt met brood en kaas.",
+     "en": "I have bread and cheese for breakfast."
+    }
+   ]
   },
   {
    "id": "l-vertrekken",
@@ -367,7 +587,17 @@
    "example": {
     "nl": "Ali vertrekt om kwart over acht.",
     "en": "Ali leaves at quarter past eight."
-   }
+   },
+   "more": [
+    {
+     "nl": "De bus vertrekt om acht uur.",
+     "en": "The bus leaves at eight."
+    },
+    {
+     "nl": "De trein vertrekt om vijf over half tien.",
+     "en": "The train leaves at 9:35."
+    }
+   ]
   },
   {
    "id": "l-fietsen",
@@ -386,7 +616,17 @@
    "example": {
     "nl": "Negar fietst naar haar werk.",
     "en": "Negar cycles to work."
-   }
+   },
+   "more": [
+    {
+     "nl": "We fietsen vaak.",
+     "en": "We often cycle."
+    },
+    {
+     "nl": "Het is een kwartier fietsen.",
+     "en": "It is a quarter of an hour by bike."
+    }
+   ]
   },
   {
    "id": "l-beginnen",
@@ -405,7 +645,17 @@
    "example": {
     "nl": "De film begint om acht uur.",
     "en": "The film starts at eight."
-   }
+   },
+   "more": [
+    {
+     "nl": "Hoe laat begint de les?",
+     "en": "What time does the lesson start?"
+    },
+    {
+     "nl": "Hoe laat begint jouw werk?",
+     "en": "What time does your work start?"
+    }
+   ]
   },
   {
    "id": "l-lunchen",
@@ -424,7 +674,17 @@
    "example": {
     "nl": "Ik lunch met mijn collega.",
     "en": "I have lunch with my colleague."
-   }
+   },
+   "more": [
+    {
+     "nl": "Zullen we samen lunchen?",
+     "en": "Shall we have lunch together?"
+    },
+    {
+     "nl": "Wij lunchen om half een.",
+     "en": "We have lunch at half past twelve."
+    }
+   ]
   },
   {
    "id": "l-thuiskomen",
@@ -444,7 +704,17 @@
    "example": {
     "nl": "Ik kom om zes uur thuis.",
     "en": "I come home at six."
-   }
+   },
+   "more": [
+    {
+     "nl": "Hoe laat kom je thuis?",
+     "en": "What time are you coming home?"
+    },
+    {
+     "nl": "Ik kom vandaag laat thuis.",
+     "en": "I am coming home late today."
+    }
+   ]
   },
   {
    "id": "l-koken",
@@ -463,7 +733,17 @@
    "example": {
     "nl": "Vanavond kook ik.",
     "en": "I am cooking tonight."
-   }
+   },
+   "more": [
+    {
+     "nl": "'s Avonds koken we samen.",
+     "en": "In the evening we cook together."
+    },
+    {
+     "nl": "Eerst kook ik en daarna eten we.",
+     "en": "First I cook and after that we eat."
+    }
+   ]
   },
   {
    "id": "l-afwassen",
@@ -483,7 +763,17 @@
    "example": {
     "nl": "Ali wast na het eten af.",
     "en": "Ali washes up after the meal."
-   }
+   },
+   "more": [
+    {
+     "nl": "Ik kook en jij wast af.",
+     "en": "I cook and you do the dishes."
+    },
+    {
+     "nl": "Moeten we nu afwassen?",
+     "en": "Do we have to do the dishes now?"
+    }
+   ]
   },
   {
    "id": "l-opruimen",
@@ -503,7 +793,17 @@
    "example": {
     "nl": "Zaterdag ruim ik het huis op.",
     "en": "On Saturday I tidy the house."
-   }
+   },
+   "more": [
+    {
+     "nl": "Op zaterdag ruimen we het huis op.",
+     "en": "On Saturday we tidy the house."
+    },
+    {
+     "nl": "Wil je de keuken opruimen?",
+     "en": "Will you tidy the kitchen?"
+    }
+   ]
   },
   {
    "id": "l-uitrusten",
@@ -523,7 +823,17 @@
    "example": {
     "nl": "Op zondag rust ik uit.",
     "en": "On Sunday I rest."
-   }
+   },
+   "more": [
+    {
+     "nl": "Zondag rust ik lekker uit.",
+     "en": "On Sunday I have a good rest."
+    },
+    {
+     "nl": "Je moet even uitrusten.",
+     "en": "You need to rest for a bit."
+    }
+   ]
   },
   {
    "id": "l-slapen",
@@ -542,7 +852,17 @@
    "example": {
     "nl": "Ik slaap zeven uur per nacht.",
     "en": "I sleep seven hours a night."
-   }
+   },
+   "more": [
+    {
+     "nl": "Voor het slapen lees ik een boek.",
+     "en": "Before sleeping I read a book."
+    },
+    {
+     "nl": "Dan slaap jij te weinig! Kom, de pauze is voorbij.",
+     "en": "Then you sleep too little! Come on, the break is over."
+    }
+   ]
   },
   {
    "id": "l-lezen",
@@ -561,7 +881,17 @@
    "example": {
     "nl": "Voor het slapen lees ik een boek.",
     "en": "Before sleeping I read a book."
-   }
+   },
+   "more": [
+    {
+     "nl": "Ik lees de krant.",
+     "en": "I read the newspaper."
+    },
+    {
+     "nl": "Ik lees graag in bed.",
+     "en": "I like reading in bed."
+    }
+   ]
   },
   {
    "id": "l-vroeg",
@@ -572,7 +902,17 @@
    "example": {
     "nl": "Ik sta vroeg op.",
     "en": "I get up early."
-   }
+   },
+   "more": [
+    {
+     "nl": "Ik wil morgen vroeg opstaan.",
+     "en": "I want to get up early tomorrow."
+    },
+    {
+     "nl": "Ik moet morgen vroeg opstaan.",
+     "en": "I have to get up early tomorrow."
+    }
+   ]
   },
   {
    "id": "l-laat",
@@ -584,6 +924,16 @@
     "nl": "Het is al laat.",
     "en": "It is already late."
    },
+   "more": [
+    {
+     "nl": "Ik ga vanavond niet laat naar bed.",
+     "en": "I am not going to bed late tonight."
+    },
+    {
+     "nl": "De bus is weer laat.",
+     "en": "The bus is late again."
+    }
+   ],
    "note": "\"Hoe laat is het?\" = What time is it?"
   },
   {
@@ -595,7 +945,17 @@
    "example": {
     "nl": "Na het werk ben ik moe.",
     "en": "After work I am tired."
-   }
+   },
+   "more": [
+    {
+     "nl": "Vandaag ben ik heel moe.",
+     "en": "Today I am very tired."
+    },
+    {
+     "nl": "Ik ben moe, ik ga slapen.",
+     "en": "I am tired, I am going to sleep."
+    }
+   ]
   },
   {
    "id": "l-klaar",
@@ -606,7 +966,17 @@
    "example": {
     "nl": "Ik ben klaar met werken.",
     "en": "I have finished working."
-   }
+   },
+   "more": [
+    {
+     "nl": "Het avondeten is klaar.",
+     "en": "Dinner is ready."
+    },
+    {
+     "nl": "Ben je klaar met je werk?",
+     "en": "Have you finished your work?"
+    }
+   ]
   },
   {
    "id": "l-altijd",
@@ -617,7 +987,17 @@
    "example": {
     "nl": "Ik ontbijt altijd thuis.",
     "en": "I always have breakfast at home."
-   }
+   },
+   "more": [
+    {
+     "nl": "Echt niet? Ik ontbijt altijd met Ali.",
+     "en": "Really not? I always have breakfast with Ali."
+    },
+    {
+     "nl": "Ik ga altijd heel laat naar bed, om één uur.",
+     "en": "I always go to bed very late, at one."
+    }
+   ]
   },
   {
    "id": "l-vaak",
@@ -628,7 +1008,17 @@
    "example": {
     "nl": "We fietsen vaak.",
     "en": "We often cycle."
-   }
+   },
+   "more": [
+    {
+     "nl": "Vaak pas om twaalf uur.",
+     "en": "Often not until twelve."
+    },
+    {
+     "nl": "Ik ben vaak moe na het werk.",
+     "en": "I am often tired after work."
+    }
+   ]
   },
   {
    "id": "l-soms",
@@ -639,7 +1029,17 @@
    "example": {
     "nl": "Soms werk ik thuis.",
     "en": "Sometimes I work from home."
-   }
+   },
+   "more": [
+    {
+     "nl": "Soms. Op maandag en woensdag ga ik naar de sportschool.",
+     "en": "Sometimes. On Monday and Wednesday I go to the gym."
+    },
+    {
+     "nl": "Soms eet ik geen ontbijt.",
+     "en": "Sometimes I do not eat breakfast."
+    }
+   ]
   },
   {
    "id": "l-nooit",
@@ -650,7 +1050,17 @@
    "example": {
     "nl": "Ik ben nooit te laat.",
     "en": "I am never late."
-   }
+   },
+   "more": [
+    {
+     "nl": "Zij komt nooit te laat.",
+     "en": "She is never late."
+    },
+    {
+     "nl": "Ik drink nooit koffie.",
+     "en": "I never drink coffee."
+    }
+   ]
   },
   {
    "id": "l-meestal",
@@ -661,7 +1071,17 @@
    "example": {
     "nl": "Meestal ga ik met de bus.",
     "en": "I usually go by bus."
-   }
+   },
+   "more": [
+    {
+     "nl": "Meestal ga ik op de fiets.",
+     "en": "Usually I go by bike."
+    },
+    {
+     "nl": "Hoe laat sta je meestal op?",
+     "en": "What time do you usually get up?"
+    }
+   ]
   },
   {
    "id": "l-eerst",
@@ -672,7 +1092,17 @@
    "example": {
     "nl": "Eerst ga ik douchen.",
     "en": "First I take a shower."
-   }
+   },
+   "more": [
+    {
+     "nl": "Eerst kook ik en daarna eten we.",
+     "en": "First I cook and after that we eat."
+    },
+    {
+     "nl": "Eerst doe ik boodschappen. Daarna koken we samen.",
+     "en": "First I do the shopping. Then we cook together."
+    }
+   ]
   },
   {
    "id": "l-daarna",
@@ -683,7 +1113,17 @@
    "example": {
     "nl": "Daarna ontbijt ik.",
     "en": "After that I have breakfast."
-   }
+   },
+   "more": [
+    {
+     "nl": "Daarna neem ik een douche.",
+     "en": "After that I take a shower."
+    },
+    {
+     "nl": "Eerst kook ik en daarna eten we.",
+     "en": "First I cook and after that we eat."
+    }
+   ]
   },
   {
    "id": "l-ongeveer",
@@ -694,7 +1134,17 @@
    "example": {
     "nl": "Ik kom ongeveer om zes uur.",
     "en": "I will come around six."
-   }
+   },
+   "more": [
+    {
+     "nl": "Ongeveer tien minuten. O, en de apotheek is om zes uur dicht.",
+     "en": "About ten minutes. Oh, and the pharmacy closes at six."
+    },
+    {
+     "nl": "Het duurt ongeveer een uur.",
+     "en": "It takes about an hour."
+    }
+   ]
   },
   {
    "id": "l-kwart",
@@ -705,7 +1155,17 @@
    "example": {
     "nl": "Het is kwart over drie.",
     "en": "It is quarter past three."
-   }
+   },
+   "more": [
+    {
+     "nl": "Ik sta om kwart voor zeven op.",
+     "en": "I get up at 6:45."
+    },
+    {
+     "nl": "Ali vertrekt om kwart over acht.",
+     "en": "Ali leaves at quarter past eight."
+    }
+   ]
   },
   {
    "id": "l-hoe-laat",
@@ -716,7 +1176,17 @@
    "example": {
     "nl": "Hoe laat begint de les?",
     "en": "What time does the lesson start?"
-   }
+   },
+   "more": [
+    {
+     "nl": "Hoe laat is het?",
+     "en": "What time is it?"
+    },
+    {
+     "nl": "Hoe laat eten we vanavond?",
+     "en": "What time are we eating tonight?"
+    }
+   ]
   },
   {
    "id": "l-van-tot",
@@ -727,7 +1197,17 @@
    "example": {
     "nl": "Ik werk van negen tot vijf.",
     "en": "I work from nine to five."
-   }
+   },
+   "more": [
+    {
+     "nl": "De winkel is open van negen tot zes.",
+     "en": "The shop is open from nine to six."
+    },
+    {
+     "nl": "Ik slaap van elf tot zeven.",
+     "en": "I sleep from eleven to seven."
+    }
+   ]
   }
  ],
  "grammar": [

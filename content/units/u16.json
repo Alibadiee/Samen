@@ -49,6 +49,16 @@
         "nl": "De gemeente stuurt mij een brief.",
         "en": "The municipality sends me a letter."
       },
+      "more": [
+        {
+          "nl": "Wat neemt u mee naar de gemeente?",
+          "en": "What do you take to the municipality?"
+        },
+        {
+          "nl": "U moet zich inschrijven bij de gemeente.",
+          "en": "You must register with the municipality."
+        }
+      ],
       "id": "l-gemeente"
     },
     {
@@ -61,6 +71,16 @@
         "nl": "Ik vraag het even aan de balie.",
         "en": "I’ll just ask at the desk."
       },
+      "more": [
+        {
+          "nl": "Meld u een kwartier van tevoren bij de balie.",
+          "en": "Check in at the desk fifteen minutes in advance."
+        },
+        {
+          "nl": "U kunt zich bij de balie melden.",
+          "en": "You can report to the front desk."
+        }
+      ],
       "id": "l-balie"
     },
     {
@@ -73,6 +93,16 @@
         "nl": "De ambtenaar controleert mijn paspoort.",
         "en": "The civil servant checks my passport."
       },
+      "more": [
+        {
+          "nl": "Uw paspoort wordt door de ambtenaar gecontroleerd.",
+          "en": "Your passport is checked by the officer."
+        },
+        {
+          "nl": "Zij werkt als ambtenaar bij de gemeente.",
+          "en": "She works as a civil servant for the municipality."
+        }
+      ],
       "id": "l-ambtenaar"
     },
     {
@@ -85,6 +115,16 @@
         "nl": "Uw burgerservicenummer staat op uw Nederlandse paspoort of identiteitskaart.",
         "en": "Your BSN is on your Dutch passport or identity card."
       },
+      "more": [
+        {
+          "nl": "Uw burgerservicenummer staat op uw paspoort.",
+          "en": "Your citizen service number is on your passport."
+        },
+        {
+          "nl": "Vul hier uw burgerservicenummer in.",
+          "en": "Fill in your citizen service number here."
+        }
+      ],
       "note": "Usually called \"BSN\".",
       "id": "l-burgerservicenummer"
     },
@@ -99,6 +139,16 @@
         "nl": "Vergeet uw paspoort niet.",
         "en": "Don’t forget your passport."
       },
+      "more": [
+        {
+          "nl": "Is uw paspoort nog geldig?",
+          "en": "Is your passport still valid?"
+        },
+        {
+          "nl": "Mijn paspoort verloopt in mei.",
+          "en": "My passport expires in May."
+        }
+      ],
       "id": "l-paspoort"
     },
     {
@@ -112,6 +162,16 @@
         "nl": "U moet een geldig identiteitsbewijs meenemen.",
         "en": "You must bring a valid ID."
       },
+      "more": [
+        {
+          "nl": "Mag ik uw identiteitsbewijs zien?",
+          "en": "May I see your ID?"
+        },
+        {
+          "nl": "Neem een geldig identiteitsbewijs mee.",
+          "en": "Bring a valid proof of identity."
+        }
+      ],
       "id": "l-identiteitsbewijs"
     },
     {
@@ -125,6 +185,16 @@
         "nl": "Mijn verblijfsvergunning is vijf jaar geldig.",
         "en": "My residence permit is valid for five years."
       },
+      "more": [
+        {
+          "nl": "Natuurlijk. Hier is mijn verblijfsvergunning, en ook mijn paspoort.",
+          "en": "Of course. Here is my residence permit, and also my passport."
+        },
+        {
+          "nl": "Ik moet mijn verblijfsvergunning verlengen.",
+          "en": "I have to renew my residence permit."
+        }
+      ],
       "id": "l-verblijfsvergunning"
     },
     {
@@ -138,6 +208,16 @@
         "nl": "Vul dit formulier in.",
         "en": "Fill in this form."
       },
+      "more": [
+        {
+          "nl": "Ik probeer een formulier in te vullen.",
+          "en": "I am trying to fill in a form."
+        },
+        {
+          "nl": "Vergeet niet het formulier in te vullen.",
+          "en": "Don’t forget to fill in the form."
+        }
+      ],
       "id": "l-formulier"
     },
     {
@@ -151,6 +231,16 @@
         "nl": "Hier moet uw handtekening komen.",
         "en": "Your signature goes here."
       },
+      "more": [
+        {
+          "nl": "Zet hier uw handtekening.",
+          "en": "Put your signature here."
+        },
+        {
+          "nl": "Er ontbreekt nog een handtekening.",
+          "en": "A signature is still missing."
+        }
+      ],
       "id": "l-handtekening"
     },
     {
@@ -164,6 +254,16 @@
         "nl": "Ik wil mijn verhuizing doorgeven.",
         "en": "I want to report my move."
       },
+      "more": [
+        {
+          "nl": "Geef de verhuizing binnen vijf dagen door.",
+          "en": "Report the move within five days."
+        },
+        {
+          "nl": "U moet uw verhuizing binnen vijf dagen doorgeven.",
+          "en": "You must report your move within five days."
+        }
+      ],
       "id": "l-verhuizing"
     },
     {
@@ -185,6 +285,16 @@
         "nl": "U moet zich inschrijven bij de gemeente.",
         "en": "You must register with the municipality."
       },
+      "more": [
+        {
+          "nl": "Inschrijven is verplicht.",
+          "en": "Registering is compulsory."
+        },
+        {
+          "nl": "Je moet je bij de gemeente inschrijven.",
+          "en": "You have to register with the municipality."
+        }
+      ],
       "id": "l-inschrijven"
     },
     {
@@ -197,6 +307,16 @@
         "nl": "De inschrijving is gratis.",
         "en": "Registration is free."
       },
+      "more": [
+        {
+          "nl": "Uw inschrijving is gelukt.",
+          "en": "Your registration was successful."
+        },
+        {
+          "nl": "Voor de inschrijving heeft u een paspoort nodig.",
+          "en": "You need a passport for the registration."
+        }
+      ],
       "id": "l-inschrijving"
     },
     {
@@ -217,6 +337,16 @@
         "nl": "Ik wil een DigiD aanvragen.",
         "en": "I want to apply for a DigiD."
       },
+      "more": [
+        {
+          "nl": "Met DigiD kunt u een toeslag aanvragen.",
+          "en": "With DigiD you can apply for an allowance."
+        },
+        {
+          "nl": "Bij dertig minuten vertraging of meer wel. Dat kunt u online aanvragen.",
+          "en": "For a delay of thirty minutes or more, yes. You can apply for it online."
+        }
+      ],
       "id": "l-aanvragen"
     },
     {
@@ -230,6 +360,16 @@
         "nl": "Uw aanvraag wordt behandeld.",
         "en": "Your application is being processed."
       },
+      "more": [
+        {
+          "nl": "Ze behandelen de aanvraag binnen twee weken.",
+          "en": "They process the application within two weeks."
+        },
+        {
+          "nl": "De aanvraag kost vijftig euro.",
+          "en": "The application costs fifty euros."
+        }
+      ],
       "id": "l-aanvraag"
     },
     {
@@ -248,6 +388,16 @@
         "nl": "Ze behandelen de aanvraag binnen twee weken.",
         "en": "They process the application within two weeks."
       },
+      "more": [
+        {
+          "nl": "Uw aanvraag wordt behandeld.",
+          "en": "Your application is being processed."
+        },
+        {
+          "nl": "Wie behandelt mijn dossier?",
+          "en": "Who is handling my file?"
+        }
+      ],
       "id": "l-behandelen"
     },
     {
@@ -266,6 +416,16 @@
         "nl": "De brief wordt morgen verstuurd.",
         "en": "The letter will be sent tomorrow."
       },
+      "more": [
+        {
+          "nl": "De brief is verstuurd.",
+          "en": "The letter has been sent."
+        },
+        {
+          "nl": "Ik verstuur het formulier vandaag nog.",
+          "en": "I will send the form today."
+        }
+      ],
       "id": "l-versturen"
     },
     {
@@ -285,6 +445,16 @@
         "nl": "U ontvangt de code per post.",
         "en": "You will receive the code by post."
       },
+      "more": [
+        {
+          "nl": "Ja, die ontvangt u binnen een week.",
+          "en": "Yes, you’ll receive it within a week."
+        },
+        {
+          "nl": "U ontvangt binnen twee weken een brief.",
+          "en": "You will receive a letter within two weeks."
+        }
+      ],
       "id": "l-ontvangen"
     },
     {
@@ -304,6 +474,16 @@
         "nl": "Wilt u hier ondertekenen?",
         "en": "Would you sign here?"
       },
+      "more": [
+        {
+          "nl": "Wilt u dit formulier invullen en ondertekenen?",
+          "en": "Would you fill in and sign this form?"
+        },
+        {
+          "nl": "Vergeet niet het formulier te ondertekenen.",
+          "en": "Do not forget to sign the form."
+        }
+      ],
       "id": "l-ondertekenen"
     },
     {
@@ -323,6 +503,16 @@
         "nl": "Ik kan niet inloggen.",
         "en": "I can’t log in."
       },
+      "more": [
+        {
+          "nl": "U kunt met DigiD inloggen.",
+          "en": "You can log in with DigiD."
+        },
+        {
+          "nl": "Log eerst in en klik dan op 'aanvragen'.",
+          "en": "Log in first and then click 'apply'."
+        }
+      ],
       "id": "l-inloggen"
     },
     {
@@ -336,6 +526,16 @@
         "nl": "Kloppen uw gegevens?",
         "en": "Are your details correct?"
       },
+      "more": [
+        {
+          "nl": "De gegevens worden gecontroleerd.",
+          "en": "The details are being checked."
+        },
+        {
+          "nl": "Uw gegevens worden nu gecontroleerd.",
+          "en": "Your details are now being checked."
+        }
+      ],
       "id": "l-gegevens"
     },
     {
@@ -348,6 +548,16 @@
         "nl": "Vul uw gebruikersnaam in.",
         "en": "Enter your username."
       },
+      "more": [
+        {
+          "nl": "Kies een gebruikersnaam en een wachtwoord.",
+          "en": "Choose a username and a password."
+        },
+        {
+          "nl": "Ik weet mijn gebruikersnaam niet meer.",
+          "en": "I no longer know my username."
+        }
+      ],
       "id": "l-gebruikersnaam"
     },
     {
@@ -360,6 +570,16 @@
         "nl": "De activeringscode komt per brief.",
         "en": "The activation code comes by letter."
       },
+      "more": [
+        {
+          "nl": "De activeringscode wordt per post verstuurd.",
+          "en": "The activation code is sent by post."
+        },
+        {
+          "nl": "Vul de activeringscode op de website in.",
+          "en": "Enter the activation code on the website."
+        }
+      ],
       "id": "l-activeringscode"
     },
     {
@@ -372,6 +592,16 @@
         "nl": "Met DigiD kunt u een toeslag aanvragen.",
         "en": "With DigiD you can apply for an allowance."
       },
+      "more": [
+        {
+          "nl": "Heb je recht op een toeslag?",
+          "en": "Are you entitled to an allowance?"
+        },
+        {
+          "nl": "De toeslag wordt elke maand betaald.",
+          "en": "The allowance is paid every month."
+        }
+      ],
       "id": "l-toeslag"
     },
     {
@@ -385,6 +615,16 @@
         "nl": "Ik moet belasting betalen.",
         "en": "I have to pay tax."
       },
+      "more": [
+        {
+          "nl": "Iedereen betaalt belasting.",
+          "en": "Everyone pays tax."
+        },
+        {
+          "nl": "We kregen belasting terug.",
+          "en": "We got some tax back."
+        }
+      ],
       "id": "l-belasting"
     },
     {
@@ -397,6 +637,16 @@
         "nl": "Ik heb een uittreksel van de gemeente nodig.",
         "en": "I need an extract from the municipality."
       },
+      "more": [
+        {
+          "nl": "Ik heb een uittreksel nodig.",
+          "en": "I need an extract."
+        },
+        {
+          "nl": "Wat kost een uittreksel?",
+          "en": "How much does an extract cost?"
+        }
+      ],
       "id": "l-uittreksel"
     },
     {
@@ -408,6 +658,16 @@
         "nl": "Is uw paspoort nog geldig?",
         "en": "Is your passport still valid?"
       },
+      "more": [
+        {
+          "nl": "Hebt u een geldig identiteitsbewijs bij u?",
+          "en": "Do you have a valid ID with you?"
+        },
+        {
+          "nl": "U moet een geldig identiteitsbewijs meenemen.",
+          "en": "You must bring a valid ID."
+        }
+      ],
       "id": "l-geldig"
     },
     {
@@ -419,6 +679,16 @@
         "nl": "Inschrijven is verplicht.",
         "en": "Registering is compulsory."
       },
+      "more": [
+        {
+          "nl": "Een zorgverzekering is verplicht.",
+          "en": "Health insurance is compulsory."
+        },
+        {
+          "nl": "U bent niet verplicht om te antwoorden.",
+          "en": "You are not obliged to answer."
+        }
+      ],
       "id": "l-verplicht"
     },
     {
@@ -430,6 +700,16 @@
         "nl": "Dit is een officiële brief.",
         "en": "This is an official letter."
       },
+      "more": [
+        {
+          "nl": "Dit is een officieel document.",
+          "en": "This is an official document."
+        },
+        {
+          "nl": "Het is nog niet officieel.",
+          "en": "It is not official yet."
+        }
+      ],
       "id": "l-officieel"
     },
     {
@@ -440,6 +720,16 @@
         "nl": "Geef de verhuizing binnen vijf dagen door.",
         "en": "Report the move within five days."
       },
+      "more": [
+        {
+          "nl": "U krijgt binnen twee weken bericht.",
+          "en": "You will hear within two weeks."
+        },
+        {
+          "nl": "Betaal binnen veertien dagen.",
+          "en": "Pay within fourteen days."
+        }
+      ],
       "id": "l-binnen"
     },
     {
@@ -450,7 +740,17 @@
       "example": {
         "nl": "U krijgt de brief per post.",
         "en": "You get the letter by post."
-      }
+      },
+      "more": [
+        {
+          "nl": "De brief komt per post.",
+          "en": "The letter comes by post."
+        },
+        {
+          "nl": "Kan ik het per post sturen?",
+          "en": "Can I send it by post?"
+        }
+      ]
     },
     {
       "id": "l-nodig-hebben",
@@ -460,7 +760,17 @@
       "example": {
         "nl": "Wat heb ik nodig?",
         "en": "What do I need?"
-      }
+      },
+      "more": [
+        {
+          "nl": "Wat heb ik daarvoor nodig?",
+          "en": "What do I need for that?"
+        },
+        {
+          "nl": "U heeft een pasfoto nodig.",
+          "en": "You need a passport photo."
+        }
+      ]
     },
     {
       "lemma": "verlopen",
@@ -478,6 +788,16 @@
         "nl": "Mijn paspoort verloopt in mei.",
         "en": "My passport expires in May."
       },
+      "more": [
+        {
+          "nl": "Mijn paspoort is verlopen.",
+          "en": "My passport has expired."
+        },
+        {
+          "nl": "De code verloopt over een uur.",
+          "en": "The code expires in an hour."
+        }
+      ],
       "id": "l-verlopen"
     },
     {
@@ -497,6 +817,16 @@
         "nl": "U moet uw DigiD eerst activeren.",
         "en": "You must activate your DigiD first."
       },
+      "more": [
+        {
+          "nl": "Hebt u DigiD al geactiveerd?",
+          "en": "Have you activated DigiD yet?"
+        },
+        {
+          "nl": "Geactiveerd? Nee, ik denk het niet.",
+          "en": "Activated? No, I don’t think so."
+        }
+      ],
       "id": "l-activeren"
     }
   ],

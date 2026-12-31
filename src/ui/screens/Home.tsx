@@ -82,7 +82,7 @@ export function Home() {
   const { work, parts } = plan;
   const ride = [
     { title: 'Warm up', what: plan.reviews ? `${plural(plan.reviews, 'word')} to review` : 'Nothing to review yet', min: parts.warm },
-    { title: 'New words', what: plan.words ? plural(plan.words, 'new word') : tonight.waiting > BACKLOG ? 'First the words that are waiting' : 'You had them all today', min: parts.words },
+    { title: 'New words', what: plan.words || plan.phrases ? [plan.words && plural(plan.words, 'new word'), plan.phrases && plural(plan.phrases, 'phrase')].filter(Boolean).join(', ') : tonight.waiting > BACKLOG ? 'First the words that are waiting' : 'You had them all today', min: parts.words },
     { title: 'Lesson', what: !work ? 'A mix of what you know' : work.lessonId === 'test' ? `Test of unit ${work.unit.number}` : work.lesson!.title, min: parts.lesson },
     { title: 'Speak', what: plan.role ? 'Act out a conversation' : 'Say it aloud', min: parts.speak },
     { title: 'Fix mistakes', what: plan.weak.length ? plan.weak.map((w) => GRAMMAR_TAGS[w]).join(', ') : 'What goes wrong tonight', min: parts.fix },

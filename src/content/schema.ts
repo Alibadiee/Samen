@@ -38,6 +38,8 @@ export const LexemeEntry = z
     en: z.string().min(1).max(120),
     fa: z.string().max(120).optional(),
     example: z.object({ nl: Nl, en: En }),
+    /** More sentences with the word, shown on its card. */
+    more: z.array(z.object({ nl: Nl, en: En })).max(3).optional(),
     note: z.string().max(200).optional(),
     /** A word taught earlier, taught again here with a different meaning. */
     newSense: z.boolean().optional(),

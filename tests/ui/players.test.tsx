@@ -41,7 +41,7 @@ describe('ExercisePlayer', () => {
     const done = vi.fn<(o: ExerciseOutcome) => void>();
     wrap(<ExercisePlayer exercise={e} onDone={done} />);
     answer(e, true);
-    expect(screen.getByRole('status').textContent).toMatch(/Goed zo!|Almost!/);
+    expect(screen.getByRole('status').textContent).toMatch(/Goed zo!|Almost!|small slip/);
     fireEvent.click(screen.getByText('Continue'));
     expect(done).toHaveBeenCalledOnce();
     expect(done.mock.calls[0]![0].correct).toBe(true);
@@ -138,19 +138,9 @@ describe('ExercisePlayer', () => {
 describe('WordCard', () => {
   const noun = UNITS.flatMap((u) => u.lexicon).find((l) => l.pos === 'noun' && l.article)!;
 
-  it('a new word is introduced before it is asked', () => {
-    const rated = vi.fn();
-    wrap(<WordCard lexeme={noun} direction="r" isNew onRated={rated} />);
-    expect(screen.getByText('New word')).toBeTruthy();
-    expect(screen.getByText(noun.en)).toBeTruthy();
-    fireEvent.click(screen.getByText('Got it'));
-    expect(screen.getByText('Show meaning')).toBeTruthy();
-    expect(rated).not.toHaveBeenCalled();
-  });
-
   it('recognise: reveal, then the learner rates', () => {
     const rated = vi.fn();
-    wrap(<WordCard lexeme={noun} direction="r" isNew={false} onRated={rated} />);
+    wrap(<WordCard lexeme={noun} direction="r" onRated={rated} />);
     expect(screen.queryByText(noun.en)).toBeNull();
     fireEvent.click(screen.getByText('Show meaning'));
     expect(screen.getByText(noun.en)).toBeTruthy();
@@ -160,25 +150,37 @@ describe('WordCard', () => {
 
   it('produce: the article is required, a right answer grades 3 or 4', () => {
     const rated = vi.fn();
-    wrap(<WordCard lexeme={noun} direction="p" isNew={false} onRated={rated} />);
+    wrap(<WordCard lexeme={noun} direction="p" onRated={rated} />);
     fireEvent.change(screen.getByLabelText('Dutch word'), { target: { value: `${noun.article} ${noun.lemma}` } });
     fireEvent.click(screen.getByText('Check'));
     fireEvent.click(screen.getByText('Continue'));
     expect(rated.mock.calls[0]![0]).toBeGreaterThanOrEqual(3);
   });
 
-  it('produce: the wrong article grades 1, and "I don’t know" also grades 1', () => {
+  const typeWord = (text: string) => {
+    fireEvent.change(screen.getByLabelText('Dutch word'), { target: { value: text } });
+    fireEvent.click(screen.getByText('Check'));
+  };
+
+  it('produce: the wrong article is only a slip, a wrong word gets one more try', () => {
     const rated = vi.fn();
     const wrong = noun.article === 'de' ? 'het' : 'de';
-    wrap(<WordCard lexeme={noun} direction="p" isNew={false} onRated={rated} />);
-    fireEvent.change(screen.getByLabelText('Dutch word'), { target: { value: `${wrong} ${noun.lemma}` } });
-    fireEvent.click(screen.getByText('Check'));
+    wrap(<WordCard lexeme={noun} direction="p" onRated={rated} />);
+    typeWord(`${wrong} ${noun.lemma}`);
+    expect(screen.getByText('Good, with a small slip')).toBeTruthy();
     fireEvent.click(screen.getByText('Continue'));
-    expect(rated.mock.calls[0]![0]).toBe(1);
+    expect(rated.mock.calls[0]![0]).toBe(2);
     cleanup();
-    wrap(<WordCard lexeme={noun} direction="p" isNew={false} onRated={rated} />);
+    wrap(<WordCard lexeme={noun} direction="p" onRated={rated} />);
+    typeWord('qqqq');
+    expect(screen.getByText('Not yet. Try once more.')).toBeTruthy();
+    typeWord(`${noun.article} ${noun.lemma}`);
+    fireEvent.click(screen.getByText('Continue'));
+    expect(rated.mock.calls[1]![0]).toBe(2);
+    cleanup();
+    wrap(<WordCard lexeme={noun} direction="p" onRated={rated} />);
     fireEvent.click(screen.getByText('I don’t know'));
     fireEvent.click(screen.getByText('Continue'));
-    expect(rated.mock.calls[1]![0]).toBe(1);
+    expect(rated.mock.calls[2]![0]).toBe(1);
   });
 });

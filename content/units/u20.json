@@ -49,6 +49,16 @@
     "nl": "Ik wil niveau B1 halen.",
     "en": "I want to reach level B1."
    },
+   "more": [
+    {
+     "nl": "Mijn doel is niveau B1.",
+     "en": "My goal is level B1."
+    },
+    {
+     "nl": "Op welk niveau spreek je Nederlands?",
+     "en": "At what level do you speak Dutch?"
+    }
+   ],
    "fa": "سطح"
   },
   {
@@ -62,6 +72,16 @@
     "nl": "Met een diploma heb je meer kans op werk.",
     "en": "With a diploma you have a better chance of work."
    },
+   "more": [
+    {
+     "nl": "Vanavond is er kans op onweer.",
+     "en": "There is a chance of thunder tonight."
+    },
+    {
+     "nl": "Geef mij nog een kans.",
+     "en": "Give me another chance."
+    }
+   ],
    "fa": "شانس، فرصت"
   },
   {
@@ -81,6 +101,16 @@
     "nl": "Hij rookt niet meer.",
     "en": "He doesn't smoke any more."
    },
+   "more": [
+    {
+     "nl": "Hij wil stoppen met roken.",
+     "en": "He wants to quit smoking."
+    },
+    {
+     "nl": "Ik denk dat ik ga stoppen met roken.",
+     "en": "I think I'm going to quit smoking."
+    }
+   ],
    "fa": "سیگار کشیدن"
   },
   {
@@ -93,6 +123,16 @@
     "nl": "Met nieuwjaar maken mensen voornemens.",
     "en": "At New Year people make resolutions."
    },
+   "more": [
+    {
+     "nl": "Nog een week en dan is het al nieuwjaar. Heb jij goede voornemens?",
+     "en": "One more week and it's New Year already. Do you have any resolutions?"
+    },
+    {
+     "nl": "Gelukkig nieuwjaar allemaal!",
+     "en": "Happy New Year, everyone!"
+    }
+   ],
    "fa": "سال نو"
   },
   {
@@ -113,6 +153,16 @@
     "nl": "Ga zo door!",
     "en": "Keep it up!"
    },
+   "more": [
+    {
+     "nl": "Zullen we doorgaan?",
+     "en": "Shall we continue?"
+    },
+    {
+     "nl": "Ik ga door tot het klaar is.",
+     "en": "I will carry on until it is finished."
+    }
+   ],
    "fa": "ادامه دادن"
   },
   {
@@ -132,6 +182,16 @@
     "nl": "Het plan is mislukt.",
     "en": "The plan failed."
    },
+   "more": [
+    {
+     "nl": "Mijn plan is mislukt.",
+     "en": "My plan has failed."
+    },
+    {
+     "nl": "Het geeft niet als het een keer mislukt.",
+     "en": "It does not matter if it goes wrong once."
+    }
+   ],
    "fa": "شکست خوردن"
   },
   {
@@ -144,6 +204,16 @@
     "nl": "Wat zijn je plannen voor de toekomst?",
     "en": "What are your plans for the future?"
    },
+   "more": [
+    {
+     "nl": "Niemand kent de toekomst.",
+     "en": "Nobody knows the future."
+    },
+    {
+     "nl": "In de toekomst wil ik in Leiden wonen.",
+     "en": "In the future I want to live in Leiden."
+    }
+   ],
    "fa": "آینده"
   },
   {
@@ -157,6 +227,16 @@
     "nl": "Ik heb een plan voor het nieuwe jaar.",
     "en": "I have a plan for the new year."
    },
+   "more": [
+    {
+     "nl": "Het plan is mislukt.",
+     "en": "The plan failed."
+    },
+    {
+     "nl": "Ik ben van plan om meer te sporten.",
+     "en": "I intend to exercise more."
+    }
+   ],
    "fa": "برنامه، نقشه"
   },
   {
@@ -168,6 +248,16 @@
     "nl": "Ik ben van plan om meer te sporten.",
     "en": "I intend to exercise more."
    },
+   "more": [
+    {
+     "nl": "Wat ben je van plan?",
+     "en": "What are you planning to do?"
+    },
+    {
+     "nl": "We zijn van plan een huis te kopen.",
+     "en": "We intend to buy a house."
+    }
+   ],
    "fa": "قصد داشتن",
    "note": "van plan zijn (om) te + infinitive"
   },
@@ -182,6 +272,16 @@
     "nl": "Mijn goede voornemen is elke dag Nederlands oefenen.",
     "en": "My resolution is to practise Dutch every day."
    },
+   "more": [
+    {
+     "nl": "Met nieuwjaar maken mensen voornemens.",
+     "en": "At New Year people make resolutions."
+    },
+    {
+     "nl": "Heb jij goede voornemens voor volgend jaar?",
+     "en": "Do you have resolutions for next year?"
+    }
+   ],
    "fa": "تصمیم (سال نو)"
   },
   {
@@ -195,6 +295,16 @@
     "nl": "Mijn doel is niveau B1.",
     "en": "My goal is level B1."
    },
+   "more": [
+    {
+     "nl": "Wat is jouw doel dit jaar?",
+     "en": "What is your goal this year?"
+    },
+    {
+     "nl": "Ik heb mijn doel gehaald.",
+     "en": "I have reached my goal."
+    }
+   ],
    "fa": "هدف"
   },
   {
@@ -208,6 +318,16 @@
     "nl": "Een eigen bedrijf is mijn droom.",
     "en": "A business of my own is my dream."
    },
+   "more": [
+    {
+     "nl": "Ik droom van een huis met een tuin.",
+     "en": "I dream of a house with a garden."
+    },
+    {
+     "nl": "Mijn droom is een eigen bedrijf.",
+     "en": "My dream is to have my own company."
+    }
+   ],
    "fa": "رؤیا"
   },
   {
@@ -227,6 +347,16 @@
     "nl": "Ik droom van een huis met een tuin.",
     "en": "I dream of a house with a garden."
    },
+   "more": [
+    {
+     "nl": "Ik droomde vannacht over Iran.",
+     "en": "I dreamed about Iran last night."
+    },
+    {
+     "nl": "Waar droom jij van?",
+     "en": "What do you dream of?"
+    }
+   ],
    "fa": "خواب دیدن، آرزو داشتن"
   },
   {
@@ -246,6 +376,16 @@
     "nl": "Ik hoop dat ik het examen haal.",
     "en": "I hope that I pass the exam."
    },
+   "more": [
+    {
+     "nl": "Ik hoop dat je komt.",
+     "en": "I hope that you come."
+    },
+    {
+     "nl": "Ik hoop dat ik werk vind.",
+     "en": "I hope I find work."
+    }
+   ],
    "fa": "امیدوار بودن"
   },
   {
@@ -265,6 +405,16 @@
     "nl": "Ik denk dat het gaat lukken.",
     "en": "I think it is going to work out."
    },
+   "more": [
+    {
+     "nl": "Ik denk dat ik ga stoppen.",
+     "en": "I think I'm going to quit."
+    },
+    {
+     "nl": "Denk je dat dat gaat lukken?",
+     "en": "Do you think that will work out?"
+    }
+   ],
    "fa": "فکر کردن"
   },
   {
@@ -284,6 +434,16 @@
     "nl": "Het is me gelukt!",
     "en": "I managed it!"
    },
+   "more": [
+    {
+     "nl": "Dat zal vast wel lukken.",
+     "en": "That will surely work out."
+    },
+    {
+     "nl": "Het examen zal wel lukken.",
+     "en": "The exam will probably go fine."
+    }
+   ],
    "fa": "موفق شدن",
    "note": "Impersonal: het lukt mij = I manage."
   },
@@ -304,6 +464,16 @@
     "nl": "Ze wil volgend jaar haar rijbewijs halen.",
     "en": "She wants to get her driving licence next year."
    },
+   "more": [
+    {
+     "nl": "Ik wil niveau B1 halen.",
+     "en": "I want to reach level B1."
+    },
+    {
+     "nl": "Ik hoop dat ik het examen haal.",
+     "en": "I hope that I pass the exam."
+    }
+   ],
    "fa": "گرفتن، قبول شدن"
   },
   {
@@ -323,6 +493,16 @@
     "nl": "Als je zakt, mag je het opnieuw doen.",
     "en": "If you fail, you may do it again."
    },
+   "more": [
+    {
+     "nl": "Ik ben voor mijn rijexamen gezakt.",
+     "en": "I failed my driving test."
+    },
+    {
+     "nl": "Als je zakt, probeer je het opnieuw.",
+     "en": "If you fail, you try again."
+    }
+   ],
    "fa": "رد شدن (در امتحان)"
   },
   {
@@ -336,6 +516,16 @@
     "nl": "Mijn Iraanse rijbewijs is hier niet meer geldig.",
     "en": "My Iranian driving licence is no longer valid here."
    },
+   "more": [
+    {
+     "nl": "Volgend jaar ga ik mijn rijbewijs halen.",
+     "en": "Next year I'm going to get my driving licence."
+    },
+    {
+     "nl": "Ze wil volgend jaar haar rijbewijs halen.",
+     "en": "She wants to get her driving licence next year."
+    }
+   ],
    "fa": "گواهینامه"
   },
   {
@@ -349,6 +539,16 @@
     "nl": "Volgende week begin ik met rijles.",
     "en": "Next week I start driving lessons."
    },
+   "more": [
+    {
+     "nl": "Ik wil volgende maand met rijles beginnen.",
+     "en": "I want to start driving lessons next month."
+    },
+    {
+     "nl": "Een rijles is behoorlijk duur.",
+     "en": "A driving lesson is quite expensive."
+    }
+   ],
    "fa": "کلاس رانندگی"
   },
   {
@@ -361,6 +561,16 @@
     "nl": "Voor de inburgering moet je examens doen.",
     "en": "For civic integration you have to take exams."
    },
+   "more": [
+    {
+     "nl": "Hij is klaar met zijn inburgering.",
+     "en": "He has finished his civic integration."
+    },
+    {
+     "nl": "De inburgering bestaat uit een paar examens.",
+     "en": "The civic integration consists of a few exams."
+    }
+   ],
    "fa": "ادغام اجتماعی"
   },
   {
@@ -380,6 +590,16 @@
     "nl": "Na het examen ga ik solliciteren.",
     "en": "After the exam I'm going to apply for jobs."
    },
+   "more": [
+    {
+     "nl": "Heb je al ergens gesolliciteerd?",
+     "en": "Have you applied anywhere yet?"
+    },
+    {
+     "nl": "Ben je al gaan solliciteren?",
+     "en": "Have you started applying yet?"
+    }
+   ],
    "fa": "درخواست کار دادن"
   },
   {
@@ -393,6 +613,16 @@
     "nl": "Ze wil later een eigen bedrijf beginnen.",
     "en": "She wants to start her own business later."
    },
+   "more": [
+    {
+     "nl": "Een eigen bedrijf is mijn droom.",
+     "en": "A business of my own is my dream."
+    },
+    {
+     "nl": "Het bedrijf heeft vijftig werknemers.",
+     "en": "The company has fifty employees."
+    }
+   ],
    "fa": "شرکت"
   },
   {
@@ -405,6 +635,16 @@
     "nl": "Ik ga vrijwilligerswerk doen in de bibliotheek.",
     "en": "I'm going to do voluntary work at the library."
    },
+   "more": [
+    {
+     "nl": "Zij doet vrijwilligerswerk in de bibliotheek.",
+     "en": "She does voluntary work at the library."
+    },
+    {
+     "nl": "Door vrijwilligerswerk leer je mensen kennen.",
+     "en": "You get to know people through voluntary work."
+    }
+   ],
    "fa": "کار داوطلبانه"
   },
   {
@@ -424,6 +664,16 @@
     "nl": "Wij sparen voor een reis naar Japan.",
     "en": "We're saving for a trip to Japan."
    },
+   "more": [
+    {
+     "nl": "Misschien. Eerst gaan we sparen voor een reis.",
+     "en": "Maybe. First we're going to save for a trip."
+    },
+    {
+     "nl": "We sparen elke maand honderd euro.",
+     "en": "We save a hundred euros every month."
+    }
+   ],
    "fa": "پس‌انداز کردن"
   },
   {
@@ -437,6 +687,16 @@
     "nl": "Voor een koophuis heb je een hypotheek nodig.",
     "en": "To buy a house you need a mortgage."
    },
+   "more": [
+    {
+     "nl": "Kunnen we een hypotheek krijgen?",
+     "en": "Can we get a mortgage?"
+    },
+    {
+     "nl": "De hypotheek loopt dertig jaar.",
+     "en": "The mortgage runs for thirty years."
+    }
+   ],
    "fa": "وام مسکن"
   },
   {
@@ -450,6 +710,16 @@
     "nl": "Over een paar jaar willen we een koophuis.",
     "en": "In a few years we want to buy our own house."
    },
+   "more": [
+    {
+     "nl": "Voor een koophuis heb je een hypotheek nodig.",
+     "en": "To buy a house you need a mortgage."
+    },
+    {
+     "nl": "Een koophuis is nu erg duur.",
+     "en": "A house to buy is very expensive now."
+    }
+   ],
    "fa": "خانهٔ ملکی"
   },
   {
@@ -469,6 +739,16 @@
     "nl": "Volgend jaar verandert er veel.",
     "en": "A lot will change next year."
    },
+   "more": [
+    {
+     "nl": "Vergeet niet om je wachtwoord te veranderen.",
+     "en": "Don't forget to change your password."
+    },
+    {
+     "nl": "De dienstregeling is in december veranderd.",
+     "en": "The timetable changed in December."
+    }
+   ],
    "fa": "تغییر کردن"
   },
   {
@@ -488,6 +768,16 @@
     "nl": "Hij wil stoppen met roken.",
     "en": "He wants to quit smoking."
    },
+   "more": [
+    {
+     "nl": "Ik denk dat ik ga stoppen.",
+     "en": "I think I'm going to quit."
+    },
+    {
+     "nl": "Wanneer stop je met werken?",
+     "en": "When do you stop working?"
+    }
+   ],
    "fa": "ترک کردن، ایستادن"
   },
   {
@@ -508,6 +798,16 @@
     "nl": "Het is moeilijk om dat vol te houden.",
     "en": "It's hard to keep that up."
    },
+   "more": [
+    {
+     "nl": "Klopt, maar nu beloof ik dat ik het volhoud.",
+     "en": "True, but now I promise I'll keep it up."
+    },
+    {
+     "nl": "Je bent er bijna, nog even volhouden!",
+     "en": "You are nearly there, hang on!"
+    }
+   ],
    "fa": "ادامه دادن"
   },
   {
@@ -528,6 +828,16 @@
     "nl": "Ik verheug me op de zomer.",
     "en": "I'm looking forward to the summer."
    },
+   "more": [
+    {
+     "nl": "Precies! Ze verheugt zich erop jullie weer te zien.",
+     "en": "Exactly! She’s looking forward to seeing you again."
+    },
+    {
+     "nl": "Ik verheug me op het weekend.",
+     "en": "I am looking forward to the weekend."
+    }
+   ],
    "fa": "مشتاقانه منتظر بودن"
   },
   {
@@ -539,6 +849,16 @@
     "nl": "Misschien ga ik volgend jaar studeren.",
     "en": "Maybe I'll study next year."
    },
+   "more": [
+    {
+     "nl": "Misschien ga ik een cursus doen.",
+     "en": "Maybe I will start a course."
+    },
+    {
+     "nl": "Misschien gaan we in de zomer reizen.",
+     "en": "Maybe we'll travel in the summer."
+    }
+   ],
    "fa": "شاید"
   },
   {
@@ -550,6 +870,16 @@
     "nl": "We blijven waarschijnlijk in Utrecht.",
     "en": "We'll probably stay in Utrecht."
    },
+   "more": [
+    {
+     "nl": "Nee, uw longen klinken goed. Het is waarschijnlijk griep.",
+     "en": "No, your lungs sound fine. It is probably the flu."
+    },
+    {
+     "nl": "Waarschijnlijk blijven we thuis.",
+     "en": "We will probably stay at home."
+    }
+   ],
    "fa": "احتمالاً"
   },
   {
@@ -561,6 +891,16 @@
     "nl": "Ik kom zeker.",
     "en": "I'll certainly come."
    },
+   "more": [
+    {
+     "nl": "Ik weet zeker dat het lukt.",
+     "en": "I'm sure it will work out."
+    },
+    {
+     "nl": "Hij kijkt er zeker naar.",
+     "en": "He will definitely look at it."
+    }
+   ],
    "fa": "حتماً"
   },
   {
@@ -572,6 +912,16 @@
     "nl": "Binnenkort krijg ik de uitslag.",
     "en": "I'll get the result soon."
    },
+   "more": [
+    {
+     "nl": "Zullen we binnenkort afspreken?",
+     "en": "Shall we meet up soon?"
+    },
+    {
+     "nl": "Binnenkort gaan we verhuizen.",
+     "en": "We are going to move soon."
+    }
+   ],
    "fa": "به‌زودی"
   },
   {
@@ -583,6 +933,16 @@
     "nl": "Uiteindelijk wil ik als ingenieur werken.",
     "en": "Eventually I want to work as an engineer."
    },
+   "more": [
+    {
+     "nl": "Uiteindelijk kwam alles goed.",
+     "en": "In the end everything turned out fine."
+    },
+    {
+     "nl": "Uiteindelijk hebben we een huis gevonden.",
+     "en": "We eventually found a house."
+    }
+   ],
    "fa": "در نهایت"
   },
   {
@@ -594,6 +954,16 @@
     "nl": "Volgend jaar gaan we verhuizen.",
     "en": "Next year we're going to move."
    },
+   "more": [
+    {
+     "nl": "Tot volgende week!",
+     "en": "See you next week!"
+    },
+    {
+     "nl": "Wat hoop je voor volgend jaar?",
+     "en": "What do you hope for next year?"
+    }
+   ],
    "fa": "بعدی"
   },
   {
@@ -605,6 +975,16 @@
     "nl": "Ik wil een eigen huis.",
     "en": "I want my own house."
    },
+   "more": [
+    {
+     "nl": "Een eigen bedrijf is mijn droom.",
+     "en": "A business of my own is my dream."
+    },
+    {
+     "nl": "Ze wil later een eigen bedrijf beginnen.",
+     "en": "She wants to start her own business later."
+    }
+   ],
    "fa": "خودِ، شخصی"
   },
   {
@@ -616,6 +996,16 @@
     "nl": "Over een jaar spreek ik beter Nederlands.",
     "en": "In a year I'll speak better Dutch."
    },
+   "more": [
+    {
+     "nl": "Over een jaar spreek ik goed Nederlands.",
+     "en": "In a year's time I will speak good Dutch."
+    },
+    {
+     "nl": "Waar woon je over een jaar?",
+     "en": "Where will you live in a year's time?"
+    }
+   ],
    "fa": "یک سال دیگر"
   },
   {
@@ -627,6 +1017,16 @@
     "nl": "In september begin ik aan een cursus.",
     "en": "In September I start a course."
    },
+   "more": [
+    {
+     "nl": "Ik begin aan een nieuwe cursus.",
+     "en": "I am starting a new course."
+    },
+    {
+     "nl": "Wanneer begin je aan je huiswerk?",
+     "en": "When are you starting on your homework?"
+    }
+   ],
    "fa": "شروع کردن"
   }
  ],

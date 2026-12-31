@@ -1,6 +1,6 @@
 import { UNITS } from '../../src/content/load';
 import { checkAnswer } from '../../src/learn/checker';
-import { COOP_GAME_TTL_MS, COOP_MODES, COOP_OPEN_MS, CoopChannel, CoopNotFoundError, makeCoopSet, newCoopCode, pointsFor, scoreCoop, seededShuffle } from '../../src/learn/coop';
+import { compareCards, COOP_GAME_TTL_MS, COOP_MODES, COOP_OPEN_MS, CoopChannel, CoopNotFoundError, makeCoopSet, newCoopCode, pointsFor, scoreCoop, seededShuffle, togetherMode } from '../../src/learn/coop';
 import { FakeRelay } from '../../src/sync/fakeRelay';
 
 describe('co-op item sets', () => {
@@ -31,6 +31,21 @@ describe('co-op item sets', () => {
     }
   });
 
+  it('flashcards mix words both have reached with everyday phrases', () => {
+    const { items } = makeCoopSet('flashcards', UNITS, 2, 's', 20);
+    expect(items.every((i) => i.kind === 'card')).toBe(true);
+    const phrases = items.filter((i) => i.id.startsWith('u00/')).length;
+    expect(phrases).toBe(6);
+    expect(items.filter((i) => /^u0[12]\//.test(i.id))).toHaveLength(20 - phrases);
+    expect(new Set(items.map((i) => i.id)).size).toBe(20);
+  });
+
+  it('the evening never ends with dictation, and flashcards get their turn', () => {
+    const modes = Array.from({ length: 10 }, (_, d) => togetherMode(`2027-01-${10 + d}`));
+    expect(modes).toContain('flashcards');
+    expect(modes).not.toContain('dictationSwap');
+  });
+
   it('shuffle keeps all elements', () => {
     expect(seededShuffle([1, 2, 3, 4, 5], 'a').sort()).toEqual([1, 2, 3, 4, 5]);
   });
@@ -45,6 +60,11 @@ describe('scoring', () => {
     const partner = [{ itemId: 'a', correct: true, ms: 3000 }, { itemId: 'b', correct: true, ms: 3000 }];
     expect(scoreCoop('coopQuiz', mine, partner)).toEqual({ mine: 10, partner: 20, team: 35, bothRight: 1 });
   });
+});
+
+it('comparing cards leaves out what the other has not answered', () => {
+  const a = (itemId: string, correct: boolean) => ({ itemId, correct, ms: 1 });
+  expect(compareCards([a('x', true), a('y', false), a('z', true)], [a('x', false), a('y', true)])).toEqual({ both: [], onlyMe: ['x'], onlyPartner: ['y'], neither: [] });
 });
 
 describe('two-laptop channel', () => {

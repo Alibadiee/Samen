@@ -49,6 +49,16 @@
     "nl": "Marieke pakte een oud fotoalbum.",
     "en": "Marieke got out an old photo album."
    },
+   "more": [
+    {
+     "nl": "We keken samen in het fotoalbum.",
+     "en": "We looked through the photo album together."
+    },
+    {
+     "nl": "Mijn moeder bewaart alle fotoalbums.",
+     "en": "My mother keeps all the photo albums."
+    }
+   ],
    "fa": "آلبوم عکس"
   },
   {
@@ -62,6 +72,16 @@
     "nl": "Op woensdag aten we pannenkoeken.",
     "en": "On Wednesdays we ate pancakes."
    },
+   "more": [
+    {
+     "nl": "Oma bakte vroeger pannenkoeken.",
+     "en": "Grandma used to make pancakes."
+    },
+    {
+     "nl": "Wil je een pannenkoek met kaas?",
+     "en": "Would you like a pancake with cheese?"
+    }
+   ],
    "fa": "پنکیک"
   },
   {
@@ -75,6 +95,16 @@
     "nl": "Bij de thee kregen we een koekje.",
     "en": "With tea we got a biscuit."
    },
+   "more": [
+    {
+     "nl": "Wie heeft het laatste koekje gegeten?",
+     "en": "Who ate the last biscuit?"
+    },
+    {
+     "nl": "Mijn oma bakte altijd koekjes.",
+     "en": "My grandma always baked biscuits."
+    }
+   ],
    "fa": "بیسکویت"
   },
   {
@@ -88,6 +118,16 @@
     "nl": "Had jij als kind een huisdier?",
     "en": "Did you have a pet as a child?"
    },
+   "more": [
+    {
+     "nl": "Wij hebben geen huisdieren.",
+     "en": "We have no pets."
+    },
+    {
+     "nl": "Had jij vroeger een huisdier?",
+     "en": "Did you have a pet when you were young?"
+    }
+   ],
    "fa": "حیوان خانگی"
   },
   {
@@ -101,6 +141,16 @@
     "nl": "Mijn oma vertelde over de oorlog.",
     "en": "My grandma told about the war."
    },
+   "more": [
+    {
+     "nl": "Mijn opa praatte nooit over de oorlog.",
+     "en": "My grandpa never talked about the war."
+    },
+    {
+     "nl": "De oorlog duurde vijf jaar.",
+     "en": "The war lasted five years."
+    }
+   ],
    "fa": "جنگ"
   },
   {
@@ -114,6 +164,16 @@
     "nl": "Wij hadden thuis geen televisie.",
     "en": "We had no television at home."
    },
+   "more": [
+    {
+     "nl": "Wij hadden vroeger geen televisie.",
+     "en": "We did not use to have a television."
+    },
+    {
+     "nl": "Wat is er op televisie?",
+     "en": "What is on television?"
+    }
+   ],
    "fa": "تلویزیون"
   },
   {
@@ -134,6 +194,16 @@
     "nl": "Wij verveelden ons nooit.",
     "en": "We were never bored."
    },
+   "more": [
+    {
+     "nl": "Als kind verveelde ik me nooit.",
+     "en": "As a child I was never bored."
+    },
+    {
+     "nl": "Verveel je je?",
+     "en": "Are you bored?"
+    }
+   ],
    "fa": "حوصله سر رفتن"
   },
   {
@@ -154,6 +224,16 @@
     "nl": "Mijn vader las elke avond voor.",
     "en": "My father read aloud every evening."
    },
+   "more": [
+    {
+     "nl": "Wil je mij een verhaal voorlezen?",
+     "en": "Will you read me a story?"
+    },
+    {
+     "nl": "Wij lezen de kinderen elke avond voor.",
+     "en": "We read to the children every evening."
+    }
+   ],
    "fa": "بلند خواندن (برای کسی)"
   },
   {
@@ -174,6 +254,16 @@
     "nl": "Ik mocht niet laat opblijven.",
     "en": "I was not allowed to stay up late."
    },
+   "more": [
+    {
+     "nl": "We mochten nooit lang opblijven.",
+     "en": "We were never allowed to stay up late."
+    },
+    {
+     "nl": "Zaterdag bleven we laat op.",
+     "en": "We stayed up late on Saturday."
+    }
+   ],
    "fa": "بیدار ماندن"
   },
   {
@@ -193,6 +283,16 @@
     "nl": "Ik durfde niets te zeggen.",
     "en": "I didn't dare say anything."
    },
+   "more": [
+    {
+     "nl": "Dat weet ik niet, want ik durf hem niet aan te zetten.",
+     "en": "I don’t know, because I don’t dare switch it on."
+    },
+    {
+     "nl": "Durf jij van de hoge duikplank?",
+     "en": "Do you dare to jump off the high diving board?"
+    }
+   ],
    "fa": "جرأت داشتن"
   },
   {
@@ -205,6 +305,16 @@
     "nl": "Ik had een fijne jeugd.",
     "en": "I had a nice childhood."
    },
+   "more": [
+    {
+     "nl": "En jullie? Hoe was jullie jeugd?",
+     "en": "And you two? What was your childhood like?"
+    },
+    {
+     "nl": "Hij had een gelukkige jeugd.",
+     "en": "He had a happy childhood."
+    }
+   ],
    "fa": "دوران نوجوانی / کودکی"
   },
   {
@@ -216,6 +326,16 @@
     "nl": "Vroeger woonde ik in een klein dorp.",
     "en": "I used to live in a small village."
    },
+   "more": [
+    {
+     "nl": "Mis je iets van vroeger?",
+     "en": "Do you miss anything from the past?"
+    },
+    {
+     "nl": "Wat mocht je vroeger niet?",
+     "en": "What were you not allowed to do?"
+    }
+   ],
    "fa": "قدیم‌ها"
   },
   {
@@ -236,6 +356,16 @@
     "nl": "Ik groeide op in Shiraz.",
     "en": "I grew up in Shiraz."
    },
+   "more": [
+    {
+     "nl": "Waar ben jij eigenlijk opgegroeid?",
+     "en": "Where did you actually grow up?"
+    },
+    {
+     "nl": "Waar ben je opgegroeid?",
+     "en": "Where did you grow up?"
+    }
+   ],
    "fa": "بزرگ شدن"
   },
   {
@@ -249,6 +379,16 @@
     "nl": "Dat is een mooie herinnering.",
     "en": "That is a lovely memory."
    },
+   "more": [
+    {
+     "nl": "Ik heb goede herinneringen aan die tijd.",
+     "en": "I have good memories of that time."
+    },
+    {
+     "nl": "Die foto is een herinnering aan mijn opa.",
+     "en": "That photo is a reminder of my grandpa."
+    }
+   ],
    "fa": "خاطره"
   },
   {
@@ -269,6 +409,16 @@
     "nl": "Ik herinner me die dag nog goed.",
     "en": "I still remember that day well."
    },
+   "more": [
+    {
+     "nl": "Herinner je je die zomer nog?",
+     "en": "Do you still remember that summer?"
+    },
+    {
+     "nl": "Ik herinner me haar naam niet.",
+     "en": "I do not remember her name."
+    }
+   ],
    "fa": "به یاد آوردن",
    "note": "Reflexive: ik herinner me, jij herinnert je."
   },
@@ -283,6 +433,16 @@
     "nl": "Het dorp had maar één school.",
     "en": "The village had only one school."
    },
+   "more": [
+    {
+     "nl": "Ik woonde in een dorp.",
+     "en": "I lived in a village."
+    },
+    {
+     "nl": "In ons dorp kende iedereen elkaar.",
+     "en": "In our village everyone knew each other."
+    }
+   ],
    "fa": "روستا"
   },
   {
@@ -295,6 +455,16 @@
     "nl": "Ze groeide op op het platteland.",
     "en": "She grew up in the countryside."
    },
+   "more": [
+    {
+     "nl": "Mijn oma woonde op het platteland.",
+     "en": "My grandma lived in the countryside."
+    },
+    {
+     "nl": "Op het platteland is het rustig.",
+     "en": "It is quiet in the countryside."
+    }
+   ],
    "fa": "حومه، روستا"
   },
   {
@@ -308,6 +478,16 @@
     "nl": "Mijn opa had een boerderij.",
     "en": "My grandpa had a farm."
    },
+   "more": [
+    {
+     "nl": "Mijn vader werkte op een boerderij.",
+     "en": "My father worked on a farm."
+    },
+    {
+     "nl": "Moest je als kind op de boerderij helpen?",
+     "en": "Did you have to help on the farm as a child?"
+    }
+   ],
    "fa": "مزرعه"
   },
   {
@@ -327,7 +507,17 @@
    "example": {
     "nl": "Kinderen speelden vroeger veel buiten.",
     "en": "Children used to play outside a lot."
-   }
+   },
+   "more": [
+    {
+     "nl": "Na school gingen we buitenspelen.",
+     "en": "After school we went to play outside."
+    },
+    {
+     "nl": "Kinderen moeten vaker buitenspelen.",
+     "en": "Children should play outside more often."
+    }
+   ]
   },
   {
    "id": "l-speelgoed",
@@ -339,6 +529,16 @@
     "nl": "Wij hadden niet veel speelgoed.",
     "en": "We didn't have many toys."
    },
+   "more": [
+    {
+     "nl": "We hadden weinig speelgoed.",
+     "en": "We had few toys."
+    },
+    {
+     "nl": "Ruim je speelgoed op!",
+     "en": "Tidy up your toys!"
+    }
+   ],
    "fa": "اسباب‌بازی"
   },
   {
@@ -352,6 +552,16 @@
     "nl": "Mijn pop heette Lisa.",
     "en": "My doll was called Lisa."
    },
+   "more": [
+    {
+     "nl": "Mijn zus speelde met haar pop.",
+     "en": "My sister played with her doll."
+    },
+    {
+     "nl": "De pop had lang haar.",
+     "en": "The doll had long hair."
+    }
+   ],
    "fa": "عروسک"
   },
   {
@@ -365,6 +575,16 @@
     "nl": "Op het schoolplein speelden we met knikkers.",
     "en": "In the schoolyard we played with marbles."
    },
+   "more": [
+    {
+     "nl": "Ik had een zak vol knikkers.",
+     "en": "I had a bag full of marbles."
+    },
+    {
+     "nl": "De knikker rolde onder de kast.",
+     "en": "The marble rolled under the cupboard."
+    }
+   ],
    "fa": "تیله"
   },
   {
@@ -377,6 +597,16 @@
     "nl": "We speelden verstoppertje in de tuin.",
     "en": "We played hide-and-seek in the garden."
    },
+   "more": [
+    {
+     "nl": "We speelden verstoppertje in het bos.",
+     "en": "We played hide-and-seek in the woods."
+    },
+    {
+     "nl": "Verstoppertje was mijn favoriete spel.",
+     "en": "Hide-and-seek was my favourite game."
+    }
+   ],
    "fa": "قایم‌باشک"
   },
   {
@@ -390,6 +620,16 @@
     "nl": "Het schoolplein was klein.",
     "en": "The schoolyard was small."
    },
+   "more": [
+    {
+     "nl": "Op het schoolplein speelden we met knikkers.",
+     "en": "In the schoolyard we played with marbles."
+    },
+    {
+     "nl": "Na de les stonden we op het schoolplein.",
+     "en": "After class we stood in the schoolyard."
+    }
+   ],
    "fa": "حیاط مدرسه"
   },
   {
@@ -403,6 +643,16 @@
     "nl": "Onze juf was heel lief.",
     "en": "Our teacher was very sweet."
    },
+   "more": [
+    {
+     "nl": "Mijn juf was heel streng.",
+     "en": "My teacher was very strict."
+    },
+    {
+     "nl": "Hoe was je eerste juf of meester?",
+     "en": "What was your first teacher like?"
+    }
+   ],
    "fa": "خانم معلم"
   },
   {
@@ -416,6 +666,16 @@
     "nl": "De meester las elke middag voor.",
     "en": "The teacher read aloud every afternoon."
    },
+   "more": [
+    {
+     "nl": "Hoe was je eerste juf of meester?",
+     "en": "What was your first teacher like?"
+    },
+    {
+     "nl": "Het was niet altijd leuk, hoor. De meester was heel streng.",
+     "en": "It wasn't always fun, you know. The teacher was very strict."
+    }
+   ],
    "fa": "آقا معلم"
   },
   {
@@ -429,6 +689,16 @@
     "nl": "Er zaten dertig kinderen in mijn klas.",
     "en": "There were thirty children in my class."
    },
+   "more": [
+    {
+     "nl": "We zaten in dezelfde klas.",
+     "en": "We were in the same class."
+    },
+    {
+     "nl": "In de klas was het altijd stil.",
+     "en": "It was always quiet in the classroom."
+    }
+   ],
    "fa": "کلاس"
   },
   {
@@ -442,6 +712,16 @@
     "nl": "Op mijn school droegen we een uniform.",
     "en": "At my school we wore a uniform."
    },
+   "more": [
+    {
+     "nl": "Op school droegen we een uniform.",
+     "en": "We wore a uniform at school."
+    },
+    {
+     "nl": "Het uniform was blauw.",
+     "en": "The uniform was blue."
+    }
+   ],
    "fa": "لباس فرم"
   },
   {
@@ -461,6 +741,16 @@
     "nl": "Vroeger droeg ik altijd een bril.",
     "en": "I always used to wear glasses."
    },
+   "more": [
+    {
+     "nl": "Op mijn school droegen we een uniform.",
+     "en": "At my school we wore a uniform."
+    },
+    {
+     "nl": "Je buurvrouw draagt een zware tas. Wat zeg je?",
+     "en": "Your neighbour is carrying a heavy bag. What do you say?"
+    }
+   ],
    "fa": "پوشیدن، حمل کردن"
   },
   {
@@ -472,6 +762,16 @@
     "nl": "Als kind was ik erg verlegen.",
     "en": "As a child I was very shy."
    },
+   "more": [
+    {
+     "nl": "Ik was juist heel verlegen. Ik las liever een boek.",
+     "en": "I was very shy, actually. I preferred reading a book."
+    },
+    {
+     "nl": "Als kind was ik heel verlegen.",
+     "en": "I was very shy as a child."
+    }
+   ],
    "fa": "خجالتی"
   },
   {
@@ -483,6 +783,16 @@
     "nl": "Mijn broer was een ondeugend jongetje.",
     "en": "My brother was a naughty little boy."
    },
+   "more": [
+    {
+     "nl": "Mijn broer was vaak ondeugend.",
+     "en": "My brother was often naughty."
+    },
+    {
+     "nl": "Wat een ondeugende hond!",
+     "en": "What a naughty dog!"
+    }
+   ],
    "fa": "شیطان"
   },
   {
@@ -495,6 +805,16 @@
     "nl": "Wij haalden vaak kattenkwaad uit.",
     "en": "We often got up to mischief."
    },
+   "more": [
+    {
+     "nl": "Haalde je weleens kattenkwaad uit?",
+     "en": "Did you ever get up to mischief?"
+    },
+    {
+     "nl": "Soms wel. Ik haalde veel kattenkwaad uit.",
+     "en": "Sometimes, yes. I got up to a lot of mischief."
+    }
+   ],
    "fa": "شیطنت"
   },
   {
@@ -508,6 +828,16 @@
     "nl": "Voor die grap kreeg ik straf.",
     "en": "I got punished for that joke."
    },
+   "more": [
+    {
+     "nl": "Kreeg je vaak straf?",
+     "en": "Did you often get punished?"
+    },
+    {
+     "nl": "Zij kreeg straf van de juf.",
+     "en": "The teacher punished her."
+    }
+   ],
    "fa": "تنبیه"
   },
   {
@@ -520,6 +850,16 @@
     "nl": "Van mijn zakgeld kocht ik snoep.",
     "en": "I bought sweets with my pocket money."
    },
+   "more": [
+    {
+     "nl": "We kregen elke week zakgeld.",
+     "en": "We got pocket money every week."
+    },
+    {
+     "nl": "Ik kreeg elke week een beetje zakgeld.",
+     "en": "I got a little pocket money every week."
+    }
+   ],
    "fa": "پول توجیبی"
   },
   {
@@ -532,6 +872,16 @@
     "nl": "We mochten alleen in het weekend snoep.",
     "en": "We were only allowed sweets at the weekend."
    },
+   "more": [
+    {
+     "nl": "Van mijn zakgeld kocht ik snoep.",
+     "en": "I bought sweets with my pocket money."
+    },
+    {
+     "nl": "Wij kregen alleen in het weekend snoep.",
+     "en": "We only got sweets at the weekend."
+    }
+   ],
    "fa": "آب‌نبات"
   },
   {
@@ -551,6 +901,16 @@
     "nl": "We klommen in de hoge boom.",
     "en": "We climbed the tall tree."
    },
+   "more": [
+    {
+     "nl": "We klommen vaak in de oude boom.",
+     "en": "We often climbed the old tree."
+    },
+    {
+     "nl": "Toen ik klein was, klom ik in alle bomen.",
+     "en": "When I was little, I climbed all the trees."
+    }
+   ],
    "fa": "بالا رفتن"
   },
   {
@@ -564,6 +924,16 @@
     "nl": "Achter het huis stond een oude boom.",
     "en": "There was an old tree behind the house."
    },
+   "more": [
+    {
+     "nl": "Mijn zus viel uit de boom.",
+     "en": "My sister fell out of the tree."
+    },
+    {
+     "nl": "We klommen in de hoge boom.",
+     "en": "We climbed the tall tree."
+    }
+   ],
    "fa": "درخت"
   },
   {
@@ -577,6 +947,16 @@
     "nl": "Het verhaal was heel spannend.",
     "en": "The story was very exciting."
    },
+   "more": [
+    {
+     "nl": "Mijn oma vertelde verhalen.",
+     "en": "My grandma told stories."
+    },
+    {
+     "nl": "Vertel eens een verhaal over vroeger.",
+     "en": "Tell me a story about the old days."
+    }
+   ],
    "fa": "داستان"
   },
   {
@@ -596,6 +976,16 @@
     "nl": "In de zomer zwommen we in de rivier.",
     "en": "In summer we swam in the river."
    },
+   "more": [
+    {
+     "nl": "We zwommen in de zee.",
+     "en": "We swam in the sea."
+    },
+    {
+     "nl": "Kun je zwemmen?",
+     "en": "Can you swim?"
+    }
+   ],
    "fa": "شنا کردن"
   },
   {
@@ -609,6 +999,16 @@
     "nl": "Nederlandse kinderen hebben vroeg zwemles.",
     "en": "Dutch children have swimming lessons early."
    },
+   "more": [
+    {
+     "nl": "Ik had op woensdag zwemles.",
+     "en": "I had a swimming lesson on Wednesdays."
+    },
+    {
+     "nl": "De zwemles was heel koud.",
+     "en": "The swimming lesson was very cold."
+    }
+   ],
    "fa": "کلاس شنا"
   },
   {
@@ -628,6 +1028,16 @@
     "nl": "In de winter schaatsten we op de sloot.",
     "en": "In winter we skated on the ditch."
    },
+   "more": [
+    {
+     "nl": "Ik kon niet goed schaatsen.",
+     "en": "I could not skate well."
+    },
+    {
+     "nl": "In de winter gingen we schaatsen.",
+     "en": "In winter we went skating."
+    }
+   ],
    "fa": "اسکیت روی یخ"
   },
   {
@@ -641,6 +1051,16 @@
     "nl": "Ik viel als kind in de sloot.",
     "en": "As a child I fell into the ditch."
    },
+   "more": [
+    {
+     "nl": "In de winter schaatsten we op de sloot.",
+     "en": "In winter we skated on the ditch."
+    },
+    {
+     "nl": "Hij viel vroeger vaak in de sloot.",
+     "en": "He often used to fall into the ditch."
+    }
+   ],
    "fa": "جوی آب"
   },
   {
@@ -652,6 +1072,16 @@
     "nl": "Toen ik klein was, had ik een hond.",
     "en": "When I was little, I had a dog."
    },
+   "more": [
+    {
+     "nl": "Toen ik klein was, woonden we in een dorp.",
+     "en": "When I was little, we lived in a village."
+    },
+    {
+     "nl": "Ik was tien toen we verhuisden.",
+     "en": "I was ten when we moved."
+    }
+   ],
    "fa": "وقتی (در گذشته)",
    "note": "Toen + past; the verb goes to the end."
   }

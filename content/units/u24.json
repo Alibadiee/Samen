@@ -49,7 +49,17 @@
    "example": {
     "nl": "Morgen heb ik een sollicitatiegesprek.",
     "en": "Tomorrow I have a job interview."
-   }
+   },
+   "more": [
+    {
+     "nl": "Hoe ging je sollicitatiegesprek?",
+     "en": "How did your job interview go?"
+    },
+    {
+     "nl": "Trek iets netjes aan voor je sollicitatiegesprek.",
+     "en": "Wear something smart for your job interview."
+    }
+   ]
   },
   {
    "id": "l-kandidaat",
@@ -61,7 +71,17 @@
    "example": {
     "nl": "Er zijn nog twee andere kandidaten.",
     "en": "There are two other candidates."
-   }
+   },
+   "more": [
+    {
+     "nl": "Er zijn nog drie kandidaten over.",
+     "en": "There are three candidates left."
+    },
+    {
+     "nl": "Zij is de beste kandidaat.",
+     "en": "She is the best candidate."
+    }
+   ]
   },
   {
    "id": "l-kwaliteit",
@@ -73,7 +93,17 @@
    "example": {
     "nl": "Wat zijn uw kwaliteiten?",
     "en": "What are your strengths?"
-   }
+   },
+   "more": [
+    {
+     "nl": "De kwaliteit is belangrijker dan de prijs.",
+     "en": "The quality is more important than the price."
+    },
+    {
+     "nl": "Geduld is een van mijn kwaliteiten.",
+     "en": "Patience is one of my strengths."
+    }
+   ]
   },
   {
    "id": "l-valkuil",
@@ -86,6 +116,16 @@
     "nl": "Mijn valkuil is dat ik te veel zelf wil doen.",
     "en": "My pitfall is that I want to do too much myself."
    },
+   "more": [
+    {
+     "nl": "En wat is uw valkuil?",
+     "en": "And what is your pitfall?"
+    },
+    {
+     "nl": "En heeft u ook een valkuil?",
+     "en": "And do you have a pitfall too?"
+    }
+   ],
    "note": "A common interview word for a weak point."
   },
   {
@@ -99,7 +139,17 @@
    "example": {
     "nl": "Ik zoek een nieuwe uitdaging.",
     "en": "I’m looking for a new challenge."
-   }
+   },
+   "more": [
+    {
+     "nl": "Ik ben toe aan een nieuwe uitdaging.",
+     "en": "I am ready for a new challenge."
+    },
+    {
+     "nl": "Een nieuwe taal leren is een uitdaging.",
+     "en": "Learning a new language is a challenge."
+    }
+   ]
   },
   {
    "id": "l-ambitie",
@@ -112,7 +162,17 @@
    "example": {
     "nl": "Wat zijn uw ambities?",
     "en": "What are your ambitions?"
-   }
+   },
+   "more": [
+    {
+     "nl": "Zij heeft veel ambitie.",
+     "en": "She has a lot of ambition."
+    },
+    {
+     "nl": "Mijn ambitie is om teamleider te worden.",
+     "en": "My ambition is to become a team leader."
+    }
+   ]
   },
   {
    "id": "l-doorgroeien",
@@ -131,7 +191,17 @@
    "example": {
     "nl": "Ik zou graag willen doorgroeien.",
     "en": "I would like to advance."
-   }
+   },
+   "more": [
+    {
+     "nl": "Kan ik hier doorgroeien?",
+     "en": "Can I advance here?"
+    },
+    {
+     "nl": "Hij is doorgegroeid tot manager.",
+     "en": "He has worked his way up to manager."
+    }
+   ]
   },
   {
    "id": "l-ontwikkelen",
@@ -150,7 +220,17 @@
    "example": {
     "nl": "Ik wil mezelf verder ontwikkelen.",
     "en": "I want to develop myself further."
-   }
+   },
+   "more": [
+    {
+     "nl": "Wij ontwikkelen software voor ziekenhuizen.",
+     "en": "We develop software for hospitals."
+    },
+    {
+     "nl": "Hij heeft zich snel ontwikkeld.",
+     "en": "He has developed quickly."
+    }
+   ]
   },
   {
    "id": "l-samenwerken",
@@ -170,7 +250,17 @@
    "example": {
     "nl": "Ik werk graag samen met anderen.",
     "en": "I like working with others."
-   }
+   },
+   "more": [
+    {
+     "nl": "Ik werk graag met anderen samen.",
+     "en": "I like working together with others."
+    },
+    {
+     "nl": "De twee teams hebben goed samengewerkt.",
+     "en": "The two teams worked together well."
+    }
+   ]
   },
   {
    "id": "l-overleggen",
@@ -189,7 +279,17 @@
    "example": {
     "nl": "Ik overleg eerst met mijn leidinggevende.",
     "en": "I first consult my manager."
-   }
+   },
+   "more": [
+    {
+     "nl": "In die situatie zou ik eerst overleggen.",
+     "en": "In that situation I would consult first."
+    },
+    {
+     "nl": "Ik moet dat eerst met mijn baas overleggen.",
+     "en": "I have to discuss that with my boss first."
+    }
+   ]
   },
   {
    "id": "l-omgaan",
@@ -209,6 +309,16 @@
     "nl": "Hoe gaat u om met stress?",
     "en": "How do you cope with stress?"
    },
+   "more": [
+    {
+     "nl": "Hoe ga je met kritiek om?",
+     "en": "How do you deal with criticism?"
+    },
+    {
+     "nl": "Zij kan goed met klanten omgaan.",
+     "en": "She is good at dealing with customers."
+    }
+   ],
    "note": "omgaan met + person or problem"
   },
   {
@@ -221,7 +331,17 @@
    "example": {
     "nl": "In de winter is er veel stress op het werk.",
     "en": "In winter there is a lot of stress at work."
-   }
+   },
+   "more": [
+    {
+     "nl": "Hoe gaat u om met stress?",
+     "en": "How do you cope with stress?"
+    },
+    {
+     "nl": "Ik heb veel stress op mijn werk.",
+     "en": "I have a lot of stress at work."
+    }
+   ]
   },
   {
    "id": "l-team",
@@ -234,7 +354,17 @@
    "example": {
     "nl": "We werken in een klein team.",
     "en": "We work in a small team."
-   }
+   },
+   "more": [
+    {
+     "nl": "Ik zou graag in een team werken.",
+     "en": "I would like to work in a team."
+    },
+    {
+     "nl": "Het team bestaat uit zes mensen.",
+     "en": "The team consists of six people."
+    }
+   ]
   },
   {
    "id": "l-verwachting",
@@ -247,7 +377,17 @@
    "example": {
     "nl": "Wat zijn uw verwachtingen van deze baan?",
     "en": "What are your expectations of this job?"
-   }
+   },
+   "more": [
+    {
+     "nl": "Wat zijn uw verwachtingen?",
+     "en": "What are your expectations?"
+    },
+    {
+     "nl": "Het resultaat was boven verwachting.",
+     "en": "The result was beyond expectation."
+    }
+   ]
   },
   {
    "id": "l-arbeidsvoorwaarden",
@@ -259,7 +399,17 @@
    "example": {
     "nl": "We bespreken de arbeidsvoorwaarden later.",
     "en": "We’ll discuss the employment conditions later."
-   }
+   },
+   "more": [
+    {
+     "nl": "De arbeidsvoorwaarden zijn hier goed.",
+     "en": "The employment conditions are good here."
+    },
+    {
+     "nl": "Kunnen we over de arbeidsvoorwaarden praten?",
+     "en": "Can we talk about the employment conditions?"
+    }
+   ]
   },
   {
    "id": "l-vakantiedag",
@@ -271,7 +421,17 @@
    "example": {
     "nl": "Ik krijg 25 vakantiedagen per jaar.",
     "en": "I get 25 days of leave a year."
-   }
+   },
+   "more": [
+    {
+     "nl": "Hoeveel vakantiedagen krijg ik?",
+     "en": "How many days of holiday do I get?"
+    },
+    {
+     "nl": "Ik neem vrijdag een vakantiedag op.",
+     "en": "I am taking Friday off."
+    }
+   ]
   },
   {
    "id": "l-aannemen",
@@ -291,7 +451,17 @@
    "example": {
     "nl": "Ze hebben mij aangenomen!",
     "en": "They hired me!"
-   }
+   },
+   "more": [
+    {
+     "nl": "Het bedrijf neemt nieuwe mensen aan.",
+     "en": "The company is hiring new people."
+    },
+    {
+     "nl": "We willen je graag aannemen.",
+     "en": "We would like to hire you."
+    }
+   ]
   },
   {
    "id": "l-indruk",
@@ -304,7 +474,17 @@
    "example": {
     "nl": "Ze maakte een goede indruk.",
     "en": "She made a good impression."
-   }
+   },
+   "more": [
+    {
+     "nl": "Je hebt een goede indruk gemaakt.",
+     "en": "You made a good impression."
+    },
+    {
+     "nl": "Ik heb de indruk dat hij twijfelt.",
+     "en": "I have the impression that he is hesitating."
+    }
+   ]
   },
   {
    "id": "l-zelfverzekerd",
@@ -315,7 +495,17 @@
    "example": {
     "nl": "Ze kwam heel zelfverzekerd over.",
     "en": "She came across as very confident."
-   }
+   },
+   "more": [
+    {
+     "nl": "Zij kwam zelfverzekerd over.",
+     "en": "She came across as self-confident."
+    },
+    {
+     "nl": "Probeer zelfverzekerd te praten.",
+     "en": "Try to speak with confidence."
+    }
+   ]
   },
   {
    "id": "l-benieuwd",
@@ -325,7 +515,17 @@
    "example": {
     "nl": "Ik ben benieuwd naar uw reactie.",
     "en": "I’m keen to hear your reaction."
-   }
+   },
+   "more": [
+    {
+     "nl": "Dank u wel voor het prettige gesprek. Ik ben benieuwd!",
+     "en": "Thank you for the pleasant conversation. I’m keen to hear!"
+    },
+    {
+     "nl": "Ik ben benieuwd naar jouw mening.",
+     "en": "I am curious about your opinion."
+    }
+   ]
   },
   {
    "id": "l-enthousiast",
@@ -335,7 +535,17 @@
    "example": {
     "nl": "Hij is erg enthousiast over het project.",
     "en": "He is very enthusiastic about the project."
-   }
+   },
+   "more": [
+    {
+     "nl": "Het team reageerde enthousiast.",
+     "en": "The team responded enthusiastically."
+    },
+    {
+     "nl": "Ik ben enthousiast over deze functie.",
+     "en": "I am enthusiastic about this position."
+    }
+   ]
   },
   {
    "id": "l-perfectionistisch",
@@ -345,7 +555,17 @@
    "example": {
     "nl": "Soms ben ik te perfectionistisch.",
     "en": "Sometimes I’m too much of a perfectionist."
-   }
+   },
+   "more": [
+    {
+     "nl": "Mijn collega is erg perfectionistisch.",
+     "en": "My colleague is a real perfectionist."
+    },
+    {
+     "nl": "Wie perfectionistisch is, werkt vaak te lang door.",
+     "en": "Perfectionists often work too long."
+    }
+   ]
   },
   {
    "id": "l-motivatie",
@@ -357,7 +577,17 @@
    "example": {
     "nl": "Waar komt uw motivatie vandaan?",
     "en": "Where does your motivation come from?"
-   }
+   },
+   "more": [
+    {
+     "nl": "Wat is uw motivatie voor deze baan?",
+     "en": "What is your motivation for this job?"
+    },
+    {
+     "nl": "Zijn motivatie is erg groot.",
+     "en": "He is highly motivated."
+    }
+   ]
   },
   {
    "id": "l-project",
@@ -370,7 +600,17 @@
    "example": {
     "nl": "Vertel eens over een project.",
     "en": "Tell me about a project."
-   }
+   },
+   "more": [
+    {
+     "nl": "Hij is erg enthousiast over het project.",
+     "en": "He is very enthusiastic about the project."
+    },
+    {
+     "nl": "Het project is in mei klaar.",
+     "en": "The project will be finished in May."
+    }
+   ]
   },
   {
    "id": "l-reden",
@@ -383,7 +623,17 @@
    "example": {
     "nl": "Wat is de reden van uw overstap?",
     "en": "What is the reason for your move?"
-   }
+   },
+   "more": [
+    {
+     "nl": "Wat is de reden van uw vertrek?",
+     "en": "What is the reason for your departure?"
+    },
+    {
+     "nl": "Daar heb ik een goede reden voor.",
+     "en": "I have a good reason for that."
+    }
+   ]
   },
   {
    "id": "l-achtergrond",
@@ -395,7 +645,17 @@
    "example": {
     "nl": "Kunt u iets over uw achtergrond vertellen?",
     "en": "Can you tell something about your background?"
-   }
+   },
+   "more": [
+    {
+     "nl": "Vertel iets over uw achtergrond.",
+     "en": "Tell us something about your background."
+    },
+    {
+     "nl": "Zij heeft een technische achtergrond.",
+     "en": "She has a technical background."
+    }
+   ]
   },
   {
    "id": "l-verantwoordelijkheid",
@@ -408,7 +668,17 @@
    "example": {
     "nl": "Ik krijg graag verantwoordelijkheid.",
     "en": "I like being given responsibility."
-   }
+   },
+   "more": [
+    {
+     "nl": "Ik wil graag meer verantwoordelijkheid.",
+     "en": "I would like more responsibility."
+    },
+    {
+     "nl": "Dat is jouw verantwoordelijkheid.",
+     "en": "That is your responsibility."
+    }
+   ]
   },
   {
    "id": "l-inwerken",
@@ -427,7 +697,17 @@
    "example": {
     "nl": "Een collega gaat u de eerste week inwerken.",
     "en": "A colleague will show you the ropes in the first week."
-   }
+   },
+   "more": [
+    {
+     "nl": "Een collega gaat je twee weken inwerken. Daarna plan je zelf.",
+     "en": "A colleague will train you for two weeks. After that you do the planning yourself."
+    },
+    {
+     "nl": "Een collega werkt mij de eerste week in.",
+     "en": "A colleague is training me in the first week."
+    }
+   ]
   },
   {
    "id": "l-prioriteit",
@@ -440,7 +720,17 @@
    "example": {
     "nl": "Ik stel eerst prioriteiten.",
     "en": "I set priorities first."
-   }
+   },
+   "more": [
+    {
+     "nl": "Veiligheid heeft hier prioriteit.",
+     "en": "Safety has priority here."
+    },
+    {
+     "nl": "Wat zijn je prioriteiten?",
+     "en": "What are your priorities?"
+    }
+   ]
   },
   {
    "id": "l-sterk",
@@ -451,7 +741,17 @@
    "example": {
     "nl": "Wat is uw sterkste punt?",
     "en": "What is your strongest point?"
-   }
+   },
+   "more": [
+    {
+     "nl": "Wat is uw sterke punt?",
+     "en": "What is your strong point?"
+    },
+    {
+     "nl": "Wat zijn uw sterke punten?",
+     "en": "What are your strong points?"
+    }
+   ]
   },
   {
    "id": "l-zwak",
@@ -462,7 +762,17 @@
    "example": {
     "nl": "Noem ook een zwak punt.",
     "en": "Also mention a weak point."
-   }
+   },
+   "more": [
+    {
+     "nl": "Wat zijn uw zwakke punten?",
+     "en": "What are your weak points?"
+    },
+    {
+     "nl": "Na de griep was hij nog zwak.",
+     "en": "He was still weak after the flu."
+    }
+   ]
   },
   {
    "id": "l-punt",
@@ -474,7 +784,17 @@
    "example": {
     "nl": "Dat is een goed punt.",
     "en": "That is a good point."
-   }
+   },
+   "more": [
+    {
+     "nl": "Wat is uw sterke punt?",
+     "en": "What is your strong point?"
+    },
+    {
+     "nl": "Noem ook een zwak punt.",
+     "en": "Also mention a weak point."
+    }
+   ]
   },
   {
    "id": "l-dat-klopt",
@@ -484,7 +804,17 @@
    "example": {
     "nl": "Dat klopt, ik heb economie gestudeerd.",
     "en": "That’s right, I studied economics."
-   }
+   },
+   "more": [
+    {
+     "nl": "Dat klopt, ik begin in mei.",
+     "en": "That's right, I start in May."
+    },
+    {
+     "nl": "Klopt het dat u in Delft woont? Ja, dat klopt.",
+     "en": "Is it correct that you live in Delft? Yes, that's right."
+    }
+   ]
   },
   {
    "id": "l-voorlopig",
@@ -494,7 +824,17 @@
    "example": {
     "nl": "Voorlopig werk ik drie dagen.",
     "en": "For the time being I work three days."
-   }
+   },
+   "more": [
+    {
+     "nl": "Voorlopig blijf ik hier werken.",
+     "en": "I will keep working here for the time being."
+    },
+    {
+     "nl": "Dit is een voorlopige planning.",
+     "en": "This is a provisional schedule."
+    }
+   ]
   },
   {
    "id": "l-uiteraard",
@@ -504,7 +844,17 @@
    "example": {
     "nl": "Uiteraard kunt u vragen stellen.",
     "en": "Naturally you may ask questions."
-   }
+   },
+   "more": [
+    {
+     "nl": "Uiteraard krijgt u nog bericht.",
+     "en": "You will of course hear from us."
+    },
+    {
+     "nl": "Uiteraard kunt u altijd bellen.",
+     "en": "Naturally you can always call."
+    }
+   ]
   }
  ],
  "grammar": [

@@ -25,9 +25,9 @@ export function doNext(page: Page, right: boolean): Promise<string | null> {
 
     const iWasRight = by('I was right');
     if (iWasRight && right) press(iWasRight, '');
-    const simple = by('Got it', 'Carry on', 'Practise it', 'Show the text', 'Answer questions', 'Show meaning', 'I said it, show me', 'Said it', 'Finish', 'Start');
+    const simple = by('Turn over', 'Next', 'Show the Dutch', 'Carry on', 'Practise it', 'Show the text', 'Answer questions', 'Show meaning', 'I said it, show me', 'Said it', 'Finish', 'Start');
     if (simple) return press(simple, `${block}: ${simple.textContent!.trim()}`);
-    const known = by(right ? 'Knew it' : 'Didn’t know');
+    const known = by(...(right ? ['Knew it', 'I knew it'] : ['Didn’t know', 'Not yet']));
     if (known) return press(known, `${block}: review`);
     const cont = [...main.querySelectorAll('button')].find((b) => b.textContent!.trim() === 'Continue' && !b.disabled);
     if (cont) return press(cont, `${block}: continue`);

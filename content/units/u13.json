@@ -49,6 +49,16 @@
         "nl": "Ken je de betekenis van dit woord?",
         "en": "Do you know the meaning of this word?"
       },
+      "more": [
+        {
+          "nl": "Wat doe je als je de betekenis van een woord niet weet?",
+          "en": "What do you do when you don’t know what a word means?"
+        },
+        {
+          "nl": "Dit woord heeft twee betekenissen.",
+          "en": "This word has two meanings."
+        }
+      ],
       "id": "l-betekenis"
     },
     {
@@ -68,6 +78,16 @@
         "nl": "Wat betekent dit woord?",
         "en": "What does this word mean?"
       },
+      "more": [
+        {
+          "nl": "Dat betekent dat we eerder beginnen.",
+          "en": "That means we are starting earlier."
+        },
+        {
+          "nl": "Ik weet niet wat het betekent.",
+          "en": "I do not know what it means."
+        }
+      ],
       "id": "l-betekenen"
     },
     {
@@ -87,6 +107,16 @@
         "nl": "Wat bedoel je precies?",
         "en": "What do you mean exactly?"
       },
+      "more": [
+        {
+          "nl": "Ik weet niet wat hij bedoelt.",
+          "en": "I don’t know what he means."
+        },
+        {
+          "nl": "Kun je uitleggen wat je bedoelt?",
+          "en": "Can you explain what you mean?"
+        }
+      ],
       "note": "People \"bedoelen\", words \"betekenen\".",
       "id": "l-bedoelen"
     },
@@ -100,6 +130,16 @@
         "nl": "Bedankt voor de uitleg.",
         "en": "Thanks for the explanation."
       },
+      "more": [
+        {
+          "nl": "Dat is een duidelijke uitleg.",
+          "en": "That is a clear explanation."
+        },
+        {
+          "nl": "Dank je voor de duidelijke uitleg.",
+          "en": "Thank you for the clear explanation."
+        }
+      ],
       "id": "l-uitleg"
     },
     {
@@ -118,6 +158,16 @@
         "nl": "Ik snap het niet.",
         "en": "I don’t get it."
       },
+      "more": [
+        {
+          "nl": "Oké, nu snap ik het. Nederlands op kantoor is soms lastig.",
+          "en": "Okay, now I get it. Dutch at the office is sometimes tricky."
+        },
+        {
+          "nl": "Snap je wat ik bedoel?",
+          "en": "Do you get what I mean?"
+        }
+      ],
       "id": "l-snappen"
     },
     {
@@ -138,6 +188,16 @@
         "nl": "Hoe spreek je dit uit?",
         "en": "How do you pronounce this?"
       },
+      "more": [
+        {
+          "nl": "Hoe spreek je dit woord uit?",
+          "en": "How do you pronounce this word?"
+        },
+        {
+          "nl": "Ik kan de Nederlandse g niet goed uitspreken.",
+          "en": "I cannot pronounce the Dutch g well."
+        }
+      ],
       "id": "l-uitspreken"
     },
     {
@@ -151,6 +211,16 @@
         "nl": "Mijn uitspraak wordt steeds beter.",
         "en": "My pronunciation is getting better."
       },
+      "more": [
+        {
+          "nl": "Je uitspraak wordt steeds beter.",
+          "en": "Your pronunciation is getting better and better."
+        },
+        {
+          "nl": "De uitspraak van dit woord is lastig.",
+          "en": "The pronunciation of this word is tricky."
+        }
+      ],
       "id": "l-uitspraak"
     },
     {
@@ -170,6 +240,16 @@
         "nl": "Mag ik iets vragen?",
         "en": "May I ask something?"
       },
+      "more": [
+        {
+          "nl": "Mag ik vragen hoe u dat spelt?",
+          "en": "May I ask how you spell that?"
+        },
+        {
+          "nl": "Vraag het maar aan je collega.",
+          "en": "Just ask your colleague."
+        }
+      ],
       "id": "l-vragen"
     },
     {
@@ -183,6 +263,16 @@
         "nl": "Ik heb een vraag over de e-mail.",
         "en": "I have a question about the email."
       },
+      "more": [
+        {
+          "nl": "Ik heb geen vraag.",
+          "en": "I have no question."
+        },
+        {
+          "nl": "Begrijpt u de vraag?",
+          "en": "Do you understand the question?"
+        }
+      ],
       "id": "l-vraag"
     },
     {
@@ -201,6 +291,16 @@
         "nl": "Hij antwoordt meteen op mijn bericht.",
         "en": "He answers my message immediately."
       },
+      "more": [
+        {
+          "nl": "Hij antwoordt altijd meteen.",
+          "en": "He always answers right away."
+        },
+        {
+          "nl": "Wat moet ik antwoorden?",
+          "en": "What should I answer?"
+        }
+      ],
       "id": "l-antwoorden"
     },
     {
@@ -214,6 +314,16 @@
         "nl": "Ik weet het antwoord niet.",
         "en": "I don’t know the answer."
       },
+      "more": [
+        {
+          "nl": "Heb je al antwoord gekregen?",
+          "en": "Have you had an answer yet?"
+        },
+        {
+          "nl": "Dat is het goede antwoord.",
+          "en": "That is the right answer."
+        }
+      ],
       "id": "l-antwoord"
     },
     {
@@ -233,6 +343,16 @@
         "nl": "Ik zoek het woord even op.",
         "en": "I’ll just look the word up."
       },
+      "more": [
+        {
+          "nl": "Ik heb het woord opgezocht.",
+          "en": "I have looked the word up."
+        },
+        {
+          "nl": "Zoek het op in het woordenboek.",
+          "en": "Look it up in the dictionary."
+        }
+      ],
       "id": "l-opzoeken"
     },
     {
@@ -246,6 +366,16 @@
         "nl": "Ik gebruik een online woordenboek.",
         "en": "I use an online dictionary."
       },
+      "more": [
+        {
+          "nl": "Mag ik je woordenboek even gebruiken?",
+          "en": "May I use your dictionary for a moment?"
+        },
+        {
+          "nl": "Dat staat niet in het woordenboek.",
+          "en": "That is not in the dictionary."
+        }
+      ],
       "id": "l-woordenboek"
     },
     {
@@ -259,6 +389,16 @@
         "nl": "Kun je de hele zin lezen?",
         "en": "Can you read the whole sentence?"
       },
+      "more": [
+        {
+          "nl": "Deze zin is te lang.",
+          "en": "This sentence is too long."
+        },
+        {
+          "nl": "Maak een zin met dit woord.",
+          "en": "Make a sentence with this word."
+        }
+      ],
       "id": "l-zin"
     },
     {
@@ -272,6 +412,16 @@
         "nl": "Dat is een bekende uitdrukking.",
         "en": "That is a well-known expression."
       },
+      "more": [
+        {
+          "nl": "Nederlandse uitdrukkingen zijn soms lastig.",
+          "en": "Dutch expressions are sometimes tricky."
+        },
+        {
+          "nl": "Ken je deze uitdrukking?",
+          "en": "Do you know this expression?"
+        }
+      ],
       "id": "l-uitdrukking"
     },
     {
@@ -285,6 +435,16 @@
         "nl": "Wat betekent deze afkorting?",
         "en": "What does this abbreviation mean?"
       },
+      "more": [
+        {
+          "nl": "Dat is de afkorting voor geboortedatum.",
+          "en": "That is the abbreviation for date of birth."
+        },
+        {
+          "nl": "Ik weet niet wat die afkorting betekent.",
+          "en": "I don’t know what that abbreviation means."
+        }
+      ],
       "id": "l-afkorting"
     },
     {
@@ -298,6 +458,16 @@
         "nl": "Kun je een voorbeeld geven?",
         "en": "Can you give an example?"
       },
+      "more": [
+        {
+          "nl": "Dat is een goed voorbeeld.",
+          "en": "That is a good example."
+        },
+        {
+          "nl": "Kijk eerst naar het voorbeeld.",
+          "en": "Look at the example first."
+        }
+      ],
       "id": "l-voorbeeld"
     },
     {
@@ -310,6 +480,16 @@
         "nl": "De betaaldag is de vijfentwintigste.",
         "en": "Pay day is the twenty-fifth."
       },
+      "more": [
+        {
+          "nl": "Morgen is het betaaldag.",
+          "en": "Tomorrow is pay day."
+        },
+        {
+          "nl": "Na betaaldag koop ik nieuwe schoenen.",
+          "en": "After pay day I will buy new shoes."
+        }
+      ],
       "id": "l-betaaldag"
     },
     {
@@ -322,6 +502,16 @@
         "nl": "Het overleg begint om tien uur.",
         "en": "The meeting starts at ten."
       },
+      "more": [
+        {
+          "nl": "Dus ik moet mevrouw De Vries vertellen hoe het overleg was?",
+          "en": "So I have to tell Ms De Vries how the meeting went?"
+        },
+        {
+          "nl": "Na het overleg stuur ik een mail.",
+          "en": "I will send an email after the meeting."
+        }
+      ],
       "id": "l-overleg"
     },
     {
@@ -341,6 +531,16 @@
         "nl": "Ik koppel het morgen terug.",
         "en": "I’ll report back tomorrow."
       },
+      "more": [
+        {
+          "nl": "Wil je dat aan het team terugkoppelen?",
+          "en": "Will you report that back to the team?"
+        },
+        {
+          "nl": "Hij koppelt altijd snel terug.",
+          "en": "He always gives feedback quickly."
+        }
+      ],
       "note": "Typical office Dutch.",
       "id": "l-terugkoppelen"
     },
@@ -353,6 +553,16 @@
         "nl": "Wat bedoel je precies?",
         "en": "What exactly do you mean?"
       },
+      "more": [
+        {
+          "nl": "Hoe laat is het precies?",
+          "en": "What time is it exactly?"
+        },
+        {
+          "nl": "Precies. Een kort bericht is genoeg.",
+          "en": "Exactly. A short message is enough."
+        }
+      ],
       "id": "l-precies"
     },
     {
@@ -363,6 +573,16 @@
         "nl": "Die twee woorden betekenen hetzelfde.",
         "en": "Those two words mean the same."
       },
+      "more": [
+        {
+          "nl": "Wij dachten allebei hetzelfde.",
+          "en": "We both thought the same."
+        },
+        {
+          "nl": "Voor mij hetzelfde, graag.",
+          "en": "The same for me, please."
+        }
+      ],
       "id": "l-hetzelfde"
     },
     {
@@ -374,6 +594,16 @@
         "nl": "Kun je wat langzaam praten?",
         "en": "Can you speak a bit slowly?"
       },
+      "more": [
+        {
+          "nl": "Ik begrijp langzame zinnen beter.",
+          "en": "I understand slow sentences better."
+        },
+        {
+          "nl": "Een langzaam gesprek is makkelijker.",
+          "en": "A slow conversation is easier."
+        }
+      ],
       "id": "l-langzaam"
     },
     {
@@ -384,6 +614,16 @@
         "nl": "Nederlandse uitdrukkingen zijn soms lastig.",
         "en": "Dutch expressions are sometimes tricky."
       },
+      "more": [
+        {
+          "nl": "Welk Nederlands woord vind je lastig?",
+          "en": "Which Dutch word do you find tricky?"
+        },
+        {
+          "nl": "Oké, nu snap ik het. Nederlands op kantoor is soms lastig.",
+          "en": "Okay, now I get it. Dutch at the office is sometimes tricky."
+        }
+      ],
       "id": "l-lastig"
     },
     {
@@ -394,6 +634,16 @@
         "nl": "Een vrijmibo, oftewel een vrijdagmiddagborrel.",
         "en": "A vrijmibo, in other words Friday drinks."
       },
+      "more": [
+        {
+          "nl": "Vrijmibo, oftewel de borrel op vrijdag.",
+          "en": "Vrijmibo, in other words the Friday drinks."
+        },
+        {
+          "nl": "Hij is op, oftewel heel moe.",
+          "en": "He is worn out, in other words very tired."
+        }
+      ],
       "id": "l-oftewel"
     },
     {
@@ -406,6 +656,16 @@
         "nl": "Vrijdag is er een borrel.",
         "en": "There are drinks on Friday."
       },
+      "more": [
+        {
+          "nl": "Een borrel? Wat bedoel je precies?",
+          "en": "A borrel? What exactly do you mean?"
+        },
+        {
+          "nl": "Kom je vrijdag naar de borrel?",
+          "en": "Are you coming to the drinks on Friday?"
+        }
+      ],
       "id": "l-borrel"
     },
     {
@@ -416,7 +676,17 @@
       "example": {
         "nl": "Hoe zeg je dit in het Nederlands?",
         "en": "How do you say this in Dutch?"
-      }
+      },
+      "more": [
+        {
+          "nl": "Hoe zeg je dat ook alweer?",
+          "en": "How do you say that again?"
+        },
+        {
+          "nl": "Hoe zeg je 'good luck' in het Nederlands?",
+          "en": "How do you say 'good luck' in Dutch?"
+        }
+      ]
     },
     {
       "lemma": "klemtoon",
@@ -428,6 +698,16 @@
         "nl": "De klemtoon ligt op het eerste deel.",
         "en": "The stress is on the first part."
       },
+      "more": [
+        {
+          "nl": "Vrij-mi-bo. De klemtoon zit op vrij.",
+          "en": "Vrij-mi-bo. The stress is on vrij."
+        },
+        {
+          "nl": "Waar ligt de klemtoon in dit woord?",
+          "en": "Where is the stress in this word?"
+        }
+      ],
       "id": "l-klemtoon"
     },
     {
@@ -438,6 +718,16 @@
         "nl": "De e-mail was een beetje onduidelijk.",
         "en": "The email was a bit unclear."
       },
+      "more": [
+        {
+          "nl": "De mail was een beetje onduidelijk.",
+          "en": "The email was a bit unclear."
+        },
+        {
+          "nl": "Is er nog iets onduidelijk?",
+          "en": "Is anything still unclear?"
+        }
+      ],
       "id": "l-onduidelijk"
     },
     {
@@ -448,6 +738,16 @@
         "nl": "Letterlijk betekent het iets anders.",
         "en": "Literally it means something else."
       },
+      "more": [
+        {
+          "nl": "Dat moet je niet letterlijk nemen.",
+          "en": "You should not take that literally."
+        },
+        {
+          "nl": "Wat betekent het letterlijk?",
+          "en": "What does it mean literally?"
+        }
+      ],
       "id": "l-letterlijk"
     },
     {
@@ -467,6 +767,16 @@
         "nl": "Kun je dit voor mij vertalen?",
         "en": "Can you translate this for me?"
       },
+      "more": [
+        {
+          "nl": "Kun je deze zin voor mij vertalen?",
+          "en": "Can you translate this sentence for me?"
+        },
+        {
+          "nl": "Ik vertaal niet meer alles in mijn hoofd.",
+          "en": "I no longer translate everything in my head."
+        }
+      ],
       "id": "l-vertalen"
     },
     {
@@ -480,6 +790,16 @@
         "nl": "Deze vertaling klopt niet.",
         "en": "This translation is not right."
       },
+      "more": [
+        {
+          "nl": "De vertaling klopt niet.",
+          "en": "The translation is not right."
+        },
+        {
+          "nl": "Onder de tekst staat een vertaling.",
+          "en": "There is a translation below the text."
+        }
+      ],
       "id": "l-vertaling"
     },
     {
@@ -493,6 +813,16 @@
         "nl": "Wat is het verschil tussen die woorden?",
         "en": "What is the difference between those words?"
       },
+      "more": [
+        {
+          "nl": "Wat is het verschil?",
+          "en": "What is the difference?"
+        },
+        {
+          "nl": "Ik hoor het verschil niet.",
+          "en": "I cannot hear the difference."
+        }
+      ],
       "id": "l-verschil"
     },
     {
@@ -505,6 +835,16 @@
         "nl": "Ik stuur je een appje.",
         "en": "I’ll send you a WhatsApp message."
       },
+      "more": [
+        {
+          "nl": "Stuur me even een appje.",
+          "en": "Send me a message."
+        },
+        {
+          "nl": "Ik kreeg net een appje van Negar.",
+          "en": "I just got a message from Negar."
+        }
+      ],
       "id": "l-appje"
     },
     {
@@ -517,6 +857,16 @@
         "nl": "We lunchen in de kantine.",
         "en": "We have lunch in the canteen."
       },
+      "more": [
+        {
+          "nl": "We eten om twaalf uur in de kantine.",
+          "en": "We eat in the canteen at twelve."
+        },
+        {
+          "nl": "De kantine is beneden.",
+          "en": "The canteen is downstairs."
+        }
+      ],
       "id": "l-kantine"
     },
     {
@@ -527,6 +877,16 @@
         "nl": "Vraag gerust!",
         "en": "Feel free to ask!"
       },
+      "more": [
+        {
+          "nl": "Je mag gerust Engels praten.",
+          "en": "Feel free to speak English."
+        },
+        {
+          "nl": "Bel me gerust als je hulp nodig hebt.",
+          "en": "Feel free to call me if you need help."
+        }
+      ],
       "id": "l-gerust"
     }
   ],

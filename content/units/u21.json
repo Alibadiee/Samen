@@ -48,7 +48,17 @@
    "example": {
     "nl": "Heb je het nieuws van vanavond gezien?",
     "en": "Did you see tonight’s news?"
-   }
+   },
+   "more": [
+    {
+     "nl": "Hoe volg je het nieuws?",
+     "en": "How do you follow the news?"
+    },
+    {
+     "nl": "Ali, heb je het nieuws al gezien?",
+     "en": "Ali, have you seen the news yet?"
+    }
+   ]
   },
   {
    "id": "l-nieuwsbericht",
@@ -60,7 +70,17 @@
    "example": {
     "nl": "Ik las een kort nieuwsbericht over de storm.",
     "en": "I read a short news item about the storm."
-   }
+   },
+   "more": [
+    {
+     "nl": "Dat nieuwsbericht klopt niet.",
+     "en": "That news item is not correct."
+    },
+    {
+     "nl": "Ik las een nieuwsbericht over onze stad.",
+     "en": "I read a news item about our town."
+    }
+   ]
   },
   {
    "id": "l-artikel",
@@ -73,7 +93,17 @@
    "example": {
     "nl": "Dit artikel gaat over de treinen.",
     "en": "This article is about the trains."
-   }
+   },
+   "more": [
+    {
+     "nl": "Veel lezers reageerden op het artikel.",
+     "en": "Many readers responded to the article."
+    },
+    {
+     "nl": "Dat is de journalist die het artikel schreef.",
+     "en": "That is the journalist who wrote the article."
+    }
+   ]
   },
   {
    "id": "l-kop",
@@ -85,7 +115,17 @@
    "example": {
     "nl": "Ik lees vaak alleen de koppen.",
     "en": "I often only read the headlines."
-   }
+   },
+   "more": [
+    {
+     "nl": "Nee, ik heb vandaag alleen de koppen gelezen. Wat is er gebeurd?",
+     "en": "No, I only read the headlines today. What happened?"
+    },
+    {
+     "nl": "De kop is spannender dan het artikel.",
+     "en": "The headline is more exciting than the article."
+    }
+   ]
   },
   {
    "id": "l-journalist",
@@ -98,7 +138,17 @@
    "example": {
     "nl": "De journalist stelde veel vragen.",
     "en": "The journalist asked many questions."
-   }
+   },
+   "more": [
+    {
+     "nl": "Dat is de journalist die het artikel schreef.",
+     "en": "That is the journalist who wrote the article."
+    },
+    {
+     "nl": "Een journalist vertelde dat er tot twaalf uur geen treinen rijden.",
+     "en": "A journalist said there are no trains until twelve."
+    }
+   ]
   },
   {
    "id": "l-uitzending",
@@ -110,7 +160,17 @@
    "example": {
     "nl": "De uitzending begint om acht uur.",
     "en": "The broadcast starts at eight."
-   }
+   },
+   "more": [
+    {
+     "nl": "Weet je wanneer de uitzending begint?",
+     "en": "Do you know when the broadcast starts?"
+    },
+    {
+     "nl": "Hij vroeg wanneer de uitzending begint.",
+     "en": "He asked when the broadcast starts."
+    }
+   ]
   },
   {
    "id": "l-zender",
@@ -122,7 +182,17 @@
    "example": {
     "nl": "Op welke zender is het journaal?",
     "en": "On which channel is the news programme?"
-   }
+   },
+   "more": [
+    {
+     "nl": "Op welke zender is het nieuws?",
+     "en": "Which channel is the news on?"
+    },
+    {
+     "nl": "Die zender heeft veel reclame.",
+     "en": "That channel has a lot of adverts."
+    }
+   ]
   },
   {
    "id": "l-journaal",
@@ -134,7 +204,17 @@
    "example": {
     "nl": "Wij kijken elke avond naar het journaal.",
     "en": "We watch the news every evening."
-   }
+   },
+   "more": [
+    {
+     "nl": "Op welke zender is het journaal?",
+     "en": "On which channel is the news programme?"
+    },
+    {
+     "nl": "Hallo! Heb jij vanavond het journaal gezien?",
+     "en": "Hi! Did you watch the news tonight?"
+    }
+   ]
   },
   {
    "id": "l-radio",
@@ -147,7 +227,17 @@
    "example": {
     "nl": "Ik hoorde het op de radio.",
     "en": "I heard it on the radio."
-   }
+   },
+   "more": [
+    {
+     "nl": "Volgens de radio gaat het regenen.",
+     "en": "According to the radio, it is going to rain."
+    },
+    {
+     "nl": "Ik hoorde op de radio dat er morgen geen treinen rijden.",
+     "en": "I heard on the radio that there are no trains tomorrow."
+    }
+   ]
   },
   {
    "id": "l-bron",
@@ -160,7 +250,17 @@
    "example": {
     "nl": "Wat is de bron van dit bericht?",
     "en": "What is the source of this message?"
-   }
+   },
+   "more": [
+    {
+     "nl": "Is dat wel een betrouwbare bron?",
+     "en": "Is that a reliable source?"
+    },
+    {
+     "nl": "Volgens mij is dat geen betrouwbare bron.",
+     "en": "I don’t think that is a reliable source."
+    }
+   ]
   },
   {
    "id": "l-staking",
@@ -173,7 +273,17 @@
    "example": {
     "nl": "Door de staking rijden er geen treinen.",
     "en": "Because of the strike no trains are running."
-   }
+   },
+   "more": [
+    {
+     "nl": "Er komt een landelijke staking.",
+     "en": "There will be a national strike."
+    },
+    {
+     "nl": "De vakbond heeft een staking aangekondigd.",
+     "en": "The union has announced a strike."
+    }
+   ]
   },
   {
    "id": "l-waarschuwing",
@@ -186,7 +296,17 @@
    "example": {
     "nl": "Er is een waarschuwing voor zware wind.",
     "en": "There is a warning for strong wind."
-   }
+   },
+   "more": [
+    {
+     "nl": "Er geldt een waarschuwing voor zware storm.",
+     "en": "There is a severe storm warning."
+    },
+    {
+     "nl": "Niemand luisterde naar de waarschuwing.",
+     "en": "Nobody listened to the warning."
+    }
+   ]
   },
   {
    "id": "l-inwoner",
@@ -198,7 +318,17 @@
    "example": {
     "nl": "Alle inwoners krijgen een brief.",
     "en": "All residents get a letter."
-   }
+   },
+   "more": [
+    {
+     "nl": "De stad heeft honderdduizend inwoners.",
+     "en": "The city has a hundred thousand residents."
+    },
+    {
+     "nl": "De inwoners kregen een brief.",
+     "en": "The residents received a letter."
+    }
+   ]
   },
   {
    "id": "l-nepnieuws",
@@ -209,7 +339,17 @@
    "example": {
     "nl": "Op internet staat veel nepnieuws.",
     "en": "There is a lot of fake news on the internet."
-   }
+   },
+   "more": [
+    {
+     "nl": "Dat verhaal is nepnieuws.",
+     "en": "That story is fake news."
+    },
+    {
+     "nl": "Hoe herken je nepnieuws?",
+     "en": "How do you recognise fake news?"
+    }
+   ]
   },
   {
    "id": "l-melding",
@@ -221,7 +361,17 @@
    "example": {
     "nl": "Ik kreeg een melding op mijn telefoon.",
     "en": "I got a notification on my phone."
-   }
+   },
+   "more": [
+    {
+     "nl": "Ik krijg net een melding dat de treinen morgen staken.",
+     "en": "I just got an alert that the trains are on strike tomorrow."
+    },
+    {
+     "nl": "Zet de meldingen op je telefoon uit.",
+     "en": "Turn off the notifications on your phone."
+    }
+   ]
   },
   {
    "id": "l-afvragen",
@@ -241,7 +391,17 @@
    "example": {
     "nl": "Ik vraag me af of de bus wel rijdt.",
     "en": "I wonder whether the bus is running."
-   }
+   },
+   "more": [
+    {
+     "nl": "Ik vraag me af of dat waar is.",
+     "en": "I wonder whether that is true."
+    },
+    {
+     "nl": "Zij vroeg zich af waar hij was.",
+     "en": "She wondered where he was."
+    }
+   ]
   },
   {
    "id": "l-geloven",
@@ -260,7 +420,17 @@
    "example": {
     "nl": "Ik geloof niet dat het waar is.",
     "en": "I don’t believe it is true."
-   }
+   },
+   "more": [
+    {
+     "nl": "Geloof je alles wat je online leest? Waarom niet?",
+     "en": "Do you believe everything you read online? Why not?"
+    },
+    {
+     "nl": "Je moet niet alles geloven.",
+     "en": "You should not believe everything."
+    }
+   ]
   },
   {
    "id": "l-kloppen",
@@ -278,7 +448,17 @@
    "example": {
     "nl": "Klopt het dat de school dicht is?",
     "en": "Is it true that the school is closed?"
-   }
+   },
+   "more": [
+    {
+     "nl": "Ik vraag me af of dat bericht klopt.",
+     "en": "I wonder whether that message is correct."
+    },
+    {
+     "nl": "Klopt, maar nu beloof ik dat ik het volhoud.",
+     "en": "True, but now I promise I'll keep it up."
+    }
+   ]
   },
   {
    "id": "l-verwachten",
@@ -296,7 +476,17 @@
    "example": {
     "nl": "Ze verwachten veel regen.",
     "en": "They expect a lot of rain."
-   }
+   },
+   "more": [
+    {
+     "nl": "We verwachten veel regen.",
+     "en": "We are expecting a lot of rain."
+    },
+    {
+     "nl": "Dat had ik niet verwacht.",
+     "en": "I had not expected that."
+    }
+   ]
   },
   {
    "id": "l-waarschuwen",
@@ -314,7 +504,17 @@
    "example": {
     "nl": "De politie waarschuwt voor gladde wegen.",
     "en": "The police warn about slippery roads."
-   }
+   },
+   "more": [
+    {
+     "nl": "Ik heb je gewaarschuwd!",
+     "en": "I warned you!"
+    },
+    {
+     "nl": "Waarschuw je buren als er brand is.",
+     "en": "Warn your neighbours if there is a fire."
+    }
+   ]
   },
   {
    "id": "l-staken",
@@ -332,7 +532,17 @@
    "example": {
     "nl": "Het personeel staakt op donderdag.",
     "en": "The staff are striking on Thursday."
-   }
+   },
+   "more": [
+    {
+     "nl": "Weet je waarom ze staken?",
+     "en": "Do you know why they are striking?"
+    },
+    {
+     "nl": "Ik krijg net een melding dat de treinen morgen staken.",
+     "en": "I just got an alert that the trains are on strike tomorrow."
+    }
+   ]
   },
   {
    "id": "l-volgens",
@@ -343,7 +553,17 @@
    "example": {
     "nl": "Volgens de krant wordt het koud.",
     "en": "According to the newspaper it will be cold."
-   }
+   },
+   "more": [
+    {
+     "nl": "Volgens de radio gaat het regenen.",
+     "en": "According to the radio, it is going to rain."
+    },
+    {
+     "nl": "Volgens Marieke rijden er geen treinen.",
+     "en": "According to Marieke there are no trains."
+    }
+   ]
   },
   {
    "id": "l-of",
@@ -354,6 +574,16 @@
     "nl": "Ik weet niet of hij komt.",
     "en": "I don’t know whether he is coming."
    },
+   "more": [
+    {
+     "nl": "Weet je of de winkel open is?",
+     "en": "Do you know whether the shop is open?"
+    },
+    {
+     "nl": "Zij vraagt of het nieuws klopt.",
+     "en": "She asks whether the news is right."
+    }
+   ],
    "note": "In an indirect yes/no question, of sends the verb to the end."
   },
   {
@@ -365,7 +595,17 @@
    "example": {
     "nl": "Is deze website betrouwbaar?",
     "en": "Is this website reliable?"
-   }
+   },
+   "more": [
+    {
+     "nl": "De krant is betrouwbaar.",
+     "en": "The newspaper is reliable."
+    },
+    {
+     "nl": "Is dat wel een betrouwbare bron?",
+     "en": "Is that a reliable source?"
+    }
+   ]
   },
   {
    "id": "l-zogenaamd",
@@ -375,7 +615,17 @@
    "example": {
     "nl": "Het was zogenaamd gratis.",
     "en": "It was supposedly free."
-   }
+   },
+   "more": [
+    {
+     "nl": "Hij was zogenaamd ziek.",
+     "en": "He was supposedly ill."
+    },
+    {
+     "nl": "Een zogenaamde bankmedewerker belde mij.",
+     "en": "A so-called bank employee called me."
+    }
+   ]
   },
   {
    "id": "l-landelijk",
@@ -385,7 +635,17 @@
    "example": {
     "nl": "Er komt een landelijke staking.",
     "en": "There will be a national strike."
-   }
+   },
+   "more": [
+    {
+     "nl": "Het was landelijk nieuws.",
+     "en": "It was national news."
+    },
+    {
+     "nl": "Er is een landelijke staking.",
+     "en": "There is a nationwide strike."
+    }
+   ]
   },
   {
    "id": "l-vakbond",
@@ -397,7 +657,17 @@
    "example": {
     "nl": "De vakbond wil een hoger loon voor het personeel.",
     "en": "The union wants higher pay for the staff."
-   }
+   },
+   "more": [
+    {
+     "nl": "De vakbond heeft een staking aangekondigd.",
+     "en": "The union has announced a strike."
+    },
+    {
+     "nl": "Ben jij lid van een vakbond?",
+     "en": "Are you a member of a trade union?"
+    }
+   ]
   },
   {
    "id": "l-woordvoerder",
@@ -409,7 +679,17 @@
    "example": {
     "nl": "Een woordvoerder van de politie gaf uitleg.",
     "en": "A police spokesperson gave an explanation."
-   }
+   },
+   "more": [
+    {
+     "nl": "De woordvoerder wilde niet reageren.",
+     "en": "The spokesperson did not want to respond."
+    },
+    {
+     "nl": "Volgens de woordvoerder is alles veilig.",
+     "en": "According to the spokesperson everything is safe."
+    }
+   ]
   },
   {
    "id": "l-omroep",
@@ -421,7 +701,17 @@
    "example": {
     "nl": "De regionale omroep doet verslag van de staking.",
     "en": "The regional broadcaster is reporting on the strike."
-   }
+   },
+   "more": [
+    {
+     "nl": "Zij werkt bij een regionale omroep.",
+     "en": "She works for a regional broadcaster."
+    },
+    {
+     "nl": "De omroep zendt het gesprek morgen uit.",
+     "en": "The broadcaster airs the interview tomorrow."
+    }
+   ]
   },
   {
    "id": "l-verslaggever",
@@ -433,7 +723,17 @@
    "example": {
     "nl": "De verslaggever staat op het station.",
     "en": "The reporter is at the station."
-   }
+   },
+   "more": [
+    {
+     "nl": "Onze verslaggever is ter plaatse.",
+     "en": "Our reporter is at the scene."
+    },
+    {
+     "nl": "De verslaggever stelde lastige vragen.",
+     "en": "The reporter asked tricky questions."
+    }
+   ]
   },
   {
    "id": "l-lezer",
@@ -445,7 +745,17 @@
    "example": {
     "nl": "Veel lezers reageerden op het artikel.",
     "en": "Many readers responded to the article."
-   }
+   },
+   "more": [
+    {
+     "nl": "De krant heeft veel jonge lezers.",
+     "en": "The newspaper has many young readers."
+    },
+    {
+     "nl": "Een lezer stuurde een brief.",
+     "en": "A reader sent a letter."
+    }
+   ]
   },
   {
    "id": "l-regering",
@@ -458,7 +768,17 @@
    "example": {
     "nl": "De regering neemt een nieuwe maatregel.",
     "en": "The government is taking a new measure."
-   }
+   },
+   "more": [
+    {
+     "nl": "De regering komt met een nieuw plan.",
+     "en": "The government is coming up with a new plan."
+    },
+    {
+     "nl": "Veel mensen zijn boos op de regering.",
+     "en": "Many people are angry with the government."
+    }
+   ]
   },
   {
    "id": "l-minister",
@@ -470,7 +790,17 @@
    "example": {
     "nl": "De minister geeft vanavond uitleg.",
     "en": "The minister will explain tonight."
-   }
+   },
+   "more": [
+    {
+     "nl": "De minister gaf een interview.",
+     "en": "The minister gave an interview."
+    },
+    {
+     "nl": "De minister heeft haar besluit uitgelegd.",
+     "en": "The minister explained her decision."
+    }
+   ]
   },
   {
    "id": "l-ongeluk",
@@ -483,7 +813,17 @@
    "example": {
     "nl": "Op de snelweg is een ongeluk gebeurd.",
     "en": "There has been an accident on the motorway."
-   }
+   },
+   "more": [
+    {
+     "nl": "Er is een ongeluk op de snelweg gebeurd.",
+     "en": "There has been an accident on the motorway."
+    },
+    {
+     "nl": "Gelukkig was het geen ernstig ongeluk.",
+     "en": "Fortunately it was not a serious accident."
+    }
+   ]
   },
   {
    "id": "l-brand",
@@ -496,7 +836,17 @@
    "example": {
     "nl": "Er was een grote brand in het centrum.",
     "en": "There was a big fire in the centre."
-   }
+   },
+   "more": [
+    {
+     "nl": "Er was brand in een flat.",
+     "en": "There was a fire in a block of flats."
+    },
+    {
+     "nl": "De brand is geblust.",
+     "en": "The fire has been put out."
+    }
+   ]
   },
   {
    "id": "l-aankondigen",
@@ -515,7 +865,17 @@
    "example": {
     "nl": "De vakbond heeft een staking aangekondigd.",
     "en": "The union has announced a strike."
-   }
+   },
+   "more": [
+    {
+     "nl": "De vakbond kondigt een staking aan.",
+     "en": "The union announces a strike."
+    },
+    {
+     "nl": "Het concert is gisteren aangekondigd.",
+     "en": "The concert was announced yesterday."
+    }
+   ]
   },
   {
    "id": "l-personeel",
@@ -526,7 +886,17 @@
    "example": {
     "nl": "Het personeel wil meer salaris.",
     "en": "The staff want a higher salary."
-   }
+   },
+   "more": [
+    {
+     "nl": "Het personeel staakt op donderdag.",
+     "en": "The staff are striking on Thursday."
+    },
+    {
+     "nl": "De vakbond wil een hoger loon voor het personeel.",
+     "en": "The union wants higher pay for the staff."
+    }
+   ]
   },
   {
    "id": "l-actueel",
@@ -536,7 +906,17 @@
    "example": {
     "nl": "Op de website staat actuele informatie.",
     "en": "The website has up-to-date information."
-   }
+   },
+   "more": [
+    {
+     "nl": "Is deze informatie nog actueel?",
+     "en": "Is this information still up to date?"
+    },
+    {
+     "nl": "Klimaat is een actueel onderwerp.",
+     "en": "Climate is a topical subject."
+    }
+   ]
   }
  ],
  "grammar": [

@@ -2,7 +2,7 @@ import { fireEvent, screen, within } from '@testing-library/react';
 import type { Exercise } from '../../src/content/schema';
 
 /** Answer an exercise correctly (or deliberately wrongly) through the UI. Pass `scope` to search inside one container. */
-export function answer(e: Exercise, right: boolean, scope = screen as Pick<typeof screen, 'getByLabelText' | 'getAllByRole' | 'getByText'>) {
+export function answer(e: Exercise, right: boolean, scope = screen as Pick<typeof screen, 'getByLabelText' | 'getAllByRole' | 'getByText' | 'queryByText'>) {
   switch (e.kind) {
     case 'gapFill':
       e.gaps.forEach((g, i) => fireEvent.change(scope.getByLabelText(`Gap ${i + 1}`), { target: { value: right ? g[0] : 'xyzzy' } }));
@@ -39,5 +39,8 @@ export function answer(e: Exercise, right: boolean, scope = screen as Pick<typeo
     }
   }
   fireEvent.click(scope.getByText('Check'));
+  // A wrong answer gets a hint and one more try: give the same one again.
+  const again = scope.queryByText('Check');
+  if (!right && again) fireEvent.click(again);
 }
 

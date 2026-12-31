@@ -1,36 +1,105 @@
 import { useEffect, useMemo, useRef, useState, type ReactNode } from 'react';
-import { checkAnswer } from '../../learn/checker';
-import { COOP_INFO, COOP_MODES, CoopChannel, makeCoopSet, scoreCoop, type CoopAnswer, type CoopItem, type CoopMeta, type CoopMode, type CoopProgress, type CoopSet } from '../../learn/coop';
+import { lemmaLabel } from '../../content/spoken';
+import { checkAnswer, goodEnough, type CheckResult } from '../../learn/checker';
+import { compareCards, COOP_INFO, COOP_MODES, CoopChannel, makeCoopSet, scoreCoop, type CardItem, type CoopAnswer, type CoopItem, type CoopMeta, type CoopMode, type CoopProgress, type CoopSet } from '../../learn/coop';
 import { reach } from '../../account/street';
+import { lexemeOf } from '../../learn/planner';
 import { Speak, XpBurst } from '../components/bits';
+import { Lemma } from '../components/Lemma';
+import { Star } from '../components/Star';
 import { useApp } from '../context';
 import { Dock } from '../components/Dock';
 import { Race } from '../street/Race';
 import { playSound } from '../sound';
 import { ExercisePlayer } from '../players/ExercisePlayer';
+import { FlipCard } from '../players/FlipCard';
+import { WordBack } from '../players/WordCard';
 import { useOpenGame } from '../useOpenGame';
 import { useLive } from '../useService';
 
 export type Player = { profileId: string; name: string };
 
-/** Answer one co-op item: a word (typed Dutch) or a course exercise. */
+/** The card on the table in a game of flashcards. */
+function GameCard({ item, flipped, onFlip, onPush }: { item: CardItem; flipped: boolean; onFlip: () => void; onPush?: (knew: boolean) => void }) {
+  const l = item.lexeme;
+  return (
+    <div className="table" data-left={3}>
+      <FlipCard
+        flipped={flipped}
+        onFlip={onFlip}
+        {...(onPush && { onPush: (to) => onPush(to === 'on') })}
+        corner={<Star id={`w:${item.id.replace('/', ':')}`} label={lemmaLabel(l)} />}
+        front={
+          <>
+            <h2>What does it mean?</h2>
+            <p className={`headword${lemmaLabel(l).length > 18 ? ' long' : ''}`}>
+              <Lemma l={l} />
+            </p>
+            <Speak text={lemmaLabel(l)} autoPlay />
+          </>
+        }
+        back={<WordBack l={l} />}
+      />
+    </div>
+  );
+}
+
+/** A flashcard in a game, each on their own device: turn it over and say honestly whether you knew it. */
+function CardPlayer({ item, onAnswer }: { item: CardItem; onAnswer: (correct: boolean) => void }) {
+  const [flipped, setFlipped] = useState(false);
+  const [turned, setTurned] = useState(false);
+  const flip = () => {
+    setFlipped(!flipped);
+    setTurned(true);
+  };
+  return (
+    <div className="card play">
+      <div className="play-body deck">
+        <GameCard item={item} flipped={flipped} onFlip={flip} {...(turned && { onPush: onAnswer })} />
+        {turned && <p className="small muted center deck-help">Swipe right if you knew it, left if you did not.</p>}
+      </div>
+      <Dock
+        actions={
+          turned ? (
+            <>
+              <button type="button" onClick={() => onAnswer(false)}>
+                Not yet
+              </button>
+              <button type="button" className="primary" autoFocus onClick={() => onAnswer(true)}>
+                I knew it
+              </button>
+            </>
+          ) : (
+            <button type="button" className="primary" autoFocus onClick={flip}>
+              Turn over
+            </button>
+          )
+        }
+      />
+    </div>
+  );
+}
+
+/** Answer one co-op item: a flashcard, a word (typed Dutch) or a course exercise. */
 function ItemPlayer({ item, onAnswer }: { item: CoopItem; onAnswer: (correct: boolean, ms: number) => void }) {
   const [shown] = useState(() => Date.now());
   const start = useRef(shown);
   const [typed, setTyped] = useState('');
-  const [res, setRes] = useState<ReturnType<typeof checkAnswer> | null>(null);
+  const [res, setRes] = useState<CheckResult | null>(null);
   const answered = useRef(false);
   const send = (correct: boolean) => {
     if (answered.current) return;
     answered.current = true;
     onAnswer(correct, Date.now() - start.current);
   };
-  if (item.kind === 'exercise') return <ExercisePlayer exercise={item.exercise} onDone={(o) => onAnswer(o.correct, o.durationMs)} />;
+  if (item.kind === 'card') return <CardPlayer item={item} onAnswer={send} />;
+  if (item.kind === 'exercise') return <ExercisePlayer exercise={item.exercise} oneTry onDone={(o) => onAnswer(o.correct, o.durationMs)} />;
   const check = () => {
-    const r = checkAnswer(typed, item.answers);
-    playSound(r.verdict === 'wrong' ? 'wrong' : 'right');
+    const r = checkAnswer(typed, item.answers, [], 'nothing');
+    playSound(goodEnough(r) ? 'right' : 'wrong');
     setRes(r);
   };
+  const ok = !!res && goodEnough(res);
   return (
     <div className="card play">
       <div className="play-body stack word">
@@ -38,7 +107,7 @@ function ItemPlayer({ item, onAnswer }: { item: CoopItem; onAnswer: (correct: bo
         <p className="big">{item.en}</p>
         <input
           type="text"
-          className={`answer ${res ? (res.verdict === 'wrong' ? 'bad' : 'good') : ''}`}
+          className={`answer ${res ? (ok ? 'good' : 'bad') : ''}`}
           lang="nl"
           aria-label="Dutch"
           autoFocus
@@ -64,10 +133,10 @@ function ItemPlayer({ item, onAnswer }: { item: CoopItem; onAnswer: (correct: bo
         />
       ) : (
         <Dock
-          tone={res.verdict === 'wrong' ? 'bad' : 'good'}
-          title={res.verdict === 'wrong' ? 'Not quite.' : 'Goed zo!'}
+          tone={ok ? 'good' : 'bad'}
+          title={!ok ? 'Not quite.' : res.slip ? 'Good, with a small slip' : 'Goed zo!'}
           actions={
-            <button type="button" className="primary" autoFocus onClick={() => send(res.verdict !== 'wrong')}>
+            <button type="button" className="primary" autoFocus onClick={() => send(ok)}>
               Continue
             </button>
           }
@@ -76,6 +145,48 @@ function ItemPlayer({ item, onAnswer }: { item: CoopItem; onAnswer: (correct: bo
             {item.answers[0]}
           </p>
         </Dock>
+      )}
+    </div>
+  );
+}
+
+/** What the cards showed: who can explain which one to whom. */
+function Compared({ players, answers }: { players: Player[]; answers: CoopAnswer[][] }) {
+  const { learning } = useApp();
+  const c = compareCards(answers[0] ?? [], answers[1] ?? []);
+  const [me, other] = [players[0]?.name ?? '', players[1]?.name ?? ''];
+  const groups = [
+    { title: `${me} can explain these to ${other}`, ids: c.onlyMe },
+    { title: `${other} can explain these to ${me}`, ids: c.onlyPartner },
+    { title: 'New for both: read the examples aloud to each other', ids: c.neither },
+    { title: 'You both know these', ids: c.both },
+  ];
+  return (
+    <div className="misses">
+      {groups.map(
+        (g) =>
+          g.ids.length > 0 && (
+            <div key={g.title}>
+              <h2>{g.title}</h2>
+              <ul className="met-words">
+                {g.ids.map((id) => {
+                  const key = `w:${id.replace('/', ':')}`;
+                  const l = lexemeOf(learning.units, key)?.lexeme;
+                  return (
+                    l && (
+                      <li key={id}>
+                        <Star id={key} label={lemmaLabel(l)} />
+                        <strong>
+                          <Lemma l={l} />
+                        </strong>
+                        <span className="muted">{l.en}</span>
+                      </li>
+                    )
+                  );
+                })}
+              </ul>
+            </div>
+          ),
       )}
     </div>
   );
@@ -96,6 +207,7 @@ export function Results({ mode, players, answers, onDone }: { mode: CoopMode; pl
       <button type="button" className="primary big" onClick={onDone}>
         Done
       </button>
+      {mode === 'flashcards' && <Compared players={players} answers={answers} />}
     </div>
   );
 }
@@ -149,8 +261,86 @@ export function SoloResults({ me, answers, onAgain, onDone }: { me: Player; answ
   );
 }
 
+interface OneDeviceProps {
+  set: CoopSet;
+  players: Player[];
+  onFinish: (answers: CoopAnswer[][]) => void;
+}
+
+/** A game on one device, in the way that fits it. */
+export function OneDevice(p: OneDeviceProps) {
+  if (p.set.mode === 'roleplay') return <RoleplayTogether {...p} />;
+  if (p.set.mode === 'flashcards') return <CardsTogether {...p} />;
+  return <SameLaptop {...p} />;
+}
+
+/** Flashcards side by side: one card for both. Say what it means, turn it over, and tick who knew it. */
+function CardsTogether({ set, players, onFinish }: OneDeviceProps) {
+  const [answers, setAnswers] = useState<CoopAnswer[][]>([[], []]);
+  const [flipped, setFlipped] = useState(false);
+  const [turned, setTurned] = useState(false);
+  const [knew, setKnew] = useState([false, false]);
+  const k = answers[0]!.length;
+  const item = set.items[k];
+  const moved = useRef(-1);
+  if (item?.kind !== 'card') return null;
+  const flip = () => {
+    setFlipped(!flipped);
+    setTurned(true);
+  };
+  const next = () => {
+    if (moved.current === k) return;
+    moved.current = k;
+    const all = answers.map((a, p) => [...a, { itemId: item.id, correct: knew[p]!, ms: 0 }]);
+    if (k + 1 >= set.items.length) return onFinish(all);
+    setAnswers(all);
+    setFlipped(false);
+    setTurned(false);
+    setKnew([false, false]);
+  };
+  return (
+    <div className="stack">
+      <div className="between small muted">
+        <span>{COOP_INFO[set.mode].title}</span>
+        <span>
+          {k + 1} / {set.items.length}
+        </span>
+      </div>
+      <Race riders={players.map((p, n) => ({ name: p.name, done: answers[n]!.filter((a) => a.correct).length, of: set.items.length }))} />
+      <div className="card play">
+        <div className="play-body deck">
+          <GameCard key={k} item={item} flipped={flipped} onFlip={flip} {...(turned && { onPush: next })} />
+          {!turned && <p className="small muted center deck-help">Both say what it means. Then turn the card over.</p>}
+        </div>
+        <Dock
+          actions={
+            turned ? (
+              <>
+                <div className="row" role="group" aria-label="Who knew it?">
+                  {players.map((p, n) => (
+                    <button type="button" key={p.profileId} className="chip knew" aria-pressed={knew[n]} onClick={() => setKnew(knew.map((x, i) => (i === n ? !x : x)))}>
+                      {p.name} knew it
+                    </button>
+                  ))}
+                </div>
+                <button type="button" className="primary" onClick={next}>
+                  Next
+                </button>
+              </>
+            ) : (
+              <button type="button" className="primary" onClick={flip}>
+                Turn over
+              </button>
+            )
+          }
+        />
+      </div>
+    </div>
+  );
+}
+
 /** One laptop: take turns. */
-export function SameLaptop({ set, players, onFinish }: { set: CoopSet; players: Player[]; onFinish: (answers: CoopAnswer[][]) => void }) {
+function SameLaptop({ set, players, onFinish }: OneDeviceProps) {
   const duel = !COOP_INFO[set.mode].team;
   // Duels: every item is answered by both, in turn. Team modes: items alternate between players.
   const turns = useMemo(() => (duel ? set.items.flatMap((it) => [0, 1].map((p) => ({ it, p }))) : set.items.map((it, k) => ({ it, p: k % 2 }))), [set, duel]);
@@ -218,7 +408,7 @@ export function SameLaptop({ set, players, onFinish }: { set: CoopSet; players: 
 }
 
 /** Roleplay together on one laptop: one reads the partner lines, the other answers; then swap. */
-export function RoleplayTogether({ set, players, onFinish }: { set: CoopSet; players: Player[]; onFinish: (answers: CoopAnswer[][]) => void }) {
+function RoleplayTogether({ set, players, onFinish }: OneDeviceProps) {
   const rp = set.roleplay!.roleplay;
   const [round, setRound] = useState(0);
   const [line, setLine] = useState(0);
@@ -380,7 +570,7 @@ export function Coop({ join }: { join?: string }) {
     const states = Object.fromEntries(await Promise.all(profiles.map(async (p) => [p.profileId, await s.profileState(p.profileId)] as const)));
     return { profiles, states };
   }, []);
-  const [mode, setMode] = useState<CoopMode>('wordDuel');
+  const [mode, setMode] = useState<CoopMode>('flashcards');
   const [stage, setStage] = useState<'pick' | 'play' | 'remote' | 'results'>('pick');
   const [set, setSet] = useState<CoopSet | null>(null);
   const [players, setPlayers] = useState<Player[]>([]);
@@ -441,7 +631,6 @@ export function Coop({ join }: { join?: string }) {
   }
 
   if (stage === 'play' && set) {
-    const Comp = set.mode === 'roleplay' ? RoleplayTogether : SameLaptop;
     return (
       <section className="runner stack">
         <div className="runner-top">
@@ -449,7 +638,7 @@ export function Coop({ join }: { join?: string }) {
             Stop the game
           </button>
         </div>
-        <Comp set={set} players={players} onFinish={(ans) => void finish(set.mode, players, ans, `local-${set.seed}`, true)} />
+        <OneDevice set={set} players={players} onFinish={(ans) => void finish(set.mode, players, ans, `local-${set.seed}`, true)} />
       </section>
     );
   }

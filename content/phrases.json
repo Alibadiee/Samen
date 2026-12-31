@@ -1,0 +1,2730 @@
+[
+ {
+  "title": "When you do not follow",
+  "phrases": [
+   {
+    "id": "l-langzamer",
+    "lemma": "Kunt u iets langzamer praten?",
+    "pos": "phrase",
+    "en": "Can you speak a little more slowly?",
+    "fa": "می‌شود کمی آهسته‌تر صحبت کنید؟",
+    "example": {
+     "nl": "Sorry, kunt u iets langzamer praten? Ik leer nog Nederlands.",
+     "en": "Sorry, can you speak a little more slowly? I am still learning Dutch."
+    },
+    "more": [
+     {
+      "nl": "Kun je iets langzamer praten? Het gaat te snel.",
+      "en": "Can you speak a little more slowly? It is going too fast."
+     },
+     {
+      "nl": "Kunt u de vraag iets langzamer herhalen?",
+      "en": "Can you repeat the question a bit more slowly?"
+     }
+    ],
+    "note": "Say \"kun je\" to friends and colleagues."
+   },
+   {
+    "id": "l-nog-een-keer",
+    "lemma": "Kun je dat nog een keer zeggen?",
+    "pos": "phrase",
+    "en": "Can you say that again?",
+    "fa": "می‌شود یک بار دیگر بگویی؟",
+    "example": {
+     "nl": "Sorry, kun je dat nog een keer zeggen?",
+     "en": "Sorry, can you say that again?"
+    },
+    "more": [
+     {
+      "nl": "Kunt u uw naam nog een keer zeggen?",
+      "en": "Can you say your name again?"
+     },
+     {
+      "nl": "Zeg het nog een keer, ik let nu op.",
+      "en": "Say it again, I am paying attention now."
+     }
+    ]
+   },
+   {
+    "id": "l-wat-zei-je",
+    "lemma": "Sorry, wat zei je?",
+    "pos": "phrase",
+    "en": "Sorry, what did you say?",
+    "fa": "ببخشید، چی گفتی؟",
+    "example": {
+     "nl": "Sorry, wat zei je? Het is hier zo druk.",
+     "en": "Sorry, what did you say? It is so busy here."
+    },
+    "more": [
+     {
+      "nl": "Wat zei u? Ik hoorde u niet goed.",
+      "en": "What did you say? I did not hear you well."
+     },
+     {
+      "nl": "Wat zei hij net?",
+      "en": "What did he just say?"
+     }
+    ]
+   },
+   {
+    "id": "l-niet-begrepen",
+    "lemma": "Ik begrijp het niet helemaal.",
+    "pos": "phrase",
+    "en": "I do not quite understand.",
+    "fa": "کامل متوجه نشدم.",
+    "example": {
+     "nl": "Ik begrijp het niet helemaal. Kunt u het uitleggen?",
+     "en": "I do not quite understand. Can you explain it?"
+    },
+    "more": [
+     {
+      "nl": "Sorry, dat begrijp ik niet.",
+      "en": "Sorry, I do not understand that."
+     },
+     {
+      "nl": "Nu begrijp ik het wel, dank je!",
+      "en": "Now I do understand, thank you!"
+     }
+    ]
+   },
+   {
+    "id": "l-wat-bedoel-je",
+    "lemma": "Wat bedoel je daarmee?",
+    "pos": "phrase",
+    "en": "What do you mean by that?",
+    "fa": "منظورت چیست؟",
+    "example": {
+     "nl": "'Straks'? Wat bedoel je daarmee?",
+     "en": "'Straks'? What do you mean by that?"
+    },
+    "more": [
+     {
+      "nl": "Wat bedoelt u precies?",
+      "en": "What exactly do you mean?"
+     },
+     {
+      "nl": "O, dat bedoel je!",
+      "en": "Oh, that is what you mean!"
+     }
+    ]
+   },
+   {
+    "id": "l-in-het-nederlands",
+    "lemma": "Hoe zeg je dat in het Nederlands?",
+    "pos": "phrase",
+    "en": "How do you say that in Dutch?",
+    "fa": "این را به هلندی چطور می‌گویند؟",
+    "example": {
+     "nl": "Dit ding hier, hoe zeg je dat in het Nederlands?",
+     "en": "This thing here, how do you say that in Dutch?"
+    },
+    "more": [
+     {
+      "nl": "Hoe noem je dit in het Nederlands?",
+      "en": "What do you call this in Dutch?"
+     },
+     {
+      "nl": "Ik weet niet hoe je dat in het Nederlands zegt.",
+      "en": "I do not know how you say that in Dutch."
+     }
+    ]
+   },
+   {
+    "id": "l-nederlands-praten",
+    "lemma": "Zullen we Nederlands praten?",
+    "pos": "phrase",
+    "en": "Shall we speak Dutch?",
+    "fa": "هلندی صحبت کنیم؟",
+    "example": {
+     "nl": "Zullen we Nederlands praten? Ik wil graag oefenen.",
+     "en": "Shall we speak Dutch? I would like to practise."
+    },
+    "more": [
+     {
+      "nl": "Wil je Nederlands met mij praten?",
+      "en": "Will you speak Dutch with me?"
+     },
+     {
+      "nl": "We kunnen gewoon Nederlands praten, hoor.",
+      "en": "We can just speak Dutch, you know."
+     }
+    ]
+   },
+   {
+    "id": "l-nog-aan-het-leren",
+    "lemma": "Ik leer nog Nederlands.",
+    "pos": "phrase",
+    "en": "I am still learning Dutch.",
+    "fa": "هنوز دارم هلندی یاد می‌گیرم.",
+    "example": {
+     "nl": "Sorry voor de fouten, ik leer nog Nederlands.",
+     "en": "Sorry for the mistakes, I am still learning Dutch."
+    },
+    "more": [
+     {
+      "nl": "Ik leer nog Nederlands, dus het gaat langzaam.",
+      "en": "I am still learning Dutch, so it is slow."
+     },
+     {
+      "nl": "Wij leren sinds een jaar Nederlands.",
+      "en": "We have been learning Dutch for a year."
+     }
+    ]
+   },
+   {
+    "id": "l-opschrijven",
+    "lemma": "Kunt u dat voor mij opschrijven?",
+    "pos": "phrase",
+    "en": "Can you write that down for me?",
+    "fa": "می‌شود این را برایم بنویسید؟",
+    "example": {
+     "nl": "Wat is het adres? Kunt u dat voor mij opschrijven?",
+     "en": "What is the address? Can you write that down for me?"
+    },
+    "more": [
+     {
+      "nl": "Wil je dat woord even opschrijven?",
+      "en": "Will you write that word down?"
+     },
+     {
+      "nl": "Ik schrijf het even op.",
+      "en": "I will just write it down."
+     }
+    ]
+   },
+   {
+    "id": "l-klopt-dat",
+    "lemma": "Klopt dat?",
+    "pos": "phrase",
+    "en": "Is that right?",
+    "fa": "درست است؟",
+    "example": {
+     "nl": "Dus we beginnen om negen uur. Klopt dat?",
+     "en": "So we start at nine. Is that right?"
+    },
+    "more": [
+     {
+      "nl": "U woont in Utrecht, klopt dat?",
+      "en": "You live in Utrecht, is that right?"
+     },
+     {
+      "nl": "Ja, dat klopt helemaal.",
+      "en": "Yes, that is completely right."
+     }
+    ]
+   },
+   {
+    "id": "l-zeg-ik-het-goed",
+    "lemma": "Zeg ik dat goed?",
+    "pos": "phrase",
+    "en": "Am I saying that right?",
+    "fa": "درست گفتم؟",
+    "example": {
+     "nl": "'Gezellig'. Zeg ik dat goed?",
+     "en": "'Gezellig'. Am I saying that right?"
+    },
+    "more": [
+     {
+      "nl": "Schrijf ik dat zo goed?",
+      "en": "Am I writing that correctly?"
+     },
+     {
+      "nl": "Je zegt het heel goed!",
+      "en": "You say it very well!"
+     }
+    ]
+   },
+   {
+    "id": "l-verbeter-me",
+    "lemma": "Verbeter me gerust.",
+    "pos": "phrase",
+    "en": "Feel free to correct me.",
+    "fa": "راحت باش و اشتباهم را بگو.",
+    "example": {
+     "nl": "Verbeter me gerust als ik iets fout zeg.",
+     "en": "Feel free to correct me if I say something wrong."
+    },
+    "more": [
+     {
+      "nl": "Je mag me altijd verbeteren.",
+      "en": "You can always correct me."
+     },
+     {
+      "nl": "Dank je dat je me verbetert.",
+      "en": "Thank you for correcting me."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "title": "Meeting and small talk",
+  "phrases": [
+   {
+    "id": "l-hoe-gaat-het",
+    "lemma": "Hoe gaat het met je?",
+    "pos": "phrase",
+    "en": "How are you?",
+    "fa": "حالت چطور است؟",
+    "example": {
+     "nl": "Hé Tom, hoe gaat het met je?",
+     "en": "Hey Tom, how are you?"
+    },
+    "more": [
+     {
+      "nl": "Hoe gaat het met uw moeder?",
+      "en": "How is your mother?"
+     },
+     {
+      "nl": "Goed, en met jou?",
+      "en": "Fine, and you?"
+     }
+    ],
+    "note": "\"Hoe gaat het met u?\" is the polite form."
+   },
+   {
+    "id": "l-alles-goed",
+    "lemma": "Alles goed?",
+    "pos": "phrase",
+    "en": "Everything all right?",
+    "fa": "همه‌چیز خوبه؟",
+    "example": {
+     "nl": "Hoi! Alles goed?",
+     "en": "Hi! Everything all right?"
+    },
+    "more": [
+     {
+      "nl": "Alles goed met de kinderen?",
+      "en": "Are the children all right?"
+     },
+     {
+      "nl": "Ja hoor, alles goed hier.",
+      "en": "Yes, all fine here."
+     }
+    ]
+   },
+   {
+    "id": "l-gaat-wel",
+    "lemma": "Het gaat wel.",
+    "pos": "phrase",
+    "en": "I am okay, so-so.",
+    "fa": "بد نیستم.",
+    "example": {
+     "nl": "Hoe gaat het? Het gaat wel, ik ben een beetje moe.",
+     "en": "How are you? So-so, I am a bit tired."
+    },
+    "more": [
+     {
+      "nl": "Gaat het? Ja, het gaat wel weer.",
+      "en": "Are you okay? Yes, I am all right again."
+     },
+     {
+      "nl": "Het gaat wel, maar het was een lange week.",
+      "en": "I am okay, but it was a long week."
+     }
+    ]
+   },
+   {
+    "id": "l-kan-niet-klagen",
+    "lemma": "Ik mag niet klagen.",
+    "pos": "phrase",
+    "en": "I cannot complain.",
+    "fa": "شکایتی ندارم.",
+    "example": {
+     "nl": "Hoe is het op je werk? Ik mag niet klagen.",
+     "en": "How are things at work? I cannot complain."
+    },
+    "more": [
+     {
+      "nl": "Druk, maar ik mag niet klagen.",
+      "en": "Busy, but I cannot complain."
+     },
+     {
+      "nl": "We mogen niet klagen over het weer.",
+      "en": "We cannot complain about the weather."
+     }
+    ]
+   },
+   {
+    "id": "l-lang-niet-gezien",
+    "lemma": "Lang niet gezien!",
+    "pos": "phrase",
+    "en": "Long time no see!",
+    "fa": "خیلی وقت است ندیدمت!",
+    "example": {
+     "nl": "Hé, lang niet gezien! Hoe is het?",
+     "en": "Hey, long time no see! How are things?"
+    },
+    "more": [
+     {
+      "nl": "Ik heb je lang niet gezien.",
+      "en": "I have not seen you for a long time."
+     },
+     {
+      "nl": "Lang niet gezien! Woon je hier nog?",
+      "en": "Long time no see! Do you still live here?"
+     }
+    ]
+   },
+   {
+    "id": "l-hoe-was-dag",
+    "lemma": "Hoe was je dag?",
+    "pos": "phrase",
+    "en": "How was your day?",
+    "fa": "روزت چطور بود؟",
+    "example": {
+     "nl": "Kom zitten. Hoe was je dag?",
+     "en": "Sit down. How was your day?"
+    },
+    "more": [
+     {
+      "nl": "Hoe was je weekend?",
+      "en": "How was your weekend?"
+     },
+     {
+      "nl": "Hoe was het op school?",
+      "en": "How was school?"
+     }
+    ]
+   },
+   {
+    "id": "l-wat-doe-je",
+    "lemma": "Wat doe je voor werk?",
+    "pos": "phrase",
+    "en": "What do you do for a living?",
+    "fa": "شغلت چیست؟",
+    "example": {
+     "nl": "En jij, wat doe je voor werk?",
+     "en": "And you, what do you do for a living?"
+    },
+    "more": [
+     {
+      "nl": "Wat doet je vrouw voor werk?",
+      "en": "What does your wife do for a living?"
+     },
+     {
+      "nl": "Ik werk als ingenieur. En jij?",
+      "en": "I work as an engineer. And you?"
+     }
+    ]
+   },
+   {
+    "id": "l-hoe-lang-hier",
+    "lemma": "Hoe lang woon je hier al?",
+    "pos": "phrase",
+    "en": "How long have you lived here?",
+    "fa": "چند وقت است اینجا زندگی می‌کنی؟",
+    "example": {
+     "nl": "Wat een leuk huis! Hoe lang woon je hier al?",
+     "en": "What a nice house! How long have you lived here?"
+    },
+    "more": [
+     {
+      "nl": "We wonen hier al drie jaar.",
+      "en": "We have lived here for three years."
+     },
+     {
+      "nl": "Hoe lang werk je hier al?",
+      "en": "How long have you worked here?"
+     }
+    ]
+   },
+   {
+    "id": "l-bevalt-het",
+    "lemma": "Hoe bevalt het?",
+    "pos": "phrase",
+    "en": "How do you like it?",
+    "fa": "راضی هستی؟",
+    "example": {
+     "nl": "Je nieuwe baan, hoe bevalt het?",
+     "en": "Your new job, how do you like it?"
+    },
+    "more": [
+     {
+      "nl": "Hoe bevalt het in Nederland?",
+      "en": "How do you like it in the Netherlands?"
+     },
+     {
+      "nl": "Het bevalt me goed hier.",
+      "en": "I like it here."
+     }
+    ]
+   },
+   {
+    "id": "l-lekker-weertje",
+    "lemma": "Lekker weertje, hè?",
+    "pos": "phrase",
+    "en": "Nice weather, isn't it?",
+    "fa": "چه هوای خوبی، نه؟",
+    "example": {
+     "nl": "Goedemorgen! Lekker weertje, hè?",
+     "en": "Good morning! Nice weather, isn't it?"
+    },
+    "more": [
+     {
+      "nl": "Lekker weertje om te fietsen.",
+      "en": "Nice weather for cycling."
+     },
+     {
+      "nl": "Wat een weertje vandaag!",
+      "en": "What lovely weather today!"
+     }
+    ],
+    "note": "Dutch people love to start a chat with the weather."
+   },
+   {
+    "id": "l-wat-ga-je-doen",
+    "lemma": "Heb je nog plannen voor het weekend?",
+    "pos": "phrase",
+    "en": "Any plans for the weekend?",
+    "fa": "برای آخر هفته برنامه‌ای داری؟",
+    "example": {
+     "nl": "Bijna vrijdag! Heb je nog plannen voor het weekend?",
+     "en": "Almost Friday! Any plans for the weekend?"
+    },
+    "more": [
+     {
+      "nl": "Heb je nog plannen voor vanavond?",
+      "en": "Any plans for tonight?"
+     },
+     {
+      "nl": "Nee, ik heb nog geen plannen.",
+      "en": "No, I have no plans yet."
+     }
+    ]
+   },
+   {
+    "id": "l-doe-de-groeten",
+    "lemma": "Doe de groeten aan je man!",
+    "pos": "phrase",
+    "en": "Say hello to your husband!",
+    "fa": "به شوهرت سلام برسان!",
+    "example": {
+     "nl": "Ik moet gaan. Doe de groeten aan je man!",
+     "en": "I have to go. Say hello to your husband!"
+    },
+    "more": [
+     {
+      "nl": "Doe je de groeten aan iedereen thuis?",
+      "en": "Will you say hello to everyone at home?"
+     },
+     {
+      "nl": "Je krijgt de groeten van Negar.",
+      "en": "Negar says hello."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "title": "Reacting",
+  "phrases": [
+   {
+    "id": "l-wat-leuk",
+    "lemma": "Wat leuk!",
+    "pos": "phrase",
+    "en": "How nice!",
+    "fa": "چه خوب!",
+    "example": {
+     "nl": "Gaan jullie trouwen? Wat leuk!",
+     "en": "Are you getting married? How nice!"
+    },
+    "more": [
+     {
+      "nl": "Wat leuk dat je er bent!",
+      "en": "How nice that you are here!"
+     },
+     {
+      "nl": "Wat leuk om te horen.",
+      "en": "How nice to hear."
+     }
+    ]
+   },
+   {
+    "id": "l-wat-jammer",
+    "lemma": "Wat jammer!",
+    "pos": "phrase",
+    "en": "What a pity!",
+    "fa": "چه حیف!",
+    "example": {
+     "nl": "Kun je niet komen? Wat jammer!",
+     "en": "You cannot come? What a pity!"
+    },
+    "more": [
+     {
+      "nl": "Wat jammer dat het regent.",
+      "en": "What a pity that it is raining."
+     },
+     {
+      "nl": "Jammer, misschien volgende keer.",
+      "en": "Too bad, maybe next time."
+     }
+    ]
+   },
+   {
+    "id": "l-wat-vervelend",
+    "lemma": "Wat vervelend voor je.",
+    "pos": "phrase",
+    "en": "I am sorry to hear that.",
+    "fa": "چه بد، متأسفم.",
+    "example": {
+     "nl": "Is je fiets gestolen? Wat vervelend voor je.",
+     "en": "Was your bike stolen? I am sorry to hear that."
+    },
+    "more": [
+     {
+      "nl": "Wat vervelend dat je ziek bent.",
+      "en": "I am sorry that you are ill."
+     },
+     {
+      "nl": "Dat is echt vervelend.",
+      "en": "That is really annoying."
+     }
+    ]
+   },
+   {
+    "id": "l-echt-waar",
+    "lemma": "Echt waar?",
+    "pos": "phrase",
+    "en": "Really?",
+    "fa": "جدی؟ واقعاً؟",
+    "example": {
+     "nl": "Heb je een baan gevonden? Echt waar?",
+     "en": "You found a job? Really?"
+    },
+    "more": [
+     {
+      "nl": "Echt waar? Dat wist ik niet.",
+      "en": "Really? I did not know that."
+     },
+     {
+      "nl": "Ja, echt waar!",
+      "en": "Yes, really!"
+     }
+    ]
+   },
+   {
+    "id": "l-gefeliciteerd",
+    "lemma": "Van harte gefeliciteerd!",
+    "pos": "phrase",
+    "en": "Congratulations!",
+    "fa": "از صمیم قلب تبریک می‌گویم!",
+    "example": {
+     "nl": "Van harte gefeliciteerd met je verjaardag!",
+     "en": "Happy birthday!"
+    },
+    "more": [
+     {
+      "nl": "Van harte gefeliciteerd met jullie dochter!",
+      "en": "Congratulations on your daughter!"
+     },
+     {
+      "nl": "Ben je geslaagd? Gefeliciteerd!",
+      "en": "Did you pass? Congratulations!"
+     }
+    ],
+    "note": "At a birthday, Dutch people congratulate the family too."
+   },
+   {
+    "id": "l-goed-gedaan",
+    "lemma": "Goed gedaan!",
+    "pos": "phrase",
+    "en": "Well done!",
+    "fa": "آفرین، عالی بود!",
+    "example": {
+     "nl": "Je hebt alles goed. Goed gedaan!",
+     "en": "You got everything right. Well done!"
+    },
+    "more": [
+     {
+      "nl": "Dat heb je goed gedaan.",
+      "en": "You did that well."
+     },
+     {
+      "nl": "Goed gedaan, ik ben trots op je.",
+      "en": "Well done, I am proud of you."
+     }
+    ]
+   },
+   {
+    "id": "l-goed-idee",
+    "lemma": "Goed idee!",
+    "pos": "phrase",
+    "en": "Good idea!",
+    "fa": "فکر خوبی است!",
+    "example": {
+     "nl": "Zullen we buiten eten? Goed idee!",
+     "en": "Shall we eat outside? Good idea!"
+    },
+    "more": [
+     {
+      "nl": "Dat lijkt me een goed idee.",
+      "en": "That seems like a good idea to me."
+     },
+     {
+      "nl": "Goed idee, ik neem brood mee.",
+      "en": "Good idea, I will bring bread."
+     }
+    ]
+   },
+   {
+    "id": "l-lijkt-me-leuk",
+    "lemma": "Dat lijkt me leuk.",
+    "pos": "phrase",
+    "en": "I would like that.",
+    "fa": "به نظرم خوب است، دوست دارم.",
+    "example": {
+     "nl": "Ga je mee zwemmen? Ja, dat lijkt me leuk.",
+     "en": "Are you coming swimming? Yes, I would like that."
+    },
+    "more": [
+     {
+      "nl": "Een feest? Dat lijkt me leuk!",
+      "en": "A party? That sounds fun!"
+     },
+     {
+      "nl": "Het lijkt me leuk om samen te koken.",
+      "en": "I think it would be nice to cook together."
+     }
+    ]
+   },
+   {
+    "id": "l-geen-idee",
+    "lemma": "Geen idee.",
+    "pos": "phrase",
+    "en": "No idea.",
+    "fa": "نمی‌دانم، هیچ نظری ندارم.",
+    "example": {
+     "nl": "Hoe laat komt hij? Geen idee.",
+     "en": "What time is he coming? No idea."
+    },
+    "more": [
+     {
+      "nl": "Ik heb geen idee wat dat is.",
+      "en": "I have no idea what that is."
+     },
+     {
+      "nl": "Geen idee, vraag het aan Tom.",
+      "en": "No idea, ask Tom."
+     }
+    ]
+   },
+   {
+    "id": "l-maakt-niet-uit",
+    "lemma": "Dat maakt niet uit.",
+    "pos": "phrase",
+    "en": "It does not matter.",
+    "fa": "فرقی نمی‌کند، مهم نیست.",
+    "example": {
+     "nl": "Thee of koffie? Dat maakt niet uit.",
+     "en": "Tea or coffee? It does not matter."
+    },
+    "more": [
+     {
+      "nl": "Sorry, ik ben laat. Maakt niet uit!",
+      "en": "Sorry, I am late. No problem!"
+     },
+     {
+      "nl": "Het maakt mij niet uit waar we eten.",
+      "en": "I do not mind where we eat."
+     }
+    ]
+   },
+   {
+    "id": "l-geen-probleem",
+    "lemma": "Geen probleem!",
+    "pos": "phrase",
+    "en": "No problem!",
+    "fa": "مشکلی نیست!",
+    "example": {
+     "nl": "Kun je even wachten? Geen probleem!",
+     "en": "Can you wait a moment? No problem!"
+    },
+    "more": [
+     {
+      "nl": "Morgen is ook goed, geen probleem.",
+      "en": "Tomorrow is fine too, no problem."
+     },
+     {
+      "nl": "Dat is voor mij geen probleem.",
+      "en": "That is no problem for me."
+     }
+    ]
+   },
+   {
+    "id": "l-gelukkig-maar",
+    "lemma": "Gelukkig maar!",
+    "pos": "phrase",
+    "en": "Thank goodness!",
+    "fa": "خدا را شکر!",
+    "example": {
+     "nl": "Alles is goed gegaan. Gelukkig maar!",
+     "en": "Everything went well. Thank goodness!"
+    },
+    "more": [
+     {
+      "nl": "Je telefoon doet het nog? Gelukkig maar!",
+      "en": "Your phone still works? Thank goodness!"
+     },
+     {
+      "nl": "Niemand was gewond, gelukkig maar.",
+      "en": "Nobody was hurt, thank goodness."
+     }
+    ]
+   },
+   {
+    "id": "l-komt-goed",
+    "lemma": "Het komt wel goed.",
+    "pos": "phrase",
+    "en": "It will be all right.",
+    "fa": "درست می‌شود.",
+    "example": {
+     "nl": "Maak je geen zorgen, het komt wel goed.",
+     "en": "Do not worry, it will be all right."
+    },
+    "more": [
+     {
+      "nl": "Je leert snel, het komt wel goed.",
+      "en": "You learn fast, it will be fine."
+     },
+     {
+      "nl": "Uiteindelijk komt het wel goed.",
+      "en": "It will turn out fine in the end."
+     }
+    ]
+   },
+   {
+    "id": "l-rustig-aan",
+    "lemma": "Doe maar rustig aan.",
+    "pos": "phrase",
+    "en": "Take it easy.",
+    "fa": "عجله نکن، آرام پیش برو.",
+    "example": {
+     "nl": "Je bent net ziek geweest, doe maar rustig aan.",
+     "en": "You have just been ill, take it easy."
+    },
+    "more": [
+     {
+      "nl": "Doe maar rustig aan, we hebben tijd.",
+      "en": "Take your time, we have time."
+     },
+     {
+      "nl": "Vandaag doe ik rustig aan.",
+      "en": "Today I am taking it easy."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "title": "Asking for help",
+  "phrases": [
+   {
+    "id": "l-mag-ik-iets-vragen",
+    "lemma": "Mag ik u iets vragen?",
+    "pos": "phrase",
+    "en": "May I ask you something?",
+    "fa": "می‌توانم سؤالی بپرسم؟",
+    "example": {
+     "nl": "Sorry, mag ik u iets vragen? Waar is de apotheek?",
+     "en": "Excuse me, may I ask you something? Where is the pharmacy?"
+    },
+    "more": [
+     {
+      "nl": "Mag ik je iets vragen over je werk?",
+      "en": "May I ask you something about your work?"
+     },
+     {
+      "nl": "Je mag me altijd iets vragen.",
+      "en": "You can always ask me something."
+     }
+    ]
+   },
+   {
+    "id": "l-kun-je-helpen",
+    "lemma": "Kun je me even helpen?",
+    "pos": "phrase",
+    "en": "Can you help me for a moment?",
+    "fa": "می‌شود یک لحظه کمکم کنی؟",
+    "example": {
+     "nl": "Deze kast is zwaar. Kun je me even helpen?",
+     "en": "This cupboard is heavy. Can you help me for a moment?"
+    },
+    "more": [
+     {
+      "nl": "Kunt u me even helpen met dit formulier?",
+      "en": "Can you help me with this form?"
+     },
+     {
+      "nl": "Zal ik je even helpen?",
+      "en": "Shall I help you?"
+     }
+    ]
+   },
+   {
+    "id": "l-zou-je-willen",
+    "lemma": "Zou je de deur dicht willen doen?",
+    "pos": "phrase",
+    "en": "Would you close the door, please?",
+    "fa": "می‌شود لطفاً در را ببندی؟",
+    "example": {
+     "nl": "Het is koud. Zou je de deur dicht willen doen?",
+     "en": "It is cold. Would you close the door, please?"
+    },
+    "more": [
+     {
+      "nl": "Zou je dit voor mij willen lezen?",
+      "en": "Would you read this for me?"
+     },
+     {
+      "nl": "Zou u hier even willen wachten?",
+      "en": "Would you wait here for a moment?"
+     }
+    ],
+    "note": "\"Zou je ... willen\" is a very polite way to ask."
+   },
+   {
+    "id": "l-mag-ik-even",
+    "lemma": "Mag ik er even langs?",
+    "pos": "phrase",
+    "en": "May I get past?",
+    "fa": "ببخشید، می‌شود رد شوم؟",
+    "example": {
+     "nl": "Pardon, mag ik er even langs?",
+     "en": "Excuse me, may I get past?"
+    },
+    "more": [
+     {
+      "nl": "Sorry, mag ik er even langs? Ik moet eruit.",
+      "en": "Sorry, may I get past? I have to get off."
+     },
+     {
+      "nl": "Kunnen wij er even langs met de kinderwagen?",
+      "en": "Can we get past with the pram?"
+     }
+    ]
+   },
+   {
+    "id": "l-weet-u-waar",
+    "lemma": "Weet u waar het station is?",
+    "pos": "phrase",
+    "en": "Do you know where the station is?",
+    "fa": "می‌دانید ایستگاه کجاست؟",
+    "example": {
+     "nl": "Pardon, weet u waar het station is?",
+     "en": "Excuse me, do you know where the station is?"
+    },
+    "more": [
+     {
+      "nl": "Weet jij waar mijn sleutels zijn?",
+      "en": "Do you know where my keys are?"
+     },
+     {
+      "nl": "Weet u waar ik kan pinnen?",
+      "en": "Do you know where I can get cash?"
+     }
+    ]
+   },
+   {
+    "id": "l-is-hier-vrij",
+    "lemma": "Is deze plaats nog vrij?",
+    "pos": "phrase",
+    "en": "Is this seat free?",
+    "fa": "این جا خالی است؟",
+    "example": {
+     "nl": "Goedemorgen, is deze plaats nog vrij?",
+     "en": "Good morning, is this seat free?"
+    },
+    "more": [
+     {
+      "nl": "Is deze stoel nog vrij?",
+      "en": "Is this chair free?"
+     },
+     {
+      "nl": "Ja hoor, ga zitten.",
+      "en": "Sure, have a seat."
+     }
+    ]
+   },
+   {
+    "id": "l-wat-raad-je-aan",
+    "lemma": "Wat raadt u mij aan?",
+    "pos": "phrase",
+    "en": "What do you recommend?",
+    "fa": "چه پیشنهادی دارید؟",
+    "example": {
+     "nl": "Alles ziet er lekker uit. Wat raadt u mij aan?",
+     "en": "Everything looks good. What do you recommend?"
+    },
+    "more": [
+     {
+      "nl": "Welke telefoon raad je mij aan?",
+      "en": "Which phone do you recommend?"
+     },
+     {
+      "nl": "Ik raad je de vis aan.",
+      "en": "I recommend the fish."
+     }
+    ]
+   },
+   {
+    "id": "l-hoe-werkt-dit",
+    "lemma": "Hoe werkt dit?",
+    "pos": "phrase",
+    "en": "How does this work?",
+    "fa": "این چطور کار می‌کند؟",
+    "example": {
+     "nl": "Ik ken deze automaat niet. Hoe werkt dit?",
+     "en": "I do not know this machine. How does this work?"
+    },
+    "more": [
+     {
+      "nl": "Hoe werkt deze wasmachine?",
+      "en": "How does this washing machine work?"
+     },
+     {
+      "nl": "Kun je laten zien hoe het werkt?",
+      "en": "Can you show me how it works?"
+     }
+    ]
+   },
+   {
+    "id": "l-het-lukt-niet",
+    "lemma": "Het lukt me niet.",
+    "pos": "phrase",
+    "en": "I cannot manage it.",
+    "fa": "نمی‌توانم انجامش بدهم.",
+    "example": {
+     "nl": "Kun je dit openen? Het lukt me niet.",
+     "en": "Can you open this? I cannot manage it."
+    },
+    "more": [
+     {
+      "nl": "Het lukt me niet om in te loggen.",
+      "en": "I cannot manage to log in."
+     },
+     {
+      "nl": "Lukt het? Ja, het lukt!",
+      "en": "Is it working? Yes, it is!"
+     }
+    ]
+   },
+   {
+    "id": "l-moment-graag",
+    "lemma": "Een momentje, graag.",
+    "pos": "phrase",
+    "en": "One moment, please.",
+    "fa": "یک لحظه لطفاً.",
+    "example": {
+     "nl": "Een momentje, graag. Ik pak mijn agenda.",
+     "en": "One moment, please. I will get my diary."
+    },
+    "more": [
+     {
+      "nl": "Heeft u een momentje?",
+      "en": "Do you have a moment?"
+     },
+     {
+      "nl": "Momentje, ik kom eraan.",
+      "en": "One moment, I am coming."
+     }
+    ]
+   },
+   {
+    "id": "l-alvast-bedankt",
+    "lemma": "Alvast bedankt!",
+    "pos": "phrase",
+    "en": "Thanks in advance!",
+    "fa": "پیشاپیش ممنون!",
+    "example": {
+     "nl": "Kun je dit morgen sturen? Alvast bedankt!",
+     "en": "Can you send this tomorrow? Thanks in advance!"
+    },
+    "more": [
+     {
+      "nl": "Alvast bedankt voor je hulp.",
+      "en": "Thanks in advance for your help."
+     },
+     {
+      "nl": "Alvast bedankt en tot morgen.",
+      "en": "Thanks in advance and see you tomorrow."
+     }
+    ],
+    "note": "You often see this at the end of a message or email."
+   }
+  ]
+ },
+ {
+  "title": "Thanks and sorry",
+  "phrases": [
+   {
+    "id": "l-dankjewel",
+    "lemma": "Dankjewel, dat is lief van je.",
+    "pos": "phrase",
+    "en": "Thank you, that is sweet of you.",
+    "fa": "ممنون، لطف داری.",
+    "example": {
+     "nl": "Bloemen? Dankjewel, dat is lief van je.",
+     "en": "Flowers? Thank you, that is sweet of you."
+    },
+    "more": [
+     {
+      "nl": "Heb je gekookt? Dat is lief van je!",
+      "en": "You cooked? That is sweet of you!"
+     },
+     {
+      "nl": "Dankjewel voor het lekkere eten.",
+      "en": "Thank you for the lovely food."
+     }
+    ]
+   },
+   {
+    "id": "l-graag-gedaan",
+    "lemma": "Graag gedaan.",
+    "pos": "phrase",
+    "en": "You are welcome.",
+    "fa": "خواهش می‌کنم.",
+    "example": {
+     "nl": "Bedankt voor je hulp! Graag gedaan.",
+     "en": "Thanks for your help! You are welcome."
+    },
+    "more": [
+     {
+      "nl": "Graag gedaan, tot de volgende keer.",
+      "en": "You are welcome, see you next time."
+     },
+     {
+      "nl": "Dat heb ik graag gedaan.",
+      "en": "I was happy to do it."
+     }
+    ]
+   },
+   {
+    "id": "l-bedankt-voor",
+    "lemma": "Bedankt voor je hulp.",
+    "pos": "phrase",
+    "en": "Thanks for your help.",
+    "fa": "ممنون از کمکت.",
+    "example": {
+     "nl": "Het is gelukt. Bedankt voor je hulp!",
+     "en": "It worked. Thanks for your help!"
+    },
+    "more": [
+     {
+      "nl": "Bedankt voor het wachten.",
+      "en": "Thank you for waiting."
+     },
+     {
+      "nl": "Bedankt voor de gezellige avond.",
+      "en": "Thanks for the lovely evening."
+     }
+    ]
+   },
+   {
+    "id": "l-sorry-te-laat",
+    "lemma": "Sorry dat ik te laat ben.",
+    "pos": "phrase",
+    "en": "Sorry I am late.",
+    "fa": "ببخشید که دیر کردم.",
+    "example": {
+     "nl": "Sorry dat ik te laat ben, de trein reed niet.",
+     "en": "Sorry I am late, the train was not running."
+    },
+    "more": [
+     {
+      "nl": "Sorry dat ik nu pas antwoord.",
+      "en": "Sorry for replying only now."
+     },
+     {
+      "nl": "Sorry dat ik je stoor.",
+      "en": "Sorry to bother you."
+     }
+    ]
+   },
+   {
+    "id": "l-geeft-niet",
+    "lemma": "Dat geeft niet.",
+    "pos": "phrase",
+    "en": "That is all right.",
+    "fa": "اشکالی ندارد.",
+    "example": {
+     "nl": "O, sorry! Dat geeft niet, hoor.",
+     "en": "Oh, sorry! That is all right."
+    },
+    "more": [
+     {
+      "nl": "Dat geeft niet, iedereen maakt fouten.",
+      "en": "That is all right, everyone makes mistakes."
+     },
+     {
+      "nl": "Het geeft niet dat je het vergeten bent.",
+      "en": "It is all right that you forgot."
+     }
+    ]
+   },
+   {
+    "id": "l-per-ongeluk",
+    "lemma": "Dat was per ongeluk.",
+    "pos": "phrase",
+    "en": "That was an accident.",
+    "fa": "عمدی نبود، اتفاقی شد.",
+    "example": {
+     "nl": "Sorry, dat was per ongeluk.",
+     "en": "Sorry, that was an accident."
+    },
+    "more": [
+     {
+      "nl": "Ik heb per ongeluk de verkeerde bus genomen.",
+      "en": "I accidentally took the wrong bus."
+     },
+     {
+      "nl": "Hij heeft het glas per ongeluk laten vallen.",
+      "en": "He dropped the glass by accident."
+     }
+    ]
+   },
+   {
+    "id": "l-spijt-me",
+    "lemma": "Het spijt me.",
+    "pos": "phrase",
+    "en": "I am sorry.",
+    "fa": "متأسفم.",
+    "example": {
+     "nl": "Het spijt me, ik was onze afspraak vergeten.",
+     "en": "I am sorry, I had forgotten our appointment."
+    },
+    "more": [
+     {
+      "nl": "Het spijt me dat ik boos werd.",
+      "en": "I am sorry that I got angry."
+     },
+     {
+      "nl": "Het spijt ons, we zijn gesloten.",
+      "en": "We are sorry, we are closed."
+     }
+    ]
+   },
+   {
+    "id": "l-stoor-ik",
+    "lemma": "Stoor ik?",
+    "pos": "phrase",
+    "en": "Am I disturbing you?",
+    "fa": "مزاحم نیستم؟",
+    "example": {
+     "nl": "Hallo, stoor ik? Ik heb een korte vraag.",
+     "en": "Hello, am I disturbing you? I have a quick question."
+    },
+    "more": [
+     {
+      "nl": "Stoor ik je bij het eten?",
+      "en": "Am I disturbing your meal?"
+     },
+     {
+      "nl": "Nee hoor, je stoort niet.",
+      "en": "No, you are not disturbing me."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "title": "Making plans",
+  "phrases": [
+   {
+    "id": "l-zin-om",
+    "lemma": "Heb je zin om mee te gaan?",
+    "pos": "phrase",
+    "en": "Do you feel like coming along?",
+    "fa": "دوست داری همراهمان بیایی؟",
+    "example": {
+     "nl": "We gaan naar het strand. Heb je zin om mee te gaan?",
+     "en": "We are going to the beach. Do you feel like coming along?"
+    },
+    "more": [
+     {
+      "nl": "Heb je zin in een ijsje?",
+      "en": "Do you feel like an ice cream?"
+     },
+     {
+      "nl": "Ik heb vandaag geen zin om te koken.",
+      "en": "I do not feel like cooking today."
+     }
+    ]
+   },
+   {
+    "id": "l-wanneer-kun-je",
+    "lemma": "Wanneer komt het jou uit?",
+    "pos": "phrase",
+    "en": "When does it suit you?",
+    "fa": "چه موقع برایت مناسب است؟",
+    "example": {
+     "nl": "We moeten afspreken. Wanneer komt het jou uit?",
+     "en": "We have to meet up. When does it suit you?"
+    },
+    "more": [
+     {
+      "nl": "Komt woensdag jou uit?",
+      "en": "Does Wednesday suit you?"
+     },
+     {
+      "nl": "Dinsdag komt mij beter uit.",
+      "en": "Tuesday suits me better."
+     }
+    ]
+   },
+   {
+    "id": "l-zullen-we",
+    "lemma": "Zullen we koffie drinken?",
+    "pos": "phrase",
+    "en": "Shall we have a coffee?",
+    "fa": "برویم قهوه بخوریم؟",
+    "example": {
+     "nl": "Ik heb een half uur. Zullen we koffie drinken?",
+     "en": "I have half an hour. Shall we have a coffee?"
+    },
+    "more": [
+     {
+      "nl": "Zullen we morgen verder praten?",
+      "en": "Shall we talk more tomorrow?"
+     },
+     {
+      "nl": "Zullen we een pauze nemen?",
+      "en": "Shall we take a break?"
+     }
+    ]
+   },
+   {
+    "id": "l-laten-we",
+    "lemma": "Laten we gaan.",
+    "pos": "phrase",
+    "en": "Let's go.",
+    "fa": "بیا برویم.",
+    "example": {
+     "nl": "Het is al laat. Laten we gaan.",
+     "en": "It is late. Let's go."
+    },
+    "more": [
+     {
+      "nl": "Laten we eerst iets eten.",
+      "en": "Let's eat something first."
+     },
+     {
+      "nl": "Laten we het proberen!",
+      "en": "Let's try it!"
+     }
+    ]
+   },
+   {
+    "id": "l-ik-kan-niet",
+    "lemma": "Dan kan ik helaas niet.",
+    "pos": "phrase",
+    "en": "I am afraid I cannot make it then.",
+    "fa": "متأسفانه آن موقع نمی‌توانم.",
+    "example": {
+     "nl": "Zaterdag? Dan kan ik helaas niet.",
+     "en": "Saturday? I am afraid I cannot make it then."
+    },
+    "more": [
+     {
+      "nl": "Volgende week kan ik wel.",
+      "en": "Next week I can."
+     },
+     {
+      "nl": "Kun je zondag? Nee, dan kan ik niet.",
+      "en": "Can you make it on Sunday? No, I cannot."
+     }
+    ]
+   },
+   {
+    "id": "l-andere-keer",
+    "lemma": "Een andere keer graag.",
+    "pos": "phrase",
+    "en": "Another time, please.",
+    "fa": "یک وقت دیگر، با کمال میل.",
+    "example": {
+     "nl": "Ik ben te moe vandaag. Een andere keer graag!",
+     "en": "I am too tired today. Another time, please!"
+    },
+    "more": [
+     {
+      "nl": "Zullen we het een andere keer doen?",
+      "en": "Shall we do it another time?"
+     },
+     {
+      "nl": "Een andere keer ga ik zeker mee.",
+      "en": "Another time I will definitely come along."
+     }
+    ]
+   },
+   {
+    "id": "l-laat-weten",
+    "lemma": "Ik laat het je weten.",
+    "pos": "phrase",
+    "en": "I will let you know.",
+    "fa": "خبرت می‌کنم.",
+    "example": {
+     "nl": "Ik kijk in mijn agenda en laat het je weten.",
+     "en": "I will check my diary and let you know."
+    },
+    "more": [
+     {
+      "nl": "Laat je weten hoe laat je komt?",
+      "en": "Will you let me know what time you are coming?"
+     },
+     {
+      "nl": "Laat het me weten als je hulp nodig hebt.",
+      "en": "Let me know if you need help."
+     }
+    ]
+   },
+   {
+    "id": "l-ik-kom-eraan",
+    "lemma": "Ik kom eraan!",
+    "pos": "phrase",
+    "en": "I am on my way!",
+    "fa": "دارم می‌آیم!",
+    "example": {
+     "nl": "Waar ben je? Ik kom eraan!",
+     "en": "Where are you? I am on my way!"
+    },
+    "more": [
+     {
+      "nl": "De trein komt eraan.",
+      "en": "The train is coming."
+     },
+     {
+      "nl": "Wacht even, we komen eraan.",
+      "en": "Wait a moment, we are coming."
+     }
+    ]
+   },
+   {
+    "id": "l-ben-onderweg",
+    "lemma": "Ik ben onderweg.",
+    "pos": "phrase",
+    "en": "I am on my way.",
+    "fa": "در راهم.",
+    "example": {
+     "nl": "Ik ben onderweg, nog tien minuten.",
+     "en": "I am on my way, ten more minutes."
+    },
+    "more": [
+     {
+      "nl": "Ben je al onderweg?",
+      "en": "Are you on your way yet?"
+     },
+     {
+      "nl": "Onderweg koop ik nog bloemen.",
+      "en": "I will buy flowers on the way."
+     }
+    ]
+   },
+   {
+    "id": "l-hoe-laat-spreken",
+    "lemma": "Hoe laat spreken we af?",
+    "pos": "phrase",
+    "en": "What time shall we meet?",
+    "fa": "ساعت چند قرار بگذاریم؟",
+    "example": {
+     "nl": "Vrijdag is goed. Hoe laat spreken we af?",
+     "en": "Friday is good. What time shall we meet?"
+    },
+    "more": [
+     {
+      "nl": "Waar spreken we af?",
+      "en": "Where shall we meet?"
+     },
+     {
+      "nl": "We spreken om zeven uur bij het station af.",
+      "en": "We are meeting at the station at seven."
+     }
+    ]
+   },
+   {
+    "id": "l-houden-we-contact",
+    "lemma": "We houden contact.",
+    "pos": "phrase",
+    "en": "We will keep in touch.",
+    "fa": "با هم در تماس هستیم.",
+    "example": {
+     "nl": "Leuk je te zien! We houden contact.",
+     "en": "Nice to see you! We will keep in touch."
+    },
+    "more": [
+     {
+      "nl": "Houd je contact met je oude collega's?",
+      "en": "Do you keep in touch with your old colleagues?"
+     },
+     {
+      "nl": "Laten we contact houden.",
+      "en": "Let's keep in touch."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "title": "Giving your opinion",
+  "phrases": [
+   {
+    "id": "l-ik-vind",
+    "lemma": "Ik vind het heel mooi.",
+    "pos": "phrase",
+    "en": "I think it is very beautiful.",
+    "fa": "به نظرم خیلی قشنگ است.",
+    "example": {
+     "nl": "Je hebt een nieuwe keuken! Ik vind het heel mooi.",
+     "en": "You have a new kitchen! I think it is very beautiful."
+    },
+    "more": [
+     {
+      "nl": "Ik vind het hier heel mooi.",
+      "en": "I think it is very beautiful here."
+     },
+     {
+      "nl": "Ik vind het niet zo mooi.",
+      "en": "I do not find it very beautiful."
+     }
+    ]
+   },
+   {
+    "id": "l-wat-vind-je",
+    "lemma": "Wat vind je ervan?",
+    "pos": "phrase",
+    "en": "What do you think of it?",
+    "fa": "نظرت درباره‌اش چیست؟",
+    "example": {
+     "nl": "Dit is het nieuwe plan. Wat vind je ervan?",
+     "en": "This is the new plan. What do you think of it?"
+    },
+    "more": [
+     {
+      "nl": "Wat vind je van mijn idee?",
+      "en": "What do you think of my idea?"
+     },
+     {
+      "nl": "Ik weet niet wat ik ervan vind.",
+      "en": "I do not know what I think of it."
+     }
+    ]
+   },
+   {
+    "id": "l-denk-het-wel",
+    "lemma": "Ik denk het wel.",
+    "pos": "phrase",
+    "en": "I think so.",
+    "fa": "فکر می‌کنم بله.",
+    "example": {
+     "nl": "Komt Negar ook? Ik denk het wel.",
+     "en": "Is Negar coming too? I think so."
+    },
+    "more": [
+     {
+      "nl": "Is de winkel open? Ik denk het wel.",
+      "en": "Is the shop open? I think so."
+     },
+     {
+      "nl": "Regent het morgen? Ik denk het niet.",
+      "en": "Will it rain tomorrow? I do not think so."
+     }
+    ],
+    "note": "The opposite is \"Ik denk het niet\"."
+   },
+   {
+    "id": "l-ligt-eraan",
+    "lemma": "Ligt eraan.",
+    "pos": "phrase",
+    "en": "It depends.",
+    "fa": "بستگی دارد.",
+    "example": {
+     "nl": "Ga je fietsen? Ligt eraan, regent het?",
+     "en": "Are you going cycling? It depends, is it raining?"
+    },
+    "more": [
+     {
+      "nl": "Dat ligt eraan hoeveel tijd je hebt.",
+      "en": "It depends on how much time you have."
+     },
+     {
+      "nl": "Het ligt eraan wie er komt.",
+      "en": "It depends on who is coming."
+     }
+    ]
+   },
+   {
+    "id": "l-helemaal-mee-eens",
+    "lemma": "Daar ben ik het mee eens.",
+    "pos": "phrase",
+    "en": "I agree with that.",
+    "fa": "با این موافقم.",
+    "example": {
+     "nl": "Het is te duur. Daar ben ik het mee eens.",
+     "en": "It is too expensive. I agree with that."
+    },
+    "more": [
+     {
+      "nl": "Ben je het met me eens?",
+      "en": "Do you agree with me?"
+     },
+     {
+      "nl": "Daar ben ik het niet mee eens.",
+      "en": "I do not agree with that."
+     }
+    ]
+   },
+   {
+    "id": "l-daar-heb-je-gelijk",
+    "lemma": "Daar heb je gelijk in.",
+    "pos": "phrase",
+    "en": "You are right about that.",
+    "fa": "در این مورد حق با توست.",
+    "example": {
+     "nl": "We moeten eerder weg. Daar heb je gelijk in.",
+     "en": "We have to leave earlier. You are right about that."
+    },
+    "more": [
+     {
+      "nl": "Misschien heb je gelijk.",
+      "en": "Maybe you are right."
+     },
+     {
+      "nl": "Je had gelijk over dat restaurant.",
+      "en": "You were right about that restaurant."
+     }
+    ]
+   },
+   {
+    "id": "l-ik-weet-het-niet",
+    "lemma": "Ik weet het niet zeker.",
+    "pos": "phrase",
+    "en": "I am not sure.",
+    "fa": "مطمئن نیستم.",
+    "example": {
+     "nl": "Is het links of rechts? Ik weet het niet zeker.",
+     "en": "Is it left or right? I am not sure."
+    },
+    "more": [
+     {
+      "nl": "Weet je het zeker?",
+      "en": "Are you sure?"
+     },
+     {
+      "nl": "Ik weet zeker dat hij komt.",
+      "en": "I am sure that he is coming."
+     }
+    ]
+   },
+   {
+    "id": "l-liever-niet",
+    "lemma": "Liever niet.",
+    "pos": "phrase",
+    "en": "I would rather not.",
+    "fa": "ترجیح می‌دهم نه.",
+    "example": {
+     "nl": "Mag ik hier roken? Liever niet.",
+     "en": "May I smoke here? I would rather you did not."
+    },
+    "more": [
+     {
+      "nl": "Moet ik zingen? Liever niet!",
+      "en": "Do I have to sing? I would rather not!"
+     },
+     {
+      "nl": "Ik ga liever niet alleen.",
+      "en": "I would rather not go alone."
+     }
+    ]
+   },
+   {
+    "id": "l-valt-mee",
+    "lemma": "Dat valt mee.",
+    "pos": "phrase",
+    "en": "It is not as bad as I thought.",
+    "fa": "آن‌قدرها هم بد نیست.",
+    "example": {
+     "nl": "Is het examen moeilijk? Dat valt mee.",
+     "en": "Is the exam difficult? It is not that bad."
+    },
+    "more": [
+     {
+      "nl": "De kou valt mee vandaag.",
+      "en": "The cold is not too bad today."
+     },
+     {
+      "nl": "Gelukkig viel de schade mee.",
+      "en": "Fortunately the damage was not that bad."
+     }
+    ],
+    "note": "The opposite is \"Dat valt tegen\": it is disappointing."
+   },
+   {
+    "id": "l-valt-tegen",
+    "lemma": "Dat valt tegen.",
+    "pos": "phrase",
+    "en": "That is disappointing.",
+    "fa": "انتظارم بیشتر بود.",
+    "example": {
+     "nl": "Maar tien euro korting? Dat valt tegen.",
+     "en": "Only ten euros off? That is disappointing."
+    },
+    "more": [
+     {
+      "nl": "De film viel tegen.",
+      "en": "The film was disappointing."
+     },
+     {
+      "nl": "Het eten viel ons een beetje tegen.",
+      "en": "The food was a little disappointing to us."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "title": "Keeping a conversation going",
+  "phrases": [
+   {
+    "id": "l-even-denken",
+    "lemma": "Even denken, hoor.",
+    "pos": "phrase",
+    "en": "Let me think.",
+    "fa": "بگذار کمی فکر کنم.",
+    "example": {
+     "nl": "Hoe laat was dat? Even denken, hoor.",
+     "en": "What time was that? Let me think."
+    },
+    "more": [
+     {
+      "nl": "Even denken... ja, dinsdag kan ik.",
+      "en": "Let me think... yes, I can do Tuesday."
+     },
+     {
+      "nl": "Ik moet even denken.",
+      "en": "I have to think for a moment."
+     }
+    ]
+   },
+   {
+    "id": "l-hoe-zal-ik-zeggen",
+    "lemma": "Hoe zal ik het zeggen?",
+    "pos": "phrase",
+    "en": "How shall I put it?",
+    "fa": "چطور بگویم؟",
+    "example": {
+     "nl": "Hij is, hoe zal ik het zeggen, een beetje apart.",
+     "en": "He is, how shall I put it, a bit unusual."
+    },
+    "more": [
+     {
+      "nl": "Hoe zal ik het zeggen? Het was niet lekker.",
+      "en": "How shall I put it? It was not tasty."
+     },
+     {
+      "nl": "Ik weet niet hoe ik het moet zeggen.",
+      "en": "I do not know how to say it."
+     }
+    ]
+   },
+   {
+    "id": "l-ik-bedoel",
+    "lemma": "Ik bedoel eigenlijk iets anders.",
+    "pos": "phrase",
+    "en": "I actually mean something else.",
+    "fa": "راستش منظورم چیز دیگری است.",
+    "example": {
+     "nl": "Nee, ik bedoel eigenlijk iets anders.",
+     "en": "No, I actually mean something else."
+    },
+    "more": [
+     {
+      "nl": "Dinsdag, ik bedoel donderdag.",
+      "en": "Tuesday, I mean Thursday."
+     },
+     {
+      "nl": "Dat bedoel ik niet.",
+      "en": "That is not what I mean."
+     }
+    ]
+   },
+   {
+    "id": "l-en-jij",
+    "lemma": "En jij?",
+    "pos": "phrase",
+    "en": "And you?",
+    "fa": "تو چطور؟",
+    "example": {
+     "nl": "Ik kom uit Iran. En jij?",
+     "en": "I come from Iran. And you?"
+    },
+    "more": [
+     {
+      "nl": "Ik drink thee. En u?",
+      "en": "I am having tea. And you?"
+     },
+     {
+      "nl": "Wij blijven thuis. En jullie?",
+      "en": "We are staying at home. And you?"
+     }
+    ]
+   },
+   {
+    "id": "l-vertel-eens",
+    "lemma": "Vertel eens!",
+    "pos": "phrase",
+    "en": "Tell me!",
+    "fa": "تعریف کن!",
+    "example": {
+     "nl": "Heb je nieuws? Vertel eens!",
+     "en": "Do you have news? Tell me!"
+    },
+    "more": [
+     {
+      "nl": "Vertel eens iets over jezelf.",
+      "en": "Tell me something about yourself."
+     },
+     {
+      "nl": "Vertel eens, hoe was de vakantie?",
+      "en": "Tell me, how was the holiday?"
+     }
+    ]
+   },
+   {
+    "id": "l-en-toen",
+    "lemma": "En toen?",
+    "pos": "phrase",
+    "en": "And then what happened?",
+    "fa": "بعدش چی شد؟",
+    "example": {
+     "nl": "De deur ging open. En toen?",
+     "en": "The door opened. And then what happened?"
+    },
+    "more": [
+     {
+      "nl": "En toen kwam de politie.",
+      "en": "And then the police came."
+     },
+     {
+      "nl": "En toen? Vertel verder!",
+      "en": "And then? Go on!"
+     }
+    ]
+   },
+   {
+    "id": "l-trouwens",
+    "lemma": "Trouwens, ...",
+    "pos": "phrase",
+    "en": "By the way, ...",
+    "fa": "راستی، ...",
+    "example": {
+     "nl": "Trouwens, heb je Tom nog gesproken?",
+     "en": "By the way, have you spoken to Tom?"
+    },
+    "more": [
+     {
+      "nl": "Je ziet er goed uit, trouwens.",
+      "en": "You look good, by the way."
+     },
+     {
+      "nl": "Ik kom morgen niet, trouwens.",
+      "en": "I am not coming tomorrow, by the way."
+     }
+    ]
+   },
+   {
+    "id": "l-zeg-maar",
+    "lemma": "zeg maar",
+    "pos": "phrase",
+    "en": "sort of, let's say",
+    "fa": "مثلاً، یعنی",
+    "example": {
+     "nl": "Hij is, zeg maar, de baas van het team.",
+     "en": "He is, let's say, the boss of the team."
+    },
+    "more": [
+     {
+      "nl": "We komen om acht uur, zeg maar.",
+      "en": "We are coming at around eight, let's say."
+     },
+     {
+      "nl": "Het is zeg maar een soort soep.",
+      "en": "It is sort of a kind of soup."
+     }
+    ],
+    "note": "You hear this filler all the time. It adds almost no meaning."
+   },
+   {
+    "id": "l-toch",
+    "lemma": "Dat weet je toch?",
+    "pos": "phrase",
+    "en": "You know that, don't you?",
+    "fa": "این را که می‌دانی، نه؟",
+    "example": {
+     "nl": "We gaan morgen, dat weet je toch?",
+     "en": "We are going tomorrow, you know that, don't you?"
+    },
+    "more": [
+     {
+      "nl": "Jij komt ook, toch?",
+      "en": "You are coming too, right?"
+     },
+     {
+      "nl": "Het is hier toch? Ja, hier is het.",
+      "en": "It is here, right? Yes, this is it."
+     }
+    ],
+    "note": "\"Toch?\" at the end asks for a yes."
+   },
+   {
+    "id": "l-laat-maar",
+    "lemma": "Laat maar.",
+    "pos": "phrase",
+    "en": "Never mind.",
+    "fa": "ولش کن، مهم نیست.",
+    "example": {
+     "nl": "Wat zei je? Laat maar, het is niet belangrijk.",
+     "en": "What did you say? Never mind, it is not important."
+    },
+    "more": [
+     {
+      "nl": "Laat maar, ik doe het zelf wel.",
+      "en": "Never mind, I will do it myself."
+     },
+     {
+      "nl": "Laat maar zitten, dank je.",
+      "en": "Keep the change, thank you."
+     }
+    ],
+    "note": "\"Laat maar zitten\" is what you say to leave a tip."
+   }
+  ]
+ },
+ {
+  "title": "At the door and at the table",
+  "phrases": [
+   {
+    "id": "l-kom-binnen",
+    "lemma": "Kom binnen!",
+    "pos": "phrase",
+    "en": "Come in!",
+    "fa": "بیا تو!",
+    "example": {
+     "nl": "Hallo! Kom binnen, geef je jas maar.",
+     "en": "Hello! Come in, give me your coat."
+    },
+    "more": [
+     {
+      "nl": "Mogen we binnenkomen?",
+      "en": "May we come in?"
+     },
+     {
+      "nl": "Kom gauw binnen, het regent.",
+      "en": "Come in quickly, it is raining."
+     }
+    ]
+   },
+   {
+    "id": "l-ga-zitten",
+    "lemma": "Ga lekker zitten.",
+    "pos": "phrase",
+    "en": "Have a seat.",
+    "fa": "بنشین، راحت باش.",
+    "example": {
+     "nl": "Ga lekker zitten, ik haal thee.",
+     "en": "Have a seat, I will get some tea."
+    },
+    "more": [
+     {
+      "nl": "Gaat u zitten.",
+      "en": "Please sit down."
+     },
+     {
+      "nl": "Waar mag ik gaan zitten?",
+      "en": "Where may I sit?"
+     }
+    ]
+   },
+   {
+    "id": "l-wil-je-drinken",
+    "lemma": "Wil je iets drinken?",
+    "pos": "phrase",
+    "en": "Would you like something to drink?",
+    "fa": "چیزی می‌نوشی؟",
+    "example": {
+     "nl": "Welkom! Wil je iets drinken?",
+     "en": "Welcome! Would you like something to drink?"
+    },
+    "more": [
+     {
+      "nl": "Willen jullie iets eten?",
+      "en": "Would you like something to eat?"
+     },
+     {
+      "nl": "Ja, een glas water graag.",
+      "en": "Yes, a glass of water please."
+     }
+    ]
+   },
+   {
+    "id": "l-doe-mij-maar",
+    "lemma": "Doe mij maar een koffie.",
+    "pos": "phrase",
+    "en": "I will have a coffee.",
+    "fa": "برای من یک قهوه لطفاً.",
+    "example": {
+     "nl": "Wat wil je? Doe mij maar een koffie.",
+     "en": "What would you like? I will have a coffee."
+    },
+    "more": [
+     {
+      "nl": "Doe mij maar hetzelfde.",
+      "en": "I will have the same."
+     },
+     {
+      "nl": "Doe maar een thee, alsjeblieft.",
+      "en": "Make it a tea, please."
+     }
+    ],
+    "note": "Friendly and informal. \"Ik wil graag ...\" is more polite."
+   },
+   {
+    "id": "l-nee-dank-je",
+    "lemma": "Nee, dank je.",
+    "pos": "phrase",
+    "en": "No, thank you.",
+    "fa": "نه، ممنون.",
+    "example": {
+     "nl": "Nog een koekje? Nee, dank je.",
+     "en": "Another biscuit? No, thank you."
+    },
+    "more": [
+     {
+      "nl": "Nee, dank u, ik kijk alleen even.",
+      "en": "No, thank you, I am just looking."
+     },
+     {
+      "nl": "Nee, dank je, ik zit vol.",
+      "en": "No, thank you, I am full."
+     }
+    ]
+   },
+   {
+    "id": "l-was-lekker",
+    "lemma": "Het was heel lekker.",
+    "pos": "phrase",
+    "en": "It was delicious.",
+    "fa": "خیلی خوشمزه بود.",
+    "example": {
+     "nl": "Dank je wel, het was heel lekker!",
+     "en": "Thank you, it was delicious!"
+    },
+    "more": [
+     {
+      "nl": "Wat ruikt het hier lekker!",
+      "en": "It smells so good here!"
+     },
+     {
+      "nl": "Het ziet er lekker uit.",
+      "en": "It looks tasty."
+     }
+    ]
+   },
+   {
+    "id": "l-doe-of-je-thuis",
+    "lemma": "Doe alsof je thuis bent.",
+    "pos": "phrase",
+    "en": "Make yourself at home.",
+    "fa": "خانهٔ خودت است.",
+    "example": {
+     "nl": "Welkom! Doe alsof je thuis bent.",
+     "en": "Welcome! Make yourself at home."
+    },
+    "more": [
+     {
+      "nl": "Pak wat je wilt, doe alsof je thuis bent.",
+      "en": "Take what you like, make yourself at home."
+     },
+     {
+      "nl": "Ik voel me hier echt thuis.",
+      "en": "I really feel at home here."
+     }
+    ]
+   },
+   {
+    "id": "l-gezellig",
+    "lemma": "Wat gezellig!",
+    "pos": "phrase",
+    "en": "How cosy, how nice!",
+    "fa": "چه جمع باصفایی!",
+    "example": {
+     "nl": "Iedereen is er. Wat gezellig!",
+     "en": "Everyone is here. How nice!"
+    },
+    "more": [
+     {
+      "nl": "Het was gezellig gisteren.",
+      "en": "It was fun yesterday."
+     },
+     {
+      "nl": "Kom je ook? Gezellig!",
+      "en": "Are you coming too? Great!"
+     }
+    ],
+    "note": "A very Dutch word: cosy, fun, good company, all in one."
+   },
+   {
+    "id": "l-mag-ik-afrekenen",
+    "lemma": "Mag ik afrekenen?",
+    "pos": "phrase",
+    "en": "May I pay, please?",
+    "fa": "می‌توانم حساب کنم؟",
+    "example": {
+     "nl": "We zijn klaar. Mag ik afrekenen?",
+     "en": "We are done. May I pay, please?"
+    },
+    "more": [
+     {
+      "nl": "Kan ik hier afrekenen?",
+      "en": "Can I pay here?"
+     },
+     {
+      "nl": "We willen graag samen afrekenen.",
+      "en": "We would like to pay together."
+     }
+    ]
+   },
+   {
+    "id": "l-kan-ik-pinnen",
+    "lemma": "Kan ik hier pinnen?",
+    "pos": "phrase",
+    "en": "Can I pay by card here?",
+    "fa": "اینجا می‌شود با کارت پرداخت کرد؟",
+    "example": {
+     "nl": "Kan ik hier pinnen? Ik heb geen contant geld.",
+     "en": "Can I pay by card here? I have no cash."
+    },
+    "more": [
+     {
+      "nl": "U kunt alleen pinnen.",
+      "en": "You can only pay by card."
+     },
+     {
+      "nl": "Ik wil graag pinnen.",
+      "en": "I would like to pay by card."
+     }
+    ]
+   },
+   {
+    "id": "l-ik-kijk-even",
+    "lemma": "Ik kijk even rond.",
+    "pos": "phrase",
+    "en": "I am just looking around.",
+    "fa": "فقط نگاه می‌کنم.",
+    "example": {
+     "nl": "Kan ik u helpen? Nee, ik kijk even rond.",
+     "en": "Can I help you? No, I am just looking around."
+    },
+    "more": [
+     {
+      "nl": "We kijken nog even rond.",
+      "en": "We are still having a look around."
+     },
+     {
+      "nl": "Kijk gerust even rond.",
+      "en": "Feel free to look around."
+     }
+    ]
+   },
+   {
+    "id": "l-mag-ik-wc",
+    "lemma": "Mag ik even naar de wc?",
+    "pos": "phrase",
+    "en": "May I use the toilet?",
+    "fa": "می‌شود از دستشویی استفاده کنم؟",
+    "example": {
+     "nl": "Sorry, mag ik even naar de wc?",
+     "en": "Sorry, may I use the toilet?"
+    },
+    "more": [
+     {
+      "nl": "Ik ga even naar de wc.",
+      "en": "I am just going to the toilet."
+     },
+     {
+      "nl": "Waar is de wc, alstublieft?",
+      "en": "Where is the toilet, please?"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "title": "Feeling and health",
+  "phrases": [
+   {
+    "id": "l-ben-moe",
+    "lemma": "Ik ben kapot.",
+    "pos": "phrase",
+    "en": "I am exhausted.",
+    "fa": "خیلی خسته‌ام، له شدم.",
+    "example": {
+     "nl": "Ik heb tien uur gewerkt. Ik ben kapot.",
+     "en": "I worked for ten hours. I am exhausted."
+    },
+    "more": [
+     {
+      "nl": "Na het sporten was ik helemaal kapot.",
+      "en": "After exercising I was completely exhausted."
+     },
+     {
+      "nl": "Ga maar slapen, je bent kapot.",
+      "en": "Go to sleep, you are exhausted."
+     }
+    ],
+    "note": "Informal. \"Kapot\" normally means broken."
+   },
+   {
+    "id": "l-voel-me-niet-lekker",
+    "lemma": "Ik voel me niet lekker.",
+    "pos": "phrase",
+    "en": "I do not feel well.",
+    "fa": "حالم خوب نیست.",
+    "example": {
+     "nl": "Ik voel me niet lekker, ik ga naar huis.",
+     "en": "I do not feel well, I am going home."
+    },
+    "more": [
+     {
+      "nl": "Voel je je niet lekker?",
+      "en": "Do you not feel well?"
+     },
+     {
+      "nl": "Gisteren voelde ze zich niet lekker.",
+      "en": "She did not feel well yesterday."
+     }
+    ]
+   },
+   {
+    "id": "l-wat-is-er",
+    "lemma": "Wat is er?",
+    "pos": "phrase",
+    "en": "What is wrong?",
+    "fa": "چی شده؟",
+    "example": {
+     "nl": "Je bent zo stil. Wat is er?",
+     "en": "You are so quiet. What is wrong?"
+    },
+    "more": [
+     {
+      "nl": "Is er iets?",
+      "en": "Is something wrong?"
+     },
+     {
+      "nl": "Er is niets, ik ben gewoon moe.",
+      "en": "It is nothing, I am just tired."
+     }
+    ]
+   },
+   {
+    "id": "l-gaat-het",
+    "lemma": "Gaat het?",
+    "pos": "phrase",
+    "en": "Are you okay?",
+    "fa": "خوبی؟ چیزی نشد؟",
+    "example": {
+     "nl": "O, je bent gevallen! Gaat het?",
+     "en": "Oh, you fell! Are you okay?"
+    },
+    "more": [
+     {
+      "nl": "Gaat het weer een beetje?",
+      "en": "Are you feeling a bit better?"
+     },
+     {
+      "nl": "Ja, het gaat, dank je.",
+      "en": "Yes, I am okay, thank you."
+     }
+    ]
+   },
+   {
+    "id": "l-heb-het-druk",
+    "lemma": "Ik heb het druk.",
+    "pos": "phrase",
+    "en": "I am busy.",
+    "fa": "سرم شلوغ است.",
+    "example": {
+     "nl": "Ik bel je later, ik heb het nu druk.",
+     "en": "I will call you later, I am busy now."
+    },
+    "more": [
+     {
+      "nl": "Heb je het druk op je werk?",
+      "en": "Are you busy at work?"
+     },
+     {
+      "nl": "We hadden het heel druk vandaag.",
+      "en": "We were very busy today."
+     }
+    ]
+   },
+   {
+    "id": "l-zin-in",
+    "lemma": "Ik heb er zin in!",
+    "pos": "phrase",
+    "en": "I am looking forward to it!",
+    "fa": "منتظرش هستم، خیلی دلم می‌خواهد!",
+    "example": {
+     "nl": "Morgen vakantie! Ik heb er zin in!",
+     "en": "Holiday tomorrow! I am looking forward to it!"
+    },
+    "more": [
+     {
+      "nl": "Heb je er zin in?",
+      "en": "Are you looking forward to it?"
+     },
+     {
+      "nl": "Ik heb er vandaag niet zoveel zin in.",
+      "en": "I do not feel much like it today."
+     }
+    ]
+   },
+   {
+    "id": "l-heb-honger",
+    "lemma": "Ik heb trek.",
+    "pos": "phrase",
+    "en": "I am peckish.",
+    "fa": "گرسنه‌ام.",
+    "example": {
+     "nl": "Wanneer eten we? Ik heb trek.",
+     "en": "When are we eating? I am peckish."
+    },
+    "more": [
+     {
+      "nl": "Heb je trek in soep?",
+      "en": "Do you feel like some soup?"
+     },
+     {
+      "nl": "Ik heb nog geen trek.",
+      "en": "I am not hungry yet."
+     }
+    ],
+    "note": "\"Trek\" is a bit hungry. \"Honger\" is really hungry."
+   },
+   {
+    "id": "l-maak-je-geen-zorgen",
+    "lemma": "Maak je geen zorgen.",
+    "pos": "phrase",
+    "en": "Do not worry.",
+    "fa": "نگران نباش.",
+    "example": {
+     "nl": "Maak je geen zorgen, ik help je.",
+     "en": "Do not worry, I will help you."
+    },
+    "more": [
+     {
+      "nl": "Maakt u zich geen zorgen.",
+      "en": "Please do not worry."
+     },
+     {
+      "nl": "Ik maak me zorgen over mijn moeder.",
+      "en": "I am worried about my mother."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "title": "Wishes and goodbyes",
+  "phrases": [
+   {
+    "id": "l-fijne-dag",
+    "lemma": "Fijne dag nog!",
+    "pos": "phrase",
+    "en": "Have a nice day!",
+    "fa": "روز خوبی داشته باشی!",
+    "example": {
+     "nl": "Alstublieft, uw bon. Fijne dag nog!",
+     "en": "Here is your receipt. Have a nice day!"
+    },
+    "more": [
+     {
+      "nl": "Fijne avond nog!",
+      "en": "Have a nice evening!"
+     },
+     {
+      "nl": "Dank u, u ook een fijne dag.",
+      "en": "Thank you, you too."
+     }
+    ]
+   },
+   {
+    "id": "l-tot-zo",
+    "lemma": "Tot zo!",
+    "pos": "phrase",
+    "en": "See you in a bit!",
+    "fa": "تا چند دقیقهٔ دیگر!",
+    "example": {
+     "nl": "Ik ga even brood halen. Tot zo!",
+     "en": "I am just going to get bread. See you in a bit!"
+    },
+    "more": [
+     {
+      "nl": "Ik bel je zo terug. Tot zo!",
+      "en": "I will call you right back. Talk to you soon!"
+     },
+     {
+      "nl": "Tot zo, ik wacht beneden.",
+      "en": "See you in a bit, I will wait downstairs."
+     }
+    ],
+    "note": "\"Tot zo\" is within minutes, \"tot straks\" later today."
+   },
+   {
+    "id": "l-tot-straks",
+    "lemma": "Tot straks!",
+    "pos": "phrase",
+    "en": "See you later!",
+    "fa": "تا بعد، امروز می‌بینمت!",
+    "example": {
+     "nl": "Ik ben om zes uur thuis. Tot straks!",
+     "en": "I will be home at six. See you later!"
+    },
+    "more": [
+     {
+      "nl": "Straks gaan we eten.",
+      "en": "We are going to eat later."
+     },
+     {
+      "nl": "Ik zie je straks bij de les.",
+      "en": "I will see you at the lesson later."
+     }
+    ]
+   },
+   {
+    "id": "l-succes",
+    "lemma": "Succes!",
+    "pos": "phrase",
+    "en": "Good luck!",
+    "fa": "موفق باشی!",
+    "example": {
+     "nl": "Heb je vandaag examen? Succes!",
+     "en": "Do you have an exam today? Good luck!"
+    },
+    "more": [
+     {
+      "nl": "Succes met je nieuwe baan!",
+      "en": "Good luck with your new job!"
+     },
+     {
+      "nl": "Veel succes morgen.",
+      "en": "Lots of luck tomorrow."
+     }
+    ]
+   },
+   {
+    "id": "l-veel-plezier",
+    "lemma": "Veel plezier!",
+    "pos": "phrase",
+    "en": "Have fun!",
+    "fa": "خوش بگذرد!",
+    "example": {
+     "nl": "Ga je naar het concert? Veel plezier!",
+     "en": "Are you going to the concert? Have fun!"
+    },
+    "more": [
+     {
+      "nl": "Veel plezier op vakantie!",
+      "en": "Have fun on holiday!"
+     },
+     {
+      "nl": "We hadden veel plezier samen.",
+      "en": "We had a lot of fun together."
+     }
+    ]
+   },
+   {
+    "id": "l-sterkte",
+    "lemma": "Sterkte!",
+    "pos": "phrase",
+    "en": "Stay strong!",
+    "fa": "قوی باش، کنارت هستم!",
+    "example": {
+     "nl": "Wat verdrietig. Sterkte!",
+     "en": "How sad. Stay strong!"
+    },
+    "more": [
+     {
+      "nl": "Heel veel sterkte met je vader.",
+      "en": "Wishing you strength, with your father."
+     },
+     {
+      "nl": "We wensen jullie veel sterkte.",
+      "en": "We wish you a lot of strength."
+     }
+    ],
+    "note": "For hard times, such as illness or a death."
+   },
+   {
+    "id": "l-slaap-lekker",
+    "lemma": "Slaap lekker!",
+    "pos": "phrase",
+    "en": "Sleep well!",
+    "fa": "خوب بخوابی!",
+    "example": {
+     "nl": "Het is laat, slaap lekker!",
+     "en": "It is late, sleep well!"
+    },
+    "more": [
+     {
+      "nl": "Heb je lekker geslapen?",
+      "en": "Did you sleep well?"
+     },
+     {
+      "nl": "Slaap lekker, tot morgen.",
+      "en": "Sleep well, see you tomorrow."
+     }
+    ]
+   },
+   {
+    "id": "l-wel-thuis",
+    "lemma": "Wel thuis!",
+    "pos": "phrase",
+    "en": "Get home safely!",
+    "fa": "به سلامت برسی خانه!",
+    "example": {
+     "nl": "Bedankt voor het komen. Wel thuis!",
+     "en": "Thanks for coming. Get home safely!"
+    },
+    "more": [
+     {
+      "nl": "Wel thuis, en app even als je er bent.",
+      "en": "Get home safely, and text me when you are there."
+     },
+     {
+      "nl": "Rijd voorzichtig en wel thuis!",
+      "en": "Drive carefully and get home safely!"
+     }
+    ]
+   },
+   {
+    "id": "l-prettig-weekend",
+    "lemma": "Prettig weekend!",
+    "pos": "phrase",
+    "en": "Have a nice weekend!",
+    "fa": "آخر هفتهٔ خوبی داشته باشی!",
+    "example": {
+     "nl": "Tot maandag. Prettig weekend!",
+     "en": "See you Monday. Have a nice weekend!"
+    },
+    "more": [
+     {
+      "nl": "Prettig weekend allemaal!",
+      "en": "Have a nice weekend, everyone!"
+     },
+     {
+      "nl": "Jij ook een prettig weekend.",
+      "en": "Have a nice weekend too."
+     }
+    ]
+   },
+   {
+    "id": "l-ik-moet-gaan",
+    "lemma": "Ik moet er vandoor.",
+    "pos": "phrase",
+    "en": "I have to run.",
+    "fa": "باید بروم.",
+    "example": {
+     "nl": "Is het al vijf uur? Ik moet er vandoor.",
+     "en": "Is it five already? I have to run."
+    },
+    "more": [
+     {
+      "nl": "Sorry, we moeten er vandoor.",
+      "en": "Sorry, we have to run."
+     },
+     {
+      "nl": "Moet je er nu al vandoor?",
+      "en": "Do you have to go already?"
+     }
+    ]
+   },
+   {
+    "id": "l-spreek-je",
+    "lemma": "Ik spreek je later.",
+    "pos": "phrase",
+    "en": "I will talk to you later.",
+    "fa": "بعداً حرف می‌زنیم.",
+    "example": {
+     "nl": "Mijn bus is er. Ik spreek je later!",
+     "en": "My bus is here. I will talk to you later!"
+    },
+    "more": [
+     {
+      "nl": "Ik spreek je morgen op het werk.",
+      "en": "I will talk to you at work tomorrow."
+     },
+     {
+      "nl": "We spreken elkaar snel weer.",
+      "en": "We will talk again soon."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "title": "Typically Dutch",
+  "phrases": [
+   {
+    "id": "l-kat-uit-de-boom",
+    "lemma": "de kat uit de boom kijken",
+    "pos": "phrase",
+    "en": "to wait and see before joining in",
+    "fa": "اول صبر کردن و نگاه کردن",
+    "example": {
+     "nl": "Op een feest kijkt hij eerst de kat uit de boom.",
+     "en": "At a party he waits and sees first."
+    },
+    "more": [
+     {
+      "nl": "Ik kijk liever even de kat uit de boom.",
+      "en": "I would rather wait and see for a while."
+     },
+     {
+      "nl": "Nieuwe collega's kijken vaak de kat uit de boom.",
+      "en": "New colleagues often hang back at first."
+     }
+    ],
+    "note": "Literally: to look the cat out of the tree."
+   },
+   {
+    "id": "l-met-de-deur",
+    "lemma": "met de deur in huis vallen",
+    "pos": "phrase",
+    "en": "to get straight to the point",
+    "fa": "یک‌راست سر اصل مطلب رفتن",
+    "example": {
+     "nl": "Ik val maar met de deur in huis: ik stop met dit werk.",
+     "en": "I will get straight to the point: I am quitting this job."
+    },
+    "more": [
+     {
+      "nl": "Sorry dat ik zo met de deur in huis val.",
+      "en": "Sorry for being so direct."
+     },
+     {
+      "nl": "Zij valt altijd met de deur in huis.",
+      "en": "She always gets straight to the point."
+     }
+    ],
+    "note": "Literally: to fall into the house with the door."
+   },
+   {
+    "id": "l-appeltje-eitje",
+    "lemma": "Appeltje eitje!",
+    "pos": "phrase",
+    "en": "Easy peasy!",
+    "fa": "مثل آب خوردن!",
+    "example": {
+     "nl": "Was de toets moeilijk? Nee, appeltje eitje!",
+     "en": "Was the test difficult? No, easy peasy!"
+    },
+    "more": [
+     {
+      "nl": "Dit formulier is appeltje eitje.",
+      "en": "This form is easy peasy."
+     },
+     {
+      "nl": "Met de app is het appeltje eitje.",
+      "en": "With the app it is easy peasy."
+     }
+    ]
+   },
+   {
+    "id": "l-helaas-pindakaas",
+    "lemma": "Helaas pindakaas.",
+    "pos": "phrase",
+    "en": "Too bad, that is how it is.",
+    "fa": "حیف شد، کاریش نمی‌شود کرد.",
+    "example": {
+     "nl": "De koekjes zijn op. Helaas pindakaas.",
+     "en": "The biscuits are gone. Too bad."
+    },
+    "more": [
+     {
+      "nl": "Helaas pindakaas, we hebben verloren.",
+      "en": "Too bad, we lost."
+     },
+     {
+      "nl": "Geen kaartjes meer? Helaas pindakaas!",
+      "en": "No more tickets? Tough luck!"
+     }
+    ],
+    "note": "A joke that rhymes. Literally: unfortunately peanut butter."
+   },
+   {
+    "id": "l-nou-en",
+    "lemma": "Nou en?",
+    "pos": "phrase",
+    "en": "So what?",
+    "fa": "خب که چی؟",
+    "example": {
+     "nl": "Je bent te laat. Nou en?",
+     "en": "You are late. So what?"
+    },
+    "more": [
+     {
+      "nl": "Hij is boos. Nou en?",
+      "en": "He is angry. So what?"
+     },
+     {
+      "nl": "Het regent. Nou en? We gaan toch!",
+      "en": "It is raining. So what? We are going anyway!"
+     }
+    ],
+    "note": "Can sound rude. Use it only with friends."
+   },
+   {
+    "id": "l-lekker-bezig",
+    "lemma": "Lekker bezig!",
+    "pos": "phrase",
+    "en": "You are doing great!",
+    "fa": "کارت عالی است!",
+    "example": {
+     "nl": "Alweer tien woorden geleerd? Lekker bezig!",
+     "en": "Ten more words learned? You are doing great!"
+    },
+    "more": [
+     {
+      "nl": "Lekker bezig, ga zo door!",
+      "en": "Doing great, keep it up!"
+     },
+     {
+      "nl": "Jullie zijn lekker bezig in de tuin.",
+      "en": "You are working nicely in the garden."
+     }
+    ],
+    "note": "Sometimes said as a joke when something goes wrong."
+   },
+   {
+    "id": "l-ga-zo-door",
+    "lemma": "Ga zo door!",
+    "pos": "phrase",
+    "en": "Keep it up!",
+    "fa": "همین‌طور ادامه بده!",
+    "example": {
+     "nl": "Je Nederlands wordt steeds beter. Ga zo door!",
+     "en": "Your Dutch is getting better and better. Keep it up!"
+    },
+    "more": [
+     {
+      "nl": "Mooi werk, ga zo door.",
+      "en": "Nice work, keep it up."
+     },
+     {
+      "nl": "Als je zo doorgaat, haal je het examen.",
+      "en": "If you keep this up, you will pass the exam."
+     }
+    ]
+   }
+  ]
+ }
+]

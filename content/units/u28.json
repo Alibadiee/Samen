@@ -44,6 +44,16 @@
         "nl": "In de Nederlandse samenleving is iedereen vrij om te kiezen.",
         "en": "In Dutch society everyone is free to choose."
       },
+      "more": [
+        {
+          "nl": "We leven in een open samenleving.",
+          "en": "We live in an open society."
+        },
+        {
+          "nl": "De samenleving verandert snel.",
+          "en": "Society is changing fast."
+        }
+      ],
       "fa": "جامعه"
     },
     {
@@ -57,6 +67,16 @@
         "nl": "Dat is een typisch Nederlandse gewoonte.",
         "en": "That is a typically Dutch custom."
       },
+      "more": [
+        {
+          "nl": "Dat is de gewoonte waarover ik me verbaas.",
+          "en": "That is the custom that surprises me."
+        },
+        {
+          "nl": "Het is hier de gewoonte om drie zoenen te geven.",
+          "en": "It is the custom here to give three kisses."
+        }
+      ],
       "fa": "عادت، رسم"
     },
     {
@@ -70,6 +90,16 @@
         "nl": "Het is een oude traditie.",
         "en": "It is an old tradition."
       },
+      "more": [
+        {
+          "nl": "De traditie waarover ze vertelde, is heel oud.",
+          "en": "The tradition she talked about is very old."
+        },
+        {
+          "nl": "Elke familie heeft haar eigen tradities.",
+          "en": "Every family has its own traditions."
+        }
+      ],
       "fa": "سنت"
     },
     {
@@ -81,7 +111,17 @@
       "example": {
         "nl": "Op Koningsdag is bijna iedereen in het oranje.",
         "en": "On King's Day almost everyone wears orange."
-      }
+      },
+      "more": [
+        {
+          "nl": "Naar Koningsdag! Ik heb gehoord dat er een vrijmarkt is.",
+          "en": "To King's Day! I have heard there is a street market."
+        },
+        {
+          "nl": "Koningsdag is een feest waar veel mensen naar uitkijken.",
+          "en": "King's Day is a party many people look forward to."
+        }
+      ]
     },
     {
       "id": "l-vrijmarkt",
@@ -93,7 +133,17 @@
       "example": {
         "nl": "Op de vrijmarkt verkopen kinderen hun oude speelgoed.",
         "en": "At the street market children sell their old toys."
-      }
+      },
+      "more": [
+        {
+          "nl": "Naar Koningsdag! Ik heb gehoord dat er een vrijmarkt is.",
+          "en": "To King's Day! I have heard there is a street market."
+        },
+        {
+          "nl": "Op de vrijmarkt verkopen kinderen speelgoed.",
+          "en": "Children sell toys at the street market."
+        }
+      ]
     },
     {
       "id": "l-sinterklaas",
@@ -104,7 +154,17 @@
       "example": {
         "nl": "Met Sinterklaas geven we elkaar kleine cadeaus.",
         "en": "At Sinterklaas we give each other small presents."
-      }
+      },
+      "more": [
+        {
+          "nl": "We trekken lootjes voor Sinterklaas.",
+          "en": "We draw names for Sinterklaas."
+        },
+        {
+          "nl": "Wij hebben Sinterklaas nog nooit gevierd.",
+          "en": "We have never celebrated Sinterklaas yet."
+        }
+      ]
     },
     {
       "id": "l-pakjesavond",
@@ -116,7 +176,17 @@
       "example": {
         "nl": "Op pakjesavond lezen we gedichten voor.",
         "en": "On present evening we read poems aloud."
-      }
+      },
+      "more": [
+        {
+          "nl": "Met pakjesavond schrijven we gedichten.",
+          "en": "On present evening we write poems."
+        },
+        {
+          "nl": "Pakjesavond is op vijf december.",
+          "en": "Present evening is on the fifth of December."
+        }
+      ]
     },
     {
       "id": "l-gedicht",
@@ -129,6 +199,16 @@
         "nl": "Ik heb een gedicht voor je geschreven.",
         "en": "I have written a poem for you."
       },
+      "more": [
+        {
+          "nl": "Op pakjesavond lezen we gedichten voor.",
+          "en": "On present evening we read poems aloud."
+        },
+        {
+          "nl": "Je mag elkaar in het gedicht een beetje plagen.",
+          "en": "You may tease each other a little in the poem."
+        }
+      ],
       "fa": "شعر"
     },
     {
@@ -142,6 +222,16 @@
         "nl": "Op 4 mei is er een herdenking op de Dam.",
         "en": "On 4 May there is a commemoration on Dam Square."
       },
+      "more": [
+        {
+          "nl": "De herdenking is op vier mei.",
+          "en": "The commemoration is on the fourth of May."
+        },
+        {
+          "nl": "We keken op tv naar de herdenking.",
+          "en": "We watched the commemoration on TV."
+        }
+      ],
       "fa": "مراسم یادبود"
     },
     {
@@ -154,6 +244,16 @@
         "nl": "Op 5 mei vieren we de bevrijding.",
         "en": "On 5 May we celebrate the liberation."
       },
+      "more": [
+        {
+          "nl": "Op vijf mei vieren we de bevrijding.",
+          "en": "On the fifth of May we celebrate the liberation."
+        },
+        {
+          "nl": "Mijn buurman herinnert zich de bevrijding.",
+          "en": "My neighbour remembers the liberation."
+        }
+      ],
       "fa": "آزادی"
     },
     {
@@ -167,6 +267,16 @@
         "nl": "Om acht uur volgen twee minuten stilte.",
         "en": "At eight o'clock there are two minutes of silence."
       },
+      "more": [
+        {
+          "nl": "Om acht uur zijn er twee minuten stilte.",
+          "en": "At eight o'clock there are two minutes of silence."
+        },
+        {
+          "nl": "Na zijn vraag viel er een stilte.",
+          "en": "After his question there was a silence."
+        }
+      ],
       "fa": "سکوت"
     },
     {
@@ -180,6 +290,16 @@
         "nl": "We zaten in een kring met koffie en gebak.",
         "en": "We sat in a circle with coffee and cake."
       },
+      "more": [
+        {
+          "nl": "Is dat de gewoonte waar je het over had? Iedereen zit in een kring.",
+          "en": "Is that the custom you were talking about? Everyone sits in a circle."
+        },
+        {
+          "nl": "We zaten in een grote kring.",
+          "en": "We sat in a big circle."
+        }
+      ],
       "fa": "حلقه"
     },
     {
@@ -191,7 +311,17 @@
       "example": {
         "nl": "Zij trakteert op gebak.",
         "en": "She treats everyone to cake."
-      }
+      },
+      "more": [
+        {
+          "nl": "We zaten in een kring met koffie en gebak.",
+          "en": "We sat in a circle with coffee and cake."
+        },
+        {
+          "nl": "Kom binnen! Neem een kopje koffie en een stuk gebak.",
+          "en": "Come in! Have a cup of coffee and a piece of cake."
+        }
+      ]
     },
     {
       "id": "l-oliebol",
@@ -203,7 +333,17 @@
       "example": {
         "nl": "Met oud en nieuw eten we oliebollen.",
         "en": "At New Year we eat oliebollen."
-      }
+      },
+      "more": [
+        {
+          "nl": "Op oudejaarsavond eten we oliebollen.",
+          "en": "On New Year's Eve we eat oliebollen."
+        },
+        {
+          "nl": "Wil je suiker op je oliebol?",
+          "en": "Would you like sugar on your oliebol?"
+        }
+      ]
     },
     {
       "id": "l-beschuit",
@@ -215,7 +355,17 @@
       "example": {
         "nl": "Bij een geboorte eet je beschuit met muisjes.",
         "en": "After a birth you eat rusk with aniseed sprinkles."
-      }
+      },
+      "more": [
+        {
+          "nl": "Ik eet beschuit met jam.",
+          "en": "I eat rusk with jam."
+        },
+        {
+          "nl": "De buren brachten beschuit met muisjes.",
+          "en": "The neighbours brought rusks with sugared aniseed."
+        }
+      ]
     },
     {
       "id": "l-geboorte",
@@ -228,6 +378,16 @@
         "nl": "Na de geboorte komen de buren op bezoek.",
         "en": "After the birth the neighbours visit."
       },
+      "more": [
+        {
+          "nl": "Bij een geboorte eet je beschuit met muisjes.",
+          "en": "After a birth you eat rusk with aniseed sprinkles."
+        },
+        {
+          "nl": "Gefeliciteerd met de geboorte van jullie zoon!",
+          "en": "Congratulations on the birth of your son!"
+        }
+      ],
       "fa": "تولد نوزاد"
     },
     {
@@ -241,6 +401,16 @@
         "nl": "Vrijheid is niet vanzelfsprekend.",
         "en": "Freedom cannot be taken for granted."
       },
+      "more": [
+        {
+          "nl": "Goed idee. En de volgende dag vieren we de vrijheid.",
+          "en": "Good idea. And the next day we celebrate freedom."
+        },
+        {
+          "nl": "We vieren dat we in vrijheid leven.",
+          "en": "We celebrate that we live in freedom."
+        }
+      ],
       "fa": "آزادی"
     },
     {
@@ -253,6 +423,16 @@
         "nl": "Gelijkheid tussen mannen en vrouwen is belangrijk.",
         "en": "Equality between men and women is important."
       },
+      "more": [
+        {
+          "nl": "Gelijkheid staat in de grondwet.",
+          "en": "Equality is in the constitution."
+        },
+        {
+          "nl": "Zij strijden voor gelijkheid.",
+          "en": "They are fighting for equality."
+        }
+      ],
       "fa": "برابری"
     },
     {
@@ -264,7 +444,17 @@
       "example": {
         "nl": "Zij geeft mantelzorg aan haar vader.",
         "en": "She takes care of her father."
-      }
+      },
+      "more": [
+        {
+          "nl": "Mantelzorg kost veel tijd.",
+          "en": "Caring for a relative takes a lot of time."
+        },
+        {
+          "nl": "Naast haar werk doet ze mantelzorg.",
+          "en": "Besides her job she cares for a relative."
+        }
+      ]
     },
     {
       "id": "l-vrijwilliger",
@@ -277,6 +467,16 @@
         "nl": "Veel Nederlanders werken als vrijwilliger.",
         "en": "Many Dutch people work as volunteers."
       },
+      "more": [
+        {
+          "nl": "De vrijwilligers delen koffie uit.",
+          "en": "The volunteers hand out coffee."
+        },
+        {
+          "nl": "We zoeken nog een vrijwilliger.",
+          "en": "We are still looking for a volunteer."
+        }
+      ],
       "fa": "داوطلب"
     },
     {
@@ -290,6 +490,16 @@
         "nl": "Hij is lid van een sportvereniging of een andere vereniging.",
         "en": "He is a member of a sports club or another association."
       },
+      "more": [
+        {
+          "nl": "Ben je lid van een vereniging?",
+          "en": "Are you a member of a club?"
+        },
+        {
+          "nl": "De vereniging heeft tweehonderd leden.",
+          "en": "The association has two hundred members."
+        }
+      ],
       "fa": "انجمن، باشگاه"
     },
     {
@@ -308,7 +518,17 @@
       "example": {
         "nl": "Op 4 mei herdenken we de doden.",
         "en": "On 4 May we commemorate the dead."
-      }
+      },
+      "more": [
+        {
+          "nl": "Dan herdenken we de oorlog. Om acht uur is het twee minuten stil.",
+          "en": "Then we commemorate the war. At eight o'clock there are two minutes of silence."
+        },
+        {
+          "nl": "Elk jaar herdenken we de slachtoffers.",
+          "en": "Every year we commemorate the victims."
+        }
+      ]
     },
     {
       "id": "l-trakteren",
@@ -327,6 +547,16 @@
         "nl": "Op je werk trakteer je zelf op je verjaardag.",
         "en": "At work you treat others on your own birthday."
       },
+      "more": [
+        {
+          "nl": "Zij trakteert op gebak.",
+          "en": "She treats everyone to cake."
+        },
+        {
+          "nl": "Ik ben jarig, dus ik trakteer!",
+          "en": "It is my birthday, so it is my treat!"
+        }
+      ],
       "fa": "شیرینی دادن، مهمان کردن"
     },
     {
@@ -346,6 +576,16 @@
         "nl": "Ik moet nog wennen aan het weer.",
         "en": "I still have to get used to the weather."
       },
+      "more": [
+        {
+          "nl": "Je went er vanzelf aan.",
+          "en": "You will get used to it in time."
+        },
+        {
+          "nl": "Ik ben er nog niet aan gewend.",
+          "en": "I am not used to it yet."
+        }
+      ],
       "fa": "عادت کردن"
     },
     {
@@ -366,6 +606,16 @@
         "nl": "Ik verbaas me over de directheid.",
         "en": "I am surprised by the directness."
       },
+      "more": [
+        {
+          "nl": "Ik verbaas me over de prijzen.",
+          "en": "I am surprised at the prices."
+        },
+        {
+          "nl": "Dat verbaast me niets.",
+          "en": "That does not surprise me at all."
+        }
+      ],
       "fa": "تعجب کردن"
     },
     {
@@ -385,7 +635,17 @@
       "example": {
         "nl": "Ga er niet van uit dat iedereen thuis is.",
         "en": "Do not assume that everyone is at home."
-      }
+      },
+      "more": [
+        {
+          "nl": "Ik ga ervan uit dat je komt.",
+          "en": "I assume that you are coming."
+        },
+        {
+          "nl": "Je kunt er niet van uitgaan dat het lukt.",
+          "en": "You cannot assume that it will work."
+        }
+      ]
     },
     {
       "id": "l-lootje",
@@ -398,6 +658,16 @@
         "nl": "We trekken lootjes voor Sinterklaas.",
         "en": "We draw names for Sinterklaas."
       },
+      "more": [
+        {
+          "nl": "Wiens naam staat er op jouw lootje?",
+          "en": "Whose name is on your slip?"
+        },
+        {
+          "nl": "Ik heb het lootje van Tom getrokken.",
+          "en": "I have drawn Tom's name."
+        }
+      ],
       "fa": "قرعه"
     },
     {
@@ -410,6 +680,16 @@
         "nl": "Aan de directheid moest ik wennen.",
         "en": "I had to get used to the directness."
       },
+      "more": [
+        {
+          "nl": "Ik verbaas me over de directheid.",
+          "en": "I am surprised by the directness."
+        },
+        {
+          "nl": "Nederlanders staan bekend om hun directheid.",
+          "en": "Dutch people are known for their directness."
+        }
+      ],
       "fa": "رک‌گویی"
     },
     {
@@ -429,7 +709,17 @@
       "example": {
         "nl": "Ik verheug me op het feest.",
         "en": "I am looking forward to the party."
-      }
+      },
+      "more": [
+        {
+          "nl": "Mooi. Verheug je je erop?",
+          "en": "Great. Are you looking forward to it?"
+        },
+        {
+          "nl": "Ik verheug me er echt op.",
+          "en": "I’m really looking forward to it."
+        }
+      ]
     },
     {
       "id": "l-plagen",
@@ -448,6 +738,16 @@
         "nl": "Je mag elkaar in het gedicht een beetje plagen.",
         "en": "You may tease each other a little in the poem."
       },
+      "more": [
+        {
+          "nl": "En hoe gaat het met de andere kinderen? Vorig jaar werd hij soms geplaagd.",
+          "en": "And how is it with the other children? Last year he was sometimes teased."
+        },
+        {
+          "nl": "Hij plaagt zijn zusje altijd.",
+          "en": "He always teases his little sister."
+        }
+      ],
       "fa": "سربه‌سر گذاشتن"
     },
     {
@@ -459,6 +759,16 @@
         "nl": "Nederlanders zijn vaak heel direct.",
         "en": "Dutch people are often very direct."
       },
+      "more": [
+        {
+          "nl": "Ik denk dat mensen hier erg direct zijn.",
+          "en": "I think that people here are very direct."
+        },
+        {
+          "nl": "Vind jij Nederlanders direct? Geef een voorbeeld.",
+          "en": "Do you find Dutch people direct? Give an example."
+        }
+      ],
       "fa": "رک، صریح"
     },
     {
@@ -470,6 +780,16 @@
         "nl": "Het is beleefd om op tijd te komen.",
         "en": "It is polite to be on time."
       },
+      "more": [
+        {
+          "nl": "Het is beleefd om even te bellen.",
+          "en": "It is polite to call first."
+        },
+        {
+          "nl": "Zij gaf een beleefd antwoord.",
+          "en": "She gave a polite answer."
+        }
+      ],
       "fa": "مؤدب"
     },
     {
@@ -481,6 +801,16 @@
         "nl": "Te laat komen vinden ze onbeleefd.",
         "en": "They find arriving late impolite."
       },
+      "more": [
+        {
+          "nl": "Ik wil niet onbeleefd zijn.",
+          "en": "I do not want to be impolite."
+        },
+        {
+          "nl": "Te laat komen is onbeleefd.",
+          "en": "Being late is impolite."
+        }
+      ],
       "fa": "بی‌ادب"
     },
     {
@@ -492,6 +822,16 @@
         "nl": "Voor mij was dat niet vanzelfsprekend.",
         "en": "For me that was not obvious."
       },
+      "more": [
+        {
+          "nl": "Vrijheid is niet vanzelfsprekend.",
+          "en": "Freedom cannot be taken for granted."
+        },
+        {
+          "nl": "Hulp is niet altijd vanzelfsprekend.",
+          "en": "Help cannot always be taken for granted."
+        }
+      ],
       "fa": "بدیهی"
     },
     {
@@ -502,7 +842,17 @@
       "example": {
         "nl": "Fietsen in de regen is typisch Nederlands.",
         "en": "Cycling in the rain is typically Dutch."
-      }
+      },
+      "more": [
+        {
+          "nl": "Dat is een typisch Nederlandse gewoonte.",
+          "en": "That is a typically Dutch custom."
+        },
+        {
+          "nl": "Ja, dat is typisch Nederlands. En je feliciteert ook de familie.",
+          "en": "Yes, that is typically Dutch. And you also congratulate the family."
+        }
+      ]
     },
     {
       "id": "l-nieuwkomer",
@@ -513,6 +863,16 @@
         "nl": "Als nieuwkomer begrijp je niet alles meteen.",
         "en": "As a newcomer you do not understand everything at once."
       },
+      "more": [
+        {
+          "nl": "De gemeente helpt nieuwkomers met de taal.",
+          "en": "The municipality helps newcomers with the language."
+        },
+        {
+          "nl": "Als nieuwkomer moet je veel leren.",
+          "en": "As a newcomer you have a lot to learn."
+        }
+      ],
       "article": "de",
       "plural": "nieuwkomers"
     },
@@ -524,7 +884,17 @@
       "example": {
         "nl": "Doe maar gewoon, zeggen de Nederlanders.",
         "en": "Just act normal, the Dutch say."
-      }
+      },
+      "more": [
+        {
+          "nl": "Doe maar gewoon, dan doe je al gek genoeg.",
+          "en": "Just act normal, that is crazy enough."
+        },
+        {
+          "nl": "Je hoeft niets te bewijzen, doe maar gewoon.",
+          "en": "You do not have to prove anything, just be yourself."
+        }
+      ]
     }
   ],
   "grammar": [

@@ -44,6 +44,16 @@
     "nl": "De huisarts stuurt u door naar het ziekenhuis.",
     "en": "The GP refers you to the hospital."
    },
+   "more": [
+    {
+     "nl": "Ik moet naar de huisarts.",
+     "en": "I have to go to the GP."
+    },
+    {
+     "nl": "Onze huisarts heeft een praktijk in het centrum.",
+     "en": "Our GP has a practice in the centre."
+    }
+   ],
    "fa": "پزشک خانواده"
   },
   {
@@ -57,6 +67,16 @@
     "nl": "Wat zijn uw klachten?",
     "en": "What are your symptoms?"
    },
+   "more": [
+    {
+     "nl": "Ik heb deze klacht al een week.",
+     "en": "I have had this symptom for a week."
+    },
+    {
+     "nl": "Komen de klachten elke dag terug?",
+     "en": "Do the symptoms come back every day?"
+    }
+   ],
    "fa": "ناراحتی"
   },
   {
@@ -70,6 +90,16 @@
     "nl": "Waar heeft u pijn?",
     "en": "Where does it hurt?"
    },
+   "more": [
+    {
+     "nl": "Zijn rug doet pijn.",
+     "en": "His back hurts."
+    },
+    {
+     "nl": "Mijn keel doet pijn.",
+     "en": "My throat hurts."
+    }
+   ],
    "fa": "درد"
   },
   {
@@ -82,6 +112,16 @@
     "nl": "Ik heb sinds gisteren koorts.",
     "en": "I have had a fever since yesterday."
    },
+   "more": [
+    {
+     "nl": "Heeft u ook koorts?",
+     "en": "Do you also have a fever?"
+    },
+    {
+     "nl": "Heeft het kind koorts?",
+     "en": "Does the child have a fever?"
+    }
+   ],
    "fa": "تب"
   },
   {
@@ -94,6 +134,16 @@
     "nl": "Ik heb veel hoofdpijn.",
     "en": "I have a bad headache."
    },
+   "more": [
+    {
+     "nl": "Van dat lawaai krijg ik hoofdpijn.",
+     "en": "That noise gives me a headache."
+    },
+    {
+     "nl": "Heb je nog steeds hoofdpijn?",
+     "en": "Do you still have a headache?"
+    }
+   ],
    "fa": "سردرد"
   },
   {
@@ -107,6 +157,16 @@
     "nl": "Mijn keel doet pijn.",
     "en": "My throat hurts."
    },
+   "more": [
+    {
+     "nl": "Ik ga even uw keel onderzoeken.",
+     "en": "I am going to examine your throat."
+    },
+    {
+     "nl": "Mijn keel en mijn buik doen pijn.",
+     "en": "My throat and stomach hurt."
+    }
+   ],
    "fa": "گلو"
   },
   {
@@ -120,6 +180,16 @@
     "nl": "Ik heb pijn in mijn buik.",
     "en": "I have a stomach ache."
    },
+   "more": [
+    {
+     "nl": "Mijn keel en mijn buik doen pijn.",
+     "en": "My throat and stomach hurt."
+    },
+    {
+     "nl": "Mijn buik is vol.",
+     "en": "My stomach is full."
+    }
+   ],
    "fa": "شکم"
   },
   {
@@ -133,6 +203,16 @@
     "nl": "Zijn rug doet pijn.",
     "en": "His back hurts."
    },
+   "more": [
+    {
+     "nl": "Mijn rug doet pijn.",
+     "en": "My back hurts."
+    },
+    {
+     "nl": "Ga maar op uw rug liggen.",
+     "en": "Please lie down on your back."
+    }
+   ],
    "fa": "کمر"
   },
   {
@@ -146,6 +226,16 @@
     "nl": "Mijn hoofd is warm.",
     "en": "My head is warm."
    },
+   "more": [
+    {
+     "nl": "Ik heb pijn aan mijn hoofd.",
+     "en": "My head hurts."
+    },
+    {
+     "nl": "Hij schudt zijn hoofd.",
+     "en": "He shakes his head."
+    }
+   ],
    "fa": "سر"
   },
   {
@@ -159,6 +249,16 @@
     "nl": "Mijn neus zit dicht.",
     "en": "My nose is blocked."
    },
+   "more": [
+    {
+     "nl": "Adem door uw neus.",
+     "en": "Breathe through your nose."
+    },
+    {
+     "nl": "Zijn neus is rood van de kou.",
+     "en": "His nose is red from the cold."
+    }
+   ],
    "fa": "بینی"
   },
   {
@@ -172,6 +272,16 @@
     "nl": "Het kind heeft pijn aan zijn oor.",
     "en": "The child has an earache."
    },
+   "more": [
+    {
+     "nl": "Ik heb pijn in mijn oor.",
+     "en": "I have earache."
+    },
+    {
+     "nl": "Er zit water in mijn oor.",
+     "en": "There is water in my ear."
+    }
+   ],
    "fa": "گوش"
   },
   {
@@ -185,6 +295,16 @@
     "nl": "Ik voel een druk op mijn borst.",
     "en": "I feel pressure on my chest."
    },
+   "more": [
+    {
+     "nl": "En heeft u pijn? In uw keel of op uw borst?",
+     "en": "And do you have pain? In your throat or on your chest?"
+    },
+    {
+     "nl": "Ik luister naar uw borst.",
+     "en": "I will listen to your chest."
+    }
+   ],
    "fa": "سینه"
   },
   {
@@ -197,6 +317,16 @@
     "nl": "Ik denk dat het griep is.",
     "en": "I think it is the flu."
    },
+   "more": [
+    {
+     "nl": "Nee, uw longen klinken goed. Het is waarschijnlijk griep.",
+     "en": "No, your lungs sound fine. It is probably the flu."
+    },
+    {
+     "nl": "Half Nederland heeft griep.",
+     "en": "Half of the Netherlands has the flu."
+    }
+   ],
    "fa": "آنفولانزا"
   },
   {
@@ -210,6 +340,16 @@
     "nl": "Een verkoudheid gaat vanzelf over.",
     "en": "A cold goes away by itself."
    },
+   "more": [
+    {
+     "nl": "Mijn verkoudheid is bijna over.",
+     "en": "My cold is almost gone."
+    },
+    {
+     "nl": "Het is maar een verkoudheid.",
+     "en": "It is only a cold."
+    }
+   ],
    "fa": "سرماخوردگی"
   },
   {
@@ -222,6 +362,16 @@
     "nl": "Die hoest heb ik al een week.",
     "en": "I have had that cough for a week."
    },
+   "more": [
+    {
+     "nl": "Hoe lang heeft u die hoest al?",
+     "en": "How long have you had that cough?"
+    },
+    {
+     "nl": "De hoest is 's nachts erger.",
+     "en": "The cough is worse at night."
+    }
+   ],
    "fa": "سرفه"
   },
   {
@@ -235,6 +385,16 @@
     "nl": "De dokter schrijft een recept.",
     "en": "The doctor writes a prescription."
    },
+   "more": [
+    {
+     "nl": "Moet ik een recept halen?",
+     "en": "Do I need to get a prescription?"
+    },
+    {
+     "nl": "U krijgt een recept mee.",
+     "en": "You will get a prescription to take with you."
+    }
+   ],
    "fa": "نسخه"
   },
   {
@@ -248,6 +408,16 @@
     "nl": "Gebruikt u medicijnen?",
     "en": "Do you use any medication?"
    },
+   "more": [
+    {
+     "nl": "Ik hoef geen medicijnen te gebruiken.",
+     "en": "I do not need to take medicine."
+    },
+    {
+     "nl": "Neem dit medicijn na het eten.",
+     "en": "Take this medicine after food."
+    }
+   ],
    "fa": "دارو"
   },
   {
@@ -259,7 +429,17 @@
    "example": {
     "nl": "Neem twee keer per dag een paracetamol.",
     "en": "Take a paracetamol twice a day."
-   }
+   },
+   "more": [
+    {
+     "nl": "Alleen paracetamol. Komt u over twee weken terug als het niet beter is.",
+     "en": "Only paracetamol. Come back in two weeks if it is not better."
+    },
+    {
+     "nl": "Neem een paracetamol en ga slapen.",
+     "en": "Take a paracetamol and go to sleep."
+    }
+   ]
   },
   {
    "id": "l-onderzoek",
@@ -272,6 +452,16 @@
     "nl": "Het onderzoek duurt niet lang.",
     "en": "The examination does not take long."
    },
+   "more": [
+    {
+     "nl": "Het onderzoek duurt tien minuten.",
+     "en": "The examination takes ten minutes."
+    },
+    {
+     "nl": "De uitslag van het onderzoek is goed.",
+     "en": "The test result is good."
+    }
+   ],
    "fa": "معاینه"
   },
   {
@@ -285,6 +475,16 @@
     "nl": "Voor de specialist heeft u een verwijzing nodig.",
     "en": "You need a referral for the specialist."
    },
+   "more": [
+    {
+     "nl": "U heeft een verwijzing nodig.",
+     "en": "You need a referral."
+    },
+    {
+     "nl": "De huisarts geeft mij een verwijzing.",
+     "en": "The GP gives me a referral."
+    }
+   ],
    "fa": "ارجاع"
   },
   {
@@ -305,6 +505,16 @@
     "nl": "Ik voel me niet lekker.",
     "en": "I do not feel well."
    },
+   "more": [
+    {
+     "nl": "Hoe voelt u zich?",
+     "en": "How do you feel?"
+    },
+    {
+     "nl": "Ik voel me vandaag beter.",
+     "en": "I feel better today."
+    }
+   ],
    "fa": "احساس کردن"
   },
   {
@@ -324,7 +534,17 @@
    "example": {
     "nl": "Ik moet me ziek melden.",
     "en": "I have to call in sick."
-   }
+   },
+   "more": [
+    {
+     "nl": "Zij meldt zich ziek.",
+     "en": "She calls in sick."
+    },
+    {
+     "nl": "Ik moet me vandaag ziek melden.",
+     "en": "I have to report sick today."
+    }
+   ]
   },
   {
    "id": "l-wassen",
@@ -343,7 +563,17 @@
    "example": {
     "nl": "Was je handen en was je goed.",
     "en": "Wash your hands and wash well."
-   }
+   },
+   "more": [
+    {
+     "nl": "Ik was me elke ochtend.",
+     "en": "I wash every morning."
+    },
+    {
+     "nl": "Heb je je al gewassen?",
+     "en": "Have you washed yet?"
+    }
+   ]
   },
   {
    "id": "l-aankleden",
@@ -364,6 +594,16 @@
     "nl": "U kunt zich weer aankleden.",
     "en": "You can get dressed again."
    },
+   "more": [
+    {
+     "nl": "Kleedt u zich maar weer aan.",
+     "en": "You can get dressed again."
+    },
+    {
+     "nl": "Ik kleed me snel aan.",
+     "en": "I get dressed quickly."
+    }
+   ],
    "fa": "لباس پوشیدن"
   },
   {
@@ -384,7 +624,17 @@
    "example": {
     "nl": "U hoeft zich niet helemaal uit te kleden.",
     "en": "You do not have to undress completely."
-   }
+   },
+   "more": [
+    {
+     "nl": "Kunt u zich even uitkleden?",
+     "en": "Could you get undressed, please?"
+    },
+    {
+     "nl": "Hij kleedt zich uit en gaat naar bed.",
+     "en": "He gets undressed and goes to bed."
+    }
+   ]
   },
   {
    "id": "l-vergissen",
@@ -404,6 +654,16 @@
     "nl": "Sorry, ik vergis me.",
     "en": "Sorry, I am mistaken."
    },
+   "more": [
+    {
+     "nl": "Sorry, ik heb me vergist.",
+     "en": "Sorry, I made a mistake."
+    },
+    {
+     "nl": "Volgens mij vergis je je.",
+     "en": "I think you are mistaken."
+    }
+   ],
    "fa": "اشتباه کردن"
   },
   {
@@ -423,6 +683,16 @@
     "nl": "Ik moet de hele nacht hoesten.",
     "en": "I have to cough all night."
    },
+   "more": [
+    {
+     "nl": "Ik moet veel hoesten.",
+     "en": "I have to cough a lot."
+    },
+    {
+     "nl": "Hij hoest de hele nacht.",
+     "en": "He coughs all night."
+    }
+   ],
    "fa": "سرفه کردن"
   },
   {
@@ -442,6 +712,16 @@
     "nl": "Hij niest veel.",
     "en": "He sneezes a lot."
    },
+   "more": [
+    {
+     "nl": "Ik moet de hele dag niezen.",
+     "en": "I keep sneezing all day."
+    },
+    {
+     "nl": "Zij niest door de kat.",
+     "en": "The cat makes her sneeze."
+    }
+   ],
    "fa": "عطسه کردن"
   },
   {
@@ -461,6 +741,16 @@
     "nl": "Het slikken doet pijn.",
     "en": "Swallowing hurts."
    },
+   "more": [
+    {
+     "nl": "Mijn keel doet pijn. Slikken is lastig.",
+     "en": "My throat hurts. Swallowing is difficult."
+    },
+    {
+     "nl": "Doet het pijn als je slikt?",
+     "en": "Does it hurt when you swallow?"
+    }
+   ],
    "fa": "قورت دادن"
   },
   {
@@ -480,6 +770,16 @@
     "nl": "U moet een paar dagen rusten.",
     "en": "You have to rest for a few days."
    },
+   "more": [
+    {
+     "nl": "U moet veel drinken en goed rusten.",
+     "en": "You must drink a lot and rest well."
+    },
+    {
+     "nl": "Ik ga even rusten.",
+     "en": "I am going to rest for a while."
+    }
+   ],
    "fa": "استراحت کردن"
   },
   {
@@ -499,6 +799,16 @@
     "nl": "Adem rustig in en uit.",
     "en": "Breathe calmly in and out."
    },
+   "more": [
+    {
+     "nl": "Adem eens diep in.",
+     "en": "Take a deep breath."
+    },
+    {
+     "nl": "Ik kan moeilijk ademen.",
+     "en": "I have trouble breathing."
+    }
+   ],
    "fa": "نفس کشیدن"
   },
   {
@@ -518,6 +828,16 @@
     "nl": "Ik ga even uw keel onderzoeken.",
     "en": "I am going to examine your throat."
    },
+   "more": [
+    {
+     "nl": "De dokter onderzoekt haar.",
+     "en": "The doctor examines her."
+    },
+    {
+     "nl": "De dokter gaat hem onderzoeken.",
+     "en": "The doctor is going to examine him."
+    }
+   ],
    "fa": "معاینه کردن"
   },
   {
@@ -538,6 +858,16 @@
     "nl": "De dokter schrijft antibiotica voor.",
     "en": "The doctor prescribes antibiotics."
    },
+   "more": [
+    {
+     "nl": "De arts schrijft een medicijn voor.",
+     "en": "The doctor prescribes a medicine."
+    },
+    {
+     "nl": "Kunt u iets anders voorschrijven?",
+     "en": "Can you prescribe something else?"
+    }
+   ],
    "fa": "تجویز کردن"
   },
   {
@@ -557,6 +887,16 @@
     "nl": "U hoeft niet te komen.",
     "en": "You do not need to come."
    },
+   "more": [
+    {
+     "nl": "Je hoeft niet te werken.",
+     "en": "You do not have to work."
+    },
+    {
+     "nl": "Ik hoef geen medicijnen te gebruiken.",
+     "en": "I do not need to take medicine."
+    }
+   ],
    "note": "Negative of moeten: niet hoeven te."
   },
   {
@@ -568,6 +908,16 @@
     "nl": "Mijn vrouw is ziek.",
     "en": "My wife is ill."
    },
+   "more": [
+    {
+     "nl": "Zij meldt zich ziek.",
+     "en": "She calls in sick."
+    },
+    {
+     "nl": "Ik moet me ziek melden.",
+     "en": "I have to call in sick."
+    }
+   ],
    "fa": "بیمار"
   },
   {
@@ -578,7 +928,17 @@
    "example": {
     "nl": "Ik ben verkouden.",
     "en": "I have a cold."
-   }
+   },
+   "more": [
+    {
+     "nl": "U bent verkouden. Wat moet u doen?",
+     "en": "You have a cold. What should you do?"
+    },
+    {
+     "nl": "Mijn man is erg verkouden.",
+     "en": "My husband has a bad cold."
+    }
+   ]
   },
   {
    "id": "l-duizelig",
@@ -589,6 +949,16 @@
     "nl": "Ik voel me duizelig.",
     "en": "I feel dizzy."
    },
+   "more": [
+    {
+     "nl": "Ik ben een beetje duizelig.",
+     "en": "I am a little dizzy."
+    },
+    {
+     "nl": "Word je snel duizelig?",
+     "en": "Do you get dizzy easily?"
+    }
+   ],
    "fa": "سرگیجه‌دار"
   },
   {
@@ -599,7 +969,17 @@
    "example": {
     "nl": "Zij is misselijk.",
     "en": "She feels sick."
-   }
+   },
+   "more": [
+    {
+     "nl": "Ik ben al de hele dag misselijk.",
+     "en": "I have felt sick all day."
+    },
+    {
+     "nl": "Van dit medicijn word ik misselijk.",
+     "en": "This medicine makes me nauseous."
+    }
+   ]
   },
   {
    "id": "l-benauwd",
@@ -609,7 +989,17 @@
    "example": {
     "nl": "Ik ben soms benauwd.",
     "en": "I am sometimes short of breath."
-   }
+   },
+   "more": [
+    {
+     "nl": "Bent u ook benauwd?",
+     "en": "Are you also short of breath?"
+    },
+    {
+     "nl": "Ik krijg het benauwd.",
+     "en": "I am getting short of breath."
+    }
+   ]
   },
   {
    "id": "l-vanzelf",
@@ -620,6 +1010,16 @@
     "nl": "De pijn gaat vanzelf weg.",
     "en": "The pain goes away by itself."
    },
+   "more": [
+    {
+     "nl": "Een verkoudheid gaat vanzelf over.",
+     "en": "A cold goes away by itself."
+    },
+    {
+     "nl": "De deur gaat vanzelf open.",
+     "en": "The door opens by itself."
+    }
+   ],
    "fa": "خودبه‌خود"
   },
   {
@@ -630,7 +1030,17 @@
    "example": {
     "nl": "Beterschap en tot ziens!",
     "en": "Get well soon and goodbye!"
-   }
+   },
+   "more": [
+    {
+     "nl": "Wat vervelend, beterschap!",
+     "en": "How annoying, get well soon!"
+    },
+    {
+     "nl": "Beterschap met je rug.",
+     "en": "I hope your back gets better soon."
+    }
+   ]
   },
   {
    "id": "l-specialist",
@@ -643,6 +1053,16 @@
     "nl": "De specialist werkt in het ziekenhuis.",
     "en": "The specialist works at the hospital."
    },
+   "more": [
+    {
+     "nl": "Voor de specialist heeft u een verwijzing nodig.",
+     "en": "You need a referral for the specialist."
+    },
+    {
+     "nl": "Ik heb een afspraak bij de specialist.",
+     "en": "I have an appointment with the specialist."
+    }
+   ],
    "fa": "متخصص"
   },
   {
@@ -656,6 +1076,16 @@
     "nl": "Het ziekenhuis is in Utrecht.",
     "en": "The hospital is in Utrecht."
    },
+   "more": [
+    {
+     "nl": "De specialist werkt in het ziekenhuis.",
+     "en": "The specialist works at the hospital."
+    },
+    {
+     "nl": "De huisarts stuurt u door naar het ziekenhuis.",
+     "en": "The GP refers you to the hospital."
+    }
+   ],
    "fa": "بیمارستان"
   }
  ],

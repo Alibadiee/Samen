@@ -100,10 +100,17 @@ export const XpAwardedPayload = z.object({
 
 export const CoopResultPayload = z.object({
   sessionId: z.string().min(1),
-  mode: z.enum(['wordDuel', 'grammarRelay', 'spotTheError', 'coopQuiz', 'roleplay', 'dictationSwap']),
+  mode: z.enum(['wordDuel', 'grammarRelay', 'spotTheError', 'coopQuiz', 'roleplay', 'dictationSwap', 'flashcards']),
   partnerProfileId: Uuid,
   score: z.number().min(0),
   partnerScore: z.number().min(0),
+});
+
+/** A word or phrase saved with the star, or taken off the list again (added later). */
+export const StarredPayload = z.object({
+  /** "w:<unit>:<lexeme>", the card id without its direction. */
+  item: z.string().min(1).max(200),
+  on: z.boolean(),
 });
 
 export const RolledBackPayload = z.object({
@@ -133,6 +140,7 @@ export const EventSchema = z.discriminatedUnion('type', [
   z.object({ ...envelope, type: z.literal('lessonCompleted'), payload: LessonCompletedPayload }),
   z.object({ ...envelope, type: z.literal('xpAwarded'), payload: XpAwardedPayload }),
   z.object({ ...envelope, type: z.literal('coopResult'), payload: CoopResultPayload }),
+  z.object({ ...envelope, type: z.literal('starred'), payload: StarredPayload }),
   z.object({ ...envelope, type: z.literal('rolledBack'), payload: RolledBackPayload }),
 ]);
 

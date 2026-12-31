@@ -24,6 +24,22 @@ export function XpBurst({ amount, onDone }: { amount: number; onDone: () => void
   );
 }
 
+/** A small round button that says a line, for places with several of them. */
+export function Listen({ text }: { text: string }) {
+  const { adapters } = useApp();
+  return (
+    <button type="button" className="listen" aria-label={`Listen: ${text}`} onClick={() => void adapters.tts.speak(text).catch(() => {})}>
+      <SoundIcon />
+    </button>
+  );
+}
+
+const SoundIcon = () => (
+  <svg className="icon" viewBox="0 0 24 24" aria-hidden="true">
+    <path d="M3 9v6h4l6 5V4L7 9zM16 8.2v7.6a4.5 4.5 0 0 0 0-7.6zM16 3.6v2.2a6.9 6.9 0 0 1 0 12.4v2.2a9 9 0 0 0 0-16.8z" />
+  </svg>
+);
+
 /** Play Dutch text aloud. Shows the text as a fallback when no voice is available. */
 export function Speak({ big = false, text, voice, speaker, label = 'Listen', autoPlay = false, showTextOnFail = true, onPlay }: { text: string; /** A large round button, for tasks that are about listening. */ big?: boolean; voice?: 'female' | 'male'; speaker?: string; label?: string; autoPlay?: boolean; showTextOnFail?: boolean; onPlay?: () => void }) {
   const { adapters } = useApp();
@@ -54,9 +70,7 @@ export function Speak({ big = false, text, voice, speaker, label = 'Listen', aut
   return (
     <span className={`row speak${big ? ' big-speak' : ''}${playing ? ' playing' : ''}`}>
       <button type="button" onClick={() => void play(1)} disabled={playing} aria-label={`${label}: play`}>
-        <svg className="icon" viewBox="0 0 24 24" aria-hidden="true">
-          <path d="M3 9v6h4l6 5V4L7 9zM16 8.2v7.6a4.5 4.5 0 0 0 0-7.6zM16 3.6v2.2a6.9 6.9 0 0 1 0 12.4v2.2a9 9 0 0 0 0-16.8z" />
-        </svg>
+        <SoundIcon />
         {label && ` ${label}`}
       </button>
       <button type="button" className="chip" onClick={() => void play(0.7)} disabled={playing} aria-label={`${label}: play slowly`}>

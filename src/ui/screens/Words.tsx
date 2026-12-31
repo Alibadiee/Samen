@@ -3,18 +3,22 @@ import type { LexemeEntry } from '../../content/schema';
 import { lemmaLabel } from '../../content/spoken';
 import { stripAccents } from '../../content/text';
 import { seededShuffle } from '../../learn/coop';
-import { openedUnits } from '../../learn/planner';
-import { wordCardId, type CardState } from '../../learn/srs';
+import { PHRASE_UNIT, PHRASES } from '../../content/phrases';
+import { lexemeOf, openedUnits } from '../../learn/planner';
+import type { CardState } from '../../learn/srs';
 import { strengthOf, STRENGTH, type Strength } from '../../learn/strength';
-import { Dutch } from '../components/Dutch';
 import { Lemma } from '../components/Lemma';
+import { Star } from '../components/Star';
 import { PersianNote, Speak } from '../components/bits';
+import { Examples } from '../players/WordCard';
 import { useApp } from '../context';
 import { MatchGame } from '../players/MatchGame';
 import { useLive } from '../useService';
 
 interface Row {
+  /** Card id without a direction. */
   key: string;
+  /** The unit it comes from; 0 for an everyday phrase. */
   unit: number;
   l: LexemeEntry;
   r?: CardState;
@@ -22,8 +26,11 @@ interface Row {
   strength: Strength;
 }
 
-const FILTERS: { id: Strength | 'all'; label: string }[] = [
+type Filter = Strength | 'all' | 'saved' | 'phrases';
+const FILTERS: { id: Filter; label: string }[] = [
   { id: 'all', label: 'All' },
+  { id: 'saved', label: 'Saved' },
+  { id: 'phrases', label: 'Phrases' },
   { id: 'trouble', label: 'Trouble' },
   { id: 'learning', label: 'Learning' },
   { id: 'known', label: 'Known' },
@@ -43,13 +50,13 @@ function nextReview(r: Row, now: number): string {
 export function Words() {
   const { learning, profileId, go } = useApp();
   const [now] = useState(() => Date.now());
-  const [filter, setFilter] = useState<Strength | 'all'>('all');
+  const [filter, setFilter] = useState<Filter>('all');
   const [query, setQuery] = useState('');
   const [open, setOpen] = useState<string | null>(null);
   const [game, setGame] = useState<LexemeEntry[] | null>(null);
   const state = useLive((s) => s.profileState(profileId), [profileId]);
-  const rows = useMemo<Row[]>(() => {
-    if (!state) return [];
+  const { rows, phrases, saved } = useMemo<{ rows: Row[]; phrases: Row[]; saved: Row[] }>(() => {
+    if (!state) return { rows: [], phrases: [], saved: [] };
     const cards = learning.cards(state);
     const units = openedUnits({
       units: learning.units,
@@ -57,20 +64,31 @@ export function Words() {
       startUnitId: state.placement?.startUnitId ?? state.settings.startUnitId ?? 'u01',
       testedOutUnitIds: state.placement?.testedOutUnitIds ?? [],
     });
-    return units.flatMap((u) =>
-      u.lexicon.map((l) => {
-        const r = cards.get(wordCardId(u.id, l.id, 'r'));
-        const p = cards.get(wordCardId(u.id, l.id, 'p'));
-        return { key: `${u.id}/${l.id}`, unit: u.number, l, r, p, strength: strengthOf(r, p) };
-      }),
-    );
+    const row = (key: string, unit: number, l: LexemeEntry): Row => {
+      const r = cards.get(`${key}:r`);
+      const p = cards.get(`${key}:p`);
+      return { key, unit, l, r, p, strength: strengthOf(r, p) };
+    };
+    return {
+      rows: units.flatMap((u) => u.lexicon.map((l) => row(`w:${u.id}:${l.id}`, u.number, l))),
+      phrases: PHRASES.map((l) => row(`w:${PHRASE_UNIT}:${l.id}`, 0, l)),
+      // Newest first, also from houses not reached yet: any word in a text can be saved.
+      saved: Object.entries(state.starred)
+        .sort((a, b) => b[1] - a[1])
+        .flatMap(([id]) => {
+          const found = lexemeOf(learning.units, id);
+          return found ? [row(id, found.unit?.number ?? 0, found.lexeme)] : [];
+        }),
+    };
   }, [state, learning]);
   if (!state) return <p>Loading…</p>;
   if (game) return <MatchGame words={game} onDone={() => setGame(null)} />;
 
-  const count = (id: Strength | 'all') => (id === 'all' ? rows.length : rows.filter((r) => r.strength === id).length);
+  const of = (id: Filter) => (id === 'all' ? rows : id === 'saved' ? saved : id === 'phrases' ? phrases : rows.filter((r) => r.strength === id));
+  const count = (id: Filter) => of(id).length;
   const q = stripAccents(query.trim().toLowerCase());
-  const shown = rows.filter((r) => (filter === 'all' || r.strength === filter) && (!q || stripAccents(`${lemmaLabel(r.l)} ${r.l.en}`.toLowerCase()).includes(q)));
+  // A search from "All" also looks through the phrases.
+  const shown = (filter === 'all' && q ? [...rows, ...phrases] : of(filter)).filter((r) => (!q || stripAccents(`${lemmaLabel(r.l)} ${r.l.en}`.toLowerCase()).includes(q)));
   const met = rows.filter((r) => r.strength !== 'new');
   const gameWords = () => seededShuffle(met.length >= 10 ? met : rows, crypto.randomUUID()).slice(0, 15).map((r) => r.l);
 
@@ -82,6 +100,11 @@ export function Words() {
           {count('trouble') > 0 && (
             <button type="button" onClick={() => go({ name: 'trouble' })}>
               Practise trouble words
+            </button>
+          )}
+          {saved.length > 0 && (
+            <button type="button" onClick={() => go({ name: 'saved' })}>
+              Review saved words
             </button>
           )}
           <button type="button" className="primary" onClick={() => setGame(gameWords())}>
@@ -104,11 +127,12 @@ export function Words() {
         ))}
       </div>
       {shown.length === 0 ? (
-        <p className="muted">No words here.</p>
+        <p className="muted">{filter === 'saved' ? 'Nothing saved yet. Tap the star on a card, or tap a word in a text and then the star.' : 'No words here.'}</p>
       ) : (
         <ul className="words">
           {shown.map((r) => (
             <li key={r.key}>
+              <Star id={r.key} label={lemmaLabel(r.l)} />
               <button type="button" className="word-row" aria-expanded={open === r.key} onClick={() => setOpen(open === r.key ? null : r.key)}>
                 <span className={`dots ${r.strength}`} title={STRENGTH[r.strength]} aria-hidden="true">
                   <i />
@@ -132,15 +156,11 @@ export function Words() {
                       </span>
                     )}
                   </div>
-                  <p>
-                    <Dutch text={r.l.example.nl} />
-                    <br />
-                    <span className="muted">{r.l.example.en}</span>
-                  </p>
+                  <Examples l={r.l} />
                   {r.l.note && <p className="muted small">{r.l.note}</p>}
                   <PersianNote text={r.l.fa} />
                   <p className="muted small">
-                    {STRENGTH[r.strength]}, from unit {r.unit}. {nextReview(r, now)}
+                    {STRENGTH[r.strength]}{r.unit > 0 && `, from unit ${r.unit}`}. {nextReview(r, now)}
                   </p>
                 </div>
               )}

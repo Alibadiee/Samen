@@ -1,4 +1,5 @@
 import type { Lesson, Unit } from '../content/schema';
+import { PHRASE_UNIT, PHRASES } from '../content/phrases';
 import { parseCardId } from './srs';
 
 /** A tag needs this many recent errors before it is called a weak point. */
@@ -39,11 +40,14 @@ export function lessonKey(unitId: string, lessonId: string): string {
   return `${unitId}/${lessonId}`;
 }
 
-/** Which unit and lexeme a card belongs to, for showing it. */
+/** The word or everyday phrase of a card, for showing it. `unit` is missing for phrases: they belong to no house. */
 export function lexemeForCard(units: readonly Unit[], cardId: string) {
   const ref = parseCardId(cardId);
   if (!ref) return undefined;
   const unit = units.find((u) => u.id === ref.unitId);
-  const lexeme = unit?.lexicon.find((l) => l.id === ref.lexemeId);
-  return lexeme && unit ? { unit, lexeme, direction: ref.direction } : undefined;
+  const lexeme = (ref.unitId === PHRASE_UNIT ? PHRASES : unit?.lexicon)?.find((l) => l.id === ref.lexemeId);
+  return lexeme && { unit, lexeme, direction: ref.direction };
 }
+
+/** The same, from the id without a direction ("w:<unit>:<lexeme>"), as stars and new words use it. */
+export const lexemeOf = (units: readonly Unit[], id: string) => lexemeForCard(units, `${id}:r`);

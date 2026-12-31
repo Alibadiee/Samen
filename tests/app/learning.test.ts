@@ -27,11 +27,25 @@ describe('Learning', () => {
   it('words met today count towards the ten a day', async () => {
     const { learning, p } = await setup();
     const t = await learning.tonight(p);
-    for (const w of t.fresh.slice(0, 4)) await learning.review(p, `${w.id}:r`, 3, 4000);
+    for (const w of t.fresh.slice(0, 4)) await learning.review(p, `${w}:r`, 3, 4000);
     const again = await learning.tonight(p);
     expect(again.fresh).toHaveLength(6);
-    // Words chosen but not typed yet come first.
-    expect(again.fresh.slice(0, 4).every((w) => !w.r && w.p)).toBe(true);
+    // They are asked from English to Dutch on another evening.
+    expect(again.recall).toEqual([]);
+    // Phrases have their own count.
+    expect(again.phrases).toHaveLength(3);
+    await learning.review(p, `${again.phrases[0]}:r`, 3, 4000);
+    const third = await learning.tonight(p);
+    expect([third.fresh.length, third.phrases.length]).toEqual([6, 2]);
+  });
+
+  it('a star is kept, and the last tap decides', async () => {
+    const { learning, svc, p } = await setup();
+    const w = 'w:u01:l-naam';
+    await learning.star(p, w, true);
+    expect(Object.keys((await svc.profileState(p)).starred)).toEqual([w]);
+    await learning.star(p, w, false);
+    expect((await svc.profileState(p)).starred).toEqual({});
   });
 
   it('a lesson with too many mistakes half lights its window; doing better later lights it and pays the difference', async () => {

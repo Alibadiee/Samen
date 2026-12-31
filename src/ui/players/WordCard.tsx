@@ -1,16 +1,38 @@
 import { useEffect, useRef, useState } from 'react';
 import type { LexemeEntry } from '../../content/schema';
 import { lemmaLabel } from '../../content/spoken';
-import { checkAnswer } from '../../learn/checker';
+import { checkAnswer, goodEnough, retryHint, type CheckResult } from '../../learn/checker';
 import { gradeFromResult, produceAnswers, type CardDirection } from '../../learn/srs';
 import { Dock } from '../components/Dock';
 import { Dutch } from '../components/Dutch';
 import { Lemma } from '../components/Lemma';
 import { playSound } from '../sound';
-import { IssueList, PersianNote, Speak } from '../components/bits';
+import { IssueList, Listen, Speak } from '../components/bits';
+import { Star } from '../components/Star';
+import { useApp } from '../context';
+import { FlipCard, type Push } from './FlipCard';
 
 type Grade = 1 | 2 | 3 | 4;
 
+/** A sentence with the word, its sound and its meaning. */
+export function Examples({ l }: { l: LexemeEntry }) {
+  return (
+    <ul className="examples">
+      {[l.example, ...(l.more ?? [])].map((x) => (
+        <li key={x.nl}>
+          <Listen text={x.nl} />
+          <span>
+            <Dutch className="example" text={x.nl} />
+            <br />
+            <span className="muted">{x.en}</span>
+          </span>
+        </li>
+      ))}
+    </ul>
+  );
+}
+
+/** What there is to know about a word: its forms, sentences and notes. */
 export function WordDetails({ l }: { l: LexemeEntry }) {
   return (
     <div className="stack small">
@@ -22,39 +44,60 @@ export function WordDetails({ l }: { l: LexemeEntry }) {
           {l.verb.irregular && <span className="badge warn" style={{ marginLeft: 6 }}>irregular</span>}
         </p>
       )}
-      <p>
-        <Dutch className="example" text={l.example.nl} />
-        <br />
-        <span className="muted">{l.example.en}</span>
-      </p>
+      <Examples l={l} />
       {l.note && <p className="muted">{l.note}</p>}
-      <PersianNote text={l.fa} />
     </div>
   );
 }
 
+/** The back of a flashcard: the word again, small, and everything about it. */
+export function WordBack({ l }: { l: LexemeEntry }) {
+  const { showPersian } = useApp();
+  return (
+    <>
+      <p className="card-nl">
+        <Lemma l={l} /> <Listen text={lemmaLabel(l)} />
+      </p>
+      <p className="big">{l.en}</p>
+      {l.fa && showPersian && (
+        <p className="card-fa" lang="fa" dir="rtl">
+          {l.fa}
+        </p>
+      )}
+      <WordDetails l={l} />
+    </>
+  );
+}
+
 /**
- * One word card. New words are shown first, then rated. Recognise cards: see the Dutch, think of the meaning, reveal, rate.
- * Produce cards: see the English, type the Dutch (with de/het for nouns); the rating comes from the answer.
+ * One card to review. Recognise cards: see the Dutch, think of the meaning, turn it over, rate. Produce cards: see the
+ * English and type the Dutch (with de/het for nouns); the rating comes from the answer. Phrases are said aloud instead of
+ * typed, because there is more than one good way to write most of them.
  */
-export function WordCard({ lexeme: l, direction, isNew, onRated }: { lexeme: LexemeEntry; direction: CardDirection; isNew: boolean; onRated: (g: Grade, ms: number) => void }) {
-  const [shown] = useState(() => Date.now());
-  const start = useRef(shown);
-  const [stage, setStage] = useState<'intro' | 'ask' | 'reveal'>(isNew ? 'intro' : 'ask');
+export function WordCard({ id, lexeme: l, direction, onRated }: { /** Card id without a direction, for the star. */ id?: string; lexeme: LexemeEntry; direction: CardDirection; onRated: (g: Grade, ms: number) => void }) {
+  const [start] = useState(() => Date.now());
+  const [flipped, setFlipped] = useState(false);
+  const [turned, setTurned] = useState(false);
   const [typed, setTyped] = useState('');
-  const [result, setResult] = useState<ReturnType<typeof checkAnswer> | null>(null);
+  const [tried, setTried] = useState<{ text: string; hint: string } | null>(null);
+  const [result, setResult] = useState<CheckResult | null>(null);
+  const flips = direction === 'r' || l.pos === 'phrase';
 
   const rated = useRef(false);
   // A double click must not record the review twice.
   const rate = (g: Grade) => {
     if (rated.current) return;
     rated.current = true;
-    onRated(g, Date.now() - start.current);
+    onRated(g, Date.now() - start);
+  };
+  const flip = () => {
+    setFlipped(!flipped);
+    setTurned(true);
   };
 
   // 1 to 4 rate a card, as the buttons are ordered.
   useEffect(() => {
-    if (stage !== 'reveal') return;
+    if (!turned) return;
     const onKey = (e: KeyboardEvent) => {
       const g = Number(e.key);
       if (g >= 1 && g <= 4 && !e.ctrlKey && !e.metaKey && !e.altKey) rate(g as Grade);
@@ -62,51 +105,36 @@ export function WordCard({ lexeme: l, direction, isNew, onRated }: { lexeme: Lex
     window.addEventListener('keydown', onKey);
     return () => window.removeEventListener('keydown', onKey);
   });
+  const star = id && <Star id={id} label={lemmaLabel(l)} />;
 
-  if (stage === 'intro') {
+  if (flips) {
     return (
       <div className="card play">
-        <div className="play-body stack word">
-          <span className="badge accent">New word</span>
-          <p className="headword">
-            <Lemma l={l} />
-          </p>
-          <p className="big">{l.en}</p>
-          <Speak text={lemmaLabel(l)} autoPlay />
-          <WordDetails l={l} />
+        <div className="play-body deck">
+          <div className="table" data-left={1}>
+            <FlipCard
+              flipped={flipped}
+              onFlip={flip}
+              // Pushing a card away before looking says nothing about knowing it.
+              {...(turned && { onPush: (to: Push) => rate(to === 'on' ? 3 : 1) })}
+              corner={star}
+              front={
+                <>
+                  <h2>{direction === 'r' ? 'What does it mean?' : 'How do you say this in Dutch?'}</h2>
+                  <p className={`headword${(direction === 'r' ? lemmaLabel(l) : l.en).length > 18 ? ' long' : ''}`}>{direction === 'r' ? <Lemma l={l} /> : l.en}</p>
+                  {direction === 'r' && <Speak text={lemmaLabel(l)} autoPlay />}
+                </>
+              }
+              back={<WordBack l={l} />}
+            />
+          </div>
+          {turned && <p className="small muted center deck-help">Swipe right if you knew it, left if you did not.</p>}
         </div>
         <Dock
           actions={
-            <button type="button" className="primary" autoFocus onClick={() => { start.current = Date.now(); setStage('ask'); }}>
-              Got it
-            </button>
-          }
-        />
-      </div>
-    );
-  }
-
-  if (direction === 'r') {
-    return (
-      <div className="card play">
-        <div className="play-body stack word">
-          <h2>What does it mean?</h2>
-          <p className="headword">
-            <Lemma l={l} />
-          </p>
-          <Speak text={lemmaLabel(l)} />
-          {stage === 'reveal' && (
-            <>
-              <p className="big">{l.en}</p>
-              <WordDetails l={l} />
-            </>
-          )}
-        </div>
-        <Dock
-          actions={
-            stage === 'ask' ? (
-              <button type="button" className="primary" autoFocus onClick={() => setStage('reveal')}>
-                Show meaning
+            !turned ? (
+              <button type="button" className="primary" autoFocus onClick={flip}>
+                Show {direction === 'r' ? 'meaning' : 'the Dutch'}
               </button>
             ) : (
               <div className="rate" role="group" aria-label="How well did you know it?">
@@ -123,20 +151,25 @@ export function WordCard({ lexeme: l, direction, isNew, onRated }: { lexeme: Lex
   }
 
   const answers = produceAnswers(l);
-  const check = (text: string) => {
-    const r = checkAnswer(text, answers);
-    playSound(r.verdict === 'wrong' ? 'wrong' : 'right');
+  const check = (text: string, last = false) => {
+    const r = checkAnswer(text, answers, [], 'nothing');
+    // One more try after a wrong answer, unless nothing was changed.
+    if (!goodEnough(r) && !last && !tried) return setTried({ text, hint: retryHint(text, r) });
+    playSound(goodEnough(r) ? 'right' : 'wrong');
     setResult(r);
   };
-  const go = () => result && rate(gradeFromResult(result.verdict, Date.now() - start.current, 'p'));
+  const ok = !!result && goodEnough(result);
+  // Right on the second try, or with a slip, still comes back soon.
+  const go = () => result && rate(ok && (tried || result.slip) ? 2 : gradeFromResult(result.verdict, Date.now() - start, 'p'));
   return (
     <div className="card play">
       <div className="play-body stack word">
+        {star && <div className="corner">{star}</div>}
         <h2>Say it in Dutch{l.pos === 'noun' ? ', with de or het' : ''}</h2>
         <p className="headword">{l.en}</p>
         <input
           type="text"
-          className={`answer ${result ? (result.verdict === 'wrong' ? 'bad' : 'good') : ''}`}
+          className={`answer ${result ? (ok ? 'good' : 'bad') : ''}`}
           aria-label="Dutch word"
           lang="nl"
           autoFocus
@@ -154,24 +187,27 @@ export function WordCard({ lexeme: l, direction, isNew, onRated }: { lexeme: Lex
       </div>
       {!result ? (
         <Dock
+          {...(tried && { tone: 'warn' as const, title: 'Not yet. Try once more.' })}
           actions={
             <>
-              <button type="button" className="ghost" onClick={() => check('')}>
-                I don’t know
+              <button type="button" className="ghost" onClick={() => check(tried?.text ?? '', true)}>
+                {tried ? 'Show the answer' : 'I don’t know'}
               </button>
               <button type="button" className="primary" disabled={!typed.trim()} onClick={() => check(typed)}>
                 Check
               </button>
             </>
           }
-        />
+        >
+          {tried && <p>{tried.hint}</p>}
+        </Dock>
       ) : (
         <Dock
-          tone={result.verdict === 'wrong' ? 'bad' : 'good'}
-          title={result.verdict === 'wrong' ? 'Not quite.' : 'Goed zo!'}
+          tone={ok ? 'good' : 'bad'}
+          title={!ok ? 'Not quite.' : result.slip ? 'Good, with a small slip' : 'Goed zo!'}
           actions={
             <>
-              {result.verdict === 'wrong' && typed.trim() && (
+              {!ok && typed.trim() && (
                 <button type="button" className="ghost" onClick={() => rate(3)}>
                   I was right
                 </button>

@@ -49,7 +49,17 @@
    "example": {
     "nl": "Ons appartement is klein maar gezellig.",
     "en": "Our apartment is small but cosy."
-   }
+   },
+   "more": [
+    {
+     "nl": "Ons appartement is klein maar mooi.",
+     "en": "Our apartment is small but nice."
+    },
+    {
+     "nl": "Het appartement heeft drie kamers.",
+     "en": "The apartment has three rooms."
+    }
+   ]
   },
   {
    "id": "l-woonkamer",
@@ -62,7 +72,17 @@
    "example": {
     "nl": "De woonkamer is licht.",
     "en": "The living room is bright."
-   }
+   },
+   "more": [
+    {
+     "nl": "Wat is er in jouw woonkamer?",
+     "en": "What is there in your living room?"
+    },
+    {
+     "nl": "Er staat een bank in de woonkamer.",
+     "en": "There is a sofa in the living room."
+    }
+   ]
   },
   {
    "id": "l-keuken",
@@ -75,7 +95,17 @@
    "example": {
     "nl": "We eten in de keuken.",
     "en": "We eat in the kitchen."
-   }
+   },
+   "more": [
+    {
+     "nl": "De keuken is beneden.",
+     "en": "The kitchen is downstairs."
+    },
+    {
+     "nl": "Er is een balkon achter de keuken.",
+     "en": "There is a balcony behind the kitchen."
+    }
+   ]
   },
   {
    "id": "l-slaapkamer",
@@ -88,7 +118,17 @@
    "example": {
     "nl": "Er zijn twee slaapkamers.",
     "en": "There are two bedrooms."
-   }
+   },
+   "more": [
+    {
+     "nl": "De slaapkamer is boven.",
+     "en": "The bedroom is upstairs."
+    },
+    {
+     "nl": "We hebben twee slaapkamers.",
+     "en": "We have two bedrooms."
+    }
+   ]
   },
   {
    "id": "l-badkamer",
@@ -101,7 +141,17 @@
    "example": {
     "nl": "De badkamer is boven.",
     "en": "The bathroom is upstairs."
-   }
+   },
+   "more": [
+    {
+     "nl": "Is de badkamer vrij?",
+     "en": "Is the bathroom free?"
+    },
+    {
+     "nl": "In de badkamer is een douche.",
+     "en": "There is a shower in the bathroom."
+    }
+   ]
   },
   {
    "id": "l-toilet",
@@ -114,7 +164,17 @@
    "example": {
     "nl": "Waar is het toilet?",
     "en": "Where is the toilet?"
-   }
+   },
+   "more": [
+    {
+     "nl": "Het toilet is beneden.",
+     "en": "The toilet is downstairs."
+    },
+    {
+     "nl": "Is er hier een toilet?",
+     "en": "Is there a toilet here?"
+    }
+   ]
   },
   {
    "id": "l-gang",
@@ -127,7 +187,17 @@
    "example": {
     "nl": "Je jas hangt in de gang.",
     "en": "Your coat is hanging in the hallway."
-   }
+   },
+   "more": [
+    {
+     "nl": "In de gang hangt een lamp.",
+     "en": "A lamp hangs in the hallway."
+    },
+    {
+     "nl": "Zet je schoenen in de gang.",
+     "en": "Put your shoes in the hallway."
+    }
+   ]
   },
   {
    "id": "l-trap",
@@ -140,7 +210,17 @@
    "example": {
     "nl": "De trap is steil.",
     "en": "The stairs are steep."
-   }
+   },
+   "more": [
+    {
+     "nl": "Loop de trap op.",
+     "en": "Go up the stairs."
+    },
+    {
+     "nl": "De kat slaapt op de trap.",
+     "en": "The cat is sleeping on the stairs."
+    }
+   ]
   },
   {
    "id": "l-tuin",
@@ -153,7 +233,17 @@
    "example": {
     "nl": "Marieke heeft een mooie tuin.",
     "en": "Marieke has a beautiful garden."
-   }
+   },
+   "more": [
+    {
+     "nl": "De fiets staat in de tuin.",
+     "en": "The bike is in the garden."
+    },
+    {
+     "nl": "Er is een huis met een kleine tuin.",
+     "en": "There is a house with a small garden."
+    }
+   ]
   },
   {
    "id": "l-balkon",
@@ -166,7 +256,17 @@
    "example": {
     "nl": "We hebben een klein balkon.",
     "en": "We have a small balcony."
-   }
+   },
+   "more": [
+    {
+     "nl": "Er is een balkon achter de keuken.",
+     "en": "There is a balcony behind the kitchen."
+    },
+    {
+     "nl": "We ontbijten op het balkon.",
+     "en": "We have breakfast on the balcony."
+    }
+   ]
   },
   {
    "id": "l-deur",
@@ -179,7 +279,17 @@
    "example": {
     "nl": "Doe de deur dicht.",
     "en": "Close the door."
-   }
+   },
+   "more": [
+    {
+     "nl": "Doe de deur dicht, alsjeblieft.",
+     "en": "Close the door, please."
+    },
+    {
+     "nl": "De deur is open.",
+     "en": "The door is open."
+    }
+   ]
   },
   {
    "id": "l-raam",
@@ -192,7 +302,17 @@
    "example": {
     "nl": "Het raam is open.",
     "en": "The window is open."
-   }
+   },
+   "more": [
+    {
+     "nl": "Mag het raam open?",
+     "en": "Can the window be opened?"
+    },
+    {
+     "nl": "Het bureau staat voor het raam.",
+     "en": "The desk is in front of the window."
+    }
+   ]
   },
   {
    "id": "l-tafel",
@@ -205,7 +325,17 @@
    "example": {
     "nl": "De sleutel ligt op tafel.",
     "en": "The key is on the table."
-   }
+   },
+   "more": [
+    {
+     "nl": "Het boek ligt op tafel.",
+     "en": "The book is lying on the table."
+    },
+    {
+     "nl": "De lamp hangt boven de tafel.",
+     "en": "The lamp hangs above the table."
+    }
+   ]
   },
   {
    "id": "l-stoel",
@@ -218,7 +348,17 @@
    "example": {
     "nl": "Er staan vier stoelen.",
     "en": "There are four chairs."
-   }
+   },
+   "more": [
+    {
+     "nl": "Ga zitten, pak een stoel.",
+     "en": "Sit down, take a chair."
+    },
+    {
+     "nl": "Is deze stoel vrij?",
+     "en": "Is this chair free?"
+    }
+   ]
   },
   {
    "id": "l-bank",
@@ -232,6 +372,16 @@
     "nl": "Ik zit op de bank.",
     "en": "I am sitting on the sofa."
    },
+   "more": [
+    {
+     "nl": "Er staat een bank in de woonkamer.",
+     "en": "There is a sofa in the living room."
+    },
+    {
+     "nl": "Jij werkt bij een bank.",
+     "en": "You work at a bank."
+    }
+   ],
    "note": "Also a bank for money."
   },
   {
@@ -245,7 +395,17 @@
    "example": {
     "nl": "De borden staan in de kast.",
     "en": "The plates are in the cupboard."
-   }
+   },
+   "more": [
+    {
+     "nl": "We kopen een nieuwe kast.",
+     "en": "We are buying a new wardrobe."
+    },
+    {
+     "nl": "De kast is te groot voor de kamer.",
+     "en": "The wardrobe is too big for the room."
+    }
+   ]
   },
   {
    "id": "l-lamp",
@@ -258,7 +418,17 @@
    "example": {
     "nl": "Boven de tafel hangt een lamp.",
     "en": "A lamp hangs above the table."
-   }
+   },
+   "more": [
+    {
+     "nl": "In de gang hangt een lamp.",
+     "en": "A lamp hangs in the hallway."
+    },
+    {
+     "nl": "Doe de lamp even aan.",
+     "en": "Turn on the lamp, please."
+    }
+   ]
   },
   {
    "id": "l-sleutel",
@@ -271,7 +441,17 @@
    "example": {
     "nl": "Waar zijn mijn sleutels?",
     "en": "Where are my keys?"
-   }
+   },
+   "more": [
+    {
+     "nl": "De sleutel ligt op tafel.",
+     "en": "The key is on the table."
+    },
+    {
+     "nl": "De sleutels liggen op de tafel.",
+     "en": "The keys are on the table."
+    }
+   ]
   },
   {
    "id": "l-buurt",
@@ -285,6 +465,16 @@
     "nl": "Het is een leuke buurt.",
     "en": "It is a nice neighbourhood."
    },
+   "more": [
+    {
+     "nl": "Zijn er winkels in de buurt?",
+     "en": "Are there shops nearby?"
+    },
+    {
+     "nl": "Is er een apotheek in de buurt?",
+     "en": "Is there a pharmacy nearby?"
+    }
+   ],
    "note": "\"In de buurt\" = nearby."
   },
   {
@@ -298,7 +488,17 @@
    "example": {
     "nl": "De bakker zit op de hoek.",
     "en": "The bakery is on the corner."
-   }
+   },
+   "more": [
+    {
+     "nl": "De halte is om de hoek.",
+     "en": "The stop is around the corner."
+    },
+    {
+     "nl": "Het café is op de hoek.",
+     "en": "The café is on the corner."
+    }
+   ]
   },
   {
    "id": "l-kruispunt",
@@ -311,7 +511,17 @@
    "example": {
     "nl": "Ga links bij het kruispunt.",
     "en": "Go left at the junction."
-   }
+   },
+   "more": [
+    {
+     "nl": "Bij het kruispunt ga je rechts.",
+     "en": "At the junction you go right."
+    },
+    {
+     "nl": "Het is een druk kruispunt.",
+     "en": "It is a busy junction."
+    }
+   ]
   },
   {
    "id": "l-stoplicht",
@@ -324,7 +534,17 @@
    "example": {
     "nl": "Wacht bij het stoplicht.",
     "en": "Wait at the traffic light."
-   }
+   },
+   "more": [
+    {
+     "nl": "Ga bij het stoplicht linksaf.",
+     "en": "Turn left at the lights."
+    },
+    {
+     "nl": "Sla bij het stoplicht rechtsaf.",
+     "en": "Turn right at the traffic light."
+    }
+   ]
   },
   {
    "id": "l-brug",
@@ -337,7 +557,17 @@
    "example": {
     "nl": "Loop over de brug.",
     "en": "Walk across the bridge."
-   }
+   },
+   "more": [
+    {
+     "nl": "Precies. Dan loop je over een brug.",
+     "en": "Exactly. Then you walk over a bridge."
+    },
+    {
+     "nl": "De brug is open, we moeten wachten.",
+     "en": "The bridge is open, we have to wait."
+    }
+   ]
   },
   {
    "id": "l-plein",
@@ -350,7 +580,17 @@
    "example": {
     "nl": "Het gemeentehuis staat aan het plein.",
     "en": "The town hall is on the square."
-   }
+   },
+   "more": [
+    {
+     "nl": "Ga rechtdoor tot het plein.",
+     "en": "Go straight on as far as the square."
+    },
+    {
+     "nl": "Ik kan het plein niet vinden.",
+     "en": "I cannot find the square."
+    }
+   ]
   },
   {
    "id": "l-park",
@@ -363,7 +603,17 @@
    "example": {
     "nl": "Achter ons huis is een park.",
     "en": "Behind our house is a park."
-   }
+   },
+   "more": [
+    {
+     "nl": "De kinderen spelen in het park.",
+     "en": "The children are playing in the park."
+    },
+    {
+     "nl": "De apotheek is tegenover het park.",
+     "en": "The pharmacy is opposite the park."
+    }
+   ]
   },
   {
    "id": "l-halte",
@@ -376,7 +626,17 @@
    "example": {
     "nl": "De halte is om de hoek.",
     "en": "The stop is around the corner."
-   }
+   },
+   "more": [
+    {
+     "nl": "De halte is tegenover het station.",
+     "en": "The stop is opposite the station."
+    },
+    {
+     "nl": "Bij welke halte moet ik uitstappen?",
+     "en": "At which stop do I have to get off?"
+    }
+   ]
   },
   {
    "id": "l-station",
@@ -389,7 +649,17 @@
    "example": {
     "nl": "Hoe ver is het station?",
     "en": "How far is the station?"
-   }
+   },
+   "more": [
+    {
+     "nl": "Het station is dichtbij.",
+     "en": "The station is close by."
+    },
+    {
+     "nl": "De halte is tegenover het station.",
+     "en": "The stop is opposite the station."
+    }
+   ]
   },
   {
    "id": "l-apotheek",
@@ -402,7 +672,17 @@
    "example": {
     "nl": "Is er een apotheek in de buurt?",
     "en": "Is there a pharmacy nearby?"
-   }
+   },
+   "more": [
+    {
+     "nl": "De apotheek is tegenover het park.",
+     "en": "The pharmacy is opposite the park."
+    },
+    {
+     "nl": "De apotheek zit aan de rechterkant, naast de bakker.",
+     "en": "The pharmacy is on the right-hand side, next to the bakery."
+    }
+   ]
   },
   {
    "id": "l-bakker",
@@ -415,7 +695,17 @@
    "example": {
     "nl": "Ik koop brood bij de bakker.",
     "en": "I buy bread at the bakery."
-   }
+   },
+   "more": [
+    {
+     "nl": "De bakker zit op de hoek.",
+     "en": "The bakery is on the corner."
+    },
+    {
+     "nl": "Ga bij de bakker linksaf.",
+     "en": "Turn left at the bakery."
+    }
+   ]
   },
   {
    "id": "l-gemeentehuis",
@@ -428,7 +718,17 @@
    "example": {
     "nl": "Het gemeentehuis is om negen uur open.",
     "en": "The town hall opens at nine."
-   }
+   },
+   "more": [
+    {
+     "nl": "Het gemeentehuis staat aan het plein.",
+     "en": "The town hall is on the square."
+    },
+    {
+     "nl": "Hoe kom ik bij het gemeentehuis?",
+     "en": "How do I get to the town hall?"
+    }
+   ]
   },
   {
    "id": "l-bibliotheek",
@@ -441,7 +741,17 @@
    "example": {
     "nl": "De bibliotheek is naast de school.",
     "en": "The library is next to the school."
-   }
+   },
+   "more": [
+    {
+     "nl": "Ik leer vaak in de bibliotheek.",
+     "en": "I often study in the library."
+    },
+    {
+     "nl": "De bibliotheek is tegenover het plein.",
+     "en": "The library is opposite the square."
+    }
+   ]
   },
   {
    "id": "l-weg",
@@ -454,7 +764,17 @@
    "example": {
     "nl": "Kunt u mij de weg wijzen?",
     "en": "Can you show me the way?"
-   }
+   },
+   "more": [
+    {
+     "nl": "Dit is de verkeerde weg.",
+     "en": "This is the wrong road."
+    },
+    {
+     "nl": "Ik weet de weg niet.",
+     "en": "I do not know the way."
+    }
+   ]
   },
   {
    "id": "l-lopen",
@@ -473,7 +793,17 @@
    "example": {
     "nl": "Loop rechtdoor.",
     "en": "Walk straight on."
-   }
+   },
+   "more": [
+    {
+     "nl": "Loop over de brug.",
+     "en": "Walk across the bridge."
+    },
+    {
+     "nl": "Precies. Dan loop je over een brug.",
+     "en": "Exactly. Then you walk over a bridge."
+    }
+   ]
   },
   {
    "id": "l-liggen",
@@ -492,7 +822,17 @@
    "example": {
     "nl": "Het boek ligt op tafel.",
     "en": "The book is lying on the table."
-   }
+   },
+   "more": [
+    {
+     "nl": "De sleutel ligt op tafel.",
+     "en": "The key is on the table."
+    },
+    {
+     "nl": "De sleutels liggen op de tafel.",
+     "en": "The keys are on the table."
+    }
+   ]
   },
   {
    "id": "l-staan",
@@ -511,7 +851,17 @@
    "example": {
     "nl": "De fiets staat in de tuin.",
     "en": "The bike is in the garden."
-   }
+   },
+   "more": [
+    {
+     "nl": "Er staan vier stoelen.",
+     "en": "There are four chairs."
+    },
+    {
+     "nl": "De borden staan in de kast.",
+     "en": "The plates are in the cupboard."
+    }
+   ]
   },
   {
    "id": "l-hangen",
@@ -530,7 +880,17 @@
    "example": {
     "nl": "De klok hangt aan de muur.",
     "en": "The clock hangs on the wall."
-   }
+   },
+   "more": [
+    {
+     "nl": "Je jas hangt in de gang.",
+     "en": "Your coat is hanging in the hallway."
+    },
+    {
+     "nl": "In de gang hangt een lamp.",
+     "en": "A lamp hangs in the hallway."
+    }
+   ]
   },
   {
    "id": "l-zitten",
@@ -549,7 +909,17 @@
    "example": {
     "nl": "De sleutels zitten in mijn tas.",
     "en": "The keys are in my bag."
-   }
+   },
+   "more": [
+    {
+     "nl": "Ik zit op de bank.",
+     "en": "I am sitting on the sofa."
+    },
+    {
+     "nl": "De bakker zit op de hoek.",
+     "en": "The bakery is on the corner."
+    }
+   ]
   },
   {
    "id": "l-oversteken",
@@ -569,7 +939,17 @@
    "example": {
     "nl": "Steek hier de straat over.",
     "en": "Cross the street here."
-   }
+   },
+   "more": [
+    {
+     "nl": "Dus bij het stoplicht oversteken en dan naar links?",
+     "en": "So cross at the light and then left?"
+    },
+    {
+     "nl": "Je kunt hier niet oversteken.",
+     "en": "You cannot cross here."
+    }
+   ]
   },
   {
    "id": "l-afslaan",
@@ -589,7 +969,17 @@
    "example": {
     "nl": "Sla bij de kerk rechts af.",
     "en": "Turn right at the church."
-   }
+   },
+   "more": [
+    {
+     "nl": "Sla bij de kerk linksaf.",
+     "en": "Turn left at the church."
+    },
+    {
+     "nl": "U moet hier rechts afslaan.",
+     "en": "You have to turn right here."
+    }
+   ]
   },
   {
    "id": "l-volgen",
@@ -608,7 +998,17 @@
    "example": {
     "nl": "Volg deze straat.",
     "en": "Follow this street."
-   }
+   },
+   "more": [
+    {
+     "nl": "Volg de borden naar het centrum.",
+     "en": "Follow the signs to the centre."
+    },
+    {
+     "nl": "U kunt mij volgen.",
+     "en": "You can follow me."
+    }
+   ]
   },
   {
    "id": "l-vinden",
@@ -627,7 +1027,17 @@
    "example": {
     "nl": "Ik kan het plein niet vinden.",
     "en": "I cannot find the square."
-   }
+   },
+   "more": [
+    {
+     "nl": "Ik kan mijn sleutels niet vinden.",
+     "en": "I cannot find my keys."
+    },
+    {
+     "nl": "Heb je het adres gevonden?",
+     "en": "Did you find the address?"
+    }
+   ]
   },
   {
    "id": "l-muur",
@@ -640,7 +1050,17 @@
    "example": {
     "nl": "De muur is wit.",
     "en": "The wall is white."
-   }
+   },
+   "more": [
+    {
+     "nl": "De foto hangt aan de muur.",
+     "en": "The photo hangs on the wall."
+    },
+    {
+     "nl": "De klok hangt aan de muur.",
+     "en": "The clock hangs on the wall."
+    }
+   ]
   },
   {
    "id": "l-kerk",
@@ -653,7 +1073,17 @@
    "example": {
     "nl": "Naast de kerk is een parkeerplaats.",
     "en": "Next to the church is a car park."
-   }
+   },
+   "more": [
+    {
+     "nl": "Sla bij de kerk rechts af.",
+     "en": "Turn right at the church."
+    },
+    {
+     "nl": "Loop langs de kerk en over de brug.",
+     "en": "Walk past the church and over the bridge."
+    }
+   ]
   },
   {
    "id": "l-rechtdoor",
@@ -664,7 +1094,17 @@
    "example": {
     "nl": "Ga rechtdoor.",
     "en": "Go straight on."
-   }
+   },
+   "more": [
+    {
+     "nl": "Loop rechtdoor.",
+     "en": "Walk straight on."
+    },
+    {
+     "nl": "U gaat hier steeds rechtdoor.",
+     "en": "You keep going straight on here."
+    }
+   ]
   },
   {
    "id": "l-linksaf",
@@ -675,7 +1115,17 @@
    "example": {
     "nl": "Ga bij het stoplicht linksaf.",
     "en": "Turn left at the lights."
-   }
+   },
+   "more": [
+    {
+     "nl": "Ga bij de bakker linksaf.",
+     "en": "Turn left at the bakery."
+    },
+    {
+     "nl": "Sla bij de bakker linksaf.",
+     "en": "Turn left at the bakery."
+    }
+   ]
   },
   {
    "id": "l-rechtsaf",
@@ -686,7 +1136,17 @@
    "example": {
     "nl": "Sla rechtsaf.",
     "en": "Turn right."
-   }
+   },
+   "more": [
+    {
+     "nl": "Ga na de brug rechtsaf.",
+     "en": "Turn right after the bridge."
+    },
+    {
+     "nl": "Ga rechtdoor en ga dan rechtsaf.",
+     "en": "Go straight on and then turn right."
+    }
+   ]
   },
   {
    "id": "l-tegenover",
@@ -697,7 +1157,17 @@
    "example": {
     "nl": "De apotheek is tegenover het park.",
     "en": "The pharmacy is opposite the park."
-   }
+   },
+   "more": [
+    {
+     "nl": "De halte is tegenover het station.",
+     "en": "The stop is opposite the station."
+    },
+    {
+     "nl": "De bushalte is tegenover het station.",
+     "en": "The bus stop is opposite the station."
+    }
+   ]
   },
   {
    "id": "l-dichtbij",
@@ -708,7 +1178,17 @@
    "example": {
     "nl": "Het station is dichtbij.",
     "en": "The station is close by."
-   }
+   },
+   "more": [
+    {
+     "nl": "De supermarkt is dichtbij.",
+     "en": "The supermarket is close by."
+    },
+    {
+     "nl": "We wonen heel dichtbij.",
+     "en": "We live very close by."
+    }
+   ]
   },
   {
    "id": "l-ver",
@@ -719,7 +1199,17 @@
    "example": {
     "nl": "Is het ver?",
     "en": "Is it far?"
-   }
+   },
+   "more": [
+    {
+     "nl": "We wonen niet ver van hier.",
+     "en": "We do not live far from here."
+    },
+    {
+     "nl": "Ja, er is een apotheek bij het plein. Het is niet ver.",
+     "en": "Yes, there is a pharmacy at the square. It is not far."
+    }
+   ]
   },
   {
    "id": "l-licht",
@@ -730,7 +1220,17 @@
    "example": {
     "nl": "De kamer is licht.",
     "en": "The room is bright."
-   }
+   },
+   "more": [
+    {
+     "nl": "De woonkamer is licht.",
+     "en": "The living room is bright."
+    },
+    {
+     "nl": "In de zomer is het lang licht.",
+     "en": "In summer it stays light for a long time."
+    }
+   ]
   },
   {
    "id": "l-beneden",
@@ -741,7 +1241,17 @@
    "example": {
     "nl": "De keuken is beneden.",
     "en": "The kitchen is downstairs."
-   }
+   },
+   "more": [
+    {
+     "nl": "Het toilet is beneden.",
+     "en": "The toilet is downstairs."
+    },
+    {
+     "nl": "De fietsen staan beneden.",
+     "en": "The bikes are downstairs."
+    }
+   ]
   }
  ],
  "grammar": [

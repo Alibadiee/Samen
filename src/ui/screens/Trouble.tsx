@@ -4,7 +4,7 @@ import { useApp } from '../context';
 import { useLive } from '../useService';
 import { WordCard } from '../players/WordCard';
 
-/** Words forgotten six times or more. Practised here outside the normal queue, with the example sentence first. */
+/** Words forgotten six times or more. Practised here outside the normal queue. */
 export function Trouble() {
   const { learning, profileId, go } = useApp();
   const [i, setI] = useState(0);
@@ -24,7 +24,8 @@ export function Trouble() {
       </section>
     );
   }
-  const found = lexemeForCard(learning.units, leeches[i]!)!;
+  const found = lexemeForCard(learning.units, leeches[i]!);
+  if (!found) return null;
   return (
     <section className="stack">
       <h1>Trouble words</h1>
@@ -35,7 +36,7 @@ export function Trouble() {
         key={leeches[i]}
         lexeme={found.lexeme}
         direction={found.direction}
-        isNew
+        id={leeches[i]!.slice(0, -2)}
         onRated={async (g, ms) => {
           await learning.review(profileId, leeches[i]!, g, ms);
           setI(i + 1);

@@ -64,6 +64,8 @@ export interface ProfileState {
   exerciseLastWall: Record<string, number>;
   reviewsByCard: Record<string, ReviewLog[]>;
   coopResults: PayloadOf<'coopResult'>[];
+  /** Words and phrases saved with the star, with the time that was done. */
+  starred: Record<string, number>;
   eventCount: number;
   lastHlc: string | undefined;
 }
@@ -114,6 +116,7 @@ export function foldProfile(profileId: string, allEvents: SamenEvent[], upToHlc?
     exerciseLastWall: {},
     reviewsByCard: {},
     coopResults: [],
+    starred: {},
     eventCount: events.length,
     lastHlc: events.at(-1)?.hlc,
   };
@@ -191,6 +194,10 @@ export function foldProfile(profileId: string, allEvents: SamenEvent[], upToHlc?
         break;
       case 'coopResult':
         state.coopResults.push(e.payload);
+        break;
+      case 'starred':
+        if (e.payload.on) state.starred[e.payload.item] = wall;
+        else delete state.starred[e.payload.item];
         break;
       default:
         break;

@@ -1,5 +1,5 @@
 import { readFileSync } from 'node:fs';
-import { checkAnswer, levenshtein } from '../../src/learn/checker';
+import { checkAnswer, goodEnough, levenshtein, retryHint } from '../../src/learn/checker';
 import type { GrammarTag } from '../../src/content/taxonomy';
 import { evaluate } from '../../scripts/checker-eval';
 
@@ -50,6 +50,34 @@ describe('checker basics', () => {
   it('levenshtein', () => {
     expect(levenshtein('kitten', 'sitting')).toBe(3);
     expect(levenshtein('', 'abc')).toBe(3);
+  });
+});
+
+describe('small slips', () => {
+  const slip = (given: string, right: string, ...rest: [tags?: GrammarTag[], testing?: 'nothing' | 'tags' | 'forms']) => checkAnswer(given, [right], ...rest).slip;
+
+  it('one wrong letter or de/het does not fail an answer', () => {
+    for (const [given, right] of [
+      ['Ik heb gisteren gewrkt.', 'Ik heb gisteren gewerkt.'],
+      ['Ik zie het man.', 'Ik zie de man.'],
+    ] as const) {
+      expect(slip(given, right), given).toBe(true);
+      expect(goodEnough(checkAnswer(given, [right]))).toBe(true);
+    }
+  });
+
+  it('what the question is about still counts, and so does another word or order', () => {
+    expect(slip('Ik zie het man.', 'Ik zie de man.', ['article'])).toBe(false);
+    expect(slip('Morgen ik ga werken.', 'Morgen ga ik werken.')).toBe(false);
+    expect(slip('Ik heb niet tijd.', 'Ik heb geen tijd.')).toBe(false);
+    expect(slip('Ik koop een hond.', 'Ik koop een auto.')).toBe(false);
+  });
+
+  it('a hint points at the mistake without giving the answer', () => {
+    const given = 'Morgen ik ga werken.';
+    const hint = retryHint(given, checkAnswer(given, ['Morgen ga ik werken.']));
+    expect(hint.length).toBeGreaterThan(5);
+    expect(hint).not.toContain('ga ik');
   });
 });
 

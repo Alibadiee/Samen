@@ -1,7 +1,7 @@
 import { existsSync, readdirSync, readFileSync } from 'node:fs';
 import { gunzipSync } from 'node:zlib';
 import type { LexemeEntry } from '../src/content/schema';
-import { validateUnit, type ContentIssue } from '../src/content/validate';
+import { validatePhrases, validateUnit, type ContentIssue } from '../src/content/validate';
 
 const root = new URL('../content/', import.meta.url);
 
@@ -37,5 +37,6 @@ export function checkAll(only?: string[]): { issues: ContentIssue[]; unitCount: 
       unitCount++;
     }
   }
+  if (!only) issues.push(...validatePhrases(JSON.parse(readFileSync(new URL('phrases.json', root), 'utf8')), dictionary));
   return { issues, unitCount };
 }

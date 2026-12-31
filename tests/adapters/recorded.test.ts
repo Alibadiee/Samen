@@ -14,14 +14,14 @@ function setup(ids: string[], answer: (url: string) => Response | Promise<Respon
 }
 
 describe('recorded course audio', () => {
-  it('plays the character’s own recording, and the slow recording when there is one', async () => {
-    const ids = [recordingId('Hoi!', castVoice('Marieke')), recordingId('Hoi!', castVoice()), recordingId('Hoi!', castVoice(), true)];
+  it('plays the character’s own recording, slowed down when asked', async () => {
+    const ids = [recordingId('Hoi!', castVoice('Marieke')), recordingId('Hoi!', castVoice())];
     const { tts, urls, rates, fallback } = setup(ids);
     await tts.speak('Hoi!', { speaker: 'Marieke' });
     await tts.speak('Hoi!', { rate: 0.7 });
     await tts.speak('Hoi!', { speaker: 'Marieke', rate: 0.7 });
-    expect(urls.map((u) => u.split('/').at(-1))).toEqual([`${ids[0]}.mp3`, `${ids[2]}.mp3`, `${ids[0]}.mp3`]);
-    expect(rates).toEqual([1, 1, 0.7]);
+    expect(urls.map((u) => u.split('/').at(-1))).toEqual([`${ids[0]}.mp3`, `${ids[1]}.mp3`, `${ids[0]}.mp3`]);
+    expect(rates).toEqual([1, 0.7, 0.7]);
     expect(fallback.spoken).toEqual([]);
   });
 

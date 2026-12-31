@@ -1,10 +1,12 @@
-/** ElevenLabs calls for scripts/record-course.ts. Course voices from here are written `el:<voice id>` in the cast. */
+/** ElevenLabs calls for scripts/record-course.ts. The chosen voices are in VOICE_IDS in src/content/spoken.ts. */
 
 const API = 'https://api.elevenlabs.io/v1';
-/** Their most expressive model. It ignores the speed setting; pace and feeling come from tags in square brackets. */
-const MODEL = 'eleven_v4';
-/** List price in dollars per 1,000 characters, seen 2026-12-22 at elevenlabs.io/pricing/api. Without tax. */
-export const PRICE_PER_1000 = 0.08;
+/**
+ * Dollars per 1,000 characters by model, seen 2026-12-31 at elevenlabs.io/pricing/api. Without tax. `v4` is their most
+ * expressive model, `turbo` costs half.
+ */
+export const MODELS = { v4: { id: 'eleven_v4', price: 0.08 }, turbo: { id: 'eleven_v4_turbo', price: 0.04 } } as const;
+export type Model = keyof typeof MODELS;
 
 export interface LibraryVoice {
   voice_id: string;
@@ -16,11 +18,6 @@ export interface LibraryVoice {
   /** Price multiplier chosen by the voice's owner. */
   rate?: number;
 }
-
-export const isElevenLabs = (voice: string) => voice.startsWith('el:');
-
-/** What is sent, and paid for. */
-export const elevenText = (text: string, slow: boolean) => (slow ? `[slowly and clearly] ${text}` : text);
 
 export class ElevenLabs {
   constructor(
@@ -54,10 +51,10 @@ export class ElevenLabs {
     }
   }
 
-  async synthesize(text: string, voiceId: string, slow = false): Promise<Buffer> {
+  async synthesize(text: string, voiceId: string, model: Model = 'v4'): Promise<Buffer> {
     const res = await this.call(`/text-to-speech/${encodeURIComponent(voiceId)}?output_format=mp3_44100_64`, {
-      text: elevenText(text, slow),
-      model_id: MODEL,
+      text,
+      model_id: MODELS[model].id,
       language_code: 'nl',
     });
     const audio = Buffer.from(await res.arrayBuffer());

@@ -851,7 +851,8 @@ See [ADR 0002](adr/0002-event-log.md) for why.
                 "spotTheError",
                 "coopQuiz",
                 "roleplay",
-                "dictationSwap"
+                "dictationSwap",
+                "flashcards"
               ]
             },
             "partnerProfileId": {
@@ -874,6 +875,79 @@ See [ADR 0002](adr/0002-event-log.md) for why.
             "partnerProfileId",
             "score",
             "partnerScore"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "id",
+        "profileId",
+        "deviceId",
+        "hlc",
+        "seq",
+        "tz",
+        "schemaVersion",
+        "type",
+        "payload"
+      ],
+      "additionalProperties": false
+    },
+    {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "format": "uuid",
+          "pattern": "^([0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[1-8][0-9a-fA-F]{3}-[89abAB][0-9a-fA-F]{3}-[0-9a-fA-F]{12}|00000000-0000-0000-0000-000000000000|ffffffff-ffff-ffff-ffff-ffffffffffff)$"
+        },
+        "profileId": {
+          "type": "string",
+          "format": "uuid",
+          "pattern": "^([0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[1-8][0-9a-fA-F]{3}-[89abAB][0-9a-fA-F]{3}-[0-9a-fA-F]{12}|00000000-0000-0000-0000-000000000000|ffffffff-ffff-ffff-ffff-ffffffffffff)$"
+        },
+        "deviceId": {
+          "type": "string",
+          "format": "uuid",
+          "pattern": "^([0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[1-8][0-9a-fA-F]{3}-[89abAB][0-9a-fA-F]{3}-[0-9a-fA-F]{12}|00000000-0000-0000-0000-000000000000|ffffffff-ffff-ffff-ffff-ffffffffffff)$"
+        },
+        "hlc": {
+          "type": "string",
+          "pattern": "^\\d{15}:\\d{5}:.+$"
+        },
+        "seq": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 9007199254740991
+        },
+        "tz": {
+          "type": "integer",
+          "minimum": -840,
+          "maximum": 840
+        },
+        "schemaVersion": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 9007199254740991
+        },
+        "type": {
+          "type": "string",
+          "const": "starred"
+        },
+        "payload": {
+          "type": "object",
+          "properties": {
+            "item": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 200
+            },
+            "on": {
+              "type": "boolean"
+            }
+          },
+          "required": [
+            "item",
+            "on"
           ],
           "additionalProperties": false
         }

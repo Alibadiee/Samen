@@ -49,7 +49,17 @@
    "example": {
     "nl": "Ik zag een interessante vacature online.",
     "en": "I saw an interesting vacancy online."
-   }
+   },
+   "more": [
+    {
+     "nl": "Naar aanleiding van uw vacature schrijf ik u.",
+     "en": "I am writing with reference to your vacancy."
+    },
+    {
+     "nl": "Ik heb gisteren een mooie vacature gezien, voor een functie als planner.",
+     "en": "Yesterday I saw a nice vacancy for a position as a planner."
+    }
+   ]
   },
   {
    "id": "l-sollicitatie",
@@ -61,7 +71,17 @@
    "example": {
     "nl": "Mijn sollicitatie is verstuurd.",
     "en": "My application has been sent."
-   }
+   },
+   "more": [
+    {
+     "nl": "Graag licht ik mijn sollicitatie toe.",
+     "en": "I would like to explain my application."
+    },
+    {
+     "nl": "Ze hebben mijn sollicitatie afgewezen.",
+     "en": "They rejected my application."
+    }
+   ]
   },
   {
    "id": "l-sollicitatiebrief",
@@ -73,7 +93,17 @@
    "example": {
     "nl": "Ik schrijf een sollicitatiebrief.",
     "en": "I’m writing a cover letter."
-   }
+   },
+   "more": [
+    {
+     "nl": "Ik heb mijn sollicitatiebrief verstuurd.",
+     "en": "I have sent my cover letter."
+    },
+    {
+     "nl": "Wil jij mijn sollicitatiebrief nakijken?",
+     "en": "Will you check my cover letter?"
+    }
+   ]
   },
   {
    "id": "l-cv",
@@ -86,7 +116,17 @@
    "example": {
     "nl": "Stuur uw cv als bijlage mee.",
     "en": "Attach your CV."
-   }
+   },
+   "more": [
+    {
+     "nl": "Kunt u uw cv naar ons sturen?",
+     "en": "Can you send us your CV?"
+    },
+    {
+     "nl": "Noem drie vaardigheden in je cv.",
+     "en": "Mention three skills in your CV."
+    }
+   ]
   },
   {
    "id": "l-functie",
@@ -98,7 +138,17 @@
    "example": {
     "nl": "De functie is voor 32 uur per week.",
     "en": "The position is for 32 hours a week."
-   }
+   },
+   "more": [
+    {
+     "nl": "Waarom bent u geschikt voor deze functie?",
+     "en": "Why are you suitable for this position?"
+    },
+    {
+     "nl": "Ik wil graag naar deze functie solliciteren.",
+     "en": "I would like to apply for this position."
+    }
+   ]
   },
   {
    "id": "l-werkgever",
@@ -111,7 +161,17 @@
    "example": {
     "nl": "Mijn werkgever betaalt mijn reiskosten.",
     "en": "My employer pays my travel costs."
-   }
+   },
+   "more": [
+    {
+     "nl": "Mijn werkgever betaalt de cursus.",
+     "en": "My employer pays for the course."
+    },
+    {
+     "nl": "Hij zoekt een nieuwe werkgever.",
+     "en": "He is looking for a new employer."
+    }
+   ]
   },
   {
    "id": "l-werknemer",
@@ -124,7 +184,17 @@
    "example": {
     "nl": "Het bedrijf heeft vijftig werknemers.",
     "en": "The company has fifty employees."
-   }
+   },
+   "more": [
+    {
+     "nl": "Elke werknemer heeft recht op vakantie.",
+     "en": "Every employee is entitled to holiday."
+    },
+    {
+     "nl": "Als werknemer heb je rechten en plichten.",
+     "en": "As an employee you have rights and duties."
+    }
+   ]
   },
   {
    "id": "l-vaardigheid",
@@ -137,7 +207,17 @@
    "example": {
     "nl": "Noem drie vaardigheden in je cv.",
     "en": "Mention three skills in your CV."
-   }
+   },
+   "more": [
+    {
+     "nl": "Luisteren is een belangrijke vaardigheid.",
+     "en": "Listening is an important skill."
+    },
+    {
+     "nl": "Welke vaardigheden heeft u?",
+     "en": "What skills do you have?"
+    }
+   ]
   },
   {
    "id": "l-eigenschap",
@@ -149,7 +229,17 @@
    "example": {
     "nl": "Nauwkeurig is een goede eigenschap.",
     "en": "Being precise is a good quality."
-   }
+   },
+   "more": [
+    {
+     "nl": "Geduld is een goede eigenschap.",
+     "en": "Patience is a good quality."
+    },
+    {
+     "nl": "Noem drie goede eigenschappen van jezelf.",
+     "en": "Name three good qualities of yours."
+    }
+   ]
   },
   {
    "id": "l-contract",
@@ -162,7 +252,17 @@
    "example": {
     "nl": "Mijn contract loopt in mei af.",
     "en": "My contract expires in May."
-   }
+   },
+   "more": [
+    {
+     "nl": "Ze hebben mijn contract verlengd.",
+     "en": "They have extended my contract."
+    },
+    {
+     "nl": "Mijn contract is in mei afgelopen.",
+     "en": "My contract ended in May."
+    }
+   ]
   },
   {
    "id": "l-salaris",
@@ -175,7 +275,17 @@
    "example": {
     "nl": "Het salaris hangt af van uw ervaring.",
     "en": "The salary depends on your experience."
-   }
+   },
+   "more": [
+    {
+     "nl": "Wij bieden een goed salaris aan.",
+     "en": "We offer a good salary."
+    },
+    {
+     "nl": "Het personeel wil meer salaris.",
+     "en": "The staff want a higher salary."
+    }
+   ]
   },
   {
    "id": "l-proeftijd",
@@ -187,7 +297,17 @@
    "example": {
     "nl": "De proeftijd is twee maanden.",
     "en": "The probation period is two months."
-   }
+   },
+   "more": [
+    {
+     "nl": "Na de proeftijd kan dat een dag per week. Volgende week hoor je van ons.",
+     "en": "After the probation period that is possible one day a week. You’ll hear from us next week."
+    },
+    {
+     "nl": "Ik zit nog in mijn proeftijd.",
+     "en": "I am still in my probation period."
+    }
+   ]
   },
   {
    "id": "l-uitkering",
@@ -199,7 +319,17 @@
    "example": {
     "nl": "Hij krijgt een uitkering.",
     "en": "He receives a benefit."
-   }
+   },
+   "more": [
+    {
+     "nl": "Hij krijgt tijdelijk een uitkering.",
+     "en": "He is receiving benefits temporarily."
+    },
+    {
+     "nl": "Zij heeft een uitkering aangevraagd.",
+     "en": "She has applied for benefits."
+    }
+   ]
   },
   {
    "id": "l-uitzendbureau",
@@ -211,7 +341,17 @@
    "example": {
     "nl": "Via een uitzendbureau vond ik snel werk.",
     "en": "I quickly found work through an agency."
-   }
+   },
+   "more": [
+    {
+     "nl": "Via een uitzendbureau. Eerst kreeg ik een contract voor zes maanden.",
+     "en": "Through an agency. At first I got a six-month contract."
+    },
+    {
+     "nl": "Via het uitzendbureau vond ik snel werk.",
+     "en": "I found work quickly through the agency."
+    }
+   ]
   },
   {
    "id": "l-organisatie",
@@ -223,7 +363,17 @@
    "example": {
     "nl": "Onze organisatie zoekt nieuwe mensen.",
     "en": "Our organisation is looking for new people."
-   }
+   },
+   "more": [
+    {
+     "nl": "Wij zijn een kleine organisatie.",
+     "en": "We are a small organisation."
+    },
+    {
+     "nl": "Wat weet u over onze organisatie?",
+     "en": "What do you know about our organisation?"
+    }
+   ]
   },
   {
    "id": "l-afwijzing",
@@ -235,7 +385,17 @@
    "example": {
     "nl": "Ik heb al drie afwijzingen gekregen.",
     "en": "I have already had three rejections."
-   }
+   },
+   "more": [
+    {
+     "nl": "Helaas kreeg ik een afwijzing.",
+     "en": "Unfortunately I got a rejection."
+    },
+    {
+     "nl": "Na drie afwijzingen kreeg ze een baan.",
+     "en": "After three rejections she got a job."
+    }
+   ]
   },
   {
    "id": "l-afwijzen",
@@ -255,7 +415,17 @@
    "example": {
     "nl": "Ze hebben mijn sollicitatie afgewezen.",
     "en": "They rejected my application."
-   }
+   },
+   "more": [
+    {
+     "nl": "Ik heb al vier brieven verstuurd, maar ik ben twee keer afgewezen.",
+     "en": "I’ve already sent four letters, but I’ve been rejected twice."
+    },
+    {
+     "nl": "Mijn aanvraag is afgewezen.",
+     "en": "My application has been rejected."
+    }
+   ]
   },
   {
    "id": "l-reageren",
@@ -273,7 +443,17 @@
    "example": {
     "nl": "U kunt tot 1 juni reageren.",
     "en": "You can respond until 1 June."
-   }
+   },
+   "more": [
+    {
+     "nl": "Veel lezers reageerden op het artikel.",
+     "en": "Many readers responded to the article."
+    },
+    {
+     "nl": "Heb je al op de vacature gereageerd?",
+     "en": "Have you responded to the vacancy yet?"
+    }
+   ]
   },
   {
    "id": "l-aanbieden",
@@ -293,7 +473,17 @@
    "example": {
     "nl": "Wij bieden een goed salaris aan.",
     "en": "We offer a good salary."
-   }
+   },
+   "more": [
+    {
+     "nl": "Ze hebben mij een baan aangeboden.",
+     "en": "They have offered me a job."
+    },
+    {
+     "nl": "Mag ik u iets te drinken aanbieden?",
+     "en": "May I offer you something to drink?"
+    }
+   ]
   },
   {
    "id": "l-ontslaan",
@@ -312,7 +502,17 @@
    "example": {
     "nl": "Ze hebben niemand ontslagen.",
     "en": "They didn’t dismiss anyone."
-   }
+   },
+   "more": [
+    {
+     "nl": "Er zijn tien mensen ontslagen.",
+     "en": "Ten people have been dismissed."
+    },
+    {
+     "nl": "De baas kan je niet zomaar ontslaan.",
+     "en": "The boss cannot just sack you."
+    }
+   ]
   },
   {
    "id": "l-aflopen",
@@ -331,7 +531,17 @@
    "example": {
     "nl": "Mijn contract is in mei afgelopen.",
     "en": "My contract ended in May."
-   }
+   },
+   "more": [
+    {
+     "nl": "Ik solliciteer omdat mijn contract afloopt.",
+     "en": "I’m applying because my contract is ending."
+    },
+    {
+     "nl": "Hoe laat loopt de training af?",
+     "en": "What time does the training end?"
+    }
+   ]
   },
   {
    "id": "l-beschikken",
@@ -350,6 +560,16 @@
     "nl": "U beschikt over goede computervaardigheden.",
     "en": "You have good computer skills."
    },
+   "more": [
+    {
+     "nl": "Ik beschik over een rijbewijs.",
+     "en": "I have a driving licence."
+    },
+    {
+     "nl": "Beschikt u over een auto?",
+     "en": "Do you have a car at your disposal?"
+    }
+   ],
    "note": "formal: beschikken over"
   },
   {
@@ -361,7 +581,17 @@
    "example": {
     "nl": "Ik ben heel gemotiveerd.",
     "en": "I am very motivated."
-   }
+   },
+   "more": [
+    {
+     "nl": "Wij zoeken een gemotiveerde collega.",
+     "en": "We are looking for a motivated colleague."
+    },
+    {
+     "nl": "Ik ben erg gemotiveerd om te leren.",
+     "en": "I am very motivated to learn."
+    }
+   ]
   },
   {
    "id": "l-nauwkeurig",
@@ -372,7 +602,17 @@
    "example": {
     "nl": "Zij werkt erg nauwkeurig.",
     "en": "She works very precisely."
-   }
+   },
+   "more": [
+    {
+     "nl": "Nauwkeurig is een goede eigenschap.",
+     "en": "Being precise is a good quality."
+    },
+    {
+     "nl": "Die heb je toch? Je bent heel nauwkeurig en je werkt zelfstandig.",
+     "en": "You have those, don’t you? You’re very precise and you work independently."
+    }
+   ]
   },
   {
    "id": "l-zelfstandig",
@@ -382,7 +622,17 @@
    "example": {
     "nl": "Je kunt goed zelfstandig werken.",
     "en": "You can work well independently."
-   }
+   },
+   "more": [
+    {
+     "nl": "Die heb je toch? Je bent heel nauwkeurig en je werkt zelfstandig.",
+     "en": "You have those, don’t you? You’re very precise and you work independently."
+    },
+    {
+     "nl": "Kunt u zelfstandig werken?",
+     "en": "Can you work independently?"
+    }
+   ]
   },
   {
    "id": "l-flexibel",
@@ -392,7 +642,17 @@
    "example": {
     "nl": "We zoeken een flexibele collega.",
     "en": "We are looking for a flexible colleague."
-   }
+   },
+   "more": [
+    {
+     "nl": "De werktijden zijn flexibel.",
+     "en": "The working hours are flexible."
+    },
+    {
+     "nl": "Je moet flexibel zijn in deze baan.",
+     "en": "You have to be flexible in this job."
+    }
+   ]
   },
   {
    "id": "l-geschikt",
@@ -403,7 +663,17 @@
    "example": {
     "nl": "Ik denk dat ik geschikt ben voor deze functie.",
     "en": "I think I am suitable for this position."
-   }
+   },
+   "more": [
+    {
+     "nl": "Waarom bent u geschikt voor deze functie?",
+     "en": "Why are you suitable for this position?"
+    },
+    {
+     "nl": "Deze baan is heel geschikt voor jou.",
+     "en": "This job is very suitable for you."
+    }
+   ]
   },
   {
    "id": "l-parttime",
@@ -413,7 +683,17 @@
    "example": {
     "nl": "Ik wil graag parttime werken.",
     "en": "I would like to work part-time."
-   }
+   },
+   "more": [
+    {
+     "nl": "Is de functie ook parttime mogelijk?",
+     "en": "Is the position also possible part-time?"
+    },
+    {
+     "nl": "Mijn man werkt parttime.",
+     "en": "My husband works part-time."
+    }
+   ]
   },
   {
    "id": "l-geacht",
@@ -424,6 +704,16 @@
     "nl": "Geachte mevrouw De Vries,",
     "en": "Dear Mrs De Vries,"
    },
+   "more": [
+    {
+     "nl": "Geachte heer Bakker,",
+     "en": "Dear Mr Bakker,"
+    },
+    {
+     "nl": "Geachte leden van de commissie,",
+     "en": "Dear members of the committee,"
+    }
+   ],
    "note": "Geachte heer/mevrouw, …"
   },
   {
@@ -434,7 +724,17 @@
    "example": {
     "nl": "Met vriendelijke groet, Negar Ahmadi",
     "en": "Kind regards, Negar Ahmadi"
-   }
+   },
+   "more": [
+    {
+     "nl": "Sluit de brief af met 'Met vriendelijke groet'.",
+     "en": "End the letter with 'Kind regards'."
+    },
+    {
+     "nl": "Met vriendelijke groet, uw buurman Ali",
+     "en": "Kind regards, your neighbour Ali"
+    }
+   ]
   },
   {
    "id": "l-naar-aanleiding",
@@ -445,6 +745,16 @@
     "nl": "Naar aanleiding van uw vacature schrijf ik u.",
     "en": "I am writing with reference to your vacancy."
    },
+   "more": [
+    {
+     "nl": "Ik schrijf u naar aanleiding van ons gesprek.",
+     "en": "I am writing to you following our conversation."
+    },
+    {
+     "nl": "Naar aanleiding van uw brief bel ik u.",
+     "en": "I am calling you with reference to your letter."
+    }
+   ],
    "note": "formal letter opening"
   },
   {
@@ -455,7 +765,17 @@
    "example": {
     "nl": "In afwachting van uw reactie verblijf ik.",
     "en": "Looking forward to your reply."
-   }
+   },
+   "more": [
+    {
+     "nl": "In afwachting van uw reactie groet ik u vriendelijk.",
+     "en": "Looking forward to your reply, with kind regards."
+    },
+    {
+     "nl": "Hij wacht thuis, in afwachting van de uitslag.",
+     "en": "He is waiting at home for the result."
+    }
+   ]
   },
   {
    "id": "l-graag",
@@ -465,7 +785,17 @@
    "example": {
     "nl": "Ik kom graag langs voor een gesprek.",
     "en": "I would like to come in for an interview."
-   }
+   },
+   "more": [
+    {
+     "nl": "Ik wil graag parttime werken.",
+     "en": "I would like to work part-time."
+    },
+    {
+     "nl": "Ik zou graag met u kennismaken.",
+     "en": "I would very much like to meet you."
+    }
+   ]
   },
   {
    "id": "l-momenteel",
@@ -475,7 +805,17 @@
    "example": {
     "nl": "Momenteel werk ik als assistent.",
     "en": "At the moment I work as an assistant."
-   }
+   },
+   "more": [
+    {
+     "nl": "Momenteel werk ik in een winkel.",
+     "en": "At the moment I work in a shop."
+    },
+    {
+     "nl": "Er zijn momenteel geen vacatures.",
+     "en": "There are no vacancies at the moment."
+    }
+   ]
   },
   {
    "id": "l-eis",
@@ -487,7 +827,17 @@
    "example": {
     "nl": "Ik voldoe aan alle eisen.",
     "en": "I meet all the requirements."
-   }
+   },
+   "more": [
+    {
+     "nl": "Klinkt goed. Voldoe je aan de eisen?",
+     "en": "Sounds good. Do you meet the requirements?"
+    },
+    {
+     "nl": "Ervaring is geen eis.",
+     "en": "Experience is not a requirement."
+    }
+   ]
   },
   {
    "id": "l-planner",
@@ -499,7 +849,17 @@
    "example": {
     "nl": "De planner maakt elke week het rooster.",
     "en": "The planner makes the schedule every week."
-   }
+   },
+   "more": [
+    {
+     "nl": "Graag solliciteer ik naar de functie van planner.",
+     "en": "I would like to apply for the position of planner."
+    },
+    {
+     "nl": "Ik heb gisteren een mooie vacature gezien, voor een functie als planner.",
+     "en": "Yesterday I saw a nice vacancy for a position as a planner."
+    }
+   ]
   },
   {
    "id": "l-thuiszorg",
@@ -510,7 +870,17 @@
    "example": {
     "nl": "Ik werk in de thuiszorg.",
     "en": "I work in home care."
-   }
+   },
+   "more": [
+    {
+     "nl": "Mijn moeder krijgt thuiszorg.",
+     "en": "My mother receives home care."
+    },
+    {
+     "nl": "De thuiszorg komt twee keer per dag.",
+     "en": "Home care comes twice a day."
+    }
+   ]
   },
   {
    "id": "l-erkennen",
@@ -528,7 +898,17 @@
    "example": {
     "nl": "Mijn diploma is in Nederland erkend.",
     "en": "My diploma is recognised in the Netherlands."
-   }
+   },
+   "more": [
+    {
+     "nl": "Mijn diploma is hier erkend.",
+     "en": "My diploma is recognised here."
+    },
+    {
+     "nl": "Hij erkent dat hij fout zat.",
+     "en": "He acknowledges that he was wrong."
+    }
+   ]
   },
   {
    "id": "l-verlengen",
@@ -546,7 +926,17 @@
    "example": {
     "nl": "Ze hebben mijn contract verlengd.",
     "en": "They have extended my contract."
-   }
+   },
+   "more": [
+    {
+     "nl": "Mijn contract wordt verlengd.",
+     "en": "My contract is being extended."
+    },
+    {
+     "nl": "Ik moet mijn paspoort verlengen.",
+     "en": "I have to renew my passport."
+    }
+   ]
   }
  ],
  "grammar": [

@@ -42,6 +42,16 @@
         "nl": "Het raam stond op een kier.",
         "en": "The window was slightly open."
       },
+      "more": [
+        {
+          "nl": "De deur stond op een kier.",
+          "en": "The door was ajar."
+        },
+        {
+          "nl": "Er kwam licht door een kier.",
+          "en": "Light came through a crack."
+        }
+      ],
       "plural": "kieren",
       "fa": "درز",
       "id": "l-kier"
@@ -55,6 +65,16 @@
         "nl": "Mijn sleutelbos lag nog op tafel.",
         "en": "My bunch of keys was still on the table."
       },
+      "more": [
+        {
+          "nl": "Ik vond een sleutelbos op straat.",
+          "en": "I found a bunch of keys in the street."
+        },
+        {
+          "nl": "Zijn sleutelbos lag nog op tafel.",
+          "en": "His keys were still on the table."
+        }
+      ],
       "plural": "sleutelbossen",
       "fa": "دسته‌کلید",
       "id": "l-sleutelbos"
@@ -68,6 +88,16 @@
         "nl": "Na het voorval moesten we lachen.",
         "en": "After the incident we had to laugh."
       },
+      "more": [
+        {
+          "nl": "Na dat voorval sliep ze slecht.",
+          "en": "She slept badly after that incident."
+        },
+        {
+          "nl": "Hij vertelde het voorval aan de politie.",
+          "en": "He told the police about the incident."
+        }
+      ],
       "plural": "voorvallen",
       "fa": "اتفاق",
       "id": "l-voorval"
@@ -81,6 +111,16 @@
         "nl": "De overbuurman was onze enige getuige.",
         "en": "Our neighbour across the street was our only witness."
       },
+      "more": [
+        {
+          "nl": "Er was geen getuige.",
+          "en": "There was no witness."
+        },
+        {
+          "nl": "Een getuige had het kenteken opgeschreven.",
+          "en": "A witness had written down the number plate."
+        }
+      ],
       "plural": "getuigen",
       "fa": "شاهد",
       "id": "l-getuige"
@@ -102,6 +142,16 @@
         "nl": "Ik ben mijn sleutels kwijtgeraakt.",
         "en": "I have lost my keys."
       },
+      "more": [
+        {
+          "nl": "Ik ben mijn telefoon kwijtgeraakt.",
+          "en": "I have lost my phone."
+        },
+        {
+          "nl": "Raak de sleutel niet kwijt!",
+          "en": "Do not lose the key!"
+        }
+      ],
       "fa": "گم کردن",
       "id": "l-kwijtraken"
     },
@@ -122,6 +172,16 @@
         "nl": "Het keukenraam bleek open te staan.",
         "en": "The kitchen window turned out to be open."
       },
+      "more": [
+        {
+          "nl": "Toen ontdekten we dat het raam openstond.",
+          "en": "Then we discovered that the window was open."
+        },
+        {
+          "nl": "Waarom staat het raam open?",
+          "en": "Why is the window open?"
+        }
+      ],
       "fa": "باز بودن",
       "id": "l-openstaan"
     },
@@ -133,6 +193,16 @@
         "nl": "Plotseling hoorden we een stem.",
         "en": "Suddenly we heard a voice."
       },
+      "more": [
+        {
+          "nl": "Plotseling hoorden we een harde klap.",
+          "en": "Suddenly we heard a loud bang."
+        },
+        {
+          "nl": "De auto stopte plotseling.",
+          "en": "The car stopped suddenly."
+        }
+      ],
       "fa": "یکباره",
       "id": "l-plotseling"
     },
@@ -144,6 +214,16 @@
         "nl": "Sindsdien controleer ik altijd mijn jas.",
         "en": "Since then I always check my coat."
       },
+      "more": [
+        {
+          "nl": "Sindsdien doe ik altijd de deur op slot.",
+          "en": "Since then I always lock the door."
+        },
+        {
+          "nl": "We hebben hem sindsdien niet meer gezien.",
+          "en": "We have not seen him since then."
+        }
+      ],
       "fa": "از آن به بعد",
       "id": "l-sindsdien"
     },
@@ -156,6 +236,16 @@
         "nl": "De overbuurman dacht dat er een inbreker was.",
         "en": "The neighbour across the street thought there was a burglar."
       },
+      "more": [
+        {
+          "nl": "De overbuurman. Die dacht dat we inbrekers waren.",
+          "en": "The neighbour across the street. He thought we were burglars."
+        },
+        {
+          "nl": "De inbreker kwam door het raam.",
+          "en": "The burglar came in through the window."
+        }
+      ],
       "plural": "inbrekers",
       "fa": "دزد",
       "id": "l-inbreker"
@@ -169,6 +259,16 @@
         "nl": "Toen ging het alarm af.",
         "en": "Then the alarm went off."
       },
+      "more": [
+        {
+          "nl": "Het alarm ging midden in de nacht af.",
+          "en": "The alarm went off in the middle of the night."
+        },
+        {
+          "nl": "Zet het alarm aan als je weggaat.",
+          "en": "Switch the alarm on when you leave."
+        }
+      ],
       "plural": "alarmen",
       "fa": "آژیر",
       "id": "l-alarm"
@@ -182,6 +282,16 @@
         "nl": "De brandweer was er binnen vijf minuten.",
         "en": "The fire brigade was there within five minutes."
       },
+      "more": [
+        {
+          "nl": "De brandweer was er snel.",
+          "en": "The fire brigade was there quickly."
+        },
+        {
+          "nl": "Bel de brandweer!",
+          "en": "Call the fire brigade!"
+        }
+      ],
       "fa": "آتش‌نشانی",
       "id": "l-brandweer"
     },
@@ -194,6 +304,16 @@
         "nl": "De ladder staat in de schuur.",
         "en": "The ladder is in the shed."
       },
+      "more": [
+        {
+          "nl": "De fietsen staan in de schuur.",
+          "en": "The bikes are in the shed."
+        },
+        {
+          "nl": "Er zat een kat in de schuur.",
+          "en": "There was a cat in the shed."
+        }
+      ],
       "plural": "schuren",
       "fa": "انباری",
       "id": "l-schuur"
@@ -207,6 +327,16 @@
         "nl": "Onze overbuurman ziet alles.",
         "en": "Our neighbour across the street sees everything."
       },
+      "more": [
+        {
+          "nl": "De overbuurman was onze enige getuige.",
+          "en": "Our neighbour across the street was our only witness."
+        },
+        {
+          "nl": "De overbuurman dacht dat er een inbreker was.",
+          "en": "The neighbour across the street thought there was a burglar."
+        }
+      ],
       "plural": "overburen",
       "id": "l-overbuurman"
     },
@@ -226,6 +356,16 @@
         "nl": "Eerst vertrouwde de agent ons niet.",
         "en": "At first the officer did not trust us."
       },
+      "more": [
+        {
+          "nl": "Ik vertrouw die man niet.",
+          "en": "I do not trust that man."
+        },
+        {
+          "nl": "Je kunt mij vertrouwen.",
+          "en": "You can trust me."
+        }
+      ],
       "fa": "اعتماد کردن",
       "id": "l-vertrouwen"
     },
@@ -246,6 +386,16 @@
         "nl": "Waarom heb je niet aangebeld?",
         "en": "Why did you not ring the bell?"
       },
+      "more": [
+        {
+          "nl": "Waarom hebben jullie niet bij mij aangebeld?",
+          "en": "Why did you not ring my bell?"
+        },
+        {
+          "nl": "Er werd laat op de avond aangebeld.",
+          "en": "Someone rang the doorbell late in the evening."
+        }
+      ],
       "fa": "زنگ در را زدن",
       "id": "l-aanbellen"
     },
@@ -258,6 +408,16 @@
         "nl": "Dat was een vreemde gebeurtenis.",
         "en": "That was a strange event."
       },
+      "more": [
+        {
+          "nl": "Het was een bijzondere gebeurtenis.",
+          "en": "It was a special event."
+        },
+        {
+          "nl": "Ik schreef alle gebeurtenissen op.",
+          "en": "I wrote down all the events."
+        }
+      ],
       "plural": "gebeurtenissen",
       "fa": "رویداد",
       "id": "l-gebeurtenis"
@@ -271,6 +431,16 @@
         "nl": "Door toeval kwamen we hem tegen.",
         "en": "By chance we ran into him."
       },
+      "more": [
+        {
+          "nl": "Wat een toeval dat jij hier ook bent!",
+          "en": "What a coincidence that you are here too!"
+        },
+        {
+          "nl": "Dat kan geen toeval zijn.",
+          "en": "That cannot be a coincidence."
+        }
+      ],
       "fa": "تصادف، اتفاق",
       "id": "l-toeval"
     },
@@ -283,6 +453,16 @@
         "nl": "Ik raakte helemaal in paniek.",
         "en": "I got completely into a panic."
       },
+      "more": [
+        {
+          "nl": "Niet in paniek raken. Lees de zin erna, dan begrijp je het meestal wel.",
+          "en": "Do not panic. Read the next sentence, then you usually understand it."
+        },
+        {
+          "nl": "Er ontstond paniek in de zaal.",
+          "en": "Panic broke out in the hall."
+        }
+      ],
       "fa": "وحشت، دستپاچگی",
       "id": "l-paniek"
     },
@@ -295,6 +475,16 @@
         "nl": "De slotenmaker kwam pas om middernacht.",
         "en": "The locksmith did not come until midnight."
       },
+      "more": [
+        {
+          "nl": "Terwijl ik zocht, belde Ali de slotenmaker.",
+          "en": "While I was searching, Ali called the locksmith."
+        },
+        {
+          "nl": "We moesten een slotenmaker bellen.",
+          "en": "We had to call a locksmith."
+        }
+      ],
       "plural": "slotenmakers",
       "fa": "قفل‌ساز",
       "id": "l-slotenmaker"
@@ -308,6 +498,16 @@
         "nl": "Mijn sleutels zaten in mijn rugzak.",
         "en": "My keys were in my backpack."
       },
+      "more": [
+        {
+          "nl": "Mijn paspoort zat in mijn rugzak.",
+          "en": "My passport was in my backpack."
+        },
+        {
+          "nl": "Iemand heeft mijn rugzak gestolen.",
+          "en": "Someone has stolen my backpack."
+        }
+      ],
       "plural": "rugzakken",
       "fa": "کوله‌پشتی",
       "id": "l-rugzak"
@@ -321,6 +521,16 @@
         "nl": "De buurman haalde een ladder.",
         "en": "The neighbour fetched a ladder."
       },
+      "more": [
+        {
+          "nl": "De ladder staat in de schuur.",
+          "en": "The ladder is in the shed."
+        },
+        {
+          "nl": "De buurman kwam met een ladder en klom naar boven.",
+          "en": "The neighbour came with a ladder and climbed up."
+        }
+      ],
       "plural": "ladders",
       "fa": "نردبان",
       "id": "l-ladder"
@@ -334,6 +544,16 @@
         "nl": "Iemand had de politie gebeld.",
         "en": "Someone had called the police."
       },
+      "more": [
+        {
+          "nl": "Toen belde Ali de politie.",
+          "en": "Then Ali called the police."
+        },
+        {
+          "nl": "Wie had de politie gebeld?",
+          "en": "Who had called the police?"
+        }
+      ],
       "fa": "پلیس",
       "id": "l-politie"
     },
@@ -346,6 +566,16 @@
         "nl": "De agent vroeg of we hier woonden.",
         "en": "The officer asked whether we lived here."
       },
+      "more": [
+        {
+          "nl": "De agent was verbaasd.",
+          "en": "The officer was surprised."
+        },
+        {
+          "nl": "En geloofde de agent jullie?",
+          "en": "And did the officer believe you?"
+        }
+      ],
       "plural": "agenten",
       "fa": "مأمور پلیس",
       "id": "l-agent"
@@ -359,6 +589,16 @@
         "nl": "Kunt u bewijzen dat u hier woont? Een bewijs, graag.",
         "en": "Can you prove you live here? Proof, please."
       },
+      "more": [
+        {
+          "nl": "De politie had niet genoeg bewijs.",
+          "en": "The police did not have enough evidence."
+        },
+        {
+          "nl": "Heb je daar bewijs van?",
+          "en": "Do you have proof of that?"
+        }
+      ],
       "plural": "bewijzen",
       "fa": "مدرک",
       "id": "l-bewijs"
@@ -372,6 +612,16 @@
         "nl": "Aan het einde moesten we allemaal lachen.",
         "en": "In the end we all had to laugh."
       },
+      "more": [
+        {
+          "nl": "Het einde van het verhaal was verrassend.",
+          "en": "The end of the story was surprising."
+        },
+        {
+          "nl": "Aan het einde van de straat stond een auto.",
+          "en": "There was a car at the end of the street."
+        }
+      ],
       "fa": "پایان",
       "id": "l-einde"
     },
@@ -393,6 +643,16 @@
         "nl": "We hadden onszelf buitengesloten.",
         "en": "We had locked ourselves out."
       },
+      "more": [
+        {
+          "nl": "Dus jullie hadden jezelf buitengesloten.",
+          "en": "So you had locked yourselves out."
+        },
+        {
+          "nl": "Ik heb mezelf buitengesloten.",
+          "en": "I have locked myself out."
+        }
+      ],
       "fa": "پشت در ماندن",
       "id": "l-buitensluiten"
     },
@@ -412,6 +672,16 @@
         "nl": "Pas thuis merkte ik dat de sleutel weg was.",
         "en": "Only at home did I notice the key was gone."
       },
+      "more": [
+        {
+          "nl": "Niemand had iets gemerkt.",
+          "en": "Nobody had noticed anything."
+        },
+        {
+          "nl": "Toen we voor de deur stonden, merkte ik dat ik geen sleutel had.",
+          "en": "When we stood at the door, I noticed that I had no key."
+        }
+      ],
       "fa": "متوجه شدن",
       "id": "l-merken"
     },
@@ -431,6 +701,16 @@
         "nl": "Toen ontdekten we dat het raam openstond.",
         "en": "Then we discovered that the window was open."
       },
+      "more": [
+        {
+          "nl": "We ontdekten een leuk café.",
+          "en": "We discovered a nice café."
+        },
+        {
+          "nl": "Wanneer heb je de fout ontdekt?",
+          "en": "When did you discover the mistake?"
+        }
+      ],
       "fa": "کشف کردن",
       "id": "l-ontdekken"
     },
@@ -450,6 +730,16 @@
         "nl": "Ik ben me rot geschrokken.",
         "en": "I got a terrible fright."
       },
+      "more": [
+        {
+          "nl": "Ik schrok me rot.",
+          "en": "I got a terrible fright."
+        },
+        {
+          "nl": "Ik schrok van het geluid.",
+          "en": "The noise startled me."
+        }
+      ],
       "fa": "ترسیدن، جا خوردن",
       "id": "l-schrikken"
     },
@@ -470,6 +760,16 @@
         "nl": "Ik had mijn telefoon in de trein achtergelaten.",
         "en": "I had left my phone on the train."
       },
+      "more": [
+        {
+          "nl": "U kunt een terugbelverzoek achterlaten.",
+          "en": "You can leave a callback request."
+        },
+        {
+          "nl": "Hij had een briefje achtergelaten.",
+          "en": "He had left a note behind."
+        }
+      ],
       "fa": "جا گذاشتن",
       "id": "l-achterlaten"
     },
@@ -490,6 +790,16 @@
         "nl": "Uiteindelijk kwamen we in een café terecht.",
         "en": "In the end we ended up in a café."
       },
+      "more": [
+        {
+          "nl": "De bal kwam in de tuin terecht.",
+          "en": "The ball ended up in the garden."
+        },
+        {
+          "nl": "Hoe ben je in Nederland terechtgekomen?",
+          "en": "How did you end up in the Netherlands?"
+        }
+      ],
       "fa": "سر درآوردن از",
       "id": "l-terechtkomen"
     },
@@ -510,6 +820,16 @@
         "nl": "De bus reed net weg.",
         "en": "The bus was just driving off."
       },
+      "more": [
+        {
+          "nl": "De auto reed snel weg.",
+          "en": "The car drove off quickly."
+        },
+        {
+          "nl": "Toen ik aankwam, was de bus al weggereden.",
+          "en": "When I arrived, the bus had already driven off."
+        }
+      ],
       "id": "l-wegrijden"
     },
     {
@@ -529,6 +849,16 @@
         "nl": "De agent keek ons streng aan.",
         "en": "The officer looked at us sternly."
       },
+      "more": [
+        {
+          "nl": "Ze keek me boos aan.",
+          "en": "She looked at me angrily."
+        },
+        {
+          "nl": "Kijk me aan als ik met je praat.",
+          "en": "Look at me when I am talking to you."
+        }
+      ],
       "fa": "نگاه کردن",
       "id": "l-aankijken"
     },
@@ -540,6 +870,16 @@
         "nl": "Opeens ging het licht uit.",
         "en": "Suddenly the light went out."
       },
+      "more": [
+        {
+          "nl": "Opeens begon het te regenen.",
+          "en": "Suddenly it started to rain."
+        },
+        {
+          "nl": "Opeens stond er een agent achter ons.",
+          "en": "Suddenly there was a police officer behind us."
+        }
+      ],
       "fa": "ناگهان",
       "id": "l-opeens"
     },
@@ -551,6 +891,16 @@
         "nl": "De agent was verbaasd.",
         "en": "The officer was surprised."
       },
+      "more": [
+        {
+          "nl": "Hij was verbaasd dat ik er was.",
+          "en": "He was surprised that I was there."
+        },
+        {
+          "nl": "Ze keek verbaasd naar de lege fietsenstalling.",
+          "en": "She looked in surprise at the empty bike shed."
+        }
+      ],
       "fa": "متعجب",
       "id": "l-verbaasd"
     },
@@ -562,6 +912,16 @@
         "nl": "We waren enorm opgelucht.",
         "en": "We were enormously relieved."
       },
+      "more": [
+        {
+          "nl": "Toen de deur eindelijk openging, waren we zo opgelucht.",
+          "en": "When the door finally opened, we were so relieved."
+        },
+        {
+          "nl": "Iedereen was opgelucht.",
+          "en": "Everyone was relieved."
+        }
+      ],
       "fa": "خیالم راحت شد",
       "id": "l-opgelucht"
     },
@@ -573,6 +933,16 @@
         "nl": "Het was zo: we kwamen terug van een feestje.",
         "en": "It was like this: we were coming back from a party."
       },
+      "more": [
+        {
+          "nl": "Het was zo: ik liep naar huis en toen viel ik.",
+          "en": "It was like this: I was walking home and then I fell."
+        },
+        {
+          "nl": "Wat was er gebeurd? Het was zo.",
+          "en": "What had happened? It was like this."
+        }
+      ],
       "id": "l-het-was-zo"
     },
     {
@@ -583,6 +953,16 @@
         "nl": "Wat is er aan de hand?",
         "en": "What is going on?"
       },
+      "more": [
+        {
+          "nl": "Er is niets aan de hand.",
+          "en": "Nothing is wrong."
+        },
+        {
+          "nl": "Hij wist meteen dat er iets aan de hand was.",
+          "en": "He knew right away that something was wrong."
+        }
+      ],
       "fa": "چه خبر است",
       "id": "l-aan-de-hand"
     },
@@ -594,6 +974,16 @@
         "nl": "De deur was op slot.",
         "en": "The door was locked."
       },
+      "more": [
+        {
+          "nl": "Zit de deur op slot?",
+          "en": "Is the door locked?"
+        },
+        {
+          "nl": "Zet je fiets altijd op slot.",
+          "en": "Always lock your bike."
+        }
+      ],
       "fa": "قفل",
       "id": "l-op-slot"
     },
@@ -605,6 +995,16 @@
         "nl": "Echt niet te geloven!",
         "en": "Really unbelievable!"
       },
+      "more": [
+        {
+          "nl": "Niet te geloven, hij heeft het gehaald!",
+          "en": "Unbelievable, he made it!"
+        },
+        {
+          "nl": "Het is niet te geloven hoe druk het was.",
+          "en": "It is unbelievable how busy it was."
+        }
+      ],
       "id": "l-niet-te-geloven"
     }
   ],

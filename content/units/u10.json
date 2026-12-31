@@ -48,6 +48,16 @@
         "nl": "De trein naar Amsterdam vertrekt van spoor vijf.",
         "en": "The train to Amsterdam leaves from track five."
       },
+      "more": [
+        {
+          "nl": "De trein is vertrokken.",
+          "en": "The train has left."
+        },
+        {
+          "nl": "De trein is uitgevallen.",
+          "en": "The train has been cancelled."
+        }
+      ],
       "plural": "treinen",
       "fa": "قطار"
     },
@@ -61,6 +71,16 @@
         "nl": "Onze trein staat op spoor twee.",
         "en": "Our train is at track two."
       },
+      "more": [
+        {
+          "nl": "Er is een boom op het spoor gevallen.",
+          "en": "A tree has fallen on the track."
+        },
+        {
+          "nl": "Van spoor vier. Hebt u al ingecheckt?",
+          "en": "Track four. Have you tapped in?"
+        }
+      ],
       "plural": "sporen"
     },
     {
@@ -73,6 +93,16 @@
         "nl": "Er staan veel mensen op het perron.",
         "en": "There are many people on the platform."
       },
+      "more": [
+        {
+          "nl": "De trein vertrekt van perron vijf.",
+          "en": "The train leaves from platform five."
+        },
+        {
+          "nl": "Ik wacht op het perron.",
+          "en": "I am waiting on the platform."
+        }
+      ],
       "plural": "perrons",
       "fa": "سکو"
     },
@@ -86,6 +116,16 @@
         "nl": "Ik ben met de tram gekomen.",
         "en": "I came by tram."
       },
+      "more": [
+        {
+          "nl": "Welke tram gaat naar het centrum?",
+          "en": "Which tram goes to the centre?"
+        },
+        {
+          "nl": "De tram zit vol.",
+          "en": "The tram is full."
+        }
+      ],
       "plural": "trams"
     },
     {
@@ -98,6 +138,16 @@
         "nl": "Mijn ov-chipkaart is leeg.",
         "en": "My transport card is empty."
       },
+      "more": [
+        {
+          "nl": "Ik ben mijn ov-chipkaart kwijt.",
+          "en": "I have lost my public transport card."
+        },
+        {
+          "nl": "Houd je ov-chipkaart bij de paal.",
+          "en": "Hold your card against the post."
+        }
+      ],
       "plural": "ov-chipkaarten",
       "note": "ov = openbaar vervoer (public transport)."
     },
@@ -111,6 +161,16 @@
         "nl": "Ik heb een kaartje bij de automaat gekocht.",
         "en": "I bought a ticket at the machine."
       },
+      "more": [
+        {
+          "nl": "De conducteur heeft de kaartjes gecontroleerd.",
+          "en": "The conductor checked the tickets."
+        },
+        {
+          "nl": "Waar kan ik een kaartje kopen?",
+          "en": "Where can I buy a ticket?"
+        }
+      ],
       "plural": "kaartjes",
       "fa": "بلیت"
     },
@@ -124,6 +184,16 @@
         "nl": "Er staat niet genoeg saldo op mijn kaart.",
         "en": "There is not enough balance on my card."
       },
+      "more": [
+        {
+          "nl": "Je saldo is te laag.",
+          "en": "Your balance is too low."
+        },
+        {
+          "nl": "Ik heb niet genoeg saldo.",
+          "en": "I do not have enough balance."
+        }
+      ],
       "plural": "saldo's"
     },
     {
@@ -136,6 +206,16 @@
         "nl": "De automaat is kapot.",
         "en": "The machine is broken."
       },
+      "more": [
+        {
+          "nl": "Ik heb een kaartje bij de automaat gekocht.",
+          "en": "I bought a ticket at the machine."
+        },
+        {
+          "nl": "De automaat neemt geen contant geld.",
+          "en": "The machine does not take cash."
+        }
+      ],
       "plural": "automaten"
     },
     {
@@ -148,6 +228,16 @@
         "nl": "De trein heeft tien minuten vertraging.",
         "en": "The train is ten minutes late."
       },
+      "more": [
+        {
+          "nl": "Fijn. Kan ik geld terugkrijgen voor de vertraging?",
+          "en": "Good. Can I get money back for the delay?"
+        },
+        {
+          "nl": "Bij dertig minuten vertraging of meer wel. Dat kunt u online aanvragen.",
+          "en": "For a delay of thirty minutes or more, yes. You can apply for it online."
+        }
+      ],
       "plural": "vertragingen",
       "fa": "تأخیر"
     },
@@ -161,6 +251,16 @@
         "nl": "Door een storing rijden er geen treinen.",
         "en": "Because of a disruption no trains are running."
       },
+      "more": [
+        {
+          "nl": "Er is een storing bij Utrecht.",
+          "en": "There is a disruption near Utrecht."
+        },
+        {
+          "nl": "Hoe lang duurt de storing nog?",
+          "en": "How much longer will the disruption last?"
+        }
+      ],
       "plural": "storingen",
       "fa": "خرابی"
     },
@@ -174,6 +274,16 @@
         "nl": "De conducteur heeft mijn kaart gecontroleerd.",
         "en": "The conductor checked my card."
       },
+      "more": [
+        {
+          "nl": "Ze heeft de conducteur niet gezien.",
+          "en": "She did not see the conductor."
+        },
+        {
+          "nl": "De conducteur heeft de kaartjes gecontroleerd.",
+          "en": "The conductor checked the tickets."
+        }
+      ],
       "plural": "conducteurs"
     },
     {
@@ -186,6 +296,16 @@
         "nl": "De chauffeur heeft even gewacht.",
         "en": "The driver waited a moment."
       },
+      "more": [
+        {
+          "nl": "Vraag het aan de chauffeur.",
+          "en": "Ask the driver."
+        },
+        {
+          "nl": "De chauffeur wachtte op mij.",
+          "en": "The driver waited for me."
+        }
+      ],
       "plural": "chauffeurs",
       "fa": "راننده"
     },
@@ -199,6 +319,16 @@
         "nl": "Alle reizigers zijn uitgestapt.",
         "en": "All passengers got off."
       },
+      "more": [
+        {
+          "nl": "De reizigers moesten lang wachten.",
+          "en": "The passengers had to wait a long time."
+        },
+        {
+          "nl": "Een reiziger heeft zijn tas vergeten.",
+          "en": "A passenger forgot his bag."
+        }
+      ],
       "plural": "reizigers",
       "fa": "مسافر"
     },
@@ -212,6 +342,16 @@
         "nl": "Neem de trein in de richting van Den Haag.",
         "en": "Take the train towards The Hague."
       },
+      "more": [
+        {
+          "nl": "Is dit de trein richting Den Haag?",
+          "en": "Is this the train towards The Hague?"
+        },
+        {
+          "nl": "U moet de andere richting op.",
+          "en": "You need to go the other direction."
+        }
+      ],
       "plural": "richtingen",
       "fa": "جهت"
     },
@@ -225,6 +365,16 @@
         "nl": "Ik heb de overstap in Amersfoort gemist.",
         "en": "I missed the change in Amersfoort."
       },
+      "more": [
+        {
+          "nl": "Ik heb vijf minuten voor de overstap.",
+          "en": "I have five minutes for the change."
+        },
+        {
+          "nl": "Het is een reis zonder overstap.",
+          "en": "It is a journey without a change."
+        }
+      ],
       "plural": "overstappen"
     },
     {
@@ -245,6 +395,16 @@
         "nl": "We zijn om negen uur aangekomen.",
         "en": "We arrived at nine."
       },
+      "more": [
+        {
+          "nl": "Hoe laat komt de trein aan?",
+          "en": "What time does the train arrive?"
+        },
+        {
+          "nl": "We zijn veilig aangekomen.",
+          "en": "We have arrived safely."
+        }
+      ],
       "fa": "رسیدن"
     },
     {
@@ -265,6 +425,16 @@
         "nl": "Ik ben in de verkeerde trein ingestapt.",
         "en": "I got on the wrong train."
       },
+      "more": [
+        {
+          "nl": "U kunt nu instappen.",
+          "en": "You can get on now."
+        },
+        {
+          "nl": "We stappen in Utrecht in.",
+          "en": "We get on in Utrecht."
+        }
+      ],
       "fa": "سوار شدن"
     },
     {
@@ -285,6 +455,16 @@
         "nl": "Zij is bij het centrum uitgestapt.",
         "en": "She got off at the centre."
       },
+      "more": [
+        {
+          "nl": "Alle reizigers zijn uitgestapt.",
+          "en": "All passengers got off."
+        },
+        {
+          "nl": "Ik stap bij de volgende halte uit.",
+          "en": "I am getting off at the next stop."
+        }
+      ],
       "fa": "پیاده شدن"
     },
     {
@@ -305,6 +485,16 @@
         "nl": "We zijn in Amersfoort overgestapt.",
         "en": "We changed at Amersfoort."
       },
+      "more": [
+        {
+          "nl": "Moet ik overstappen?",
+          "en": "Do I have to change?"
+        },
+        {
+          "nl": "Waar ben je overgestapt?",
+          "en": "Where did you change?"
+        }
+      ],
       "fa": "عوض کردن قطار"
     },
     {
@@ -324,7 +514,17 @@
       "example": {
         "nl": "Vergeet niet in te checken. Heb je ingecheckt?",
         "en": "Do not forget to tap in. Have you tapped in?"
-      }
+      },
+      "more": [
+        {
+          "nl": "Je moet eerst inchecken.",
+          "en": "You have to check in first."
+        },
+        {
+          "nl": "Van spoor vier. Hebt u al ingecheckt?",
+          "en": "Track four. Have you tapped in?"
+        }
+      ]
     },
     {
       "id": "l-uitchecken",
@@ -343,7 +543,17 @@
       "example": {
         "nl": "Ik heb niet uitgecheckt.",
         "en": "I did not tap out."
-      }
+      },
+      "more": [
+        {
+          "nl": "Vergeet niet uit te checken.",
+          "en": "Do not forget to check out."
+        },
+        {
+          "nl": "Heb je uitgecheckt?",
+          "en": "Have you checked out?"
+        }
+      ]
     },
     {
       "id": "l-opladen",
@@ -363,6 +573,16 @@
         "nl": "Ik heb mijn kaart opgeladen.",
         "en": "I topped up my card."
       },
+      "more": [
+        {
+          "nl": "U kunt hier uw kaart opladen.",
+          "en": "You can top up your card here."
+        },
+        {
+          "nl": "Waar kan ik mijn kaart opladen?",
+          "en": "Where can I top up my card?"
+        }
+      ],
       "fa": "شارژ کردن"
     },
     {
@@ -382,6 +602,16 @@
         "nl": "Vandaag rijden er minder treinen.",
         "en": "Fewer trains are running today."
       },
+      "more": [
+        {
+          "nl": "Door een storing rijden er geen treinen.",
+          "en": "Because of a disruption no trains are running."
+        },
+        {
+          "nl": "Rijdt deze bus ook op zondag?",
+          "en": "Does this bus run on Sundays too?"
+        }
+      ],
       "fa": "راندن"
     },
     {
@@ -401,6 +631,16 @@
         "nl": "Er is een boom op het spoor gevallen.",
         "en": "A tree has fallen on the track."
       },
+      "more": [
+        {
+          "nl": "Ik ben van mijn fiets gevallen.",
+          "en": "I fell off my bike."
+        },
+        {
+          "nl": "Pas op, je valt!",
+          "en": "Watch out, you will fall!"
+        }
+      ],
       "fa": "افتادن"
     },
     {
@@ -420,7 +660,17 @@
       "example": {
         "nl": "Mijn trein is uitgevallen.",
         "en": "My train has been cancelled."
-      }
+      },
+      "more": [
+        {
+          "nl": "De trein is uitgevallen.",
+          "en": "The train has been cancelled."
+        },
+        {
+          "nl": "Valt de bus vaak uit?",
+          "en": "Is the bus often cancelled?"
+        }
+      ]
     },
     {
       "id": "l-blijven",
@@ -439,6 +689,16 @@
         "nl": "Ik ben een uur op het station gebleven.",
         "en": "I stayed at the station for an hour."
       },
+      "more": [
+        {
+          "nl": "We zijn thuis gebleven.",
+          "en": "We stayed at home."
+        },
+        {
+          "nl": "Ze is de hele dag thuis gebleven.",
+          "en": "She stayed home all day."
+        }
+      ],
       "fa": "ماندن"
     },
     {
@@ -458,6 +718,16 @@
         "nl": "Wat is er gebeurd?",
         "en": "What happened?"
       },
+      "more": [
+        {
+          "nl": "Gelukkig is er niets gebeurd.",
+          "en": "Fortunately nothing happened."
+        },
+        {
+          "nl": "Er is iets raars gebeurd.",
+          "en": "Something strange has happened."
+        }
+      ],
       "fa": "اتفاق افتادن"
     },
     {
@@ -477,6 +747,16 @@
         "nl": "Ik ben mijn kaart vergeten.",
         "en": "I forgot my card."
       },
+      "more": [
+        {
+          "nl": "Vergeet niet in te checken. Heb je ingecheckt?",
+          "en": "Do not forget to tap in. Have you tapped in?"
+        },
+        {
+          "nl": "Vergeet niet in en uit te checken met dezelfde kaart.",
+          "en": "Don't forget to tap in and out with the same card."
+        }
+      ],
       "fa": "فراموش کردن"
     },
     {
@@ -488,6 +768,16 @@
         "nl": "Sorry, ik ben te laat.",
         "en": "Sorry, I am late."
       },
+      "more": [
+        {
+          "nl": "Sorry dat ik te laat ben.",
+          "en": "Sorry I am late."
+        },
+        {
+          "nl": "De bus kwam tien minuten te laat.",
+          "en": "The bus came ten minutes late."
+        }
+      ],
       "fa": "دیر"
     },
     {
@@ -499,6 +789,16 @@
         "nl": "Gelukkig was de bus op tijd.",
         "en": "Luckily the bus was on time."
       },
+      "more": [
+        {
+          "nl": "Zijn we nog op tijd?",
+          "en": "Are we still on time?"
+        },
+        {
+          "nl": "De trein vertrok precies op tijd.",
+          "en": "The train left exactly on time."
+        }
+      ],
       "fa": "به موقع"
     },
     {
@@ -510,6 +810,16 @@
         "nl": "Gelukkig is er niets gebeurd.",
         "en": "Fortunately nothing happened."
       },
+      "more": [
+        {
+          "nl": "Gelukkig was de bus op tijd.",
+          "en": "Luckily the bus was on time."
+        },
+        {
+          "nl": "Gelukkig kwam er snel een andere bus.",
+          "en": "Fortunately another bus came quickly."
+        }
+      ],
       "fa": "خوشبختانه"
     },
     {
@@ -522,6 +832,16 @@
         "nl": "De dienstregeling is in december veranderd.",
         "en": "The timetable changed in December."
       },
+      "more": [
+        {
+          "nl": "Kijk even op de dienstregeling.",
+          "en": "Have a look at the timetable."
+        },
+        {
+          "nl": "In het weekend is de dienstregeling anders.",
+          "en": "The timetable is different at the weekend."
+        }
+      ],
       "plural": "dienstregelingen"
     },
     {
@@ -534,6 +854,16 @@
         "nl": "Bij het loket kunt u vragen stellen.",
         "en": "You can ask questions at the counter."
       },
+      "more": [
+        {
+          "nl": "Het loket is al dicht.",
+          "en": "The ticket window is already closed."
+        },
+        {
+          "nl": "Bij het loket kunt u meer vragen.",
+          "en": "You can ask more at the counter."
+        }
+      ],
       "plural": "loketten",
       "fa": "باجه"
     },
@@ -547,6 +877,16 @@
         "nl": "In de spits is de trein heel vol.",
         "en": "In rush hour the train is very crowded."
       },
+      "more": [
+        {
+          "nl": "In de spits is de trein altijd vol.",
+          "en": "The train is always full in rush hour."
+        },
+        {
+          "nl": "Ik reis liever na de spits.",
+          "en": "I prefer to travel after rush hour."
+        }
+      ],
       "plural": "spitsen",
       "fa": "ساعت شلوغی"
     },
@@ -560,6 +900,16 @@
         "nl": "Met dit abonnement reis ik goedkoper.",
         "en": "With this subscription I travel more cheaply."
       },
+      "more": [
+        {
+          "nl": "Goedemiddag! Wilt u een proefles of meteen een abonnement?",
+          "en": "Good afternoon! Would you like a trial lesson or a subscription right away?"
+        },
+        {
+          "nl": "Een abonnement is goedkoper.",
+          "en": "A season ticket is cheaper."
+        }
+      ],
       "plural": "abonnementen",
       "fa": "اشتراک"
     },
@@ -573,6 +923,16 @@
         "nl": "Door de file was de bus laat.",
         "en": "The bus was late because of the traffic jam."
       },
+      "more": [
+        {
+          "nl": "We stonden een uur in de file.",
+          "en": "We were stuck in traffic for an hour."
+        },
+        {
+          "nl": "Er staat een lange file op de A2.",
+          "en": "There is a long traffic jam on the A2."
+        }
+      ],
       "plural": "files",
       "fa": "ترافیک"
     },
@@ -593,6 +953,16 @@
         "nl": "Ik heb veel met de trein gereisd.",
         "en": "I have travelled a lot by train."
       },
+      "more": [
+        {
+          "nl": "U kunt via Hilversum reizen.",
+          "en": "You can travel via Hilversum."
+        },
+        {
+          "nl": "Ik reis graag met de trein.",
+          "en": "I like travelling by train."
+        }
+      ],
       "fa": "سفر کردن"
     },
     {
@@ -612,6 +982,16 @@
         "nl": "De conducteur heeft de kaartjes gecontroleerd.",
         "en": "The conductor checked the tickets."
       },
+      "more": [
+        {
+          "nl": "De conducteur heeft mijn kaart gecontroleerd.",
+          "en": "The conductor checked my card."
+        },
+        {
+          "nl": "Controleer of je kaartje klopt.",
+          "en": "Check that your ticket is right."
+        }
+      ],
       "fa": "بازرسی کردن"
     }
   ],

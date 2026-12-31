@@ -20,6 +20,7 @@ import { Placement } from './screens/Placement';
 import { ProfilePicker } from './screens/ProfilePicker';
 import { Report } from './screens/Report';
 import { EveningRunner } from './screens/EveningRunner';
+import { Saved } from './screens/Saved';
 import { Settings } from './screens/Settings';
 import { Street } from './screens/Street';
 import { Trouble } from './screens/Trouble';
@@ -38,7 +39,7 @@ const NAV: { route: Route; label: string; /** On a phone, where five have to fit
 function navSection(r: Route): Route['name'] {
   if (r.name === 'session' || r.name === 'placement') return 'home';
   if (r.name === 'lesson') return 'units';
-  if (r.name === 'trouble') return 'words';
+  if (r.name === 'trouble' || r.name === 'saved') return 'words';
   return r.name;
 }
 
@@ -81,6 +82,8 @@ function Screen({ route, signedIn }: { route: Route; signedIn: boolean }) {
       return <Words />;
     case 'trouble':
       return <Trouble />;
+    case 'saved':
+      return <Saved />;
     case 'settings':
       return <Settings />;
   }
@@ -138,8 +141,10 @@ export function Shell({ service, profileId, storage, welcome, onSwitch, onSignIn
     return () => window.removeEventListener('popstate', onPop);
   }, [profileId]);
 
+  const starred = useMemo(() => new Set(Object.keys(st?.starred ?? {})), [st]);
+
   if (!st) return <p>Loading…</p>;
-  const ctx: AppCtx = { service, learning, adapters, keys, reloadAdapters, profileId, showPersian: st.settings.showPersianNotes, go, notice, ...(onSignIn && { onSignIn }) };
+  const ctx: AppCtx = { service, learning, adapters, keys, reloadAdapters, profileId, showPersian: st.settings.showPersianNotes, starred, go, notice, ...(onSignIn && { onSignIn }) };
   const section = navSection(route);
 
   return (

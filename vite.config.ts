@@ -6,7 +6,7 @@ export default defineConfig({
   build: {
     // The course is most of the download and rarely changes, so app updates leave it cached.
     chunkSizeWarningLimit: 2000,
-    rollupOptions: { output: { manualChunks: (id) => (id.includes('/content/units/') ? 'course' : undefined) } },
+    rollupOptions: { output: { manualChunks: (id) => (/\/content\/(units\/|phrases\.json)/.test(id) ? 'course' : undefined) } },
   },
   test: {
     globals: true,
