@@ -4,7 +4,7 @@ Samen plays recordings that ship with the app (`public/audio`), made once with E
 audio, with no key and no waiting. Lines without a recording, such as free conversation with Claude, use the voice chosen in
 Settings, or the best Dutch voice the browser has.
 
-Until the recordings are made, `public/audio/manifest.json` is empty and everything uses the browser voice. Microsoft
+Recorded so far (2026-12-31): the first five lessons, without the extra example sentences. The rest uses the browser voice. Microsoft
 Edge offers natural online voices; Chrome usually has only older ones.
 
 ## What it costs

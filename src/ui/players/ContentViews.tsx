@@ -110,13 +110,13 @@ export function DialogueView({ d, scene, saved, onKeep, onDone }: { d: Dialogue;
   const [start] = useState(() => Date.now());
   const [showEn, setShowEn] = useState(false);
   const [playing, setPlaying] = useState(false);
-  // The ears go first, where there is a voice.
-  const [hidden, setHidden] = useState(() => adapters.tts.available());
   /** The line being spoken. */
   const [at, setAt] = useState<number | null>(null);
   const [problem, setProblem] = useState<string | null>(null);
   const [stage, setStage] = useState<'read' | 'questions'>(saved?.questions ? 'questions' : 'read');
   const voiceOf = (name: string) => d.speakers.find((s) => s.name === name)?.voice ?? 'female';
+  // The ears go first, where there is a voice.
+  const [hidden, setHidden] = useState(() => d.lines.every((l) => adapters.tts.available({ text: l.nl, voice: voiceOf(l.speaker), speaker: l.speaker })));
   // Changes when something else takes over: a single line, or leaving the screen.
   const run = useRef(0);
   const tts = adapters.tts;

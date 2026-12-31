@@ -26,7 +26,7 @@ export const useSpeaking = (): Speaking | null => useSyncExternalStore(watch, ()
 export function withMouths(tts: TtsAdapter): TtsAdapter {
   return {
     name: tts.name,
-    available: () => tts.available(),
+    available: (line) => tts.available(line),
     async speak(text: string, opts: SpeakOptions = {}) {
       let mine: Speaking | null = null;
       try {

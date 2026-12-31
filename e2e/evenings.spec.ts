@@ -37,7 +37,17 @@ test(`${NIGHTS} evenings in a row, laptop and phone in turn, with one account`, 
   const laptop = await device(browser, p);
   const phone = await device(browser, p, true);
   const first = new Date().setHours(19, 0, 0, 0);
-  for (const d of [laptop, phone]) await d.page.clock.install({ time: first });
+  for (const d of [laptop, phone]) {
+    await d.page.clock.install({ time: first });
+    // Sound plays in real time, whatever the clock of the page says: here a recording takes three seconds on that clock.
+    await d.page.addInitScript(() => {
+      HTMLMediaElement.prototype.play = function () {
+        this.dispatchEvent(new Event('playing'));
+        setTimeout(() => this.dispatchEvent(new Event('ended')), 3000);
+        return Promise.resolve();
+      };
+    });
+  }
   await laptop.page.goto(`/#join=${p.owner}`);
   await makeAccount(laptop.page, 'ali');
   await laptop.page.getByLabel('Your name').fill('Ali');
