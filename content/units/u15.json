@@ -55,6 +55,16 @@
         "nl": "De buren klagen over het lawaai.",
         "en": "The neighbours complain about the noise."
       },
+      "more": [
+        {
+          "nl": "Hij klaagt altijd over het eten.",
+          "en": "He always complains about the food."
+        },
+        {
+          "nl": "Ik wil niet klagen, maar het is koud.",
+          "en": "I do not want to complain, but it is cold."
+        }
+      ],
       "id": "l-klagen"
     },
     {
@@ -66,6 +76,16 @@
         "nl": "Ik bel de klantenservice.",
         "en": "I’m calling customer service."
       },
+      "more": [
+        {
+          "nl": "Uw vaatwasser is kapot. Waarom belt u de klantenservice?",
+          "en": "Your dishwasher is broken. Why are you calling customer service?"
+        },
+        {
+          "nl": "Goedemiddag, klantenservice, met Lisa. Waarmee kan ik u helpen?",
+          "en": "Good afternoon, customer service, Lisa speaking. How can I help you?"
+        }
+      ],
       "id": "l-klantenservice"
     },
     {
@@ -79,6 +99,16 @@
         "nl": "De medewerker was heel vriendelijk.",
         "en": "The staff member was very friendly."
       },
+      "more": [
+        {
+          "nl": "U wordt door een medewerker geholpen.",
+          "en": "You will be helped by a member of staff."
+        },
+        {
+          "nl": "Ik wil graag een medewerker spreken.",
+          "en": "I would like to speak to a member of staff."
+        }
+      ],
       "id": "l-medewerker"
     },
     {
@@ -92,6 +122,16 @@
         "nl": "Mijn bestelling is niet aangekomen.",
         "en": "My order has not arrived."
       },
+      "more": [
+        {
+          "nl": "Ik bel omdat mijn bestelling beschadigd is.",
+          "en": "I’m calling because my order is damaged."
+        },
+        {
+          "nl": "Goedemiddag, met Ali. Ik bel omdat ik een klacht heb over mijn bestelling.",
+          "en": "Good afternoon, this is Ali. I’m calling because I have a complaint about my order."
+        }
+      ],
       "id": "l-bestelling"
     },
     {
@@ -104,6 +144,16 @@
         "nl": "Wat is uw bestelnummer?",
         "en": "What is your order number?"
       },
+      "more": [
+        {
+          "nl": "Wat vervelend. Mag ik uw bestelnummer?",
+          "en": "I’m sorry to hear that. May I have your order number?"
+        },
+        {
+          "nl": "Heeft u het bestelnummer bij de hand?",
+          "en": "Do you have the order number at hand?"
+        }
+      ],
       "id": "l-bestelnummer"
     },
     {
@@ -116,6 +166,16 @@
         "nl": "De bezorging is gratis.",
         "en": "Delivery is free."
       },
+      "more": [
+        {
+          "nl": "De bezorging duurt drie dagen.",
+          "en": "Delivery takes three days."
+        },
+        {
+          "nl": "De bezorging is gratis boven vijftig euro.",
+          "en": "Delivery is free over fifty euros."
+        }
+      ],
       "id": "l-bezorging"
     },
     {
@@ -128,6 +188,16 @@
         "nl": "De bezorger belde niet aan.",
         "en": "The delivery person did not ring the bell."
       },
+      "more": [
+        {
+          "nl": "De bezorger is niet gekomen.",
+          "en": "The delivery person has not come."
+        },
+        {
+          "nl": "Zaterdag kan ook. De bezorgers nemen de oude dan meteen mee.",
+          "en": "Saturday is possible too. The delivery people will take the old one along."
+        }
+      ],
       "id": "l-bezorger"
     },
     {
@@ -141,6 +211,16 @@
         "nl": "De wasmachine doet het niet.",
         "en": "The washing machine doesn’t work."
       },
+      "more": [
+        {
+          "nl": "Dank u. Ik zie een wasmachine. Wat is er precies gebeurd?",
+          "en": "Thank you. I see a washing machine. What exactly happened?"
+        },
+        {
+          "nl": "De wasmachine lekt.",
+          "en": "The washing machine is leaking."
+        }
+      ],
       "id": "l-wasmachine"
     },
     {
@@ -153,6 +233,16 @@
         "nl": "Er zit een grote deuk in de zijkant.",
         "en": "There is a big dent in the side."
       },
+      "more": [
+        {
+          "nl": "Mijn auto heeft een deuk.",
+          "en": "My car has a dent."
+        },
+        {
+          "nl": "Er zit een deuk in de deur.",
+          "en": "There is a dent in the door."
+        }
+      ],
       "id": "l-deuk"
     },
     {
@@ -165,6 +255,16 @@
         "nl": "Ik zie een kras op de deur.",
         "en": "I see a scratch on the door."
       },
+      "more": [
+        {
+          "nl": "Er zit een kras op de deur.",
+          "en": "There is a scratch on the door."
+        },
+        {
+          "nl": "Er zit een kras op het scherm.",
+          "en": "There is a scratch on the screen."
+        }
+      ],
       "id": "l-kras"
     },
     {
@@ -178,6 +278,16 @@
         "nl": "Wie betaalt de schade?",
         "en": "Who pays for the damage?"
       },
+      "more": [
+        {
+          "nl": "Ach, wat vervelend. Is er veel schade?",
+          "en": "Oh, how annoying. Is there much damage?"
+        },
+        {
+          "nl": "Ik wil de schade melden.",
+          "en": "I want to report the damage."
+        }
+      ],
       "id": "l-schade"
     },
     {
@@ -189,6 +299,16 @@
         "nl": "Het pakket was beschadigd.",
         "en": "The parcel was damaged."
       },
+      "more": [
+        {
+          "nl": "Ik bel omdat mijn bestelling beschadigd is.",
+          "en": "I’m calling because my order is damaged."
+        },
+        {
+          "nl": "De deur is beschadigd, dus ik wil een nieuwe.",
+          "en": "The door is damaged, so I want a new one."
+        }
+      ],
       "id": "l-beschadigd"
     },
     {
@@ -202,6 +322,16 @@
         "nl": "We zoeken samen een oplossing.",
         "en": "We’ll look for a solution together."
       },
+      "more": [
+        {
+          "nl": "Ik wil zo snel mogelijk een oplossing.",
+          "en": "I want a solution as soon as possible."
+        },
+        {
+          "nl": "Dat is een goede oplossing.",
+          "en": "That is a good solution."
+        }
+      ],
       "id": "l-oplossing"
     },
     {
@@ -222,6 +352,16 @@
         "nl": "Kunt u dit oplossen?",
         "en": "Can you solve this?"
       },
+      "more": [
+        {
+          "nl": "Het probleem is opgelost.",
+          "en": "The problem has been solved."
+        },
+        {
+          "nl": "Hoe gaan we dit oplossen?",
+          "en": "How are we going to solve this?"
+        }
+      ],
       "id": "l-oplossen"
     },
     {
@@ -240,6 +380,16 @@
         "nl": "Ik ga het voor u regelen.",
         "en": "I will arrange it for you."
       },
+      "more": [
+        {
+          "nl": "Dan is alles geregeld.",
+          "en": "Then everything is sorted."
+        },
+        {
+          "nl": "Kunt u dat voor mij regelen?",
+          "en": "Can you arrange that for me?"
+        }
+      ],
       "id": "l-regelen"
     },
     {
@@ -259,6 +409,16 @@
         "nl": "Ze vervangen het apparaat.",
         "en": "They are replacing the appliance."
       },
+      "more": [
+        {
+          "nl": "Wij vervangen het kapotte onderdeel.",
+          "en": "We will replace the broken part."
+        },
+        {
+          "nl": "De batterij moet vervangen worden.",
+          "en": "The battery has to be replaced."
+        }
+      ],
       "id": "l-vervangen"
     },
     {
@@ -278,6 +438,16 @@
         "nl": "De monteur repareert de machine.",
         "en": "The mechanic repairs the machine."
       },
+      "more": [
+        {
+          "nl": "Kan mijn fiets gerepareerd worden?",
+          "en": "Can my bike be repaired?"
+        },
+        {
+          "nl": "Hij repareert oude radio's.",
+          "en": "He repairs old radios."
+        }
+      ],
       "id": "l-repareren"
     },
     {
@@ -290,6 +460,16 @@
         "nl": "De monteur komt tussen acht en twaalf.",
         "en": "The mechanic comes between eight and twelve."
       },
+      "more": [
+        {
+          "nl": "De monteur repareert de machine.",
+          "en": "The mechanic repairs the machine."
+        },
+        {
+          "nl": "Ik heb een week op de monteur gewacht.",
+          "en": "I waited a week for the mechanic."
+        }
+      ],
       "id": "l-monteur"
     },
     {
@@ -309,6 +489,16 @@
         "nl": "U had beloofd om te bellen.",
         "en": "You had promised to call."
       },
+      "more": [
+        {
+          "nl": "U heeft het mij beloofd.",
+          "en": "You promised me."
+        },
+        {
+          "nl": "Ik beloof dat ik u morgen bel.",
+          "en": "I promise I will call you tomorrow."
+        }
+      ],
       "id": "l-beloven"
     },
     {
@@ -328,6 +518,16 @@
         "nl": "Ze betalen het geld terug.",
         "en": "They refund the money."
       },
+      "more": [
+        {
+          "nl": "Ze gaan het geld terugbetalen.",
+          "en": "They are going to refund the money."
+        },
+        {
+          "nl": "Het bedrag wordt binnen een week terugbetaald.",
+          "en": "The amount will be refunded within a week."
+        }
+      ],
       "id": "l-terugbetalen"
     },
     {
@@ -341,6 +541,16 @@
         "nl": "Ik wil graag een vergoeding.",
         "en": "I would like compensation."
       },
+      "more": [
+        {
+          "nl": "Fijn. En krijg ik ook een vergoeding? Ik heb een dag vrij genomen.",
+          "en": "Great. And do I also get compensation? I took a day off."
+        },
+        {
+          "nl": "Ik wil graag een vergoeding voor de schade.",
+          "en": "I would like compensation for the damage."
+        }
+      ],
       "id": "l-vergoeding"
     },
     {
@@ -353,6 +563,16 @@
         "nl": "Wat een lawaai!",
         "en": "What a racket!"
       },
+      "more": [
+        {
+          "nl": "De buren klagen over het lawaai.",
+          "en": "The neighbours complain about the noise."
+        },
+        {
+          "nl": "De buren maken veel lawaai.",
+          "en": "The neighbours make a lot of noise."
+        }
+      ],
       "id": "l-lawaai"
     },
     {
@@ -364,6 +584,16 @@
         "nl": "We hebben overlast van de muziek.",
         "en": "We are bothered by the music."
       },
+      "more": [
+        {
+          "nl": "We hebben overlast van het verkeer.",
+          "en": "The traffic is a nuisance to us."
+        },
+        {
+          "nl": "Sorry voor de overlast.",
+          "en": "Sorry for the inconvenience."
+        }
+      ],
       "id": "l-overlast"
     },
     {
@@ -375,6 +605,16 @@
         "nl": "Ik ben ontevreden over de service.",
         "en": "I am dissatisfied with the service."
       },
+      "more": [
+        {
+          "nl": "Waarom ben je wel eens ontevreden over een winkel?",
+          "en": "Why are you sometimes dissatisfied with a shop?"
+        },
+        {
+          "nl": "Ik ben ontevreden over de bezorging.",
+          "en": "I am dissatisfied with the delivery."
+        }
+      ],
       "id": "l-ontevreden"
     },
     {
@@ -385,6 +625,16 @@
         "nl": "Wat vervelend voor u.",
         "en": "How annoying for you."
       },
+      "more": [
+        {
+          "nl": "Wat vervelend. Mag ik uw bestelnummer?",
+          "en": "I’m sorry to hear that. May I have your order number?"
+        },
+        {
+          "nl": "Wat vervelend, want u wacht al zo lang.",
+          "en": "How annoying, because you have been waiting so long."
+        }
+      ],
       "id": "l-vervelend"
     },
     {
@@ -395,6 +645,16 @@
         "nl": "Ik kan niet, ik moet namelijk werken.",
         "en": "I can’t; I have to work, you see."
       },
+      "more": [
+        {
+          "nl": "Ik kan niet komen, ik ben namelijk ziek.",
+          "en": "I cannot come; I am ill, you see."
+        },
+        {
+          "nl": "We zijn laat, de trein viel namelijk uit.",
+          "en": "We are late; the train was cancelled, you see."
+        }
+      ],
       "id": "l-namelijk"
     },
     {
@@ -406,6 +666,16 @@
         "nl": "Het is kapot, daarom bel ik.",
         "en": "It is broken, that is why I’m calling."
       },
+      "more": [
+        {
+          "nl": "Ik ben ziek, daarom blijf ik thuis.",
+          "en": "I am ill, that is why I am staying home."
+        },
+        {
+          "nl": "De machine is kapot, daarom bel ik.",
+          "en": "The machine is broken, that is why I’m calling."
+        }
+      ],
       "id": "l-daarom"
     },
     {
@@ -417,6 +687,16 @@
         "nl": "Ik bel omdat de machine kapot is.",
         "en": "I’m calling because the machine is broken."
       },
+      "more": [
+        {
+          "nl": "Ik bel omdat ik een klacht heb.",
+          "en": "I am calling because I have a complaint."
+        },
+        {
+          "nl": "Hij blijft thuis omdat hij ziek is.",
+          "en": "He is staying home because he is ill."
+        }
+      ],
       "id": "l-omdat"
     },
     {
@@ -427,6 +707,16 @@
         "nl": "Ik bel, want de machine is kapot.",
         "en": "I’m calling, for the machine is broken."
       },
+      "more": [
+        {
+          "nl": "Ik neem de bus, want het regent.",
+          "en": "I am taking the bus because it is raining."
+        },
+        {
+          "nl": "Zij is blij, want ze heeft vakantie.",
+          "en": "She is happy because she is on holiday."
+        }
+      ],
       "id": "l-want"
     },
     {
@@ -438,6 +728,16 @@
         "nl": "Het is laat, dus ik bel morgen.",
         "en": "It is late, so I’ll call tomorrow."
       },
+      "more": [
+        {
+          "nl": "Het is kapot, dus ik wil een nieuwe.",
+          "en": "It is broken, so I want a new one."
+        },
+        {
+          "nl": "Ik was moe, dus ik ging naar bed.",
+          "en": "I was tired, so I went to bed."
+        }
+      ],
       "id": "l-dus"
     },
     {
@@ -448,7 +748,17 @@
       "example": {
         "nl": "Ik ben niet tevreden.",
         "en": "I am not satisfied."
-      }
+      },
+      "more": [
+        {
+          "nl": "Ik ben niet tevreden met dit antwoord.",
+          "en": "I am not satisfied with this answer."
+        },
+        {
+          "nl": "Bent u niet tevreden?",
+          "en": "Are you not satisfied?"
+        }
+      ]
     },
     {
       "id": "l-zo-snel-mogelijk",
@@ -458,7 +768,17 @@
       "example": {
         "nl": "Ik wil zo snel mogelijk een oplossing.",
         "en": "I want a solution as soon as possible."
-      }
+      },
+      "more": [
+        {
+          "nl": "Bel mij zo snel mogelijk terug.",
+          "en": "Call me back as soon as possible."
+        },
+        {
+          "nl": "We lossen het zo snel mogelijk op.",
+          "en": "We will solve it as soon as possible."
+        }
+      ]
     },
     {
       "lemma": "factuur",
@@ -470,6 +790,16 @@
         "nl": "De factuur zit in de bijlage.",
         "en": "The invoice is attached."
       },
+      "more": [
+        {
+          "nl": "Kunt u mij de factuur mailen?",
+          "en": "Can you email me the invoice?"
+        },
+        {
+          "nl": "De factuur klopt niet.",
+          "en": "The invoice is not right."
+        }
+      ],
       "id": "l-factuur"
     },
     {
@@ -483,6 +813,16 @@
         "nl": "Ik wacht op uw reactie.",
         "en": "I await your response."
       },
+      "more": [
+        {
+          "nl": "Ik wacht nog op een reactie.",
+          "en": "I am still waiting for a response."
+        },
+        {
+          "nl": "Dank u voor uw snelle reactie.",
+          "en": "Thank you for your quick response."
+        }
+      ],
       "id": "l-reactie"
     },
     {
@@ -493,6 +833,16 @@
         "nl": "Uw klacht is terecht.",
         "en": "Your complaint is justified."
       },
+      "more": [
+        {
+          "nl": "Helemaal terecht. De nieuwe machine kunnen we vrijdag bezorgen.",
+          "en": "Completely fair. We can deliver the new machine on Friday."
+        },
+        {
+          "nl": "Dat is een terechte klacht.",
+          "en": "That is a justified complaint."
+        }
+      ],
       "id": "l-terecht"
     },
     {
@@ -504,6 +854,16 @@
         "nl": "Eindelijk is het pakket er.",
         "en": "The parcel is finally here."
       },
+      "more": [
+        {
+          "nl": "Het pakket is er eindelijk!",
+          "en": "The parcel is finally here!"
+        },
+        {
+          "nl": "Eindelijk kreeg ik antwoord.",
+          "en": "I finally got an answer."
+        }
+      ],
       "id": "l-eindelijk"
     }
   ],

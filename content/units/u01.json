@@ -49,7 +49,17 @@
    "example": {
     "nl": "Mijn naam is Negar.",
     "en": "My name is Negar."
-   }
+   },
+   "more": [
+    {
+     "nl": "Mijn naam is Ali en ik kom uit Iran.",
+     "en": "My name is Ali and I come from Iran."
+    },
+    {
+     "nl": "Wat is uw naam?",
+     "en": "What is your name?"
+    }
+   ]
   },
   {
    "id": "l-voornaam",
@@ -62,7 +72,17 @@
    "example": {
     "nl": "Wat is uw voornaam?",
     "en": "What is your first name?"
-   }
+   },
+   "more": [
+    {
+     "nl": "Haar voornaam is Negar.",
+     "en": "Her first name is Negar."
+    },
+    {
+     "nl": "Hoe schrijf je je voornaam?",
+     "en": "How do you write your first name?"
+    }
+   ]
   },
   {
    "id": "l-achternaam",
@@ -75,7 +95,17 @@
    "example": {
     "nl": "Kunt u uw achternaam spellen?",
     "en": "Can you spell your surname?"
-   }
+   },
+   "more": [
+    {
+     "nl": "Mijn achternaam is Ahmadi.",
+     "en": "My surname is Ahmadi."
+    },
+    {
+     "nl": "Wat is je achternaam?",
+     "en": "What is your surname?"
+    }
+   ]
   },
   {
    "id": "l-buurman",
@@ -89,6 +119,16 @@
     "nl": "Onze buurman heet Peter.",
     "en": "Our neighbour is called Peter."
    },
+   "more": [
+    {
+     "nl": "Onze buurman heet Henk.",
+     "en": "Our neighbour is called Henk."
+    },
+    {
+     "nl": "De buurman heeft een hond.",
+     "en": "The neighbour has a dog."
+    }
+   ],
    "note": "The plural \"buren\" means neighbours in general."
   },
   {
@@ -102,7 +142,17 @@
    "example": {
     "nl": "Marieke is onze buurvrouw.",
     "en": "Marieke is our neighbour."
-   }
+   },
+   "more": [
+    {
+     "nl": "Mijn buurvrouw heet Marieke.",
+     "en": "My neighbour is called Marieke."
+    },
+    {
+     "nl": "Onze buurvrouw is heel aardig.",
+     "en": "Our neighbour is very kind."
+    }
+   ]
   },
   {
    "id": "l-adres",
@@ -115,7 +165,17 @@
    "example": {
     "nl": "Wat is jullie adres?",
     "en": "What is your address?"
-   }
+   },
+   "more": [
+    {
+     "nl": "Wat is uw adres?",
+     "en": "What is your address?"
+    },
+    {
+     "nl": "Dit is ons nieuwe adres.",
+     "en": "This is our new address."
+    }
+   ]
   },
   {
    "id": "l-huisnummer",
@@ -128,7 +188,17 @@
    "example": {
     "nl": "Ons huisnummer is twaalf.",
     "en": "Our house number is twelve."
-   }
+   },
+   "more": [
+    {
+     "nl": "Wat is het huisnummer?",
+     "en": "What is the house number?"
+    },
+    {
+     "nl": "Het huisnummer staat naast de deur.",
+     "en": "The house number is next to the door."
+    }
+   ]
   },
   {
    "id": "l-telefoonnummer",
@@ -141,7 +211,17 @@
    "example": {
     "nl": "Mag ik je telefoonnummer?",
     "en": "May I have your phone number?"
-   }
+   },
+   "more": [
+    {
+     "nl": "Ik heb een nieuw telefoonnummer.",
+     "en": "I have a new phone number."
+    },
+    {
+     "nl": "Schrijf je telefoonnummer hier op.",
+     "en": "Write your phone number here."
+    }
+   ]
   },
   {
    "id": "l-beroep",
@@ -154,7 +234,17 @@
    "example": {
     "nl": "Wat is uw beroep?",
     "en": "What is your profession?"
-   }
+   },
+   "more": [
+    {
+     "nl": "Leraar is een mooi beroep.",
+     "en": "Teacher is a nice profession."
+    },
+    {
+     "nl": "Zij houdt van haar beroep.",
+     "en": "She loves her profession."
+    }
+   ]
   },
   {
    "id": "l-baan",
@@ -167,7 +257,17 @@
    "example": {
     "nl": "Daan heeft een leuke baan.",
     "en": "Daan has a nice job."
-   }
+   },
+   "more": [
+    {
+     "nl": "Negar heeft een drukke baan.",
+     "en": "Negar has a busy job."
+    },
+    {
+     "nl": "Ik zoek een baan.",
+     "en": "I am looking for a job."
+    }
+   ]
   },
   {
    "id": "l-ingenieur",
@@ -181,6 +281,16 @@
     "nl": "Ali is ingenieur.",
     "en": "Ali is an engineer."
    },
+   "more": [
+    {
+     "nl": "Ik ben ingenieur. Ik werk in Amersfoort.",
+     "en": "I am an engineer. I work in Amersfoort."
+    },
+    {
+     "nl": "Zij is ook ingenieur.",
+     "en": "She is an engineer too."
+    }
+   ],
    "note": "No article before a profession after zijn."
   },
   {
@@ -194,7 +304,17 @@
    "example": {
     "nl": "Mijn moeder is leraar.",
     "en": "My mother is a teacher."
-   }
+   },
+   "more": [
+    {
+     "nl": "De leraar praat langzaam.",
+     "en": "The teacher speaks slowly."
+    },
+    {
+     "nl": "Onze leraar is heel aardig.",
+     "en": "Our teacher is very kind."
+    }
+   ]
   },
   {
    "id": "l-verpleegkundige",
@@ -207,7 +327,17 @@
    "example": {
     "nl": "Mijn zus is verpleegkundige.",
     "en": "My sister is a nurse."
-   }
+   },
+   "more": [
+    {
+     "nl": "Nee, ik werk niet meer. Ik was verpleegkundige. Nu heb ik veel tijd.",
+     "en": "No, I no longer work. I was a nurse. Now I have a lot of time."
+    },
+    {
+     "nl": "De verpleegkundige werkt vannacht.",
+     "en": "The nurse is working tonight."
+    }
+   ]
   },
   {
    "id": "l-collega",
@@ -220,7 +350,17 @@
    "example": {
     "nl": "Daan is mijn collega.",
     "en": "Daan is my colleague."
-   }
+   },
+   "more": [
+    {
+     "nl": "Ik lunch met mijn collega.",
+     "en": "I have lunch with my colleague."
+    },
+    {
+     "nl": "Dit is mijn collega Tom.",
+     "en": "This is my colleague Tom."
+    }
+   ]
   },
   {
    "id": "l-cursus",
@@ -233,7 +373,17 @@
    "example": {
     "nl": "We doen een cursus Nederlands.",
     "en": "We are taking a Dutch course."
-   }
+   },
+   "more": [
+    {
+     "nl": "We doen samen een cursus.",
+     "en": "We are taking a course together."
+    },
+    {
+     "nl": "De cursus begint in september.",
+     "en": "The course starts in September."
+    }
+   ]
   },
   {
    "id": "l-hobby",
@@ -246,7 +396,17 @@
    "example": {
     "nl": "Mijn hobby is koken.",
     "en": "My hobby is cooking."
-   }
+   },
+   "more": [
+    {
+     "nl": "Wat is jouw hobby?",
+     "en": "What is your hobby?"
+    },
+    {
+     "nl": "Heb je veel hobby's?",
+     "en": "Do you have many hobbies?"
+    }
+   ]
   },
   {
    "id": "l-heten",
@@ -265,7 +425,17 @@
    "example": {
     "nl": "Hoe heet je?",
     "en": "What is your name?"
-   }
+   },
+   "more": [
+    {
+     "nl": "Mijn vrouw heet Negar.",
+     "en": "My wife is called Negar."
+    },
+    {
+     "nl": "Onze straat heet de Tulpstraat.",
+     "en": "Our street is called Tulpstraat."
+    }
+   ]
   },
   {
    "id": "l-wonen",
@@ -284,7 +454,17 @@
    "example": {
     "nl": "Wij wonen in Utrecht.",
     "en": "We live in Utrecht."
-   }
+   },
+   "more": [
+    {
+     "nl": "Ik woon in Utrecht.",
+     "en": "I live in Utrecht."
+    },
+    {
+     "nl": "En waar woon je nu?",
+     "en": "And where do you live now?"
+    }
+   ]
   },
   {
    "id": "l-komen",
@@ -303,7 +483,17 @@
    "example": {
     "nl": "Ik kom uit Iran.",
     "en": "I come from Iran."
-   }
+   },
+   "more": [
+    {
+     "nl": "Waar kom je vandaan?",
+     "en": "Where do you come from?"
+    },
+    {
+     "nl": "Kom je morgen ook?",
+     "en": "Are you coming tomorrow too?"
+    }
+   ]
   },
   {
    "id": "l-werken",
@@ -322,7 +512,17 @@
    "example": {
     "nl": "Negar werkt bij een bank.",
     "en": "Negar works at a bank."
-   }
+   },
+   "more": [
+    {
+     "nl": "Waar werkt Negar?",
+     "en": "Where does Negar work?"
+    },
+    {
+     "nl": "We werken allebei.",
+     "en": "We both work."
+    }
+   ]
   },
   {
    "id": "l-spreken",
@@ -341,7 +541,17 @@
    "example": {
     "nl": "Spreek je Engels?",
     "en": "Do you speak English?"
-   }
+   },
+   "more": [
+    {
+     "nl": "Spreekt u Engels?",
+     "en": "Do you speak English?"
+    },
+    {
+     "nl": "Spreek je thuis Perzisch?",
+     "en": "Do you speak Persian at home?"
+    }
+   ]
   },
   {
    "id": "l-leren",
@@ -360,7 +570,17 @@
    "example": {
     "nl": "Ik leer Nederlands.",
     "en": "I am learning Dutch."
-   }
+   },
+   "more": [
+    {
+     "nl": "We leren samen Nederlands.",
+     "en": "We learn Dutch together."
+    },
+    {
+     "nl": "In de avond leren we Nederlands.",
+     "en": "In the evening we study Dutch."
+    }
+   ]
   },
   {
    "id": "l-kennismaken",
@@ -380,7 +600,17 @@
    "example": {
     "nl": "Ik wil graag kennismaken.",
     "en": "I would like to get to know you."
-   }
+   },
+   "more": [
+    {
+     "nl": "Leuk om kennis te maken!",
+     "en": "Nice to meet you!"
+    },
+    {
+     "nl": "We maken kennis met de buren.",
+     "en": "We are getting to know the neighbours."
+    }
+   ]
   },
   {
    "id": "l-voorstellen",
@@ -401,6 +631,16 @@
     "nl": "Ik stel mijn man voor.",
     "en": "I introduce my husband."
    },
+   "more": [
+    {
+     "nl": "Mag ik mijn vrouw voorstellen?",
+     "en": "May I introduce my wife?"
+    },
+    {
+     "nl": "Ik stel je aan mijn collega voor.",
+     "en": "I will introduce you to my colleague."
+    }
+   ],
    "note": "\"Zich voorstellen\" = to introduce yourself."
   },
   {
@@ -420,7 +660,17 @@
    "example": {
     "nl": "Ik begrijp het niet.",
     "en": "I do not understand it."
-   }
+   },
+   "more": [
+    {
+     "nl": "Begrijp je mij?",
+     "en": "Do you understand me?"
+    },
+    {
+     "nl": "Ik begrijp de vraag niet.",
+     "en": "I do not understand the question."
+    }
+   ]
   },
   {
    "id": "l-herhalen",
@@ -439,7 +689,17 @@
    "example": {
     "nl": "Kunt u dat herhalen?",
     "en": "Can you repeat that?"
-   }
+   },
+   "more": [
+    {
+     "nl": "Kunt u het adres herhalen?",
+     "en": "Can you repeat the address?"
+    },
+    {
+     "nl": "Ik herhaal het nog een keer.",
+     "en": "I will repeat it once more."
+    }
+   ]
   },
   {
    "id": "l-spellen",
@@ -458,7 +718,17 @@
    "example": {
     "nl": "Hoe spel je dat?",
     "en": "How do you spell that?"
-   }
+   },
+   "more": [
+    {
+     "nl": "Kunt u uw achternaam spellen?",
+     "en": "Can you spell your surname?"
+    },
+    {
+     "nl": "Kunt u dat spellen?",
+     "en": "Can you spell that?"
+    }
+   ]
   },
   {
    "id": "l-verhuizen",
@@ -477,7 +747,17 @@
    "example": {
     "nl": "Ze zijn naar Utrecht verhuisd.",
     "en": "They have moved to Utrecht."
-   }
+   },
+   "more": [
+    {
+     "nl": "Wij verhuizen in mei.",
+     "en": "We are moving house in May."
+    },
+    {
+     "nl": "Wanneer verhuizen jullie?",
+     "en": "When are you moving?"
+    }
+   ]
   },
   {
    "id": "l-getrouwd",
@@ -488,7 +768,17 @@
    "example": {
     "nl": "Ali en Negar zijn getrouwd.",
     "en": "Ali and Negar are married."
-   }
+   },
+   "more": [
+    {
+     "nl": "Ben je getrouwd?",
+     "en": "Are you married?"
+    },
+    {
+     "nl": "Wij zijn getrouwd.",
+     "en": "We are married."
+    }
+   ]
   },
   {
    "id": "l-aardig",
@@ -499,7 +789,17 @@
    "example": {
     "nl": "Onze buurvrouw is heel aardig.",
     "en": "Our neighbour is very kind."
-   }
+   },
+   "more": [
+    {
+     "nl": "Je bent heel aardig.",
+     "en": "You are very kind."
+    },
+    {
+     "nl": "Mijn collega's zijn aardig.",
+     "en": "My colleagues are nice."
+    }
+   ]
   },
   {
    "id": "l-druk",
@@ -510,7 +810,17 @@
    "example": {
     "nl": "Ik heb een drukke week.",
     "en": "I have a busy week."
-   }
+   },
+   "more": [
+    {
+     "nl": "Negar heeft een drukke baan.",
+     "en": "Negar has a busy job."
+    },
+    {
+     "nl": "Heb je het druk vandaag?",
+     "en": "Are you busy today?"
+    }
+   ]
   },
   {
    "id": "l-rustig",
@@ -521,7 +831,17 @@
    "example": {
     "nl": "Het is een rustige straat.",
     "en": "It is a quiet street."
-   }
+   },
+   "more": [
+    {
+     "nl": "Het is hier lekker rustig.",
+     "en": "It is nice and quiet here."
+    },
+    {
+     "nl": "Wij wonen in een rustige straat.",
+     "en": "We live in a quiet street."
+    }
+   ]
   },
   {
    "id": "l-langzaam",
@@ -532,7 +852,17 @@
    "example": {
     "nl": "Kunt u langzaam praten?",
     "en": "Can you speak slowly?"
-   }
+   },
+   "more": [
+    {
+     "nl": "Hij praat heel langzaam.",
+     "en": "He speaks very slowly."
+    },
+    {
+     "nl": "Ik lees nog langzaam.",
+     "en": "I still read slowly."
+    }
+   ]
   },
   {
    "id": "l-welkom",
@@ -543,7 +873,17 @@
    "example": {
     "nl": "Welkom in onze straat!",
     "en": "Welcome to our street!"
-   }
+   },
+   "more": [
+    {
+     "nl": "Welkom, kom binnen!",
+     "en": "Welcome, come in!"
+    },
+    {
+     "nl": "Welkom in ons huis!",
+     "en": "Welcome to our home!"
+    }
+   ]
   },
   {
    "id": "l-vandaan",
@@ -555,6 +895,16 @@
     "nl": "Waar kom je vandaan?",
     "en": "Where do you come from?"
    },
+   "more": [
+    {
+     "nl": "Waar komen jullie vandaan?",
+     "en": "Where do you come from?"
+    },
+    {
+     "nl": "Mijn buurvrouw komt uit Spanje vandaan.",
+     "en": "My neighbour comes from Spain."
+    }
+   ],
    "note": "Used with waar: Waar ... vandaan?"
   },
   {
@@ -566,7 +916,17 @@
    "example": {
     "nl": "Ik spreek een beetje Nederlands.",
     "en": "I speak a little Dutch."
-   }
+   },
+   "more": [
+    {
+     "nl": "Ik ben een beetje moe.",
+     "en": "I am a little tired."
+    },
+    {
+     "nl": "Het is een beetje koud.",
+     "en": "It is a little cold."
+    }
+   ]
   },
   {
    "id": "l-samen",
@@ -577,7 +937,17 @@
    "example": {
     "nl": "We leren samen Nederlands.",
     "en": "We learn Dutch together."
-   }
+   },
+   "more": [
+    {
+     "nl": "Wij leren samen Nederlands.",
+     "en": "We are learning Dutch together."
+    },
+    {
+     "nl": "Zullen we samen eten?",
+     "en": "Shall we eat together?"
+    }
+   ]
   },
   {
    "id": "l-sinds",
@@ -589,6 +959,16 @@
     "nl": "Ik woon hier sinds mei.",
     "en": "I have lived here since May."
    },
+   "more": [
+    {
+     "nl": "Sinds mei wonen wij hier.",
+     "en": "We have lived here since May."
+    },
+    {
+     "nl": "Sinds mei wonen we in Utrecht.",
+     "en": "We have lived in Utrecht since May."
+    }
+   ],
    "note": "Dutch uses the present tense here."
   },
   {
@@ -600,7 +980,17 @@
    "example": {
     "nl": "Ik ben Daan. Aangenaam.",
     "en": "I am Daan. Pleased to meet you."
-   }
+   },
+   "more": [
+    {
+     "nl": "Aangenaam, Ali. Welkom in onze straat.",
+     "en": "Pleased to meet you, Ali. Welcome to our street."
+    },
+    {
+     "nl": "Aangenaam, ik ben Negar.",
+     "en": "Pleased to meet you, I am Negar."
+    }
+   ]
   },
   {
    "id": "l-goedemorgen",
@@ -611,7 +1001,17 @@
    "example": {
     "nl": "Goedemorgen, mevrouw De Vries.",
     "en": "Good morning, Mrs De Vries."
-   }
+   },
+   "more": [
+    {
+     "nl": "Goedemorgen. Wat leuk! Ik ben Ali.",
+     "en": "Good morning. How nice! I am Ali."
+    },
+    {
+     "nl": "Goedemorgen, ik ben jullie buurvrouw.",
+     "en": "Good morning, I am your neighbour."
+    }
+   ]
   },
   {
    "id": "l-goedemiddag",
@@ -622,7 +1022,17 @@
    "example": {
     "nl": "Goedemiddag, meneer.",
     "en": "Good afternoon, sir."
-   }
+   },
+   "more": [
+    {
+     "nl": "Goedemiddag! Zegt u het maar.",
+     "en": "Good afternoon! What can I get you?"
+    },
+    {
+     "nl": "Goedemiddag, kan ik u helpen?",
+     "en": "Good afternoon, can I help you?"
+    }
+   ]
   },
   {
    "id": "l-goedenavond",
@@ -633,7 +1043,17 @@
    "example": {
     "nl": "Goedenavond allemaal.",
     "en": "Good evening, everyone."
-   }
+   },
+   "more": [
+    {
+     "nl": "Goedenavond, kom binnen!",
+     "en": "Good evening, come in!"
+    },
+    {
+     "nl": "Goedenavond, dames en heren.",
+     "en": "Good evening, ladies and gentlemen."
+    }
+   ]
   },
   {
    "id": "l-tot-ziens",
@@ -644,7 +1064,17 @@
    "example": {
     "nl": "Tot ziens en een fijne avond!",
     "en": "Goodbye and have a nice evening!"
-   }
+   },
+   "more": [
+    {
+     "nl": "Tot ziens en een fijne dag!",
+     "en": "Goodbye and have a nice day!"
+    },
+    {
+     "nl": "Dank u wel, tot ziens.",
+     "en": "Thank you, goodbye."
+    }
+   ]
   },
   {
    "id": "l-perzisch",
@@ -656,6 +1086,16 @@
     "nl": "Thuis spreken we Perzisch.",
     "en": "At home we speak Persian."
    },
+   "more": [
+    {
+     "nl": "Spreek je thuis Perzisch?",
+     "en": "Do you speak Persian at home?"
+    },
+    {
+     "nl": "Mijn moeder spreekt alleen Perzisch.",
+     "en": "My mother only speaks Persian."
+    }
+   ],
    "note": "Languages and nationalities take a capital."
   },
   {
@@ -667,7 +1107,17 @@
    "example": {
     "nl": "We werken allebei.",
     "en": "We both work."
-   }
+   },
+   "more": [
+    {
+     "nl": "Mijn man en ik werken allebei.",
+     "en": "My husband and I both work."
+    },
+    {
+     "nl": "We komen allebei uit Iran.",
+     "en": "We both come from Iran."
+    }
+   ]
   }
  ],
  "grammar": [

@@ -18,7 +18,8 @@ GP, the gemeente, the supermarket and at work. No textbook stiltedness, no slang
 - `canDo`: 4 to 6 CEFR-style can-do statements across skills ("Can ask for the price of items at a market").
 - `lexicon`: 35 to 55 entries. Nouns with correct `article` and `plural`. Verbs with all forms; `aux` correct
   (`zijn` for change of place/state: gaan, komen, worden, blijven, vertrekken, verhuizen…; `hebben/zijn` only for
-  verbs like lopen/fietsen/rijden that take both). Each entry has a natural example sentence. `fa` = Persian
+  verbs like lopen/fietsen/rijden that take both). Each entry has a natural example sentence, and two more in
+  `more` that use the word in the same sense and at the same level. `fa` = Persian
   translation in Persian script, only when you're confident.
 - `grammar`: 1 to 2 points from the unit plan below, each with explanation (aimed at adults, concrete, 80 to 250
   words), 4 to 8 examples and 2 to 4 common errors. Explain *why* (word order positions, not just rules of thumb).
@@ -107,3 +108,8 @@ Short, in English, Persian script allowed. Only where it helps, for example:
 Recurring characters (use them so the course feels like one story): **Ali** and **Negar**, a married couple who
 moved to Utrecht; their neighbour **Marieke** (60s, friendly); Negar's colleague **Daan**; Ali's manager
 **mevrouw De Vries**; the GP **dokter Jansen**; shop and service staff as needed.
+
+## Everyday phrases (`content/phrases.json`)
+Themes with phrases, in teaching order. Each is a lexicon entry with pos `phrase`: something people really say, its English
+and Persian, an `example` that shows when to say it, two in `more`, and a `note` for tone or a literal meaning where it helps.
+Add new ones at the end of a theme and never change an `id`: progress is kept under it.

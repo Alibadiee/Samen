@@ -42,6 +42,16 @@
         "nl": "De zeespiegel stijgt langzaam.",
         "en": "The sea level is slowly rising."
       },
+      "more": [
+        {
+          "nl": "Volgens de krant stijgt de zeespiegel.",
+          "en": "According to the paper the sea level is rising."
+        },
+        {
+          "nl": "Als de zeespiegel stijgt, moeten de dijken hoger.",
+          "en": "If the sea level rises, the dikes have to be higher."
+        }
+      ],
       "fa": "سطح دریا",
       "id": "l-zeespiegel"
     },
@@ -54,6 +64,16 @@
         "nl": "Onder de straat liggen oude leidingen.",
         "en": "There are old pipes under the street."
       },
+      "more": [
+        {
+          "nl": "Er worden nieuwe leidingen aangelegd.",
+          "en": "New pipes are being laid."
+        },
+        {
+          "nl": "Er zit een lek in de leiding.",
+          "en": "There is a leak in the pipe."
+        }
+      ],
       "plural": "leidingen",
       "fa": "لوله",
       "id": "l-leiding"
@@ -67,6 +87,16 @@
         "nl": "De stroom is dit jaar goedkoper.",
         "en": "Electricity is cheaper this year."
       },
+      "more": [
+        {
+          "nl": "Deze koelkast verbruikt weinig stroom.",
+          "en": "This fridge uses little electricity."
+        },
+        {
+          "nl": "Zonnepanelen leveren stroom.",
+          "en": "Solar panels supply electricity."
+        }
+      ],
       "fa": "برق",
       "id": "l-stroom"
     },
@@ -79,6 +109,16 @@
         "nl": "De vervuiling in de rivier neemt af.",
         "en": "The pollution in the river is decreasing."
       },
+      "more": [
+        {
+          "nl": "De vervuiling van de rivier neemt af.",
+          "en": "The pollution of the river is decreasing."
+        },
+        {
+          "nl": "Auto's zorgen voor veel vervuiling.",
+          "en": "Cars cause a lot of pollution."
+        }
+      ],
       "fa": "آلودگی",
       "id": "l-vervuiling"
     },
@@ -91,6 +131,16 @@
         "nl": "De opwarming van de aarde gaat door.",
         "en": "Global warming continues."
       },
+      "more": [
+        {
+          "nl": "Wat kunnen we doen tegen de opwarming?",
+          "en": "What can we do about global warming?"
+        },
+        {
+          "nl": "Door de opwarming smelt het ijs.",
+          "en": "The ice is melting because of global warming."
+        }
+      ],
       "fa": "گرم شدن",
       "id": "l-opwarming"
     },
@@ -110,6 +160,16 @@
         "nl": "We hebben het dak laten isoleren.",
         "en": "We had the roof insulated."
       },
+      "more": [
+        {
+          "nl": "Als we het huis isoleren, besparen we energie.",
+          "en": "If we insulate the house, we will save energy."
+        },
+        {
+          "nl": "Kom maar eens bij ons kijken. Wij hebben vorig jaar het dak laten isoleren.",
+          "en": "Come and have a look at ours. We had the roof insulated last year."
+        }
+      ],
       "fa": "عایق‌کاری کردن",
       "id": "l-isoleren"
     },
@@ -129,6 +189,16 @@
         "nl": "Een warmtepomp kan het hele huis verwarmen.",
         "en": "A heat pump can heat the whole house."
       },
+      "more": [
+        {
+          "nl": "Hoe verwarmen jullie het huis?",
+          "en": "How do you heat your house?"
+        },
+        {
+          "nl": "De zon verwarmt de kamer.",
+          "en": "The sun warms the room."
+        }
+      ],
       "fa": "گرم کردن",
       "id": "l-verwarmen"
     },
@@ -140,6 +210,16 @@
         "nl": "Fietsen is milieuvriendelijk.",
         "en": "Cycling is environmentally friendly."
       },
+      "more": [
+        {
+          "nl": "De trein is milieuvriendelijker dan het vliegtuig.",
+          "en": "The train is more environmentally friendly than the plane."
+        },
+        {
+          "nl": "Wij gebruiken milieuvriendelijke zeep.",
+          "en": "We use environmentally friendly soap."
+        }
+      ],
       "fa": "دوستدار محیط زیست",
       "id": "l-milieuvriendelijk"
     },
@@ -152,6 +232,16 @@
         "nl": "Duurzaamheid is een belangrijk onderwerp op school.",
         "en": "Sustainability is an important topic at school."
       },
+      "more": [
+        {
+          "nl": "Duurzaamheid is belangrijk voor ons bedrijf.",
+          "en": "Sustainability is important to our company."
+        },
+        {
+          "nl": "De gemeente investeert in duurzaamheid.",
+          "en": "The municipality invests in sustainability."
+        }
+      ],
       "fa": "پایداری",
       "id": "l-duurzaamheid"
     },
@@ -164,6 +254,16 @@
         "nl": "Het klimaat verandert.",
         "en": "The climate is changing."
       },
+      "more": [
+        {
+          "nl": "Er wordt veel over het klimaat gepraat.",
+          "en": "There is a lot of talk about the climate."
+        },
+        {
+          "nl": "Het klimaat wordt steeds warmer.",
+          "en": "The climate is getting warmer and warmer."
+        }
+      ],
       "plural": "klimaten",
       "fa": "اقلیم",
       "id": "l-klimaat"
@@ -177,6 +277,16 @@
         "nl": "Door klimaatverandering zijn de zomers heter.",
         "en": "Because of climate change the summers are hotter."
       },
+      "more": [
+        {
+          "nl": "Klimaatverandering raakt iedereen.",
+          "en": "Climate change affects everyone."
+        },
+        {
+          "nl": "Door klimaatverandering regent het vaker hard.",
+          "en": "Because of climate change there is heavy rain more often."
+        }
+      ],
       "fa": "تغییر اقلیم",
       "id": "l-klimaatverandering"
     },
@@ -189,6 +299,16 @@
         "nl": "Op ons dak liggen zonnepanelen.",
         "en": "There are solar panels on our roof."
       },
+      "more": [
+        {
+          "nl": "Er worden steeds meer zonnepanelen geplaatst.",
+          "en": "More and more solar panels are being installed."
+        },
+        {
+          "nl": "We hebben acht zonnepanelen op het dak.",
+          "en": "We have eight solar panels on the roof."
+        }
+      ],
       "plural": "zonnepanelen",
       "fa": "پنل خورشیدی",
       "id": "l-zonnepaneel"
@@ -202,6 +322,16 @@
         "nl": "Een warmtepomp is duur, maar zuinig.",
         "en": "A heat pump is expensive but economical."
       },
+      "more": [
+        {
+          "nl": "Een warmtepomp kan het hele huis verwarmen.",
+          "en": "A heat pump can heat the whole house."
+        },
+        {
+          "nl": "Toch kost zo'n warmtepomp een fortuin. Wie gaat dat betalen?",
+          "en": "Still, such a heat pump costs a fortune. Who is going to pay for that?"
+        }
+      ],
       "plural": "warmtepompen",
       "fa": "پمپ حرارتی",
       "id": "l-warmtepomp"
@@ -215,6 +345,16 @@
         "nl": "Goede isolatie bespaart energie.",
         "en": "Good insulation saves energy."
       },
+      "more": [
+        {
+          "nl": "Met isolatie bespaar je veel geld.",
+          "en": "With insulation you save a lot of money."
+        },
+        {
+          "nl": "Je kunt subsidie aanvragen voor isolatie.",
+          "en": "You can apply for a subsidy for insulation."
+        }
+      ],
       "fa": "عایق‌کاری",
       "id": "l-isolatie"
     },
@@ -227,6 +367,16 @@
         "nl": "Onze wijk gaat van het gas af.",
         "en": "Our neighbourhood is going gas-free."
       },
+      "more": [
+        {
+          "nl": "Je weet toch wel dat we van het gas af gaan?",
+          "en": "Surely you know we are going gas-free?"
+        },
+        {
+          "nl": "Wij koken nog op gas.",
+          "en": "We still cook on gas."
+        }
+      ],
       "plural": "gassen",
       "fa": "گاز",
       "id": "l-gas"
@@ -240,6 +390,16 @@
         "nl": "Onze energierekening is flink gestegen.",
         "en": "Our energy bill has risen considerably."
       },
+      "more": [
+        {
+          "nl": "Zeker. Onze energierekening is flink gedaald.",
+          "en": "Certainly. Our energy bill has dropped considerably."
+        },
+        {
+          "nl": "Onze energierekening is flink gedaald.",
+          "en": "Our energy bill has gone down considerably."
+        }
+      ],
       "plural": "energierekeningen",
       "fa": "قبض انرژی",
       "id": "l-energierekening"
@@ -253,6 +413,16 @@
         "nl": "Je kunt subsidie aanvragen voor isolatie.",
         "en": "You can apply for a subsidy for insulation."
       },
+      "more": [
+        {
+          "nl": "Je kunt subsidie krijgen voor nieuwe ramen.",
+          "en": "You can get a grant for new windows."
+        },
+        {
+          "nl": "De subsidie wordt elk jaar lager.",
+          "en": "The subsidy gets lower every year."
+        }
+      ],
       "plural": "subsidies",
       "fa": "یارانه",
       "id": "l-subsidie"
@@ -266,6 +436,16 @@
         "nl": "Wij scheiden ons afval.",
         "en": "We separate our waste."
       },
+      "more": [
+        {
+          "nl": "Je scheidt je afval toch wel?",
+          "en": "You do separate your waste, don't you?"
+        },
+        {
+          "nl": "Het afval moet beter gescheiden worden.",
+          "en": "Waste has to be separated better."
+        }
+      ],
       "fa": "زباله",
       "id": "l-afval"
     },
@@ -278,6 +458,16 @@
         "nl": "De dijken worden verhoogd.",
         "en": "The dikes are being raised."
       },
+      "more": [
+        {
+          "nl": "Dijken beschermen ons tegen het water.",
+          "en": "Dikes protect us against the water."
+        },
+        {
+          "nl": "We fietsten over de dijk.",
+          "en": "We cycled along the dike."
+        }
+      ],
       "plural": "dijken",
       "fa": "سد، خاکریز",
       "id": "l-dijk"
@@ -291,6 +481,16 @@
         "nl": "Na veel regen was er een overstroming.",
         "en": "After a lot of rain there was a flood."
       },
+      "more": [
+        {
+          "nl": "Door de overstroming stonden straten onder water.",
+          "en": "The flood left streets under water."
+        },
+        {
+          "nl": "In 1953 was er een grote overstroming.",
+          "en": "In 1953 there was a great flood."
+        }
+      ],
       "plural": "overstromingen",
       "fa": "سیل",
       "id": "l-overstroming"
@@ -304,6 +504,16 @@
         "nl": "Door de droogte staat het water laag.",
         "en": "Because of the drought the water is low."
       },
+      "more": [
+        {
+          "nl": "Door de droogte mogen we de tuin niet sproeien.",
+          "en": "Because of the drought we are not allowed to water the garden."
+        },
+        {
+          "nl": "De boeren hebben last van de droogte.",
+          "en": "The farmers are suffering from the drought."
+        }
+      ],
       "fa": "خشکسالی",
       "id": "l-droogte"
     },
@@ -316,6 +526,16 @@
         "nl": "De overheid wil minder uitstoot.",
         "en": "The government wants lower emissions."
       },
+      "more": [
+        {
+          "nl": "De overheid geeft subsidie op isolatie.",
+          "en": "The government gives a subsidy for insulation."
+        },
+        {
+          "nl": "Wat verwacht je van de overheid?",
+          "en": "What do you expect from the government?"
+        }
+      ],
       "plural": "overheden",
       "fa": "دولت",
       "id": "l-overheid"
@@ -336,6 +556,16 @@
         "nl": "Met isolatie bespaar je veel geld.",
         "en": "With insulation you save a lot of money."
       },
+      "more": [
+        {
+          "nl": "Goede isolatie bespaart energie.",
+          "en": "Good insulation saves energy."
+        },
+        {
+          "nl": "Wat doet u thuis om energie te besparen?",
+          "en": "What do you do at home to save energy?"
+        }
+      ],
       "fa": "صرفه‌جویی کردن",
       "id": "l-besparen"
     },
@@ -355,6 +585,16 @@
         "nl": "Deze koelkast verbruikt weinig stroom.",
         "en": "This fridge uses little electricity."
       },
+      "more": [
+        {
+          "nl": "Deze lamp verbruikt weinig stroom.",
+          "en": "This lamp uses little electricity."
+        },
+        {
+          "nl": "Hoeveel gas verbruiken jullie per maand?",
+          "en": "How much gas do you use per month?"
+        }
+      ],
       "fa": "مصرف کردن",
       "id": "l-verbruiken"
     },
@@ -374,6 +614,16 @@
         "nl": "In Nederland scheiden we plastic en papier.",
         "en": "In the Netherlands we separate plastic and paper."
       },
+      "more": [
+        {
+          "nl": "Wij scheiden ons afval.",
+          "en": "We separate our waste."
+        },
+        {
+          "nl": "Je scheidt je afval toch wel?",
+          "en": "You do separate your waste, don't you?"
+        }
+      ],
       "fa": "جدا کردن",
       "id": "l-scheiden"
     },
@@ -393,6 +643,16 @@
         "nl": "De prijzen zijn gestegen.",
         "en": "Prices have risen."
       },
+      "more": [
+        {
+          "nl": "De zeespiegel stijgt langzaam.",
+          "en": "The sea level is slowly rising."
+        },
+        {
+          "nl": "Volgens de krant stijgt de zeespiegel.",
+          "en": "According to the paper the sea level is rising."
+        }
+      ],
       "fa": "بالا رفتن",
       "id": "l-stijgen"
     },
@@ -412,6 +672,16 @@
         "nl": "Het gasverbruik is gedaald.",
         "en": "Gas consumption has fallen."
       },
+      "more": [
+        {
+          "nl": "Zeker. Onze energierekening is flink gedaald.",
+          "en": "Certainly. Our energy bill has dropped considerably."
+        },
+        {
+          "nl": "Uit onderzoek blijkt dat de uitstoot is gedaald.",
+          "en": "Research shows that emissions have fallen."
+        }
+      ],
       "fa": "پایین آمدن",
       "id": "l-dalen"
     },
@@ -432,6 +702,16 @@
         "nl": "Er worden nieuwe leidingen aangelegd.",
         "en": "New pipes are being laid."
       },
+      "more": [
+        {
+          "nl": "De gemeente legt een fietspad aan.",
+          "en": "The municipality is building a cycle path."
+        },
+        {
+          "nl": "Wanneer wordt het warmtenet aangelegd?",
+          "en": "When will the heat network be built?"
+        }
+      ],
       "fa": "احداث کردن",
       "id": "l-aanleggen"
     },
@@ -452,6 +732,16 @@
         "nl": "De regeling wordt afgeschaft.",
         "en": "The scheme is being abolished."
       },
+      "more": [
+        {
+          "nl": "De korting wordt afgeschaft.",
+          "en": "The discount is being abolished."
+        },
+        {
+          "nl": "Ze willen die regel afschaffen.",
+          "en": "They want to abolish that rule."
+        }
+      ],
       "fa": "لغو کردن",
       "id": "l-afschaffen"
     },
@@ -471,6 +761,16 @@
         "nl": "Dijken beschermen ons tegen het water.",
         "en": "Dikes protect us against the water."
       },
+      "more": [
+        {
+          "nl": "De dijken beschermen ons tegen het water.",
+          "en": "The dikes protect us from the water."
+        },
+        {
+          "nl": "We moeten de natuur beschermen.",
+          "en": "We have to protect nature."
+        }
+      ],
       "fa": "محافظت کردن",
       "id": "l-beschermen"
     },
@@ -490,6 +790,16 @@
         "nl": "Het blijkt goedkoper dan we dachten.",
         "en": "It turns out cheaper than we thought."
       },
+      "more": [
+        {
+          "nl": "Uit onderzoek blijkt dat de uitstoot is gedaald.",
+          "en": "Research shows that emissions have fallen."
+        },
+        {
+          "nl": "Het keukenraam bleek open te staan.",
+          "en": "The kitchen window turned out to be open."
+        }
+      ],
       "fa": "معلوم شدن",
       "id": "l-blijken"
     },
@@ -501,6 +811,16 @@
         "nl": "We willen duurzaam wonen.",
         "en": "We want to live sustainably."
       },
+      "more": [
+        {
+          "nl": "Zij kopen alleen duurzame kleding.",
+          "en": "They only buy sustainable clothing."
+        },
+        {
+          "nl": "Hout is een duurzaam materiaal.",
+          "en": "Wood is a sustainable material."
+        }
+      ],
       "fa": "پایدار",
       "id": "l-duurzaam"
     },
@@ -512,6 +832,16 @@
         "nl": "Een zuinige auto is beter voor het milieu.",
         "en": "An economical car is better for the environment."
       },
+      "more": [
+        {
+          "nl": "Een warmtepomp is duur, maar zuinig.",
+          "en": "A heat pump is expensive but economical."
+        },
+        {
+          "nl": "Wees zuinig met water.",
+          "en": "Be economical with water."
+        }
+      ],
       "fa": "کم‌مصرف",
       "id": "l-zuinig"
     },
@@ -523,6 +853,16 @@
         "nl": "De wijk wordt aardgasvrij.",
         "en": "The neighbourhood is becoming gas-free."
       },
+      "more": [
+        {
+          "nl": "Vorig jaar werd de wijk aardgasvrij gemaakt.",
+          "en": "Last year the neighbourhood was made gas-free."
+        },
+        {
+          "nl": "Onze wijk wordt in 2030 aardgasvrij.",
+          "en": "Our district will be free of natural gas in 2030."
+        }
+      ],
       "id": "l-aardgasvrij"
     },
     {
@@ -534,6 +874,16 @@
         "nl": "Vliegen is slecht voor het milieu.",
         "en": "Flying is bad for the environment."
       },
+      "more": [
+        {
+          "nl": "Een zuinige auto is beter voor het milieu.",
+          "en": "An economical car is better for the environment."
+        },
+        {
+          "nl": "Wat wordt er in uw buurt gedaan voor het milieu?",
+          "en": "What is being done in your neighbourhood for the environment?"
+        }
+      ],
       "fa": "محیط زیست",
       "id": "l-milieu"
     },
@@ -545,6 +895,16 @@
         "nl": "Volgens de krant stijgt de zeespiegel.",
         "en": "According to the paper the sea level is rising."
       },
+      "more": [
+        {
+          "nl": "Volgens de krant wordt het een hete zomer.",
+          "en": "According to the newspaper it will be a hot summer."
+        },
+        {
+          "nl": "Volgens Tom is het te duur.",
+          "en": "According to Tom it is too expensive."
+        }
+      ],
       "fa": "طبق",
       "id": "l-volgens"
     },
@@ -556,6 +916,16 @@
         "nl": "Zo is het nou eenmaal.",
         "en": "That is just how it is."
       },
+      "more": [
+        {
+          "nl": "Isolatie kost nou eenmaal geld.",
+          "en": "Insulation simply costs money."
+        },
+        {
+          "nl": "Ik hou nou eenmaal van warmte.",
+          "en": "I just happen to like the heat."
+        }
+      ],
       "id": "l-nou-eenmaal"
     },
     {
@@ -566,6 +936,16 @@
         "nl": "Aan de ene kant is het goed, aan de andere kant is het duur.",
         "en": "On the one hand it is good, on the other it is expensive."
       },
+      "more": [
+        {
+          "nl": "Aan de ene kant is het goed voor het milieu.",
+          "en": "On the one hand it is good for the environment."
+        },
+        {
+          "nl": "Aan de ene kant wil ik het wel, aan de andere kant niet.",
+          "en": "On the one hand I want to, on the other hand I do not."
+        }
+      ],
       "fa": "از یک طرف",
       "id": "l-aan-de-ene-kant"
     }

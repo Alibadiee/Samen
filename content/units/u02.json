@@ -49,7 +49,17 @@
    "example": {
     "nl": "De supermarkt is om acht uur open.",
     "en": "The supermarket opens at eight."
-   }
+   },
+   "more": [
+    {
+     "nl": "Is er een supermarkt in de buurt?",
+     "en": "Is there a supermarket nearby?"
+    },
+    {
+     "nl": "De supermarkt is open tot tien uur.",
+     "en": "The supermarket is open until ten o'clock."
+    }
+   ]
   },
   {
    "id": "l-markt",
@@ -62,7 +72,17 @@
    "example": {
     "nl": "Op zaterdag is er markt.",
     "en": "There is a market on Saturday."
-   }
+   },
+   "more": [
+    {
+     "nl": "Wat koop je op de markt?",
+     "en": "What do you buy at the market?"
+    },
+    {
+     "nl": "Ik koop fruit op de markt.",
+     "en": "I buy fruit at the market."
+    }
+   ]
   },
   {
    "id": "l-kraam",
@@ -75,7 +95,17 @@
    "example": {
     "nl": "De kaas is bij die kraam.",
     "en": "The cheese is at that stall."
-   }
+   },
+   "more": [
+    {
+     "nl": "Bij die kraam koop ik altijd kaas.",
+     "en": "I always buy cheese at that stall."
+    },
+    {
+     "nl": "De kraam met bloemen is daar.",
+     "en": "The flower stall is over there."
+    }
+   ]
   },
   {
    "id": "l-boodschap",
@@ -89,6 +119,16 @@
     "nl": "Ik doe de boodschappen.",
     "en": "I do the shopping."
    },
+   "more": [
+    {
+     "nl": "Ik moet nog boodschappen doen.",
+     "en": "I still have to do the shopping."
+    },
+    {
+     "nl": "De boodschappen staan in de keuken.",
+     "en": "The groceries are in the kitchen."
+    }
+   ],
    "note": "\"Boodschappen doen\" = to do the shopping."
   },
   {
@@ -102,7 +142,17 @@
    "example": {
     "nl": "Neem een winkelwagen.",
     "en": "Take a trolley."
-   }
+   },
+   "more": [
+    {
+     "nl": "Heb je een muntje voor de winkelwagen?",
+     "en": "Do you have a coin for the trolley?"
+    },
+    {
+     "nl": "De winkelwagen is al vol.",
+     "en": "The trolley is already full."
+    }
+   ]
   },
   {
    "id": "l-kassa",
@@ -115,7 +165,17 @@
    "example": {
     "nl": "U kunt bij de kassa betalen.",
     "en": "You can pay at the checkout."
-   }
+   },
+   "more": [
+    {
+     "nl": "Er staat een lange rij bij de kassa.",
+     "en": "There is a long queue at the checkout."
+    },
+    {
+     "nl": "Welke kassa is open?",
+     "en": "Which checkout is open?"
+    }
+   ]
   },
   {
    "id": "l-bon",
@@ -128,7 +188,17 @@
    "example": {
     "nl": "Wilt u de bon?",
     "en": "Would you like the receipt?"
-   }
+   },
+   "more": [
+    {
+     "nl": "Zit de bon in de tas?",
+     "en": "Is the receipt in the bag?"
+    },
+    {
+     "nl": "Ik hoef de bon niet, dank u.",
+     "en": "I do not need the receipt, thank you."
+    }
+   ]
   },
   {
    "id": "l-prijs",
@@ -141,7 +211,17 @@
    "example": {
     "nl": "De prijzen zijn hoog.",
     "en": "The prices are high."
-   }
+   },
+   "more": [
+    {
+     "nl": "Wat is de prijs van deze kaas?",
+     "en": "What is the price of this cheese?"
+    },
+    {
+     "nl": "De prijs is vandaag lager.",
+     "en": "The price is lower today."
+    }
+   ]
   },
   {
    "id": "l-aanbieding",
@@ -154,7 +234,17 @@
    "example": {
     "nl": "De kaas is in de aanbieding.",
     "en": "The cheese is on offer."
-   }
+   },
+   "more": [
+    {
+     "nl": "Die staat daar, naast de vis. De appels zijn deze week in de aanbieding.",
+     "en": "It is over there, next to the fish. The apples are on offer this week."
+    },
+    {
+     "nl": "Is de koffie in de aanbieding?",
+     "en": "Is the coffee on special offer?"
+    }
+   ]
   },
   {
    "id": "l-tas",
@@ -167,7 +257,17 @@
    "example": {
     "nl": "Heb je een tas bij je?",
     "en": "Do you have a bag with you?"
-   }
+   },
+   "more": [
+    {
+     "nl": "Ja hoor. Wilt u een tas?",
+     "en": "Sure. Would you like a bag?"
+    },
+    {
+     "nl": "De sleutels zitten in mijn tas.",
+     "en": "The keys are in my bag."
+    }
+   ]
   },
   {
    "id": "l-appel",
@@ -180,7 +280,17 @@
    "example": {
     "nl": "Deze appels zijn lekker.",
     "en": "These apples are tasty."
-   }
+   },
+   "more": [
+    {
+     "nl": "de appel – de appels",
+     "en": "the apple – the apples"
+    },
+    {
+     "nl": "Een kilo appels, graag.",
+     "en": "A kilo of apples, please."
+    }
+   ]
   },
   {
    "id": "l-banaan",
@@ -193,7 +303,17 @@
    "example": {
     "nl": "Ik eet elke dag een banaan.",
     "en": "I eat a banana every day."
-   }
+   },
+   "more": [
+    {
+     "nl": "Deze banaan is niet rijp.",
+     "en": "This banana is not ripe."
+    },
+    {
+     "nl": "Waar is de fruitkraam? We zoeken appels en bananen.",
+     "en": "Where is the fruit stall? We are looking for apples and bananas."
+    }
+   ]
   },
   {
    "id": "l-sinaasappel",
@@ -206,7 +326,17 @@
    "example": {
     "nl": "Een zak sinaasappels, alstublieft.",
     "en": "A bag of oranges, please."
-   }
+   },
+   "more": [
+    {
+     "nl": "Ik wil graag zes sinaasappels.",
+     "en": "I would like six oranges."
+    },
+    {
+     "nl": "Een sinaasappel is gezond.",
+     "en": "An orange is healthy."
+    }
+   ]
   },
   {
    "id": "l-tomaat",
@@ -219,7 +349,17 @@
    "example": {
     "nl": "De tomaten zijn rijp.",
     "en": "The tomatoes are ripe."
-   }
+   },
+   "more": [
+    {
+     "nl": "de tomaat – de tomaten",
+     "en": "the tomato – the tomatoes"
+    },
+    {
+     "nl": "Hoeveel kost een kilo tomaten?",
+     "en": "How much does a kilo of tomatoes cost?"
+    }
+   ]
   },
   {
    "id": "l-aardappel",
@@ -233,6 +373,16 @@
     "nl": "We eten vanavond aardappelen.",
     "en": "We are eating potatoes tonight."
    },
+   "more": [
+    {
+     "nl": "Ik wil twee kilo aardappelen.",
+     "en": "I want two kilos of potatoes."
+    },
+    {
+     "nl": "de kilo – twee kilo aardappelen",
+     "en": "the kilo – two kilos of potatoes"
+    }
+   ],
    "note": "The plural \"aardappels\" is also used."
   },
   {
@@ -246,7 +396,17 @@
    "example": {
     "nl": "Snijd de ui klein.",
     "en": "Chop the onion finely."
-   }
+   },
+   "more": [
+    {
+     "nl": "De zak uien is zwaar.",
+     "en": "The bag of onions is heavy."
+    },
+    {
+     "nl": "De uien zijn goedkoop.",
+     "en": "The onions are cheap."
+    }
+   ]
   },
   {
    "id": "l-wortel",
@@ -259,7 +419,17 @@
    "example": {
     "nl": "Wortels zijn goedkoop.",
     "en": "Carrots are cheap."
-   }
+   },
+   "more": [
+    {
+     "nl": "Ik doe wortels in de soep.",
+     "en": "I put carrots in the soup."
+    },
+    {
+     "nl": "Wil je een stukje wortel?",
+     "en": "Would you like a piece of carrot?"
+    }
+   ]
   },
   {
    "id": "l-kaas",
@@ -272,7 +442,17 @@
    "example": {
     "nl": "Deze kaas is jong.",
     "en": "This cheese is young."
-   }
+   },
+   "more": [
+    {
+     "nl": "Waar staat de kaas?",
+     "en": "Where is the cheese?"
+    },
+    {
+     "nl": "Ik wil een pond kaas.",
+     "en": "I want half a kilo of cheese."
+    }
+   ]
   },
   {
    "id": "l-melk",
@@ -284,7 +464,17 @@
    "example": {
     "nl": "Er is geen melk meer.",
     "en": "There is no milk left."
-   }
+   },
+   "more": [
+    {
+     "nl": "Koop twee pakken melk.",
+     "en": "Buy two cartons of milk."
+    },
+    {
+     "nl": "Hoeveel kost een fles melk?",
+     "en": "How much does a bottle of milk cost?"
+    }
+   ]
   },
   {
    "id": "l-ei",
@@ -297,7 +487,17 @@
    "example": {
     "nl": "Ik wil zes eieren.",
     "en": "I want six eggs."
-   }
+   },
+   "more": [
+    {
+     "nl": "het ei – de eieren",
+     "en": "the egg – the eggs"
+    },
+    {
+     "nl": "Hoeveel kosten de eieren?",
+     "en": "How much are the eggs?"
+    }
+   ]
   },
   {
    "id": "l-kip",
@@ -310,7 +510,17 @@
    "example": {
     "nl": "Vanavond eten we kip met rijst.",
     "en": "Tonight we are having chicken with rice."
-   }
+   },
+   "more": [
+    {
+     "nl": "Hoeveel kost de kip?",
+     "en": "How much is the chicken?"
+    },
+    {
+     "nl": "Ik koop kip op de markt.",
+     "en": "I buy chicken at the market."
+    }
+   ]
   },
   {
    "id": "l-vis",
@@ -323,7 +533,17 @@
    "example": {
     "nl": "De vis is vers.",
     "en": "The fish is fresh."
-   }
+   },
+   "more": [
+    {
+     "nl": "Eet je graag vis?",
+     "en": "Do you like eating fish?"
+    },
+    {
+     "nl": "Vandaag koop ik vis op de markt.",
+     "en": "Today I am buying fish at the market."
+    }
+   ]
   },
   {
    "id": "l-rijst",
@@ -335,7 +555,17 @@
    "example": {
     "nl": "Een pak rijst kost twee euro.",
     "en": "A packet of rice costs two euros."
-   }
+   },
+   "more": [
+    {
+     "nl": "Ik zoek de rijst.",
+     "en": "I am looking for the rice."
+    },
+    {
+     "nl": "Vanavond eten we kip met rijst.",
+     "en": "Tonight we are having chicken with rice."
+    }
+   ]
   },
   {
    "id": "l-broodje",
@@ -348,7 +578,17 @@
    "example": {
     "nl": "Ik neem een broodje kaas.",
     "en": "I will have a cheese roll."
-   }
+   },
+   "more": [
+    {
+     "nl": "het broodje – de broodjes",
+     "en": "the roll – the rolls"
+    },
+    {
+     "nl": "Een broodje kaas, alstublieft.",
+     "en": "A cheese sandwich, please."
+    }
+   ]
   },
   {
    "id": "l-fles",
@@ -361,7 +601,17 @@
    "example": {
     "nl": "Een fles sap, graag.",
     "en": "A bottle of juice, please."
-   }
+   },
+   "more": [
+    {
+     "nl": "Hoeveel kost een fles melk?",
+     "en": "How much does a bottle of milk cost?"
+    },
+    {
+     "nl": "Op deze fles zit statiegeld.",
+     "en": "There is a deposit on this bottle."
+    }
+   ]
   },
   {
    "id": "l-pak",
@@ -374,7 +624,17 @@
    "example": {
     "nl": "Koop twee pakken melk.",
     "en": "Buy two cartons of milk."
-   }
+   },
+   "more": [
+    {
+     "nl": "Een pak rijst kost twee euro.",
+     "en": "A packet of rice costs two euros."
+    },
+    {
+     "nl": "Een pak melk kost een euro twintig.",
+     "en": "A carton of milk costs €1.20."
+    }
+   ]
   },
   {
    "id": "l-zak",
@@ -387,7 +647,17 @@
    "example": {
     "nl": "De zak uien is zwaar.",
     "en": "The bag of onions is heavy."
-   }
+   },
+   "more": [
+    {
+     "nl": "Een zak uien kost twee euro.",
+     "en": "A bag of onions costs two euros."
+    },
+    {
+     "nl": "Een zak sinaasappels, alstublieft.",
+     "en": "A bag of oranges, please."
+    }
+   ]
   },
   {
    "id": "l-doos",
@@ -400,7 +670,17 @@
    "example": {
     "nl": "Een doos eieren, alstublieft.",
     "en": "A box of eggs, please."
-   }
+   },
+   "more": [
+    {
+     "nl": "Doe maar een doos.",
+     "en": "I will take a box."
+    },
+    {
+     "nl": "De eieren zitten in een doos.",
+     "en": "The eggs are in a box."
+    }
+   ]
   },
   {
    "id": "l-kilo",
@@ -414,6 +694,16 @@
     "nl": "Een kilo appels, graag.",
     "en": "A kilo of apples, please."
    },
+   "more": [
+    {
+     "nl": "Twee euro per kilo.",
+     "en": "Two euros a kilo."
+    },
+    {
+     "nl": "Ik wil twee kilo aardappelen.",
+     "en": "I want two kilos of potatoes."
+    }
+   ],
    "note": "After a number: \"twee kilo\"."
   },
   {
@@ -427,7 +717,17 @@
    "example": {
     "nl": "Mag ik een pond kaas?",
     "en": "May I have half a kilo of cheese?"
-   }
+   },
+   "more": [
+    {
+     "nl": "Ik wil een pond kaas.",
+     "en": "I want half a kilo of cheese."
+    },
+    {
+     "nl": "Een half pond gehakt.",
+     "en": "Half a pound of minced meat."
+    }
+   ]
   },
   {
    "id": "l-stuk",
@@ -440,7 +740,17 @@
    "example": {
     "nl": "Een stuk kaas, graag.",
     "en": "A piece of cheese, please."
-   }
+   },
+   "more": [
+    {
+     "nl": "Ik neem een stuk kaas.",
+     "en": "I will take a piece of cheese."
+    },
+    {
+     "nl": "Natuurlijk. Wilt u eerst een stukje proeven?",
+     "en": "Of course. Would you like to taste a little piece first?"
+    }
+   ]
   },
   {
    "id": "l-statiegeld",
@@ -452,7 +762,17 @@
    "example": {
     "nl": "Op deze fles zit statiegeld.",
     "en": "There is a deposit on this bottle."
-   }
+   },
+   "more": [
+    {
+     "nl": "Je krijgt het statiegeld terug.",
+     "en": "You get the deposit back."
+    },
+    {
+     "nl": "Het statiegeld is vijftien cent.",
+     "en": "The deposit is fifteen cents."
+    }
+   ]
   },
   {
    "id": "l-kopen",
@@ -471,7 +791,17 @@
    "example": {
     "nl": "Ik koop fruit op de markt.",
     "en": "I buy fruit at the market."
-   }
+   },
+   "more": [
+    {
+     "nl": "Koop twee pakken melk.",
+     "en": "Buy two cartons of milk."
+    },
+    {
+     "nl": "Wat koop je op de markt?",
+     "en": "What do you buy at the market?"
+    }
+   ]
   },
   {
    "id": "l-kosten",
@@ -490,7 +820,17 @@
    "example": {
     "nl": "Hoeveel kost een kilo tomaten?",
     "en": "How much does a kilo of tomatoes cost?"
-   }
+   },
+   "more": [
+    {
+     "nl": "Hoeveel kosten de eieren?",
+     "en": "How much are the eggs?"
+    },
+    {
+     "nl": "De eieren kosten twee euro.",
+     "en": "The eggs cost two euros."
+    }
+   ]
   },
   {
    "id": "l-betalen",
@@ -509,7 +849,17 @@
    "example": {
     "nl": "Kan ik met pin betalen?",
     "en": "Can I pay by card?"
-   }
+   },
+   "more": [
+    {
+     "nl": "Kan ik contant betalen?",
+     "en": "Can I pay in cash?"
+    },
+    {
+     "nl": "U kunt bij de kassa betalen.",
+     "en": "You can pay at the checkout."
+    }
+   ]
   },
   {
    "id": "l-pinnen",
@@ -528,7 +878,17 @@
    "example": {
     "nl": "U kunt hier alleen pinnen.",
     "en": "You can only pay by card here."
-   }
+   },
+   "more": [
+    {
+     "nl": "Kan ik pinnen?",
+     "en": "Can I pay by card?"
+    },
+    {
+     "nl": "Kan ik met pin betalen?",
+     "en": "Can I pay by card?"
+    }
+   ]
   },
   {
    "id": "l-zoeken",
@@ -547,7 +907,17 @@
    "example": {
     "nl": "Ik zoek de rijst.",
     "en": "I am looking for the rice."
-   }
+   },
+   "more": [
+    {
+     "nl": "Waar is de fruitkraam? We zoeken appels en bananen.",
+     "en": "Where is the fruit stall? We are looking for apples and bananas."
+    },
+    {
+     "nl": "Zoekt u iets?",
+     "en": "Are you looking for something?"
+    }
+   ]
   },
   {
    "id": "l-nemen",
@@ -566,7 +936,17 @@
    "example": {
     "nl": "Ik neem een stuk kaas.",
     "en": "I will take a piece of cheese."
-   }
+   },
+   "more": [
+    {
+     "nl": "Neem een winkelwagen.",
+     "en": "Take a trolley."
+    },
+    {
+     "nl": "Ik neem een broodje kaas.",
+     "en": "I will have a cheese roll."
+    }
+   ]
   },
   {
    "id": "l-proeven",
@@ -585,7 +965,17 @@
    "example": {
     "nl": "Wilt u de kaas proeven?",
     "en": "Would you like to taste the cheese?"
-   }
+   },
+   "more": [
+    {
+     "nl": "Natuurlijk. Wilt u eerst een stukje proeven?",
+     "en": "Of course. Would you like to taste a little piece first?"
+    },
+    {
+     "nl": "Mag ik een stukje proeven?",
+     "en": "May I taste a piece?"
+    }
+   ]
   },
   {
    "id": "l-duur",
@@ -596,7 +986,17 @@
    "example": {
     "nl": "Vis is duur.",
     "en": "Fish is expensive."
-   }
+   },
+   "more": [
+    {
+     "nl": "Dat vind ik te duur.",
+     "en": "I think that is too expensive."
+    },
+    {
+     "nl": "De aardbeien zijn duur vandaag.",
+     "en": "The strawberries are expensive today."
+    }
+   ]
   },
   {
    "id": "l-goedkoop",
@@ -607,7 +1007,17 @@
    "example": {
     "nl": "De uien zijn goedkoop.",
     "en": "The onions are cheap."
-   }
+   },
+   "more": [
+    {
+     "nl": "Wortels zijn goedkoop.",
+     "en": "Carrots are cheap."
+    },
+    {
+     "nl": "De appels zijn deze week goedkoop.",
+     "en": "The apples are cheap this week."
+    }
+   ]
   },
   {
    "id": "l-vers",
@@ -618,7 +1028,17 @@
    "example": {
     "nl": "Het brood is vers.",
     "en": "The bread is fresh."
-   }
+   },
+   "more": [
+    {
+     "nl": "De vis is vers.",
+     "en": "The fish is fresh."
+    },
+    {
+     "nl": "Dit brood is lekker vers.",
+     "en": "This bread is nice and fresh."
+    }
+   ]
   },
   {
    "id": "l-rijp",
@@ -629,7 +1049,17 @@
    "example": {
     "nl": "Deze banaan is niet rijp.",
     "en": "This banana is not ripe."
-   }
+   },
+   "more": [
+    {
+     "nl": "De tomaten zijn rijp.",
+     "en": "The tomatoes are ripe."
+    },
+    {
+     "nl": "De banaan is nog niet rijp.",
+     "en": "The banana is not ripe yet."
+    }
+   ]
   },
   {
    "id": "l-lekker",
@@ -640,7 +1070,17 @@
    "example": {
     "nl": "Wat een lekkere kaas!",
     "en": "What tasty cheese!"
-   }
+   },
+   "more": [
+    {
+     "nl": "Deze appels zijn lekker.",
+     "en": "These apples are tasty."
+    },
+    {
+     "nl": "Ja, graag. Mmm, die is lekker.",
+     "en": "Yes, please. Mmm, that is tasty."
+    }
+   ]
   },
   {
    "id": "l-half",
@@ -651,7 +1091,17 @@
    "example": {
     "nl": "Een half pond gehakt.",
     "en": "Half a pound of minced meat."
-   }
+   },
+   "more": [
+    {
+     "nl": "Een half brood, alstublieft.",
+     "en": "Half a loaf, please."
+    },
+    {
+     "nl": "Ik wil graag een halve kilo tomaten.",
+     "en": "I would like half a kilo of tomatoes."
+    }
+   ]
   },
   {
    "id": "l-contant",
@@ -662,7 +1112,17 @@
    "example": {
     "nl": "Kan ik contant betalen?",
     "en": "Can I pay in cash?"
-   }
+   },
+   "more": [
+    {
+     "nl": "Hier kun je niet contant betalen.",
+     "en": "You cannot pay in cash here."
+    },
+    {
+     "nl": "Contant of met pin?",
+     "en": "Cash or card?"
+    }
+   ]
   },
   {
    "id": "l-anders-nog",
@@ -673,7 +1133,17 @@
    "example": {
     "nl": "Anders nog iets, mevrouw?",
     "en": "Anything else, madam?"
-   }
+   },
+   "more": [
+    {
+     "nl": "Anders nog iets? Nee, dank u.",
+     "en": "Anything else? No, thank you."
+    },
+    {
+     "nl": "Wilt u anders nog iets?",
+     "en": "Would you like anything else?"
+    }
+   ]
   },
   {
    "id": "l-dat-was-het",
@@ -684,7 +1154,17 @@
    "example": {
     "nl": "Nee, dank u, dat was het.",
     "en": "No, thank you, that is all."
-   }
+   },
+   "more": [
+    {
+     "nl": "Dank u, dat was het.",
+     "en": "Thank you, that is all."
+    },
+    {
+     "nl": "Een brood en melk, dat was het.",
+     "en": "A loaf and milk, that is all."
+    }
+   ]
   },
   {
    "id": "l-elk",
@@ -695,7 +1175,17 @@
    "example": {
     "nl": "Ik eet elke dag fruit.",
     "en": "I eat fruit every day."
-   }
+   },
+   "more": [
+    {
+     "nl": "Elke zaterdag gaan we naar de markt.",
+     "en": "Every Saturday we go to the market."
+    },
+    {
+     "nl": "Elk kind krijgt een appel.",
+     "en": "Every child gets an apple."
+    }
+   ]
   }
  ],
  "grammar": [

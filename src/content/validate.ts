@@ -1,5 +1,6 @@
 import { CORE_WORDS } from './coreWords';
-import { Unit, type Exercise, type LexemeEntry } from './schema';
+import { z } from 'zod';
+import { LexemeEntry, Unit, type Exercise } from './schema';
 import { tokenize } from './text';
 
 export interface ContentIssue {
@@ -40,9 +41,10 @@ export function lexemeForms(l: LexemeEntry): string[] {
 }
 
 /** All Dutch text a learner sees in a unit, with where it came from. */
-export function dutchTexts(u: Unit): { where: string; text: string; kind: 'core' | 'reading' }[] {
-  const out: { where: string; text: string; kind: 'core' | 'reading' }[] = [];
+export function dutchTexts(u: Unit): { where: string; text: string; kind: 'core' | 'reading' | 'extra' }[] {
+  const out: { where: string; text: string; kind: 'core' | 'reading' | 'extra' }[] = [];
   u.dialogue.lines.forEach((l, i) => out.push({ where: `dialogue line ${i + 1}`, text: l.nl, kind: 'core' }));
+  for (const l of u.lexicon) l.more?.forEach((x) => out.push({ where: `examples of ${l.lemma}`, text: x.nl, kind: 'extra' }));
   for (const r of u.readings) out.push({ where: `reading ${r.id}`, text: r.text, kind: 'reading' });
   for (const e of u.exercises) out.push({ where: `exercise ${e.id}`, text: exerciseDutch(e), kind: 'core' });
   for (const g of u.grammar) g.examples.forEach((x) => out.push({ where: `grammar ${g.id}`, text: x.nl, kind: 'core' }));
@@ -227,4 +229,29 @@ export function articleRule(l: LexemeEntry): 'de' | 'het' | null {
   }
   if (/isme$/.test(w)) return 'het';
   return null;
+}
+
+const PhraseFile = z.array(z.object({ title: z.string().min(1).max(60), phrases: z.array(LexemeEntry).min(1) })).min(1);
+
+/** The everyday phrases, which stand outside the units: shape, unique ids and phrases, two more examples each, spelling. */
+export function validatePhrases(raw: unknown, dictionary?: Set<string>): ContentIssue[] {
+  const issue = (severity: ContentIssue['severity'], where: string, message: string): ContentIssue => ({ unitId: 'phrases', severity, where, message });
+  const parsed = PhraseFile.safeParse(raw);
+  if (!parsed.success) return parsed.error.issues.slice(0, 50).map((i) => issue('error', i.path.join('.'), i.message));
+  const issues: ContentIssue[] = [];
+  const seen = new Set<string>();
+  for (const l of parsed.data.flatMap((t) => t.phrases)) {
+    for (const k of [l.id, l.lemma.toLowerCase()]) {
+      if (seen.has(k)) issues.push(issue('error', l.lemma, `"${k}" is listed twice`));
+      seen.add(k);
+    }
+    if (l.pos !== 'phrase') issues.push(issue('error', l.lemma, 'must have pos "phrase"'));
+    if ((l.more?.length ?? 0) < 2) issues.push(issue('warning', l.lemma, 'needs two more example sentences'));
+    const text = [l.lemma, l.example.nl, ...(l.more ?? []).map((x) => x.nl)].join(' ');
+    const names = new Set([...text.matchAll(/(?<![.!?]\s|^)\b([A-Z][a-zà-ÿ]+)/g)].map((m) => m[1]!.toLowerCase()));
+    for (const tok of tokenize(text)) {
+      if (dictionary && !dictionary.has(tok) && !names.has(tok) && !/['-]/.test(tok)) issues.push(issue('warning', l.lemma, `"${tok}" is not in the OpenTaal word list (typo?)`));
+    }
+  }
+  return issues;
 }

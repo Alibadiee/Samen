@@ -49,7 +49,17 @@
    "example": {
     "nl": "Bedankt voor de uitnodiging!",
     "en": "Thanks for the invitation!"
-   }
+   },
+   "more": [
+    {
+     "nl": "Heb je onze uitnodiging gekregen?",
+     "en": "Did you get our invitation?"
+    },
+    {
+     "nl": "We sturen de uitnodigingen morgen.",
+     "en": "We are sending the invitations tomorrow."
+    }
+   ]
   },
   {
    "id": "l-uitnodigen",
@@ -69,7 +79,17 @@
    "example": {
     "nl": "We nodigen de buren uit voor een borrel.",
     "en": "We are inviting the neighbours for drinks."
-   }
+   },
+   "more": [
+    {
+     "nl": "Wie heb je allemaal uitgenodigd?",
+     "en": "Who have you invited?"
+    },
+    {
+     "nl": "We nodigen alle buren uit.",
+     "en": "We are inviting all the neighbours."
+    }
+   ]
   },
   {
    "id": "l-jarig",
@@ -79,7 +99,17 @@
    "example": {
     "nl": "Morgen ben ik jarig.",
     "en": "Tomorrow is my birthday."
-   }
+   },
+   "more": [
+    {
+     "nl": "Ik heb een feestje, want ik ben jarig.",
+     "en": "I’m having a party, because it’s my birthday."
+    },
+    {
+     "nl": "Wie is er vandaag jarig?",
+     "en": "Whose birthday is it today?"
+    }
+   ]
   },
   {
    "id": "l-feliciteren",
@@ -98,7 +128,17 @@
    "example": {
     "nl": "Ik wil je feliciteren met je nieuwe huis.",
     "en": "I want to congratulate you on your new house."
-   }
+   },
+   "more": [
+    {
+     "nl": "Gefeliciteerd met je verjaardag!",
+     "en": "Happy birthday!"
+    },
+    {
+     "nl": "Wat leuk, gefeliciteerd alvast! Hoe laat begint het?",
+     "en": "How nice, congratulations in advance! What time does it start?"
+    }
+   ]
   },
   {
    "id": "l-gast",
@@ -111,7 +151,17 @@
    "example": {
     "nl": "Er komen ongeveer twintig gasten.",
     "en": "About twenty guests are coming."
-   }
+   },
+   "more": [
+    {
+     "nl": "Hoeveel gasten komen er?",
+     "en": "How many guests are coming?"
+    },
+    {
+     "nl": "De gasten blijven tot elf uur.",
+     "en": "The guests are staying until eleven."
+    }
+   ]
   },
   {
    "id": "l-hapje",
@@ -123,7 +173,17 @@
    "example": {
     "nl": "Ik maak een paar Perzische hapjes.",
     "en": "I’m making a few Persian snacks."
-   }
+   },
+   "more": [
+    {
+     "nl": "Gewoon iets drinken met collega's na het werk. Er zijn ook hapjes.",
+     "en": "Just having a drink with colleagues after work. There are snacks too."
+    },
+    {
+     "nl": "Neem gerust nog een hapje.",
+     "en": "Do have another snack."
+    }
+   ]
   },
   {
    "id": "l-langskomen",
@@ -142,7 +202,17 @@
    "example": {
     "nl": "Kom gerust even langs.",
     "en": "Feel free to drop by."
-   }
+   },
+   "more": [
+    {
+     "nl": "Kom gerust een keer langs!",
+     "en": "Do drop by some time!"
+    },
+    {
+     "nl": "Mijn broer kwam gisteren langs.",
+     "en": "My brother dropped by yesterday."
+    }
+   ]
   },
   {
    "id": "l-afspreken",
@@ -162,7 +232,17 @@
    "example": {
     "nl": "Zullen we om acht uur afspreken?",
     "en": "Shall we arrange to meet at eight?"
-   }
+   },
+   "more": [
+    {
+     "nl": "Zullen we voor zaterdag afspreken?",
+     "en": "Shall we meet on Saturday?"
+    },
+    {
+     "nl": "We hebben om acht uur afgesproken.",
+     "en": "We agreed to meet at eight."
+    }
+   ]
   },
   {
    "id": "l-verheugen",
@@ -182,6 +262,16 @@
     "nl": "Ik verheug me op het feest.",
     "en": "I’m looking forward to the party."
    },
+   "more": [
+    {
+     "nl": "Zij verheugt zich op het feest.",
+     "en": "She is looking forward to the party."
+    },
+    {
+     "nl": "We verheugen ons op jullie bezoek.",
+     "en": "We are looking forward to your visit."
+    }
+   ],
    "note": "zich verheugen op + thing"
   },
   {
@@ -202,7 +292,17 @@
    "example": {
     "nl": "Ik herinner me haar naam niet.",
     "en": "I don’t remember her name."
-   }
+   },
+   "more": [
+    {
+     "nl": "Kun je je onze eerste dag hier herinneren?",
+     "en": "Can you remember our first day here?"
+    },
+    {
+     "nl": "Hij herinnert zich niets van het feest.",
+     "en": "He remembers nothing of the party."
+    }
+   ]
   },
   {
    "id": "l-vermaken",
@@ -222,7 +322,17 @@
    "example": {
     "nl": "De kinderen vermaken zich in de tuin.",
     "en": "The children are enjoying themselves in the garden."
-   }
+   },
+   "more": [
+    {
+     "nl": "We hebben ons goed vermaakt.",
+     "en": "We had a great time."
+    },
+    {
+     "nl": "Hebben jullie je vermaakt?",
+     "en": "Did you have a good time?"
+    }
+   ]
   },
   {
    "id": "l-vervelen",
@@ -241,7 +351,17 @@
    "example": {
     "nl": "Op dat feest heb ik me niet verveeld.",
     "en": "I wasn’t bored at that party."
-   }
+   },
+   "more": [
+    {
+     "nl": "De kinderen vervelen zich op het feest.",
+     "en": "The children are bored at the party."
+    },
+    {
+     "nl": "Bij jullie verveel ik me nooit.",
+     "en": "I am never bored at your place."
+    }
+   ]
   },
   {
    "id": "l-voorstellen",
@@ -262,6 +382,16 @@
     "nl": "Mag ik me even voorstellen?",
     "en": "May I introduce myself?"
    },
+   "more": [
+    {
+     "nl": "Zal ik me even voorstellen?",
+     "en": "Shall I introduce myself?"
+    },
+    {
+     "nl": "Hij stelde zich aan alle gasten voor.",
+     "en": "He introduced himself to all the guests."
+    }
+   ],
    "note": "zich iets voorstellen also means to imagine something."
   },
   {
@@ -282,7 +412,17 @@
    "example": {
     "nl": "Je kunt je aanmelden voor het buurtfeest.",
     "en": "You can sign up for the neighbourhood party."
-   }
+   },
+   "more": [
+    {
+     "nl": "U kunt zich via de website aanmelden.",
+     "en": "You can sign up on the website."
+    },
+    {
+     "nl": "Ik heb me voor het buurtfeest aangemeld.",
+     "en": "I have signed up for the neighbourhood party."
+    }
+   ]
   },
   {
    "id": "l-haasten",
@@ -302,7 +442,17 @@
    "example": {
     "nl": "We hoeven ons niet te haasten.",
     "en": "We don’t need to hurry."
-   }
+   },
+   "more": [
+    {
+     "nl": "We moeten ons haasten.",
+     "en": "We have to hurry."
+    },
+    {
+     "nl": "Haast je, de bus komt eraan!",
+     "en": "Hurry up, the bus is coming!"
+    }
+   ]
   },
   {
    "id": "l-proosten",
@@ -320,7 +470,17 @@
    "example": {
     "nl": "Laten we proosten op Marieke!",
     "en": "Let’s toast to Marieke!"
-   }
+   },
+   "more": [
+    {
+     "nl": "Zullen we proosten op de bruid?",
+     "en": "Shall we drink to the bride?"
+    },
+    {
+     "nl": "We proostten op het nieuwe huis.",
+     "en": "We toasted the new house."
+    }
+   ]
   },
   {
    "id": "l-aanwezigheid",
@@ -331,7 +491,17 @@
    "example": {
     "nl": "Bevestig je aanwezigheid voor vrijdag.",
     "en": "Confirm your attendance before Friday."
-   }
+   },
+   "more": [
+    {
+     "nl": "Uw aanwezigheid is niet verplicht.",
+     "en": "Your attendance is not compulsory."
+    },
+    {
+     "nl": "Laat uw aanwezigheid voor vrijdag weten.",
+     "en": "Let us know by Friday whether you will attend."
+    }
+   ]
   },
   {
    "id": "l-natuurlijk",
@@ -341,7 +511,17 @@
    "example": {
     "nl": "Natuurlijk kom ik!",
     "en": "Of course I’m coming!"
-   }
+   },
+   "more": [
+    {
+     "nl": "Natuurlijk. Wat is er?",
+     "en": "Of course. What is it?"
+    },
+    {
+     "nl": "Natuurlijk. Hebt u al ervaring in deze functie?",
+     "en": "Of course. Do you have experience in this position?"
+    }
+   ]
   },
   {
    "id": "l-even",
@@ -352,6 +532,16 @@
     "nl": "Wacht je even?",
     "en": "Will you wait a moment?"
    },
+   "more": [
+    {
+     "nl": "Kom gerust even langs.",
+     "en": "Feel free to drop by."
+    },
+    {
+     "nl": "Kun je even de deur openen?",
+     "en": "Could you just open the door?"
+    }
+   ],
    "note": "Modal particle: makes a request sound friendly and small."
   },
   {
@@ -363,6 +553,16 @@
     "nl": "Ik kom wel, maar later.",
     "en": "I am coming, but later."
    },
+   "more": [
+    {
+     "nl": "Laat het ons wel even weten.",
+     "en": "Do just let us know."
+    },
+    {
+     "nl": "Is dat wel een betrouwbare bron?",
+     "en": "Is that a reliable source?"
+    }
+   ],
    "note": "Contrasts with niet, or reassures."
   },
   {
@@ -375,7 +575,17 @@
    "example": {
     "nl": "We hangen slingers op in de kamer.",
     "en": "We are hanging garlands in the room."
-   }
+   },
+   "more": [
+    {
+     "nl": "Wil je even helpen met de slingers?",
+     "en": "Will you just help with the garlands?"
+    },
+    {
+     "nl": "Help je mij de slingers ophangen?",
+     "en": "Will you help me hang up the garlands?"
+    }
+   ]
   },
   {
    "id": "l-gastvrouw",
@@ -387,7 +597,17 @@
    "example": {
     "nl": "De gastvrouw bedankte iedereen.",
     "en": "The hostess thanked everyone."
-   }
+   },
+   "more": [
+    {
+     "nl": "De gastvrouw schenkt koffie in.",
+     "en": "The hostess pours the coffee."
+    },
+    {
+     "nl": "We bedankten de gastvrouw.",
+     "en": "We thanked the hostess."
+    }
+   ]
   },
   {
    "id": "l-buurtfeest",
@@ -399,7 +619,17 @@
    "example": {
     "nl": "Elk jaar is er een buurtfeest.",
     "en": "There is a neighbourhood party every year."
-   }
+   },
+   "more": [
+    {
+     "nl": "Het buurtfeest is een jaarlijks feest.",
+     "en": "The neighbourhood party is an annual party."
+    },
+    {
+     "nl": "Je kunt je aanmelden voor het buurtfeest.",
+     "en": "You can sign up for the neighbourhood party."
+    }
+   ]
   },
   {
    "id": "l-spelletje",
@@ -411,7 +641,17 @@
    "example": {
     "nl": "Na het eten doen we een spelletje.",
     "en": "After dinner we play a game."
-   }
+   },
+   "more": [
+    {
+     "nl": "Zullen we een spelletje doen?",
+     "en": "Shall we play a game?"
+    },
+    {
+     "nl": "De kinderen spelen een spelletje.",
+     "en": "The children are playing a game."
+    }
+   ]
   },
   {
    "id": "l-verrassing",
@@ -424,7 +664,17 @@
    "example": {
     "nl": "Het feest is een verrassing.",
     "en": "The party is a surprise."
-   }
+   },
+   "more": [
+    {
+     "nl": "Wat een leuke verrassing!",
+     "en": "What a nice surprise!"
+    },
+    {
+     "nl": "Het feest was een verrassing voor haar.",
+     "en": "The party was a surprise for her."
+    }
+   ]
   },
   {
    "id": "l-jammer",
@@ -435,7 +685,17 @@
    "example": {
     "nl": "Wat jammer dat je niet kunt komen!",
     "en": "What a shame you can’t come!"
-   }
+   },
+   "more": [
+    {
+     "nl": "O, jammer. Hebt u een andere kleur?",
+     "en": "Oh, what a pity. Do you have another colour?"
+    },
+    {
+     "nl": "Wat jammer! En zondag?",
+     "en": "What a shame! And Sunday?"
+    }
+   ]
   },
   {
    "id": "l-gezamenlijk",
@@ -445,7 +705,17 @@
    "example": {
     "nl": "We doen een gezamenlijk cadeau.",
     "en": "We are giving a joint present."
-   }
+   },
+   "more": [
+    {
+     "nl": "We geven een gezamenlijk cadeau.",
+     "en": "We are giving a joint present."
+    },
+    {
+     "nl": "Na het werk is er een gezamenlijke maaltijd.",
+     "en": "After work there is a meal together."
+    }
+   ]
   },
   {
    "id": "l-bijdrage",
@@ -457,7 +727,17 @@
    "example": {
     "nl": "Een kleine bijdrage is welkom.",
     "en": "A small contribution is welcome."
-   }
+   },
+   "more": [
+    {
+     "nl": "Iedereen betaalt een kleine bijdrage.",
+     "en": "Everyone pays a small contribution."
+    },
+    {
+     "nl": "Bedankt voor je bijdrage.",
+     "en": "Thank you for your contribution."
+    }
+   ]
   },
   {
    "id": "l-speeltuin",
@@ -469,7 +749,17 @@
    "example": {
     "nl": "De kinderen spelen in de speeltuin.",
     "en": "The children are playing in the playground."
-   }
+   },
+   "more": [
+    {
+     "nl": "Er komt een nieuwe speeltuin in onze buurt.",
+     "en": "A new playground is coming to our neighbourhood."
+    },
+    {
+     "nl": "Achter de school is een speeltuin.",
+     "en": "There is a playground behind the school."
+    }
+   ]
   },
   {
    "id": "l-springkussen",
@@ -481,7 +771,17 @@
    "example": {
     "nl": "Er is een springkussen voor de kinderen.",
     "en": "There is a bouncy castle for the children."
-   }
+   },
+   "more": [
+    {
+     "nl": "Er staat een springkussen op het plein.",
+     "en": "There is a bouncy castle on the square."
+    },
+    {
+     "nl": "De kinderen willen niet van het springkussen af.",
+     "en": "The children do not want to get off the bouncy castle."
+    }
+   ]
   },
   {
    "id": "l-buurtcommissie",
@@ -493,7 +793,17 @@
    "example": {
     "nl": "De buurtcommissie organiseert het feest.",
     "en": "The neighbourhood committee organises the party."
-   }
+   },
+   "more": [
+    {
+     "nl": "Wil jij in de buurtcommissie?",
+     "en": "Would you like to be on the neighbourhood committee?"
+    },
+    {
+     "nl": "De buurtcommissie vergadert elke maand.",
+     "en": "The neighbourhood committee meets every month."
+    }
+   ]
   },
   {
    "id": "l-gymzaal",
@@ -505,7 +815,17 @@
    "example": {
     "nl": "Als het regent, vieren we het in de gymzaal.",
     "en": "If it rains we celebrate in the school gym."
-   }
+   },
+   "more": [
+    {
+     "nl": "Bij regen gaan we naar de gymzaal.",
+     "en": "If it rains, we will go to the gym."
+    },
+    {
+     "nl": "Het feest is in de gymzaal van de school.",
+     "en": "The party is in the school gym."
+    }
+   ]
   },
   {
    "id": "l-jaarlijks",
@@ -515,7 +835,17 @@
    "example": {
     "nl": "Het buurtfeest is een jaarlijks feest.",
     "en": "The neighbourhood party is an annual party."
-   }
+   },
+   "more": [
+    {
+     "nl": "Morgen is het jaarlijkse buurtfeest.",
+     "en": "Tomorrow is the annual neighbourhood party."
+    },
+    {
+     "nl": "De markt wordt jaarlijks gehouden.",
+     "en": "The market is held every year."
+    }
+   ]
   },
   {
    "id": "l-na-afloop",
@@ -525,7 +855,17 @@
    "example": {
     "nl": "Na afloop helpt iedereen mee.",
     "en": "Afterwards everyone helps."
-   }
+   },
+   "more": [
+    {
+     "nl": "Na afloop ruimen we samen op.",
+     "en": "Afterwards we tidy up together."
+    },
+    {
+     "nl": "Blijf je na afloop nog even?",
+     "en": "Are you staying for a bit afterwards?"
+    }
+   ]
   },
   {
    "id": "l-om-de-hoek",
@@ -535,7 +875,17 @@
    "example": {
     "nl": "De school is om de hoek.",
     "en": "The school is round the corner."
-   }
+   },
+   "more": [
+    {
+     "nl": "De bakker zit hier om de hoek.",
+     "en": "The bakery is just round the corner."
+    },
+    {
+     "nl": "We wonen om de hoek bij het park.",
+     "en": "We live round the corner from the park."
+    }
+   ]
   }
  ],
  "grammar": [

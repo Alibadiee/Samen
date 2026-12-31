@@ -1,7 +1,7 @@
 import { loadRecordings, RecordedTts } from '../../src/adapters/recorded';
 import { SilentTts, voiceScore, type AudioPlayer } from '../../src/adapters/speech';
 import { UNITS } from '../../src/content/load';
-import { castVoice, recordingId, spokenLines } from '../../src/content/spoken';
+import { castVoice, recordingId, rolePartner, spokenLines, VOICES } from '../../src/content/spoken';
 
 const audio = () => new Response(new Blob(['mp3']), { headers: { 'content-type': 'audio/mpeg' } });
 function setup(ids: string[], answer: (url: string) => Response | Promise<Response> = audio) {
@@ -14,19 +14,19 @@ function setup(ids: string[], answer: (url: string) => Response | Promise<Respon
 }
 
 describe('recorded course audio', () => {
-  it('plays the character’s own recording, and the slow recording when there is one', async () => {
-    const ids = [recordingId('Hoi!', castVoice('Marieke')), recordingId('Hoi!', castVoice()), recordingId('Hoi!', castVoice(), true)];
+  it('plays the character’s own recording, slowed down when asked', async () => {
+    const ids = [recordingId({ text: 'Hoi!', speaker: 'Marieke' }), recordingId({ text: 'Hoi!' })];
     const { tts, urls, rates, fallback } = setup(ids);
     await tts.speak('Hoi!', { speaker: 'Marieke' });
     await tts.speak('Hoi!', { rate: 0.7 });
     await tts.speak('Hoi!', { speaker: 'Marieke', rate: 0.7 });
-    expect(urls.map((u) => u.split('/').at(-1))).toEqual([`${ids[0]}.mp3`, `${ids[2]}.mp3`, `${ids[0]}.mp3`]);
-    expect(rates).toEqual([1, 1, 0.7]);
+    expect(urls.map((u) => u.split('/').at(-1))).toEqual([`${ids[0]}.mp3`, `${ids[1]}.mp3`, `${ids[0]}.mp3`]);
+    expect(rates).toEqual([1, 0.7, 0.7]);
     expect(fallback.spoken).toEqual([]);
   });
 
   it('uses the fallback voice for anything unrecorded, missing, or offline', async () => {
-    const id = recordingId('Hoi!', castVoice());
+    const id = recordingId({ text: 'Hoi!' });
     const html = setup([id], () => new Response('<html>', { headers: { 'content-type': 'text/html' } }));
     await html.tts.speak('Hoi!');
     await html.tts.speak('Iets nieuws');
@@ -37,7 +37,7 @@ describe('recorded course audio', () => {
   });
 
   it('a line that was replaced while loading stays silent', async () => {
-    const { tts, rates } = setup(['a', 'b'].map((t) => recordingId(t, castVoice())));
+    const { tts, rates } = setup(['a', 'b'].map((t) => recordingId({ text: t })));
     await Promise.all([tts.speak('a'), tts.speak('b')]);
     expect(rates).toHaveLength(1);
   });
@@ -53,13 +53,32 @@ describe('recorded course audio', () => {
     const seen = new Map<string, string>();
     for (const u of UNITS)
       for (const l of spokenLines(u)) {
-        const cast = castVoice(l.speaker, l.voice);
-        const id = recordingId(l.text, cast);
+        const cast = castVoice(l);
+        const id = recordingId(l);
         expect(id).toMatch(/^[0-9a-z]{11}$/);
         expect(seen.get(id) ?? `${cast}|${l.text}`).toBe(`${cast}|${l.text}`);
         seen.set(id, `${cast}|${l.text}`);
       }
     expect(seen.size).toBeGreaterThan(2000);
+  });
+
+  it('spreads loose lines over all the voices, and keeps each speaker in a voice of their own', () => {
+    const count = new Map<string, number>();
+    for (const l of UNITS.flatMap(spokenLines)) if (!l.speaker) count.set(castVoice(l), (count.get(castVoice(l)) ?? 0) + 1);
+    const n = [...count.values()];
+    expect(n).toHaveLength(Object.keys(VOICES).length);
+    expect(Math.min(...n)).toBeGreaterThan(Math.max(...n) * 0.8);
+    for (const { dialogue: d } of UNITS) {
+      const voices = d.speakers.map((s) => new Set(d.lines.filter((l) => l.speaker === s.name).map((l) => castVoice({ text: l.nl, speaker: s.name, voice: s.voice }))));
+      expect(voices.every((v) => v.size <= 1)).toBe(true);
+      expect(new Set(voices.flatMap((v) => [...v])).size).toBe(voices.filter((v) => v.size).length);
+    }
+  });
+
+  it('knows who the partner in a roleplay is', () => {
+    expect(rolePartner({ partnerRole: 'Daan, a friendly colleague.' })).toEqual({ speaker: 'Daan', voice: 'male' });
+    expect(rolePartner({ partnerRole: 'Marieke’s son' })).toEqual({ speaker: 'Marieke’s son', voice: 'male' });
+    expect(rolePartner({ partnerRole: 'Mevrouw De Vries, your manager.' })).toEqual({ speaker: 'De Vries', voice: 'female' });
   });
 });
 

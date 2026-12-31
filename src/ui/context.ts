@@ -14,6 +14,7 @@ export type Route =
   | { name: 'coop'; /** A game to join. */ join?: string; /** A friend to start tonight's ten minutes with. */ play?: string; /** Opened from the end of an evening: goes back there. */ evening?: boolean }
   | { name: 'words' }
   | { name: 'trouble' }
+  | { name: 'saved' }
   | { name: 'settings' };
 
 export interface AppCtx {
@@ -24,6 +25,8 @@ export interface AppCtx {
   reloadAdapters: () => Promise<void>;
   profileId: string;
   showPersian: boolean;
+  /** Words and phrases saved with the star, as card ids without a direction. */
+  starred?: ReadonlySet<string>;
   go: (r: Route) => void;
   /** Set when someone practises without an account in a Samen that has accounts. */
   onSignIn?: () => void;

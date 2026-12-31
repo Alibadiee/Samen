@@ -1,4 +1,5 @@
 import type { Exercise, Lesson, Unit } from '../content/schema';
+import { PHRASES, phraseId } from '../content/phrases';
 import type { GrammarTag } from '../content/taxonomy';
 import type { ProfileState } from '../core/fold';
 import { currentLesson } from './street';
@@ -76,7 +77,7 @@ export interface Evening {
   ms: number;
   answered: number;
   right: number;
-  /** New words met tonight, as card ids without the direction. */
+  /** New words and phrases met tonight, as card ids without the direction. */
   words: string[];
   /** Exercises answered wrong tonight and not yet put right, as "<unit>/<exercise>". */
   misses: string[];
@@ -233,7 +234,8 @@ export function pickExercises(units: readonly Unit[], st: ProfileState, since: n
 }
 
 export const isSpeaking = (e: Exercise) => e.kind === 'shadowing' || e.kind === 'speakAnswer' || (e.kind === 'dialogueComplete' && e.skill === 'speaking');
-export const isEarOrMouth = (e: Exercise) => isSpeaking(e) || e.kind === 'listenChoose' || e.kind === 'dictation' || e.kind === 'minimalPair';
+/** Listening that is about understanding; writing down what was said stays inside the lessons. */
+export const isListening = (e: Exercise) => e.kind === 'listenChoose' || e.kind === 'minimalPair';
 
 /** For each mistake of tonight, another question on the same point; the same question only when there is no other. */
 export function fixesFor(units: readonly Unit[], st: ProfileState, misses: readonly string[], since: number, max = 10): (Picked & { fixes: string })[] {
@@ -261,7 +263,7 @@ const DAY = 86_400_000;
 export function grammarDue(st: ProfileState, now: number): GrammarTag[] {
   return Object.entries(st.tagHistory)
     .flatMap(([tag, all]) => {
-      if (all.length < 3) return [];
+      if (all.length < 3 || SMALL.has(tag)) return [];
       const recent = all.slice(-8);
       const ok = recent.filter((h) => h.ok).length / recent.length;
       const over = now - all.at(-1)!.wall - (ok >= 0.85 ? 14 : ok >= 0.65 ? 7 : 2) * DAY;
@@ -276,31 +278,30 @@ export const WORD_GROUP = 5;
 /** New words a day. Each is learnt in both directions. */
 export const NEW_WORDS_PER_DAY = 10;
 
-export interface NewWord {
-  /** "w:<unit>:<lexeme>", the card id without its direction. */
-  id: string;
-  /** The directions still to learn. */
-  r: boolean;
-  p: boolean;
-}
+/** Everyday phrases a day, on top of the words. */
+export const NEW_PHRASES_PER_DAY = 3;
 
-/** Words of the opened units that miss a card, in teaching order. */
-export function newWords(units: readonly Unit[], st: ProfileState, cards: ReadonlyMap<string, CardState>, max: number): NewWord[] {
-  const out: NewWord[] = [];
+const without = (cardId: string) => cardId.slice(0, -2);
+
+/** Words of the opened units not met yet, in teaching order, as card ids without a direction. */
+export function newWords(units: readonly Unit[], st: ProfileState, cards: ReadonlyMap<string, CardState>, max: number): string[] {
   // Units the placement test skipped come last: most of their words are known.
   const tested = new Set(st.placement?.testedOutUnitIds ?? []);
   const all = opened(units, st);
-  for (const u of [...all.filter((x) => !tested.has(x.id)), ...all.filter((x) => tested.has(x.id))]) {
-    for (const { ref } of unitWordCards(u)) {
-      if (ref.direction !== 'r') continue;
-      if (out.length >= max) return out;
-      const id = ref.cardId.replace(/:r$/, '');
-      const r = !cards.has(`${id}:r`);
-      const p = !cards.has(`${id}:p`);
-      if (r || p) out.push({ id, r, p });
-    }
-  }
-  return out;
+  return [...all.filter((x) => !tested.has(x.id)), ...all.filter((x) => tested.has(x.id))]
+    .flatMap((u) => unitWordCards(u).filter(({ ref }) => ref.direction === 'r' && !cards.has(ref.cardId)))
+    .slice(0, max)
+    .map(({ ref }) => without(ref.cardId));
+}
+
+/** Words met on an earlier evening and not yet asked the other way round, from English to Dutch. The night in between is what makes it stick. */
+function toRecall(st: ProfileState, dayStart: number): string[] {
+  return Object.entries(st.reviewsByCard)
+    .filter(([id, logs]) => id.endsWith(':r') && logs.length > 0 && !st.reviewsByCard[`${without(id)}:p`]?.length)
+    .map(([id, logs]) => ({ id: without(id), met: Math.min(...logs.map((l) => l.wall)) }))
+    .filter((x) => x.met < dayStart)
+    .sort((a, b) => a.met - b.met || (a.id < b.id ? -1 : 1))
+    .map((x) => x.id);
 }
 
 /** How long this learner takes for one review, from the last ones; twelve seconds until there are enough. */
@@ -325,11 +326,18 @@ export interface Tonight {
   /** Those that were waiting before tonight. */
   waiting: number;
   leeches: string[];
-  /** New words for tonight. */
-  fresh: NewWord[];
+  /** New words for tonight, as card ids without a direction. */
+  fresh: string[];
+  /** New everyday phrases for tonight. */
+  phrases: string[];
+  /** Words and phrases met before tonight, to be said in Dutch for the first time. */
+  recall: string[];
   /** Weak grammar points, weakest first. */
   weak: GrammarTag[];
 }
+
+/** De or het and spelling come with the words. Slips there are shown where they happen and get no drills of their own. */
+const SMALL = new Set<string>(['article', 'spelling']);
 
 /** With more words than this still waiting, no new ones are added: after a break the evenings catch up first. */
 export const BACKLOG = 20;
@@ -342,7 +350,8 @@ export function tonightOf(units: readonly Unit[], st: ProfileState, now: number,
     .sort((a, b) => a.retrievability - b.retrievability || a.card.due.getTime() - b.card.due.getTime() || (a.cardId < b.cardId ? -1 : 1))
     .map((c) => c.cardId);
   const today = new Set<string>();
-  for (const [id, logs] of Object.entries(st.reviewsByCard)) if (logs.length && Math.min(...logs.map((l) => l.wall)) >= dayStart) today.add(id.slice(0, -2));
+  for (const [id, logs] of Object.entries(st.reviewsByCard)) if (id.endsWith(':r') && logs.length && Math.min(...logs.map((l) => l.wall)) >= dayStart) today.add(without(id));
+  const phrasesToday = PHRASES.filter((l) => today.has(phraseId(l))).length;
   return {
     units,
     st,
@@ -352,9 +361,11 @@ export function tonightOf(units: readonly Unit[], st: ProfileState, now: number,
     due,
     waiting: due.filter((id) => (cards.get(id)!.card.last_review?.getTime() ?? 0) < dayStart).length,
     leeches: all.filter((c) => c.isLeech).map((c) => c.cardId).sort(),
-    fresh: newWords(units, st, cards, Math.max(0, NEW_WORDS_PER_DAY - today.size)),
+    fresh: newWords(units, st, cards, Math.max(0, NEW_WORDS_PER_DAY - (today.size - phrasesToday))),
+    phrases: PHRASES.map(phraseId).filter((id) => !cards.has(`${id}:r`)).slice(0, Math.max(0, NEW_PHRASES_PER_DAY - phrasesToday)),
+    recall: toRecall(st, dayStart).slice(0, NEW_WORDS_PER_DAY + NEW_PHRASES_PER_DAY),
     weak: Object.entries(weakScores)
-      .filter(([, n]) => n >= WEAK_TAG_MIN_ERRORS)
+      .filter(([tag, n]) => n >= WEAK_TAG_MIN_ERRORS && !SMALL.has(tag))
       .sort((a, b) => b[1] - a[1] || (a[0] < b[0] ? -1 : 1))
       .slice(0, 2)
       .map(([tag]) => tag as GrammarTag),
@@ -363,12 +374,18 @@ export function tonightOf(units: readonly Unit[], st: ProfileState, now: number,
 
 export type Item =
   | { kind: 'card'; cardId: string; again?: boolean }
-  | { kind: 'learn'; step: 'meet' | 'choose' | 'type'; word: string }
+  /** New words or phrases as flashcards, passed one after another. */
+  | { kind: 'deck'; words: string[] }
+  /** A word met before, from English to Dutch for the first time. */
+  | { kind: 'recall'; word: string }
   | { kind: 'exercise'; unitId: string; exercise: Exercise; /** The mistake of tonight this puts right. */ fixes?: string; tag?: GrammarTag }
   | { kind: 'role'; unitId: string };
 
+/** Usual time with one new flashcard: read it, hear it, turn it over, look at the examples. */
+export const CARD_SECONDS = 20;
+
 /** Usual time for one task, for planning only. */
-export const itemSeconds = (i: Item, review = 12) => (i.kind === 'card' ? review : i.kind === 'learn' ? (i.step === 'meet' ? 14 : 10) : i.kind === 'role' ? 200 : 35);
+export const itemSeconds = (i: Item, review = 12) => (i.kind === 'card' ? review : i.kind === 'deck' ? CARD_SECONDS * i.words.length : i.kind === 'recall' ? 10 : i.kind === 'role' ? 200 : 35);
 
 /** Id of "say a part" of a unit's conversation, as it is recorded. */
 export const roleId = (unit: Unit) => `${unit.dialogue.id}-role`;
@@ -381,17 +398,12 @@ function roleFor(t: Tonight): Unit | undefined {
     .sort((a, b) => (at(a, roleId(a)) ?? 0) - (at(b, roleId(b)) ?? 0) || b.number - a.number)[0];
 }
 
-/** New words in groups of five: meet them, choose the meaning, then type them. */
-export function learnItems(words: readonly NewWord[]): Item[] {
-  const out: Item[] = [];
-  for (let i = 0; i < words.length; i += WORD_GROUP) {
-    const group = words.slice(i, i + WORD_GROUP);
-    const add = (step: 'meet' | 'choose' | 'type', of: NewWord[]) => out.push(...of.map((w): Item => ({ kind: 'learn', step, word: w.id })));
-    add('meet', group.filter((w) => w.r));
-    add('choose', group.filter((w) => w.r));
-    add('type', group.filter((w) => w.p));
-  }
-  return out;
+/** Five words, the phrases of tonight, the other words, and then the words of earlier evenings from English to Dutch. */
+export function learnItems(t: Pick<Tonight, 'fresh' | 'phrases' | 'recall'>): Item[] {
+  // Counted from the end, so an evening that was left after the first five carries on with the phrases.
+  const first = Math.max(0, t.fresh.length - WORD_GROUP);
+  const decks = [t.fresh.slice(0, first), t.phrases, t.fresh.slice(first)].filter((words) => words.length > 0);
+  return [...decks.map((words): Item => ({ kind: 'deck', words })), ...t.recall.map((word): Item => ({ kind: 'recall', word }))];
 }
 
 const cardItem = (cardId: string): Item => ({ kind: 'card', cardId });
@@ -412,11 +424,11 @@ export function itemsFor(kind: BlockKind, t: Tonight, e: Pick<Evening, 'misses'>
       return [...out, ...grammar];
     }
     case 'words':
-      return t.waiting > BACKLOG ? t.due.map(cardItem) : [...learnItems(t.fresh), ...t.due.map(cardItem)];
+      return t.waiting > BACKLOG ? t.due.map(cardItem) : [...learnItems(t), ...t.due.map(cardItem)];
     case 'speak': {
       const role = roleFor(t);
       const of = (want: (x: Exercise) => boolean, max: number) => pickExercises(t.units, t.st, t.dayStart, want, max).map((p): Item => ({ kind: 'exercise', ...p }));
-      return [...(role ? [{ kind: 'role', unitId: role.id } as Item] : []), ...of(isSpeaking, 12), ...of((x) => isEarOrMouth(x) && !isSpeaking(x), 12)];
+      return [...(role ? [{ kind: 'role', unitId: role.id } as Item] : []), ...of(isSpeaking, 12), ...of(isListening, 12)];
     }
     case 'fix':
       return [
@@ -437,6 +449,7 @@ export interface Outline {
   minutes: number;
   reviews: number;
   words: number;
+  phrases: number;
   weak: GrammarTag[];
   work: Work | undefined;
   role: boolean;
@@ -457,7 +470,8 @@ export function outline(t: Tonight, minutes: number): Outline {
   return {
     minutes,
     reviews: t.due.length,
-    words: itemsFor('words', t, { misses: [] }).filter((i) => i.kind === 'learn' && i.step === 'type').length,
+    words: t.waiting > BACKLOG ? 0 : t.fresh.length,
+    phrases: t.waiting > BACKLOG ? 0 : t.phrases.length,
     weak: t.weak,
     work: workFor(t, 0),
     role: itemsFor('speak', t, { misses: [] })[0]?.kind === 'role',

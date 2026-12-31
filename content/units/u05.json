@@ -49,6 +49,16 @@
     "nl": "Wil je nog een drankje?",
     "en": "Would you like another drink?"
    },
+   "more": [
+    {
+     "nl": "Wil je een drankje?",
+     "en": "Would you like a drink?"
+    },
+    {
+     "nl": "We nemen eerst een drankje.",
+     "en": "We will have a drink first."
+    }
+   ],
    "fa": "نوشیدنی"
   },
   {
@@ -61,7 +71,17 @@
    "example": {
     "nl": "De menukaart ligt op tafel.",
     "en": "The menu is on the table."
-   }
+   },
+   "more": [
+    {
+     "nl": "Mag ik de menukaart zien?",
+     "en": "May I see the menu?"
+    },
+    {
+     "nl": "De menukaart is ook in het Engels.",
+     "en": "The menu is in English too."
+    }
+   ]
   },
   {
    "id": "l-reservering",
@@ -74,6 +94,16 @@
     "nl": "Ik heb een reservering voor vanavond.",
     "en": "I have a reservation for tonight."
    },
+   "more": [
+    {
+     "nl": "Heeft u een reservering?",
+     "en": "Do you have a reservation?"
+    },
+    {
+     "nl": "De reservering is voor zeven uur.",
+     "en": "The reservation is for seven o'clock."
+    }
+   ],
    "fa": "رزرو"
   },
   {
@@ -85,7 +115,17 @@
    "example": {
     "nl": "De bediening is hier heel vriendelijk.",
     "en": "The service here is very friendly."
-   }
+   },
+   "more": [
+    {
+     "nl": "De bediening is hier snel.",
+     "en": "The service is quick here."
+    },
+    {
+     "nl": "De bediening was heel vriendelijk.",
+     "en": "The staff were very friendly."
+    }
+   ]
   },
   {
    "id": "l-kraanwater",
@@ -96,7 +136,17 @@
    "example": {
     "nl": "Mag ik een glas kraanwater?",
     "en": "May I have a glass of tap water?"
-   }
+   },
+   "more": [
+    {
+     "nl": "Kraanwater is hier gratis.",
+     "en": "Tap water is free here."
+    },
+    {
+     "nl": "In Nederland kun je kraanwater drinken.",
+     "en": "In the Netherlands you can drink tap water."
+    }
+   ]
   },
   {
    "id": "l-heerlijk",
@@ -106,7 +156,17 @@
    "example": {
     "nl": "De soep is heerlijk.",
     "en": "The soup is delicious."
-   }
+   },
+   "more": [
+    {
+     "nl": "De appeltaart met slagroom is heerlijk.",
+     "en": "The apple pie with whipped cream is delicious."
+    },
+    {
+     "nl": "Dat ruikt heerlijk!",
+     "en": "That smells delicious!"
+    }
+   ]
   },
   {
    "id": "l-cafe",
@@ -119,6 +179,16 @@
     "nl": "Het café is op de hoek.",
     "en": "The café is on the corner."
    },
+   "more": [
+    {
+     "nl": "Zullen we in het café afspreken?",
+     "en": "Shall we meet at the café?"
+    },
+    {
+     "nl": "Dit café is altijd druk.",
+     "en": "This café is always busy."
+    }
+   ],
    "fa": "کافه"
   },
   {
@@ -131,7 +201,17 @@
    "example": {
     "nl": "We zitten op het terras.",
     "en": "We are sitting on the terrace."
-   }
+   },
+   "more": [
+    {
+     "nl": "We kunnen op het terras eten.",
+     "en": "We can eat on the terrace."
+    },
+    {
+     "nl": "Kijk, er is nog een tafel op het terras.",
+     "en": "Look, there is still a table on the terrace."
+    }
+   ]
   },
   {
    "id": "l-kaart",
@@ -143,7 +223,17 @@
    "example": {
     "nl": "Mag ik de kaart?",
     "en": "May I have the menu?"
-   }
+   },
+   "more": [
+    {
+     "nl": "Kunnen we de kaart zien?",
+     "en": "Can we see the menu?"
+    },
+    {
+     "nl": "Kunt u de kaart brengen?",
+     "en": "Could you bring the menu?"
+    }
+   ]
   },
   {
    "id": "l-ober",
@@ -156,6 +246,16 @@
     "nl": "De ober brengt de koffie.",
     "en": "The waiter brings the coffee."
    },
+   "more": [
+    {
+     "nl": "De ober komt zo.",
+     "en": "The waiter is coming in a moment."
+    },
+    {
+     "nl": "Vraag het even aan de ober.",
+     "en": "Just ask the waiter."
+    }
+   ],
    "fa": "پیشخدمت"
   },
   {
@@ -169,6 +269,16 @@
     "nl": "Mag ik de rekening?",
     "en": "May I have the bill?"
    },
+   "more": [
+    {
+     "nl": "Kunt u de rekening brengen?",
+     "en": "Could you bring the bill?"
+    },
+    {
+     "nl": "Hoe vraagt u om de rekening?",
+     "en": "How do you ask for the bill?"
+    }
+   ],
    "fa": "صورت‌حساب"
   },
   {
@@ -182,6 +292,16 @@
     "nl": "We geven een kleine fooi.",
     "en": "We give a small tip."
    },
+   "more": [
+    {
+     "nl": "Een fooi is niet verplicht.",
+     "en": "A tip is not compulsory."
+    },
+    {
+     "nl": "We geven de ober een fooi.",
+     "en": "We are giving the waiter a tip."
+    }
+   ],
    "fa": "انعام"
   },
   {
@@ -195,6 +315,16 @@
     "nl": "Een kopje thee, alstublieft.",
     "en": "A cup of tea, please."
    },
+   "more": [
+    {
+     "nl": "Ik wil graag een kopje koffie.",
+     "en": "I would like a cup of coffee."
+    },
+    {
+     "nl": "Wil je nog een kopje koffie?",
+     "en": "Would you like another cup of coffee?"
+    }
+   ],
    "fa": "فنجان"
   },
   {
@@ -208,6 +338,16 @@
     "nl": "Mag ik een glas water?",
     "en": "May I have a glass of water?"
    },
+   "more": [
+    {
+     "nl": "Ik wil graag een glas sap.",
+     "en": "I would like a glass of juice."
+    },
+    {
+     "nl": "Mag ik een glas kraanwater?",
+     "en": "May I have a glass of tap water?"
+    }
+   ],
    "fa": "لیوان"
   },
   {
@@ -221,6 +361,16 @@
     "nl": "Het bord is nog warm.",
     "en": "The plate is still warm."
    },
+   "more": [
+    {
+     "nl": "De lepel ligt naast het bord.",
+     "en": "The spoon is next to the plate."
+    },
+    {
+     "nl": "De borden staan in de kast.",
+     "en": "The plates are in the cupboard."
+    }
+   ],
    "fa": "بشقاب"
   },
   {
@@ -234,6 +384,16 @@
     "nl": "Ik heb geen vork.",
     "en": "I have no fork."
    },
+   "more": [
+    {
+     "nl": "Kunt u nog een vork brengen?",
+     "en": "Could you bring another fork?"
+    },
+    {
+     "nl": "Je vork ligt links van het bord.",
+     "en": "Your fork is to the left of the plate."
+    }
+   ],
    "fa": "چنگال"
   },
   {
@@ -247,6 +407,16 @@
     "nl": "Mag ik een ander mes?",
     "en": "May I have another knife?"
    },
+   "more": [
+    {
+     "nl": "Dit mes is niet scherp.",
+     "en": "This knife is not sharp."
+    },
+    {
+     "nl": "Snijd de kaas met een mes.",
+     "en": "Cut the cheese with a knife."
+    }
+   ],
    "fa": "چاقو"
   },
   {
@@ -260,6 +430,16 @@
     "nl": "De lepel ligt naast het bord.",
     "en": "The spoon is next to the plate."
    },
+   "more": [
+    {
+     "nl": "Een lepel voor de soep, alstublieft.",
+     "en": "A spoon for the soup, please."
+    },
+    {
+     "nl": "Er ligt geen lepel op tafel.",
+     "en": "There is no spoon on the table."
+    }
+   ],
    "fa": "قاشق"
   },
   {
@@ -273,6 +453,16 @@
     "nl": "Ik wil graag een glas sap.",
     "en": "I would like a glass of juice."
    },
+   "more": [
+    {
+     "nl": "Een fles sap, graag.",
+     "en": "A bottle of juice, please."
+    },
+    {
+     "nl": "Ik drink graag vers sap.",
+     "en": "I like drinking fresh juice."
+    }
+   ],
    "fa": "آبمیوه"
   },
   {
@@ -286,6 +476,16 @@
     "nl": "De wijn is lekker.",
     "en": "The wine is nice."
    },
+   "more": [
+    {
+     "nl": "Wilt u rode of witte wijn?",
+     "en": "Would you like red or white wine?"
+    },
+    {
+     "nl": "Een glas witte wijn, graag.",
+     "en": "A glass of white wine, please."
+    }
+   ],
    "fa": "شراب"
   },
   {
@@ -298,7 +498,17 @@
    "example": {
     "nl": "Twee biertjes, alstublieft.",
     "en": "Two beers, please."
-   }
+   },
+   "more": [
+    {
+     "nl": "Alsjeblieft, je biertje.",
+     "en": "Here you are, your beer."
+    },
+    {
+     "nl": "Het biertje is lekker koud.",
+     "en": "The beer is nice and cold."
+    }
+   ]
   },
   {
    "id": "l-suiker",
@@ -311,6 +521,16 @@
     "nl": "Ik gebruik geen suiker.",
     "en": "I do not use sugar."
    },
+   "more": [
+    {
+     "nl": "Natuurlijk. Met melk en suiker?",
+     "en": "Of course. With milk and sugar?"
+    },
+    {
+     "nl": "Gebruikt u suiker?",
+     "en": "Do you take sugar?"
+    }
+   ],
    "fa": "شکر"
   },
   {
@@ -324,6 +544,16 @@
     "nl": "De soep is heet.",
     "en": "The soup is hot."
    },
+   "more": [
+    {
+     "nl": "De soep is heerlijk.",
+     "en": "The soup is delicious."
+    },
+    {
+     "nl": "Hier is de soep. Eet smakelijk!",
+     "en": "Here is the soup. Enjoy your meal!"
+    }
+   ],
    "fa": "سوپ"
   },
   {
@@ -337,6 +567,16 @@
     "nl": "Zij kiest een salade.",
     "en": "She chooses a salad."
    },
+   "more": [
+    {
+     "nl": "Ik neem een salade met kip.",
+     "en": "I will have a salad with chicken."
+    },
+    {
+     "nl": "De salade is heel vers.",
+     "en": "The salad is very fresh."
+    }
+   ],
    "fa": "سالاد"
   },
   {
@@ -349,6 +589,16 @@
     "nl": "Ik eet geen vlees.",
     "en": "I do not eat meat."
    },
+   "more": [
+    {
+     "nl": "Ik wil graag een broodje, maar geen vlees.",
+     "en": "I would like a sandwich, but no meat."
+    },
+    {
+     "nl": "Eet je vlees?",
+     "en": "Do you eat meat?"
+    }
+   ],
    "fa": "گوشت"
   },
   {
@@ -362,6 +612,16 @@
     "nl": "Wat is het gerecht van de dag?",
     "en": "What is the dish of the day?"
    },
+   "more": [
+    {
+     "nl": "Heeft u ook vegetarische gerechten?",
+     "en": "Do you also have vegetarian dishes?"
+    },
+    {
+     "nl": "Wat is het populairste gerecht hier?",
+     "en": "What is the most popular dish here?"
+    }
+   ],
    "fa": "غذا"
   },
   {
@@ -375,6 +635,16 @@
     "nl": "Wil je nog een toetje?",
     "en": "Would you like a dessert?"
    },
+   "more": [
+    {
+     "nl": "Wilt u nog een toetje?",
+     "en": "Would you like a dessert?"
+    },
+    {
+     "nl": "Als toetje neem ik ijs.",
+     "en": "I will have ice cream for dessert."
+    }
+   ],
    "fa": "دسر"
   },
   {
@@ -387,7 +657,17 @@
    "example": {
     "nl": "De appeltaart met slagroom is heerlijk.",
     "en": "The apple pie with whipped cream is delicious."
-   }
+   },
+   "more": [
+    {
+     "nl": "Dan neem ik appeltaart. Met slagroom!",
+     "en": "Then I will have apple pie. With whipped cream!"
+    },
+    {
+     "nl": "Wat neem jij? De appeltaart is hier lekker.",
+     "en": "What are you having? The apple pie is good here."
+    }
+   ]
   },
   {
    "id": "l-slagroom",
@@ -399,6 +679,16 @@
     "nl": "Met of zonder slagroom?",
     "en": "With or without whipped cream?"
    },
+   "more": [
+    {
+     "nl": "Dan neem ik appeltaart. Met slagroom!",
+     "en": "Then I will have apple pie. With whipped cream!"
+    },
+    {
+     "nl": "De appeltaart met slagroom is heerlijk.",
+     "en": "The apple pie with whipped cream is delicious."
+    }
+   ],
    "fa": "خامه"
   },
   {
@@ -418,6 +708,16 @@
     "nl": "Wilt u nu bestellen?",
     "en": "Would you like to order now?"
    },
+   "more": [
+    {
+     "nl": "Ik wil graag een broodje bestellen.",
+     "en": "I would like to order a sandwich."
+    },
+    {
+     "nl": "Hier is de kaart. Wat wilt u bestellen?",
+     "en": "Here is the menu. What would you like to order?"
+    }
+   ],
    "fa": "سفارش دادن"
   },
   {
@@ -437,6 +737,16 @@
     "nl": "Ik wil graag een tafel reserveren.",
     "en": "I would like to book a table."
    },
+   "more": [
+    {
+     "nl": "Wij willen een tafel reserveren.",
+     "en": "We want to book a table."
+    },
+    {
+     "nl": "Moet je hier reserveren?",
+     "en": "Do you have to book here?"
+    }
+   ],
    "fa": "رزرو کردن"
   },
   {
@@ -456,6 +766,16 @@
     "nl": "Je mag kiezen.",
     "en": "You may choose."
    },
+   "more": [
+    {
+     "nl": "Zij kiest een salade.",
+     "en": "She chooses a salad."
+    },
+    {
+     "nl": "U kunt een broodje kaas of een broodje ei kiezen.",
+     "en": "You can choose a cheese sandwich or an egg sandwich."
+    }
+   ],
    "fa": "انتخاب کردن"
   },
   {
@@ -475,6 +795,16 @@
     "nl": "Kunt u nog een glas brengen?",
     "en": "Could you bring another glass?"
    },
+   "more": [
+    {
+     "nl": "Kunt u de kaart brengen?",
+     "en": "Could you bring the menu?"
+    },
+    {
+     "nl": "De ober brengt de koffie.",
+     "en": "The waiter brings the coffee."
+    }
+   ],
    "fa": "آوردن"
   },
   {
@@ -494,6 +824,16 @@
     "nl": "Mag ik een menu? Ja, u krijgt de kaart zo.",
     "en": "May I have a menu? Yes, you will get it in a moment."
    },
+   "more": [
+    {
+     "nl": "U krijgt een bevestiging per e-mail.",
+     "en": "You will get a confirmation by email."
+    },
+    {
+     "nl": "Mag ik de rekening krijgen?",
+     "en": "May I have the bill?"
+    }
+   ],
    "fa": "دریافت کردن"
   },
   {
@@ -512,7 +852,17 @@
    "example": {
     "nl": "Smaakt het?",
     "en": "Does it taste good?"
-   }
+   },
+   "more": [
+    {
+     "nl": "Heeft het gesmaakt?",
+     "en": "Did you enjoy it?"
+    },
+    {
+     "nl": "De soep smaakt heel goed.",
+     "en": "The soup tastes very good."
+    }
+   ]
   },
   {
    "id": "l-heet",
@@ -523,6 +873,16 @@
     "nl": "Pas op, de thee is heet.",
     "en": "Careful, the tea is very hot."
    },
+   "more": [
+    {
+     "nl": "De soep is heet.",
+     "en": "The soup is hot."
+    },
+    {
+     "nl": "Pas op, het bord is heet!",
+     "en": "Careful, the plate is hot!"
+    }
+   ],
    "fa": "داغ"
   },
   {
@@ -534,6 +894,16 @@
     "nl": "Het biertje is lekker koud.",
     "en": "The beer is nice and cold."
    },
+   "more": [
+    {
+     "nl": "Mijn soep is koud.",
+     "en": "My soup is cold."
+    },
+    {
+     "nl": "Ik heb het koud.",
+     "en": "I am cold."
+    }
+   ],
    "fa": "سرد"
   },
   {
@@ -545,6 +915,16 @@
     "nl": "Heeft u ook vegetarische gerechten?",
     "en": "Do you also have vegetarian dishes?"
    },
+   "more": [
+    {
+     "nl": "Is dit gerecht vegetarisch?",
+     "en": "Is this dish vegetarian?"
+    },
+    {
+     "nl": "Ik eet vegetarisch.",
+     "en": "I eat vegetarian food."
+    }
+   ],
    "fa": "گیاهی"
   },
   {
@@ -556,6 +936,16 @@
     "nl": "We willen graag apart betalen.",
     "en": "We would like to pay separately."
    },
+   "more": [
+    {
+     "nl": "Ja hoor. Samen of apart?",
+     "en": "Sure. Together or separately?"
+    },
+    {
+     "nl": "Wij willen graag apart betalen.",
+     "en": "We would like to pay separately."
+    }
+   ],
    "fa": "جداگانه"
   },
   {
@@ -567,6 +957,16 @@
     "nl": "Ik ben allergisch voor noten.",
     "en": "I am allergic to nuts."
    },
+   "more": [
+    {
+     "nl": "Bent u ergens allergisch voor?",
+     "en": "Are you allergic to anything?"
+    },
+    {
+     "nl": "Mijn zoon is allergisch voor melk.",
+     "en": "My son is allergic to milk."
+    }
+   ],
    "fa": "حساس"
   },
   {
@@ -580,6 +980,16 @@
     "nl": "Zitten er noten in de taart?",
     "en": "Are there nuts in the pie?"
    },
+   "more": [
+    {
+     "nl": "Hij kan geen noten eten.",
+     "en": "He cannot eat nuts."
+    },
+    {
+     "nl": "Ik ben allergisch voor noten.",
+     "en": "I am allergic to nuts."
+    }
+   ],
    "fa": "آجیل"
   },
   {
@@ -591,6 +1001,16 @@
     "nl": "Hier is de soep. Eet smakelijk!",
     "en": "Here is the soup. Enjoy your meal!"
    },
+   "more": [
+    {
+     "nl": "Hier is uw pizza. Eet smakelijk!",
+     "en": "Here is your pizza. Enjoy your meal!"
+    },
+    {
+     "nl": "Eet smakelijk allemaal!",
+     "en": "Enjoy your meal, everyone!"
+    }
+   ],
    "fa": "نوش جان"
   }
  ],

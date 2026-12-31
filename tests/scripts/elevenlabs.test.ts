@@ -1,4 +1,4 @@
-import { ElevenLabs, elevenText } from '../../scripts/elevenlabs';
+import { ElevenLabs } from '../../scripts/elevenlabs';
 
 const mp3 = () => new Response(new Uint8Array(900));
 function setup(...answers: (() => Response)[]) {
@@ -9,13 +9,14 @@ function setup(...answers: (() => Response)[]) {
 }
 
 describe('ElevenLabs recordings', () => {
-  it('asks for Dutch from the expressive model, with a tag for slow lines', async () => {
+  it('asks for Dutch from the expressive model, or the cheaper one', async () => {
     const { calls, make } = setup(mp3);
-    await make('KEY').synthesize('Hoi!', 'v1', true);
+    await make('KEY').synthesize('Hoi!', 'v1');
     expect(calls[0]!.url).toContain('/text-to-speech/v1?');
-    expect(JSON.parse(calls[0]!.init.body as string)).toEqual({ text: '[slowly and clearly] Hoi!', model_id: 'eleven_v4', language_code: 'nl' });
+    expect(JSON.parse(calls[0]!.init.body as string)).toEqual({ text: 'Hoi!', model_id: 'eleven_v4', language_code: 'nl' });
     expect(calls[0]!.init.headers).toMatchObject({ 'xi-api-key': 'KEY' });
-    expect(elevenText('Hoi!', false)).toBe('Hoi!');
+    await make('KEY').synthesize('Hoi!', 'v1', 'turbo');
+    expect(JSON.parse(calls[1]!.init.body as string)).toMatchObject({ model_id: 'eleven_v4_turbo' });
   });
 
   it('leaves the key out when a network secret adds it', async () => {

@@ -44,6 +44,16 @@
         "nl": "Vul hier uw rekeningnummer in.",
         "en": "Fill in your account number here."
       },
+      "more": [
+        {
+          "nl": "Wat is uw rekeningnummer?",
+          "en": "What is your account number?"
+        },
+        {
+          "nl": "Controleer het rekeningnummer goed.",
+          "en": "Check the account number carefully."
+        }
+      ],
       "fa": "شماره حساب"
     },
     {
@@ -57,6 +67,16 @@
         "nl": "Op mijn afschrift staat het bedrag twee keer.",
         "en": "The amount appears twice on my statement."
       },
+      "more": [
+        {
+          "nl": "U hoeft niets te doen. Controleer wel uw afschrift.",
+          "en": "You do not have to do anything. Do check your statement."
+        },
+        {
+          "nl": "Klopt. Op mijn afschrift staat twee keer honderdtwintig euro.",
+          "en": "That is right. My statement shows one hundred and twenty euros twice."
+        }
+      ],
       "fa": "صورت‌حساب بانکی"
     },
     {
@@ -70,6 +90,16 @@
         "nl": "Welk bedrag moet ik betalen?",
         "en": "Which amount do I have to pay?"
       },
+      "more": [
+        {
+          "nl": "U hoeft het bedrag niet opnieuw te betalen.",
+          "en": "You do not have to pay the amount again."
+        },
+        {
+          "nl": "Op mijn afschrift staat het bedrag twee keer.",
+          "en": "The amount appears twice on my statement."
+        }
+      ],
       "fa": "مبلغ"
     },
     {
@@ -83,6 +113,16 @@
         "nl": "De betaling is nog niet binnen.",
         "en": "The payment has not come in yet."
       },
+      "more": [
+        {
+          "nl": "Uw betaling is ontvangen.",
+          "en": "Your payment has been received."
+        },
+        {
+          "nl": "De betaling is mislukt.",
+          "en": "The payment failed."
+        }
+      ],
       "fa": "پرداخت"
     },
     {
@@ -95,7 +135,17 @@
       "example": {
         "nl": "De huur gaat per automatische incasso.",
         "en": "The rent is paid by automatic direct debit."
-      }
+      },
+      "more": [
+        {
+          "nl": "Ik betaal de huur via incasso.",
+          "en": "I pay the rent by direct debit."
+        },
+        {
+          "nl": "U kunt de incasso stopzetten.",
+          "en": "You can stop the direct debit."
+        }
+      ]
     },
     {
       "id": "l-aanmaning",
@@ -107,7 +157,17 @@
       "example": {
         "nl": "Na de herinnering volgt een aanmaning.",
         "en": "After the reminder comes a formal demand."
-      }
+      },
+      "more": [
+        {
+          "nl": "Na de aanmaning komt soms een incassobureau.",
+          "en": "After the final notice a collection agency sometimes follows."
+        },
+        {
+          "nl": "Ik kreeg een aanmaning in de post.",
+          "en": "I got a demand for payment in the post."
+        }
+      ]
     },
     {
       "id": "l-verzekering",
@@ -120,6 +180,16 @@
         "nl": "Elke inwoner moet een zorgverzekering hebben.",
         "en": "Every resident must have health insurance."
       },
+      "more": [
+        {
+          "nl": "Wat voor verzekering zoek jij?",
+          "en": "What kind of insurance are you looking for?"
+        },
+        {
+          "nl": "De verzekering vergoedt de tandarts niet.",
+          "en": "The insurance does not reimburse the dentist."
+        }
+      ],
       "fa": "بیمه"
     },
     {
@@ -133,6 +203,16 @@
         "nl": "Onze zorgverzekering is dit jaar duurder.",
         "en": "Our health insurance is more expensive this year."
       },
+      "more": [
+        {
+          "nl": "Elke inwoner moet een zorgverzekering hebben.",
+          "en": "Every resident must have health insurance."
+        },
+        {
+          "nl": "Wat kost je zorgverzekering per maand?",
+          "en": "How much is your health insurance per month?"
+        }
+      ],
       "fa": "بیمه درمانی"
     },
     {
@@ -146,6 +226,16 @@
         "nl": "De premie is honderdvijftig euro per maand.",
         "en": "The premium is one hundred and fifty euros a month."
       },
+      "more": [
+        {
+          "nl": "Vergelijk eerst de premies.",
+          "en": "Compare the premiums first."
+        },
+        {
+          "nl": "De premie wordt elke maand afgeschreven.",
+          "en": "The premium is debited every month."
+        }
+      ],
       "fa": "حق بیمه"
     },
     {
@@ -158,6 +248,16 @@
         "nl": "Vorig jaar was mijn eigen risico driehonderdvijfentachtig euro.",
         "en": "Last year my excess was three hundred and eighty-five euros."
       },
+      "more": [
+        {
+          "nl": "Het eigen risico geldt niet voor de huisarts.",
+          "en": "The excess does not apply to the GP."
+        },
+        {
+          "nl": "Ik heb mijn eigen risico al betaald.",
+          "en": "I have already paid my excess."
+        }
+      ],
       "fa": "فرانشیز"
     },
     {
@@ -171,6 +271,16 @@
         "nl": "Ik ben mijn pinpas kwijt.",
         "en": "I have lost my debit card."
       },
+      "more": [
+        {
+          "nl": "De bank heeft mijn pinpas geblokkeerd.",
+          "en": "The bank has blocked my card."
+        },
+        {
+          "nl": "Mijn nieuwe pinpas komt per post.",
+          "en": "My new debit card is coming by post."
+        }
+      ],
       "fa": "کارت بانکی"
     },
     {
@@ -184,6 +294,16 @@
         "nl": "Geef je pincode nooit aan iemand anders.",
         "en": "Never give your PIN to anyone else."
       },
+      "more": [
+        {
+          "nl": "Heeft u iemand uw pincode gegeven?",
+          "en": "Have you given anyone your PIN?"
+        },
+        {
+          "nl": "Voer uw pincode in.",
+          "en": "Enter your PIN."
+        }
+      ],
       "fa": "رمز کارت"
     },
     {
@@ -196,7 +316,17 @@
       "example": {
         "nl": "Mag ik uw klantnummer?",
         "en": "May I have your customer number?"
-      }
+      },
+      "more": [
+        {
+          "nl": "Kunt u mij uw klantnummer geven?",
+          "en": "Can you give me your customer number?"
+        },
+        {
+          "nl": "Het klantnummer staat boven aan de brief.",
+          "en": "The customer number is at the top of the letter."
+        }
+      ]
     },
     {
       "id": "l-voorwaarde",
@@ -209,6 +339,16 @@
         "nl": "Lees eerst de voorwaarden.",
         "en": "Read the terms first."
       },
+      "more": [
+        {
+          "nl": "Onder één voorwaarde ga ik akkoord.",
+          "en": "I agree on one condition."
+        },
+        {
+          "nl": "De voorwaarden zijn veranderd.",
+          "en": "The conditions have changed."
+        }
+      ],
       "fa": "شرط"
     },
     {
@@ -222,6 +362,16 @@
         "nl": "U kunt in drie termijnen betalen.",
         "en": "You can pay in three instalments."
       },
+      "more": [
+        {
+          "nl": "Kan ik in termijnen betalen?",
+          "en": "Can I pay in instalments?"
+        },
+        {
+          "nl": "Als dat lastig is, is het mogelijk om in termijnen te betalen.",
+          "en": "If that is difficult, it is possible to pay in instalments."
+        }
+      ],
       "fa": "قسط؛ مهلت"
     },
     {
@@ -235,6 +385,16 @@
         "nl": "Oplichters sturen soms berichten die echt lijken.",
         "en": "Scammers sometimes send messages that look real."
       },
+      "more": [
+        {
+          "nl": "Pas op voor oplichters aan de telefoon.",
+          "en": "Beware of scammers on the phone."
+        },
+        {
+          "nl": "De oplichter vroeg om mijn code.",
+          "en": "The scammer asked for my code."
+        }
+      ],
       "fa": "کلاهبردار"
     },
     {
@@ -255,6 +415,16 @@
         "nl": "Ik maak het geld vanavond over.",
         "en": "I will transfer the money tonight."
       },
+      "more": [
+        {
+          "nl": "Kun je het geld vandaag overmaken?",
+          "en": "Can you transfer the money today?"
+        },
+        {
+          "nl": "Ik heb twintig euro naar je overgemaakt.",
+          "en": "I have transferred twenty euros to you."
+        }
+      ],
       "fa": "واریز کردن"
     },
     {
@@ -275,6 +445,16 @@
         "nl": "De premie wordt elke maand afgeschreven.",
         "en": "The premium is debited every month."
       },
+      "more": [
+        {
+          "nl": "Het geld is twee keer van mijn rekening afgeschreven.",
+          "en": "The money has been debited from my account twice."
+        },
+        {
+          "nl": "De bank schrijft elke maand twee euro af.",
+          "en": "The bank debits two euros every month."
+        }
+      ],
       "fa": "برداشت کردن از حساب"
     },
     {
@@ -294,7 +474,17 @@
       "example": {
         "nl": "We storten het bedrag binnen vijf dagen terug.",
         "en": "We will refund the amount within five days."
-      }
+      },
+      "more": [
+        {
+          "nl": "Dat is het bedrag dat wij moeten terugstorten.",
+          "en": "That is the amount that we have to refund."
+        },
+        {
+          "nl": "Het bedrag is teruggestort.",
+          "en": "The amount has been refunded."
+        }
+      ]
     },
     {
       "id": "l-vergelijken",
@@ -313,6 +503,16 @@
         "nl": "Vergelijk eerst de premies.",
         "en": "Compare the premiums first."
       },
+      "more": [
+        {
+          "nl": "Vergelijk altijd eerst de prijzen.",
+          "en": "Always compare the prices first."
+        },
+        {
+          "nl": "We hebben drie verzekeringen vergeleken.",
+          "en": "We compared three insurance policies."
+        }
+      ],
       "fa": "مقایسه کردن"
     },
     {
@@ -331,7 +531,17 @@
       "example": {
         "nl": "De verzekering vergoedt de tandarts niet.",
         "en": "The insurance does not reimburse the dentist."
-      }
+      },
+      "more": [
+        {
+          "nl": "Deze behandeling wordt volledig vergoed.",
+          "en": "This treatment is fully reimbursed."
+        },
+        {
+          "nl": "Wordt de tandarts vergoed?",
+          "en": "Is the dentist covered?"
+        }
+      ]
     },
     {
       "id": "l-blokkeren",
@@ -350,6 +560,16 @@
         "nl": "De bank heeft mijn pinpas geblokkeerd.",
         "en": "The bank has blocked my card."
       },
+      "more": [
+        {
+          "nl": "Goed. Voor de zekerheid kunnen we uw pas blokkeren.",
+          "en": "Good. To be safe we can block your card."
+        },
+        {
+          "nl": "Ik wil mijn pas laten blokkeren.",
+          "en": "I want to have my card blocked."
+        }
+      ],
       "fa": "مسدود کردن"
     },
     {
@@ -363,6 +583,16 @@
         "nl": "Ik zet elke maand geld op mijn spaarrekening.",
         "en": "I put money into my savings account every month."
       },
+      "more": [
+        {
+          "nl": "Er staat weinig op mijn spaarrekening.",
+          "en": "There is not much in my savings account."
+        },
+        {
+          "nl": "We openen een spaarrekening voor Sem.",
+          "en": "We are opening a savings account for Sem."
+        }
+      ],
       "fa": "حساب پس‌انداز"
     },
     {
@@ -376,6 +606,16 @@
         "nl": "De rente op sparen is laag.",
         "en": "Interest on savings is low."
       },
+      "more": [
+        {
+          "nl": "De rente is dit jaar gestegen.",
+          "en": "The interest rate has gone up this year."
+        },
+        {
+          "nl": "Over dit bedrag krijg je rente.",
+          "en": "You get interest on this amount."
+        }
+      ],
       "fa": "سود، بهره"
     },
     {
@@ -389,6 +629,16 @@
         "nl": "Hij heeft geen schulden.",
         "en": "He has no debts."
       },
+      "more": [
+        {
+          "nl": "Hij heeft een schuld van duizend euro.",
+          "en": "He has a debt of a thousand euros."
+        },
+        {
+          "nl": "Het is niet jouw schuld.",
+          "en": "It is not your fault."
+        }
+      ],
       "fa": "بدهی؛ تقصیر"
     },
     {
@@ -401,7 +651,17 @@
       "example": {
         "nl": "De nieuwe verzekeraar regelt alles.",
         "en": "The new insurer arranges everything."
-      }
+      },
+      "more": [
+        {
+          "nl": "Mijn verzekeraar betaalt de rekening.",
+          "en": "My insurer pays the bill."
+        },
+        {
+          "nl": "Neem contact op met uw verzekeraar.",
+          "en": "Contact your insurer."
+        }
+      ]
     },
     {
       "id": "l-regeling",
@@ -413,7 +673,17 @@
       "example": {
         "nl": "We kunnen een betalingsregeling of een andere regeling treffen.",
         "en": "We can make a payment arrangement or another arrangement."
-      }
+      },
+      "more": [
+        {
+          "nl": "We hebben een regeling getroffen.",
+          "en": "We have come to an arrangement."
+        },
+        {
+          "nl": "Voor wie is deze regeling?",
+          "en": "Who is this scheme for?"
+        }
+      ]
     },
     {
       "id": "l-bijbetalen",
@@ -432,7 +702,17 @@
       "example": {
         "nl": "Voor deze bril moet u vijftig euro bijbetalen.",
         "en": "For these glasses you have to pay fifty euros extra."
-      }
+      },
+      "more": [
+        {
+          "nl": "Kunt u mij uitleggen waarom ik moet bijbetalen?",
+          "en": "Can you explain to me why I have to pay extra?"
+        },
+        {
+          "nl": "Hoeveel moet ik bijbetalen?",
+          "en": "How much extra do I have to pay?"
+        }
+      ]
     },
     {
       "id": "l-vermelden",
@@ -450,7 +730,17 @@
       "example": {
         "nl": "Vermeld altijd het factuurnummer.",
         "en": "Always state the invoice number."
-      }
+      },
+      "more": [
+        {
+          "nl": "Vermeld altijd het klantnummer.",
+          "en": "Always state the customer number."
+        },
+        {
+          "nl": "De datum staat niet op de brief vermeld.",
+          "en": "The date is not stated in the letter."
+        }
+      ]
     },
     {
       "id": "l-schriftelijk",
@@ -461,6 +751,16 @@
         "nl": "U moet schriftelijk reageren.",
         "en": "You have to respond in writing."
       },
+      "more": [
+        {
+          "nl": "U moet schriftelijk opzeggen.",
+          "en": "You have to cancel in writing."
+        },
+        {
+          "nl": "Ik wil graag een schriftelijke bevestiging.",
+          "en": "I would like a written confirmation."
+        }
+      ],
       "fa": "کتبی"
     },
     {
@@ -472,6 +772,16 @@
         "nl": "Ik heb dubbel betaald.",
         "en": "I have paid twice."
       },
+      "more": [
+        {
+          "nl": "Ik heb per ongeluk dubbel betaald.",
+          "en": "I accidentally paid twice."
+        },
+        {
+          "nl": "Dat kost het dubbele.",
+          "en": "That costs double."
+        }
+      ],
       "fa": "دو برابر، دوبار"
     },
     {
@@ -483,6 +793,16 @@
         "nl": "Vervolgens ontvangt u een e-mail.",
         "en": "Next you will receive an email."
       },
+      "more": [
+        {
+          "nl": "Vul uw naam in en klik vervolgens op 'verder'.",
+          "en": "Fill in your name and then click 'next'."
+        },
+        {
+          "nl": "Binnen vijf werkdagen. Vervolgens krijgt u een e-mail met de bevestiging.",
+          "en": "Within five working days. Then you will receive an email with the confirmation."
+        }
+      ],
       "fa": "سپس"
     },
     {
@@ -494,6 +814,16 @@
         "nl": "Ik bel in plaats van te mailen.",
         "en": "I call instead of emailing."
       },
+      "more": [
+        {
+          "nl": "Ik pin in plaats van contant te betalen.",
+          "en": "I pay by card instead of in cash."
+        },
+        {
+          "nl": "Neem de trein in plaats van de auto.",
+          "en": "Take the train instead of the car."
+        }
+      ],
       "fa": "به جای"
     },
     {
@@ -506,7 +836,17 @@
       "example": {
         "nl": "We kunnen een betalingsregeling treffen.",
         "en": "We can make a payment arrangement."
-      }
+      },
+      "more": [
+        {
+          "nl": "Met een betalingsregeling betaal je per maand.",
+          "en": "With a payment arrangement you pay per month."
+        },
+        {
+          "nl": "Kan ik een betalingsregeling krijgen?",
+          "en": "Can I get a payment arrangement?"
+        }
+      ]
     },
     {
       "id": "l-incassobureau",
@@ -518,7 +858,17 @@
       "example": {
         "nl": "Na de aanmaning komt soms een incassobureau.",
         "en": "After the final notice a collection agency sometimes follows."
-      }
+      },
+      "more": [
+        {
+          "nl": "Er kwam een brief van een incassobureau.",
+          "en": "A letter came from a debt collection agency."
+        },
+        {
+          "nl": "Het incassobureau rekent extra kosten.",
+          "en": "The debt collection agency charges extra costs."
+        }
+      ]
     },
     {
       "id": "l-wanbetaling",
@@ -530,7 +880,17 @@
       "example": {
         "nl": "Bij wanbetaling komen er extra kosten.",
         "en": "In case of non-payment there are extra costs."
-      }
+      },
+      "more": [
+        {
+          "nl": "Bij wanbetaling wordt het contract gestopt.",
+          "en": "In case of non-payment the contract is ended."
+        },
+        {
+          "nl": "Veel bedrijven hebben last van wanbetaling.",
+          "en": "Many companies suffer from non-payment."
+        }
+      ]
     },
     {
       "id": "l-bijschrijving",
@@ -543,6 +903,16 @@
         "nl": "Ik zie de bijschrijving van mijn salaris.",
         "en": "I see my salary coming in."
       },
+      "more": [
+        {
+          "nl": "Ik zie een bijschrijving van vijftig euro.",
+          "en": "I see a credit of fifty euros."
+        },
+        {
+          "nl": "De bijschrijving kwam van mijn werkgever.",
+          "en": "The credit came from my employer."
+        }
+      ],
       "fa": "واریزی"
     }
   ],

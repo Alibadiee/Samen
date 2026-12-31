@@ -3,13 +3,16 @@ import { XP } from '../../app/learning';
 import { GRAMMAR_TAGS } from '../../content/taxonomy';
 import { BLOCK_NAMES, blockEnds, blockOf, blocksOf, itemsFor, mustLeave, newEvening, nextBlock, roleId, tenMore, totalMinutes, workFor, type Evening, type Item } from '../../learn/evening';
 import { lessonSteps, STEP_SECONDS } from '../../learn/lesson';
-import { lexemeForCard } from '../../learn/planner';
+import { PHRASE_UNIT } from '../../content/phrases';
+import { lemmaLabel } from '../../content/spoken';
+import { lexemeForCard, lexemeOf } from '../../learn/planner';
 import { parseCardId } from '../../learn/srs';
 import { Lemma } from '../components/Lemma';
+import { Star } from '../components/Star';
 import { useApp } from '../context';
 import { loadEvening, readPlace, storeEvening } from '../lessonPlace';
+import { Deck } from '../players/Deck';
 import { ExercisePlayer, type ExerciseOutcome } from '../players/ExercisePlayer';
-import { ChooseMeaning, MeetWord } from '../players/NewWord';
 import { RolePart } from '../players/RolePart';
 import { WordCard } from '../players/WordCard';
 import { playSound } from '../sound';
@@ -225,7 +228,7 @@ export function EveningRunner() {
 
   const { items, i } = view;
   const item = items[i]!;
-  const next = async (ok: boolean, extra?: { xp?: number; again?: Item; miss?: string; fixed?: string; word?: string; uncounted?: boolean }) => {
+  const next = async (ok: boolean, extra?: { xp?: number; again?: Item; miss?: string; fixed?: string; uncounted?: boolean }) => {
     const e = ev.current!;
     let misses = e.misses;
     if (extra?.miss) misses = [...misses.filter((x) => x !== extra.miss), extra.miss].slice(-40);
@@ -234,20 +237,16 @@ export function EveningRunner() {
       misses,
       owed: e.owed + (extra?.xp ?? 0),
       ...(!extra?.uncounted && { answered: e.answered + 1, right: e.right + (ok ? 1 : 0) }),
-      ...(extra?.word && !e.words.includes(extra.word) && { words: [...e.words, extra.word] }),
     });
     const all = extra?.again ? [...items, extra.again] : items;
     const coming = all[i + 1];
-    // Words just met are asked before the block ends, even if that takes a little longer.
-    const midGroup = coming?.kind === 'learn' && coming.step !== 'meet';
-    const late = midGroup ? ev.current!.ms >= blockEnds(ev.current!) + 2 * MIN : mustLeave(ev.current!, 'part');
-    if (!coming || late) return leaveBlock();
+    if (!coming || mustLeave(ev.current!, 'part')) return leaveBlock();
     setView({ kind: 'items', items: all, i: i + 1 });
     globalThis.scrollTo?.({ top: 0 });
   };
 
   const label =
-    item.kind === 'exercise' && item.fixes ? 'You missed this one earlier' : item.kind === 'exercise' && item.tag ? GRAMMAR_TAGS[item.tag] : item.kind === 'card' ? (item.again ? 'Once more' : 'Review') : kind === 'lesson' || kind === 'more' || kind === 'extra' ? 'A mix of what you know' : '';
+    item.kind === 'deck' ? (item.words[0]!.startsWith(`w:${PHRASE_UNIT}:`) ? 'Phrases for real conversations' : '') : item.kind === 'recall' ? 'From an earlier evening' : item.kind === 'exercise' && item.fixes ? 'You missed this one earlier' : item.kind === 'exercise' && item.tag ? GRAMMAR_TAGS[item.tag] : item.kind === 'card' ? (item.again ? 'Once more' : 'Review') : kind === 'lesson' || kind === 'more' || kind === 'extra' ? 'A mix of what you know' : '';
   return (
     <section className="stack runner">
       {top}
@@ -258,7 +257,14 @@ export function EveningRunner() {
         {kind === 'warm' && item.kind === 'card' && !item.again && <span className="small muted">{plural(items.slice(i).filter((x) => x.kind === 'card' && !x.again).length, 'word')} to go</span>}
       </div>
       <div key={i} className="step">
-        <ItemView item={item} next={next} />
+        <ItemView
+          item={item}
+          next={next}
+          onMet={(id) => {
+            const e = ev.current!;
+            update({ owed: e.owed + XP.reviewCorrect, ...(!e.words.includes(id) && { words: [...e.words, id] }) });
+          }}
+        />
       </div>
     </section>
   );
@@ -266,12 +272,13 @@ export function EveningRunner() {
 
 const plural = (n: number, one: string) => `${n} ${one}${n === 1 ? '' : 's'}`;
 
-type Next = (ok: boolean, extra?: { xp?: number; again?: Item; miss?: string; fixed?: string; word?: string; uncounted?: boolean }) => Promise<void>;
+type Next = (ok: boolean, extra?: { xp?: number; again?: Item; miss?: string; fixed?: string; uncounted?: boolean }) => Promise<void>;
 
-function ItemView({ item, next }: { item: Item; next: Next }) {
+function ItemView({ item, next, onMet }: { item: Item; next: Next; /** A new word or phrase was passed. */ onMet: (id: string) => void }) {
   const { learning, profileId } = useApp();
   // Each task is recorded once, however often its button is pressed.
   const taken = useRef(false);
+  const saving = useRef(Promise.resolve());
   const once = async (record: () => Promise<void>, then: () => Promise<void>) => {
     if (taken.current) return;
     taken.current = true;
@@ -316,21 +323,24 @@ function ItemView({ item, next }: { item: Item; next: Next }) {
       />
     );
   }
-  if (item.kind === 'learn') {
-    const found = lexemeForCard(learning.units, `${item.word}:r`);
-    if (!found) return skip;
-    if (item.step === 'meet') return <MeetWord lexeme={found.lexeme} onDone={() => void once(async () => {}, () => next(true, { uncounted: true, word: item.word }))} />;
-    if (item.step === 'choose')
-      return (
-        <ChooseMeaning
-          lexeme={found.lexeme}
-          unit={found.unit.lexicon}
-          onRated={(g, ms) => {
-            const cardId = `${item.word}:r`;
-            void once(() => learning.review(profileId, cardId, g, ms), () => next(g === 3, { word: item.word, ...(g === 3 ? { xp: XP.reviewCorrect } : { again: { kind: 'card', cardId, again: true } }) }));
-          }}
-        />
-      );
+  if (item.kind === 'deck') {
+    const cards = item.words.flatMap((id) => {
+      const lexeme = lexemeOf(learning.units, id)?.lexeme;
+      return lexeme ? [{ id, lexeme }] : [];
+    });
+    if (!cards.length) return skip;
+    return (
+      <Deck
+        cards={cards}
+        badge={(l) => (l.pos === 'phrase' ? 'New phrase' : 'New word')}
+        onPassed={(id, again, ms) => {
+          onMet(id);
+          // Meeting a word is its first review: it is asked again tomorrow, sooner when it had to be shown twice.
+          saving.current = saving.current.then(() => learning.review(profileId, `${id}:r`, again ? 2 : 3, ms));
+        }}
+        onDone={() => void once(() => saving.current, () => next(true, { uncounted: true }))}
+      />
+    );
   }
   const cardId = item.kind === 'card' ? item.cardId : `${item.word}:p`;
   const found = lexemeForCard(learning.units, cardId);
@@ -338,12 +348,12 @@ function ItemView({ item, next }: { item: Item; next: Next }) {
   if (!found || !ref) return skip;
   return (
     <WordCard
+      id={cardId.slice(0, -2)}
       lexeme={found.lexeme}
       direction={ref.direction}
-      isNew={false}
       onRated={(g, ms) => {
-        // A word learnt a minute ago is never "easy" yet.
-        const rating = item.kind === 'learn' && g === 4 ? 3 : g;
+        // A word asked for the first time is never "easy" yet.
+        const rating = item.kind === 'recall' && g === 4 ? 3 : g;
         const again = g === 1 && !(item.kind === 'card' && item.again);
         void once(() => learning.review(profileId, cardId, rating, ms), () => next(g >= 3, { xp: g >= 3 ? XP.reviewCorrect : 0, ...(again && { again: { kind: 'card', cardId, again: true } }) }));
       }}
@@ -389,7 +399,7 @@ function Wrap({ e, onMore }: { e: Evening; onMore: () => void }) {
   const st = useLive((s) => s.profileState(profileId), [profileId]);
   if (!st) return <p>Loading…</p>;
   const words = e.words.flatMap((id) => {
-    const l = lexemeForCard(learning.units, `${id}:r`)?.lexeme;
+    const l = lexemeOf(learning.units, id)?.lexeme;
     const missed = ['r', 'p'].some((d) => st.reviewsByCard[`${id}:${d}`]?.some((r) => r.rating === 1));
     return l ? [{ id, l, missed }] : [];
   });
@@ -427,12 +437,13 @@ function Wrap({ e, onMore }: { e: Evening; onMore: () => void }) {
       <PlayAfter />
       {words.length > 0 && (
         <div className="misses">
-          <h2>New words tonight</h2>
+          <h2>New tonight</h2>
           <ul className="met-words">
             {words
               .sort((a, b) => Number(b.missed) - Number(a.missed))
               .map(({ id, l, missed }) => (
                 <li key={id}>
+                  <Star id={id} label={lemmaLabel(l)} />
                   <strong>
                     <Lemma l={l} />
                   </strong>

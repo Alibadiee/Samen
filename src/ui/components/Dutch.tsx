@@ -1,7 +1,9 @@
 import { createContext, useContext, useEffect, useMemo, useRef, useState, type MouseEvent } from 'react';
+import { createPortal } from 'react-dom';
 import { buildGlossary, lookUp, splitWords, type Gloss } from '../../learn/glossary';
 import type { Unit } from '../../content/schema';
 import { AppContext } from '../context';
+import { Star } from './Star';
 
 const cache = new WeakMap<object, ReturnType<typeof buildGlossary>>();
 function glossaryOf(units: readonly Unit[]) {
@@ -27,11 +29,12 @@ export function Dutch({ text, className }: { text: string; className?: string })
   const local = useContext(LocalWords);
   const [open, setOpen] = useState<Open | null>(null);
   const box = useRef<HTMLSpanElement>(null);
+  const help = useRef<HTMLSpanElement>(null);
   const parts = useMemo(() => splitWords(text), [text]);
   useEffect(() => {
     if (!open) return;
     const close = (e: Event) => {
-      if (e instanceof KeyboardEvent ? e.key === 'Escape' : !(e.target instanceof Node && box.current?.contains(e.target))) setOpen(null);
+      if (e instanceof KeyboardEvent ? e.key === 'Escape' : !(e.target instanceof Node && (box.current?.contains(e.target) || help.current?.contains(e.target)))) setOpen(null);
     };
     const shut = () => setOpen(null);
     document.addEventListener('pointerdown', close);
@@ -70,12 +73,15 @@ export function Dutch({ text, className }: { text: string; className?: string })
           p.text
         ),
       )}
-      {open && (
-        <span className={`gloss${open.y < 120 ? ' below' : ''}`} role="status" lang="en" style={{ left: open.x, top: open.y }}>
+      {open && createPortal(
+        // Outside the text, because a flashcard turns and moves everything inside it.
+        <span ref={help} className={`gloss${open.y < 120 ? ' below' : ''}`} role="status" lang="en" style={{ left: open.x, top: open.y }}>
           <strong lang="nl">{open.gloss?.label ?? open.word}</strong>
           <span>{open.gloss?.en ?? 'This word is not in the course yet.'}</span>
           {open.gloss?.word?.lexeme.fa && app.showPersian && <span lang="fa" dir="rtl">{open.gloss.word.lexeme.fa}</span>}
-        </span>
+          {open.gloss?.word && <Star key={open.index} id={`w:${open.gloss.word.unitId}:${open.gloss.word.lexeme.id}`} label={open.gloss.label} />}
+        </span>,
+        document.body,
       )}
     </span>
   );

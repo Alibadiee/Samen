@@ -44,6 +44,16 @@
     "nl": "Ik wil graag een afspraak maken.",
     "en": "I would like to make an appointment."
    },
+   "more": [
+    {
+     "nl": "Ik zeg de afspraak af.",
+     "en": "I am cancelling the appointment."
+    },
+    {
+     "nl": "Uw afspraak is om half drie.",
+     "en": "Your appointment is at half past two."
+    }
+   ],
    "fa": "قرار ملاقات"
   },
   {
@@ -57,6 +67,16 @@
     "nl": "De telefoon gaat.",
     "en": "The phone is ringing."
    },
+   "more": [
+    {
+     "nl": "Niemand neemt de telefoon op.",
+     "en": "Nobody answers the phone."
+    },
+    {
+     "nl": "De assistente neemt de telefoon op.",
+     "en": "The assistant answers the phone."
+    }
+   ],
    "fa": "تلفن"
   },
   {
@@ -70,6 +90,16 @@
     "nl": "Het gesprek duurt vijf minuten.",
     "en": "The call takes five minutes."
    },
+   "more": [
+    {
+     "nl": "We hadden een goed gesprek.",
+     "en": "We had a good conversation."
+    },
+    {
+     "nl": "Hij is in gesprek.",
+     "en": "He is on another call."
+    }
+   ],
    "fa": "گفتگو"
   },
   {
@@ -83,6 +113,16 @@
     "nl": "Morgen ga ik naar de tandarts.",
     "en": "Tomorrow I am going to the dentist."
    },
+   "more": [
+    {
+     "nl": "Ik ga de tandarts bellen.",
+     "en": "I am going to call the dentist."
+    },
+    {
+     "nl": "We gaan volgende week naar de tandarts.",
+     "en": "We are going to the dentist next week."
+    }
+   ],
    "fa": "دندانپزشک"
   },
   {
@@ -96,6 +136,16 @@
     "nl": "Ik ga zaterdag naar de kapper.",
     "en": "I am going to the hairdresser on Saturday."
    },
+   "more": [
+    {
+     "nl": "Ik ga morgen naar de kapper.",
+     "en": "I am going to the hairdresser tomorrow."
+    },
+    {
+     "nl": "De kapper heeft vrijdag tijd.",
+     "en": "The hairdresser has time on Friday."
+    }
+   ],
    "fa": "آرایشگر"
   },
   {
@@ -108,7 +158,17 @@
    "example": {
     "nl": "De praktijk is om vijf uur dicht.",
     "en": "The practice closes at five."
-   }
+   },
+   "more": [
+    {
+     "nl": "Ik bel de praktijk morgen.",
+     "en": "I will call the practice tomorrow."
+    },
+    {
+     "nl": "De praktijk is naast de apotheek.",
+     "en": "The practice is next to the pharmacy."
+    }
+   ]
   },
   {
    "id": "l-assistent",
@@ -120,7 +180,17 @@
    "example": {
     "nl": "De assistente neemt de telefoon op.",
     "en": "The assistant answers the phone."
-   }
+   },
+   "more": [
+    {
+     "nl": "Vraag het aan de assistente.",
+     "en": "Ask the receptionist."
+    },
+    {
+     "nl": "De assistente maakt een afspraak voor mij.",
+     "en": "The assistant makes an appointment for me."
+    }
+   ]
   },
   {
    "id": "l-agenda",
@@ -133,6 +203,16 @@
     "nl": "Ik kijk even in mijn agenda.",
     "en": "Let me check my diary."
    },
+   "more": [
+    {
+     "nl": "Dank u. Een ogenblikje, ik kijk in de agenda.",
+     "en": "Thank you. One moment, I will check the diary."
+    },
+    {
+     "nl": "Ik zet het in mijn agenda.",
+     "en": "I will put it in my diary."
+    }
+   ],
    "fa": "تقویم"
   },
   {
@@ -145,7 +225,17 @@
    "example": {
     "nl": "U kunt de voicemail inspreken.",
     "en": "You can leave a voicemail."
-   }
+   },
+   "more": [
+    {
+     "nl": "Ik krijg steeds de voicemail.",
+     "en": "I keep getting the voicemail."
+    },
+    {
+     "nl": "Luister je voicemail even af.",
+     "en": "Just listen to your voicemail."
+    }
+   ]
   },
   {
    "id": "l-bericht",
@@ -158,6 +248,16 @@
     "nl": "Ik stuur u een bericht.",
     "en": "I will send you a message."
    },
+   "more": [
+    {
+     "nl": "Ik stuur je straks een bericht.",
+     "en": "I will send you a message later."
+    },
+    {
+     "nl": "Heb je mijn bericht gelezen?",
+     "en": "Did you read my message?"
+    }
+   ],
    "fa": "پیام"
   },
   {
@@ -171,6 +271,16 @@
     "nl": "Welke datum komt u uit?",
     "en": "Which date suits you?"
    },
+   "more": [
+    {
+     "nl": "Welke datum is het vandaag?",
+     "en": "What date is it today?"
+    },
+    {
+     "nl": "Die datum komt mij goed uit.",
+     "en": "That date suits me."
+    }
+   ],
    "fa": "تاریخ"
   },
   {
@@ -184,6 +294,16 @@
     "nl": "Wat is uw geboortedatum?",
     "en": "What is your date of birth?"
    },
+   "more": [
+    {
+     "nl": "Vul hier uw geboortedatum in.",
+     "en": "Fill in your date of birth here."
+    },
+    {
+     "nl": "Mijn geboortedatum is 5 mei 1990.",
+     "en": "My date of birth is 5 May 1990."
+    }
+   ],
    "fa": "تاریخ تولد",
    "note": "Always asked on the phone by doctors and dentists."
   },
@@ -198,6 +318,16 @@
     "nl": "Ik kom voor een controle.",
     "en": "I am coming for a check-up."
    },
+   "more": [
+    {
+     "nl": "De controle duurt een halfuur.",
+     "en": "The check-up takes half an hour."
+    },
+    {
+     "nl": "Voor mij en mijn vrouw. Het is voor een controle.",
+     "en": "For me and my wife. It is for a check-up."
+    }
+   ],
    "fa": "معاینه"
   },
   {
@@ -211,6 +341,16 @@
     "nl": "De behandeling duurt een halfuur.",
     "en": "The treatment takes half an hour."
    },
+   "more": [
+    {
+     "nl": "Hoe laat begint de behandeling?",
+     "en": "What time does the treatment start?"
+    },
+    {
+     "nl": "De behandeling duurt twintig minuten.",
+     "en": "The treatment takes twenty minutes."
+    }
+   ],
    "fa": "درمان"
   },
   {
@@ -224,6 +364,16 @@
     "nl": "De controle duurt een halfuur.",
     "en": "The check-up takes half an hour."
    },
+   "more": [
+    {
+     "nl": "De behandeling duurt een halfuur.",
+     "en": "The treatment takes half an hour."
+    },
+    {
+     "nl": "Ik bel u over een halfuur terug.",
+     "en": "I will call you back in half an hour."
+    }
+   ],
    "fa": "نیم ساعت"
   },
   {
@@ -237,6 +387,16 @@
     "nl": "Een ogenblikje, alstublieft.",
     "en": "One moment, please."
    },
+   "more": [
+    {
+     "nl": "Dank u. Een ogenblikje, ik kijk in de agenda.",
+     "en": "Thank you. One moment, I will check the diary."
+    },
+    {
+     "nl": "Een ogenblik, ik kijk even.",
+     "en": "One moment, I will have a look."
+    }
+   ],
    "fa": "لحظه",
    "note": "On the phone you often hear \"een ogenblikje\"."
   },
@@ -257,6 +417,16 @@
     "nl": "Kan ik mijn afspraak verzetten?",
     "en": "Can I reschedule my appointment?"
    },
+   "more": [
+    {
+     "nl": "Kan ik de afspraak verzetten?",
+     "en": "Can I reschedule the appointment?"
+    },
+    {
+     "nl": "Morgen ga ik de afspraak verzetten.",
+     "en": "Tomorrow I am going to reschedule the appointment."
+    }
+   ],
    "fa": "جابجا کردن"
   },
   {
@@ -277,6 +447,16 @@
     "nl": "Ik moet de afspraak afzeggen.",
     "en": "I have to cancel the appointment."
    },
+   "more": [
+    {
+     "nl": "Dan moet u de afspraak 24 uur van tevoren afzeggen.",
+     "en": "Then you have to cancel 24 hours in advance."
+    },
+    {
+     "nl": "U moet uw afspraak afzeggen. Wat zegt u aan de telefoon?",
+     "en": "You have to cancel. What do you say?"
+    }
+   ],
    "fa": "لغو کردن"
   },
   {
@@ -296,6 +476,16 @@
     "nl": "Kunt u de afspraak bevestigen?",
     "en": "Can you confirm the appointment?"
    },
+   "more": [
+    {
+     "nl": "Ik bevestig het per e-mail.",
+     "en": "I will confirm it by email."
+    },
+    {
+     "nl": "Heeft u de tijd al bevestigd?",
+     "en": "Have you confirmed the time yet?"
+    }
+   ],
    "fa": "تأیید کردن"
   },
   {
@@ -315,7 +505,17 @@
    "example": {
     "nl": "Komt dinsdag u uit?",
     "en": "Does Tuesday suit you?"
-   }
+   },
+   "more": [
+    {
+     "nl": "Komt dinsdag jou goed uit?",
+     "en": "Does Tuesday suit you?"
+    },
+    {
+     "nl": "Dat komt mij niet goed uit.",
+     "en": "That does not suit me."
+    }
+   ]
   },
   {
    "id": "l-terugbellen",
@@ -334,7 +534,17 @@
    "example": {
     "nl": "Ik bel u vanmiddag terug.",
     "en": "I will call you back this afternoon."
-   }
+   },
+   "more": [
+    {
+     "nl": "Ga je haar terugbellen?",
+     "en": "Are you going to call her back?"
+    },
+    {
+     "nl": "Ik bel je straks terug.",
+     "en": "I will call you back later."
+    }
+   ]
   },
   {
    "id": "l-doorverbinden",
@@ -353,7 +563,17 @@
    "example": {
     "nl": "Ik verbind u even door.",
     "en": "I will put you through."
-   }
+   },
+   "more": [
+    {
+     "nl": "Ik verbind u door met mijn collega.",
+     "en": "I will put you through to my colleague."
+    },
+    {
+     "nl": "Kunt u mij doorverbinden?",
+     "en": "Can you put me through?"
+    }
+   ]
   },
   {
    "id": "l-opnemen",
@@ -372,7 +592,17 @@
    "example": {
     "nl": "Niemand neemt de telefoon op.",
     "en": "Nobody answers the phone."
-   }
+   },
+   "more": [
+    {
+     "nl": "Hij neemt de telefoon niet op.",
+     "en": "He is not answering the phone."
+    },
+    {
+     "nl": "Waarom nam je niet op?",
+     "en": "Why did you not pick up?"
+    }
+   ]
   },
   {
    "id": "l-ophangen",
@@ -391,7 +621,17 @@
    "example": {
     "nl": "Niet ophangen, alstublieft.",
     "en": "Please do not hang up."
-   }
+   },
+   "more": [
+    {
+     "nl": "Hang nog niet op!",
+     "en": "Do not hang up yet!"
+    },
+    {
+     "nl": "Ze heeft al opgehangen.",
+     "en": "She has already hung up."
+    }
+   ]
   },
   {
    "id": "l-noteren",
@@ -410,6 +650,16 @@
     "nl": "Ik noteer uw nummer.",
     "en": "I will note your number."
    },
+   "more": [
+    {
+     "nl": "Prima. Ik ga het even noteren.",
+     "en": "Great. I will just write it down."
+    },
+    {
+     "nl": "Ik noteer uw telefoonnummer.",
+     "en": "I will write down your phone number."
+    }
+   ],
    "fa": "یادداشت کردن"
   },
   {
@@ -429,6 +679,16 @@
     "nl": "Sorry, ik versta u niet goed.",
     "en": "Sorry, I cannot hear you properly."
    },
+   "more": [
+    {
+     "nl": "Ik kan u niet goed verstaan.",
+     "en": "I cannot hear you properly."
+    },
+    {
+     "nl": "Versta je wat hij zegt?",
+     "en": "Can you make out what he is saying?"
+    }
+   ],
    "fa": "شنیدن و فهمیدن",
    "note": "verstaan is about hearing the words; begrijpen about meaning."
   },
@@ -449,7 +709,17 @@
    "example": {
     "nl": "Ik plan u in voor vrijdag.",
     "en": "I will schedule you for Friday."
-   }
+   },
+   "more": [
+    {
+     "nl": "Ik plan u in voor maandag.",
+     "en": "I will schedule you for Monday."
+    },
+    {
+     "nl": "Zullen we een nieuwe afspraak inplannen?",
+     "en": "Shall we schedule a new appointment?"
+    }
+   ]
   },
   {
    "id": "l-wachten",
@@ -468,6 +738,16 @@
     "nl": "Wilt u even wachten?",
     "en": "Could you wait a moment?"
    },
+   "more": [
+    {
+     "nl": "Hij gaat niet lang wachten.",
+     "en": "He is not going to wait long."
+    },
+    {
+     "nl": "Wij gaan niet lang wachten.",
+     "en": "We are not going to wait long."
+    }
+   ],
    "fa": "صبر کردن"
   },
   {
@@ -486,7 +766,17 @@
    "example": {
     "nl": "Past woensdag bij u?",
     "en": "Does Wednesday work for you?"
-   }
+   },
+   "more": [
+    {
+     "nl": "Past vrijdag beter?",
+     "en": "Does Friday suit you better?"
+    },
+    {
+     "nl": "Dat past niet in mijn agenda.",
+     "en": "That does not fit in my diary."
+    }
+   ]
   },
   {
    "id": "l-sturen",
@@ -505,6 +795,16 @@
     "nl": "Wij sturen u een bevestiging.",
     "en": "We will send you a confirmation."
    },
+   "more": [
+    {
+     "nl": "Ik stuur u een bericht.",
+     "en": "I will send you a message."
+    },
+    {
+     "nl": "Kunt u mij een e-mail sturen?",
+     "en": "Can you send me an email?"
+    }
+   ],
    "fa": "فرستادن"
   },
   {
@@ -518,6 +818,16 @@
     "nl": "U krijgt een bevestiging per e-mail.",
     "en": "You will get a confirmation by email."
    },
+   "more": [
+    {
+     "nl": "Wij sturen u een bevestiging.",
+     "en": "We will send you a confirmation."
+    },
+    {
+     "nl": "Ik heb nog geen bevestiging.",
+     "en": "I do not have a confirmation yet."
+    }
+   ],
    "fa": "تأیید"
   },
   {
@@ -529,6 +839,16 @@
     "nl": "Het nummer is bezet.",
     "en": "The number is engaged."
    },
+   "more": [
+    {
+     "nl": "Is deze plaats bezet?",
+     "en": "Is this seat taken?"
+    },
+    {
+     "nl": "Alle tafels zijn bezet.",
+     "en": "All the tables are taken."
+    }
+   ],
    "fa": "اشغال"
   },
   {
@@ -540,6 +860,16 @@
     "nl": "De tandarts is donderdag niet beschikbaar.",
     "en": "The dentist is not available on Thursday."
    },
+   "more": [
+    {
+     "nl": "Is er morgen nog een plek beschikbaar?",
+     "en": "Is there still a slot available tomorrow?"
+    },
+    {
+     "nl": "Ik ben donderdag niet beschikbaar.",
+     "en": "I am not available on Thursday."
+    }
+   ],
    "fa": "در دسترس"
   },
   {
@@ -551,6 +881,16 @@
     "nl": "Het is niet dringend.",
     "en": "It is not urgent."
    },
+   "more": [
+    {
+     "nl": "Is het dringend?",
+     "en": "Is it urgent?"
+    },
+    {
+     "nl": "Ik heb een dringende vraag.",
+     "en": "I have an urgent question."
+    }
+   ],
    "fa": "فوری"
   },
   {
@@ -562,6 +902,16 @@
     "nl": "Kan het volgende week?",
     "en": "Is next week possible?"
    },
+   "more": [
+    {
+     "nl": "We gaan volgende week naar de tandarts.",
+     "en": "We are going to the dentist next week."
+    },
+    {
+     "nl": "De volgende afspraak is in juni.",
+     "en": "The next appointment is in June."
+    }
+   ],
    "fa": "بعدی"
   },
   {
@@ -573,6 +923,16 @@
     "nl": "Vorige week was ik ziek.",
     "en": "Last week I was ill."
    },
+   "more": [
+    {
+     "nl": "De vorige afspraak was in maart.",
+     "en": "The previous appointment was in March."
+    },
+    {
+     "nl": "Vorige maand was ik in Iran.",
+     "en": "Last month I was in Iran."
+    }
+   ],
    "fa": "قبلی"
   },
   {
@@ -584,6 +944,16 @@
     "nl": "Ik kom liever in de middag.",
     "en": "I prefer to come in the afternoon."
    },
+   "more": [
+    {
+     "nl": "Liever niet. Meld u ziek en blijf een paar dagen thuis.",
+     "en": "Rather not. Call in sick and stay at home for a few days."
+    },
+    {
+     "nl": "Ik kom liever 's ochtends.",
+     "en": "I would rather come in the morning."
+    }
+   ],
    "fa": "ترجیحاً"
   },
   {
@@ -595,6 +965,16 @@
     "nl": "Helaas is er geen plek.",
     "en": "Unfortunately there is no slot."
    },
+   "more": [
+    {
+     "nl": "Nee, helaas niet. Ze wonen in Iran.",
+     "en": "No, unfortunately not. They live in Iran."
+    },
+    {
+     "nl": "Helaas is de bus niet gekomen.",
+     "en": "Unfortunately the bus did not come."
+    }
+   ],
    "fa": "متأسفانه"
   },
   {
@@ -608,6 +988,16 @@
     "nl": "Is er nog een plek op vrijdag?",
     "en": "Is there still a slot on Friday?"
    },
+   "more": [
+    {
+     "nl": "Helaas is er geen plek.",
+     "en": "Unfortunately there is no slot."
+    },
+    {
+     "nl": "Om kwart over drie heb ik nog een plek.",
+     "en": "I have a slot at 3:15."
+    }
+   ],
    "fa": "جا"
   },
   {
@@ -618,7 +1008,17 @@
    "example": {
     "nl": "Goedemorgen, met wie spreek ik?",
     "en": "Good morning, who am I speaking to?"
-   }
+   },
+   "more": [
+    {
+     "nl": "Sorry, met wie spreek ik?",
+     "en": "Sorry, who am I speaking to?"
+    },
+    {
+     "nl": "Hallo, met wie spreek ik, alstublieft?",
+     "en": "Hello, who am I speaking to, please?"
+    }
+   ]
   },
   {
    "id": "l-spreektmet",
@@ -629,6 +1029,16 @@
     "nl": "U spreekt met Ali Karimi.",
     "en": "This is Ali Karimi speaking."
    },
+   "more": [
+    {
+     "nl": "Goedemiddag, u spreekt met Ali Ahmadi.",
+     "en": "Good afternoon, this is Ali Ahmadi speaking."
+    },
+    {
+     "nl": "U spreekt met de assistente.",
+     "en": "This is the assistant speaking."
+    }
+   ],
    "note": "Dutch people answer the phone with their name: \"Met Ali.\""
   }
  ],

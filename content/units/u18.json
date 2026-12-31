@@ -49,6 +49,16 @@
     "nl": "Neem 's ochtends één capsule.",
     "en": "Take one capsule in the morning."
    },
+   "more": [
+    {
+     "nl": "Ze neemt drie keer per dag een capsule in, met een groot glas water.",
+     "en": "She takes one capsule three times a day, with a large glass of water."
+    },
+    {
+     "nl": "Slik de capsule heel door.",
+     "en": "Swallow the capsule whole."
+    }
+   ],
    "fa": "کپسول"
   },
   {
@@ -62,6 +72,16 @@
     "nl": "De ontsteking is bijna weg.",
     "en": "The infection is almost gone."
    },
+   "more": [
+    {
+     "nl": "Ja, ook dan. Als ze eerder stopt, kan de ontsteking terugkomen.",
+     "en": "Yes, even then. If she stops early, the infection can come back."
+    },
+    {
+     "nl": "Ik heb een ontsteking in mijn oor.",
+     "en": "I have an ear infection."
+    }
+   ],
    "fa": "عفونت، التهاب"
   },
   {
@@ -74,6 +94,16 @@
     "nl": "In het voorjaar heb ik hooikoorts.",
     "en": "In spring I have hay fever."
    },
+   "more": [
+    {
+     "nl": "Alleen iets voor hooikoorts.",
+     "en": "Only something for hay fever."
+    },
+    {
+     "nl": "Door mijn hooikoorts moet ik niezen.",
+     "en": "My hay fever makes me sneeze."
+    }
+   ],
    "fa": "تب یونجه"
   },
   {
@@ -86,6 +116,16 @@
     "nl": "Mijn huid is rood en droog.",
     "en": "My skin is red and dry."
    },
+   "more": [
+    {
+     "nl": "Smeer de zalf twee keer per dag op de huid.",
+     "en": "Apply the ointment to the skin twice a day."
+    },
+    {
+     "nl": "Het is een zalf voor uw huid. Heeft u die eerder gebruikt?",
+     "en": "It's an ointment for your skin. Have you used it before?"
+    }
+   ],
    "fa": "پوست"
   },
   {
@@ -99,6 +139,16 @@
     "nl": "Neem een geldig legitimatiebewijs mee.",
     "en": "Bring valid ID."
    },
+   "more": [
+    {
+     "nl": "Mag ik uw legitimatiebewijs zien?",
+     "en": "May I see your proof of identity?"
+    },
+    {
+     "nl": "Vergeet uw legitimatiebewijs niet.",
+     "en": "Do not forget your proof of identity."
+    }
+   ],
    "fa": "کارت شناسایی"
   },
   {
@@ -119,6 +169,16 @@
     "nl": "U moet de kuur opmaken.",
     "en": "You must finish the course."
    },
+   "more": [
+    {
+     "nl": "U moet de antibiotica helemaal opmaken.",
+     "en": "You must finish the whole course of antibiotics."
+    },
+    {
+     "nl": "Dat maakt niet uit. Maar ze moet de kuur helemaal opmaken.",
+     "en": "It doesn't matter. But she must finish the whole course."
+    }
+   ],
    "fa": "تمام کردن"
   },
   {
@@ -139,6 +199,16 @@
     "nl": "De pijn kwam na een dag terug.",
     "en": "The pain came back after a day."
    },
+   "more": [
+    {
+     "nl": "Ja, ook dan. Als ze eerder stopt, kan de ontsteking terugkomen.",
+     "en": "Yes, even then. If she stops early, the infection can come back."
+    },
+    {
+     "nl": "Heeft u volgende week nog koorts? Dan moet u terugkomen.",
+     "en": "Still a fever next week? Then you must come back."
+    }
+   ],
    "fa": "برگشتن"
   },
   {
@@ -150,6 +220,16 @@
     "nl": "Voor de ingreep was ik zenuwachtig.",
     "en": "Before the procedure I was nervous."
    },
+   "more": [
+    {
+     "nl": "Ik ben zenuwachtig voor de operatie.",
+     "en": "I am nervous about the operation."
+    },
+    {
+     "nl": "U hoeft niet zenuwachtig te zijn.",
+     "en": "You do not need to be nervous."
+    }
+   ],
    "fa": "عصبی، مضطرب"
   },
   {
@@ -162,6 +242,16 @@
     "nl": "Mijn bloeddruk is een beetje hoog.",
     "en": "My blood pressure is a bit high."
    },
+   "more": [
+    {
+     "nl": "Uw bloeddruk is een beetje hoog.",
+     "en": "Your blood pressure is a little high."
+    },
+    {
+     "nl": "De assistente meet mijn bloeddruk.",
+     "en": "The assistant is taking my blood pressure."
+    }
+   ],
    "fa": "فشار خون"
   },
   {
@@ -173,6 +263,16 @@
     "nl": "Bel uiterlijk een dag van tevoren.",
     "en": "Call a day in advance at the latest."
    },
+   "more": [
+    {
+     "nl": "Bel uiterlijk vrijdag.",
+     "en": "Call by Friday at the latest."
+    },
+    {
+     "nl": "U moet er uiterlijk om acht uur zijn.",
+     "en": "You must be there by eight at the latest."
+    }
+   ],
    "fa": "حداکثر تا"
   },
   {
@@ -186,6 +286,16 @@
     "nl": "De apotheker legt uit hoe je het middel gebruikt.",
     "en": "The pharmacist explains how to use the medicine."
    },
+   "more": [
+    {
+     "nl": "Vraag de apotheker om advies.",
+     "en": "Ask the pharmacist for advice."
+    },
+    {
+     "nl": "De apotheker legt het gebruik uit.",
+     "en": "The pharmacist explains how to use it."
+    }
+   ],
    "fa": "داروساز"
   },
   {
@@ -199,6 +309,16 @@
     "nl": "Voor mijn pillen vraag ik online een herhaalrecept aan.",
     "en": "I request a repeat prescription for my pills online."
    },
+   "more": [
+    {
+     "nl": "Ik wil graag een herhaalrecept aanvragen.",
+     "en": "I would like to request a repeat prescription."
+    },
+    {
+     "nl": "Uw herhaalrecept ligt klaar.",
+     "en": "Your repeat prescription is ready."
+    }
+   ],
    "fa": "نسخهٔ تکراری"
   },
   {
@@ -212,6 +332,16 @@
     "nl": "Ik slik elke ochtend een pil.",
     "en": "I take a pill every morning."
    },
+   "more": [
+    {
+     "nl": "Nadat ik had gegeten, nam ik de pil.",
+     "en": "After I had eaten, I took the pill."
+    },
+    {
+     "nl": "Als ik die pil neem, word ik slaperig.",
+     "en": "When I take that pill, I get sleepy."
+    }
+   ],
    "fa": "قرص"
   },
   {
@@ -225,6 +355,16 @@
     "nl": "Smeer de zalf twee keer per dag op de huid.",
     "en": "Apply the ointment to the skin twice a day."
    },
+   "more": [
+    {
+     "nl": "Ik smeer de zalf op mijn arm.",
+     "en": "I apply the ointment to my arm."
+    },
+    {
+     "nl": "De zalf helpt goed tegen jeuk.",
+     "en": "The ointment works well against itching."
+    }
+   ],
    "fa": "پماد"
   },
   {
@@ -238,6 +378,16 @@
     "nl": "Doe drie druppels in elk oor.",
     "en": "Put three drops in each ear."
    },
+   "more": [
+    {
+     "nl": "Doe drie druppels in elk oog.",
+     "en": "Put three drops in each eye."
+    },
+    {
+     "nl": "Er viel een druppel op mijn hand.",
+     "en": "A drop fell on my hand."
+    }
+   ],
    "fa": "قطره"
   },
   {
@@ -251,6 +401,16 @@
     "nl": "Mag ik een pijnstiller nemen?",
     "en": "May I take a painkiller?"
    },
+   "more": [
+    {
+     "nl": "Als u pijn heeft, mag u een pijnstiller nemen.",
+     "en": "If you are in pain, you may take a painkiller."
+    },
+    {
+     "nl": "Heeft u al een pijnstiller genomen?",
+     "en": "Have you taken a painkiller yet?"
+    }
+   ],
    "fa": "مسکن"
   },
   {
@@ -263,6 +423,16 @@
     "nl": "U moet de antibiotica helemaal opmaken.",
     "en": "You must finish the whole course of antibiotics."
    },
+   "more": [
+    {
+     "nl": "Moet ik antibiotica nemen?",
+     "en": "Do I have to take antibiotics?"
+    },
+    {
+     "nl": "De dokter schrijft antibiotica voor.",
+     "en": "The doctor prescribes antibiotics."
+    }
+   ],
    "fa": "آنتی‌بیوتیک"
   },
   {
@@ -276,6 +446,16 @@
     "nl": "De kuur duurt zeven dagen.",
     "en": "The course lasts seven days."
    },
+   "more": [
+    {
+     "nl": "U moet de kuur opmaken.",
+     "en": "You must finish the course."
+    },
+    {
+     "nl": "Dat maakt niet uit. Maar ze moet de kuur helemaal opmaken.",
+     "en": "It doesn't matter. But she must finish the whole course."
+    }
+   ],
    "fa": "دورهٔ درمان"
   },
   {
@@ -289,6 +469,16 @@
     "nl": "Lees eerst de bijsluiter.",
     "en": "Read the leaflet first."
    },
+   "more": [
+    {
+     "nl": "Lees de bijsluiter voordat u begint.",
+     "en": "Read the leaflet before you start."
+    },
+    {
+     "nl": "Prima. De uitleg staat ook in de bijsluiter.",
+     "en": "Fine. The explanation is also in the leaflet."
+    }
+   ],
    "fa": "برگهٔ راهنمای دارو"
   },
   {
@@ -302,6 +492,16 @@
     "nl": "Duizeligheid is een bekende bijwerking.",
     "en": "Dizziness is a known side effect."
    },
+   "more": [
+    {
+     "nl": "Zijn er bijwerkingen?",
+     "en": "Are there any side effects?"
+    },
+    {
+     "nl": "Heeft dit medicijn bijwerkingen?",
+     "en": "Does this medicine have side effects?"
+    }
+   ],
    "fa": "عارضهٔ جانبی"
   },
   {
@@ -322,6 +522,16 @@
     "nl": "Neem de tablet in met een glas water.",
     "en": "Take the tablet with a glass of water."
    },
+   "more": [
+    {
+     "nl": "Eet iets voordat u de tablet inneemt.",
+     "en": "Eat something before you take the tablet."
+    },
+    {
+     "nl": "Hoe vaak moet ik dit innemen?",
+     "en": "How often do I have to take this?"
+    }
+   ],
    "fa": "مصرف کردن (دارو)"
   },
   {
@@ -341,6 +551,16 @@
     "nl": "Ik smeer de zalf op mijn arm.",
     "en": "I apply the ointment to my arm."
    },
+   "more": [
+    {
+     "nl": "Smeer de zalf twee keer per dag.",
+     "en": "Apply the ointment twice a day."
+    },
+    {
+     "nl": "Je moet je goed met zonnebrand smeren.",
+     "en": "You have to put on plenty of sunscreen."
+    }
+   ],
    "fa": "مالیدن"
   },
   {
@@ -361,6 +581,16 @@
     "nl": "Ik haal mijn medicijnen na het werk op.",
     "en": "I collect my medicines after work."
    },
+   "more": [
+    {
+     "nl": "Wanneer kan ik het medicijn ophalen?",
+     "en": "When can I pick up the medicine?"
+    },
+    {
+     "nl": "Wanneer kan ik mijn medicijnen ophalen?",
+     "en": "When can I pick up my medicines?"
+    }
+   ],
    "fa": "گرفتن، تحویل گرفتن"
   },
   {
@@ -380,6 +610,16 @@
     "nl": "Meld u een kwartier van tevoren bij de balie.",
     "en": "Check in at the desk fifteen minutes in advance."
    },
+   "more": [
+    {
+     "nl": "Ik moet me ziek melden.",
+     "en": "I have to call in sick."
+    },
+    {
+     "nl": "Meld het als u bijwerkingen heeft.",
+     "en": "Report it if you have side effects."
+    }
+   ],
    "fa": "اطلاع دادن"
   },
   {
@@ -393,6 +633,16 @@
     "nl": "Voor de specialist heeft u een verwijsbrief nodig.",
     "en": "You need a referral letter for the specialist."
    },
+   "more": [
+    {
+     "nl": "Heeft u een verwijsbrief van de huisarts?",
+     "en": "Do you have a referral letter from the GP?"
+    },
+    {
+     "nl": "Neem uw verwijsbrief mee.",
+     "en": "Bring your referral letter."
+    }
+   ],
    "fa": "معرفی‌نامه"
   },
   {
@@ -406,6 +656,16 @@
     "nl": "Wanneer krijg ik de uitslag?",
     "en": "When will I get the result?"
    },
+   "more": [
+    {
+     "nl": "Ik bel zodra ik de uitslag heb.",
+     "en": "I'll call as soon as I have the result."
+    },
+    {
+     "nl": "Ik bel u zodra de uitslag er is.",
+     "en": "I'll call you as soon as the result is in."
+    }
+   ],
    "fa": "نتیجه"
   },
   {
@@ -425,6 +685,16 @@
     "nl": "Morgen moet ik bloedprikken.",
     "en": "Tomorrow I have to have blood taken."
    },
+   "more": [
+    {
+     "nl": "Ik moet morgen bloedprikken.",
+     "en": "I have to have blood taken tomorrow."
+    },
+    {
+     "nl": "Waar kan ik bloedprikken?",
+     "en": "Where can I have a blood test?"
+    }
+   ],
    "fa": "آزمایش خون دادن",
    "note": "Mostly used as infinitive."
   },
@@ -439,6 +709,16 @@
     "nl": "Het is maar een kleine ingreep.",
     "en": "It is only a minor procedure."
    },
+   "more": [
+    {
+     "nl": "Voor de ingreep was ik zenuwachtig.",
+     "en": "Before the procedure I was nervous."
+    },
+    {
+     "nl": "Na de ingreep mag u naar huis.",
+     "en": "You may go home after the procedure."
+    }
+   ],
    "fa": "عمل کوچک"
   },
   {
@@ -452,6 +732,16 @@
     "nl": "Na de operatie mocht ze naar huis.",
     "en": "After the operation she was allowed home."
    },
+   "more": [
+    {
+     "nl": "De operatie is goed gegaan.",
+     "en": "The operation went well."
+    },
+    {
+     "nl": "De operatie duurt een uur.",
+     "en": "The operation takes an hour."
+    }
+   ],
    "fa": "عمل جراحی"
   },
   {
@@ -465,6 +755,16 @@
     "nl": "U krijgt een plaatselijke verdoving.",
     "en": "You get a local anaesthetic."
    },
+   "more": [
+    {
+     "nl": "De verdoving is bijna uitgewerkt.",
+     "en": "The anaesthetic has almost worn off."
+    },
+    {
+     "nl": "Zonder verdoving doet het pijn.",
+     "en": "It hurts without an anaesthetic."
+    }
+   ],
    "fa": "بی‌حسی"
   },
   {
@@ -476,6 +776,16 @@
     "nl": "U moet nuchter zijn.",
     "en": "You must be fasting."
    },
+   "more": [
+    {
+     "nl": "U moet nuchter komen.",
+     "en": "You must come on an empty stomach."
+    },
+    {
+     "nl": "Bent u nog nuchter?",
+     "en": "Have you still not eaten anything?"
+    }
+   ],
    "fa": "ناشتا"
   },
   {
@@ -489,6 +799,16 @@
     "nl": "Houd de wond droog.",
     "en": "Keep the wound dry."
    },
+   "more": [
+    {
+     "nl": "De wond geneest goed.",
+     "en": "The wound is healing well."
+    },
+    {
+     "nl": "Maak de wond eerst schoon.",
+     "en": "Clean the wound first."
+    }
+   ],
    "fa": "زخم"
   },
   {
@@ -500,6 +820,16 @@
     "nl": "Lees de bijsluiter voordat u begint.",
     "en": "Read the leaflet before you start."
    },
+   "more": [
+    {
+     "nl": "Bel ons voordat u komt.",
+     "en": "Please call us before you come."
+    },
+    {
+     "nl": "Wat doet u voordat u gaat slapen?",
+     "en": "What do you do before going to sleep?"
+    }
+   ],
    "fa": "قبل از اینکه"
   },
   {
@@ -511,6 +841,16 @@
     "nl": "Nadat ik had gegeten, nam ik de pil.",
     "en": "After I had eaten, I took the pill."
    },
+   "more": [
+    {
+     "nl": "Wat doet u nadat u hebt gegeten?",
+     "en": "What do you do after you have eaten?"
+    },
+    {
+     "nl": "Nadat ik gegeten had, nam ik de pil.",
+     "en": "After I had eaten, I took the pill."
+    }
+   ],
    "fa": "بعد از اینکه"
   },
   {
@@ -522,6 +862,16 @@
     "nl": "Ik bel u zodra de uitslag er is.",
     "en": "I'll call you as soon as the result is in."
    },
+   "more": [
+    {
+     "nl": "Ik bel zodra ik de uitslag heb.",
+     "en": "I'll call as soon as I have the result."
+    },
+    {
+     "nl": "Zodra de pijn weg is, mag u stoppen.",
+     "en": "As soon as the pain is gone, you may stop."
+    }
+   ],
    "fa": "به محض اینکه"
   },
   {
@@ -533,6 +883,16 @@
     "nl": "Blijf zitten totdat de verpleegkundige komt.",
     "en": "Stay seated until the nurse comes."
    },
+   "more": [
+    {
+     "nl": "Blijf liggen totdat de verpleegkundige komt.",
+     "en": "Stay lying down until the nurse comes."
+    },
+    {
+     "nl": "Blijf in bed totdat de koorts weg is.",
+     "en": "Stay in bed until the fever is gone."
+    }
+   ],
    "fa": "تا وقتی که"
   },
   {
@@ -544,6 +904,16 @@
     "nl": "Sinds ik die zalf gebruik, gaat het beter.",
     "en": "Since I've been using that ointment, it's been better."
    },
+   "more": [
+    {
+     "nl": "Sinds gisteren heb ik koorts.",
+     "en": "I have had a fever since yesterday."
+    },
+    {
+     "nl": "Ik voel me beter sinds ik meer slaap.",
+     "en": "I have felt better since I started sleeping more."
+    }
+   ],
    "fa": "از وقتی که"
   },
   {
@@ -555,6 +925,16 @@
     "nl": "Bel van tevoren even.",
     "en": "Call in advance."
    },
+   "more": [
+    {
+     "nl": "Bel van tevoren even op.",
+     "en": "Call in advance."
+    },
+    {
+     "nl": "Mag ik van tevoren iets eten?",
+     "en": "May I eat something beforehand?"
+    }
+   ],
    "fa": "از قبل"
   },
   {
@@ -566,6 +946,16 @@
     "nl": "Neem drie tabletten per dag.",
     "en": "Take three tablets a day."
    },
+   "more": [
+    {
+     "nl": "Drink twee liter water per dag.",
+     "en": "Drink two litres of water per day."
+    },
+    {
+     "nl": "Hoeveel tabletten per dag?",
+     "en": "How many tablets per day?"
+    }
+   ],
    "fa": "در روز"
   }
  ],

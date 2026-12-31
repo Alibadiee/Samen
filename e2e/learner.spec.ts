@@ -32,12 +32,12 @@ test('tonight’s evening: new words are learned, XP is earned, and it carries o
   const evening = page.getByRole('progressbar', { name: 'Your evening' });
   await expect(evening).toHaveAttribute('aria-valuemax', '60');
   // A reload carries on with the next words.
-  await expect(page.getByRole('button', { name: 'Got it' })).toBeVisible();
+  await expect(page.getByRole('button', { name: 'Turn over' })).toBeVisible();
   const word = await page.locator('.headword').textContent();
   await page.reload();
   await expect(page.locator('.headword')).toHaveText(word!);
   await page.getByRole('button', { name: 'Stop', exact: true }).click();
-  await expect(page.locator('.nav .who')).toContainText('10 XP');
+  await expect(page.locator('.nav .who')).toContainText('5 XP');
   await expect(page.getByRole('button', { name: 'Carry on with tonight' })).toBeVisible();
   // The length is remembered, and the streak started today.
   await page.reload();
@@ -94,7 +94,7 @@ test('works offline after the first visit (installable app with an offline cache
   await page.reload();
   await expect(page.getByRole('heading', { name: 'Hoi Ali!' })).toBeVisible();
   await page.getByRole('button', { name: /^Start tonight/ }).click();
-  await expect(page.getByRole('button', { name: 'Got it' })).toBeVisible();
+  await expect(page.getByRole('button', { name: 'Turn over' })).toBeVisible();
   await context.setOffline(false);
   const manifest = await page.evaluate(async () => (await fetch('/manifest.webmanifest')).json());
   expect(manifest.short_name).toBe('Samen');

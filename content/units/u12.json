@@ -48,6 +48,16 @@
         "nl": "Ali werkt drie dagen per week op kantoor.",
         "en": "Ali works at the office three days a week."
       },
+      "more": [
+        {
+          "nl": "Ik werk niet op kantoor, omdat ik vandaag thuiswerk.",
+          "en": "I'm not at the office, because I'm working from home today."
+        },
+        {
+          "nl": "Oké, nu snap ik het. Nederlands op kantoor is soms lastig.",
+          "en": "Okay, now I get it. Dutch at the office is sometimes tricky."
+        }
+      ],
       "plural": "kantoren",
       "fa": "اداره، دفتر"
     },
@@ -61,6 +71,16 @@
         "nl": "Op onze afdeling werken tien mensen.",
         "en": "Ten people work in our department."
       },
+      "more": [
+        {
+          "nl": "Goedemorgen Ali. Kom binnen. Hoe gaat het op de afdeling?",
+          "en": "Good morning, Ali. Come in. How are things in the department?"
+        },
+        {
+          "nl": "Op welke afdeling werk je?",
+          "en": "Which department do you work in?"
+        }
+      ],
       "plural": "afdelingen",
       "fa": "بخش"
     },
@@ -74,6 +94,16 @@
         "nl": "Mijn leidinggevende is heel duidelijk.",
         "en": "My manager is very clear."
       },
+      "more": [
+        {
+          "nl": "Ik bespreek het met mijn leidinggevende.",
+          "en": "I will discuss it with my manager."
+        },
+        {
+          "nl": "Mijn leidinggevende is vandaag vrij.",
+          "en": "My manager is off today."
+        }
+      ],
       "plural": "leidinggevenden",
       "fa": "مدیر"
     },
@@ -87,6 +117,16 @@
         "nl": "De vergadering begint om tien uur.",
         "en": "The meeting starts at ten."
       },
+      "more": [
+        {
+          "nl": "Ik bereid de vergadering voor.",
+          "en": "I am preparing the meeting."
+        },
+        {
+          "nl": "Morgen woon ik een vergadering bij.",
+          "en": "Tomorrow I am attending a meeting."
+        }
+      ],
       "plural": "vergaderingen",
       "fa": "جلسه"
     },
@@ -100,6 +140,16 @@
         "nl": "Dat is mijn eerste taak vandaag.",
         "en": "That is my first task today."
       },
+      "more": [
+        {
+          "nl": "We bespreken de taken op maandag.",
+          "en": "We discuss the tasks on Monday."
+        },
+        {
+          "nl": "We komen om de taken te bespreken.",
+          "en": "We are coming to discuss the tasks."
+        }
+      ],
       "plural": "taken",
       "fa": "وظیفه"
     },
@@ -113,6 +163,16 @@
         "nl": "Ik moet voor vrijdag een verslag inleveren.",
         "en": "I have to hand in a report by Friday."
       },
+      "more": [
+        {
+          "nl": "Het verslag zit in de bijlage.",
+          "en": "The report is in the attachment."
+        },
+        {
+          "nl": "Ik lever het verslag morgen in.",
+          "en": "I will hand in the report tomorrow."
+        }
+      ],
       "plural": "verslagen",
       "fa": "گزارش"
     },
@@ -126,6 +186,16 @@
         "nl": "Staat de cursus al in je rooster?",
         "en": "Is the course in your timetable yet?"
       },
+      "more": [
+        {
+          "nl": "Het nieuwe rooster is klaar.",
+          "en": "The new schedule is ready."
+        },
+        {
+          "nl": "Volgens het rooster werk ik zaterdag.",
+          "en": "According to the schedule I work on Saturday."
+        }
+      ],
       "plural": "roosters",
       "fa": "برنامه‌ی زمانی"
     },
@@ -139,6 +209,16 @@
         "nl": "Negar wil een opleiding volgen.",
         "en": "Negar wants to follow a training programme."
       },
+      "more": [
+        {
+          "nl": "Welke opleiding heb je gedaan?",
+          "en": "What training did you do?"
+        },
+        {
+          "nl": "De opleiding duurt twee jaar.",
+          "en": "The programme takes two years."
+        }
+      ],
       "plural": "opleidingen"
     },
     {
@@ -151,6 +231,16 @@
         "nl": "In juni doe ik examen Nederlands.",
         "en": "In June I am taking a Dutch exam."
       },
+      "more": [
+        {
+          "nl": "Het examen was niet moeilijk.",
+          "en": "The exam was not difficult."
+        },
+        {
+          "nl": "Ze is voor haar examen geslaagd.",
+          "en": "She passed her exam."
+        }
+      ],
       "plural": "examens",
       "fa": "امتحان"
     },
@@ -164,6 +254,16 @@
         "nl": "Met dit diploma kan ik verder studeren.",
         "en": "With this diploma I can continue studying."
       },
+      "more": [
+        {
+          "nl": "Ik studeer om een diploma te halen.",
+          "en": "I study to get a diploma."
+        },
+        {
+          "nl": "Is je diploma hier geldig?",
+          "en": "Is your diploma valid here?"
+        }
+      ],
       "plural": "diploma's",
       "fa": "مدرک"
     },
@@ -177,6 +277,16 @@
         "nl": "Ik heb tien jaar ervaring als ingenieur.",
         "en": "I have ten years of experience as an engineer."
       },
+      "more": [
+        {
+          "nl": "Heb je ervaring met dit werk?",
+          "en": "Do you have experience with this work?"
+        },
+        {
+          "nl": "Ik heb tien jaar ervaring.",
+          "en": "I have ten years of experience."
+        }
+      ],
       "plural": "ervaringen",
       "fa": "تجربه"
     },
@@ -190,6 +300,16 @@
         "nl": "Ik maak mijn huiswerk na het eten.",
         "en": "I do my homework after dinner."
       },
+      "more": [
+        {
+          "nl": "Heb je je huiswerk gemaakt?",
+          "en": "Have you done your homework?"
+        },
+        {
+          "nl": "We krijgen elke week huiswerk.",
+          "en": "We get homework every week."
+        }
+      ],
       "fa": "تکلیف"
     },
     {
@@ -202,6 +322,16 @@
         "nl": "Ik ben mijn wachtwoord vergeten.",
         "en": "I have forgotten my password."
       },
+      "more": [
+        {
+          "nl": "Vergeet niet om je wachtwoord te veranderen.",
+          "en": "Don't forget to change your password."
+        },
+        {
+          "nl": "Kies een sterk wachtwoord.",
+          "en": "Choose a strong password."
+        }
+      ],
       "plural": "wachtwoorden",
       "fa": "رمز عبور"
     },
@@ -215,6 +345,16 @@
         "nl": "Kun je je scherm delen?",
         "en": "Can you share your screen?"
       },
+      "more": [
+        {
+          "nl": "Het is moeilijk om het scherm uit te zetten.",
+          "en": "It is difficult to switch off the screen."
+        },
+        {
+          "nl": "Er staat niets op het scherm.",
+          "en": "There is nothing on the screen."
+        }
+      ],
       "plural": "schermen"
     },
     {
@@ -227,6 +367,16 @@
         "nl": "Het verslag zit in de bijlage.",
         "en": "The report is in the attachment."
       },
+      "more": [
+        {
+          "nl": "Dat is geen probleem. Je stuurt het verslag dan als bijlage op.",
+          "en": "No problem. In that case you send the report as an attachment."
+        },
+        {
+          "nl": "De factuur zit in de bijlage.",
+          "en": "The invoice is attached."
+        }
+      ],
       "plural": "bijlagen",
       "fa": "پیوست"
     },
@@ -248,6 +398,16 @@
         "nl": "Ik lever het verslag morgen in.",
         "en": "I will hand in the report tomorrow."
       },
+      "more": [
+        {
+          "nl": "Ik moet voor vrijdag een verslag inleveren.",
+          "en": "I have to hand in a report by Friday."
+        },
+        {
+          "nl": "Wanneer moeten we het inleveren?",
+          "en": "When do we have to hand it in?"
+        }
+      ],
       "fa": "تحویل دادن"
     },
     {
@@ -268,6 +428,16 @@
         "nl": "Vul je dit formulier even in?",
         "en": "Could you fill in this form?"
       },
+      "more": [
+        {
+          "nl": "Kun je het formulier invullen en opsturen?",
+          "en": "Can you fill in the form and send it?"
+        },
+        {
+          "nl": "Vul hier je naam in.",
+          "en": "Fill in your name here."
+        }
+      ],
       "fa": "پر کردن"
     },
     {
@@ -288,6 +458,16 @@
         "nl": "Ik stuur de documenten vandaag op.",
         "en": "I will send the documents today."
       },
+      "more": [
+        {
+          "nl": "Kun je het formulier invullen en opsturen?",
+          "en": "Can you fill in the form and send it?"
+        },
+        {
+          "nl": "Ik stuur de papieren morgen op.",
+          "en": "I will send the papers tomorrow."
+        }
+      ],
       "fa": "فرستادن"
     },
     {
@@ -308,6 +488,16 @@
         "nl": "Kun je dat nog een keer uitleggen?",
         "en": "Can you explain that once more?"
       },
+      "more": [
+        {
+          "nl": "De docent heeft het duidelijk uitgelegd.",
+          "en": "The teacher explained it clearly."
+        },
+        {
+          "nl": "Kun je dat even uitleggen?",
+          "en": "Can you explain that for a moment?"
+        }
+      ],
       "fa": "توضیح دادن"
     },
     {
@@ -328,6 +518,16 @@
         "nl": "Zet je camera even aan.",
         "en": "Please switch your camera on."
       },
+      "more": [
+        {
+          "nl": "Kun je de computer aanzetten?",
+          "en": "Can you switch on the computer?"
+        },
+        {
+          "nl": "Ik zet de verwarming aan.",
+          "en": "I am turning on the heating."
+        }
+      ],
       "fa": "روشن کردن"
     },
     {
@@ -348,6 +548,16 @@
         "nl": "Ik zet mijn telefoon uit tijdens de vergadering.",
         "en": "I switch my phone off during the meeting."
       },
+      "more": [
+        {
+          "nl": "Zet je telefoon uit, alsjeblieft.",
+          "en": "Switch off your phone, please."
+        },
+        {
+          "nl": "Wie heeft het licht uitgezet?",
+          "en": "Who switched off the light?"
+        }
+      ],
       "fa": "خاموش کردن"
     },
     {
@@ -368,6 +578,16 @@
         "nl": "Ik wil dit eerst afmaken.",
         "en": "I want to finish this first."
       },
+      "more": [
+        {
+          "nl": "Ik maak dit eerst af.",
+          "en": "I will finish this first."
+        },
+        {
+          "nl": "Kun je het vandaag afmaken?",
+          "en": "Can you finish it today?"
+        }
+      ],
       "fa": "تمام کردن"
     },
     {
@@ -389,6 +609,16 @@
         "nl": "Ik heb me aangemeld voor de cursus.",
         "en": "I have signed up for the course."
       },
+      "more": [
+        {
+          "nl": "Moet je je al aanmelden?",
+          "en": "Do you have to register already?"
+        },
+        {
+          "nl": "Je moet je voor vrijdag aanmelden.",
+          "en": "You have to register before Friday."
+        }
+      ],
       "fa": "ثبت‌نام کردن"
     },
     {
@@ -409,6 +639,16 @@
         "nl": "Ik bereid de vergadering voor.",
         "en": "I am preparing the meeting."
       },
+      "more": [
+        {
+          "nl": "Kun je woensdag de vergadering voorbereiden?",
+          "en": "Can you prepare the meeting on Wednesday?"
+        },
+        {
+          "nl": "Zij heeft het gesprek goed voorbereid.",
+          "en": "She prepared the interview well."
+        }
+      ],
       "fa": "آماده کردن"
     },
     {
@@ -429,6 +669,16 @@
         "nl": "Neem je laptop mee.",
         "en": "Bring your laptop."
       },
+      "more": [
+        {
+          "nl": "Zal ik iets te eten meenemen?",
+          "en": "Shall I bring something to eat?"
+        },
+        {
+          "nl": "Neem een pen en papier mee.",
+          "en": "Bring a pen and paper."
+        }
+      ],
       "fa": "همراه بردن"
     },
     {
@@ -449,6 +699,16 @@
         "nl": "Ik moet er even over nadenken.",
         "en": "I need to think about it."
       },
+      "more": [
+        {
+          "nl": "Denk goed na voor je antwoordt.",
+          "en": "Think carefully before you answer."
+        },
+        {
+          "nl": "Ze denkt lang na over elk antwoord.",
+          "en": "She thinks for a long time about every answer."
+        }
+      ],
       "fa": "فکر کردن"
     },
     {
@@ -469,6 +729,16 @@
         "nl": "Ik geef mijn uren elke vrijdag door.",
         "en": "I pass on my hours every Friday."
       },
+      "more": [
+        {
+          "nl": "Kun je het aan Tom doorgeven?",
+          "en": "Can you pass it on to Tom?"
+        },
+        {
+          "nl": "Ik geef je bericht door.",
+          "en": "I will pass on your message."
+        }
+      ],
       "fa": "خبر دادن"
     },
     {
@@ -489,6 +759,16 @@
         "nl": "Ik schrijf nieuwe woorden altijd op.",
         "en": "I always write down new words."
       },
+      "more": [
+        {
+          "nl": "Schrijf het even op.",
+          "en": "Write it down."
+        },
+        {
+          "nl": "Ik heb het adres opgeschreven.",
+          "en": "I wrote down the address."
+        }
+      ],
       "fa": "یادداشت کردن"
     },
     {
@@ -509,6 +789,16 @@
         "nl": "Op vrijdag werk ik thuis.",
         "en": "On Fridays I work from home."
       },
+      "more": [
+        {
+          "nl": "Ik ben thuis omdat ik vandaag thuiswerk.",
+          "en": "I am at home because I work from home today."
+        },
+        {
+          "nl": "Ik werk niet op kantoor, omdat ik vandaag thuiswerk.",
+          "en": "I'm not at the office, because I'm working from home today."
+        }
+      ],
       "fa": "دورکاری کردن"
     },
     {
@@ -529,6 +819,16 @@
         "nl": "Morgen woon ik een vergadering bij.",
         "en": "Tomorrow I am attending a meeting."
       },
+      "more": [
+        {
+          "nl": "Wie woont de vergadering bij?",
+          "en": "Who is attending the meeting?"
+        },
+        {
+          "nl": "Ik kan de training niet bijwonen.",
+          "en": "I cannot attend the training."
+        }
+      ],
       "fa": "شرکت کردن در"
     },
     {
@@ -548,6 +848,16 @@
         "nl": "Negar heeft in Iran gestudeerd.",
         "en": "Negar studied in Iran."
       },
+      "more": [
+        {
+          "nl": "Met dit diploma kan ik verder studeren.",
+          "en": "With this diploma I can continue studying."
+        },
+        {
+          "nl": "Mijn neef studeert in Delft.",
+          "en": "My cousin studies in Delft."
+        }
+      ],
       "fa": "تحصیل کردن"
     },
     {
@@ -567,6 +877,16 @@
         "nl": "Ik oefen elke avond Nederlands.",
         "en": "I practise Dutch every evening."
       },
+      "more": [
+        {
+          "nl": "Je moet wel goed oefenen. En in juni examen doen!",
+          "en": "You do have to practise well. And take the exam in June!"
+        },
+        {
+          "nl": "Wij oefenen elke avond een uur.",
+          "en": "We practise for an hour every evening."
+        }
+      ],
       "fa": "تمرین کردن"
     },
     {
@@ -586,6 +906,16 @@
         "nl": "Ik ben voor mijn examen geslaagd!",
         "en": "I have passed my exam!"
       },
+      "more": [
+        {
+          "nl": "Ze is voor haar examen geslaagd.",
+          "en": "She passed her exam."
+        },
+        {
+          "nl": "Ben je geslaagd?",
+          "en": "Did you pass?"
+        }
+      ],
       "fa": "قبول شدن"
     },
     {
@@ -605,6 +935,16 @@
         "nl": "We bespreken de taken op maandag.",
         "en": "We discuss the tasks on Monday."
       },
+      "more": [
+        {
+          "nl": "We komen om de taken te bespreken.",
+          "en": "We are coming to discuss the tasks."
+        },
+        {
+          "nl": "Zullen we dat morgen bespreken?",
+          "en": "Shall we discuss that tomorrow?"
+        }
+      ],
       "fa": "بحث کردن"
     },
     {
@@ -624,6 +964,16 @@
         "nl": "Ik probeer op tijd te komen.",
         "en": "I try to arrive on time."
       },
+      "more": [
+        {
+          "nl": "Dat ga ik zeker proberen.",
+          "en": "I'll certainly try."
+        },
+        {
+          "nl": "Een proefles is één gratis les om het te proberen.",
+          "en": "A trial lesson is one free lesson to try it."
+        }
+      ],
       "fa": "سعی کردن"
     },
     {
@@ -635,6 +985,16 @@
         "nl": "Dat is een duidelijke uitleg.",
         "en": "That is a clear explanation."
       },
+      "more": [
+        {
+          "nl": "Mijn leidinggevende is heel duidelijk.",
+          "en": "My manager is very clear."
+        },
+        {
+          "nl": "De docent heeft het duidelijk uitgelegd.",
+          "en": "The teacher explained it clearly."
+        }
+      ],
       "fa": "واضح"
     },
     {
@@ -646,6 +1006,16 @@
         "nl": "Het is handig om een agenda te gebruiken.",
         "en": "It is handy to use a planner."
       },
+      "more": [
+        {
+          "nl": "Het is handig om nieuwe woorden op te schrijven.",
+          "en": "It is useful to write down new words."
+        },
+        {
+          "nl": "Deze app is heel handig.",
+          "en": "This app is very handy."
+        }
+      ],
       "fa": "کاربردی"
     },
     {
@@ -657,6 +1027,16 @@
         "nl": "Het examen was niet moeilijk.",
         "en": "The exam was not difficult."
       },
+      "more": [
+        {
+          "nl": "Het is moeilijk om het scherm uit te zetten.",
+          "en": "It is difficult to switch off the screen."
+        },
+        {
+          "nl": "Nederlands is niet zo moeilijk.",
+          "en": "Dutch is not that difficult."
+        }
+      ],
       "fa": "سخت"
     },
     {
@@ -668,6 +1048,16 @@
         "nl": "Ik heb niet genoeg tijd om dat te doen.",
         "en": "I don't have enough time to do that."
       },
+      "more": [
+        {
+          "nl": "Hebben we genoeg tijd?",
+          "en": "Do we have enough time?"
+        },
+        {
+          "nl": "Dank je, ik heb genoeg gegeten.",
+          "en": "Thank you, I have had enough to eat."
+        }
+      ],
       "fa": "کافی"
     }
   ],

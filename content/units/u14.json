@@ -48,6 +48,16 @@
     "nl": "Wat een lekker weer vandaag!",
     "en": "What lovely weather today!"
    },
+   "more": [
+    {
+     "nl": "Wat voor weer wordt het morgen?",
+     "en": "What will the weather be like tomorrow?"
+    },
+    {
+     "nl": "Het was slecht weer.",
+     "en": "The weather was bad."
+    }
+   ],
    "id": "l-weer"
   },
   {
@@ -60,6 +70,16 @@
     "nl": "Volgens het weerbericht gaat het regenen.",
     "en": "According to the forecast it is going to rain."
    },
+   "more": [
+    {
+     "nl": "Graag! Maar volgens het weerbericht komt er straks een bui.",
+     "en": "Gladly! But according to the forecast a shower is coming later."
+    },
+    {
+     "nl": "Volgens het weerbericht wordt het zonnig.",
+     "en": "According to the forecast it will be sunny."
+    }
+   ],
    "id": "l-weerbericht"
   },
   {
@@ -73,6 +93,16 @@
     "nl": "De zon schijnt de hele dag.",
     "en": "The sun shines all day."
    },
+   "more": [
+    {
+     "nl": "Gisteren scheen de zon.",
+     "en": "Yesterday the sun was shining."
+    },
+    {
+     "nl": "Kunnen we in de zon zitten?",
+     "en": "Can we sit in the sun?"
+    }
+   ],
    "id": "l-zon"
   },
   {
@@ -85,6 +115,16 @@
     "nl": "We lopen door de regen.",
     "en": "We walk through the rain."
    },
+   "more": [
+    {
+     "nl": "We hadden veel regen.",
+     "en": "We had a lot of rain."
+    },
+    {
+     "nl": "Ik fiets niet graag in de regen.",
+     "en": "I do not like cycling in the rain."
+    }
+   ],
    "id": "l-regen"
   },
   {
@@ -97,6 +137,16 @@
     "nl": "Er komt een bui aan.",
     "en": "A shower is coming."
    },
+   "more": [
+    {
+     "nl": "Morgen zijn er weer buien.",
+     "en": "Tomorrow there will be showers again."
+    },
+    {
+     "nl": "Graag! Maar volgens het weerbericht komt er straks een bui.",
+     "en": "Gladly! But according to the forecast a shower is coming later."
+    }
+   ],
    "id": "l-bui"
   },
   {
@@ -110,6 +160,16 @@
     "nl": "Er zijn veel wolken.",
     "en": "There are many clouds."
    },
+   "more": [
+    {
+     "nl": "De zon zit achter een wolk.",
+     "en": "The sun is behind a cloud."
+    },
+    {
+     "nl": "Er was geen wolk in de lucht.",
+     "en": "There was not a cloud in the sky."
+    }
+   ],
    "id": "l-wolk"
   },
   {
@@ -123,6 +183,16 @@
     "nl": "Er staat veel wind vandaag.",
     "en": "It is very windy today."
    },
+   "more": [
+    {
+     "nl": "Er is vandaag veel wind.",
+     "en": "There is a lot of wind today."
+    },
+    {
+     "nl": "De wind komt uit het noorden.",
+     "en": "The wind is coming from the north."
+    }
+   ],
    "id": "l-wind"
   },
   {
@@ -141,6 +211,16 @@
     "nl": "Het waait hard aan zee.",
     "en": "It is very windy by the sea."
    },
+   "more": [
+    {
+     "nl": "In de herfst waait het vaak.",
+     "en": "In autumn it is often windy."
+    },
+    {
+     "nl": "O ja, hier waaide het ook hard. Mijn schutting is kapot.",
+     "en": "Oh yes, it was very windy here too. My fence is broken."
+    }
+   ],
    "id": "l-waaien"
   },
   {
@@ -154,6 +234,16 @@
     "nl": "Vannacht was er een storm.",
     "en": "There was a storm last night."
    },
+   "more": [
+    {
+     "nl": "Maar woensdag was er een storm. Niet normaal!",
+     "en": "But on Wednesday there was a storm. Unbelievable!"
+    },
+    {
+     "nl": "Door de storm viel er een boom om.",
+     "en": "A tree fell over because of the storm."
+    }
+   ],
    "id": "l-storm"
   },
   {
@@ -166,6 +256,16 @@
     "nl": "Er ligt sneeuw in de tuin.",
     "en": "There is snow in the garden."
    },
+   "more": [
+    {
+     "nl": "De kinderen speelden in de sneeuw.",
+     "en": "The children played in the snow."
+    },
+    {
+     "nl": "Er ligt sneeuw op het dak.",
+     "en": "There is snow on the roof."
+    }
+   ],
    "id": "l-sneeuw"
   },
   {
@@ -184,6 +284,16 @@
     "nl": "In januari sneeuwde het een beetje.",
     "en": "In January it snowed a little."
    },
+   "more": [
+    {
+     "nl": "Het sneeuwde de hele nacht.",
+     "en": "It snowed all night."
+    },
+    {
+     "nl": "Gaat het morgen sneeuwen?",
+     "en": "Is it going to snow tomorrow?"
+    }
+   ],
    "id": "l-sneeuwen"
   },
   {
@@ -196,6 +306,16 @@
     "nl": "Kunnen we al op het ijs staan?",
     "en": "Can we stand on the ice yet?"
    },
+   "more": [
+    {
+     "nl": "Er lag ijs op de weg.",
+     "en": "There was ice on the road."
+    },
+    {
+     "nl": "We aten ijs op het strand.",
+     "en": "We ate ice cream on the beach."
+    }
+   ],
    "id": "l-ijs"
   },
   {
@@ -209,6 +329,16 @@
     "nl": "Het is twintig graden.",
     "en": "It is twenty degrees."
    },
+   "more": [
+    {
+     "nl": "De eerste dagen wel. Het was zonnig en twintig graden.",
+     "en": "The first days, yes. It was sunny and twenty degrees."
+    },
+    {
+     "nl": "Ja, gisteren was het negenendertig graden.",
+     "en": "Yes, yesterday it was thirty-nine degrees."
+    }
+   ],
    "id": "l-graad"
   },
   {
@@ -228,6 +358,16 @@
     "nl": "Het vriest vannacht.",
     "en": "It will freeze tonight."
    },
+   "more": [
+    {
+     "nl": "Vannacht gaat het vriezen.",
+     "en": "It is going to freeze tonight."
+    },
+    {
+     "nl": "Het vroor tien graden.",
+     "en": "It was ten degrees below zero."
+    }
+   ],
    "id": "l-vriezen"
   },
   {
@@ -246,6 +386,16 @@
     "nl": "Gisteren scheen de zon.",
     "en": "Yesterday the sun was shining."
    },
+   "more": [
+    {
+     "nl": "De zon schijnt de hele dag.",
+     "en": "The sun shines all day."
+    },
+    {
+     "nl": "Wat doe je als de zon schijnt?",
+     "en": "What do you do when the sun is shining?"
+    }
+   ],
    "id": "l-schijnen"
   },
   {
@@ -257,6 +407,16 @@
     "nl": "Mijn jas is helemaal nat.",
     "en": "My coat is completely wet."
    },
+   "more": [
+    {
+     "nl": "Mijn schoenen zijn nat.",
+     "en": "My shoes are wet."
+    },
+    {
+     "nl": "We werden helemaal nat.",
+     "en": "We got completely wet."
+    }
+   ],
    "id": "l-nat"
   },
   {
@@ -268,6 +428,16 @@
     "nl": "Morgen blijft het droog.",
     "en": "Tomorrow it stays dry."
    },
+   "more": [
+    {
+     "nl": "Is de was al droog?",
+     "en": "Is the laundry dry yet?"
+    },
+    {
+     "nl": "Het was een droge zomer.",
+     "en": "It was a dry summer."
+    }
+   ],
    "id": "l-droog"
   },
   {
@@ -278,6 +448,16 @@
     "nl": "Het wordt een zonnige dag.",
     "en": "It is going to be a sunny day."
    },
+   "more": [
+    {
+     "nl": "De eerste dagen wel. Het was zonnig en twintig graden.",
+     "en": "The first days, yes. It was sunny and twenty degrees."
+    },
+    {
+     "nl": "Het was een zonnige dag.",
+     "en": "It was a sunny day."
+    }
+   ],
    "id": "l-zonnig"
   },
   {
@@ -288,6 +468,16 @@
     "nl": "Vanochtend was het bewolkt.",
     "en": "This morning it was cloudy."
    },
+   "more": [
+    {
+     "nl": "Vandaag is het bewolkt.",
+     "en": "It is cloudy today."
+    },
+    {
+     "nl": "Het was de hele week bewolkt.",
+     "en": "It was cloudy all week."
+    }
+   ],
    "id": "l-bewolkt"
   },
   {
@@ -301,6 +491,16 @@
     "nl": "De lente is mijn favoriete seizoen.",
     "en": "Spring is my favourite season."
    },
+   "more": [
+    {
+     "nl": "Wat is je favoriete seizoen en waarom?",
+     "en": "What is your favourite season and why?"
+    },
+    {
+     "nl": "Welk seizoen vind jij het mooist?",
+     "en": "Which season do you like best?"
+    }
+   ],
    "id": "l-seizoen"
   },
   {
@@ -314,6 +514,16 @@
     "nl": "In de lente bloeien de tulpen.",
     "en": "In spring the tulips bloom."
    },
+   "more": [
+    {
+     "nl": "De lente is mijn favoriete seizoen.",
+     "en": "Spring is my favourite season."
+    },
+    {
+     "nl": "Eindelijk is het lente!",
+     "en": "It is finally spring!"
+    }
+   ],
    "id": "l-lente"
   },
   {
@@ -327,6 +537,16 @@
     "nl": "Vorige zomer waren we in Italië.",
     "en": "Last summer we were in Italy."
    },
+   "more": [
+    {
+     "nl": "In de zomer zwommen we in de rivier.",
+     "en": "In summer we swam in the river."
+    },
+    {
+     "nl": "In de zomer logeerde ik bij mijn oma.",
+     "en": "In summer I stayed with my grandma."
+    }
+   ],
    "id": "l-zomer"
   },
   {
@@ -340,6 +560,16 @@
     "nl": "In de herfst waait het vaak.",
     "en": "In autumn it is often windy."
    },
+   "more": [
+    {
+     "nl": "In de herfst vallen de bladeren.",
+     "en": "The leaves fall in autumn."
+    },
+    {
+     "nl": "Deze herfst regende het veel.",
+     "en": "It rained a lot this autumn."
+    }
+   ],
    "id": "l-herfst"
   },
   {
@@ -353,6 +583,16 @@
     "nl": "De winter was zacht.",
     "en": "The winter was mild."
    },
+   "more": [
+    {
+     "nl": "Die trui is te dun voor de winter.",
+     "en": "That jumper is too thin for winter."
+    },
+    {
+     "nl": "In de winter schaatsten we op de sloot.",
+     "en": "In winter we skated on the ditch."
+    }
+   ],
    "id": "l-winter"
   },
   {
@@ -366,6 +606,16 @@
     "nl": "Hoe was je vakantie?",
     "en": "How was your holiday?"
    },
+   "more": [
+    {
+     "nl": "Hé, jullie zijn er weer! Hoe was de vakantie?",
+     "en": "Hey, you’re back! How was the holiday?"
+    },
+    {
+     "nl": "Waar was je op je laatste vakantie en wat was daar?",
+     "en": "Where were you on your last holiday and what was there?"
+    }
+   ],
    "id": "l-vakantie"
   },
   {
@@ -378,6 +628,16 @@
     "nl": "Koningsdag is een feestdag.",
     "en": "King’s Day is a holiday."
    },
+   "more": [
+    {
+     "nl": "Op feestdagen zijn de winkels dicht.",
+     "en": "The shops are closed on public holidays."
+    },
+    {
+     "nl": "Is morgen een feestdag?",
+     "en": "Is tomorrow a public holiday?"
+    }
+   ],
    "id": "l-feestdag"
   },
   {
@@ -391,6 +651,16 @@
     "nl": "De reis was lang.",
     "en": "The journey was long."
    },
+   "more": [
+    {
+     "nl": "Hadden jullie een goede reis?",
+     "en": "Did you have a good trip?"
+    },
+    {
+     "nl": "Goede reis!",
+     "en": "Have a good trip!"
+    }
+   ],
    "id": "l-reis"
   },
   {
@@ -404,6 +674,16 @@
     "nl": "Mijn koffer is te zwaar.",
     "en": "My suitcase is too heavy."
    },
+   "more": [
+    {
+     "nl": "Mijn koffer was te zwaar.",
+     "en": "My suitcase was too heavy."
+    },
+    {
+     "nl": "Heb je je koffer al gepakt?",
+     "en": "Have you packed your suitcase yet?"
+    }
+   ],
    "id": "l-koffer"
   },
   {
@@ -417,6 +697,16 @@
     "nl": "Neem een paraplu mee.",
     "en": "Take an umbrella."
    },
+   "more": [
+    {
+     "nl": "Ik heb mijn paraplu in de bus laten liggen.",
+     "en": "I left my umbrella on the bus."
+    },
+    {
+     "nl": "Mag ik onder jouw paraplu?",
+     "en": "Can I get under your umbrella?"
+    }
+   ],
    "id": "l-paraplu"
   },
   {
@@ -430,6 +720,16 @@
     "nl": "We waren elke dag op het strand.",
     "en": "We were on the beach every day."
    },
+   "more": [
+    {
+     "nl": "Er zijn twee stranden.",
+     "en": "There are two beaches."
+    },
+    {
+     "nl": "Er waren veel mensen op het strand.",
+     "en": "There were many people on the beach."
+    }
+   ],
    "id": "l-strand"
   },
   {
@@ -442,6 +742,16 @@
     "nl": "De camping was heel rustig.",
     "en": "The campsite was very quiet."
    },
+   "more": [
+    {
+     "nl": "Er is nog plaats op de camping.",
+     "en": "There is still room at the campsite."
+    },
+    {
+     "nl": "De camping lag vlak bij het strand.",
+     "en": "The campsite was right by the beach."
+    }
+   ],
    "id": "l-camping"
   },
   {
@@ -454,6 +764,16 @@
     "nl": "We huren een huisje in Zeeland.",
     "en": "We rent a cottage in Zeeland."
    },
+   "more": [
+    {
+     "nl": "We hadden een huisje aan zee.",
+     "en": "We had a cottage by the sea."
+    },
+    {
+     "nl": "Het huisje was klein maar gezellig.",
+     "en": "The cottage was small but cosy."
+    }
+   ],
    "id": "l-huisje"
   },
   {
@@ -466,6 +786,16 @@
     "nl": "Lekker, een zonnetje!",
     "en": "Lovely, a bit of sun!"
    },
+   "more": [
+    {
+     "nl": "We drinken een kopje koffie in het zonnetje.",
+     "en": "We are having a cup of coffee in the sun."
+    },
+    {
+     "nl": "Ga lekker in het zonnetje zitten.",
+     "en": "Go and sit in the sun."
+    }
+   ],
    "id": "l-zonnetje"
   },
   {
@@ -478,6 +808,16 @@
     "nl": "Zullen we een terrasje pakken?",
     "en": "Shall we sit on a café terrace?"
    },
+   "more": [
+    {
+     "nl": "We zaten op een terrasje in de zon.",
+     "en": "We sat at an outdoor café in the sun."
+    },
+    {
+     "nl": "Alle terrasjes zitten vol.",
+     "en": "All the outdoor cafés are full."
+    }
+   ],
    "id": "l-terrasje"
   },
   {
@@ -488,6 +828,16 @@
     "nl": "Vorig jaar was ik in Iran.",
     "en": "Last year I was in Iran."
    },
+   "more": [
+    {
+     "nl": "Vorig jaar waren we in Spanje.",
+     "en": "Last year we were in Spain."
+    },
+    {
+     "nl": "Vorige zomer was heel warm.",
+     "en": "Last summer was very warm."
+    }
+   ],
    "id": "l-vorig"
   },
   {
@@ -499,6 +849,16 @@
     "nl": "Vanavond is er kans op onweer.",
     "en": "There is a chance of thunder tonight."
    },
+   "more": [
+    {
+     "nl": "De hond is bang voor onweer.",
+     "en": "The dog is afraid of thunderstorms."
+    },
+    {
+     "nl": "Vannacht was er zwaar onweer.",
+     "en": "There was a heavy thunderstorm last night."
+    }
+   ],
    "id": "l-onweer"
   },
   {
@@ -511,6 +871,16 @@
     "nl": "Er is veel mist op de weg.",
     "en": "There is a lot of fog on the road."
    },
+   "more": [
+    {
+     "nl": "Door de mist zag ik bijna niets.",
+     "en": "I could hardly see anything because of the fog."
+    },
+    {
+     "nl": "Rijd voorzichtig, er is mist.",
+     "en": "Drive carefully, there is fog."
+    }
+   ],
    "id": "l-mist"
   },
   {
@@ -524,6 +894,16 @@
     "nl": "De temperatuur stijgt.",
     "en": "The temperature is rising."
    },
+   "more": [
+    {
+     "nl": "De temperatuur was twintig graden.",
+     "en": "The temperature was twenty degrees."
+    },
+    {
+     "nl": "'s Nachts daalt de temperatuur.",
+     "en": "The temperature drops at night."
+    }
+   ],
    "id": "l-temperatuur"
   },
   {
@@ -537,6 +917,16 @@
     "nl": "Texel is een eiland.",
     "en": "Texel is an island."
    },
+   "more": [
+    {
+     "nl": "Was het druk op het eiland?",
+     "en": "Was it busy on the island?"
+    },
+    {
+     "nl": "Texel is een Nederlands eiland.",
+     "en": "Texel is a Dutch island."
+    }
+   ],
    "id": "l-eiland"
   },
   {
@@ -550,6 +940,16 @@
     "nl": "De kachel staat aan.",
     "en": "The heater is on."
    },
+   "more": [
+    {
+     "nl": "We hadden gelukkig een huisje met een kachel.",
+     "en": "Luckily we had a cottage with a stove."
+    },
+    {
+     "nl": "Zet de kachel even aan.",
+     "en": "Turn on the heater for a bit."
+    }
+   ],
    "id": "l-kachel"
   }
  ],

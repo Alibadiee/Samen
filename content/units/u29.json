@@ -42,6 +42,16 @@
         "nl": "Zet het apparaat eerst uit.",
         "en": "Switch the device off first."
       },
+      "more": [
+        {
+          "nl": "U kunt het apparaat gratis retourneren.",
+          "en": "You can return the device for free."
+        },
+        {
+          "nl": "Ze vervangen het apparaat.",
+          "en": "They are replacing the appliance."
+        }
+      ],
       "plural": "apparaten",
       "fa": "دستگاه",
       "id": "l-apparaat"
@@ -55,6 +65,16 @@
         "nl": "Controleer de aansluiting in de meterkast.",
         "en": "Check the connection in the meter cupboard."
       },
+      "more": [
+        {
+          "nl": "Is er een aansluiting voor internet?",
+          "en": "Is there an internet connection point?"
+        },
+        {
+          "nl": "De aansluiting zit in de meterkast.",
+          "en": "The connection point is in the meter cupboard."
+        }
+      ],
       "plural": "aansluitingen",
       "fa": "اتصال",
       "id": "l-aansluiting"
@@ -68,6 +88,16 @@
         "nl": "In onze straat ligt nu glasvezel.",
         "en": "There is now fibre in our street."
       },
+      "more": [
+        {
+          "nl": "Vanaf mei hebben we glasvezel.",
+          "en": "We will have fibre from May."
+        },
+        {
+          "nl": "Glasvezel is sneller dan de oude kabel.",
+          "en": "Fibre is faster than the old cable."
+        }
+      ],
       "fa": "فیبر نوری",
       "id": "l-glasvezel"
     },
@@ -80,6 +110,16 @@
         "nl": "De snelheid van het internet is te laag.",
         "en": "The internet speed is too low."
       },
+      "more": [
+        {
+          "nl": "De snelheid van het internet valt tegen.",
+          "en": "The internet speed is disappointing."
+        },
+        {
+          "nl": "Welke snelheid heeft u nodig?",
+          "en": "What speed do you need?"
+        }
+      ],
       "plural": "snelheden",
       "fa": "سرعت",
       "id": "l-snelheid"
@@ -93,6 +133,16 @@
         "nl": "Het tijdvak is van acht tot twaalf uur.",
         "en": "The time slot is from eight to twelve."
       },
+      "more": [
+        {
+          "nl": "Kies een tijdvak voor de bezorging.",
+          "en": "Choose a time slot for the delivery."
+        },
+        {
+          "nl": "De monteur komt in het tijdvak van acht tot twaalf.",
+          "en": "The engineer comes in the slot from eight to twelve."
+        }
+      ],
       "plural": "tijdvakken",
       "fa": "بازه زمانی",
       "id": "l-tijdvak"
@@ -113,6 +163,16 @@
         "nl": "De storing is inmiddels verholpen.",
         "en": "The fault has now been fixed."
       },
+      "more": [
+        {
+          "nl": "De storing is verholpen.",
+          "en": "The fault has been fixed."
+        },
+        {
+          "nl": "Kunt u het probleem vandaag verhelpen?",
+          "en": "Can you fix the problem today?"
+        }
+      ],
       "fa": "برطرف کردن",
       "id": "l-verhelpen"
     },
@@ -133,6 +193,16 @@
         "nl": "Ik schakel u door naar de juiste afdeling.",
         "en": "I will forward you to the right department."
       },
+      "more": [
+        {
+          "nl": "Ik schakel u door naar de technische dienst.",
+          "en": "I will put you through to technical support."
+        },
+        {
+          "nl": "Kunt u mijn nummer doorschakelen?",
+          "en": "Can you forward my number?"
+        }
+      ],
       "fa": "وصل کردن",
       "id": "l-doorschakelen"
     },
@@ -153,6 +223,16 @@
         "nl": "Ik zal voor u nagaan wat er is gebeurd.",
         "en": "I will find out for you what happened."
       },
+      "more": [
+        {
+          "nl": "Ik ga na wat er is gebeurd.",
+          "en": "I will find out what happened."
+        },
+        {
+          "nl": "Kunt u nagaan waar mijn pakket is?",
+          "en": "Can you check where my parcel is?"
+        }
+      ],
       "fa": "بررسی کردن",
       "id": "l-nagaan"
     },
@@ -164,6 +244,16 @@
         "nl": "Wij repareren de fout kosteloos.",
         "en": "We repair the fault free of charge."
       },
+      "more": [
+        {
+          "nl": "De reparatie is kosteloos.",
+          "en": "The repair is free of charge."
+        },
+        {
+          "nl": "U kunt kosteloos annuleren.",
+          "en": "You can cancel free of charge."
+        }
+      ],
       "fa": "رایگان",
       "id": "l-kosteloos"
     },
@@ -175,6 +265,16 @@
         "nl": "Start de router opnieuw op.",
         "en": "Restart the router."
       },
+      "more": [
+        {
+          "nl": "U hoeft het bedrag niet opnieuw te betalen.",
+          "en": "You do not have to pay the amount again."
+        },
+        {
+          "nl": "Als je zakt, mag je het opnieuw doen.",
+          "en": "If you fail, you may do it again."
+        }
+      ],
       "fa": "دوباره",
       "id": "l-opnieuw"
     },
@@ -186,6 +286,16 @@
         "nl": "Een ogenblik geduld, alstublieft.",
         "en": "One moment, please."
       },
+      "more": [
+        {
+          "nl": "Een ogenblik geduld, ik zoek het op.",
+          "en": "One moment please, I will look it up."
+        },
+        {
+          "nl": "Heeft u een ogenblik geduld?",
+          "en": "Could you hold on for a moment?"
+        }
+      ],
       "fa": "یک لحظه صبر کنید",
       "id": "l-een-ogenblik-geduld"
     },
@@ -197,6 +307,16 @@
         "nl": "Wij houden u op de hoogte.",
         "en": "We will keep you informed."
       },
+      "more": [
+        {
+          "nl": "Wilt u mij op de hoogte houden?",
+          "en": "Would you keep me informed?"
+        },
+        {
+          "nl": "We houden u per mail op de hoogte.",
+          "en": "We will keep you informed by email."
+        }
+      ],
       "fa": "در جریان گذاشتن",
       "id": "l-op-de-hoogte-houden"
     },
@@ -209,6 +329,16 @@
         "nl": "Het snoer van de router is beschadigd.",
         "en": "The router cord is damaged."
       },
+      "more": [
+        {
+          "nl": "Het snoer is te kort.",
+          "en": "The cord is too short."
+        },
+        {
+          "nl": "Trek het snoer uit het stopcontact.",
+          "en": "Pull the cord out of the socket."
+        }
+      ],
       "plural": "snoeren",
       "fa": "سیم",
       "id": "l-snoer"
@@ -222,6 +352,16 @@
         "nl": "Het modem staat in de meterkast.",
         "en": "The modem is in the meter cupboard."
       },
+      "more": [
+        {
+          "nl": "Zet het modem uit en weer aan.",
+          "en": "Turn the modem off and on again."
+        },
+        {
+          "nl": "Knippert het lampje op het modem?",
+          "en": "Is the light on the modem flashing?"
+        }
+      ],
       "plural": "modems",
       "fa": "مودم",
       "id": "l-modem"
@@ -235,6 +375,16 @@
         "nl": "U kunt een terugbelverzoek achterlaten.",
         "en": "You can leave a callback request."
       },
+      "more": [
+        {
+          "nl": "Ik heb een terugbelverzoek achtergelaten.",
+          "en": "I have left a callback request."
+        },
+        {
+          "nl": "Uw terugbelverzoek is ontvangen.",
+          "en": "Your callback request has been received."
+        }
+      ],
       "plural": "terugbelverzoeken",
       "id": "l-terugbelverzoek"
     },
@@ -255,6 +405,16 @@
         "nl": "Als de verbinding wegvalt, bel ik u terug.",
         "en": "If the connection drops, I will call you back."
       },
+      "more": [
+        {
+          "nl": "Prima. Maar als de verbinding wegvalt, kunt u mij dan terugbellen?",
+          "en": "Fine. But if the connection drops, could you call me back then?"
+        },
+        {
+          "nl": "De verbinding valt steeds weg.",
+          "en": "The connection keeps dropping."
+        }
+      ],
       "fa": "قطع شدن",
       "id": "l-wegvallen"
     },
@@ -275,6 +435,16 @@
         "nl": "Het pakket is bij de buren afgeleverd.",
         "en": "The parcel was delivered to the neighbours."
       },
+      "more": [
+        {
+          "nl": "Kunt u het morgen afleveren?",
+          "en": "Can you deliver it tomorrow?"
+        },
+        {
+          "nl": "De pizza wordt binnen een half uur afgeleverd.",
+          "en": "The pizza will be delivered within half an hour."
+        }
+      ],
       "fa": "تحویل دادن",
       "id": "l-afleveren"
     },
@@ -294,6 +464,16 @@
         "nl": "U kunt het apparaat gratis retourneren.",
         "en": "You can return the device for free."
       },
+      "more": [
+        {
+          "nl": "U kunt het binnen dertig dagen retourneren.",
+          "en": "You can return it within thirty days."
+        },
+        {
+          "nl": "Ik wil deze lamp retourneren.",
+          "en": "I want to return this lamp."
+        }
+      ],
       "fa": "پس فرستادن",
       "id": "l-retourneren"
     },
@@ -305,6 +485,16 @@
         "nl": "De router blijkt defect te zijn.",
         "en": "The router turns out to be faulty."
       },
+      "more": [
+        {
+          "nl": "De oven is defect.",
+          "en": "The oven is faulty."
+        },
+        {
+          "nl": "We vervangen het defecte onderdeel.",
+          "en": "We are replacing the faulty part."
+        }
+      ],
       "fa": "خراب",
       "id": "l-defect"
     },
@@ -317,6 +507,16 @@
         "nl": "De router staat in de gang.",
         "en": "The router is in the hall."
       },
+      "more": [
+        {
+          "nl": "Start de router opnieuw op.",
+          "en": "Restart the router."
+        },
+        {
+          "nl": "Hebt u de router al herstart?",
+          "en": "Have you restarted the router yet?"
+        }
+      ],
       "plural": "routers",
       "fa": "روتر",
       "id": "l-router"
@@ -330,6 +530,16 @@
         "nl": "Er komt geen signaal binnen.",
         "en": "No signal is coming in."
       },
+      "more": [
+        {
+          "nl": "Ik krijg geen signaal.",
+          "en": "I am not getting a signal."
+        },
+        {
+          "nl": "Op zolder is het signaal zwak.",
+          "en": "The signal is weak in the attic."
+        }
+      ],
       "plural": "signalen",
       "fa": "سیگنال",
       "id": "l-signaal"
@@ -343,6 +553,16 @@
         "nl": "Ik ben mijn oplader vergeten.",
         "en": "I forgot my charger."
       },
+      "more": [
+        {
+          "nl": "Mag ik je oplader lenen?",
+          "en": "May I borrow your charger?"
+        },
+        {
+          "nl": "De oplader zit er niet bij.",
+          "en": "The charger is not included."
+        }
+      ],
       "plural": "opladers",
       "fa": "شارژر",
       "id": "l-oplader"
@@ -363,6 +583,16 @@
         "nl": "U kunt de afspraak gratis annuleren.",
         "en": "You can cancel the appointment free of charge."
       },
+      "more": [
+        {
+          "nl": "Ik wil mijn bestelling annuleren.",
+          "en": "I want to cancel my order."
+        },
+        {
+          "nl": "De afspraak is geannuleerd.",
+          "en": "The appointment has been cancelled."
+        }
+      ],
       "fa": "لغو کردن",
       "id": "l-annuleren"
     },
@@ -374,6 +604,16 @@
         "nl": "Er moet iemand aanwezig zijn.",
         "en": "Someone has to be present."
       },
+      "more": [
+        {
+          "nl": "Er moet iemand thuis aanwezig zijn.",
+          "en": "Someone has to be present at home."
+        },
+        {
+          "nl": "Bent u morgen aanwezig?",
+          "en": "Will you be there tomorrow?"
+        }
+      ],
       "fa": "حاضر",
       "id": "l-aanwezig"
     },
@@ -386,6 +626,16 @@
         "nl": "De verbinding valt steeds weg.",
         "en": "The connection keeps dropping."
       },
+      "more": [
+        {
+          "nl": "Als de verbinding wegvalt, bel ik u terug.",
+          "en": "If the connection drops, I will call you back."
+        },
+        {
+          "nl": "Prima. Maar als de verbinding wegvalt, kunt u mij dan terugbellen?",
+          "en": "Fine. But if the connection drops, could you call me back then?"
+        }
+      ],
       "plural": "verbindingen",
       "fa": "اتصال",
       "id": "l-verbinding"
@@ -399,6 +649,16 @@
         "nl": "Zit de kabel goed in de router?",
         "en": "Is the cable properly in the router?"
       },
+      "more": [
+        {
+          "nl": "Zit de kabel goed vast?",
+          "en": "Is the cable plugged in properly?"
+        },
+        {
+          "nl": "Ik heb een langere kabel nodig.",
+          "en": "I need a longer cable."
+        }
+      ],
       "plural": "kabels",
       "fa": "کابل",
       "id": "l-kabel"
@@ -412,6 +672,16 @@
         "nl": "Het lampje op de router knippert.",
         "en": "The light on the router is blinking."
       },
+      "more": [
+        {
+          "nl": "Goed. En wat doen de lampjes nu?",
+          "en": "Good. And what are the lights doing now?"
+        },
+        {
+          "nl": "Als het lampje rood knippert, is er iets mis.",
+          "en": "If the light blinks red, something is wrong."
+        }
+      ],
       "plural": "lampjes",
       "fa": "چراغ کوچک",
       "id": "l-lampje"
@@ -425,6 +695,16 @@
         "nl": "Haal de stekker uit het stopcontact.",
         "en": "Take the plug out of the socket."
       },
+      "more": [
+        {
+          "nl": "Ik had de stekker er al uit gehaald.",
+          "en": "I had already taken the plug out."
+        },
+        {
+          "nl": "Hebt u de stekker al uit het stopcontact gehaald?",
+          "en": "Have you already taken the plug out of the socket?"
+        }
+      ],
       "plural": "stekkers",
       "fa": "دوشاخه",
       "id": "l-stekker"
@@ -438,6 +718,16 @@
         "nl": "Naast de tv zit een stopcontact.",
         "en": "There is a socket next to the TV."
       },
+      "more": [
+        {
+          "nl": "Haal de stekker uit het stopcontact.",
+          "en": "Take the plug out of the socket."
+        },
+        {
+          "nl": "Hebt u de stekker al uit het stopcontact gehaald?",
+          "en": "Have you already taken the plug out of the socket?"
+        }
+      ],
       "plural": "stopcontacten",
       "fa": "پریز برق",
       "id": "l-stopcontact"
@@ -451,6 +741,16 @@
         "nl": "De wachttijd is ongeveer tien minuten.",
         "en": "The waiting time is about ten minutes."
       },
+      "more": [
+        {
+          "nl": "De wachttijd is tien minuten.",
+          "en": "The waiting time is ten minutes."
+        },
+        {
+          "nl": "Vanwege de drukte is de wachttijd langer.",
+          "en": "The waiting time is longer because it is busy."
+        }
+      ],
       "plural": "wachttijden",
       "fa": "زمان انتظار",
       "id": "l-wachttijd"
@@ -464,6 +764,16 @@
         "nl": "In het keuzemenu moet u op de twee drukken.",
         "en": "In the phone menu you have to press two."
       },
+      "more": [
+        {
+          "nl": "U hoort nu het keuzemenu.",
+          "en": "You will now hear the phone menu."
+        },
+        {
+          "nl": "Kies in het keuzemenu voor optie twee.",
+          "en": "Choose option two in the phone menu."
+        }
+      ],
       "plural": "keuzemenu's",
       "id": "l-keuzemenu"
     },
@@ -483,6 +793,16 @@
         "nl": "Hebt u de router al herstart?",
         "en": "Have you restarted the router yet?"
       },
+      "more": [
+        {
+          "nl": "Ik had de router al herstart.",
+          "en": "I had already restarted the router."
+        },
+        {
+          "nl": "Herstart uw computer en probeer het opnieuw.",
+          "en": "Restart your computer and try again."
+        }
+      ],
       "fa": "راه‌اندازی دوباره",
       "id": "l-herstarten"
     },
@@ -502,6 +822,16 @@
         "nl": "Als het lampje rood knippert, is er iets mis.",
         "en": "If the light blinks red, something is wrong."
       },
+      "more": [
+        {
+          "nl": "Het lampje op de router knippert.",
+          "en": "The light on the router is blinking."
+        },
+        {
+          "nl": "Als het lampje blijft knipperen, moet u ons terugbellen.",
+          "en": "If the light keeps blinking, you have to call us back."
+        }
+      ],
       "fa": "چشمک زدن",
       "id": "l-knipperen"
     },
@@ -521,6 +851,16 @@
         "nl": "Wij verzoeken u thuis te zijn.",
         "en": "We request that you be at home."
       },
+      "more": [
+        {
+          "nl": "Wij verzoeken u op tijd te komen.",
+          "en": "We request that you arrive on time."
+        },
+        {
+          "nl": "Bezoekers wordt verzocht stil te zijn.",
+          "en": "Visitors are requested to be quiet."
+        }
+      ],
       "fa": "درخواست کردن",
       "id": "l-verzoeken"
     },
@@ -532,6 +872,16 @@
         "nl": "Blijf alstublieft geduldig aan de lijn.",
         "en": "Please stay on the line patiently."
       },
+      "more": [
+        {
+          "nl": "De leerkracht van Sem is heel geduldig.",
+          "en": "Sem's teacher is very patient."
+        },
+        {
+          "nl": "Dank u dat u zo geduldig bent.",
+          "en": "Thank you for being so patient."
+        }
+      ],
       "fa": "صبور",
       "id": "l-geduldig"
     },
@@ -543,6 +893,16 @@
         "nl": "Het valt steeds uit.",
         "en": "It cuts out all the time."
       },
+      "more": [
+        {
+          "nl": "De verbinding valt steeds weg.",
+          "en": "The connection keeps dropping."
+        },
+        {
+          "nl": "Er worden steeds meer zonnepanelen geplaatst.",
+          "en": "More and more solar panels are being installed."
+        }
+      ],
       "fa": "مرتب، مدام",
       "id": "l-steeds"
     },
@@ -554,6 +914,16 @@
         "nl": "Ik kijk intussen in het systeem.",
         "en": "Meanwhile I will look in the system."
       },
+      "more": [
+        {
+          "nl": "Vertel! Ik zet intussen koffie.",
+          "en": "Tell me! I will make coffee in the meantime."
+        },
+        {
+          "nl": "Intussen kunt u koffie nemen.",
+          "en": "Meanwhile you can have some coffee."
+        }
+      ],
       "fa": "در این فاصله",
       "id": "l-intussen"
     },
@@ -565,6 +935,16 @@
         "nl": "Bel voor tien uur, anders is het te druk.",
         "en": "Call before ten, otherwise it is too busy."
       },
+      "more": [
+        {
+          "nl": "Schrijf het op, anders vergeet je het.",
+          "en": "Write it down, otherwise you will forget it."
+        },
+        {
+          "nl": "We moeten gaan, anders missen we de trein.",
+          "en": "We have to go, otherwise we will miss the train."
+        }
+      ],
       "fa": "وگرنه",
       "id": "l-anders"
     },
@@ -576,6 +956,16 @@
         "nl": "Kunt u dat nogmaals zeggen?",
         "en": "Could you say that once again?"
       },
+      "more": [
+        {
+          "nl": "Zou u dat nogmaals kunnen zeggen?",
+          "en": "Could you say that again?"
+        },
+        {
+          "nl": "Nogmaals sorry voor het ongemak.",
+          "en": "Once again, sorry for the inconvenience."
+        }
+      ],
       "fa": "دوباره",
       "id": "l-nogmaals"
     },
@@ -587,6 +977,16 @@
         "nl": "Wilt u even aan de lijn blijven?",
         "en": "Would you hold the line for a moment?"
       },
+      "more": [
+        {
+          "nl": "Blijft u even aan de lijn?",
+          "en": "Could you hold the line?"
+        },
+        {
+          "nl": "Ik bleef een half uur aan de lijn.",
+          "en": "I stayed on the line for half an hour."
+        }
+      ],
       "fa": "پشت خط ماندن",
       "id": "l-aan-de-lijn-blijven"
     },
@@ -598,6 +998,16 @@
         "nl": "Waarmee kan ik u van dienst zijn?",
         "en": "How can I help you?"
       },
+      "more": [
+        {
+          "nl": "Kan ik u nog ergens mee van dienst zijn?",
+          "en": "Is there anything else I can do for you?"
+        },
+        {
+          "nl": "Ik ben u graag van dienst.",
+          "en": "I am happy to help you."
+        }
+      ],
       "id": "l-van-dienst-zijn"
     }
   ],

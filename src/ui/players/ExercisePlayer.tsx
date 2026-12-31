@@ -2,8 +2,7 @@ import { useEffect, useMemo, useRef, useState, type ReactNode } from 'react';
 import type { SpeechResult } from '../../adapters/speech';
 import type { Exercise, GrammarPoint } from '../../content/schema';
 import type { GrammarTag } from '../../content/taxonomy';
-import { matchAnswer } from '../../content/text';
-import { checkAnswer, type CheckIssue } from '../../learn/checker';
+import { checkAnswer, goodEnough, retryHint, type CheckIssue, type Testing } from '../../learn/checker';
 import { playSound } from '../sound';
 import { diffWords } from '../../learn/diff';
 import { Dock } from '../components/Dock';
@@ -30,27 +29,38 @@ interface Judged {
   issues: CheckIssue[];
   evaluator: ExerciseOutcome['evaluator'];
   note?: ReactNode;
+  title?: string;
 }
 
 const OPEN_KINDS = new Set<Exercise['kind']>(['translate', 'transform', 'dialogueComplete', 'speakAnswer']);
 const SPEAKER_VOICE: Record<string, 'female' | 'male'> = { Negar: 'female', Marieke: 'female', 'De Vries': 'female', Karin: 'female', Ali: 'male', Daan: 'male', 'Dokter Jansen': 'male' };
 
-function judgeTyped(given: string, answers: string[], tags: GrammarTag[]): Judged {
-  const r = checkAnswer(given, answers, tags);
+const elapsed = (since: number) => Date.now() - since;
+
+/** Score of an answer that was wrong only by a small slip, and of one put right on the second try. */
+const SLIP_SCORE = 0.9;
+const SECOND_TRY_SCORE = 0.7;
+
+const testingOf = (e: Exercise): Testing => (e.kind === 'dictation' ? 'nothing' : e.skill === 'grammar' ? 'forms' : 'tags');
+
+function judgeTyped(given: string, answers: string[], tags: GrammarTag[], testing: Testing): Judged {
+  const r = checkAnswer(given, answers, tags, testing);
   if (r.verdict === 'correct') return { correct: true, score: 1, issues: [], evaluator: 'exact', closest: r.closest };
   if (r.verdict === 'accentOnly') return { correct: true, score: 0.9, issues: [], evaluator: 'exact', closest: r.closest, note: <>Watch the accents: <strong>{r.closest}</strong></> };
+  if (r.slip) return { correct: true, score: SLIP_SCORE, issues: r.issues, evaluator: 'rule', closest: r.closest, title: 'Good, with a small slip' };
   return { correct: false, score: 0, issues: r.issues, evaluator: 'rule', closest: r.closest };
 }
 
 /**
  * Plays one exercise of any kind. In test mode (placement, unit test) there is no feedback and no hint:
- * the answer is marked and passed on at once.
+ * the answer is marked and passed on at once. Otherwise a wrong typed answer gets a hint and one more try first.
  */
-export function ExercisePlayer({ exercise: e, grammar, level = 'A2', test = false, onDone }: { exercise: Exercise; /** The unit's level, for marking by Claude. */ level?: string; grammar?: GrammarPoint; test?: boolean; onDone: (o: ExerciseOutcome) => void }) {
+export function ExercisePlayer({ exercise: e, grammar, level = 'A2', test = false, oneTry = false, onDone }: { exercise: Exercise; /** The unit's level, for marking by Claude. */ level?: string; grammar?: GrammarPoint; test?: boolean; /** In a game: the first answer counts. */ oneTry?: boolean; onDone: (o: ExerciseOutcome) => void }) {
   const { adapters, notice } = useApp();
   const [startedAt] = useState(() => Date.now());
   const started = useRef(startedAt);
   const [judged, setJudged] = useState<Judged | null>(null);
+  const [tried, setTried] = useState<{ hint: string } | null>(null);
   const [hint, setHint] = useState<string | null>(null);
   const [asking, setAsking] = useState(false);
   const [text, setText] = useState(e.kind === 'errorSpot' ? e.sentence : '');
@@ -60,6 +70,8 @@ export function ExercisePlayer({ exercise: e, grammar, level = 'A2', test = fals
   const [speech, setSpeech] = useState<SpeechResult | null>(null);
   const tiles = useMemo(() => (e.kind === 'wordOrder' ? [...e.tiles].map((t, i) => ({ t, i })).sort((a, b) => (a.t + a.i).localeCompare(b.t + b.i, 'nl')) : []), [e]);
 
+  const typed = e.kind !== 'multipleChoice' && e.kind !== 'listenChoose' && e.kind !== 'minimalPair' && e.kind !== 'shadowing';
+
   const reported = useRef(false);
   /** Report once: a double click or a second Enter must not record the answer twice. */
   const report = (o: ExerciseOutcome) => {
@@ -68,8 +80,15 @@ export function ExercisePlayer({ exercise: e, grammar, level = 'A2', test = fals
     onDone(o);
   };
 
-  const finish = (j: Judged) => {
-    const outcome: ExerciseOutcome = { score: j.score, correct: j.correct, errorTags: j.correct ? [] : [...new Set(j.issues.flatMap((i) => i.tags.slice(0, 2)))], evaluator: j.evaluator, durationMs: Date.now() - started.current, answer: j.closest };
+  const finish = (first: Judged, last = false) => {
+    let j = first;
+    const given = answerOf();
+    if (typed && !j.correct && !test && !oneTry && !last && !tried) {
+      const model = e.kind === 'gapFill' ? [j.closest!] : 'answers' in e ? e.answers : [];
+      return setTried({ hint: retryHint(given, checkAnswer(given, model, e.tags)) });
+    }
+    if (tried && j.correct) j = { ...j, score: Math.min(j.score, SECOND_TRY_SCORE), title: j.title ?? 'Right, on the second try' };
+    const outcome: ExerciseOutcome = { score: j.score, correct: j.correct, errorTags: j.correct ? [] : [...new Set(j.issues.flatMap((i) => i.tags.slice(0, 2)))], evaluator: j.evaluator, durationMs: elapsed(started.current), answer: j.closest };
     if (test) report(outcome);
     else {
       playSound(j.correct ? 'right' : 'wrong');
@@ -90,15 +109,24 @@ export function ExercisePlayer({ exercise: e, grammar, level = 'A2', test = fals
     }
   };
 
-  const submit = () => {
+  /** `last`: show the answer, whatever is there now. */
+  const submit = (last = false) => {
     switch (e.kind) {
       case 'gapFill': {
-        const results = e.gaps.map((acc, i) => matchAnswer(gaps[i] ?? '', acc));
-        const right = results.filter((r) => r !== 'wrong').length;
+        const results = e.gaps.map((acc, i) => checkAnswer(gaps[i] ?? '', acc, e.tags, testingOf(e)));
+        const right = results.filter(goodEnough).length;
         let k = 0;
         const model = e.text.replace(/___/g, () => e.gaps[k++]![0]!);
-        const j = judgeTyped(answerOf(), [model], e.tags);
-        finish(right === results.length ? { ...j, correct: true, score: results.includes('accentOnly') ? 0.9 : 1, issues: [] } : { ...j, correct: false, score: right / results.length, closest: model, evaluator: 'rule' });
+        const j = judgeTyped(answerOf(), [model], e.tags, testingOf(e));
+        const slips = results.filter((r) => r.slip);
+        finish(
+          right < results.length
+            ? { ...j, correct: false, score: right / results.length, closest: model, evaluator: 'rule' }
+            : slips.length
+              ? { ...j, correct: true, score: SLIP_SCORE, issues: slips.flatMap((r) => r.issues), closest: model, title: 'Good, with a small slip' }
+              : { ...j, correct: true, score: results.some((r) => r.verdict === 'accentOnly') ? 0.9 : 1, issues: [], title: undefined },
+          last,
+        );
         return;
       }
       case 'multipleChoice':
@@ -113,7 +141,7 @@ export function ExercisePlayer({ exercise: e, grammar, level = 'A2', test = fals
       case 'shadowing':
         return;
       default:
-        finish(judgeTyped(answerOf(), 'answers' in e ? e.answers : [], e.tags));
+        finish(judgeTyped(answerOf(), 'answers' in e ? e.answers : [], e.tags, testingOf(e)), last);
     }
   };
 
@@ -398,8 +426,7 @@ export function ExercisePlayer({ exercise: e, grammar, level = 'A2', test = fals
   })();
 
   // Typed sentences are compared word by word; choices and single words show the answer only.
-  const typed = e.kind !== 'multipleChoice' && e.kind !== 'listenChoose' && e.kind !== 'minimalPair' && e.kind !== 'shadowing';
-  const diff = judged && !judged.correct && judged.closest && typed && answerOf().trim() ? diffWords(answerOf(), judged.closest) : null;
+  const diff = judged && (!judged.correct || judged.issues.length > 0) && judged.closest && typed && answerOf().trim() ? diffWords(answerOf(), judged.closest) : null;
   // Nothing in common: marking every word says nothing.
   const showDiff = diff && diff.given.length > 1 && diff.given.some((w) => !w.changed);
 
@@ -418,7 +445,7 @@ export function ExercisePlayer({ exercise: e, grammar, level = 'A2', test = fals
       {judged ? (
         <Dock
           tone={judged.correct ? 'good' : 'bad'}
-          title={judged.correct ? (judged.score < 1 ? 'Almost!' : 'Goed zo!') : 'Not quite.'}
+          title={judged.title ?? (judged.correct ? (judged.score < 1 ? 'Almost!' : 'Goed zo!') : 'Not quite.')}
           actions={
             <>
               {!judged.correct && (
@@ -443,7 +470,7 @@ export function ExercisePlayer({ exercise: e, grammar, level = 'A2', test = fals
               You wrote: <Marked words={diff.given} as="given" />
             </p>
           )}
-          {!judged.correct && judged.closest && (
+          {(!judged.correct || judged.issues.length > 0) && judged.closest && (
             <p className="diff">
               Answer: <strong>{showDiff ? <Marked words={diff.model} as="model" /> : judged.closest}</strong>
             </p>
@@ -453,9 +480,14 @@ export function ExercisePlayer({ exercise: e, grammar, level = 'A2', test = fals
       ) : (
         e.kind !== 'shadowing' && (
           <Dock
+            {...(tried && { tone: 'warn' as const, title: 'Not yet. Try once more.' })}
             actions={
               <>
-                {test ? (
+                {tried ? (
+                  <button type="button" className="ghost" onClick={() => submit(true)}>
+                    Show the answer
+                  </button>
+                ) : test ? (
                   <button type="button" className="ghost" onClick={() => report({ score: 0, correct: false, errorTags: [], evaluator: 'exact', durationMs: Date.now() - started.current })}>
                     I don’t know
                   </button>
@@ -464,12 +496,14 @@ export function ExercisePlayer({ exercise: e, grammar, level = 'A2', test = fals
                     Hint
                   </button>
                 )}
-                <button type="button" className="primary" disabled={!canSubmit} onClick={submit}>
+                <button type="button" className="primary" disabled={!canSubmit} onClick={() => submit()}>
                   Check
                 </button>
               </>
             }
-          />
+          >
+            {tried && <p>{tried.hint}</p>}
+          </Dock>
         )
       )}
     </div>

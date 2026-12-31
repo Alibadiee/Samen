@@ -44,6 +44,16 @@
         "nl": "Dinsdag is er een ouderavond op school.",
         "en": "On Tuesday there is a parents' evening at school."
       },
+      "more": [
+        {
+          "nl": "De directeur opent de ouderavond.",
+          "en": "The head teacher opens the parents' evening."
+        },
+        {
+          "nl": "Gaan we samen naar de ouderavond?",
+          "en": "Are we going to the parents' evening together?"
+        }
+      ],
       "fa": "جلسه اولیا و مربیان"
     },
     {
@@ -56,7 +66,17 @@
       "example": {
         "nl": "Ik heb om half acht een tienminutengesprek.",
         "en": "I have a ten-minute talk at half past seven."
-      }
+      },
+      "more": [
+        {
+          "nl": "Het tienminutengesprek is om half acht.",
+          "en": "The parent-teacher talk is at half past seven."
+        },
+        {
+          "nl": "We bereiden het tienminutengesprek voor.",
+          "en": "We are preparing for the parent-teacher talk."
+        }
+      ]
     },
     {
       "id": "l-leerkracht",
@@ -69,6 +89,16 @@
         "nl": "De leerkracht van Sem is heel geduldig.",
         "en": "Sem's teacher is very patient."
       },
+      "more": [
+        {
+          "nl": "De leerkracht is tevreden over haar.",
+          "en": "The teacher is pleased with her."
+        },
+        {
+          "nl": "We hebben de leerkracht gesproken.",
+          "en": "We spoke to the teacher."
+        }
+      ],
       "fa": "آموزگار"
     },
     {
@@ -82,6 +112,16 @@
         "nl": "Er zitten dertig leerlingen in de klas.",
         "en": "There are thirty pupils in the class."
       },
+      "more": [
+        {
+          "nl": "Hoeveel leerlingen zaten er vroeger in jouw klas?",
+          "en": "How many pupils were in your class when you were young?"
+        },
+        {
+          "nl": "Hoeveel leerlingen zijn er? Er zijn er achtentwintig.",
+          "en": "How many pupils are there? There are twenty-eight."
+        }
+      ],
       "fa": "دانش‌آموز"
     },
     {
@@ -95,6 +135,16 @@
         "nl": "Sem zit op de basisschool in onze wijk.",
         "en": "Sem goes to the primary school in our neighbourhood."
       },
+      "more": [
+        {
+          "nl": "De basisschool is vlak bij ons huis.",
+          "en": "The primary school is close to our house."
+        },
+        {
+          "nl": "Op de basisschool leer je lezen.",
+          "en": "At primary school you learn to read."
+        }
+      ],
       "fa": "دبستان"
     },
     {
@@ -108,6 +158,16 @@
         "nl": "Hij zit nu in groep zeven.",
         "en": "He is in year group seven now."
       },
+      "more": [
+        {
+          "nl": "Een extra juf begeleidt de kleine groep.",
+          "en": "An extra teacher supports the small group."
+        },
+        {
+          "nl": "In groep acht krijgt elk kind een schooladvies.",
+          "en": "In group eight every child receives a school recommendation."
+        }
+      ],
       "note": "Dutch primary school has groups 1 to 8, from age four to twelve."
     },
     {
@@ -121,6 +181,16 @@
         "nl": "Vrijdag krijgen de kinderen hun rapport.",
         "en": "On Friday the children get their report."
       },
+      "more": [
+        {
+          "nl": "Het rapport wordt vrijdag besproken.",
+          "en": "The report will be discussed on Friday."
+        },
+        {
+          "nl": "Zij had een mooi rapport.",
+          "en": "She had a good report."
+        }
+      ],
       "fa": "کارنامه"
     },
     {
@@ -134,6 +204,16 @@
         "nl": "De toets rekenen was moeilijk.",
         "en": "The maths test was difficult."
       },
+      "more": [
+        {
+          "nl": "De juf kijkt de toetsen na.",
+          "en": "The teacher marks the tests."
+        },
+        {
+          "nl": "De toetsen worden door de juf nagekeken.",
+          "en": "The tests are marked by the teacher."
+        }
+      ],
       "fa": "امتحان"
     },
     {
@@ -147,6 +227,16 @@
         "nl": "Wat is je beste vak?",
         "en": "What is your best subject?"
       },
+      "more": [
+        {
+          "nl": "Wat is je favoriete vak?",
+          "en": "What is your favourite subject?"
+        },
+        {
+          "nl": "Rekenen is een moeilijk vak voor hem.",
+          "en": "Maths is a difficult subject for him."
+        }
+      ],
       "fa": "درس"
     },
     {
@@ -159,6 +249,16 @@
         "nl": "Er zit veel vooruitgang in zijn lezen.",
         "en": "There is a lot of progress in his reading."
       },
+      "more": [
+        {
+          "nl": "Ze maakt veel vooruitgang.",
+          "en": "She is making a lot of progress."
+        },
+        {
+          "nl": "We zien elke week vooruitgang.",
+          "en": "We see progress every week."
+        }
+      ],
       "fa": "پیشرفت"
     },
     {
@@ -171,6 +271,16 @@
         "nl": "Over zijn gedrag zijn we tevreden.",
         "en": "We are satisfied with his behaviour."
       },
+      "more": [
+        {
+          "nl": "Ik maak me zorgen over zijn gedrag.",
+          "en": "I am worried about his behaviour."
+        },
+        {
+          "nl": "Zijn gedrag in de klas is goed.",
+          "en": "His behaviour in class is good."
+        }
+      ],
       "fa": "رفتار"
     },
     {
@@ -183,7 +293,17 @@
       "example": {
         "nl": "In groep acht krijgt elk kind een schooladvies.",
         "en": "In group eight every child receives a school recommendation."
-      }
+      },
+      "more": [
+        {
+          "nl": "Zijn er nog vragen over het schooladvies?",
+          "en": "Are there any more questions about the school recommendation?"
+        },
+        {
+          "nl": "Fijn. Wanneer krijgt hij eigenlijk het schooladvies?",
+          "en": "Good. When will he actually get the school recommendation?"
+        }
+      ]
     },
     {
       "id": "l-nieuwsbrief",
@@ -195,7 +315,17 @@
       "example": {
         "nl": "De data staan in de nieuwsbrief.",
         "en": "The dates are in the newsletter."
-      }
+      },
+      "more": [
+        {
+          "nl": "De nieuwsbrief is al verstuurd.",
+          "en": "The newsletter has already been sent."
+        },
+        {
+          "nl": "Dat stond in de nieuwsbrief van school.",
+          "en": "That was in the school newsletter."
+        }
+      ]
     },
     {
       "id": "l-studiedag",
@@ -207,7 +337,17 @@
       "example": {
         "nl": "Maandag is er een studiedag, dus de kinderen zijn vrij.",
         "en": "On Monday there is a training day, so the children are off."
-      }
+      },
+      "more": [
+        {
+          "nl": "Vrijdag is er een studiedag, dus geen school.",
+          "en": "Friday is a teacher training day, so there is no school."
+        },
+        {
+          "nl": "Op de studiedag blijft Sem thuis.",
+          "en": "Sem stays at home on the training day."
+        }
+      ]
     },
     {
       "id": "l-schoolreis",
@@ -219,7 +359,17 @@
       "example": {
         "nl": "De schoolreis gaat naar een dierentuin.",
         "en": "The school trip goes to a zoo."
-      }
+      },
+      "more": [
+        {
+          "nl": "Waar gaan jullie op schoolreis heen?",
+          "en": "Where are you going on the school trip?"
+        },
+        {
+          "nl": "De schoolreis was naar de dierentuin.",
+          "en": "The school trip was to the zoo."
+        }
+      ]
     },
     {
       "id": "l-ouderbijdrage",
@@ -231,7 +381,17 @@
       "example": {
         "nl": "De ouderbijdrage is vrijwillig.",
         "en": "The parental contribution is voluntary."
-      }
+      },
+      "more": [
+        {
+          "nl": "Hoe hoog is de ouderbijdrage?",
+          "en": "How much is the parental contribution?"
+        },
+        {
+          "nl": "Van de ouderbijdrage betaalt de school uitjes.",
+          "en": "The school pays for outings with the parental contribution."
+        }
+      ]
     },
     {
       "id": "l-concentratie",
@@ -243,6 +403,16 @@
         "nl": "Zijn concentratie is na de pauze minder.",
         "en": "His concentration is weaker after the break."
       },
+      "more": [
+        {
+          "nl": "Ik maak me zorgen over zijn concentratie.",
+          "en": "I am worried about his concentration."
+        },
+        {
+          "nl": "Met muziek heb ik minder concentratie.",
+          "en": "I concentrate less well with music."
+        }
+      ],
       "fa": "تمرکز"
     },
     {
@@ -262,6 +432,16 @@
         "nl": "De kinderen rekenen elke ochtend.",
         "en": "The children do arithmetic every morning."
       },
+      "more": [
+        {
+          "nl": "De toets rekenen was moeilijk.",
+          "en": "The maths test was difficult."
+        },
+        {
+          "nl": "Hij kan al goed rekenen.",
+          "en": "He is already good at maths."
+        }
+      ],
       "fa": "حساب کردن"
     },
     {
@@ -282,6 +462,16 @@
         "nl": "Sem let niet altijd goed op.",
         "en": "Sem does not always pay attention."
       },
+      "more": [
+        {
+          "nl": "Je moet beter opletten in de les.",
+          "en": "You need to pay more attention in class."
+        },
+        {
+          "nl": "Let op, er komt een auto aan!",
+          "en": "Pay attention, there is a car coming!"
+        }
+      ],
       "fa": "دقت کردن"
     },
     {
@@ -301,6 +491,16 @@
         "nl": "Zijn spelling is sterk verbeterd.",
         "en": "His spelling has improved a lot."
       },
+      "more": [
+        {
+          "nl": "De juf verbetert de fouten.",
+          "en": "The teacher corrects the mistakes."
+        },
+        {
+          "nl": "Hoe kan hij zijn cijfer verbeteren?",
+          "en": "How can he improve his grade?"
+        }
+      ],
       "fa": "بهتر شدن"
     },
     {
@@ -320,6 +520,16 @@
         "nl": "Op deze school wordt pesten niet geaccepteerd.",
         "en": "At this school bullying is not accepted."
       },
+      "more": [
+        {
+          "nl": "Er wordt in alle klassen over pesten gesproken.",
+          "en": "Bullying is being discussed in all classes."
+        },
+        {
+          "nl": "Wat doet de school tegen pesten?",
+          "en": "What does the school do about bullying?"
+        }
+      ],
       "fa": "قلدری کردن"
     },
     {
@@ -339,7 +549,17 @@
       "example": {
         "nl": "De juf kijkt de toetsen na.",
         "en": "The teacher marks the tests."
-      }
+      },
+      "more": [
+        {
+          "nl": "De toetsen worden door de juf nagekeken.",
+          "en": "The tests are marked by the teacher."
+        },
+        {
+          "nl": "Kun je mijn tekst even nakijken?",
+          "en": "Can you check my text?"
+        }
+      ]
     },
     {
       "id": "l-organiseren",
@@ -357,7 +577,17 @@
       "example": {
         "nl": "De school organiseert een informatieavond.",
         "en": "The school organises an information evening."
-      }
+      },
+      "more": [
+        {
+          "nl": "De buurtcommissie organiseert het feest.",
+          "en": "The neighbourhood committee organises the party."
+        },
+        {
+          "nl": "Wie organiseert de schoolreis?",
+          "en": "Who is organising the school trip?"
+        }
+      ]
     },
     {
       "id": "l-zich-zorgen",
@@ -377,6 +607,16 @@
         "nl": "Ik maak me zorgen over zijn concentratie.",
         "en": "I am worried about his concentration."
       },
+      "more": [
+        {
+          "nl": "Maak je geen zorgen.",
+          "en": "Do not worry."
+        },
+        {
+          "nl": "We maken ons zorgen over zijn cijfers.",
+          "en": "We are worried about his marks."
+        }
+      ],
       "fa": "نگران بودن"
     },
     {
@@ -396,7 +636,17 @@
       "example": {
         "nl": "Hij doet goed mee in de klas.",
         "en": "He participates well in class."
-      }
+      },
+      "more": [
+        {
+          "nl": "Meedoen is vrijwillig.",
+          "en": "Taking part is voluntary."
+        },
+        {
+          "nl": "Mag ik meedoen?",
+          "en": "Can I join in?"
+        }
+      ]
     },
     {
       "id": "l-tevreden",
@@ -407,6 +657,16 @@
         "nl": "De juf is tevreden over hem.",
         "en": "The teacher is satisfied with him."
       },
+      "more": [
+        {
+          "nl": "Over zijn gedrag zijn we tevreden.",
+          "en": "We are satisfied with his behaviour."
+        },
+        {
+          "nl": "Ik ben niet tevreden.",
+          "en": "I am not satisfied."
+        }
+      ],
       "fa": "راضی"
     },
     {
@@ -418,6 +678,16 @@
         "nl": "Meedoen is vrijwillig.",
         "en": "Taking part is voluntary."
       },
+      "more": [
+        {
+          "nl": "De ouderbijdrage is vrijwillig.",
+          "en": "The parental contribution is voluntary."
+        },
+        {
+          "nl": "Hij helpt vrijwillig op school.",
+          "en": "He helps at school voluntarily."
+        }
+      ],
       "fa": "داوطلبانه"
     },
     {
@@ -431,6 +701,16 @@
         "nl": "Voor taal had ze een goed cijfer.",
         "en": "She had a good mark for language."
       },
+      "more": [
+        {
+          "nl": "Zijn cijfers zijn gemiddeld.",
+          "en": "His marks are average."
+        },
+        {
+          "nl": "Ze had een mooi cijfer voor taal.",
+          "en": "She got a good mark for language."
+        }
+      ],
       "fa": "نمره"
     },
     {
@@ -444,6 +724,16 @@
         "nl": "Na zijn ziekte had hij een kleine achterstand.",
         "en": "After his illness he was a bit behind."
       },
+      "more": [
+        {
+          "nl": "Hij heeft een kleine achterstand met lezen.",
+          "en": "He is slightly behind in reading."
+        },
+        {
+          "nl": "Met extra les haal je de achterstand in.",
+          "en": "You can catch up with extra lessons."
+        }
+      ],
       "fa": "عقب‌ماندگی درسی"
     },
     {
@@ -455,6 +745,16 @@
         "nl": "Zijn cijfers zijn gemiddeld.",
         "en": "His marks are average."
       },
+      "more": [
+        {
+          "nl": "Kinderen slapen gemiddeld tien uur.",
+          "en": "Children sleep ten hours on average."
+        },
+        {
+          "nl": "Zijn gemiddelde cijfer is een zeven.",
+          "en": "His average mark is a seven."
+        }
+      ],
       "fa": "متوسط"
     },
     {
@@ -465,7 +765,17 @@
       "example": {
         "nl": "Begrijpend lezen is nog lastig voor hem.",
         "en": "Reading comprehension is still tricky for him."
-      }
+      },
+      "more": [
+        {
+          "nl": "Zij is goed in begrijpend lezen.",
+          "en": "She is good at reading comprehension."
+        },
+        {
+          "nl": "Voor begrijpend lezen moet je veel lezen.",
+          "en": "For reading comprehension you have to read a lot."
+        }
+      ]
     },
     {
       "id": "l-voortgezet",
@@ -475,7 +785,17 @@
       "example": {
         "nl": "Na groep acht gaan ze naar het voortgezet onderwijs.",
         "en": "After group eight they go to secondary education."
-      }
+      },
+      "more": [
+        {
+          "nl": "Na groep 8 begint het voortgezet onderwijs.",
+          "en": "Secondary education starts after year 8."
+        },
+        {
+          "nl": "In het voortgezet onderwijs krijg je meer vakken.",
+          "en": "In secondary school you get more subjects."
+        }
+      ]
     },
     {
       "id": "l-directeur",
@@ -488,6 +808,16 @@
         "nl": "De directeur opent de ouderavond.",
         "en": "The head teacher opens the parents' evening."
       },
+      "more": [
+        {
+          "nl": "Ik wil de directeur graag spreken.",
+          "en": "I would like to speak to the head teacher."
+        },
+        {
+          "nl": "De directeur stuurde alle ouders een brief.",
+          "en": "The head teacher sent all parents a letter."
+        }
+      ],
       "fa": "مدیر"
     },
     {
@@ -499,7 +829,17 @@
       "example": {
         "nl": "Sem gaat drie dagen per week naar de overblijf.",
         "en": "Sem stays at school for lunch three days a week."
-      }
+      },
+      "more": [
+        {
+          "nl": "Hoeveel kost de overblijf?",
+          "en": "How much does the lunchtime supervision cost?"
+        },
+        {
+          "nl": "Bij de overblijf eten de kinderen hun brood.",
+          "en": "At lunchtime supervision the children eat their sandwiches."
+        }
+      ]
     },
     {
       "id": "l-spreekbeurt",
@@ -512,6 +852,16 @@
         "nl": "Volgende week houdt Sem een spreekbeurt over vulkanen.",
         "en": "Next week Sem gives a talk about volcanoes."
       },
+      "more": [
+        {
+          "nl": "Mijn dochter houdt een spreekbeurt over paarden.",
+          "en": "My daughter is giving a class talk about horses."
+        },
+        {
+          "nl": "Hij was zenuwachtig voor zijn spreekbeurt.",
+          "en": "He was nervous about his presentation."
+        }
+      ],
       "fa": "کنفرانس کلاسی"
     },
     {
@@ -523,7 +873,17 @@
       "example": {
         "nl": "Sommige kinderen hebben last van faalangst.",
         "en": "Some children suffer from fear of failure."
-      }
+      },
+      "more": [
+        {
+          "nl": "Door faalangst maakt hij fouten.",
+          "en": "He makes mistakes because of fear of failure."
+        },
+        {
+          "nl": "De school helpt kinderen met faalangst.",
+          "en": "The school helps children who are afraid of failing."
+        }
+      ]
     },
     {
       "id": "l-leerplicht",
@@ -534,7 +894,17 @@
       "example": {
         "nl": "In Nederland begint de leerplicht op vijf jaar.",
         "en": "In the Netherlands compulsory education starts at age five."
-      }
+      },
+      "more": [
+        {
+          "nl": "In Nederland is er leerplicht vanaf vijf jaar.",
+          "en": "In the Netherlands education is compulsory from the age of five."
+        },
+        {
+          "nl": "Door de leerplicht moet elk kind naar school.",
+          "en": "Because education is compulsory, every child has to go to school."
+        }
+      ]
     },
     {
       "id": "l-oudercommissie",
@@ -546,7 +916,17 @@
       "example": {
         "nl": "De oudercommissie helpt bij de feesten.",
         "en": "The parents' committee helps with the parties."
-      }
+      },
+      "more": [
+        {
+          "nl": "Ik zit in de oudercommissie.",
+          "en": "I am on the parents' committee."
+        },
+        {
+          "nl": "De oudercommissie zoekt nieuwe leden.",
+          "en": "The parents' committee is looking for new members."
+        }
+      ]
     },
     {
       "id": "l-begeleiden",
@@ -565,6 +945,16 @@
         "nl": "Een extra juf begeleidt de kleine groep.",
         "en": "An extra teacher supports the small group."
       },
+      "more": [
+        {
+          "nl": "Wie begeleidt de kinderen op reis?",
+          "en": "Who is accompanying the children on the trip?"
+        },
+        {
+          "nl": "Ze wordt extra begeleid met rekenen.",
+          "en": "She gets extra support with maths."
+        }
+      ],
       "fa": "همراهی و راهنمایی کردن"
     }
   ],

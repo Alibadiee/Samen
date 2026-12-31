@@ -8,6 +8,7 @@ import { Learning } from '../../src/app/learning';
 import { SamenService } from '../../src/app/service';
 import { lemmaLabel } from '../../src/content/spoken';
 import { UNITS } from '../../src/content/load';
+import { PHRASES } from '../../src/content/phrases';
 import { FakeRelay } from '../../src/sync/fakeRelay';
 import { AppContext, type AppCtx } from '../../src/ui/context';
 import { MatchGame } from '../../src/ui/players/MatchGame';
@@ -17,6 +18,7 @@ import { LessonRunner } from '../../src/ui/screens/LessonRunner';
 import { newEvening, type Evening } from '../../src/learn/evening';
 import { storeEvening } from '../../src/ui/lessonPlace';
 import { EveningRunner } from '../../src/ui/screens/EveningRunner';
+import { Saved } from '../../src/ui/screens/Saved';
 import { Words } from '../../src/ui/screens/Words';
 import { ServiceContext } from '../../src/ui/useService';
 import { answer } from './answer';
@@ -54,53 +56,38 @@ function mount(ctx: AppCtx, node: ReactNode) {
 const evening = (p: string) => JSON.parse(localStorage.getItem(`samen.place.${p}.evening`)!) as Evening;
 
 describe('the evening', () => {
-  /** Meet, choose and type the first group of five words. */
-  async function firstGroup(wrongAt = -1) {
-    const words = UNITS[0]!.lexicon.slice(0, 5);
-    for (const w of words) {
-      await waitFor(() => expect(document.querySelector('.headword')?.textContent).toBe(lemmaLabel(w)));
-      const b = screen.getByText('Got it');
-      fireEvent.click(b);
-      fireEvent.click(b);
-    }
-    for (const [k, w] of words.entries()) {
-      await waitFor(() => expect(document.querySelector('.options')).toBeTruthy());
-      await waitFor(() => expect(document.querySelector('.headword')?.textContent).toBe(lemmaLabel(w)));
-      const options = within(document.querySelector('.options') as HTMLElement).getAllByRole('button');
-      expect(options).toHaveLength(4);
-      fireEvent.click(options.find((o) => (o.textContent === w.en) !== (k === wrongAt))!);
-      const c = screen.getByText('Continue');
-      fireEvent.click(c);
-      // A double click is recorded once.
-      fireEvent.click(c);
-    }
-    for (const w of words) {
-      await waitFor(() => expect(screen.queryByLabelText('Dutch word')).toBeTruthy());
-      await waitFor(() => expect(document.querySelector('.headword')?.textContent).toBe(w.en));
-      fireEvent.change(screen.getByLabelText('Dutch word'), { target: { value: lemmaLabel(w) } });
-      fireEvent.click(screen.getByText('Check'));
-      fireEvent.click(screen.getByText('Continue'));
-    }
-    return words;
-  }
+  const head = () => document.querySelector('.headword')?.textContent;
 
-  it('a new learner starts with words: meet five, choose their meaning, type them; XP is kept when leaving', async () => {
+  it('a new learner starts with flashcards: two presses a word, a star, and one put back; XP is kept when leaving', async () => {
     const { service, learning } = await setup();
     const p = await service.createProfile('Ali', 'tulip');
     const view = mount(ctxFor(service, learning, p), <EveningRunner />);
     await screen.findByText('New words');
-    await firstGroup();
-    await waitFor(async () => expect(Object.keys((await service.profileState(p)).reviewsByCard)).toHaveLength(10));
+    const words = UNITS[0]!.lexicon.slice(0, 5);
+    for (const [k, w] of words.entries()) {
+      await waitFor(() => expect(head()).toBe(lemmaLabel(w)));
+      if (k === 1) fireEvent.click(screen.getByLabelText(new RegExp(`^Save .*${w.lemma}`)));
+      fireEvent.click(screen.getByText('Turn over'));
+      expect(screen.getByText(w.more![1]!.en)).toBeTruthy();
+      const b = screen.getByText(k === 2 ? 'Show again later' : 'Next');
+      fireEvent.click(b);
+      // A double click passes one card and leaves the next one unturned.
+      fireEvent.click(b, { detail: 2 });
+    }
+    // The one put back comes once more, and an arrow key passes it.
+    await waitFor(() => expect(head()).toBe(lemmaLabel(words[2]!)));
+    fireEvent.keyDown(window, { key: 'ArrowRight' });
+    await waitFor(() => expect(head()).toBe(PHRASES[0]!.lemma));
     const st = await service.profileState(p);
-    expect(Object.values(st.reviewsByCard).every((r) => r.length === 1)).toBe(true);
-    await waitFor(() => expect(evening(p)).toMatchObject({ answered: 10, right: 10 }));
+    expect(Object.keys(st.starred)).toEqual([`w:u01:${words[1]!.id}`]);
+    expect(words.map((w) => st.reviewsByCard[`w:u01:${w.id}:r`]!.map((r) => r.rating))).toEqual([[3], [3], [2], [3], [3]]);
     expect(evening(p).words).toHaveLength(5);
     view.unmount();
-    await waitFor(async () => expect((await service.profileState(p)).xpTotal).toBe(10));
+    await waitFor(async () => expect((await service.profileState(p)).xpTotal).toBe(5));
 
-    // Back again, also after a reload: the evening goes on with the next five words.
+    // Back again, also after a reload: the evening goes on where it was.
     mount(ctxFor(service, learning, p), <EveningRunner />);
-    await waitFor(() => expect(document.querySelector('.headword')?.textContent).toBe(lemmaLabel(UNITS[0]!.lexicon[5]!)));
+    await waitFor(() => expect(head()).toBe(PHRASES[0]!.lemma));
     expect(evening(p).words).toHaveLength(5);
   });
 
@@ -136,7 +123,7 @@ describe('the evening', () => {
     const { service, learning } = await setup();
     const p = await service.createProfile('Negar', 'tulip');
     const view = mount(ctxFor(service, learning, p), <EveningRunner />);
-    await screen.findByText('Got it');
+    await screen.findByText('Turn over');
     const other = { ...newEvening(learning.today(), 60, 0, Date.now()), block: 8, ms: 59 * 60_000, answered: 4, right: 4 };
     storeEvening(p, other, Date.now() + 1000);
     service.changed();
@@ -373,11 +360,27 @@ describe('your words', () => {
     const p = await service.createProfile('Ali', 'tulip');
     mount(ctxFor(service, learning, p), <Words />);
     fireEvent.change(await screen.findByLabelText(/Search/), { target: { value: 'surname' } });
-    const row = screen.getByRole('button', { name: /achternaam/ });
+    const row = screen.getByRole('button', { name: /achternaam.*surname/ });
     fireEvent.click(row);
     expect(row.getAttribute('aria-expanded')).toBe('true');
     fireEvent.change(screen.getByLabelText(/Search/), { target: { value: 'zzzz' } });
-    expect(screen.queryByRole('button', { name: /achternaam/ })).toBeNull();
+    expect(screen.queryByRole('button', { name: /achternaam.*surname/ })).toBeNull();
+  });
+
+  it('a starred word is listed under Saved and reviewed as a flashcard', async () => {
+    const { service, learning } = await setup();
+    const p = await service.createProfile('Ali', 'tulip');
+    const ctx = ctxFor(service, learning, p);
+    const view = mount(ctx, <Words />);
+    fireEvent.change(await screen.findByLabelText(/Search/), { target: { value: 'surname' } });
+    fireEvent.click(screen.getByLabelText(/^Save .*achternaam/));
+    fireEvent.click(await screen.findByText('Saved 1'));
+    expect(screen.getByRole('button', { name: /achternaam.*surname/ })).toBeTruthy();
+    fireEvent.click(screen.getByText('Review saved words'));
+    expect(ctx.go).toHaveBeenCalledWith({ name: 'saved' });
+    view.unmount();
+    mount(ctx, <Saved />);
+    await waitFor(() => expect(document.querySelector('.headword')?.textContent).toBe('de achternaam'));
   });
 
   it('word match: a slip is counted, all pairs found pays XP once', async () => {
@@ -406,7 +409,8 @@ describe('co-op', () => {
     const ali = await service.createProfile('Ali', 'tulip');
     const negar = await service.createProfile('Negar', 'tulip');
     mount(ctxFor(service, learning, ali), <Coop />);
-    fireEvent.click(await screen.findByText('Play with Negar'));
+    fireEvent.click(await screen.findByText('Word duel'));
+    fireEvent.click(screen.getByText('Play with Negar'));
     let turns = 0;
     for (let guard = 0; guard < 100 && !screen.queryByText('Done'); guard++) {
       const ready = screen.queryByText(/is ready$/);
@@ -436,6 +440,26 @@ describe('co-op', () => {
     expect(a.score).toBeGreaterThan(a.partnerScore);
   });
 
+  it('flashcards for two on one device: tick who knew each card, then see who can teach which', async () => {
+    const { service, learning } = await setup();
+    const ali = await service.createProfile('Ali', 'tulip');
+    const negar = await service.createProfile('Negar', 'tulip');
+    mount(ctxFor(service, learning, ali), <Coop />);
+    fireEvent.click(await screen.findByText('Play with Negar'));
+    for (let k = 0; k < 10; k++) {
+      expect(screen.getByText(`${k + 1} / 10`)).toBeTruthy();
+      fireEvent.click(screen.getByText('Turn over'));
+      if (k < 6) fireEvent.click(screen.getByText('Ali knew it'));
+      if (k > 4) fireEvent.click(screen.getByText('Negar knew it'));
+      fireEvent.click(screen.getByText('Next'));
+    }
+    const listed = async (title: string) => (await screen.findByText(title)).nextElementSibling!.children.length;
+    expect(await listed('Ali can explain these to Negar')).toBe(5);
+    expect(await listed('Negar can explain these to Ali')).toBe(4);
+    expect(await listed('You both know these')).toBe(1);
+    await waitFor(async () => expect((await service.profileState(negar)).coopResults).toHaveLength(1));
+  });
+
   it('two laptops: host gets a code, partner joins, both see the result', async () => {
     const relay = new FakeRelay();
     const opts = { relayFactory: () => relay, autoSyncMs: 0 };
@@ -449,6 +473,7 @@ describe('co-op', () => {
     const B = mount(ctxFor(sb, new Learning(sb, UNITS), negar), <Coop />);
     const a = within(A.container);
     const b = within(B.container);
+    fireEvent.click(await a.findByText('Word duel'));
     fireEvent.click(await a.findByText('Start a game on two laptops'));
     const code = (await a.findByText((_, el) => el?.tagName === 'STRONG' && /^[A-Z0-9]{5}$/.test(el.textContent ?? ''))).textContent!;
     fireEvent.change(await b.findByLabelText('Game code'), { target: { value: code } });

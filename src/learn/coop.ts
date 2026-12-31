@@ -1,4 +1,5 @@
-import type { Exercise, Roleplay, Unit } from '../content/schema';
+import { PHRASE_UNIT, PHRASES } from '../content/phrases';
+import type { Exercise, LexemeEntry, Roleplay, Unit } from '../content/schema';
 import type { Relay } from '../sync/relay';
 import { produceAnswers } from './srs';
 
@@ -6,18 +7,19 @@ import { produceAnswers } from './srs';
  * Co-op modes. Every mode works on one laptop (taking turns) and on two laptops: both build the same item set
  * from a shared seed, play at the same time, and see each other's progress through small files the relay passes along.
  */
-export const COOP_MODES = ['wordDuel', 'grammarRelay', 'spotTheError', 'coopQuiz', 'dictationSwap', 'roleplay'] as const;
+export const COOP_MODES = ['flashcards', 'wordDuel', 'grammarRelay', 'spotTheError', 'coopQuiz', 'dictationSwap', 'roleplay'] as const;
 export type CoopMode = (typeof COOP_MODES)[number];
 
 /** Questions in the ten minutes for two at the end of an evening. */
 export const TOGETHER_ITEMS = 20;
-/** Another game each evening, the same one on both devices. Roleplay needs one device, so it is not in the row. */
+/** Another game each evening, the same one on both devices. Roleplay needs one device, and writing down sentences is only for who picks it. */
 export function togetherMode(day: string): CoopMode {
-  const modes = COOP_MODES.filter((m) => m !== 'roleplay');
+  const modes = COOP_MODES.filter((m) => m !== 'roleplay' && m !== 'dictationSwap');
   return modes[Math.floor(Date.parse(`${day}T00:00:00Z`) / 86_400_000) % modes.length]!;
 }
 
 export const COOP_INFO: Record<CoopMode, { title: string; blurb: string; team: boolean }> = {
+  flashcards: { title: 'Flashcards for two', blurb: 'The same cards for both. See which ones you both know, and which ones you can teach each other.', team: true },
   wordDuel: { title: 'Word duel', blurb: 'English word, type the Dutch with de/het. Fastest right answer scores more.', team: false },
   grammarRelay: { title: 'Grammar relay', blurb: 'Take turns: each right answer passes the baton. One team score.', team: true },
   spotTheError: { title: 'Spot the error', blurb: 'Each sentence has one mistake. Find and fix it before your partner.', team: false },
@@ -39,7 +41,14 @@ export interface ExerciseItem {
   unitId: string;
   exercise: Exercise;
 }
-export type CoopItem = WordItem | ExerciseItem;
+/** A flashcard: each player says whether they knew it. */
+export interface CardItem {
+  kind: 'card';
+  /** "<unit>/<lexeme>". */
+  id: string;
+  lexeme: LexemeEntry;
+}
+export type CoopItem = WordItem | ExerciseItem | CardItem;
 
 export interface CoopSet {
   mode: CoopMode;
@@ -70,7 +79,7 @@ export function seededShuffle<T>(arr: readonly T[], seed: string): T[] {
   return out;
 }
 
-const KINDS: Record<Exclude<CoopMode, 'wordDuel' | 'roleplay'>, Exercise['kind'][]> = {
+const KINDS: Record<Exclude<CoopMode, 'wordDuel' | 'roleplay' | 'flashcards'>, Exercise['kind'][]> = {
   grammarRelay: ['gapFill', 'conjugate', 'wordOrder', 'transform'],
   spotTheError: ['errorSpot'],
   coopQuiz: ['multipleChoice', 'listenChoose', 'translate', 'gapFill'],
@@ -83,6 +92,12 @@ const KINDS: Record<Exclude<CoopMode, 'wordDuel' | 'roleplay'>, Exercise['kind']
  */
 export function makeCoopSet(mode: CoopMode, units: readonly Unit[], upToUnit: number, seed: string, count = 10): CoopSet {
   const pool = units.filter((u) => u.number <= Math.max(1, upToUnit));
+  if (mode === 'flashcards') {
+    const card = (unit: string) => (lexeme: LexemeEntry): CardItem => ({ kind: 'card', id: `${unit}/${lexeme.id}`, lexeme });
+    const phrases = seededShuffle(PHRASES.map(card(PHRASE_UNIT)), `${seed}p`).slice(0, Math.round(count * 0.3));
+    const words = seededShuffle(pool.flatMap((u) => u.lexicon.map(card(u.id))), seed).slice(0, count - phrases.length);
+    return { mode, seed, items: seededShuffle([...phrases, ...words], `${seed}m`) };
+  }
   if (mode === 'wordDuel') {
     const words = pool.flatMap((u) => u.lexicon.map((l) => ({ u, l })));
     const items: WordItem[] = seededShuffle(words, seed)
@@ -129,6 +144,14 @@ export function scoreCoop(mode: CoopMode, mine: CoopAnswer[], partner: CoopAnswe
   const bothRight = mine.filter((a) => a.correct && partnerRight.has(a.itemId)).length;
   const bonus = mode === 'coopQuiz' ? bothRight * 5 : 0;
   return { mine: m, partner: p, team: m + p + bonus, bothRight };
+}
+
+/** After a game of flashcards: which cards both knew, which one can explain to the other, and which to look at together. */
+export function compareCards(mine: readonly CoopAnswer[], partner: readonly CoopAnswer[]) {
+  const theirs = new Map(partner.map((a) => [a.itemId, a.correct]));
+  const both = mine.filter((a) => theirs.has(a.itemId));
+  const of = (me: boolean, other: boolean) => both.filter((a) => a.correct === me && theirs.get(a.itemId) === other).map((a) => a.itemId);
+  return { both: of(true, true), onlyMe: of(true, false), onlyPartner: of(false, true), neither: of(false, false) };
 }
 
 // ---------- two laptops ----------

@@ -48,6 +48,16 @@
         "nl": "Deze winkel is op zondag open.",
         "en": "This shop is open on Sunday."
       },
+      "more": [
+        {
+          "nl": "Er zijn veel klanten in de winkel.",
+          "en": "There are many customers in the shop."
+        },
+        {
+          "nl": "Dit is de mooiste jurk van de winkel.",
+          "en": "This is the most beautiful dress in the shop."
+        }
+      ],
       "plural": "winkels",
       "fa": "مغازه"
     },
@@ -61,6 +71,16 @@
         "nl": "Ik wil deze trui graag ruilen.",
         "en": "I would like to exchange this jumper."
       },
+      "more": [
+        {
+          "nl": "Die trui is te groot.",
+          "en": "That jumper is too big."
+        },
+        {
+          "nl": "Deze trui is te groot.",
+          "en": "This jumper is too big."
+        }
+      ],
       "plural": "truien"
     },
     {
@@ -73,6 +93,16 @@
         "nl": "Die broek is te lang.",
         "en": "Those trousers are too long."
       },
+      "more": [
+        {
+          "nl": "Deze broek is te strak.",
+          "en": "These trousers are too tight."
+        },
+        {
+          "nl": "Ik zoek een zwarte broek.",
+          "en": "I am looking for black trousers."
+        }
+      ],
       "plural": "broeken",
       "fa": "شلوار"
     },
@@ -86,6 +116,16 @@
         "nl": "Ik zoek een warme jas.",
         "en": "I am looking for a warm coat."
       },
+      "more": [
+        {
+          "nl": "Wat voor jas heb je?",
+          "en": "What kind of coat do you have?"
+        },
+        {
+          "nl": "Ik neem de zwarte jas.",
+          "en": "I will take the black coat."
+        }
+      ],
       "plural": "jassen",
       "fa": "کت، پالتو"
     },
@@ -99,6 +139,16 @@
         "nl": "Wat een mooie jurk!",
         "en": "What a beautiful dress!"
       },
+      "more": [
+        {
+          "nl": "Ik zoek een rode jurk.",
+          "en": "I am looking for a red dress."
+        },
+        {
+          "nl": "De rode jurk is mooier.",
+          "en": "The red dress is prettier."
+        }
+      ],
       "plural": "jurken",
       "fa": "پیراهن زنانه"
     },
@@ -112,6 +162,16 @@
         "nl": "Dat witte overhemd staat je goed.",
         "en": "That white shirt suits you."
       },
+      "more": [
+        {
+          "nl": "Dat overhemd is mooi.",
+          "en": "That shirt is nice."
+        },
+        {
+          "nl": "Hij draagt een wit overhemd.",
+          "en": "He is wearing a white shirt."
+        }
+      ],
       "plural": "overhemden",
       "fa": "پیراهن مردانه"
     },
@@ -125,6 +185,16 @@
         "nl": "Deze schoenen zitten lekker.",
         "en": "These shoes are comfortable."
       },
+      "more": [
+        {
+          "nl": "Die schoenen zijn nieuw.",
+          "en": "Those shoes are new."
+        },
+        {
+          "nl": "Deze schoenen zitten beter.",
+          "en": "These shoes fit better."
+        }
+      ],
       "plural": "schoenen",
       "fa": "کفش"
     },
@@ -138,6 +208,16 @@
         "nl": "Welke maat hebt u?",
         "en": "What size are you?"
       },
+      "more": [
+        {
+          "nl": "Hebt u een andere maat?",
+          "en": "Do you have another size?"
+        },
+        {
+          "nl": "Wilt u een grotere maat?",
+          "en": "Would you like a bigger size?"
+        }
+      ],
       "plural": "maten",
       "fa": "سایز"
     },
@@ -151,6 +231,16 @@
         "nl": "Hebt u deze trui in een andere kleur?",
         "en": "Do you have this jumper in another colour?"
       },
+      "more": [
+        {
+          "nl": "Die kleur staat je goed.",
+          "en": "That colour suits you."
+        },
+        {
+          "nl": "Dit is de mooiste kleur.",
+          "en": "This is the prettiest colour."
+        }
+      ],
       "plural": "kleuren",
       "fa": "رنگ"
     },
@@ -164,6 +254,16 @@
         "nl": "De mouwen zijn te lang.",
         "en": "The sleeves are too long."
       },
+      "more": [
+        {
+          "nl": "Er zit een vlek op je mouw.",
+          "en": "There is a stain on your sleeve."
+        },
+        {
+          "nl": "Ik zoek een shirt met korte mouwen.",
+          "en": "I am looking for a shirt with short sleeves."
+        }
+      ],
       "plural": "mouwen",
       "fa": "آستین"
     },
@@ -177,6 +277,16 @@
         "nl": "De paskamers zijn achter in de winkel.",
         "en": "The fitting rooms are at the back of the shop."
       },
+      "more": [
+        {
+          "nl": "Natuurlijk. De paskamers zijn daar achter.",
+          "en": "Of course. The fitting rooms are back there."
+        },
+        {
+          "nl": "Waar zijn de paskamers?",
+          "en": "Where are the fitting rooms?"
+        }
+      ],
       "plural": "paskamers",
       "fa": "اتاق پرو"
     },
@@ -190,6 +300,16 @@
         "nl": "De verkoper heeft me goed geholpen.",
         "en": "The sales assistant helped me well."
       },
+      "more": [
+        {
+          "nl": "De verkoper zoekt een andere maat.",
+          "en": "The sales assistant is looking for another size."
+        },
+        {
+          "nl": "De verkoper was heel vriendelijk.",
+          "en": "The sales assistant was very friendly."
+        }
+      ],
       "plural": "verkopers",
       "fa": "فروشنده"
     },
@@ -203,6 +323,16 @@
         "nl": "Er zijn veel klanten in de winkel.",
         "en": "There are many customers in the shop."
       },
+      "more": [
+        {
+          "nl": "De klant wil zijn geld terug.",
+          "en": "The customer wants his money back."
+        },
+        {
+          "nl": "Er waren veel klanten in de winkel.",
+          "en": "There were many customers in the shop."
+        }
+      ],
       "plural": "klanten",
       "fa": "مشتری"
     },
@@ -216,6 +346,16 @@
         "nl": "In de uitverkoop is alles goedkoper.",
         "en": "In the sales everything is cheaper."
       },
+      "more": [
+        {
+          "nl": "Wanneer begint de uitverkoop?",
+          "en": "When do the sales start?"
+        },
+        {
+          "nl": "Deze jas komt uit de uitverkoop.",
+          "en": "This coat is from the sales."
+        }
+      ],
       "fa": "حراج"
     },
     {
@@ -228,6 +368,16 @@
         "nl": "U krijgt twintig procent korting.",
         "en": "You get twenty percent off."
       },
+      "more": [
+        {
+          "nl": "Krijg ik korting?",
+          "en": "Do I get a discount?"
+        },
+        {
+          "nl": "Vandaag is er dertig procent korting.",
+          "en": "There is a thirty per cent discount today."
+        }
+      ],
       "plural": "kortingen",
       "fa": "تخفیف"
     },
@@ -241,6 +391,16 @@
         "nl": "Krijg ik mijn geld terug?",
         "en": "Do I get my money back?"
       },
+      "more": [
+        {
+          "nl": "Ik heb niet genoeg geld.",
+          "en": "I do not have enough money."
+        },
+        {
+          "nl": "Dat is goed. Of kan ik ook mijn geld terugkrijgen?",
+          "en": "That's fine. Or can I also get my money back?"
+        }
+      ],
       "fa": "پول"
     },
     {
@@ -253,6 +413,16 @@
         "nl": "Het pakket is vandaag bezorgd.",
         "en": "The parcel was delivered today."
       },
+      "more": [
+        {
+          "nl": "Ze bezorgen het pakket morgen.",
+          "en": "They will deliver the parcel tomorrow."
+        },
+        {
+          "nl": "Je kunt het pakket gratis terugsturen.",
+          "en": "You can send the parcel back free of charge."
+        }
+      ],
       "plural": "pakketten",
       "fa": "بسته"
     },
@@ -266,6 +436,16 @@
         "nl": "Ik heb deze schoenen bij een webwinkel besteld.",
         "en": "I ordered these shoes from an online shop."
       },
+      "more": [
+        {
+          "nl": "Ik heb het bij een webwinkel besteld.",
+          "en": "I ordered it from an online shop."
+        },
+        {
+          "nl": "Deze webwinkel levert snel.",
+          "en": "This online shop delivers quickly."
+        }
+      ],
       "plural": "webwinkels"
     },
     {
@@ -278,6 +458,16 @@
         "nl": "Op deze jas zit een jaar garantie.",
         "en": "This coat has a one-year warranty."
       },
+      "more": [
+        {
+          "nl": "Zit er garantie op?",
+          "en": "Does it have a guarantee?"
+        },
+        {
+          "nl": "U heeft twee jaar garantie.",
+          "en": "You have a two-year warranty."
+        }
+      ],
       "plural": "garanties",
       "fa": "گارانتی"
     },
@@ -291,6 +481,16 @@
         "nl": "Er zit een gat in deze trui.",
         "en": "There is a hole in this jumper."
       },
+      "more": [
+        {
+          "nl": "Er zit een gat in mijn sok.",
+          "en": "There is a hole in my sock."
+        },
+        {
+          "nl": "Het gat is heel klein.",
+          "en": "The hole is very small."
+        }
+      ],
       "plural": "gaten",
       "fa": "سوراخ"
     },
@@ -311,6 +511,16 @@
         "nl": "Mag ik deze broek even passen?",
         "en": "May I try these trousers on?"
       },
+      "more": [
+        {
+          "nl": "Mag ik deze broek passen?",
+          "en": "May I try on these trousers?"
+        },
+        {
+          "nl": "De schoenen passen niet.",
+          "en": "The shoes do not fit."
+        }
+      ],
       "fa": "پرو کردن",
       "newSense": true
     },
@@ -331,6 +541,16 @@
         "nl": "Kan ik dit ruilen?",
         "en": "Can I exchange this?"
       },
+      "more": [
+        {
+          "nl": "Ik wil deze trui graag ruilen.",
+          "en": "I would like to exchange this jumper."
+        },
+        {
+          "nl": "Ik wil deze broek graag ruilen.",
+          "en": "I would like to exchange these trousers."
+        }
+      ],
       "fa": "عوض کردن"
     },
     {
@@ -351,6 +571,16 @@
         "nl": "Ik heb de jurk teruggebracht.",
         "en": "I took the dress back."
       },
+      "more": [
+        {
+          "nl": "Kan ik het nog terugbrengen?",
+          "en": "Can I still take it back?"
+        },
+        {
+          "nl": "Ik breng de jas morgen terug.",
+          "en": "I will take the coat back tomorrow."
+        }
+      ],
       "fa": "پس دادن"
     },
     {
@@ -371,6 +601,16 @@
         "nl": "Je kunt het pakket gratis terugsturen.",
         "en": "You can send the parcel back free of charge."
       },
+      "more": [
+        {
+          "nl": "Het terugsturen is gratis.",
+          "en": "Returning is free."
+        },
+        {
+          "nl": "Je kunt het gratis terugsturen.",
+          "en": "You can send it back for free."
+        }
+      ],
       "fa": "پس فرستادن"
     },
     {
@@ -383,6 +623,16 @@
         "nl": "De rits van mijn jas is kapot.",
         "en": "The zip of my coat is broken."
       },
+      "more": [
+        {
+          "nl": "Doe je rits dicht, het is koud.",
+          "en": "Do up your zip, it is cold."
+        },
+        {
+          "nl": "De rits van mijn tas is kapot.",
+          "en": "The zip on my bag is broken."
+        }
+      ],
       "plural": "ritsen",
       "fa": "زیپ"
     },
@@ -403,6 +653,16 @@
         "nl": "Ze bezorgen het pakket morgen.",
         "en": "They will deliver the parcel tomorrow."
       },
+      "more": [
+        {
+          "nl": "Het pakket is vandaag bezorgd.",
+          "en": "The parcel was delivered today."
+        },
+        {
+          "nl": "Wanneer wordt het pakket bezorgd?",
+          "en": "When will the parcel be delivered?"
+        }
+      ],
       "fa": "تحویل دادن"
     },
     {
@@ -422,6 +682,16 @@
         "nl": "Die kleur staat je goed.",
         "en": "That colour suits you."
       },
+      "more": [
+        {
+          "nl": "Dat staat je goed!",
+          "en": "That suits you!"
+        },
+        {
+          "nl": "Blauw staat mij niet.",
+          "en": "Blue does not suit me."
+        }
+      ],
       "fa": "آمدن به (کسی)",
       "newSense": true
     },
@@ -442,6 +712,16 @@
         "nl": "Deze broek zit niet lekker.",
         "en": "These trousers are not comfortable."
       },
+      "more": [
+        {
+          "nl": "Hoe zit de jas?",
+          "en": "How does the coat fit?"
+        },
+        {
+          "nl": "Deze schoenen zitten heel lekker.",
+          "en": "These shoes are very comfortable."
+        }
+      ],
       "newSense": true
     },
     {
@@ -461,6 +741,16 @@
         "nl": "Ik heb de jas van mijn zus geleend.",
         "en": "I borrowed the coat from my sister."
       },
+      "more": [
+        {
+          "nl": "Mag ik je jas lenen?",
+          "en": "May I borrow your coat?"
+        },
+        {
+          "nl": "Ik leen mijn boek aan een vriendin.",
+          "en": "I am lending my book to a friend."
+        }
+      ],
       "fa": "قرض گرفتن / دادن"
     },
     {
@@ -472,6 +762,16 @@
         "nl": "Deze broek is te strak.",
         "en": "These trousers are too tight."
       },
+      "more": [
+        {
+          "nl": "De broek zit te strak.",
+          "en": "The trousers are too tight."
+        },
+        {
+          "nl": "Ik hou niet van strakke kleren.",
+          "en": "I do not like tight clothes."
+        }
+      ],
       "fa": "تنگ"
     },
     {
@@ -483,6 +783,16 @@
         "nl": "De trui is een beetje wijd.",
         "en": "The jumper is a bit loose."
       },
+      "more": [
+        {
+          "nl": "Deze trui is te wijd.",
+          "en": "This jumper is too loose."
+        },
+        {
+          "nl": "Ze draagt een wijde broek.",
+          "en": "She is wearing loose trousers."
+        }
+      ],
       "fa": "گشاد"
     },
     {
@@ -494,6 +804,16 @@
         "nl": "Deze jas is warmer dan die.",
         "en": "This coat is warmer than that one."
       },
+      "more": [
+        {
+          "nl": "Ik zoek een warme jas.",
+          "en": "I am looking for a warm coat."
+        },
+        {
+          "nl": "Mijn hoofd is warm.",
+          "en": "My head is warm."
+        }
+      ],
       "fa": "گرم"
     },
     {
@@ -505,6 +825,16 @@
         "nl": "Die trui is te dun voor de winter.",
         "en": "That jumper is too thin for winter."
       },
+      "more": [
+        {
+          "nl": "Deze jas is te dun voor de winter.",
+          "en": "This coat is too thin for winter."
+        },
+        {
+          "nl": "Neem een dunne trui mee.",
+          "en": "Bring a thin jumper."
+        }
+      ],
       "fa": "نازک"
     },
     {
@@ -516,6 +846,16 @@
         "nl": "Ik zoek een dikke trui.",
         "en": "I am looking for a thick jumper."
       },
+      "more": [
+        {
+          "nl": "Dat is een dik boek.",
+          "en": "That is a thick book."
+        },
+        {
+          "nl": "Het is koud, trek een dikke jas aan.",
+          "en": "It is cold, put on a thick coat."
+        }
+      ],
       "fa": "ضخیم"
     },
     {
@@ -527,6 +867,16 @@
         "nl": "De rits is kapot.",
         "en": "The zip is broken."
       },
+      "more": [
+        {
+          "nl": "Mijn telefoon is kapot.",
+          "en": "My phone is broken."
+        },
+        {
+          "nl": "De automaat is kapot.",
+          "en": "The machine is broken."
+        }
+      ],
       "fa": "خراب"
     },
     {
@@ -538,6 +888,16 @@
         "nl": "Het terugsturen is gratis.",
         "en": "Returning is free."
       },
+      "more": [
+        {
+          "nl": "Je kunt het pakket gratis terugsturen.",
+          "en": "You can send the parcel back free of charge."
+        },
+        {
+          "nl": "Een proefles is één gratis les om het te proberen.",
+          "en": "A trial lesson is one free lesson to try it."
+        }
+      ],
       "fa": "رایگان"
     },
     {
@@ -549,6 +909,16 @@
         "nl": "Ik neem de zwarte jas.",
         "en": "I will take the black coat."
       },
+      "more": [
+        {
+          "nl": "Ik zoek een zwarte broek.",
+          "en": "I am looking for black trousers."
+        },
+        {
+          "nl": "Hoeveel kost die zwarte jas?",
+          "en": "How much is that black coat?"
+        }
+      ],
       "fa": "سیاه"
     },
     {
@@ -560,6 +930,16 @@
         "nl": "Hij draagt een wit overhemd.",
         "en": "He is wearing a white shirt."
       },
+      "more": [
+        {
+          "nl": "Ik draag liever zwart dan wit.",
+          "en": "I prefer wearing black to white."
+        },
+        {
+          "nl": "Ik heb een wit overhemd gekocht.",
+          "en": "I have bought a white shirt."
+        }
+      ],
       "fa": "سفید"
     },
     {
@@ -571,6 +951,16 @@
         "nl": "Heeft u deze broek in het blauw?",
         "en": "Do you have these trousers in blue?"
       },
+      "more": [
+        {
+          "nl": "Ja, deze blauwe en die rode.",
+          "en": "Yes, this blue one and that red one."
+        },
+        {
+          "nl": "De blauwe jas is het duurst.",
+          "en": "The blue coat is the most expensive."
+        }
+      ],
       "fa": "آبی"
     },
     {
@@ -582,6 +972,16 @@
         "nl": "De rode jurk is mooier.",
         "en": "The red dress is prettier."
       },
+      "more": [
+        {
+          "nl": "Ik zoek een rode jurk.",
+          "en": "I am looking for a red dress."
+        },
+        {
+          "nl": "Ik heb liever de rode.",
+          "en": "I prefer the red one."
+        }
+      ],
       "fa": "قرمز"
     },
     {
@@ -594,6 +994,16 @@
         "nl": "De blauwe trui is niet meer op voorraad.",
         "en": "The blue jumper is no longer in stock."
       },
+      "more": [
+        {
+          "nl": "Hebt u maat 40 nog op voorraad?",
+          "en": "Do you still have size 40 in stock?"
+        },
+        {
+          "nl": "De voorraad is helaas op.",
+          "en": "Unfortunately it is out of stock."
+        }
+      ],
       "plural": "voorraden",
       "fa": "موجودی"
     },
@@ -606,6 +1016,16 @@
         "nl": "Hebt u een andere maat?",
         "en": "Do you have another size?"
       },
+      "more": [
+        {
+          "nl": "Heeft u een andere kleur?",
+          "en": "Do you have another colour?"
+        },
+        {
+          "nl": "Ik neem toch de andere jas.",
+          "en": "I will take the other coat after all."
+        }
+      ],
       "fa": "دیگر"
     }
   ],

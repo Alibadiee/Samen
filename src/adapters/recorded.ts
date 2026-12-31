@@ -1,4 +1,4 @@
-import { castVoice, recordingId } from '../content/spoken';
+import { recordingId, type SpokenLine } from '../content/spoken';
 import type { AudioPlayer, SpeakOptions, TtsAdapter } from './speech';
 
 type Fetch = typeof fetch;
@@ -48,16 +48,12 @@ export class RecordedTts implements TtsAdapter {
   async speak(text: string, opts: SpeakOptions = {}): Promise<void> {
     this.stop();
     const turn = this.turn;
-    const cast = castVoice(opts.speaker, opts.voice);
     const rate = opts.rate ?? 1;
-    const slow = recordingId(text, cast, true);
-    const normal = recordingId(text, cast);
-    const useSlow = rate < 1 && this.ids.has(slow);
-    const id = useSlow ? slow : this.ids.has(normal) ? normal : null;
-    const blob = id && (await this.load(id));
+    const id = recordingId({ ...opts, text });
+    const blob = this.ids.has(id) ? await this.load(id) : null;
     // Another line was started, or playback was stopped, while this one was loading.
     if (turn !== this.turn) return;
-    if (blob) return this.player.play(blob, useSlow ? 1 : rate);
+    if (blob) return this.player.play(blob, rate);
     return this.fallback.speak(text, opts);
   }
 
@@ -67,11 +63,8 @@ export class RecordedTts implements TtsAdapter {
     this.fallback.stop();
   }
 
-  async prepare(lines: { text: string; voice?: 'female' | 'male'; speaker?: string; slow?: boolean }[]): Promise<void> {
-    const ids = lines.flatMap((l) => {
-      const cast = castVoice(l.speaker, l.voice);
-      return [recordingId(l.text, cast), ...(l.slow ? [recordingId(l.text, cast, true)] : [])];
-    });
+  async prepare(lines: SpokenLine[]): Promise<void> {
+    const ids = lines.map(recordingId);
     // Four at a time, quietly: the service worker keeps what arrives.
     const queue = [...new Set(ids)].filter((id) => this.ids.has(id));
     await Promise.all(Array.from({ length: 4 }, async () => {

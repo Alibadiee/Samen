@@ -48,6 +48,16 @@
         "nl": "Ik heb een rustig weekend gehad.",
         "en": "I had a quiet weekend."
       },
+      "more": [
+        {
+          "nl": "Heb je dit weekend nog gesport?",
+          "en": "Did you do any sport this weekend?"
+        },
+        {
+          "nl": "Wat heb je in het weekend gedaan?",
+          "en": "What did you do at the weekend?"
+        }
+      ],
       "plural": "weekenden",
       "fa": "آخر هفته"
     },
@@ -61,6 +71,16 @@
         "nl": "Ik heb een taart met appel gebakken.",
         "en": "I baked an apple tart."
       },
+      "more": [
+        {
+          "nl": "Ze heeft een taart gebakken.",
+          "en": "She baked a cake."
+        },
+        {
+          "nl": "Negar heeft een taart gebakken.",
+          "en": "Negar baked a cake."
+        }
+      ],
       "plural": "taarten",
       "fa": "کیک"
     },
@@ -74,6 +94,16 @@
         "nl": "Na het eten hebben we een wandeling gemaakt.",
         "en": "After dinner we went for a walk."
       },
+      "more": [
+        {
+          "nl": "We maken een lange wandeling.",
+          "en": "We are going for a long walk."
+        },
+        {
+          "nl": "De wandeling duurde twee uur.",
+          "en": "The walk took two hours."
+        }
+      ],
       "plural": "wandelingen",
       "fa": "پیاده‌روی"
     },
@@ -87,6 +117,16 @@
         "nl": "We hebben in het bos gewandeld.",
         "en": "We walked in the woods."
       },
+      "more": [
+        {
+          "nl": "Het bos is mooi in oktober.",
+          "en": "The forest is beautiful in October."
+        },
+        {
+          "nl": "Er is een bos vlak bij de stad.",
+          "en": "There is a forest close to the city."
+        }
+      ],
       "plural": "bossen",
       "fa": "جنگل"
     },
@@ -100,6 +140,16 @@
         "nl": "Heb je het museum al bezocht?",
         "en": "Have you visited the museum yet?"
       },
+      "more": [
+        {
+          "nl": "Ze hebben een museum bezocht.",
+          "en": "They visited a museum."
+        },
+        {
+          "nl": "Gisteren hebben we een museum bezocht.",
+          "en": "Yesterday we visited a museum."
+        }
+      ],
       "plural": "musea",
       "fa": "موزه"
     },
@@ -113,6 +163,16 @@
         "nl": "We hebben in de bioscoop een film gezien.",
         "en": "We saw a film at the cinema."
       },
+      "more": [
+        {
+          "nl": "We zijn naar de bioscoop geweest.",
+          "en": "We went to the cinema."
+        },
+        {
+          "nl": "Zullen we naar de bioscoop gaan?",
+          "en": "Shall we go to the cinema?"
+        }
+      ],
       "plural": "bioscopen",
       "fa": "سینما"
     },
@@ -126,6 +186,16 @@
         "nl": "De film heeft twee uur geduurd.",
         "en": "The film lasted two hours."
       },
+      "more": [
+        {
+          "nl": "We hebben thuis een film gekeken.",
+          "en": "We watched a film at home."
+        },
+        {
+          "nl": "We hebben een film in de bioscoop gezien.",
+          "en": "We saw a film at the cinema."
+        }
+      ],
       "plural": "films",
       "fa": "فیلم"
     },
@@ -139,6 +209,16 @@
         "nl": "Daan heeft zaterdag een wedstrijd gespeeld.",
         "en": "Daan played a match on Saturday."
       },
+      "more": [
+        {
+          "nl": "De wedstrijd was heel spannend.",
+          "en": "The match was very exciting."
+        },
+        {
+          "nl": "De wedstrijd was een beetje saai.",
+          "en": "The match was a bit boring."
+        }
+      ],
       "plural": "wedstrijden",
       "fa": "مسابقه"
     },
@@ -152,6 +232,16 @@
         "nl": "Ik heb de boodschappen al gedaan.",
         "en": "I have already done the shopping."
       },
+      "more": [
+        {
+          "nl": "Wie heeft bij jou thuis de boodschappen gedaan?",
+          "en": "Who did the shopping at your home?"
+        },
+        {
+          "nl": "Eerst doe ik boodschappen. Daarna koken we samen.",
+          "en": "First I do the shopping. Then we cook together."
+        }
+      ],
       "note": "Plural only in this meaning: boodschappen doen."
     },
     {
@@ -164,6 +254,16 @@
         "nl": "Heb jij de was gedaan?",
         "en": "Have you done the laundry?"
       },
+      "more": [
+        {
+          "nl": "Ik heb de was gedaan.",
+          "en": "I have done the laundry."
+        },
+        {
+          "nl": "De was is nog nat.",
+          "en": "The laundry is still wet."
+        }
+      ],
       "fa": "لباس‌های شستنی"
     },
     {
@@ -175,7 +275,17 @@
       "example": {
         "nl": "Na het eten heeft Ali de afwas gedaan.",
         "en": "After dinner Ali did the dishes."
-      }
+      },
+      "more": [
+        {
+          "nl": "Wie doet vandaag de afwas?",
+          "en": "Who is doing the dishes today?"
+        },
+        {
+          "nl": "De afwas staat er nog.",
+          "en": "The dishes are still there."
+        }
+      ]
     },
     {
       "id": "l-bakken",
@@ -194,6 +304,16 @@
         "nl": "Negar heeft een taart gebakken.",
         "en": "Negar baked a cake."
       },
+      "more": [
+        {
+          "nl": "Ze heeft een taart gebakken.",
+          "en": "She baked a cake."
+        },
+        {
+          "nl": "Ik heb een taart met appel gebakken.",
+          "en": "I baked an apple tart."
+        }
+      ],
       "fa": "پختن"
     },
     {
@@ -212,7 +332,17 @@
       "example": {
         "nl": "We hebben langs de gracht gewandeld.",
         "en": "We walked along the canal."
-      }
+      },
+      "more": [
+        {
+          "nl": "We hebben in het bos gewandeld.",
+          "en": "We walked in the woods."
+        },
+        {
+          "nl": "Zij wandelt elke dag met de hond.",
+          "en": "She walks the dog every day."
+        }
+      ]
     },
     {
       "id": "l-spelen",
@@ -231,6 +361,16 @@
         "nl": "De kinderen hebben buiten gespeeld.",
         "en": "The children played outside."
       },
+      "more": [
+        {
+          "nl": "De kinderen hebben in de tuin gespeeld.",
+          "en": "The children played in the garden."
+        },
+        {
+          "nl": "Daan heeft zaterdag een wedstrijd gespeeld.",
+          "en": "Daan played a match on Saturday."
+        }
+      ],
       "fa": "بازی کردن"
     },
     {
@@ -250,7 +390,17 @@
       "example": {
         "nl": "Zondag hebben we lekker uitgeslapen.",
         "en": "On Sunday we had a nice lie-in."
-      }
+      },
+      "more": [
+        {
+          "nl": "Ik heb zondag lang uitgeslapen.",
+          "en": "I slept in for a long time on Sunday."
+        },
+        {
+          "nl": "Morgen kan ik eindelijk uitslapen.",
+          "en": "Tomorrow I can finally sleep in."
+        }
+      ]
     },
     {
       "id": "l-kijken",
@@ -269,6 +419,16 @@
         "nl": "We hebben een serie gekeken.",
         "en": "We watched a series."
       },
+      "more": [
+        {
+          "nl": "We hebben thuis een film gekeken.",
+          "en": "We watched a film at home."
+        },
+        {
+          "nl": "Zondag heeft het geregend. We hebben niets gedaan, alleen een film gekeken.",
+          "en": "It rained on Sunday. We did nothing, only watched a film."
+        }
+      ],
       "fa": "نگاه کردن"
     },
     {
@@ -289,6 +449,16 @@
         "nl": "We hebben de keuken schoongemaakt.",
         "en": "We cleaned the kitchen."
       },
+      "more": [
+        {
+          "nl": "Ik moet mijn huis schoonmaken.",
+          "en": "I have to clean my house."
+        },
+        {
+          "nl": "Wie heeft de badkamer schoongemaakt?",
+          "en": "Who cleaned the bathroom?"
+        }
+      ],
       "fa": "تمیز کردن"
     },
     {
@@ -308,6 +478,16 @@
         "nl": "Ali heeft de buurvrouw geholpen.",
         "en": "Ali helped the neighbour."
       },
+      "more": [
+        {
+          "nl": "Kun je me even helpen?",
+          "en": "Can you help me for a moment?"
+        },
+        {
+          "nl": "Goedemorgen. Kan ik u helpen?",
+          "en": "Good morning. Can I help you?"
+        }
+      ],
       "fa": "کمک کردن"
     },
     {
@@ -327,6 +507,16 @@
         "nl": "Op het feest heb ik leuke mensen ontmoet.",
         "en": "At the party I met nice people."
       },
+      "more": [
+        {
+          "nl": "Haar zus en een paar buren. Ik heb veel nieuwe mensen ontmoet.",
+          "en": "Her sister and a few neighbours. I met lots of new people."
+        },
+        {
+          "nl": "Hallo, Marieke. Leuk je te ontmoeten.",
+          "en": "Hello, Marieke. Nice to meet you."
+        }
+      ],
       "note": "No ge-: ont- verbs take none."
     },
     {
@@ -346,6 +536,16 @@
         "nl": "Marieke heeft over vroeger verteld.",
         "en": "Marieke talked about the old days."
       },
+      "more": [
+        {
+          "nl": "Vertel eens over je weekend.",
+          "en": "Tell me about your weekend."
+        },
+        {
+          "nl": "Hij heeft mij alles verteld.",
+          "en": "He told me everything."
+        }
+      ],
       "fa": "تعریف کردن"
     },
     {
@@ -365,6 +565,16 @@
         "nl": "We hebben veel gelachen.",
         "en": "We laughed a lot."
       },
+      "more": [
+        {
+          "nl": "Waarom lach je?",
+          "en": "Why are you laughing?"
+        },
+        {
+          "nl": "Hij lacht om elke grap.",
+          "en": "He laughs at every joke."
+        }
+      ],
       "fa": "خندیدن"
     },
     {
@@ -384,6 +594,16 @@
         "nl": "Het heeft de hele zaterdag geregend.",
         "en": "It rained all Saturday."
       },
+      "more": [
+        {
+          "nl": "Het heeft zondag niet geregend.",
+          "en": "It did not rain on Sunday."
+        },
+        {
+          "nl": "Het regent al de hele dag.",
+          "en": "It has been raining all day."
+        }
+      ],
       "fa": "باران آمدن"
     },
     {
@@ -402,7 +622,17 @@
       "example": {
         "nl": "We hebben bij Marieke gegeten.",
         "en": "We ate at Marieke's."
-      }
+      },
+      "more": [
+        {
+          "nl": "Daan heeft veel gegeten.",
+          "en": "Daan ate a lot."
+        },
+        {
+          "nl": "Wat heb je gisteren gegeten?",
+          "en": "What did you eat yesterday?"
+        }
+      ]
     },
     {
       "id": "l-gezellig",
@@ -413,6 +643,16 @@
         "nl": "Het was een gezellige avond.",
         "en": "It was a lovely, cosy evening."
       },
+      "more": [
+        {
+          "nl": "Ja, heel gezellig. En jij?",
+          "en": "Yes, really nice. And you?"
+        },
+        {
+          "nl": "We hebben een gezellige avond gehad.",
+          "en": "We had a lovely evening."
+        }
+      ],
       "note": "No exact English or Persian word: warm, pleasant company."
     },
     {
@@ -424,6 +664,16 @@
         "nl": "De wedstrijd was een beetje saai.",
         "en": "The match was a bit boring."
       },
+      "more": [
+        {
+          "nl": "Ik vond de film saai.",
+          "en": "I found the film boring."
+        },
+        {
+          "nl": "Zonder jou was het saai.",
+          "en": "It was boring without you."
+        }
+      ],
       "fa": "کسل‌کننده"
     },
     {
@@ -434,7 +684,17 @@
       "example": {
         "nl": "Wat heb je afgelopen weekend gedaan?",
         "en": "What did you do last weekend?"
-      }
+      },
+      "more": [
+        {
+          "nl": "Wat heb je afgelopen zaterdag gedaan?",
+          "en": "What did you do last Saturday?"
+        },
+        {
+          "nl": "De afgelopen week was druk.",
+          "en": "The past week was busy."
+        }
+      ]
     },
     {
       "id": "l-buiten",
@@ -445,6 +705,16 @@
         "nl": "We hebben buiten koffie gedronken.",
         "en": "We drank coffee outside."
       },
+      "more": [
+        {
+          "nl": "De kinderen spelen buiten.",
+          "en": "The children are playing outside."
+        },
+        {
+          "nl": "Zullen we buiten zitten?",
+          "en": "Shall we sit outside?"
+        }
+      ],
       "fa": "بیرون"
     },
     {
@@ -455,7 +725,17 @@
       "example": {
         "nl": "Ik heb eigenlijk niets gedaan.",
         "en": "I actually did nothing."
-      }
+      },
+      "more": [
+        {
+          "nl": "Eigenlijk heb ik geen zin.",
+          "en": "Actually, I do not feel like it."
+        },
+        {
+          "nl": "Wat doe jij eigenlijk voor werk?",
+          "en": "What do you actually do for a living?"
+        }
+      ]
     },
     {
       "id": "l-dansen",
@@ -474,6 +754,16 @@
         "nl": "We hebben tot twaalf uur gedanst.",
         "en": "We danced until twelve."
       },
+      "more": [
+        {
+          "nl": "We hebben de hele avond gedanst.",
+          "en": "We danced all evening."
+        },
+        {
+          "nl": "Kun jij dansen?",
+          "en": "Can you dance?"
+        }
+      ],
       "fa": "رقصیدن"
     },
     {
@@ -493,6 +783,16 @@
         "nl": "Hebben jullie gewonnen?",
         "en": "Did you win?"
       },
+      "more": [
+        {
+          "nl": "Ik heb een prijs gewonnen.",
+          "en": "I have won a prize."
+        },
+        {
+          "nl": "Wie heeft er gewonnen?",
+          "en": "Who won?"
+        }
+      ],
       "fa": "برنده شدن"
     },
     {
@@ -512,6 +812,16 @@
         "nl": "We hebben met drie-nul verloren.",
         "en": "We lost three-nil."
       },
+      "more": [
+        {
+          "nl": "Ons team heeft weer verloren.",
+          "en": "Our team has lost again."
+        },
+        {
+          "nl": "Ik verlies altijd met schaken.",
+          "en": "I always lose at chess."
+        }
+      ],
       "fa": "باختن"
     },
     {
@@ -531,6 +841,16 @@
         "nl": "Heb je dit weekend nog gesport?",
         "en": "Did you do any sport this weekend?"
       },
+      "more": [
+        {
+          "nl": "Hoe vaak sport jij?",
+          "en": "How often do you exercise?"
+        },
+        {
+          "nl": "Gisteren heb ik niet gesport.",
+          "en": "I did not exercise yesterday."
+        }
+      ],
       "fa": "ورزش کردن"
     },
     {
@@ -543,6 +863,16 @@
         "nl": "We hebben langs de gracht gewandeld.",
         "en": "We walked along the canal."
       },
+      "more": [
+        {
+          "nl": "We hebben langs de gracht gelopen.",
+          "en": "We walked along the canal."
+        },
+        {
+          "nl": "Het huis staat aan een gracht.",
+          "en": "The house is on a canal."
+        }
+      ],
       "plural": "grachten"
     },
     {
@@ -554,6 +884,16 @@
         "nl": "De wedstrijd was heel spannend.",
         "en": "The match was very exciting."
       },
+      "more": [
+        {
+          "nl": "Dat klinkt niet spannend.",
+          "en": "That doesn't sound exciting."
+        },
+        {
+          "nl": "Ik vind het heel spannend.",
+          "en": "I find it very exciting."
+        }
+      ],
       "fa": "هیجان‌انگیز"
     },
     {
@@ -566,6 +906,16 @@
         "nl": "Vrijdagavond zijn we naar een concert geweest.",
         "en": "On Friday evening we went to a concert."
       },
+      "more": [
+        {
+          "nl": "Het concert was uitverkocht.",
+          "en": "The concert was sold out."
+        },
+        {
+          "nl": "We zijn naar een concert geweest.",
+          "en": "We went to a concert."
+        }
+      ],
       "plural": "concerten",
       "fa": "کنسرت"
     },
@@ -579,6 +929,16 @@
         "nl": "We hebben een mooie tentoonstelling gezien.",
         "en": "We saw a beautiful exhibition."
       },
+      "more": [
+        {
+          "nl": "De tentoonstelling is tot juni.",
+          "en": "The exhibition runs until June."
+        },
+        {
+          "nl": "Heb je die tentoonstelling gezien?",
+          "en": "Have you seen that exhibition?"
+        }
+      ],
       "plural": "tentoonstellingen",
       "fa": "نمایشگاه"
     },
@@ -592,6 +952,16 @@
         "nl": "Zondag hebben we een leuk uitje gemaakt.",
         "en": "On Sunday we had a nice outing."
       },
+      "more": [
+        {
+          "nl": "Het was een leuk uitje.",
+          "en": "It was a nice outing."
+        },
+        {
+          "nl": "We plannen een uitje met het werk.",
+          "en": "We are planning a trip with work."
+        }
+      ],
       "plural": "uitjes"
     },
     {
@@ -611,6 +981,16 @@
         "nl": "We hebben erg van het weekend genoten.",
         "en": "We really enjoyed the weekend."
       },
+      "more": [
+        {
+          "nl": "We hebben van de zon genoten.",
+          "en": "We enjoyed the sun."
+        },
+        {
+          "nl": "Geniet van je weekend!",
+          "en": "Enjoy your weekend!"
+        }
+      ],
       "fa": "لذت بردن"
     }
   ],

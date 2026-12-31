@@ -24,7 +24,7 @@ export interface TtsAdapter {
   speak(text: string, opts?: SpeakOptions): Promise<void>;
   stop(): void;
   /** Fetch recordings ahead of time so they play at once and work offline. */
-  prepare?(lines: { text: string; voice?: VoiceGender; speaker?: string; slow?: boolean }[]): Promise<void>;
+  prepare?(lines: { text: string; voice?: VoiceGender; speaker?: string }[]): Promise<void>;
 }
 
 export interface WordScore {

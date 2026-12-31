@@ -39,24 +39,14 @@ export async function addLearner(page: Page, name: string) {
 
 const lexicon = JSON.parse(readFileSync(new URL('../content/units/u01.json', import.meta.url), 'utf8')).lexicon as { lemma: string; article?: string; en: string }[];
 
-/** Learn the first group of five new words of a new learner: meet them, choose the meaning, type them. */
+/** Go through the first five new words of a new learner as flashcards. */
 export async function learnFiveWords(page: Page) {
   const word = page.locator('.headword');
   for (let i = 0; i < 5; i++) {
     await expect(word).toContainText(lexicon[i]!.lemma);
-    await page.getByRole('button', { name: 'Got it' }).click();
-  }
-  for (let i = 0; i < 5; i++) {
-    await expect(word).toContainText(lexicon[i]!.lemma);
-    await page.locator('.options').getByText(lexicon[i]!.en, { exact: true }).click();
-    await page.getByRole('button', { name: 'Continue' }).click();
-  }
-  for (let i = 0; i < 5; i++) {
-    await expect(word).toHaveText(lexicon[i]!.en);
-    const l = lexicon[i]!;
-    await page.getByLabel('Dutch word').fill(l.article ? `${l.article} ${l.lemma}` : l.lemma);
-    await page.getByRole('button', { name: 'Check' }).click();
-    await page.getByRole('button', { name: 'Continue' }).click();
+    await page.getByRole('button', { name: 'Turn over' }).click();
+    await expect(page.locator('.card-nl')).toBeVisible();
+    await page.getByRole('button', { name: 'Next', exact: true }).click();
   }
 }
 

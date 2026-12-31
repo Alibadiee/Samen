@@ -42,6 +42,16 @@
         "nl": "Het examen is in lokaal drie.",
         "en": "The exam is in room three."
       },
+      "more": [
+        {
+          "nl": "In welk lokaal is het examen?",
+          "en": "Which room is the exam in?"
+        },
+        {
+          "nl": "Het lokaal is op de tweede verdieping.",
+          "en": "The classroom is on the second floor."
+        }
+      ],
       "plural": "lokalen",
       "fa": "اتاق، کلاس",
       "id": "l-lokaal"
@@ -55,6 +65,16 @@
         "nl": "De examinator stelt een vraag.",
         "en": "The examiner asks a question."
       },
+      "more": [
+        {
+          "nl": "De examinator stelt eerst een paar vragen.",
+          "en": "The examiner asks a few questions first."
+        },
+        {
+          "nl": "De examinator was heel vriendelijk.",
+          "en": "The examiner was very friendly."
+        }
+      ],
       "plural": "examinatoren",
       "fa": "ممتحن",
       "id": "l-examinator"
@@ -68,6 +88,16 @@
         "nl": "Er zijn twintig deelnemers.",
         "en": "There are twenty participants."
       },
+      "more": [
+        {
+          "nl": "Alle deelnemers krijgen een nummer.",
+          "en": "All participants get a number."
+        },
+        {
+          "nl": "Er zijn dertig deelnemers.",
+          "en": "There are thirty participants."
+        }
+      ],
       "plural": "deelnemers",
       "fa": "شرکت‌کننده",
       "id": "l-deelnemer"
@@ -81,6 +111,16 @@
         "nl": "Door omstandigheden kan ik niet komen.",
         "en": "Due to circumstances I cannot come."
       },
+      "more": [
+        {
+          "nl": "Onder deze omstandigheden gaat het examen niet door.",
+          "en": "Under these circumstances the exam will not take place."
+        },
+        {
+          "nl": "De omstandigheden waren moeilijk.",
+          "en": "The circumstances were difficult."
+        }
+      ],
       "plural": "omstandigheden",
       "fa": "شرایط",
       "id": "l-omstandigheid"
@@ -94,6 +134,16 @@
         "nl": "Wilt u deze vragenlijst invullen?",
         "en": "Would you fill in this questionnaire?"
       },
+      "more": [
+        {
+          "nl": "De vragenlijst telt twintig vragen.",
+          "en": "The questionnaire has twenty questions."
+        },
+        {
+          "nl": "Stuur de vragenlijst voor vrijdag terug.",
+          "en": "Send the questionnaire back before Friday."
+        }
+      ],
       "plural": "vragenlijsten",
       "fa": "پرسشنامه",
       "id": "l-vragenlijst"
@@ -107,6 +157,16 @@
         "nl": "Hebt u belangstelling?",
         "en": "Are you interested?"
       },
+      "more": [
+        {
+          "nl": "Er is veel belangstelling voor de cursus.",
+          "en": "There is a lot of interest in the course."
+        },
+        {
+          "nl": "Bedankt voor uw belangstelling.",
+          "en": "Thank you for your interest."
+        }
+      ],
       "fa": "علاقه",
       "id": "l-belangstelling"
     },
@@ -119,6 +179,16 @@
         "nl": "De inhoud van je e-mail is goed.",
         "en": "The content of your email is good."
       },
+      "more": [
+        {
+          "nl": "De inhoud is belangrijker dan de vorm.",
+          "en": "The content is more important than the form."
+        },
+        {
+          "nl": "Wat is de inhoud van de brief?",
+          "en": "What does the letter say?"
+        }
+      ],
       "fa": "محتوا",
       "id": "l-inhoud"
     },
@@ -131,6 +201,16 @@
         "nl": "Stuur een e-mail naar de coördinator.",
         "en": "Send an email to the coordinator."
       },
+      "more": [
+        {
+          "nl": "De coördinator maakt de planning.",
+          "en": "The coordinator makes the schedule."
+        },
+        {
+          "nl": "Stuur je vraag naar de coördinator.",
+          "en": "Send your question to the coordinator."
+        }
+      ],
       "plural": "coördinatoren",
       "fa": "هماهنگ‌کننده",
       "id": "l-co-rdinator"
@@ -144,6 +224,16 @@
         "nl": "In juni is er een herkansing.",
         "en": "There is a resit in June."
       },
+      "more": [
+        {
+          "nl": "De herkansing is in juni.",
+          "en": "The resit is in June."
+        },
+        {
+          "nl": "Gelukkig krijg je een herkansing.",
+          "en": "Fortunately you get a second chance."
+        }
+      ],
       "plural": "herkansingen",
       "id": "l-herkansing"
     },
@@ -156,6 +246,16 @@
         "nl": "Onder tijdsdruk maak ik meer fouten.",
         "en": "Under time pressure I make more mistakes."
       },
+      "more": [
+        {
+          "nl": "Kun je goed tegen tijdsdruk?",
+          "en": "Can you cope well with time pressure?"
+        },
+        {
+          "nl": "Door de tijdsdruk vergat ik een vraag.",
+          "en": "I forgot a question because of the time pressure."
+        }
+      ],
       "fa": "فشار زمانی",
       "id": "l-tijdsdruk"
     },
@@ -168,6 +268,16 @@
         "nl": "Wat is jouw strategie bij het lezen?",
         "en": "What is your reading strategy?"
       },
+      "more": [
+        {
+          "nl": "Met een goede strategie bespaar je tijd.",
+          "en": "A good strategy saves you time."
+        },
+        {
+          "nl": "Mijn strategie is eerst de makkelijke vragen.",
+          "en": "My strategy is to do the easy questions first."
+        }
+      ],
       "plural": "strategieën",
       "fa": "راهبرد",
       "id": "l-strategie"
@@ -188,6 +298,16 @@
         "nl": "Deze afspraken gelden vanaf april.",
         "en": "These arrangements apply from April."
       },
+      "more": [
+        {
+          "nl": "Deze regels gelden voor iedereen.",
+          "en": "These rules apply to everyone."
+        },
+        {
+          "nl": "Het certificaat geldt vijf jaar.",
+          "en": "The certificate is valid for five years."
+        }
+      ],
       "fa": "معتبر بودن",
       "id": "l-gelden"
     },
@@ -207,6 +327,16 @@
         "nl": "Twee mensen beoordelen uw tekst.",
         "en": "Two people assess your text."
       },
+      "more": [
+        {
+          "nl": "Twee examinatoren beoordelen je tekst.",
+          "en": "Two examiners assess your text."
+        },
+        {
+          "nl": "Hoe wordt het spreken beoordeeld?",
+          "en": "How is speaking assessed?"
+        }
+      ],
       "fa": "ارزیابی کردن",
       "id": "l-beoordelen"
     },
@@ -227,6 +357,16 @@
         "nl": "Waar vindt het examen plaats?",
         "en": "Where does the exam take place?"
       },
+      "more": [
+        {
+          "nl": "Zou u mij kunnen vertellen waar het examen plaatsvindt?",
+          "en": "Could you tell me where the exam takes place?"
+        },
+        {
+          "nl": "Het gesprek vindt online plaats.",
+          "en": "The interview takes place online."
+        }
+      ],
       "fa": "برگزار شدن",
       "id": "l-plaatsvinden"
     },
@@ -247,6 +387,16 @@
         "nl": "Dat stelt me gerust.",
         "en": "That reassures me."
       },
+      "more": [
+        {
+          "nl": "Zijn woorden stelden mij gerust.",
+          "en": "His words reassured me."
+        },
+        {
+          "nl": "Kun je haar even geruststellen?",
+          "en": "Can you reassure her?"
+        }
+      ],
       "fa": "خیال کسی را راحت کردن",
       "id": "l-geruststellen"
     },
@@ -266,6 +416,16 @@
         "nl": "Onderstreep de belangrijke woorden.",
         "en": "Underline the important words."
       },
+      "more": [
+        {
+          "nl": "Onderstreep de belangrijkste woorden.",
+          "en": "Underline the most important words."
+        },
+        {
+          "nl": "Ik heb drie zinnen onderstreept.",
+          "en": "I have underlined three sentences."
+        }
+      ],
       "fa": "زیر چیزی خط کشیدن",
       "id": "l-onderstrepen"
     },
@@ -277,6 +437,16 @@
         "nl": "Lees de opgave zorgvuldig.",
         "en": "Read the task carefully."
       },
+      "more": [
+        {
+          "nl": "Lees de vraag zorgvuldig.",
+          "en": "Read the question carefully."
+        },
+        {
+          "nl": "Zij werkt heel zorgvuldig.",
+          "en": "She works very carefully."
+        }
+      ],
       "fa": "با دقت",
       "id": "l-zorgvuldig"
     },
@@ -288,6 +458,16 @@
         "nl": "Is uw antwoord volledig?",
         "en": "Is your answer complete?"
       },
+      "more": [
+        {
+          "nl": "Schrijf volledige zinnen.",
+          "en": "Write complete sentences."
+        },
+        {
+          "nl": "Uw formulier is niet volledig.",
+          "en": "Your form is not complete."
+        }
+      ],
       "fa": "کامل",
       "id": "l-volledig"
     },
@@ -299,6 +479,16 @@
         "nl": "Je antwoord is voldoende.",
         "en": "Your answer is sufficient."
       },
+      "more": [
+        {
+          "nl": "Ik heb een voldoende voor lezen.",
+          "en": "I got a pass for reading."
+        },
+        {
+          "nl": "Er is voldoende tijd.",
+          "en": "There is sufficient time."
+        }
+      ],
       "fa": "کافی",
       "id": "l-voldoende"
     },
@@ -310,6 +500,16 @@
         "nl": "Schrijf minimaal tachtig woorden.",
         "en": "Write at least eighty words."
       },
+      "more": [
+        {
+          "nl": "Schrijf minimaal honderd woorden.",
+          "en": "Write at least a hundred words."
+        },
+        {
+          "nl": "Je moet minimaal een zes halen.",
+          "en": "You have to get at least a six."
+        }
+      ],
       "fa": "حداقل",
       "id": "l-minimaal"
     },
@@ -321,6 +521,16 @@
         "nl": "Alvast bedankt voor uw reactie.",
         "en": "Thanks in advance for your reply."
       },
+      "more": [
+        {
+          "nl": "Wat leuk, gefeliciteerd alvast! Hoe laat begint het?",
+          "en": "How nice, congratulations in advance! What time does it start?"
+        },
+        {
+          "nl": "Begin maar alvast, ik kom zo.",
+          "en": "Go ahead and start, I am coming in a moment."
+        }
+      ],
       "fa": "پیشاپیش",
       "id": "l-alvast"
     },
@@ -332,6 +542,16 @@
         "nl": "Ten eerste is het goedkoop.",
         "en": "Firstly, it is cheap."
       },
+      "more": [
+        {
+          "nl": "Ten eerste is het goedkoper.",
+          "en": "Firstly, it is cheaper."
+        },
+        {
+          "nl": "Ten eerste wil ik u bedanken.",
+          "en": "First of all I would like to thank you."
+        }
+      ],
       "fa": "اولاً",
       "id": "l-ten-eerste"
     },
@@ -343,6 +563,16 @@
         "nl": "Ten slotte wil ik u bedanken.",
         "en": "Finally, I would like to thank you."
       },
+      "more": [
+        {
+          "nl": "Ten slotte lees je alles nog een keer door.",
+          "en": "Finally, you read everything through once more."
+        },
+        {
+          "nl": "Ten slotte wil ik nog iets vragen.",
+          "en": "Finally, I would like to ask something."
+        }
+      ],
       "fa": "در آخر",
       "id": "l-ten-slotte"
     },
@@ -354,6 +584,16 @@
         "nl": "Hoe lang bent u al in dienst?",
         "en": "How long have you been employed?"
       },
+      "more": [
+        {
+          "nl": "Ik ben sinds maart in dienst.",
+          "en": "I have been employed since March."
+        },
+        {
+          "nl": "Zij is bij de gemeente in dienst.",
+          "en": "She is employed by the municipality."
+        }
+      ],
       "fa": "استخدام بودن",
       "id": "l-in-dienst-zijn"
     },
@@ -366,6 +606,16 @@
         "nl": "Negar doet in het voorjaar staatsexamen.",
         "en": "Negar is taking the state exam in the spring."
       },
+      "more": [
+        {
+          "nl": "Negar doet dit jaar staatsexamen.",
+          "en": "Negar is taking the state exam this year."
+        },
+        {
+          "nl": "Het staatsexamen bestaat uit vier onderdelen.",
+          "en": "The state exam consists of four parts."
+        }
+      ],
       "plural": "staatsexamens",
       "fa": "امتحان دولتی",
       "id": "l-staatsexamen"
@@ -379,6 +629,16 @@
         "nl": "Schrijven is het moeilijkste onderdeel voor mij.",
         "en": "Writing is the hardest part for me."
       },
+      "more": [
+        {
+          "nl": "Voor elk onderdeel dat je haalt, krijg je een certificaat.",
+          "en": "You get a certificate for every part you pass."
+        },
+        {
+          "nl": "Welk onderdeel vond je het moeilijkst?",
+          "en": "Which part did you find the hardest?"
+        }
+      ],
       "plural": "onderdelen",
       "fa": "بخش",
       "id": "l-onderdeel"
@@ -392,6 +652,16 @@
         "nl": "Lees eerst de opgave goed.",
         "en": "Read the task carefully first."
       },
+      "more": [
+        {
+          "nl": "Lees de opgave zorgvuldig.",
+          "en": "Read the task carefully."
+        },
+        {
+          "nl": "Sla een moeilijke opgave eerst over.",
+          "en": "Skip a difficult question at first."
+        }
+      ],
       "plural": "opgaven",
       "fa": "سؤال امتحان",
       "id": "l-opgave"
@@ -405,6 +675,16 @@
         "nl": "Schrijf een korte toelichting.",
         "en": "Write a short explanation."
       },
+      "more": [
+        {
+          "nl": "Lees de toelichting onder de vraag.",
+          "en": "Read the explanation below the question."
+        },
+        {
+          "nl": "Kunt u een korte toelichting geven?",
+          "en": "Can you give a short explanation?"
+        }
+      ],
       "plural": "toelichtingen",
       "fa": "توضیح",
       "id": "l-toelichting"
@@ -418,6 +698,16 @@
         "nl": "Voor elk onderdeel dat je haalt, krijg je een certificaat.",
         "en": "You get a certificate for every part you pass."
       },
+      "more": [
+        {
+          "nl": "Je krijgt het certificaat per post.",
+          "en": "You receive the certificate by post."
+        },
+        {
+          "nl": "Na de cursus krijgt iedereen een certificaat.",
+          "en": "Everyone gets a certificate after the course."
+        }
+      ],
       "plural": "certificaten",
       "fa": "گواهی",
       "id": "l-certificaat"
@@ -431,6 +721,16 @@
         "nl": "In de tweede alinea staat het antwoord.",
         "en": "The answer is in the second paragraph."
       },
+      "more": [
+        {
+          "nl": "Elke alinea heeft één onderwerp.",
+          "en": "Each paragraph has one topic."
+        },
+        {
+          "nl": "Lees eerst de laatste alinea.",
+          "en": "Read the last paragraph first."
+        }
+      ],
       "plural": "alinea's",
       "fa": "پاراگراف",
       "id": "l-alinea"
@@ -444,6 +744,16 @@
         "nl": "Een formele e-mail begint met een nette aanhef.",
         "en": "A formal email starts with a proper salutation."
       },
+      "more": [
+        {
+          "nl": "Begin de brief met een nette aanhef.",
+          "en": "Start the letter with a proper salutation."
+        },
+        {
+          "nl": "De aanhef ontbreekt in je mail.",
+          "en": "The salutation is missing from your email."
+        }
+      ],
       "id": "l-aanhef"
     },
     {
@@ -455,6 +765,16 @@
         "nl": "Vergeet de afsluiting niet.",
         "en": "Do not forget the closing."
       },
+      "more": [
+        {
+          "nl": "Vergeet de afsluiting van de brief niet.",
+          "en": "Do not forget the closing of the letter."
+        },
+        {
+          "nl": "Als afsluiting schrijf je 'Met vriendelijke groet'.",
+          "en": "As a closing you write 'Kind regards'."
+        }
+      ],
       "plural": "afsluitingen",
       "id": "l-afsluiting"
     },
@@ -467,6 +787,16 @@
         "nl": "De bijeenkomst is op maandagavond.",
         "en": "The meeting is on Monday evening."
       },
+      "more": [
+        {
+          "nl": "Dat is niet zo gek. Zullen we samen naar de bijeenkomst gaan?",
+          "en": "That is not a bad idea. Shall we go to the meeting together?"
+        },
+        {
+          "nl": "De bijeenkomst begint om half acht.",
+          "en": "The meeting starts at half past seven."
+        }
+      ],
       "plural": "bijeenkomsten",
       "fa": "گردهمایی",
       "id": "l-bijeenkomst"
@@ -488,6 +818,16 @@
         "nl": "Kun je de tekst in één zin samenvatten?",
         "en": "Can you summarise the text in one sentence?"
       },
+      "more": [
+        {
+          "nl": "Kun je de tekst in twee zinnen samenvatten?",
+          "en": "Can you summarise the text in two sentences?"
+        },
+        {
+          "nl": "Ik vat het even samen.",
+          "en": "Let me summarise."
+        }
+      ],
       "fa": "خلاصه کردن",
       "id": "l-samenvatten"
     },
@@ -508,6 +848,16 @@
         "nl": "Sla een moeilijke vraag over en kom later terug.",
         "en": "Skip a difficult question and come back later."
       },
+      "more": [
+        {
+          "nl": "Je mag één vraag overslaan.",
+          "en": "You may skip one question."
+        },
+        {
+          "nl": "Ik heb per ongeluk een pagina overgeslagen.",
+          "en": "I accidentally skipped a page."
+        }
+      ],
       "fa": "رد شدن از، جا انداختن",
       "id": "l-overslaan"
     },
@@ -528,6 +878,16 @@
         "nl": "Kunt u uw mening toelichten?",
         "en": "Can you explain your opinion?"
       },
+      "more": [
+        {
+          "nl": "Kunt u uw antwoord toelichten?",
+          "en": "Can you explain your answer?"
+        },
+        {
+          "nl": "Zij lichtte het plan kort toe.",
+          "en": "She briefly explained the plan."
+        }
+      ],
       "fa": "توضیح دادن",
       "id": "l-toelichten"
     },
@@ -539,6 +899,16 @@
         "nl": "Tevens wil ik u iets vragen.",
         "en": "I would also like to ask you something."
       },
+      "more": [
+        {
+          "nl": "Hij is docent en tevens examinator.",
+          "en": "He is a teacher and also an examiner."
+        },
+        {
+          "nl": "U ontvangt tevens een e-mail.",
+          "en": "You will also receive an email."
+        }
+      ],
       "id": "l-tevens"
     },
     {
@@ -549,6 +919,16 @@
         "nl": "U kunt bijvoorbeeld op dinsdag komen.",
         "en": "You can come on Tuesday, for example."
       },
+      "more": [
+        {
+          "nl": "Je kunt bijvoorbeeld een podcast luisteren.",
+          "en": "For example, you can listen to a podcast."
+        },
+        {
+          "nl": "Kom eens langs, bijvoorbeeld op zondag.",
+          "en": "Come round some time, on Sunday for example."
+        }
+      ],
       "fa": "برای مثال",
       "id": "l-bijvoorbeeld"
     },
@@ -560,6 +940,16 @@
         "nl": "In verband met mijn werk kan ik niet op maandag.",
         "en": "Because of my work I cannot do Mondays."
       },
+      "more": [
+        {
+          "nl": "In verband met ziekte gaat de les niet door.",
+          "en": "The class is cancelled due to illness."
+        },
+        {
+          "nl": "Ik bel u in verband met het examen.",
+          "en": "I am calling you in connection with the exam."
+        }
+      ],
       "fa": "به خاطر",
       "id": "l-in-verband-met"
     },
@@ -571,6 +961,16 @@
         "nl": "Geachte heer, mevrouw, ik heb een vraag.",
         "en": "Dear Sir or Madam, I have a question."
       },
+      "more": [
+        {
+          "nl": "Een formele mail begint met 'Geachte heer, mevrouw'.",
+          "en": "A formal email starts with 'Dear Sir or Madam'."
+        },
+        {
+          "nl": "Geachte heer, mevrouw, hierbij stuur ik u mijn formulier.",
+          "en": "Dear Sir or Madam, I hereby send you my form."
+        }
+      ],
       "id": "l-geachte-heer-mevrouw"
     },
     {
@@ -581,6 +981,16 @@
         "nl": "Houd rekening met de tijd.",
         "en": "Take the time into account."
       },
+      "more": [
+        {
+          "nl": "We houden rekening met uw wensen.",
+          "en": "We take your wishes into account."
+        },
+        {
+          "nl": "Heb je rekening gehouden met de reistijd?",
+          "en": "Did you take the travel time into account?"
+        }
+      ],
       "fa": "در نظر گرفتن",
       "id": "l-rekening-houden-met"
     }

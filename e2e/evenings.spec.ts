@@ -70,7 +70,7 @@ test(`${NIGHTS} evenings in a row, laptop and phone in turn, with one account`, 
 /** Put the clock of a running evening near its end. */
 async function nearTheEnd(page: Page) {
   await page.getByRole('button', { name: /^Start tonight/ }).click();
-  await expect(page.getByRole('button', { name: 'Got it' })).toBeVisible();
+  await expect(page.getByRole('button', { name: 'Turn over' })).toBeVisible();
   await page.getByRole('button', { name: 'Stop', exact: true }).click();
   await page.evaluate(() => {
     const key = Object.keys(localStorage).find((k) => k.endsWith('.evening'))!;

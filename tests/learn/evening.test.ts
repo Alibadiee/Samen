@@ -1,7 +1,8 @@
 import { UNITS } from '../../src/content/load';
 import { foldProfile, type ProfileState } from '../../src/core/fold';
 import { weakTagScores } from '../../src/app/learning';
-import { blockOf, blocksFor, itemsFor, mustLeave, newEvening, nextBlock, nextWork, workFor, practiceEnds, readEvening, resize, tenMore, tonightOf, type BlockKind, type Evening, type Item } from '../../src/learn/evening';
+import { PHRASES } from '../../src/content/phrases';
+import { blockOf, blocksFor, CARD_SECONDS, itemsFor, mustLeave, newEvening, nextBlock, nextWork, workFor, practiceEnds, readEvening, resize, tenMore, tonightOf, type BlockKind, type Evening, type Item } from '../../src/learn/evening';
 import { lessonSteps, partEnds, PART_STEPS, STEP_SECONDS } from '../../src/learn/lesson';
 import { lessonKey, lexemeForCard } from '../../src/learn/planner';
 
@@ -152,13 +153,16 @@ function simulate(nights: number, minutes: number, skip: (day: number) => boolea
           if (it.kind === 'card') {
             spend(11);
             review(it.cardId, random() < 0.88);
-          } else if (it.kind === 'learn') {
-            spend(it.step === 'meet' ? 14 : 10);
-            if (it.step === 'choose') {
-              row.words++;
-              review(`${it.word}:r`, random() < 0.9);
+          } else if (it.kind === 'deck') {
+            for (const w of it.words) {
+              if (mustLeave(e, 'task')) break;
+              spend(CARD_SECONDS);
+              if (!w.startsWith('w:u00:')) row.words++;
+              review(`${w}:r`, random() < 0.9);
             }
-            if (it.step === 'type') review(`${it.word}:p`, random() < 0.75);
+          } else if (it.kind === 'recall') {
+            spend(10);
+            review(`${it.word}:p`, random() < 0.75);
           } else if (it.kind === 'role') {
             spend(200);
             const u = UNITS.find((x) => x.id === it.unitId)!;
@@ -211,19 +215,29 @@ describe('simulated evenings', () => {
 describe('what an evening chooses', () => {
   const at = (st: ProfileState) => tonightOf(UNITS, st, T0, T0 - 18 * 3_600_000, weakTagScores(st, T0));
 
-  it('new words come in groups of five: meet, choose, type', () => {
-    const items = itemsFor('words', at(foldProfile('p', [])), { misses: [] }) as Extract<Item, { kind: 'learn' }>[];
-    expect(items).toHaveLength(30);
-    expect(items.slice(0, 15).map((i) => i.step).join()).toBe([...Array(5).fill('meet'), ...Array(5).fill('choose'), ...Array(5).fill('type')].join());
-    expect(lexemeForCard(UNITS, `${items[0]!.word}:r`)?.lexeme).toBe(UNITS[0]!.lexicon[0]);
+  it('new words and phrases come as three short decks of flashcards', () => {
+    const decks = itemsFor('words', at(foldProfile('p', [])), { misses: [] }) as Extract<Item, { kind: 'deck' }>[];
+    expect(decks.map((d) => [d.kind, d.words.length])).toEqual([['deck', 5], ['deck', 3], ['deck', 5]]);
+    expect(lexemeForCard(UNITS, `${decks[0]!.words[0]}:r`)?.lexeme).toBe(UNITS[0]!.lexicon[0]);
+    expect(lexemeForCard(UNITS, `${decks[1]!.words[0]}:r`)?.lexeme).toBe(PHRASES[0]);
   });
 
-  it('a word that was chosen but not typed yet only has to be typed', () => {
+  it('a word met on an earlier evening is asked from English to Dutch, one met tonight is not yet', () => {
     const st = foldProfile('p', []);
     const id = `w:u01:${UNITS[0]!.lexicon[0]!.id}`;
     st.reviewsByCard[`${id}:r`] = [{ rating: 3, wall: T0 - DAY, durationMs: 1, eventId: 'a' }];
-    const items = itemsFor('words', at(st), { misses: [] }).filter((i) => i.kind === 'learn' && i.word === id);
-    expect(items).toEqual([{ kind: 'learn', step: 'type', word: id }]);
+    const recalled = () => itemsFor('words', at(st), { misses: [] }).filter((i) => i.kind === 'recall');
+    expect(recalled()).toEqual([{ kind: 'recall', word: id }]);
+    st.reviewsByCard[`${id}:r`]![0]!.wall = T0;
+    expect(recalled()).toEqual([]);
+  });
+
+  it('de/het, spelling and dictation get no practice of their own', () => {
+    const st = foldProfile('p', []);
+    for (const tag of ['article', 'spelling']) st.tagHistory[tag] = Array(9).fill({ wall: T0 - 20 * DAY, ok: false });
+    expect(at(st).weak).toEqual([]);
+    expect(itemsFor('warm', at(st), { misses: [] })).toEqual([]);
+    expect(itemsFor('speak', at(st), { misses: [] }).some((i) => i.kind === 'exercise' && i.exercise.kind === 'dictation')).toBe(false);
   });
 
   it('a mistake comes back as another question on the same point, and weak points are never empty after practising them', () => {

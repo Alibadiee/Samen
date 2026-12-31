@@ -7,7 +7,7 @@ import { useApp } from '../context';
 import { Portrait } from '../street/Portrait';
 import { useFriends } from '../useFriends';
 import { useLive } from '../useService';
-import { Results, RoleplayTogether, SameLaptop, Solo, SoloResults, TwoLaptops, type PlayChannel, type Player } from './Coop';
+import { OneDevice, Results, Solo, SoloResults, TwoLaptops, type PlayChannel, type Player } from './Coop';
 
 const ITEMS = 10;
 
@@ -190,7 +190,7 @@ export function Friends({ join, play, evening }: { join?: string; play?: string;
   const st = useLive((s) => s.profileState(profileId), [profileId]);
   const [stage, setStage] = useState<Stage>({ name: 'pick' });
   const { people, games, refresh } = useFriends(stage.name === 'pick' ? 8_000 : 30_000);
-  const [mode, setMode] = useState<CoopMode>('wordDuel');
+  const [mode, setMode] = useState<CoopMode>('flashcards');
   const [error, setError] = useState<string | null>(null);
   const [xp, setXp] = useState<number | null>(null);
 
@@ -331,7 +331,6 @@ export function Friends({ join, play, evening }: { join?: string; play?: string;
   if (stage.name === 'here') {
     const { friend, set, meta } = stage;
     const players: Player[] = [me, { profileId: friend.profileId, name: friend.name }];
-    const Comp = set.mode === 'roleplay' ? RoleplayTogether : SameLaptop;
     return (
       <section className="runner stack">
         <div className="runner-top">
@@ -339,7 +338,7 @@ export function Friends({ join, play, evening }: { join?: string; play?: string;
             Stop the game
           </button>
         </div>
-        <Comp
+        <OneDevice
           set={set}
           players={players}
           onFinish={(answers) => {

@@ -49,6 +49,16 @@
     "nl": "Ons gezin is klein.",
     "en": "Our family is small."
    },
+   "more": [
+    {
+     "nl": "een klein gezin",
+     "en": "a small family"
+    },
+    {
+     "nl": "Hoe groot is jullie gezin?",
+     "en": "How big is your family?"
+    }
+   ],
    "fa": "خانواده"
   },
   {
@@ -62,6 +72,16 @@
     "nl": "Mijn ouders zijn in Iran.",
     "en": "My parents are in Iran."
    },
+   "more": [
+    {
+     "nl": "Waar wonen jouw ouders?",
+     "en": "Where do your parents live?"
+    },
+    {
+     "nl": "Mijn ouders wonen in Iran.",
+     "en": "My parents live in Iran."
+    }
+   ],
    "fa": "والدین"
   },
   {
@@ -75,6 +95,16 @@
     "nl": "Hun zoon is acht jaar.",
     "en": "Their son is eight years old."
    },
+   "more": [
+    {
+     "nl": "Ik ken haar zoon niet.",
+     "en": "I do not know her son."
+    },
+    {
+     "nl": "Wonen jouw zoons in Utrecht?",
+     "en": "Do your sons live in Utrecht?"
+    }
+   ],
    "fa": "پسر"
   },
   {
@@ -88,6 +118,16 @@
     "nl": "Hun dochter heet Lina.",
     "en": "Their daughter is called Lina."
    },
+   "more": [
+    {
+     "nl": "Zijn dochter is zes.",
+     "en": "His daughter is six."
+    },
+    {
+     "nl": "Dit is mijn zus. Zij heeft een klein dochtertje.",
+     "en": "This is my sister. She has a little daughter."
+    }
+   ],
    "fa": "دختر"
   },
   {
@@ -101,6 +141,16 @@
     "nl": "Mijn opa is tachtig.",
     "en": "My grandpa is eighty."
    },
+   "more": [
+    {
+     "nl": "Mijn opa is niet streng.",
+     "en": "My grandpa is not strict."
+    },
+    {
+     "nl": "Mijn opa is een grappige man.",
+     "en": "My grandpa is a funny man."
+    }
+   ],
    "fa": "پدربزرگ"
   },
   {
@@ -114,6 +164,16 @@
     "nl": "Mijn oma kan heel goed koken.",
     "en": "My grandma can cook very well."
    },
+   "more": [
+    {
+     "nl": "mijn lieve oma",
+     "en": "my dear grandma"
+    },
+    {
+     "nl": "Mijn oma is lief.",
+     "en": "My grandma is sweet."
+    }
+   ],
    "fa": "مادربزرگ"
   },
   {
@@ -127,6 +187,16 @@
     "nl": "Marieke heeft vier kleinkinderen.",
     "en": "Marieke has four grandchildren."
    },
+   "more": [
+    {
+     "nl": "Zeg maar je, hoor! Ik heb twee zoons en vier kleinkinderen.",
+     "en": "Do say je! I have two sons and four grandchildren."
+    },
+    {
+     "nl": "Oma heeft vijf kleinkinderen.",
+     "en": "Grandma has five grandchildren."
+    }
+   ],
    "fa": "نوه"
   },
   {
@@ -140,6 +210,16 @@
     "nl": "Mijn oom woont in Teheran.",
     "en": "My uncle lives in Tehran."
    },
+   "more": [
+    {
+     "nl": "Mijn oom woont in Duitsland.",
+     "en": "My uncle lives in Germany."
+    },
+    {
+     "nl": "We gaan naar mijn oom.",
+     "en": "We are going to my uncle's."
+    }
+   ],
    "note": "Persian distinguishes عمو and دایی; Dutch uses oom for both."
   },
   {
@@ -153,6 +233,16 @@
     "nl": "Mijn tante belt elke week.",
     "en": "My aunt calls every week."
    },
+   "more": [
+    {
+     "nl": "Mijn tante kookt heel goed.",
+     "en": "My aunt cooks very well."
+    },
+    {
+     "nl": "Tante Leila komt uit Teheran.",
+     "en": "Aunt Leila comes from Tehran."
+    }
+   ],
    "note": "Both عمه and خاله are tante."
   },
   {
@@ -165,7 +255,17 @@
    "example": {
     "nl": "Mijn neef studeert in Delft.",
     "en": "My cousin studies in Delft."
-   }
+   },
+   "more": [
+    {
+     "nl": "Mijn neef is even oud als ik.",
+     "en": "My cousin is the same age as me."
+    },
+    {
+     "nl": "Ik heb veel neven.",
+     "en": "I have many cousins."
+    }
+   ]
   },
   {
    "id": "l-nicht",
@@ -177,7 +277,17 @@
    "example": {
     "nl": "Mijn nicht is een lieve meid.",
     "en": "My niece is a sweet girl."
-   }
+   },
+   "more": [
+    {
+     "nl": "Mijn nicht studeert in Utrecht.",
+     "en": "My cousin is studying in Utrecht."
+    },
+    {
+     "nl": "Ik bel mijn nicht elke week.",
+     "en": "I call my cousin every week."
+    }
+   ]
   },
   {
    "id": "l-broertje",
@@ -189,7 +299,17 @@
    "example": {
     "nl": "Mijn broertje is nog jong.",
     "en": "My little brother is still young."
-   }
+   },
+   "more": [
+    {
+     "nl": "Mijn broertje is acht jaar.",
+     "en": "My little brother is eight."
+    },
+    {
+     "nl": "Heb jij een broertje?",
+     "en": "Do you have a little brother?"
+    }
+   ]
   },
   {
    "id": "l-zusje",
@@ -201,7 +321,17 @@
    "example": {
     "nl": "Haar zusje is heel grappig.",
     "en": "Her little sister is very funny."
-   }
+   },
+   "more": [
+    {
+     "nl": "Dit is een foto van mijn zusje.",
+     "en": "This is a photo of my little sister."
+    },
+    {
+     "nl": "Haar zusje heet Mina.",
+     "en": "Her little sister is called Mina."
+    }
+   ]
   },
   {
    "id": "l-schoonmoeder",
@@ -213,7 +343,17 @@
    "example": {
     "nl": "Mijn schoonmoeder komt in mei.",
     "en": "My mother-in-law is coming in May."
-   }
+   },
+   "more": [
+    {
+     "nl": "Mijn schoonmoeder komt op bezoek.",
+     "en": "My mother-in-law is coming to visit."
+    },
+    {
+     "nl": "Zijn schoonmoeder is heel lief.",
+     "en": "His mother-in-law is very sweet."
+    }
+   ]
   },
   {
    "id": "l-schoonvader",
@@ -225,7 +365,17 @@
    "example": {
     "nl": "Mijn schoonvader is met pensioen.",
     "en": "My father-in-law is retired."
-   }
+   },
+   "more": [
+    {
+     "nl": "Mijn schoonvader houdt van schaken.",
+     "en": "My father-in-law loves chess."
+    },
+    {
+     "nl": "Haar schoonvader is met pensioen.",
+     "en": "Her father-in-law is retired."
+    }
+   ]
   },
   {
    "id": "l-buur",
@@ -238,6 +388,16 @@
     "nl": "Onze buren zijn heel aardig.",
     "en": "Our neighbours are very kind."
    },
+   "more": [
+    {
+     "nl": "Onze buren hebben een hond.",
+     "en": "Our neighbours have a dog."
+    },
+    {
+     "nl": "Haar zus en een paar buren. Ik heb veel nieuwe mensen ontmoet.",
+     "en": "Her sister and a few neighbours. I met lots of new people."
+    }
+   ],
    "fa": "همسایه"
   },
   {
@@ -251,6 +411,16 @@
     "nl": "De hond van Marieke is oud.",
     "en": "Marieke’s dog is old."
    },
+   "more": [
+    {
+     "nl": "Onze hond is oud.",
+     "en": "Our dog is old."
+    },
+    {
+     "nl": "Onze hond is bruin.",
+     "en": "Our dog is brown."
+    }
+   ],
    "fa": "سگ"
   },
   {
@@ -264,6 +434,16 @@
     "nl": "Wij hebben geen kat.",
     "en": "We do not have a cat."
    },
+   "more": [
+    {
+     "nl": "Heb je een hond of een kat?",
+     "en": "Do you have a dog or a cat?"
+    },
+    {
+     "nl": "Onze kat slaapt de hele dag.",
+     "en": "Our cat sleeps all day."
+    }
+   ],
    "fa": "گربه"
   },
   {
@@ -277,6 +457,16 @@
     "nl": "Dit is een foto van mijn ouders.",
     "en": "This is a photo of my parents."
    },
+   "more": [
+    {
+     "nl": "Mag ik een foto maken?",
+     "en": "May I take a photo?"
+    },
+    {
+     "nl": "Wat een mooie foto! Is dat jullie familie?",
+     "en": "What a nice photo! Is that your family?"
+    }
+   ],
    "fa": "عکس"
   },
   {
@@ -290,6 +480,16 @@
     "nl": "Wanneer is je verjaardag?",
     "en": "When is your birthday?"
    },
+   "more": [
+    {
+     "nl": "Zaterdag heeft onze buurvrouw Marieke haar verjaardag gevierd.",
+     "en": "On Saturday our neighbour Marieke celebrated her birthday."
+    },
+    {
+     "nl": "Wanneer is jouw verjaardag?",
+     "en": "When is your birthday?"
+    }
+   ],
    "fa": "تولد"
   },
   {
@@ -303,6 +503,16 @@
     "nl": "Het feest is bij Marieke thuis.",
     "en": "The party is at Marieke’s home."
    },
+   "more": [
+    {
+     "nl": "Er zijn veel kinderen op het feest.",
+     "en": "There are many children at the party."
+    },
+    {
+     "nl": "Kom zaterdag op mijn feest. Dan kunnen jullie hen zien.",
+     "en": "Come to my party on Saturday. Then you can see them."
+    }
+   ],
    "fa": "جشن"
   },
   {
@@ -316,6 +526,16 @@
     "nl": "We kopen een cadeau voor haar.",
     "en": "We are buying a present for her."
    },
+   "more": [
+    {
+     "nl": "Heb je een cadeau gekocht?",
+     "en": "Did you buy a present?"
+    },
+    {
+     "nl": "Negar heeft een cadeau voor Marieke gekocht.",
+     "en": "Negar bought a present for Marieke."
+    }
+   ],
    "fa": "هدیه"
   },
   {
@@ -329,6 +549,16 @@
     "nl": "Mijn vader is met pensioen.",
     "en": "My father is retired."
    },
+   "more": [
+    {
+     "nl": "Mijn schoonvader is met pensioen.",
+     "en": "My father-in-law is retired."
+    },
+    {
+     "nl": "Mijn vader gaat volgend jaar met pensioen.",
+     "en": "My father is retiring next year."
+    }
+   ],
    "fa": "بازنشستگی"
   },
   {
@@ -348,6 +578,16 @@
     "nl": "Ik mis mijn familie.",
     "en": "I miss my family."
    },
+   "more": [
+    {
+     "nl": "Dat is ver. Mis je ze?",
+     "en": "That is far. Do you miss them?"
+    },
+    {
+     "nl": "Mis je Iran?",
+     "en": "Do you miss Iran?"
+    }
+   ],
    "fa": "دلتنگ بودن"
   },
   {
@@ -367,6 +607,16 @@
     "nl": "Ik bel mijn moeder elke zondag.",
     "en": "I call my mother every Sunday."
    },
+   "more": [
+    {
+     "nl": "Ik bel mijn zus niet.",
+     "en": "I do not call my sister."
+    },
+    {
+     "nl": "Mijn tante belt elke week.",
+     "en": "My aunt calls every week."
+    }
+   ],
    "fa": "زنگ زدن"
   },
   {
@@ -386,6 +636,16 @@
     "nl": "We bezoeken mijn ouders in de zomer.",
     "en": "We visit my parents in the summer."
    },
+   "more": [
+    {
+     "nl": "Ik wil mijn ouders bezoeken.",
+     "en": "I want to visit my parents."
+    },
+    {
+     "nl": "Ze hebben een museum bezocht.",
+     "en": "They visited a museum."
+    }
+   ],
    "fa": "دیدن کردن"
   },
   {
@@ -405,6 +665,16 @@
     "nl": "Wij vieren Norooz in maart.",
     "en": "We celebrate Nowruz in March."
    },
+   "more": [
+    {
+     "nl": "Zaterdag heeft onze buurvrouw Marieke haar verjaardag gevierd.",
+     "en": "On Saturday our neighbour Marieke celebrated her birthday."
+    },
+    {
+     "nl": "Hoe vier je je verjaardag?",
+     "en": "How do you celebrate your birthday?"
+    }
+   ],
    "fa": "جشن گرفتن"
   },
   {
@@ -424,6 +694,16 @@
     "nl": "Je lijkt op je vader.",
     "en": "You look like your father."
    },
+   "more": [
+    {
+     "nl": "Graag! Dat lijkt me heel gezellig.",
+     "en": "With pleasure! That sounds lovely."
+    },
+    {
+     "nl": "Wat een lief kind! Ze lijkt op jou, Ali.",
+     "en": "What a sweet child! She looks like you, Ali."
+    }
+   ],
    "fa": "شبیه بودن"
   },
   {
@@ -442,7 +722,17 @@
    "example": {
     "nl": "Mijn ouders logeren bij ons.",
     "en": "My parents are staying with us."
-   }
+   },
+   "more": [
+    {
+     "nl": "Je kunt bij ons logeren.",
+     "en": "You can stay with us."
+    },
+    {
+     "nl": "Oma komt een week logeren.",
+     "en": "Grandma is coming to stay for a week."
+    }
+   ]
   },
   {
    "id": "l-gescheiden",
@@ -452,7 +742,17 @@
    "example": {
     "nl": "Haar ouders zijn gescheiden.",
     "en": "Her parents are divorced."
-   }
+   },
+   "more": [
+    {
+     "nl": "Zijn ouders zijn gescheiden.",
+     "en": "His parents are divorced."
+    },
+    {
+     "nl": "Zij is gescheiden en woont alleen.",
+     "en": "She is divorced and lives alone."
+    }
+   ]
   },
   {
    "id": "l-alleen",
@@ -463,6 +763,16 @@
     "nl": "Marieke woont alleen.",
     "en": "Marieke lives alone."
    },
+   "more": [
+    {
+     "nl": "Alleen als ik de trap op loop.",
+     "en": "Only when I climb the stairs."
+    },
+    {
+     "nl": "Alleen paracetamol. Komt u over twee weken terug als het niet beter is.",
+     "en": "Only paracetamol. Come back in two weeks if it is not better."
+    }
+   ],
    "fa": "تنها"
   },
   {
@@ -474,6 +784,16 @@
     "nl": "Wat een lief kind!",
     "en": "What a sweet child!"
    },
+   "more": [
+    {
+     "nl": "mijn lieve oma",
+     "en": "my dear grandma"
+    },
+    {
+     "nl": "Mijn oma is lief.",
+     "en": "My grandma is sweet."
+    }
+   ],
    "fa": "دوست‌داشتنی"
   },
   {
@@ -485,6 +805,16 @@
     "nl": "Zijn moeder is nog jong.",
     "en": "His mother is still young."
    },
+   "more": [
+    {
+     "nl": "Mijn broertje is nog jong.",
+     "en": "My little brother is still young."
+    },
+    {
+     "nl": "Deze kaas is jong.",
+     "en": "This cheese is young."
+    }
+   ],
    "fa": "جوان"
   },
   {
@@ -496,6 +826,16 @@
     "nl": "Mijn opa is een grappige man.",
     "en": "My grandpa is a funny man."
    },
+   "more": [
+    {
+     "nl": "Haar zusje is heel grappig.",
+     "en": "Her little sister is very funny."
+    },
+    {
+     "nl": "Wat een grappige foto!",
+     "en": "What a funny photo!"
+    }
+   ],
    "fa": "بامزه"
   },
   {
@@ -507,6 +847,16 @@
     "nl": "Mijn vader was niet streng.",
     "en": "My father was not strict."
    },
+   "more": [
+    {
+     "nl": "Mijn opa is niet streng.",
+     "en": "My grandpa is not strict."
+    },
+    {
+     "nl": "Mijn moeder was vroeger streng.",
+     "en": "My mother used to be strict."
+    }
+   ],
    "fa": "سخت‌گیر"
   },
   {
@@ -518,6 +868,16 @@
     "nl": "Ze heeft donker haar.",
     "en": "She has dark hair."
    },
+   "more": [
+    {
+     "nl": "Ja, ze heeft onze donkere ogen.",
+     "en": "Yes, she has our dark eyes."
+    },
+    {
+     "nl": "Zij heeft donker haar.",
+     "en": "She has dark hair."
+    }
+   ],
    "fa": "تیره"
   },
   {
@@ -531,6 +891,16 @@
     "nl": "Hij heeft kort haar.",
     "en": "He has short hair."
    },
+   "more": [
+    {
+     "nl": "Zij heeft lang haar.",
+     "en": "She has long hair."
+    },
+    {
+     "nl": "Ik was mijn haar elke dag.",
+     "en": "I wash my hair every day."
+    }
+   ],
    "fa": "مو"
   },
   {
@@ -544,6 +914,16 @@
     "nl": "Mijn zoon heeft bruine ogen.",
     "en": "My son has brown eyes."
    },
+   "more": [
+    {
+     "nl": "Ja, ze heeft onze donkere ogen.",
+     "en": "Yes, she has our dark eyes."
+    },
+    {
+     "nl": "Hij heeft blauwe ogen.",
+     "en": "He has blue eyes."
+    }
+   ],
    "fa": "چشم"
   },
   {
@@ -555,6 +935,16 @@
     "nl": "Onze hond is bruin.",
     "en": "Our dog is brown."
    },
+   "more": [
+    {
+     "nl": "Mijn zoon heeft bruine ogen.",
+     "en": "My son has brown eyes."
+    },
+    {
+     "nl": "De hond is bruin.",
+     "en": "The dog is brown."
+    }
+   ],
    "fa": "قهوه‌ای"
   }
  ],

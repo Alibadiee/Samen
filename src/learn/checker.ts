@@ -26,7 +26,15 @@ export interface CheckResult {
   issues: CheckIssue[];
   /** All tags found, most specific first. */
   tags: GrammarTag[];
+  /** The answer is wrong only by a small slip, such as one letter or de for het: shown, but not held against the learner. */
+  slip: boolean;
 }
+
+/**
+ * What the task is testing, because the same letter can be a slip in one task and the whole point in another:
+ * nothing about form (dictation, words), the exercise's own tags, or any word form (grammar exercises).
+ */
+export type Testing = 'nothing' | 'tags' | 'forms';
 
 const ARTICLES = new Set(['de', 'het', 'een']);
 const ZIJN_AUX = new Set(['ben', 'bent', 'is', 'zijn', 'was', 'waren', 'zijt']);
@@ -451,7 +459,43 @@ function orderDiffers(given: string[], right: string[]): boolean {
   return gSeq.join(' ') !== rSeq.join(' ');
 }
 
-export function checkAnswer(given: string, accepted: readonly string[], exerciseTags: readonly GrammarTag[] = []): CheckResult {
+/** Words whose mix-up is never a typing slip: one letter makes "maar" into "naar". */
+const FUNCTION_WORDS = [ARTICLES, ZIJN_AUX, HEBBEN_AUX, WORDEN, ZULLEN, ZOU, MODALS, POSSESSIVES, PRONOUNS, REFLEXIVE, RELATIVES, DEMONSTRATIVES, PREPOSITIONS, SUBORDINATORS, COORDINATORS, NEGATION];
+
+/** One letter too many, too few, different, or two that changed places. */
+function oneLetterOff(a: string, b: string): boolean {
+  if (levenshtein(a, b) === 1) return true;
+  if (a.length !== b.length) return false;
+  const at = [...a].flatMap((c, i) => (c === b[i] ? [] : [i]));
+  return at.length === 2 && at[1] === at[0]! + 1 && a[at[0]!] === b[at[1]!] && a[at[1]!] === b[at[0]!];
+}
+
+/** The difference is in the ending, where Dutch puts its grammar: werk and werkt, mooi and mooie. */
+const onlyEnding = (a: string, b: string) => stripLast(a, ['en', 'e', 't', 'd', 'n', 's']) === stripLast(b, ['en', 'e', 't', 'd', 'n', 's']);
+
+function isSlip(g: string[], r: string[], issues: readonly CheckIssue[], tags: readonly GrammarTag[], testing: Testing): boolean {
+  const tested = (t: GrammarTag) => testing !== 'nothing' && tags.includes(t);
+  const joined = r.join('');
+  // Written as two words or as one.
+  if (g.length !== r.length && g.join('') === joined && joined.length >= 4) return !tested('separable') && testing !== 'forms';
+  // The article left out.
+  if (g.length === r.length - 1 && !tested('article')) {
+    const at = r.findIndex((w, i) => g[i] !== w);
+    return (r[at] === 'de' || r[at] === 'het') && r.filter((_, i) => i !== at).join(' ') === g.join(' ');
+  }
+  if (g.length !== r.length) return false;
+  const off = r.flatMap((w, i) => (g[i] === w ? [] : [[g[i]!, w] as const]));
+  if (off.length > (r.length >= 8 ? 2 : 1)) return false;
+  return off.every(([a, b]) => {
+    if ((a === 'de' && b === 'het') || (a === 'het' && b === 'de')) return !tested('article');
+    if (b.length < 4 || !oneLetterOff(a, b) || FUNCTION_WORDS.some((s) => s.has(a))) return false;
+    if (testing === 'forms' && onlyEnding(a, b)) return false;
+    const found = issues.find((i) => i.given === a && i.expected === b)?.tags ?? [];
+    return !found.some((t) => t !== 'spelling' && tested(t));
+  });
+}
+
+export function checkAnswer(given: string, accepted: readonly string[], exerciseTags: readonly GrammarTag[] = [], testing: Testing = 'tags'): CheckResult {
   const verdict = matchAnswer(given, [...accepted]);
   const g = tokens(given);
   let closest = accepted[0] ?? '';
@@ -465,7 +509,7 @@ export function checkAnswer(given: string, accepted: readonly string[], exercise
       closest = a;
     }
   }
-  if (verdict !== 'wrong') return { verdict, closest, issues: [], tags: [] };
+  if (verdict !== 'wrong') return { verdict, closest, issues: [], tags: [], slip: false };
 
   const r = tokens(closest);
   const tagSet = new Set(exerciseTags);
@@ -552,6 +596,8 @@ export function checkAnswer(given: string, accepted: readonly string[], exercise
   }
   if (orderDiffers(swapped, r)) issues.unshift(orderIssue(swapped, r, ctx, closest));
 
+  const slip = isSlip(g, r, issues, exerciseTags, testing);
+
   // Exercise context: a mistake counts towards the exercise's own tags of the same family
   // (an "op/om acht uur" preposition slip in a time exercise is a time mistake).
   if (exerciseTags.length) {
@@ -566,6 +612,24 @@ export function checkAnswer(given: string, accepted: readonly string[], exercise
 
   const tags: GrammarTag[] = [];
   for (const i of issues) for (const t of i.tags) if (!tags.includes(t)) tags.push(t);
-  return { verdict, closest, issues, tags };
+  return { verdict, closest, issues, tags, slip };
+}
+
+/** Right, or wrong only by a small slip. */
+export const goodEnough = (r: CheckResult) => r.verdict !== 'wrong' || r.slip;
+
+/** A push in the right direction after a first wrong answer. It says where to look and never gives the answer. */
+export function retryHint(given: string, r: CheckResult): string {
+  const g = tokens(given);
+  const want = tokens(r.closest);
+  const start = `It starts with “${r.closest.trim().slice(0, want[0]!.length > 3 ? 2 : want[0]!.length)}…”`;
+  if (!g.some((w) => want.includes(w)) && want.length > 1) return `${start} and has ${want.length} words.`;
+  if (want.length === 1) return `${start} and has ${want[0]!.length} letters.`;
+  const off = minus(g, want);
+  const missing = minus(want, g);
+  if (!off.length && !missing.length) return 'All the words are right. The order is not there yet.';
+  if (!off.length) return missing.length === 1 ? 'One word is missing.' : `${missing.length} words are missing.`;
+  const look = off.slice(0, 3).map((w) => `“${w}”`).join(', ');
+  return missing.length ? `Look again at ${look}.` : `${look} ${off.length === 1 ? 'does' : 'do'} not belong here.`;
 }
 
