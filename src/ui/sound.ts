@@ -1,7 +1,7 @@
 /** Short, soft sounds made in the browser, so there is nothing to download. Kept per computer. */
 const KEY = 'samen.sounds';
 
-export type SoundName = 'right' | 'wrong' | 'done' | 'match';
+export type SoundName = 'right' | 'wrong' | 'done' | 'match' | 'ping' | 'pop' | 'gull';
 
 /** Notes as [frequency in Hz, start in seconds, length in seconds]. */
 const TUNES: Record<SoundName, [number, number, number][]> = {
@@ -10,6 +10,20 @@ const TUNES: Record<SoundName, [number, number, number][]> = {
     [880, 0.09, 0.22],
   ],
   match: [[784, 0, 0.12]],
+  ping: [
+    [1319, 0, 0.1],
+    [1760, 0.1, 0.25],
+  ],
+  pop: [
+    [392, 0, 0.05],
+    [196, 0.05, 0.1],
+  ],
+  // Three cries, each falling.
+  gull: [0, 0.24, 0.48].flatMap((t): [number, number, number][] => [
+    [1500, t, 0.07],
+    [1250, t + 0.05, 0.09],
+    [1000, t + 0.11, 0.12],
+  ]),
   wrong: [
     [294, 0, 0.14],
     [247, 0.12, 0.22],

@@ -1,6 +1,7 @@
 import { CORE_WORDS } from './coreWords';
 import { z } from 'zod';
 import { LexemeEntry, Unit, type Exercise } from './schema';
+import { GULL, Item, StoryFile } from './stories';
 import { tokenize } from './text';
 
 export interface ContentIssue {
@@ -234,6 +235,29 @@ export function articleRule(l: LexemeEntry): 'de' | 'het' | null {
 const PhraseFile = z.array(z.object({ title: z.string().min(1).max(60), phrases: z.array(LexemeEntry).min(1) })).min(1);
 
 /** The everyday phrases, which stand outside the units: shape, unique ids and phrases, two more examples each, spelling. */
+/** The stories: their shape, who is in them, and spelling. */
+export function validateStories(raw: unknown, dictionary?: Set<string>): ContentIssue[] {
+  const issue = (severity: ContentIssue['severity'], where: string, message: string): ContentIssue => ({ unitId: 'stories', severity, where, message });
+  const parsed = StoryFile.safeParse(raw);
+  if (!parsed.success) return parsed.error.issues.slice(0, 50).map((i) => issue('error', i.path.join('.'), i.message));
+  const issues: ContentIssue[] = [];
+  const seen = new Set<string>();
+  for (const s of parsed.data) {
+    if (seen.has(s.id)) issues.push(issue('error', s.id, 'is listed twice'));
+    seen.add(s.id);
+    const speakers = new Set(s.speakers.map((x) => x.name));
+    for (const n of speakers) if (!s.start[n]) issues.push(issue('error', s.id, `${n} has no place on the stage`));
+    for (const n of Object.keys(s.start)) if (!speakers.has(n) && n !== GULL && !Item.safeParse(n).success) issues.push(issue('error', s.id, `${n} is not a speaker, the gull or a thing`));
+    s.lines.forEach((l, i) => {
+      if (!speakers.has(l.speaker)) issues.push(issue('error', `${s.id} line ${i + 1}`, `unknown speaker ${l.speaker}`));
+      for (const n of Object.keys(l.do ?? {})) if (!s.start[n]) issues.push(issue('error', `${s.id} line ${i + 1}`, `${n} is not in this story`));
+      for (const tok of tokenize(l.nl)) if (dictionary && !dictionary.has(tok) && ![...speakers].some((n) => n.toLowerCase() === tok) && !/['-]/.test(tok)) issues.push(issue('warning', `${s.id} line ${i + 1}`, `"${tok}" is not in the OpenTaal word list (typo?)`));
+    });
+    for (const q of s.questions) if (q.correct >= q.options.length) issues.push(issue('error', `${s.id} ${q.id}`, 'correct is out of range'));
+  }
+  return issues;
+}
+
 export function validatePhrases(raw: unknown, dictionary?: Set<string>): ContentIssue[] {
   const issue = (severity: ContentIssue['severity'], where: string, message: string): ContentIssue => ({ unitId: 'phrases', severity, where, message });
   const parsed = PhraseFile.safeParse(raw);

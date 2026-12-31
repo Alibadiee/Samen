@@ -1,5 +1,6 @@
 import { normalizeAnswer, stripAccents, tokenize } from '../content/text';
 import { levenshtein } from '../learn/checker';
+import { heardAt, LETTERS_PER_SECOND, loudnessOf, Pace, type Loudness, type Probe } from './loudness';
 
 /**
  * Speech: text-to-speech for listening practice and speech-to-text for speaking practice.
@@ -15,6 +16,8 @@ export interface SpeakOptions {
   voice?: VoiceGender;
   rate?: number;
   speaker?: string;
+  /** Called when the line starts to sound, with a way to ask how far it is: this moves the mouths of the characters. */
+  onSound?: (probe: Probe) => void;
 }
 
 export interface TtsAdapter {
@@ -23,6 +26,10 @@ export interface TtsAdapter {
   /** `speaker` is the character's name, used to pick that character's own recorded voice. */
   speak(text: string, opts?: SpeakOptions): Promise<void>;
   stop(): void;
+  /** The recorded voice (from VOICES) that this line has, if it was recorded. */
+  recordedVoice?(text: string): string | undefined;
+  /** Whether it can sound like a woman, a man, or both. Both when not said. */
+  genders?(): VoiceGender[];
   /** Fetch recordings ahead of time so they play at once and work offline. */
   prepare?(lines: { text: string; voice?: VoiceGender; speaker?: string }[]): Promise<void>;
 }
@@ -138,16 +145,34 @@ export function downsample(samples: Float32Array, from: number, to = 16000): Flo
 // ---------- audio playback ----------
 
 export interface AudioPlayer {
-  play(blob: Blob, rate: number): Promise<void>;
+  /** `sound` is for lines that someone on the screen says: their text, and what to call when it starts. */
+  play(blob: Blob, rate: number, sound?: Sound): Promise<void>;
   stop(): void;
 }
+
+export interface Sound {
+  text: string;
+  onSound: NonNullable<SpeakOptions['onSound']>;
+}
+export const soundOf = (text: string, opts: SpeakOptions): Sound | undefined => (opts.onSound ? { text, onSound: opts.onSound } : undefined);
 
 export function browserAudioPlayer(): AudioPlayer {
   let current: HTMLAudioElement | undefined;
   let finish: (() => void) | undefined;
+  let turn = 0;
+  // Listening to a line again does not measure it again.
+  const measured = new WeakMap<Blob, Loudness | null>();
   return {
-    play(blob, rate) {
+    async play(blob, rate, sound) {
       this.stop();
+      const mine = turn;
+      let loud: Loudness | null = null;
+      if (sound) {
+        loud = measured.get(blob) ?? (await loudnessOf(blob));
+        measured.set(blob, loud);
+        // Stopped, or another line started, while this one was being measured.
+        if (mine !== turn) return;
+      }
       const url = URL.createObjectURL(blob);
       const a = new Audio(url);
       a.playbackRate = rate;
@@ -160,10 +185,16 @@ export function browserAudioPlayer(): AudioPlayer {
         };
         a.onended = finish;
         a.onerror = () => reject(new SpeechError('Could not play the audio.', 'unsupported'));
+        if (sound)
+          a.onplaying = () => {
+            const part = () => (Number.isFinite(a.duration) && a.duration > 0 ? a.currentTime / a.duration : 0);
+            sound.onSound(() => (loud ? heardAt(loud, a.currentTime, sound.text.length) : { at: part() * sound.text.length }));
+          };
         a.play().catch((e: Error) => (e.name === 'AbortError' ? resolve() : reject(e)));
       });
     },
     stop() {
+      turn++;
       current?.pause();
       current = undefined;
       finish?.();
@@ -203,8 +234,19 @@ export function voiceScore(v: Pick<SpeechSynthesisVoice, 'name' | 'lang'>, want:
   return quality + region + (is === null ? 0 : is === want ? 20 : -20);
 }
 
+/**
+ * Many devices have one Dutch voice. In a conversation it is made lower for a man, or higher for a woman, so you can hear
+ * who is speaking. Voices that do not say what they are, such as Google's, are women's.
+ */
+export function pitchFor(voiceName: string, want: VoiceGender): number {
+  const is = MALE.test(voiceName) ? 'male' : 'female';
+  return is === want ? 1 : want === 'male' ? 0.7 : 1.35;
+}
+
 export class WebSpeechTts implements TtsAdapter {
   readonly name = 'webspeech' as const;
+  /** Letters a second at normal speed, learned from the lines each voice has said. */
+  private readonly speed = new Map<string, number>();
   constructor(private readonly synth: SpeechSynthesis | undefined = typeof speechSynthesis === 'undefined' ? undefined : speechSynthesis) {}
 
   private voices(): SpeechSynthesisVoice[] {
@@ -213,6 +255,11 @@ export class WebSpeechTts implements TtsAdapter {
 
   available(): boolean {
     return this.voices().length > 0;
+  }
+
+  genders(): VoiceGender[] {
+    const men = this.voices().filter((v) => MALE.test(v.name)).length;
+    return [...(men && men === this.voices().length ? [] : ['female' as const]), ...(men ? ['male' as const] : [])];
   }
 
   /** Browsers load their voice list in the background; give it a moment the first time. */
@@ -238,8 +285,24 @@ export class WebSpeechTts implements TtsAdapter {
     u.lang = 'nl-NL';
     u.voice = best;
     u.rate = opts.rate ?? 1;
+    if (opts.speaker) u.pitch = pitchFor(best.name, want);
+    let began = 0;
+    u.onstart = () => {
+      began = performance.now();
+      if (!opts.onSound) return;
+      const pace = new Pace(text, (this.speed.get(best.name) ?? LETTERS_PER_SECOND) * u.rate);
+      // Most installed voices say which word they are at; online ones often do not.
+      u.onboundary = (e) => e.name !== 'sentence' && pace.told(e.charIndex);
+      opts.onSound(pace.probe);
+    };
     return new Promise((resolve, reject) => {
-      u.onend = () => resolve();
+      u.onend = () => {
+        const seconds = (performance.now() - began) / 1000;
+        // Very short lines, and ones that were cut off, say little about the speed.
+        const speed = text.length / seconds / u.rate;
+        if (began && text.length > 12 && speed > 6 && speed < 30) this.speed.set(best.name, speed);
+        resolve();
+      };
       u.onerror = (e) => (e.error === 'interrupted' || e.error === 'canceled' ? resolve() : reject(new SpeechError(`Speech failed: ${e.error}`, 'unsupported')));
       synth.speak(u);
     });
@@ -357,7 +420,7 @@ export class AzureTts implements TtsAdapter {
   }
 
   async speak(text: string, opts: SpeakOptions = {}): Promise<void> {
-    await this.player.play(await this.synth(text, opts.voice), opts.rate ?? 1);
+    await this.player.play(await this.synth(text, opts.voice), opts.rate ?? 1, soundOf(text, opts));
   }
 
   stop(): void {
@@ -478,7 +541,7 @@ export class OpenAiTts implements TtsAdapter {
   }
 
   async speak(text: string, opts: SpeakOptions = {}): Promise<void> {
-    await this.player.play(await this.synth(text, opts.voice), opts.rate ?? 1);
+    await this.player.play(await this.synth(text, opts.voice), opts.rate ?? 1, soundOf(text, opts));
   }
 
   stop(): void {

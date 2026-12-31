@@ -22,9 +22,11 @@ import { Report } from './screens/Report';
 import { EveningRunner } from './screens/EveningRunner';
 import { Saved } from './screens/Saved';
 import { Settings } from './screens/Settings';
+import { Stories } from './screens/Stories';
 import { Street } from './screens/Street';
 import { Trouble } from './screens/Trouble';
 import { Words } from './screens/Words';
+import { withMouths } from './cast/live';
 import { ServiceContext, useLive } from './useService';
 
 const NAV: { route: Route; label: string; /** On a phone, where five have to fit. */ short?: string }[] = [
@@ -37,7 +39,7 @@ const NAV: { route: Route; label: string; /** On a phone, where five have to fit
 
 /** Screens reached from the nav stay highlighted while you are inside them. */
 function navSection(r: Route): Route['name'] {
-  if (r.name === 'session' || r.name === 'placement') return 'home';
+  if (r.name === 'session' || r.name === 'placement' || r.name === 'stories') return 'home';
   if (r.name === 'lesson') return 'units';
   if (r.name === 'trouble' || r.name === 'saved') return 'words';
   return r.name;
@@ -60,7 +62,7 @@ export function browserStorage(): KeyValueStorage {
   }
 }
 
-const OFFLINE: Adapters = { llm: new OfflineLlm(), tts: new WebSpeechTts(), stt: new WebSpeechStt() };
+const OFFLINE: Adapters = { llm: new OfflineLlm(), tts: withMouths(new WebSpeechTts()), stt: new WebSpeechStt() };
 
 function Screen({ route, signedIn }: { route: Route; signedIn: boolean }) {
   switch (route.name) {
@@ -84,6 +86,8 @@ function Screen({ route, signedIn }: { route: Route; signedIn: boolean }) {
       return <Trouble />;
     case 'saved':
       return <Saved />;
+    case 'stories':
+      return <Stories key={route.id} id={route.id} />;
     case 'settings':
       return <Settings />;
   }
@@ -108,7 +112,7 @@ export function Shell({ service, profileId, storage, welcome, onSwitch, onSignIn
         storage: browserStorage(),
         onAiFallback: (_task, err) => notice(`Claude was not available (${err.reason}), so this was marked offline.`),
       });
-      setAdapters(built);
+      setAdapters({ ...built, tts: withMouths(built.tts) });
     } catch (e) {
       setAdapters(OFFLINE);
       notice(`AI and voice settings could not load: ${(e as Error).message}. Using offline marking and browser voices.`);

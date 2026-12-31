@@ -7,9 +7,10 @@ import { Dock } from '../components/Dock';
 import { Dutch } from '../components/Dutch';
 import { Lemma } from '../components/Lemma';
 import { playSound } from '../sound';
-import { IssueList, Listen, Speak } from '../components/bits';
+import { CardVoice, IssueList, Listen, Speak } from '../components/bits';
 import { Star } from '../components/Star';
 import { useApp } from '../context';
+import { Teacher, teacherFor } from '../cast/Teacher';
 import { FlipCard, type Push } from './FlipCard';
 
 type Grade = 1 | 2 | 3 | 4;
@@ -75,6 +76,7 @@ export function WordBack({ l }: { l: LexemeEntry }) {
  * typed, because there is more than one good way to write most of them.
  */
 export function WordCard({ id, lexeme: l, direction, onRated }: { /** Card id without a direction, for the star. */ id?: string; lexeme: LexemeEntry; direction: CardDirection; onRated: (g: Grade, ms: number) => void }) {
+  const { adapters } = useApp();
   const [start] = useState(() => Date.now());
   const [flipped, setFlipped] = useState(false);
   const [turned, setTurned] = useState(false);
@@ -108,9 +110,13 @@ export function WordCard({ id, lexeme: l, direction, onRated }: { /** Card id wi
   const star = id && <Star id={id} label={lemmaLabel(l)} />;
 
   if (flips) {
+    const face = teacherFor(adapters.tts, lemmaLabel(l));
     return (
       <div className="card play">
         <div className="play-body deck">
+          <CardVoice value={face.gender}>
+            <div className="teach">
+              <Teacher tts={adapters.tts} face={face} word={lemmaLabel(l)} doing={flipped ? 'check' : 'ask'} />
           <div className="table" data-left={1}>
             <FlipCard
               flipped={flipped}
@@ -128,6 +134,8 @@ export function WordCard({ id, lexeme: l, direction, onRated }: { /** Card id wi
               back={<WordBack l={l} />}
             />
           </div>
+            </div>
+          </CardVoice>
           {turned && <p className="small muted center deck-help">Swipe right if you knew it, left if you did not.</p>}
         </div>
         <Dock

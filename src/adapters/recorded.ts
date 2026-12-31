@@ -1,5 +1,5 @@
-import { recordingId, type SpokenLine } from '../content/spoken';
-import type { AudioPlayer, SpeakOptions, TtsAdapter } from './speech';
+import { castVoice, recordingId, type SpokenLine } from '../content/spoken';
+import { soundOf, type AudioPlayer, type SpeakOptions, type TtsAdapter } from './speech';
 
 type Fetch = typeof fetch;
 
@@ -34,6 +34,14 @@ export class RecordedTts implements TtsAdapter {
     return true;
   }
 
+  recordedVoice(text: string): string | undefined {
+    return this.ids.has(recordingId({ text })) ? castVoice({ text }) : undefined;
+  }
+
+  genders() {
+    return this.fallback.genders?.() ?? (['female', 'male'] as const).slice();
+  }
+
   private async load(id: string): Promise<Blob | null> {
     try {
       const res = await this.fetchFn(urlOf(id));
@@ -53,7 +61,7 @@ export class RecordedTts implements TtsAdapter {
     const blob = this.ids.has(id) ? await this.load(id) : null;
     // Another line was started, or playback was stopped, while this one was loading.
     if (turn !== this.turn) return;
-    if (blob) return this.player.play(blob, rate);
+    if (blob) return this.player.play(blob, rate, soundOf(text, opts));
     return this.fallback.speak(text, opts);
   }
 
