@@ -308,7 +308,7 @@ export function ExercisePlayer({ exercise: e, grammar, level = 'A2', test = fals
           <div className="stack">
             <Speak big text={e.audioText} autoPlay={!test} showTextOnFail={false} />
             <TypedInput value={text} setValue={setText} className={inputClass} disabled={disabled} onKey={onKey} label="What you heard" />
-            {!adapters.tts.available() && <p className="small muted">No Dutch voice here, so this works as a copy-and-check: ask your partner to read it aloud: “{e.audioText}”.</p>}
+            {!adapters.tts.available({ text: e.audioText }) && <p className="small muted">No Dutch voice here, so this works as a copy-and-check: ask your partner to read it aloud: “{e.audioText}”.</p>}
           </div>
         );
       case 'dialogueComplete':

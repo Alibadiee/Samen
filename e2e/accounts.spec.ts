@@ -212,6 +212,7 @@ test('back, reload and the phone all keep your place, without a code', async ({ 
   // Stop in the middle of the questions about the first conversation.
   await a.page.getByRole('button', { name: 'Our street' }).click();
   await a.page.getByRole('button', { name: /New neighbours/ }).click();
+  await a.page.getByRole('button', { name: 'Show the text' }).click();
   await a.page.getByRole('button', { name: 'Answer questions' }).click();
   await a.page.getByRole('radio').first().click();
   await a.page.getByRole('button', { name: 'Check' }).click();

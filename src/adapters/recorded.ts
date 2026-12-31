@@ -30,8 +30,9 @@ export class RecordedTts implements TtsAdapter {
     this.name = fallback.name;
   }
 
-  available(): boolean {
-    return true;
+  /** Only part of the course may be recorded, so the rest still depends on the other voice. */
+  available(line?: SpokenLine): boolean {
+    return (!!line && this.ids.has(recordingId(line))) || this.fallback.available(line);
   }
 
   recordedVoice(text: string): string | undefined {

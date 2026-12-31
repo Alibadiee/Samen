@@ -36,6 +36,14 @@ describe('recorded course audio', () => {
     expect(off.fallback.spoken).toEqual(['Hoi!']);
   });
 
+  it('says it can speak an unrecorded line only when the other voice can', () => {
+    const { tts, fallback } = setup([recordingId({ text: 'Hoi!' })]);
+    fallback.available = () => false;
+    expect([tts.available({ text: 'Hoi!' }), tts.available({ text: 'Iets nieuws' }), tts.available()]).toEqual([true, false, false]);
+    fallback.available = () => true;
+    expect(tts.available({ text: 'Iets nieuws' })).toBe(true);
+  });
+
   it('a line that was replaced while loading stays silent', async () => {
     const { tts, rates } = setup(['a', 'b'].map((t) => recordingId({ text: t })));
     await Promise.all([tts.speak('a'), tts.speak('b')]);

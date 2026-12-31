@@ -22,7 +22,8 @@ export interface SpeakOptions {
 
 export interface TtsAdapter {
   readonly name: 'webspeech' | 'azure' | 'openai' | 'silent';
-  available(): boolean;
+  /** Whether it can say this line; without a line, whether it can say any Dutch at all. */
+  available(line?: { text: string; voice?: VoiceGender; speaker?: string }): boolean;
   /** `speaker` is the character's name, used to pick that character's own recorded voice. */
   speak(text: string, opts?: SpeakOptions): Promise<void>;
   stop(): void;
