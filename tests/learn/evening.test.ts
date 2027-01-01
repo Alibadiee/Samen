@@ -3,7 +3,7 @@ import { UNITS } from '../../src/content/load';
 import { foldProfile, type ProfileState } from '../../src/core/fold';
 import { weakTagScores } from '../../src/app/learning';
 import { PHRASES } from '../../src/content/phrases';
-import { blockOf, blocksFor, CARD_SECONDS, itemsFor, mustLeave, newEvening, nextBlock, nextWork, workFor, practiceEnds, readEvening, resize, tenMore, tonightOf, type BlockKind, type Evening, type Item } from '../../src/learn/evening';
+import { fits, blockOf, blocksFor, CARD_SECONDS, itemsFor, mustLeave, newEvening, nextBlock, nextWork, workFor, practiceEnds, readEvening, resize, tenMore, tonightOf, type BlockKind, type Evening, type Item } from '../../src/learn/evening';
 import { lessonSteps, partEnds, PART_STEPS, STEP_SECONDS } from '../../src/learn/lesson';
 import { lessonKey, lexemeForCard } from '../../src/learn/planner';
 
@@ -285,12 +285,25 @@ describe('what an evening chooses', () => {
     const st = foldProfile('p', []);
     const missed = UNITS[0]!.exercises.find((x) => x.tags.length > 0)!;
     const tag = missed.tags[0]!;
-    const [fix] = itemsFor('fix', at(st), { misses: [`u01/${missed.id}`] });
+    // The sentence ladder comes first, then the mistakes.
+    const [ladder, fix] = itemsFor('fix', at(st), { misses: [`u01/${missed.id}`] });
+    expect(ladder).toMatchObject({ kind: 'gym' });
+    // A short evening has little time for this: the mistakes go first.
+    expect(itemsFor('fix', at(st), { misses: [`u01/${missed.id}`], minutes: 30 })[0]).toMatchObject({ kind: 'exercise', fixes: `u01/${missed.id}` });
     expect(fix).toMatchObject({ kind: 'exercise', fixes: `u01/${missed.id}` });
     // Everything on the point was seen yesterday: the ones seen longest ago come back.
     for (const x of UNITS[0]!.exercises) st.exerciseLastWall[`u01/${x.id}`] = T0 - DAY;
     st.tagHistory[tag] = Array(5).fill({ wall: T0 - DAY, ok: false });
     expect(itemsFor('fix', at(st), { misses: [] }).length).toBeGreaterThan(0);
+  });
+
+  it('a long task is not begun in the last minutes, a short one is', () => {
+    const e = newEvening('2027-01-01', 60, 0, T0);
+    const late = { ...e, ms: practiceEnds(e) - 2 * 60_000 };
+    const ladder = { kind: 'gym', ladderId: 'x' } as const;
+    expect(fits(ladder, e)).toBe(true);
+    expect(fits(ladder, late)).toBe(false);
+    expect(fits({ kind: 'match', words: [] } as never, late)).toBe(true);
   });
 
   it('after the seven lessons comes the unit test, and after the last house the older lessons', () => {

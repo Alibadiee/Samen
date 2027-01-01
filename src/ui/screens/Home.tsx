@@ -7,6 +7,7 @@ import { COOP_INFO } from '../../learn/coop';
 import { BACKLOG, LONG_FROM, newEvening, outline, QUICK_MINUTES, resize, tenMore, totalMinutes } from '../../learn/evening';
 import { currentLesson, decorations, houses, weekEvenings, weekGoal } from '../../learn/street';
 import { Listen } from '../components/bits';
+import { MissionCard } from '../components/MissionCard';
 import { Pic } from '../components/Pic';
 import { HomeScreenTip } from '../components/HomeScreenTip';
 import { loadEvening, openLesson, storeEvening, takeOwed } from '../lessonPlace';
@@ -283,6 +284,8 @@ export function Home() {
             </p>
           </div>
         </div>
+
+        {!fresh && <MissionCard st={state} dayStart={tonight.dayStart} />}
 
         <form
           className="card soft heard"

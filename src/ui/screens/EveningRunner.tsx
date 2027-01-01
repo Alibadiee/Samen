@@ -1,8 +1,9 @@
 import { useCallback, useEffect, useMemo, useRef, useState, type ReactNode } from 'react';
 import { XP } from '../../app/learning';
 import { GRAMMAR_TAGS } from '../../content/taxonomy';
-import { BLOCK_NAMES, blockEnds, blockOf, blocksOf, grownTonight, itemsFor, mustLeave, newEvening, nextBlock, roleId, tenMore, totalMinutes, workFor, type Evening, type Item } from '../../learn/evening';
+import { BLOCK_NAMES, blockEnds, blockOf, blocksOf, fits, grownTonight, itemsFor, mustLeave, newEvening, nextBlock, roleId, tenMore, totalMinutes, workFor, type Evening, type Item } from '../../learn/evening';
 import { STEP_SECONDS } from '../../learn/lesson';
+import { MissionCard } from '../components/MissionCard';
 import { PHRASE_UNIT } from '../../content/phrases';
 import { CHAPTERS, type Chapter } from '../../content/book';
 import { chapterTonight, nextChapter } from '../../learn/chapters';
@@ -146,7 +147,7 @@ export function EveningRunner() {
         const first = steps[place?.step ?? 0];
         if (!mustLeave(e, 'part', first ? STEP_SECONDS[first.kind] * 1000 : 0)) return setView({ kind: 'lesson', unitId: w.unit.id, lessonId: w.lessonId, n: lessons.current++ });
       } else {
-        const items = itemsFor(kind, t, e);
+        const items = itemsFor(kind, t, e).filter((i) => fits(i, e));
         if (items.length && !mustLeave(e, 'part')) return setView({ kind: 'items', items, i: 0 });
       }
       update({ block: nextBlock(ev.current!) });
@@ -282,9 +283,9 @@ export function EveningRunner() {
       ...(!extra?.uncounted && { answered: e.answered + 1, right: e.right + (ok ? 1 : 0) }),
     });
     const all = extra?.again ? [...items, extra.again] : items;
-    const coming = all[i + 1];
-    if (!coming || mustLeave(ev.current!, 'part')) return leaveBlock();
-    setView({ kind: 'items', items: all, i: i + 1 });
+    const to = all.findIndex((x, k) => k > i && fits(x, ev.current!));
+    if (to < 0 || mustLeave(ev.current!, 'part')) return leaveBlock();
+    setView({ kind: 'items', items: all, i: to });
     globalThis.scrollTo?.({ top: 0 });
   };
 
@@ -521,6 +522,7 @@ function Wrap({ e, onMore }: { e: Evening; onMore: () => void }) {
           </ul>
         </div>
       )}
+      <MissionCard st={st} dayStart={tonight.dayStart} tomorrow />
       <PlayAfter />
       {chapter && (
         <div className="card soft between together">

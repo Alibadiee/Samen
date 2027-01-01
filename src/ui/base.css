@@ -781,3 +781,9 @@ td, th { padding: 0.4rem 0.5rem; border-bottom: 1px solid var(--line); text-alig
 .add-word .note { padding: 0.8rem 1rem; border-radius: 14px; background: var(--surface-2); }
 .add-word .note p { margin: 0; }
 .gloss button.small { justify-self: start; color: inherit; padding: 0.3rem 0 0; text-decoration: underline; }
+
+/* One small thing to do in Dutch outside. */
+.mission { display: grid; grid-template-columns: auto 1fr; gap: 1.2rem; align-items: start; }
+.mission h2, .mission p { margin: 0 0 0.5rem; }
+.mission ul { list-style: none; margin: 0 0 0.9rem; padding: 0; display: grid; gap: 0.4rem; }
+@media (max-width: 560px) { .mission { grid-template-columns: 1fr; gap: 0.6rem; } }

@@ -19,7 +19,8 @@ async function evening(page: Page) {
       same = 0;
       const block = kind.split(':')[0]!;
       kinds[block] = (kinds[block] ?? 0) + 1;
-      await page.clock.runFor(11_000);
+      // Putting a word in its place takes a moment, an answer takes a while.
+      await page.clock.runFor(kind.endsWith(': order') ? 3_000 : 11_000);
     } else {
       if (await page.getByRole('heading', { name: 'That was your evening' }).isVisible()) return { minutes: Number(await page.locator('.finish-facts strong').first().textContent()), kinds, actions: n };
       // A line being spoken, or something being saved.
@@ -32,7 +33,7 @@ async function evening(page: Page) {
 }
 
 test(`${NIGHTS} evenings in a row, laptop and phone in turn, with one account`, async ({ browser }) => {
-  test.setTimeout(60_000 + NIGHTS * 30_000);
+  test.setTimeout(60_000 + NIGHTS * 45_000);
   const p = await startProject({ older: false });
   const laptop = await device(browser, p);
   const phone = await device(browser, p, true);
