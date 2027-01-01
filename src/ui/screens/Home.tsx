@@ -212,6 +212,16 @@ export function Home() {
           )}
         </div>
 
+        <div className="card listen-card">
+          <div>
+            <h2 lang="nl">Luister mee</h2>
+            <p>Hands full? Hear your words and a conversation while you cook, walk or travel. No reading, no pressing.</p>
+          </div>
+          <button type="button" className="say" onClick={() => go({ name: 'listen' })}>
+            Start listening
+          </button>
+        </div>
+
         <div className="card story-tonight">
           <StoryPicture story={story} />
           <div>

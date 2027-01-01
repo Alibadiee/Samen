@@ -146,6 +146,10 @@ export function foldProfile(profileId: string, allEvents: SamenEvent[], upToHlc?
       case 'xpAwarded':
         state.xpTotal += e.payload.amount;
         state.xpByDay[day] = (state.xpByDay[day] ?? 0) + e.payload.amount;
+        if (e.payload.listened) {
+          addMinutes(state, day, e.payload.listened * 60_000);
+          state.practisedDays.add(day);
+        }
         break;
       case 'placementTaken':
         state.placementHistory.push({ eventId: e.id, wall, payload: e.payload });

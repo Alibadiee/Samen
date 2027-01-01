@@ -702,6 +702,405 @@
   ]
  },
  {
+  "id": "st-koekje",
+  "title": "Eén koekje",
+  "titleEn": "One biscuit",
+  "level": "A1.2",
+  "place": "home",
+  "setting": "Ali visits Marieke for a cup of coffee. There are biscuits too.",
+  "speakers": [
+   {
+    "name": "Marieke",
+    "role": "neighbour",
+    "voice": "female"
+   },
+   {
+    "name": "Ali",
+    "role": "guest",
+    "voice": "male"
+   }
+  ],
+  "start": {
+   "Marieke": {
+    "x": 190
+   },
+   "Ali": {
+    "x": 460
+   }
+  },
+  "lines": [
+   {
+    "speaker": "Marieke",
+    "nl": "Hoi Ali, kom binnen! Kopje koffie?",
+    "en": "Hi Ali, come in! A cup of coffee?",
+    "do": {
+     "Marieke": {
+      "pose": "wave",
+      "mood": "happy"
+     }
+    }
+   },
+   {
+    "speaker": "Ali",
+    "nl": "Ja, lekker! Met melk, graag.",
+    "en": "Yes, lovely! With milk, please.",
+    "do": {
+     "Ali": {
+      "pose": "cheer",
+      "mood": "happy"
+     }
+    }
+   },
+   {
+    "speaker": "Marieke",
+    "nl": "Alsjeblieft. En hier, een koekje erbij.",
+    "en": "Here you are. And here, a biscuit with it.",
+    "do": {
+     "Ali": {
+      "hold": "cup"
+     },
+     "Marieke": {
+      "hold": "tin",
+      "pose": "give",
+      "mood": "happy"
+     }
+    }
+   },
+   {
+    "speaker": "Ali",
+    "nl": "Mmm, wat een lekker koekje!",
+    "en": "Mmm, what a nice biscuit!",
+    "do": {
+     "Ali": {
+      "pose": "eat",
+      "mood": "happy"
+     }
+    }
+   },
+   {
+    "speaker": "Marieke",
+    "nl": "Ja hè? Zelf gemaakt.",
+    "en": "Isn’t it? I made them myself.",
+    "do": {
+     "Marieke": {
+      "mood": "happy"
+     }
+    }
+   },
+   {
+    "speaker": "Ali",
+    "nl": "Waarom doe je de trommel dicht?",
+    "en": "Why are you closing the tin?",
+    "do": {
+     "Ali": {
+      "mood": "surprised"
+     }
+    }
+   },
+   {
+    "speaker": "Marieke",
+    "nl": "Nou, je hebt al een koekje gehad.",
+    "en": "Well, you have already had a biscuit.",
+    "do": {
+     "Marieke": {
+      "mood": "neutral"
+     }
+    }
+   },
+   {
+    "speaker": "Ali",
+    "nl": "In mijn land krijg je er tien!",
+    "en": "In my country you get ten!",
+    "do": {
+     "Ali": {
+      "mood": "sad"
+     }
+    }
+   },
+   {
+    "speaker": "Marieke",
+    "nl": "Tien? Dan is de trommel leeg!",
+    "en": "Ten? Then the tin is empty!",
+    "do": {
+     "Marieke": {
+      "mood": "surprised"
+     }
+    }
+   },
+   {
+    "speaker": "Ali",
+    "nl": "Morgen kom je bij ons. Wij hebben een hele taart.",
+    "en": "Tomorrow you’re coming to us. We have a whole cake.",
+    "do": {
+     "Ali": {
+      "mood": "sly"
+     }
+    }
+   },
+   {
+    "speaker": "Marieke",
+    "nl": "Een hele taart? Hier, neem nog maar een koekje!",
+    "en": "A whole cake? Here, have another biscuit!",
+    "do": {
+     "Marieke": {
+      "pose": "give",
+      "mood": "happy"
+     },
+     "Ali": {
+      "mood": "happy"
+     }
+    }
+   }
+  ],
+  "questions": [
+   {
+    "id": "q1",
+    "question": "How many biscuits does Ali get at first?",
+    "options": [
+     "Ten",
+     "One",
+     "None"
+    ],
+    "correct": 1
+   },
+   {
+    "id": "q2",
+    "question": "What is “de trommel” here?",
+    "options": [
+     "The biscuit tin",
+     "The coffee cup",
+     "The cake"
+    ],
+    "correct": 0
+   },
+   {
+    "id": "q3",
+    "question": "Why does Ali get another one?",
+    "options": [
+     "He is leaving",
+     "The coffee is cold",
+     "He offers her cake tomorrow"
+    ],
+    "correct": 2
+   }
+  ],
+  "tips": [
+   {
+    "nl": "Ja, lekker!",
+    "en": "Yes please! For anything to eat or drink.",
+    "fa": "بله، با کمال میل! برای هر خوردنی و نوشیدنی."
+   },
+   {
+    "nl": "Neem nog maar een koekje.",
+    "en": "Have another biscuit. “Nog een” is one more.",
+    "fa": "یک بیسکویت دیگر هم بردار. «nog een» یعنی یکی دیگر."
+   }
+  ]
+ },
+ {
+  "id": "st-agenda",
+  "title": "Even afspreken",
+  "titleEn": "Making a date",
+  "level": "A1.2",
+  "place": "office",
+  "setting": "Daan and Negar want to have a coffee together. That is not so easy.",
+  "speakers": [
+   {
+    "name": "Daan",
+    "role": "colleague",
+    "voice": "male"
+   },
+   {
+    "name": "Negar",
+    "role": "colleague",
+    "voice": "female"
+   }
+  ],
+  "start": {
+   "Daan": {
+    "x": 180
+   },
+   "Negar": {
+    "x": 460
+   }
+  },
+  "lines": [
+   {
+    "speaker": "Daan",
+    "nl": "Negar, zullen we een keer koffie drinken?",
+    "en": "Negar, shall we have a coffee some time?",
+    "do": {
+     "Daan": {
+      "pose": "explain",
+      "mood": "happy"
+     }
+    }
+   },
+   {
+    "speaker": "Negar",
+    "nl": "Ja, gezellig! Nu?",
+    "en": "Yes, lovely! Now?",
+    "do": {
+     "Negar": {
+      "pose": "cheer",
+      "mood": "happy"
+     }
+    }
+   },
+   {
+    "speaker": "Daan",
+    "nl": "Nu? Nee, nee. Ik pak even mijn agenda.",
+    "en": "Now? No, no. I’ll just get my diary.",
+    "do": {
+     "Daan": {
+      "hold": "phone",
+      "pose": "phone",
+      "mood": "surprised"
+     }
+    }
+   },
+   {
+    "speaker": "Daan",
+    "nl": "Maandag kan ik niet. Dinsdag ga ik sporten.",
+    "en": "I can’t on Monday. On Tuesday I go to the gym.",
+    "do": {
+     "Daan": {
+      "pose": "phone",
+      "mood": "neutral"
+     }
+    }
+   },
+   {
+    "speaker": "Negar",
+    "nl": "Woensdag dan?",
+    "en": "Wednesday then?",
+    "do": {
+     "Negar": {
+      "pose": "shrug",
+      "mood": "neutral"
+     }
+    }
+   },
+   {
+    "speaker": "Daan",
+    "nl": "Woensdag eet ik bij mijn moeder. Kun je in maart?",
+    "en": "On Wednesday I eat at my mother’s. Can you do March?",
+    "do": {
+     "Daan": {
+      "pose": "phone",
+      "mood": "happy"
+     }
+    }
+   },
+   {
+    "speaker": "Negar",
+    "nl": "In maart? Het is nu januari!",
+    "en": "In March? It’s January now!",
+    "do": {
+     "Negar": {
+      "pose": "hips",
+      "mood": "surprised"
+     }
+    }
+   },
+   {
+    "speaker": "Daan",
+    "nl": "Donderdag 11 maart, om half drie. Tot kwart over drie.",
+    "en": "Thursday 11 March, at half past two. Until quarter past three.",
+    "do": {
+     "Daan": {
+      "pose": "phone",
+      "mood": "happy"
+     }
+    }
+   },
+   {
+    "speaker": "Negar",
+    "nl": "Daan, daar staat een koffieautomaat.",
+    "en": "Daan, there is a coffee machine over there.",
+    "do": {
+     "Negar": {
+      "pose": "point",
+      "mood": "sly"
+     }
+    }
+   },
+   {
+    "speaker": "Negar",
+    "nl": "Kijk. Koffie. En nu is het nu.",
+    "en": "Look. Coffee. And now is now.",
+    "do": {
+     "Negar": {
+      "hold": "cup",
+      "pose": "give",
+      "mood": "happy"
+     },
+     "Daan": {
+      "mood": "surprised"
+     }
+    }
+   },
+   {
+    "speaker": "Daan",
+    "nl": "Oké dan. Maar in maart ook, hè? Het staat er al in!",
+    "en": "All right then. But March too, OK? It’s already in there!",
+    "do": {
+     "Daan": {
+      "pose": "cheer",
+      "mood": "happy"
+     },
+     "Negar": {
+      "mood": "happy"
+     }
+    }
+   }
+  ],
+  "questions": [
+   {
+    "id": "q1",
+    "question": "What does Daan do on Tuesday?",
+    "options": [
+     "He plays sport",
+     "He eats at his mother’s",
+     "He drinks coffee"
+    ],
+    "correct": 0
+   },
+   {
+    "id": "q2",
+    "question": "What time is “half drie”?",
+    "options": [
+     "3:30",
+     "2:30",
+     "3:15"
+    ],
+    "correct": 1
+   },
+   {
+    "id": "q3",
+    "question": "When do they drink coffee in the end?",
+    "options": [
+     "Only in March",
+     "On Wednesday",
+     "Right now, and in March"
+    ],
+    "correct": 2
+   }
+  ],
+  "tips": [
+   {
+    "nl": "Zullen we een keer koffie drinken?",
+    "en": "Shall we have a coffee some time?",
+    "fa": "یک بار با هم قهوه بخوریم؟"
+   },
+   {
+    "nl": "Maandag kan ik niet.",
+    "en": "I can’t on Monday. No extra verb is needed.",
+    "fa": "دوشنبه نمی‌توانم. فعل دیگری لازم نیست."
+   }
+  ]
+ },
+ {
   "id": "st-lekker-weer",
   "title": "Lekker weer",
   "titleEn": "Nice weather",
@@ -1546,6 +1945,634 @@
   ]
  },
  {
+  "id": "st-vijf-minuten",
+  "title": "Vijf minuutjes",
+  "titleEn": "Five little minutes",
+  "level": "A2.1",
+  "place": "train",
+  "setting": "The train is standing still. Ali asks the conductor how long it will take.",
+  "speakers": [
+   {
+    "name": "Ali",
+    "role": "passenger",
+    "voice": "male"
+   },
+   {
+    "name": "Karin",
+    "role": "conductor",
+    "voice": "female"
+   }
+  ],
+  "start": {
+   "Ali": {
+    "x": 180
+   },
+   "Karin": {
+    "x": 470
+   }
+  },
+  "lines": [
+   {
+    "speaker": "Ali",
+    "nl": "Mevrouw, waarom staan we stil?",
+    "en": "Madam, why have we stopped?",
+    "do": {
+     "Ali": {
+      "pose": "explain",
+      "mood": "neutral"
+     }
+    }
+   },
+   {
+    "speaker": "Karin",
+    "nl": "Een kleine vertraging, meneer. Vijf minuutjes.",
+    "en": "A small delay, sir. Five little minutes.",
+    "do": {
+     "Karin": {
+      "pose": "explain",
+      "mood": "happy"
+     }
+    }
+   },
+   {
+    "speaker": "Ali",
+    "nl": "O, dat valt mee. Dank u wel.",
+    "en": "Oh, that’s not so bad. Thank you.",
+    "do": {
+     "Ali": {
+      "mood": "happy"
+     }
+    }
+   },
+   {
+    "speaker": "Ali",
+    "nl": "Mevrouw? We staan hier nu twintig minuten.",
+    "en": "Madam? We have been here for twenty minutes now.",
+    "do": {
+     "Ali": {
+      "pose": "hips",
+      "mood": "neutral"
+     }
+    }
+   },
+   {
+    "speaker": "Karin",
+    "nl": "Ja, er liggen blaadjes op het spoor. Nog vijf minuutjes!",
+    "en": "Yes, there are leaves on the track. Another five little minutes!",
+    "do": {
+     "Karin": {
+      "pose": "shrug",
+      "mood": "happy"
+     }
+    }
+   },
+   {
+    "speaker": "Ali",
+    "nl": "Blaadjes? Een trein is toch sterker dan een blaadje?",
+    "en": "Leaves? Surely a train is stronger than a leaf?",
+    "do": {
+     "Ali": {
+      "pose": "think",
+      "mood": "surprised"
+     }
+    }
+   },
+   {
+    "speaker": "Karin",
+    "nl": "Het zijn heel natte blaadjes, meneer.",
+    "en": "They are very wet leaves, sir.",
+    "do": {
+     "Karin": {
+      "pose": "explain",
+      "mood": "neutral"
+     }
+    }
+   },
+   {
+    "speaker": "Ali",
+    "nl": "Ik bel mijn vrouw even. Negar? Ik ben er over vijf minuutjes!",
+    "en": "I’ll just call my wife. Negar? I’ll be there in five little minutes!",
+    "do": {
+     "Ali": {
+      "hold": "phone",
+      "pose": "eat",
+      "mood": "happy"
+     }
+    }
+   },
+   {
+    "speaker": "Karin",
+    "nl": "Kijk, nu praat u al als een echte Nederlander!",
+    "en": "Look, now you already talk like a real Dutch person!",
+    "do": {
+     "Karin": {
+      "pose": "cheer",
+      "mood": "happy"
+     }
+    },
+    "sound": "ping"
+   },
+   {
+    "speaker": "Ali",
+    "nl": "En hoe laat zijn we dan echt in Utrecht?",
+    "en": "And what time will we really be in Utrecht?",
+    "do": {
+     "Ali": {
+      "hold": "",
+      "pose": "explain",
+      "mood": "neutral"
+     }
+    }
+   },
+   {
+    "speaker": "Karin",
+    "nl": "Tja. Morgen is het ook weer een dag.",
+    "en": "Well. Tomorrow is another day.",
+    "do": {
+     "Karin": {
+      "pose": "shrug",
+      "mood": "sly"
+     },
+     "Ali": {
+      "mood": "sad"
+     }
+    }
+   }
+  ],
+  "questions": [
+   {
+    "id": "q1",
+    "question": "Why has the train stopped?",
+    "options": [
+     "There are wet leaves on the track",
+     "Somebody is ill",
+     "The driver is late"
+    ],
+    "correct": 0
+   },
+   {
+    "id": "q2",
+    "question": "What does “dat valt mee” mean?",
+    "options": [
+     "That falls down",
+     "That is better than expected",
+     "That is too long"
+    ],
+    "correct": 1
+   },
+   {
+    "id": "q3",
+    "question": "What does Ali tell Negar?",
+    "options": [
+     "He will walk",
+     "He will be home tomorrow",
+     "He will be there in five minutes"
+    ],
+    "correct": 2
+   }
+  ],
+  "tips": [
+   {
+    "nl": "Dat valt mee.",
+    "en": "It’s not as bad as I thought.",
+    "fa": "آن‌قدرها هم بد نیست."
+   },
+   {
+    "nl": "Ik ben er over vijf minuutjes.",
+    "en": "I’ll be there in five minutes. “-tjes” makes it sound short.",
+    "fa": "پنج دقیقه‌ی دیگر آنجا هستم. «tjes-» آن را کوتاه‌تر جلوه می‌دهد."
+   }
+  ]
+ },
+ {
+  "id": "st-tikkie",
+  "title": "Ik trakteer!",
+  "titleEn": "My treat!",
+  "level": "A2.1",
+  "place": "cafe",
+  "setting": "Daan buys Ali a coffee. Or does he?",
+  "speakers": [
+   {
+    "name": "Daan",
+    "role": "friend",
+    "voice": "male"
+   },
+   {
+    "name": "Ali",
+    "role": "friend",
+    "voice": "male"
+   }
+  ],
+  "start": {
+   "Daan": {
+    "x": 180
+   },
+   "Ali": {
+    "x": 460
+   }
+  },
+  "lines": [
+   {
+    "speaker": "Daan",
+    "nl": "Ga lekker zitten. Ik haal koffie voor je.",
+    "en": "Have a seat. I’ll get you a coffee.",
+    "do": {
+     "Daan": {
+      "pose": "explain",
+      "mood": "happy"
+     }
+    }
+   },
+   {
+    "speaker": "Ali",
+    "nl": "Wat aardig! Dank je wel, Daan.",
+    "en": "How kind! Thank you, Daan.",
+    "do": {
+     "Ali": {
+      "pose": "cheer",
+      "mood": "happy"
+     }
+    }
+   },
+   {
+    "speaker": "Daan",
+    "nl": "Geen probleem, joh. Alsjeblieft!",
+    "en": "No problem, mate. Here you are!",
+    "do": {
+     "Daan": {
+      "pose": "give",
+      "mood": "happy"
+     },
+     "Ali": {
+      "hold": "cup",
+      "mood": "happy"
+     }
+    }
+   },
+   {
+    "speaker": "Ali",
+    "nl": "Hé, ik krijg een bericht. Het is van jou!",
+    "en": "Hey, I’m getting a message. It’s from you!",
+    "do": {
+     "Ali": {
+      "hold": "phone",
+      "pose": "phone",
+      "mood": "surprised"
+     }
+    },
+    "sound": "ping"
+   },
+   {
+    "speaker": "Daan",
+    "nl": "Klopt. Dat is een betaalverzoek. Drie euro vijftig.",
+    "en": "That’s right. It’s a payment request. Three euros fifty.",
+    "do": {
+     "Daan": {
+      "pose": "explain",
+      "mood": "neutral"
+     }
+    }
+   },
+   {
+    "speaker": "Ali",
+    "nl": "Maar je zei: ik haal koffie voor je!",
+    "en": "But you said: I’ll get you a coffee!",
+    "do": {
+     "Ali": {
+      "pose": "shrug",
+      "mood": "surprised"
+     }
+    }
+   },
+   {
+    "speaker": "Daan",
+    "nl": "Ja, halen. Niet betalen.",
+    "en": "Yes, get. Not pay.",
+    "do": {
+     "Daan": {
+      "pose": "shrug",
+      "mood": "sly"
+     }
+    }
+   },
+   {
+    "speaker": "Ali",
+    "nl": "Goed, ik heb betaald. Maar jij krijgt nu ook een bericht.",
+    "en": "All right, I’ve paid. But now you’re getting a message too.",
+    "do": {
+     "Ali": {
+      "pose": "phone",
+      "mood": "sly"
+     }
+    }
+   },
+   {
+    "speaker": "Daan",
+    "nl": "Eén euro? Waarvoor?",
+    "en": "One euro? What for?",
+    "do": {
+     "Daan": {
+      "hold": "phone",
+      "pose": "phone",
+      "mood": "surprised"
+     }
+    },
+    "sound": "ping"
+   },
+   {
+    "speaker": "Ali",
+    "nl": "Jij zit op mijn jas.",
+    "en": "You’re sitting on my coat.",
+    "do": {
+     "Ali": {
+      "pose": "point",
+      "mood": "happy"
+     }
+    }
+   },
+   {
+    "speaker": "Daan",
+    "nl": "Ali, jij bent nu echt ingeburgerd!",
+    "en": "Ali, now you have really become Dutch!",
+    "do": {
+     "Daan": {
+      "pose": "cheer",
+      "mood": "happy"
+     },
+     "Ali": {
+      "pose": "cheer",
+      "mood": "happy"
+     }
+    }
+   }
+  ],
+  "questions": [
+   {
+    "id": "q1",
+    "question": "Who pays for Ali’s coffee?",
+    "options": [
+     "Daan",
+     "Ali",
+     "Nobody"
+    ],
+    "correct": 1
+   },
+   {
+    "id": "q2",
+    "question": "What does “Klopt” mean?",
+    "options": [
+     "Knock",
+     "Stop",
+     "That’s right"
+    ],
+    "correct": 2
+   },
+   {
+    "id": "q3",
+    "question": "Why does Daan have to pay one euro?",
+    "options": [
+     "He sat on Ali’s coat",
+     "He took sugar",
+     "He was late"
+    ],
+    "correct": 0
+   }
+  ],
+  "tips": [
+   {
+    "nl": "Ik haal koffie voor je.",
+    "en": "I’ll get you a coffee. To pay as well, say: “Ik trakteer!”",
+    "fa": "برایت قهوه می‌آورم. اگر مهمان تو هستند بگو: «Ik trakteer!»"
+   },
+   {
+    "nl": "Klopt.",
+    "en": "That’s right. Short for “Dat klopt”.",
+    "fa": "درست است. کوتاه‌شده‌ی «Dat klopt»."
+   }
+  ]
+ },
+ {
+  "id": "st-pakketje",
+  "title": "Een pakketje voor de buren",
+  "titleEn": "A parcel for the neighbours",
+  "level": "A2.1",
+  "place": "street",
+  "setting": "Ali was at home today. The whole street knows that now.",
+  "speakers": [
+   {
+    "name": "Marieke",
+    "role": "neighbour",
+    "voice": "female"
+   },
+   {
+    "name": "Ali",
+    "role": "was at home",
+    "voice": "male"
+   }
+  ],
+  "start": {
+   "Marieke": {
+    "x": 170
+   },
+   "Ali": {
+    "x": 450
+   },
+   "Meeuw": {
+    "x": -100,
+    "y": 190,
+    "away": true
+   }
+  },
+  "lines": [
+   {
+    "speaker": "Marieke",
+    "nl": "Dag Ali! Ligt mijn pakketje toevallig bij jou?",
+    "en": "Hello Ali! Is my parcel at your place by any chance?",
+    "do": {
+     "Marieke": {
+      "pose": "wave",
+      "mood": "happy"
+     }
+    }
+   },
+   {
+    "speaker": "Ali",
+    "nl": "Welk pakketje? Ik heb er negen.",
+    "en": "Which parcel? I have nine.",
+    "do": {
+     "Ali": {
+      "pose": "explain",
+      "mood": "neutral"
+     }
+    }
+   },
+   {
+    "speaker": "Marieke",
+    "nl": "Negen? Ben je een winkel begonnen?",
+    "en": "Nine? Have you started a shop?",
+    "do": {
+     "Marieke": {
+      "pose": "shrug",
+      "mood": "surprised"
+     }
+    }
+   },
+   {
+    "speaker": "Ali",
+    "nl": "Nee, ik werkte thuis. Dat was mijn fout.",
+    "en": "No, I was working from home. That was my mistake.",
+    "do": {
+     "Ali": {
+      "pose": "shrug",
+      "mood": "sad"
+     }
+    }
+   },
+   {
+    "speaker": "Ali",
+    "nl": "Van nummer 4, van nummer 8, en drie voor meneer Smit.",
+    "en": "From number 4, from number 8, and three for Mr Smit.",
+    "do": {
+     "Ali": {
+      "pose": "explain",
+      "mood": "neutral"
+     }
+    }
+   },
+   {
+    "speaker": "Marieke",
+    "nl": "Het is een klein doosje. Er zit iets lekkers in.",
+    "en": "It’s a small box. There is something tasty in it.",
+    "do": {
+     "Marieke": {
+      "pose": "explain",
+      "mood": "happy"
+     }
+    }
+   },
+   {
+    "speaker": "Ali",
+    "nl": "Dit misschien? Het ruikt naar kaas.",
+    "en": "This one perhaps? It smells of cheese.",
+    "do": {
+     "Ali": {
+      "hold": "tin",
+      "pose": "hold",
+      "mood": "happy"
+     }
+    }
+   },
+   {
+    "speaker": "Marieke",
+    "nl": "Ja, dat is hem! Zet maar even neer.",
+    "en": "Yes, that’s the one! Just put it down.",
+    "do": {
+     "Marieke": {
+      "pose": "cheer",
+      "mood": "happy"
+     }
+    }
+   },
+   {
+    "speaker": "Ali",
+    "nl": "Marieke, kijk uit! Hij heeft het doosje!",
+    "en": "Marieke, watch out! He has the box!",
+    "do": {
+     "Ali": {
+      "hold": "",
+      "pose": "point",
+      "mood": "surprised",
+      "look": -1
+     },
+     "Meeuw": {
+      "away": false,
+      "x": 320,
+      "y": 230,
+      "hold": "tin"
+     },
+     "Marieke": {
+      "mood": "surprised"
+     }
+    },
+    "sound": "gull"
+   },
+   {
+    "speaker": "Marieke",
+    "nl": "Ach, laat maar. De kaas was voor jou, als bedankje.",
+    "en": "Oh, never mind. The cheese was for you, as a thank you.",
+    "do": {
+     "Marieke": {
+      "pose": "shrug",
+      "mood": "sad"
+     },
+     "Meeuw": {
+      "x": 560,
+      "y": 270
+     }
+    }
+   },
+   {
+    "speaker": "Ali",
+    "nl": "Morgen ga ik naar kantoor!",
+    "en": "Tomorrow I’m going to the office!",
+    "do": {
+     "Ali": {
+      "pose": "hips",
+      "mood": "angry"
+     },
+     "Meeuw": {
+      "x": 750,
+      "y": 290
+     }
+    }
+   }
+  ],
+  "questions": [
+   {
+    "id": "q1",
+    "question": "Why does Ali have nine parcels?",
+    "options": [
+     "He started a shop",
+     "He was working at home",
+     "It is his birthday"
+    ],
+    "correct": 1
+   },
+   {
+    "id": "q2",
+    "question": "What does the parcel smell of?",
+    "options": [
+     "Cheese",
+     "Flowers",
+     "Coffee"
+    ],
+    "correct": 0
+   },
+   {
+    "id": "q3",
+    "question": "Who was the cheese for?",
+    "options": [
+     "Mr Smit",
+     "Marieke",
+     "Ali"
+    ],
+    "correct": 2
+   }
+  ],
+  "tips": [
+   {
+    "nl": "Ligt mijn pakketje bij jou?",
+    "en": "Is my parcel at your place? Things “liggen”, “staan” or “zitten” in Dutch.",
+    "fa": "بسته‌ی من پیش توست؟ در هلندی اشیا دراز می‌کشند، می‌ایستند یا می‌نشینند."
+   },
+   {
+    "nl": "Laat maar.",
+    "en": "Never mind.",
+    "fa": "ولش کن، مهم نیست."
+   }
+  ]
+ },
+ {
   "id": "st-stiltecoupe",
   "title": "De stiltecoupé",
   "titleEn": "The quiet carriage",
@@ -1785,6 +2812,625 @@
     "nl": "Ik bel je later.",
     "en": "I’ll call you later.",
     "fa": "بعداً به تو زنگ می‌زنم."
+   }
+  ]
+ },
+ {
+  "id": "st-paracetamol",
+  "title": "Neem maar een paracetamol",
+  "titleEn": "Just take a paracetamol",
+  "level": "A2.2",
+  "place": "office",
+  "setting": "Negar sees the doctor. He has one answer to everything.",
+  "speakers": [
+   {
+    "name": "Dokter Jansen",
+    "role": "doctor",
+    "voice": "male"
+   },
+   {
+    "name": "Negar",
+    "role": "patient",
+    "voice": "female"
+   }
+  ],
+  "start": {
+   "Dokter Jansen": {
+    "x": 180
+   },
+   "Negar": {
+    "x": 460,
+    "mood": "sad"
+   }
+  },
+  "lines": [
+   {
+    "speaker": "Dokter Jansen",
+    "nl": "Gaat u zitten. Wat kan ik voor u doen?",
+    "en": "Please sit down. What can I do for you?",
+    "do": {
+     "Dokter Jansen": {
+      "pose": "explain",
+      "mood": "happy"
+     }
+    }
+   },
+   {
+    "speaker": "Negar",
+    "nl": "Ik heb al een week last van mijn rug, dokter.",
+    "en": "My back has been bothering me for a week, doctor.",
+    "do": {
+     "Negar": {
+      "pose": "explain",
+      "mood": "sad"
+     }
+    }
+   },
+   {
+    "speaker": "Dokter Jansen",
+    "nl": "Aha. Neem maar een paracetamol.",
+    "en": "I see. Just take a paracetamol.",
+    "do": {
+     "Dokter Jansen": {
+      "pose": "think",
+      "mood": "neutral"
+     }
+    }
+   },
+   {
+    "speaker": "Negar",
+    "nl": "En ik slaap slecht.",
+    "en": "And I sleep badly.",
+    "do": {
+     "Negar": {
+      "pose": "shrug",
+      "mood": "sad"
+     }
+    }
+   },
+   {
+    "speaker": "Dokter Jansen",
+    "nl": "Een paracetamol voor het slapen.",
+    "en": "A paracetamol before you go to sleep.",
+    "do": {
+     "Dokter Jansen": {
+      "pose": "explain",
+      "mood": "neutral"
+     }
+    }
+   },
+   {
+    "speaker": "Negar",
+    "nl": "En mijn fiets is gestolen.",
+    "en": "And my bike has been stolen.",
+    "do": {
+     "Negar": {
+      "pose": "hips",
+      "mood": "sly"
+     }
+    }
+   },
+   {
+    "speaker": "Dokter Jansen",
+    "nl": "Vervelend. Twee paracetamol.",
+    "en": "How annoying. Two paracetamols.",
+    "do": {
+     "Dokter Jansen": {
+      "pose": "explain",
+      "mood": "sad"
+     }
+    }
+   },
+   {
+    "speaker": "Negar",
+    "nl": "Dokter! Luistert u eigenlijk wel?",
+    "en": "Doctor! Are you actually listening?",
+    "do": {
+     "Negar": {
+      "pose": "point",
+      "mood": "angry"
+     }
+    }
+   },
+   {
+    "speaker": "Dokter Jansen",
+    "nl": "Sorry. Ik heb vandaag zelf zo’n hoofdpijn.",
+    "en": "Sorry. I have such a headache myself today.",
+    "do": {
+     "Dokter Jansen": {
+      "pose": "shrug",
+      "mood": "sad"
+     },
+     "Negar": {
+      "mood": "surprised"
+     }
+    }
+   },
+   {
+    "speaker": "Negar",
+    "nl": "O, wat vervelend voor u. Hebt u al iets genomen?",
+    "en": "Oh, how unpleasant for you. Have you taken anything yet?",
+    "do": {
+     "Negar": {
+      "pose": "explain",
+      "mood": "neutral"
+     }
+    }
+   },
+   {
+    "speaker": "Dokter Jansen",
+    "nl": "Nee, ik houd niet zo van pillen.",
+    "en": "No, I’m not so keen on pills.",
+    "do": {
+     "Dokter Jansen": {
+      "pose": "shrug",
+      "mood": "sly"
+     },
+     "Negar": {
+      "mood": "surprised"
+     }
+    }
+   }
+  ],
+  "questions": [
+   {
+    "id": "q1",
+    "question": "How long has Negar’s back hurt?",
+    "options": [
+     "A day",
+     "A week",
+     "A month"
+    ],
+    "correct": 1
+   },
+   {
+    "id": "q2",
+    "question": "What does “Ik heb last van mijn rug” mean?",
+    "options": [
+     "My back is bothering me",
+     "I am at the back",
+     "My back is strong"
+    ],
+    "correct": 0
+   },
+   {
+    "id": "q3",
+    "question": "Why has the doctor not taken a paracetamol?",
+    "options": [
+     "They are finished",
+     "He has no headache",
+     "He doesn’t like pills"
+    ],
+    "correct": 2
+   }
+  ],
+  "tips": [
+   {
+    "nl": "Ik heb last van mijn rug.",
+    "en": "My back is bothering me. Also for noise: “Ik heb last van de buren.”",
+    "fa": "کمرم اذیتم می‌کند. برای سر و صدا هم می‌گویند: «Ik heb last van de buren.»"
+   },
+   {
+    "nl": "Wat vervelend voor u.",
+    "en": "How annoying for you. To friends: “Wat vervelend voor je.”",
+    "fa": "چه بد! به دوست بگو: «Wat vervelend voor je.»"
+   }
+  ]
+ },
+ {
+  "id": "st-laatste-prijs",
+  "title": "Wat is de laatste prijs?",
+  "titleEn": "What is your best price?",
+  "level": "A2.2",
+  "place": "bikes",
+  "setting": "Daan is selling his old bike online. Karin comes to look at it.",
+  "speakers": [
+   {
+    "name": "Karin",
+    "role": "buyer",
+    "voice": "female"
+   },
+   {
+    "name": "Daan",
+    "role": "seller",
+    "voice": "male"
+   }
+  ],
+  "start": {
+   "Karin": {
+    "x": 170
+   },
+   "Daan": {
+    "x": 460
+   }
+  },
+  "lines": [
+   {
+    "speaker": "Karin",
+    "nl": "Hallo, ik kom voor de fiets. Hij kost vijftig euro, toch?",
+    "en": "Hello, I’ve come about the bike. It’s fifty euros, right?",
+    "do": {
+     "Karin": {
+      "pose": "wave",
+      "mood": "happy"
+     }
+    }
+   },
+   {
+    "speaker": "Daan",
+    "nl": "Dat klopt. Hij is oud, maar hij rijdt prima.",
+    "en": "That’s right. It’s old, but it rides fine.",
+    "do": {
+     "Daan": {
+      "pose": "explain",
+      "mood": "happy"
+     }
+    }
+   },
+   {
+    "speaker": "Karin",
+    "nl": "Hm. Het licht doet het niet.",
+    "en": "Hm. The light doesn’t work.",
+    "do": {
+     "Karin": {
+      "pose": "think",
+      "mood": "neutral"
+     }
+    }
+   },
+   {
+    "speaker": "Daan",
+    "nl": "O. Nou, veertig dan.",
+    "en": "Oh. Well, forty then.",
+    "do": {
+     "Daan": {
+      "pose": "shrug",
+      "mood": "surprised"
+     }
+    }
+   },
+   {
+    "speaker": "Karin",
+    "nl": "En de bel is stuk. Wat is de laatste prijs?",
+    "en": "And the bell is broken. What’s your best price?",
+    "do": {
+     "Karin": {
+      "pose": "hips",
+      "mood": "sly"
+     }
+    }
+   },
+   {
+    "speaker": "Daan",
+    "nl": "Dertig. Echt mijn laatste prijs!",
+    "en": "Thirty. Really my best price!",
+    "do": {
+     "Daan": {
+      "pose": "explain",
+      "mood": "neutral"
+     }
+    }
+   },
+   {
+    "speaker": "Karin",
+    "nl": "Ik ben helemaal uit Zwolle gekomen, hoor.",
+    "en": "I have come all the way from Zwolle, you know.",
+    "do": {
+     "Karin": {
+      "pose": "explain",
+      "mood": "sad"
+     }
+    }
+   },
+   {
+    "speaker": "Daan",
+    "nl": "Ach, weet je wat? U mag hem gratis meenemen.",
+    "en": "Oh, you know what? You can take it for free.",
+    "do": {
+     "Daan": {
+      "pose": "shrug",
+      "mood": "happy"
+     }
+    }
+   },
+   {
+    "speaker": "Karin",
+    "nl": "Gratis? Dan is er vast iets mis mee.",
+    "en": "Free? Then there must be something wrong with it.",
+    "do": {
+     "Karin": {
+      "pose": "think",
+      "mood": "surprised"
+     }
+    }
+   },
+   {
+    "speaker": "Daan",
+    "nl": "Vijftig euro, dan?",
+    "en": "Fifty euros, then?",
+    "do": {
+     "Daan": {
+      "pose": "explain",
+      "mood": "sly"
+     }
+    }
+   },
+   {
+    "speaker": "Karin",
+    "nl": "Kijk, dát is een eerlijke prijs. Verkocht!",
+    "en": "Look, that is a fair price. Sold!",
+    "do": {
+     "Karin": {
+      "pose": "cheer",
+      "mood": "happy"
+     },
+     "Daan": {
+      "mood": "surprised"
+     }
+    }
+   }
+  ],
+  "questions": [
+   {
+    "id": "q1",
+    "question": "What is wrong with the bike?",
+    "options": [
+     "The light and the bell",
+     "The wheels",
+     "The colour"
+    ],
+    "correct": 0
+   },
+   {
+    "id": "q2",
+    "question": "What does “Het licht doet het niet” mean?",
+    "options": [
+     "It is not light",
+     "The light is off",
+     "The light doesn’t work"
+    ],
+    "correct": 2
+   },
+   {
+    "id": "q3",
+    "question": "What does Karin pay in the end?",
+    "options": [
+     "Nothing",
+     "Fifty euros",
+     "Thirty euros"
+    ],
+    "correct": 1
+   }
+  ],
+  "tips": [
+   {
+    "nl": "Het licht doet het niet.",
+    "en": "The light doesn’t work. For any device: “Hij doet het niet.”",
+    "fa": "چراغ کار نمی‌کند. برای هر وسیله‌ای: «Hij doet het niet.»"
+   },
+   {
+    "nl": "Weet je wat?",
+    "en": "You know what? To start a new idea.",
+    "fa": "می‌دانی چیست؟ برای شروع یک پیشنهاد تازه."
+   }
+  ]
+ },
+ {
+  "id": "st-nederlands-graag",
+  "title": "In het Nederlands, graag",
+  "titleEn": "In Dutch, please",
+  "level": "A2.2",
+  "place": "cafe",
+  "setting": "Negar wants to practise her Dutch in a café. The waiter does not make it easy.",
+  "speakers": [
+   {
+    "name": "Negar",
+    "role": "guest",
+    "voice": "female"
+   },
+   {
+    "name": "Pablo",
+    "role": "waiter",
+    "voice": "male"
+   }
+  ],
+  "start": {
+   "Negar": {
+    "x": 180
+   },
+   "Pablo": {
+    "x": 460,
+    "wear": "apron"
+   }
+  },
+  "lines": [
+   {
+    "speaker": "Negar",
+    "nl": "Goedemiddag! Mag ik een cappuccino, alstublieft?",
+    "en": "Good afternoon! May I have a cappuccino, please?",
+    "do": {
+     "Negar": {
+      "pose": "wave",
+      "mood": "happy"
+     }
+    }
+   },
+   {
+    "speaker": "Pablo",
+    "nl": "Sure! Small of large?",
+    "en": "Sure! Small or large?",
+    "do": {
+     "Pablo": {
+      "pose": "explain",
+      "mood": "happy"
+     },
+     "Negar": {
+      "mood": "surprised"
+     }
+    }
+   },
+   {
+    "speaker": "Negar",
+    "nl": "Ik spreek Nederlands, hoor. Een beetje langzaam, maar het gaat.",
+    "en": "I do speak Dutch, you know. A bit slowly, but it works.",
+    "do": {
+     "Negar": {
+      "pose": "explain",
+      "mood": "neutral"
+     }
+    }
+   },
+   {
+    "speaker": "Pablo",
+    "nl": "O, oké! Eh, wilt u daar iets lekkers bij?",
+    "en": "Oh, OK! Er, would you like something nice with that?",
+    "do": {
+     "Pablo": {
+      "pose": "think",
+      "mood": "surprised"
+     }
+    }
+   },
+   {
+    "speaker": "Negar",
+    "nl": "Ja, graag. Wat raadt u aan?",
+    "en": "Yes, please. What do you recommend?",
+    "do": {
+     "Negar": {
+      "pose": "explain",
+      "mood": "happy"
+     }
+    }
+   },
+   {
+    "speaker": "Pablo",
+    "nl": "De appeltaart. Die is, eh, hoe zeg je dat, vers?",
+    "en": "The apple pie. It is, er, how do you say that, fresh?",
+    "do": {
+     "Pablo": {
+      "pose": "think",
+      "mood": "neutral"
+     }
+    }
+   },
+   {
+    "speaker": "Negar",
+    "nl": "Vers, ja. Maar wacht even, waar komt u vandaan?",
+    "en": "Fresh, yes. But wait a moment, where are you from?",
+    "do": {
+     "Negar": {
+      "pose": "think",
+      "mood": "sly"
+     }
+    }
+   },
+   {
+    "speaker": "Pablo",
+    "nl": "Uit Spanje. Ik leer pas drie maanden Nederlands.",
+    "en": "From Spain. I have only been learning Dutch for three months.",
+    "do": {
+     "Pablo": {
+      "pose": "shrug",
+      "mood": "sad"
+     }
+    }
+   },
+   {
+    "speaker": "Negar",
+    "nl": "Wat goed! En iedereen praat zeker Engels tegen je?",
+    "en": "Well done! And I suppose everyone speaks English to you?",
+    "do": {
+     "Negar": {
+      "pose": "cheer",
+      "mood": "happy"
+     }
+    }
+   },
+   {
+    "speaker": "Pablo",
+    "nl": "Altijd! Zelfs mijn eigen Nederlandse vriendin.",
+    "en": "Always! Even my own Dutch girlfriend.",
+    "do": {
+     "Pablo": {
+      "pose": "explain",
+      "mood": "surprised"
+     }
+    }
+   },
+   {
+    "speaker": "Negar",
+    "nl": "Dan kom ik elke week. Wij praten alleen Nederlands.",
+    "en": "Then I’ll come every week. We speak only Dutch.",
+    "do": {
+     "Negar": {
+      "pose": "explain",
+      "mood": "happy"
+     },
+     "Pablo": {
+      "hold": "cup",
+      "mood": "happy"
+     }
+    }
+   },
+   {
+    "speaker": "Pablo",
+    "nl": "Afgesproken! Deze koffie is van mij.",
+    "en": "It’s a deal! This coffee is on me.",
+    "do": {
+     "Pablo": {
+      "hold": "",
+      "pose": "cheer",
+      "mood": "happy"
+     },
+     "Negar": {
+      "hold": "cup",
+      "mood": "happy"
+     }
+    }
+   }
+  ],
+  "questions": [
+   {
+    "id": "q1",
+    "question": "How long has Pablo been learning Dutch?",
+    "options": [
+     "Three years",
+     "Three weeks",
+     "Three months"
+    ],
+    "correct": 2
+   },
+   {
+    "id": "q2",
+    "question": "What does “Wat raadt u aan?” mean?",
+    "options": [
+     "What do you recommend?",
+     "What is it called?",
+     "What does it cost?"
+    ],
+    "correct": 0
+   },
+   {
+    "id": "q3",
+    "question": "What do they agree to do?",
+    "options": [
+     "Speak English",
+     "Speak only Dutch every week",
+     "Go to Spain"
+    ],
+    "correct": 1
+   }
+  ],
+  "tips": [
+   {
+    "nl": "Hoe zeg je dat?",
+    "en": "How do you say that? It wins you time to think.",
+    "fa": "این را چطور می‌گویند؟ با آن وقت می‌خری که فکر کنی."
+   },
+   {
+    "nl": "Ik spreek Nederlands, hoor.",
+    "en": "I do speak Dutch, you know. “Hoor” keeps it friendly.",
+    "fa": "من هلندی حرف می‌زنم‌ها. «hoor» لحن را دوستانه نگه می‌دارد."
    }
   ]
  }

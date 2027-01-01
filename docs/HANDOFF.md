@@ -17,6 +17,7 @@ Last updated: 2026-12-21 (all four milestones built; see [READINESS.md](READINES
 - 2027-01-01, lighter lessons (ADR 0015): one tap answers a choice, a right answer goes on by itself, lessons have at most 18 varied steps.
 - 2027-01-01, pictures and reactions (ADR 0016): most words have a picture (`pic`, files in `public/pics`), a character reacts to answers, and right answers in a row are counted through the evening.
 - 2027-01-01, memory (ADR 0017): reviews change form each time (`src/learn/forms.ts`), new words are matched with their meaning, and an evening can be ten minutes.
+- 2027-01-01, real Dutch (ADR 0018): listening along without hands (`src/learn/listen.ts`), and sixteen stories instead of eight.
 - Waiting on Ali: create the Supabase project (docs/SUPABASE-SETUP.md) and choose hosting (docs/SETUP.md, Cloudflare Pages recommended).
 
 ## How to run
@@ -50,7 +51,7 @@ npm run docs:schemas     # regenerate docs/SCHEMAS.md after changing src/core/ev
 | `e2e/` | Playwright specs; `e2e/fixtures.ts` routes the Supabase URL to the harness so two browser contexts sync for real |
 
 ## Decisions
-`docs/adr/` 0001 to 0017. The ones to read first: event log (0002), sync without sign-in (0003, transport in 0008), adapters and
+`docs/adr/` 0001 to 0018. The ones to read first: event log (0002), sync without sign-in (0003, transport in 0008), adapters and
 model routing (0005), one tab and offline (0007).
 
 ## Things that are easy to get wrong

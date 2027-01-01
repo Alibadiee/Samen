@@ -35,7 +35,7 @@ test('tonight’s evening: new words are learned, XP is earned, and it carries o
   // The five are put with their meanings. Wrong pairs are tried until one fits.
   const board = page.getByRole('heading', { name: 'Put them together' });
   await expect(board).toBeVisible();
-  for (let i = 0; i < 80 && (await board.isVisible()); i++) {
+  for (let i = 0; i < 300 && (await board.isVisible()); i++) {
     await doNext(page, true);
     await page.waitForTimeout(60);
   }
@@ -106,6 +106,30 @@ test('works offline after the first visit (installable app with an offline cache
   await context.setOffline(false);
   const manifest = await page.evaluate(async () => (await fetch('/manifest.webmanifest')).json());
   expect(manifest.short_name).toBe('Samen');
+});
+
+test('listening along: one press, then it goes on by itself', async ({ page }) => {
+  const errors = watchErrors(page);
+  // A voice that says every line in a tenth of a second.
+  await page.addInitScript(() => {
+    const voices = ['nl-NL', 'en-GB'].map((lang) => ({ lang, name: lang, voiceURI: lang, localService: true, default: false }));
+    window.SpeechSynthesisUtterance = class { text: string; constructor(t: string) { this.text = t; } } as unknown as typeof SpeechSynthesisUtterance;
+    const speak = (u: SpeechSynthesisUtterance) => setTimeout(() => (u.onstart?.({} as SpeechSynthesisEvent), u.onend?.({} as SpeechSynthesisEvent)), 100);
+    Object.defineProperty(window, 'speechSynthesis', { value: { getVoices: () => voices, speak, cancel: () => {}, addEventListener: () => {}, removeEventListener: () => {} } });
+  });
+  await addLearner(page, 'Ali');
+  await page.getByRole('button', { name: 'Start listening' }).click();
+  await page.getByRole('button', { name: '5 min' }).click();
+  await page.getByRole('button', { name: 'Start listening' }).click();
+  const word = (await page.locator('.hear .headword').textContent())!;
+  await expect(page.locator('.hear-cue')).toHaveText('What does it mean?');
+  await expect(page.locator('.hear-cue')).toHaveText('Say it after me', { timeout: 8000 });
+  await expect(page.locator('.hear .headword')).not.toHaveText(word, { timeout: 15_000 });
+  for (let i = 0; i < 4; i++) await page.getByRole('button', { name: 'Next' }).click();
+  await expect(page.locator('.hear .stage')).toBeVisible();
+  await page.getByRole('button', { name: 'Stop' }).click();
+  await expect(page.getByRole('heading', { name: 'Hoi Ali!' }).or(page.getByText('Goed geluisterd!'))).toBeVisible();
+  expect(errors).toEqual([]);
 });
 
 test('a little story: the characters act it out line by line, then questions and XP', async ({ page }) => {

@@ -121,6 +121,13 @@ export class Learning {
     await this.service.store.record((f) => [f.create(profileId, 'xpAwarded', { amount: Math.min(10_000, Math.round(amount)), reason })]);
   }
 
+  /** Minutes of listening along. They count as practice, and pay one point each. */
+  async listened(profileId: string, minutes: number): Promise<void> {
+    const m = Math.min(240, Math.round(minutes));
+    if (m <= 0) return;
+    await this.service.store.record((f) => [f.create(profileId, 'xpAwarded', { amount: m, reason: 'Luister mee', listened: m })]);
+  }
+
   /**
    * Save a placement result. If the placement was also changed on the other computer and not yet resolved,
    * this refuses (the conflict centre asks which to keep).
