@@ -52,7 +52,7 @@ npm run docs:schemas     # regenerate docs/SCHEMAS.md after changing src/core/ev
 | `e2e/` | Playwright specs; `e2e/fixtures.ts` routes the Supabase URL to the harness so two browser contexts sync for real |
 
 ## Decisions
-`docs/adr/` 0001 to 0020. The ones to read first: event log (0002), sync without sign-in (0003, transport in 0008), adapters and
+`docs/adr/` 0001 to 0021. The ones to read first: event log (0002), sync without sign-in (0003, transport in 0008), adapters and
 model routing (0005), one tab and offline (0007).
 
 ## Things that are easy to get wrong
@@ -68,6 +68,7 @@ model routing (0005), one tab and offline (0007).
 - `lessonSteps` is the lesson as it is played, `allSteps` the one in the course file. Places in lessons without `v: 2` belong to `allSteps`.
 - Conversations in your own words: `content/talks.json`, understood by `src/learn/talk.ts` (words that matter, no AI). Every example sentence must be understood as its own reply; `tests/learn/talk.test.ts` checks that.
 - Talks are recorded as attempts on `talk/<id>`, a unit that does not exist in the course.
+- The book: `content/book.json`, one chapter an evening in the second half of a long one (`src/learn/chapters.ts`). Every word must have a meaning, from the course or from the chapter's own list; `tests/content/book.test.ts` checks that. Read chapters are attempts on `book/<id>`.
 - The evening's clock is tested with `e2e/evenings.spec.ts` (two evenings; `NIGHTS=14` before a release).
 - The course content is its own build chunk (`vite.config.ts`), so app updates leave it cached.
 - The street is worked out from recorded learning (`src/learn/street.ts`) and never stored, so it needs no sync of its own.

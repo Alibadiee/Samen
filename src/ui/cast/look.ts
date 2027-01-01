@@ -24,6 +24,15 @@ const CAST: Record<string, Look> = {
   Daan: { bg: '#e3f1e6', skin: '#f3c7a6', hair: '#d9a441', style: 'short', top: '#1f4fa3', legs: '#8a6d4b', tall: 1.08 },
   'Dokter Jansen': { bg: '#e4f0f8', skin: '#f0bd9c', hair: '#8c8c8c', style: 'bald', top: '#ffffff', glasses: true, legs: '#46507a' },
   'De Vries': { bg: '#fde6ea', skin: '#f3c7a6', hair: '#7a4a2a', style: 'bun', top: '#46507a', legs: '#2f3557', skirt: true },
+  // The book.
+  Johanna: { bg: '#e4f0f8', skin: '#f3c7a6', hair: '#d8d3cc', style: 'bun', top: '#1f4fa3', legs: '#46507a', skirt: true, tall: 0.95 },
+  'Johanna-toen': { bg: '#e4f0f8', skin: '#f3c7a6', hair: '#a3512b', style: 'long', top: '#d98a3d', legs: '#46507a', skirt: true, tall: 0.95 },
+  Willem: { bg: '#fff2cc', skin: '#f1bf9f', hair: '#cfcac2', style: 'short', top: '#46507a', beard: true, legs: '#5b4a3a' },
+  'Willem-toen': { bg: '#fff2cc', skin: '#f1bf9f', hair: '#7a4a2a', style: 'short', top: '#2f6f73', legs: '#5b4a3a' },
+  Eva: { bg: '#fde6ea', skin: '#f3c7a6', hair: '#a3512b', style: 'bob', top: '#7a2f3b', legs: '#2f4468' },
+  'Oom Piet': { bg: '#e3f1e6', skin: '#f0bd9c', hair: '#9a958d', style: 'bald', top: '#1f3a6b', beard: true, glasses: true, legs: '#2f3557' },
+  Conducteur: { bg: '#e4f0f8', skin: '#e9b48f', hair: '#8c8c8c', style: 'short', top: '#1f3a6b', glasses: true, legs: '#1f3a6b' },
+  Bas: { bg: '#e3f1e6', skin: '#f1bf9f', hair: '#7a4a2a', style: 'short', top: '#d98a3d', legs: '#2f4468', tall: 1.05 },
   Karin: { bg: '#e3f1e6', skin: '#8d5a3b', hair: '#1d1512', style: 'bun', top: '#d98a3d', legs: '#46507a', tall: 0.96 },
 };
 const HAIR = ['#2a1d1a', '#7a4a2a', '#d9a441', '#a3512b'];

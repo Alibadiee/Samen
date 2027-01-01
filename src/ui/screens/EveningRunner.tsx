@@ -4,6 +4,8 @@ import { GRAMMAR_TAGS } from '../../content/taxonomy';
 import { BLOCK_NAMES, blockEnds, blockOf, blocksOf, grownTonight, itemsFor, mustLeave, newEvening, nextBlock, roleId, tenMore, totalMinutes, workFor, type Evening, type Item } from '../../learn/evening';
 import { STEP_SECONDS } from '../../learn/lesson';
 import { PHRASE_UNIT } from '../../content/phrases';
+import { CHAPTERS, type Chapter } from '../../content/book';
+import { chapterTonight, nextChapter } from '../../learn/chapters';
 import { TALKS } from '../../content/talks';
 import { lemmaLabel } from '../../content/spoken';
 import { lexemeForCard, lexemeOf } from '../../learn/planner';
@@ -20,6 +22,7 @@ import { Deck } from '../players/Deck';
 import { ExercisePlayer, type ExerciseOutcome } from '../players/ExercisePlayer';
 import { MatchBoard } from '../players/MatchBoard';
 import { RolePart } from '../players/RolePart';
+import { ChapterPlayer } from '../players/ChapterPlayer';
 import { TalkPlayer } from '../players/TalkPlayer';
 import { WordCard } from '../players/WordCard';
 import { playSound } from '../sound';
@@ -32,6 +35,8 @@ import { LessonRunner } from './LessonRunner';
 import { PlayAfter } from './PlayAfter';
 
 const MIN = 60_000;
+/** Usual time for a chapter with its questions. */
+const CHAPTER_MS = 4 * MIN;
 
 /** The whole evening as one line: a stretch for each block, filling as the time goes. */
 export function EveningTop({ e, onStop }: { e: Evening; onStop: () => void }) {
@@ -64,7 +69,7 @@ export function EveningTop({ e, onStop }: { e: Evening; onStop: () => void }) {
   );
 }
 
-type View = { kind: 'loading' } | { kind: 'break' } | { kind: 'wrap' } | { kind: 'lesson'; unitId: string; lessonId: string; n: number } | { kind: 'items'; items: Item[]; i: number };
+type View = { kind: 'loading' } | { kind: 'break' } | { kind: 'wrap' } | { kind: 'lesson'; unitId: string; lessonId: string; n: number } | { kind: 'chapter'; chapter: Chapter } | { kind: 'items'; items: Item[]; i: number };
 
 /** The evening from the first word to the last: one screen that carries on by itself until the time is up. */
 export function EveningRunner() {
@@ -110,6 +115,7 @@ export function EveningRunner() {
   }, [bank, update]);
 
   const lessons = useRef(0);
+  const notReading = useRef(false);
   /** Show what the current block has to do; a block with nothing to do is passed over. */
   const open = useCallback(async () => {
     for (;;) {
@@ -127,6 +133,9 @@ export function EveningRunner() {
       if (kind === 'break') return setView({ kind: 'break' });
       const t = await learning.tonight(profileId);
       if (!alive.current) return;
+      // The second half of a long evening begins with the book.
+      const chapter = kind === 'more' && !notReading.current ? chapterTonight(t) : undefined;
+      if (chapter && !mustLeave(e, 'part', CHAPTER_MS)) return setView({ kind: 'chapter', chapter });
       const w = kind === 'lesson' || kind === 'more' || kind === 'extra' ? workFor(t, e.lessons.length) : undefined;
       if (w) {
         const { steps, place } = openLesson(profileId, w.unit, w.lessonId);
@@ -214,6 +223,27 @@ export function EveningRunner() {
       />
     );
   if (view.kind === 'break') return <Break top={top} onDone={() => void leaveBlock()} />;
+  if (view.kind === 'chapter') {
+    const on = (xp: number) => {
+      update({ owed: ev.current!.owed + xp });
+      void move(mustLeave(ev.current!, 'part'));
+    };
+    return (
+      <section className="stack runner">
+        {top}
+        <ChapterPlayer
+          key={view.chapter.id}
+          chapter={view.chapter}
+          inEvening
+          onClose={() => {
+            notReading.current = true;
+            on(0);
+          }}
+          onDone={on}
+        />
+      </section>
+    );
+  }
   if (view.kind === 'lesson')
     return (
       <LessonRunner
@@ -424,6 +454,7 @@ function Wrap({ e, onMore }: { e: Evening; onMore: () => void }) {
   const grown = useMemo(() => (tonight ? grownTonight(tonight) : []), [tonight]);
   if (!tonight) return <p>Loading…</p>;
   const { st } = tonight;
+  const chapter = nextChapter(st);
   const words = e.words.flatMap((id) => {
     const l = lexemeOf(learning.units, id)?.lexeme;
     const missed = ['r', 'p'].some((d) => st.reviewsByCard[`${id}:${d}`]?.some((r) => r.rating === 1));
@@ -479,6 +510,19 @@ function Wrap({ e, onMore }: { e: Evening; onMore: () => void }) {
         </div>
       )}
       <PlayAfter />
+      {chapter && (
+        <div className="card soft between together">
+          <div>
+            <strong>Something to read in bed?</strong>
+            <p className="small muted">
+              Chapter {CHAPTERS.indexOf(chapter) + 1}: <span lang="nl">{chapter.title}</span>
+            </p>
+          </div>
+          <button type="button" onClick={() => go({ name: 'book', id: chapter.id })}>
+            Read the chapter
+          </button>
+        </div>
+      )}
       {words.length > 0 && (
         <div className="misses">
           <h2>New tonight</h2>

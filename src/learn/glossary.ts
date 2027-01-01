@@ -77,7 +77,7 @@ export interface TextPart {
 
 export function splitWords(text: string): TextPart[] {
   return text
-    .split(/([\p{L}\d][\p{L}\d'’-]*)/u)
+    .split(/([\p{L}\d](?:[\p{L}\d'’-]*[\p{L}\d])?)/u)
     .filter(Boolean)
     .map((t) => ({ text: t, isWord: /[\p{L}]/u.test(t) }));
 }

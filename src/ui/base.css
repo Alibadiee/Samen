@@ -670,7 +670,7 @@ td, th { padding: 0.4rem 0.5rem; border-bottom: 1px solid var(--line); text-alig
 .i-said .who { font-size: 0.85rem; color: var(--muted); margin-right: 0.3rem; }
 .i-said .better { margin-top: 0.3rem; padding-top: 0.3rem; border-top: 1px solid var(--line); }
 /* The words matter more than the picture, and the answer has to fit under them. */
-.talk .stage { aspect-ratio: auto; height: 32vh; }
+.talk .stage { height: 32vh; width: auto; max-width: 100%; margin-inline: auto; }
 .talk .i-said .better { display: flex; flex-wrap: wrap; align-items: center; gap: 0.1rem 0.5rem; }
 .hint p { display: flex; align-items: center; gap: 0.5rem; }
 .my-turn { padding-top: 0.3rem; }
@@ -684,6 +684,29 @@ td, th { padding: 0.4rem 0.5rem; border-bottom: 1px solid var(--line); text-alig
 .recap li > span { display: grid; }
 .recap .mine { color: var(--muted); }
 .levels h2 { margin-top: 1.8rem; }
-@media (max-width: 700px) { .talk .stage { height: 23vh; } .talk.story h1 { font-size: 1.15rem; } .talk .says .nl { font-size: 1.2rem; } .talk .says { padding: 0.5rem 0.9rem; } }
+@media (max-width: 700px) { .talk .stage { height: 23vh; width: 100%; aspect-ratio: auto; } .talk.story h1 { font-size: 1.15rem; } .talk .says .nl { font-size: 1.2rem; } .talk .says { padding: 0.5rem 0.9rem; } }
 .talk > .stage + h1 { margin-top: 1rem; }
 .play-body.talk { padding-top: 0.5rem; }
+
+/* The book. */
+.book-page .stage { height: 32vh; width: auto; max-width: 100%; margin-inline: auto; }
+.book-page h1 { display: grid; margin: 0; }
+.chapter p { margin: 0 0 1rem; font-size: 1.3rem; line-height: 1.75; }
+.chapter .en { font-size: 1rem; line-height: 1.5; margin-top: -0.6rem; }
+.chapter [data-s] { border-radius: 6px; transition: background 0.15s; }
+.chapter .now { background: color-mix(in srgb, var(--lamp) 45%, transparent); box-decoration-break: clone; -webkit-box-decoration-break: clone; }
+.retell { padding: 1rem 1.2rem; border-radius: 18px; background: var(--surface-2); }
+.retell h2, .retell p { margin: 0; }
+.coming { display: grid; margin: 0.6rem 0 0; }
+.coming strong { font: 700 1.4rem var(--display); }
+.chapter-words { list-style: none; margin: 0.6rem 0 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr)); gap: 0.4rem 1rem; }
+.chapter-words li { display: flex; align-items: center; gap: 0.5rem; }
+.bookmark { display: grid; grid-template-columns: minmax(0, 20rem) 1fr; gap: 1.5rem; align-items: center; }
+.bookmark .stage { border-radius: 16px; }
+.chapters { list-style: none; margin: 1.4rem 0 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 19rem), 1fr)); gap: 0.6rem; }
+.chapters button { width: 100%; display: flex; align-items: center; gap: 0.8rem; text-align: left; }
+.chapters button > [lang] { flex: 1; }
+.chapters .done .count { color: var(--good); }
+.chapters .next { border-color: var(--lamp); box-shadow: 0 0 0 2px var(--lamp); }
+@media (min-width: 900px) { .two-ways { grid-template-columns: repeat(2, 1fr); } .two-ways .card { display: grid; grid-template-columns: minmax(0, 13rem) 1fr; grid-template-rows: auto 1fr auto; column-gap: 1.2rem; } .two-ways .still { grid-row: 1 / -1; align-self: center; margin: 0; } .two-ways .card h2 { margin-top: 0; } }
+@media (max-width: 700px) { .bookmark { grid-template-columns: 1fr; gap: 0.8rem; } .chapter p { font-size: 1.2rem; } .book-page .stage { height: 22vh; width: 100%; aspect-ratio: auto; } }

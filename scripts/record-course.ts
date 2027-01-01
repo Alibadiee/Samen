@@ -19,6 +19,7 @@ import type { Unit } from '../src/content/schema';
 import { cardLines, castVoice, recordingId, spokenLines, VOICES, type SpokenLine } from '../src/content/spoken';
 import { STORIES, storyLines } from '../src/content/stories';
 import { TALKS, talkLines } from '../src/content/talks';
+import { CHAPTERS, chapterLines } from '../src/content/book';
 import { togetherLines } from '../src/content/together';
 import { unitFiles } from './content-node';
 import { ElevenLabs, MODELS, type Model } from './elevenlabs';
@@ -47,7 +48,7 @@ interface Job {
 /** The everyday phrases, the stories and then unit by unit, so a small budget makes the first lessons complete. */
 function collect(units: Unit[]): Job[] {
   const jobs = new Map<string, Job>();
-  const parts: [string, SpokenLine[]][] = [['phrases', PHRASES.flatMap(cardLines)], ['stories', STORIES.flatMap(storyLines)], ['together', togetherLines()], ['talks', TALKS.flatMap(talkLines)], ...units.map((u): [string, SpokenLine[]] => [u.id, spokenLines(u)])];
+  const parts: [string, SpokenLine[]][] = [['phrases', PHRASES.flatMap(cardLines)], ['stories', STORIES.flatMap(storyLines)], ['together', togetherLines()], ['talks', TALKS.flatMap(talkLines)], ['book', CHAPTERS.flatMap(chapterLines)], ...units.map((u): [string, SpokenLine[]] => [u.id, spokenLines(u)])];
   for (const [part, lines] of parts)
     for (const l of lines) {
       const id = recordingId(l);

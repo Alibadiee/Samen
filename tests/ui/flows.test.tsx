@@ -7,6 +7,7 @@ import { NoStt, SilentTts } from '../../src/adapters/speech';
 import { Learning } from '../../src/app/learning';
 import { SamenService } from '../../src/app/service';
 import { lemmaLabel } from '../../src/content/spoken';
+import { CHAPTERS } from '../../src/content/book';
 import { UNITS } from '../../src/content/load';
 import { PHRASES } from '../../src/content/phrases';
 import { FakeRelay } from '../../src/sync/fakeRelay';
@@ -121,6 +122,9 @@ describe('the evening', () => {
     const b = await screen.findByText('Carry on');
     fireEvent.click(b);
     fireEvent.click(b);
+    // The second half begins with a chapter of the book; without it the lesson comes, in the same block.
+    expect(await screen.findByText(CHAPTERS[0]!.title)).toBeTruthy();
+    fireEvent.click(screen.getByText('Not now'));
     expect(await screen.findByText('New neighbours', { exact: false, selector: 'h1' })).toBeTruthy();
     expect(evening(p).block).toBe(4);
   });

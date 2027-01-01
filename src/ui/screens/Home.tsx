@@ -4,7 +4,7 @@ import { questionOf, treatOf } from '../../content/together';
 import { localDay } from '../../core/days';
 import { coupleStreak, profileStreak } from '../../core/fold';
 import { COOP_INFO } from '../../learn/coop';
-import { BACKLOG, newEvening, outline, QUICK_MINUTES, resize, tenMore, totalMinutes } from '../../learn/evening';
+import { BACKLOG, LONG_FROM, newEvening, outline, QUICK_MINUTES, resize, tenMore, totalMinutes } from '../../learn/evening';
 import { currentLesson, decorations, houses, weekEvenings, weekGoal } from '../../learn/street';
 import { Listen } from '../components/bits';
 import { Pic } from '../components/Pic';
@@ -17,8 +17,11 @@ import { useFriends } from '../useFriends';
 import { useOpenGame } from '../useOpenGame';
 import { useLive } from '../useService';
 import { ConflictCenter } from './ConflictCenter';
+import { CHAPTERS, BOOK } from '../../content/book';
+import { chapterTonight, nextChapter } from '../../learn/chapters';
 import { talkFor } from '../../learn/talk';
 import { nextStory } from '../watched';
+import { ChapterPicture } from './BookScreen';
 import { EarsPicture, StoryPicture } from './Stories';
 import { TalkPicture } from './Talks';
 import { savedLabel, statusLabel } from './SyncSettings';
@@ -90,6 +93,8 @@ export function Home() {
   const steps = begun?.steps.length ?? 0;
 
   const { work, parts } = plan;
+  const bookmark = nextChapter(state);
+  const reading = length >= LONG_FROM && chapterTonight(tonight);
   const talk = plan.talk ?? talkFor(state, lesson?.unit.level ?? 'B1')!;
   const ride = [
     { title: 'Warm up', what: plan.reviews ? `${plural(plan.reviews, 'word')} to review` : 'Nothing to review yet', min: parts.warm },
@@ -98,6 +103,7 @@ export function Home() {
     { title: 'Speak', what: plan.talk ? `A conversation: ${plan.talk.titleEn.toLowerCase()}` : plan.role ? 'Act out a conversation' : 'Say it aloud', min: parts.speak },
     { title: 'Fix mistakes', what: plan.weak.length ? plan.weak.map((w) => GRAMMAR_TAGS[w]).join(', ') : 'What goes wrong tonight', min: parts.fix },
   ];
+  if (reading) ride[2]!.what += `, then chapter ${CHAPTERS.indexOf(reading) + 1} of the book`;
   const gone = evening ? Math.round(evening.ms / 60_000) : 0;
   const startLabel = !evening ? quick ? 'Start ten quick minutes' : length === 60 ? 'Start tonight’s hour' : `Start tonight’s ${length} minutes` : evening.done ? 'Ten more minutes' : 'Carry on with tonight';
 
@@ -282,6 +288,21 @@ export function Home() {
               </button>
               <button type="button" className="ghost" onClick={() => go({ name: 'talks' })}>
                 All talks
+              </button>
+            </div>
+          </div>
+          <div className="card">
+            <ChapterPicture chapter={bookmark ?? CHAPTERS[0]!} />
+            <h2>The book</h2>
+            <p>
+              <strong lang="nl">{BOOK.title}</strong>. {bookmark && bookmark !== CHAPTERS[0] ? `You are at chapter ${CHAPTERS.indexOf(bookmark) + 1} of ${CHAPTERS.length}.` : BOOK.about}
+            </p>
+            <div className="row">
+              <button type="button" className="say" onClick={() => go({ name: 'book', ...(bookmark && { id: bookmark.id }) })}>
+                {bookmark && bookmark !== CHAPTERS[0] ? 'Read on' : 'Start reading'}
+              </button>
+              <button type="button" className="ghost" onClick={() => go({ name: 'book' })}>
+                All chapters
               </button>
             </div>
           </div>
