@@ -198,7 +198,7 @@ export function Home() {
 
         <div className="between">
           <h2>Tonight’s ride</h2>
-          <div className="row" role="group" aria-label="Session length">
+          <div className="row chips-length" role="group" aria-label="Session length">
             {lengths.map((m) => (
               <button
                 type="button"
@@ -303,12 +303,13 @@ export function Home() {
           </button>
         </form>
 
+        <h2>A few minutes extra</h2>
         <div className="two-ways">
           <div className="card">
             <TalkPicture talk={talk} />
-            <h2>Just talk</h2>
+            <h3>Just talk</h3>
             <p>
-              <strong lang="nl">{talk.title}</strong>. Answer {talk.who.name} in your own words. There is no single right answer.
+              <strong lang="nl">{talk.title}</strong><span>. Answer {talk.who.name} in your own words. There is no single right answer.</span>
             </p>
             <div className="row">
               <button type="button" className="say" onClick={() => go({ name: 'talks', id: talk.id })}>
@@ -321,9 +322,10 @@ export function Home() {
           </div>
           <div className="card">
             <ChapterPicture chapter={bookmark ?? CHAPTERS[0]!} />
-            <h2>The book</h2>
+            <h3>The book</h3>
             <p>
-              <strong lang="nl">{BOOK.title}</strong>. {bookmark && bookmark !== CHAPTERS[0] ? `You are at chapter ${CHAPTERS.indexOf(bookmark) + 1} of ${CHAPTERS.length}.` : BOOK.about}
+              <strong lang="nl">{BOOK.title}</strong>
+              <span>. {bookmark && bookmark !== CHAPTERS[0] ? `You are at chapter ${CHAPTERS.indexOf(bookmark) + 1} of ${CHAPTERS.length}.` : BOOK.about}</span>
             </p>
             <div className="row">
               <button type="button" className="say" onClick={() => go({ name: 'book', ...(bookmark && { id: bookmark.id }) })}>
@@ -336,8 +338,11 @@ export function Home() {
           </div>
           <div className="card">
             <LadderPicture ladder={ladder} />
-            <h2>Sentence gym</h2>
-            <p>Build one sentence from two words to ten, and feel where the verb goes. Two minutes.</p>
+            <h3>Sentence gym</h3>
+            <p>
+              <strong lang="nl">{ladder.title}</strong>
+              <span>. Build one sentence from two words to ten, and feel where the verb goes. Two minutes.</span>
+            </p>
             <div className="row">
               <button type="button" className="say" onClick={() => go({ name: 'gym', id: ladder.id })}>
                 Build a sentence
@@ -349,9 +354,10 @@ export function Home() {
           </div>
           <div className="card">
             <StoryPicture story={story} />
-            <h2>A little story</h2>
+            <h3>A little story</h3>
             <p>
-              <strong lang="nl">{story.title}</strong>. {story.setting}
+              <strong lang="nl">{story.title}</strong>
+              <span>. {story.setting}</span>
             </p>
             <div className="row">
               <button type="button" className="say" onClick={() => go({ name: 'stories', id: story.id })}>
@@ -364,9 +370,10 @@ export function Home() {
           </div>
           <div className="card">
             <MouthPicture />
-            <h2>Train your ears</h2>
+            <h3>Train your ears</h3>
             <p>
-              <strong lang="nl">{sound.title}</strong>. {'lines' in sound ? 'What people really say, and what it means.' : 'Hear the difference in many voices, then say it.'}
+              <strong lang="nl">{sound.title}</strong>
+              <span>. {'lines' in sound ? 'What people really say, and what it means.' : 'Hear the difference in many voices, then say it.'}</span>
             </p>
             <div className="row">
               <button type="button" className="say" onClick={() => go({ name: 'sounds', id: sound.id })}>
@@ -379,8 +386,11 @@ export function Home() {
           </div>
           <div className="card">
             <EarsPicture />
-            <h2 lang="nl">Luister mee</h2>
-            <p>Hands full? Hear your words and a conversation while you cook, walk or travel. No reading, no pressing.</p>
+            <h3 lang="nl">Luister mee</h3>
+            <p>
+              <strong>Hands full?</strong>
+              <span> Hear your words and a conversation while you cook, walk or travel. No reading, no pressing.</span>
+            </p>
             <div className="row">
               <button type="button" className="say" onClick={() => go({ name: 'listen' })}>
                 Start listening

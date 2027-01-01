@@ -708,7 +708,7 @@ td, th { padding: 0.4rem 0.5rem; border-bottom: 1px solid var(--line); text-alig
 .chapters button > [lang] { flex: 1; }
 .chapters .done .count { color: var(--good); }
 .chapters .next { border-color: var(--lamp); box-shadow: 0 0 0 2px var(--lamp); }
-@media (min-width: 900px) { .two-ways { grid-template-columns: repeat(2, 1fr); } .two-ways .card { display: grid; grid-template-columns: minmax(0, 13rem) 1fr; grid-template-rows: auto 1fr auto; column-gap: 1.2rem; } .two-ways .still { grid-row: 1 / -1; align-self: center; margin: 0; } .two-ways .card h2 { margin-top: 0; } }
+@media (min-width: 900px) { .two-ways { grid-template-columns: repeat(2, 1fr); } .two-ways .card { display: grid; grid-template-columns: minmax(0, 13rem) 1fr; grid-template-rows: auto 1fr auto; column-gap: 1.2rem; } .two-ways .still { grid-row: 1 / -1; align-self: center; margin: 0; } .two-ways .card h3 { margin-top: 0; } }
 @media (max-width: 700px) { .bookmark { grid-template-columns: 1fr; gap: 0.8rem; } .chapter p { font-size: 1.2rem; } .book-page .stage { height: 22vh; width: 100%; aspect-ratio: auto; } }
 
 /* The sentence gym: finished steps under each other, the verbs marked. */
@@ -729,11 +729,16 @@ td, th { padding: 0.4rem 0.5rem; border-bottom: 1px solid var(--line); text-alig
 /* On a phone the ways to practise are short, so all five can be seen with one swipe. */
 @media (min-width: 900px) { .two-ways > :last-child:nth-child(odd) { grid-column: 1 / -1; } }
 @media (max-width: 560px) {
-  .two-ways .card { display: grid; grid-template-columns: 6.5rem 1fr; column-gap: 0.9rem; padding: 0.9rem; }
-  .two-ways .still { grid-row: 1 / 3; align-self: start; margin: 0; border-radius: 14px; overflow: hidden; }
-  .two-ways .card h2 { margin: 0 0 0.2rem; }
-  .two-ways .card > p { margin-bottom: 0.7rem; }
-  .two-ways .row { grid-column: 1 / -1; }
+  /* Two small tiles in a row: the picture, what it is, and which one is next. */
+  .two-ways { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.7rem; }
+  .two-ways .card { padding: 0.7rem; }
+  .two-ways .still { aspect-ratio: 16 / 9; margin: 0 0 0.6rem; border-radius: 12px; overflow: hidden; background: #e6eef7; }
+  .two-ways .card h3 { margin: 0; font-size: 1.1rem; }
+  .two-ways .card > p { margin: 0 0 0.6rem; font-size: 0.95rem; line-height: 1.35; }
+  .two-ways .card > p strong { font-weight: 400; }
+  .two-ways .card > p span { display: none; }
+  .two-ways .row { display: grid; gap: 0; }
+  .two-ways .row button { width: 100%; padding-inline: 0.3rem; font-size: 0.97rem; }
   .two-ways .ladder-picture { font-size: 0.62rem; padding: 0.4rem; gap: 0.2rem; white-space: nowrap; }
 }
 
@@ -786,4 +791,19 @@ td, th { padding: 0.4rem 0.5rem; border-bottom: 1px solid var(--line); text-alig
 .mission { display: grid; grid-template-columns: auto 1fr; gap: 1.2rem; align-items: start; }
 .mission h2, .mission p { margin: 0 0 0.5rem; }
 .mission ul { list-style: none; margin: 0 0 0.9rem; padding: 0; display: grid; gap: 0.4rem; }
-@media (max-width: 560px) { .mission { grid-template-columns: 1fr; gap: 0.6rem; } }
+@media (max-width: 560px) {
+  .mission { gap: 0.3rem 0.8rem; }
+  .mission > .pic { width: 3.2rem; height: 3.2rem; }
+  .mission li .muted { display: block; }
+  .mission .row { gap: 0.5rem; }
+  .mission .row button { padding-inline: 1rem; font-size: 0.97rem; }
+  .chips-length { gap: 0.3rem; flex-wrap: nowrap; width: 100%; }
+  .chips-length .chip { padding-inline: 0; flex: 1; font-size: 0.86rem; white-space: nowrap; }
+}
+/* The ride in few lines on a phone: the minutes beside the name. */
+@media (max-width: 560px) {
+  .ride li { grid-template-columns: 1fr auto; }
+  .ride li > :not(strong, .time) { grid-column: 1 / -1; }
+  .ride .time { grid-area: 1 / 2; }
+}
+@media (min-width: 561px) { .two-ways .card h3 { font-size: 1.4rem; } }
