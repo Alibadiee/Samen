@@ -1,6 +1,6 @@
 import { UNITS } from '../../src/content/load';
 import { checkAnswer } from '../../src/learn/checker';
-import { compareCards, COOP_GAME_TTL_MS, COOP_MODES, COOP_OPEN_MS, CoopChannel, CoopNotFoundError, makeCoopSet, newCoopCode, pointsFor, scoreCoop, seededShuffle, togetherMode } from '../../src/learn/coop';
+import { compareCards, COOP_GAME_TTL_MS, COOP_MODES, COOP_OPEN_MS, CoopChannel, CoopNotFoundError, makeCoopSet, newCoopCode, PICK_MODES, pointsFor, scoreCoop, seededShuffle, togetherMode } from '../../src/learn/coop';
 import { FakeRelay } from '../../src/sync/fakeRelay';
 
 describe('co-op item sets', () => {
@@ -40,10 +40,10 @@ describe('co-op item sets', () => {
     expect(new Set(items.map((i) => i.id)).size).toBe(20);
   });
 
-  it('the evening never ends with dictation, and flashcards get their turn', () => {
+  it('the evening ends with one of the games to choose from, and never with roleplay', () => {
     const modes = Array.from({ length: 10 }, (_, d) => togetherMode(`2027-01-${10 + d}`));
     expect(modes).toContain('flashcards');
-    expect(modes).not.toContain('dictationSwap');
+    expect(new Set(modes)).toEqual(new Set(PICK_MODES.filter((m) => m !== 'roleplay')));
   });
 
   it('shuffle keeps all elements', () => {

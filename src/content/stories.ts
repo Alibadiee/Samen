@@ -10,7 +10,7 @@ import type { SpokenLine } from './spoken';
 export const Pose = z.enum(['rest', 'wave', 'point', 'explain', 'shrug', 'hips', 'think', 'hold', 'give', 'eat', 'cheer', 'phone']);
 export const Mood = z.enum(['happy', 'neutral', 'surprised', 'angry', 'sad', 'sly']);
 export const Item = z.enum(['wafels', 'cheese', 'phone', 'fries', 'umbrella', 'brokenUmbrella', 'cake', 'tin', 'cup', 'bitterbal', 'flowers']);
-export const Wear = z.enum(['apron', 'raincoat', 'helmet', 'partyhat']);
+export const Wear = z.enum(['apron', 'raincoat', 'helmet', 'partyhat', 'headphones']);
 export const Place = z.enum(['supermarket', 'cheese', 'cafe', 'street', 'bikes', 'home', 'party', 'office', 'beach', 'train']);
 
 export const Doing = z.strictObject({

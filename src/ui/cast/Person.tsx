@@ -160,6 +160,13 @@ export function Person({ name, voice, pose = 'rest', mood = 'happy', look = 0, h
               <path d="M57 84Q46 35 100 35Q154 35 143 84Q140 66 120 59Q90 67 66 61Q59 70 57 84Z" fill={l.hair} />
             )}
             {wear === 'raincoat' && <path d="M50 104Q38 26 100 24Q162 26 150 104Q148 52 100 50Q52 52 50 104Z" fill="#f2c230" stroke="#c4951a" strokeWidth={3} />}
+            {wear === 'headphones' && (
+              <g>
+                <path d="M46 84Q42 20 100 20Q158 20 154 84" fill="none" stroke={INK} strokeWidth={7} strokeLinecap="round" />
+                <rect x={36} y={70} width={19} height={34} rx={9} fill="#e0503a" />
+                <rect x={145} y={70} width={19} height={34} rx={9} fill="#e0503a" />
+              </g>
+            )}
             {wear === 'helmet' && (
               <g>
                 <path d="M50 70Q50 22 100 22Q150 22 150 70Q100 56 50 70Z" fill="#e0503a" />

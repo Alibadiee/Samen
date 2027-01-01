@@ -4,7 +4,7 @@ import type { LexemeEntry } from '../../content/schema';
 const src = (name: string) => `/pics/${name}.svg`;
 
 /** The picture of a word, on a light tile so that it also shows in the dark. Words without one, mostly abstract, show nothing. */
-export function Pic({ l, size = 's' }: { l: LexemeEntry; size?: 's' | 'm' | 'l' }) {
+export function Pic({ l, size = 's' }: { l: Pick<LexemeEntry, 'pic'>; size?: 's' | 'm' | 'l' }) {
   const [gone, setGone] = useState<string>();
   if (!l.pic || gone === l.pic) return null;
   return (
