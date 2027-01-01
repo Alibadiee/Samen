@@ -53,11 +53,13 @@ export function doNext(page: Page, right: boolean): Promise<string | null> {
     if (empty.length) return empty.forEach((i) => type(i, 'dat weet ik niet')), `${block}: type`;
     const match = main.querySelector('.match');
     if (match) {
+      // After a wrong pair the board takes no presses for a moment.
+      if (match.querySelector('.bad')) return null;
       const [nl, en] = [...match.children].map((c) => [...c.querySelectorAll('button')].filter((b) => !b.disabled));
       if (!nl!.length) return null;
       const on = nl!.find((b) => b.getAttribute('aria-pressed') === 'true');
       if (!on) return press(nl![0]!, `${block}: match`);
-      // Each meaning once with this word, until it is the right one. A meaning that is shaking off a mistake takes no press.
+      // Each meaning once with this word, until it is the right one.
       const seen = window as unknown as { tried?: Record<string, string[]> };
       const tried = ((seen.tried ??= {})[on.textContent!] ??= []);
       const next = en!.find((b) => !tried.includes(b.textContent!)) ?? (tried.splice(0), en![0]!);

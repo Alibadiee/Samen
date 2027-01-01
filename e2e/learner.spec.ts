@@ -35,7 +35,7 @@ test('tonight’s evening: new words are learned, XP is earned, and it carries o
   // The five are put with their meanings. Wrong pairs are tried until one fits.
   const board = page.getByRole('heading', { name: 'Put them together' });
   await expect(board).toBeVisible();
-  for (let i = 0; i < 80 && (await board.isVisible()); i++) {
+  for (let i = 0; i < 300 && (await board.isVisible()); i++) {
     await doNext(page, true);
     await page.waitForTimeout(60);
   }
