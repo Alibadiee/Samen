@@ -3,11 +3,12 @@ import type { Page } from '@playwright/test';
 /**
  * Does the next thing on the screen, whatever task it is, the way a learner would: read, pick, type, check, go on.
  * Answers are guesses; `right` decides whether a wrong one is then marked "I was right", so evenings have a mix of both.
- * Returns the kind of task, or null when there was nothing to press yet.
+ * With `on`, only while the screen with that heading is still there. Returns the kind of task, or null when there was nothing to press yet.
  */
-export function doNext(page: Page, right: boolean): Promise<string | null> {
-  return page.evaluate((right) => {
+export function doNext(page: Page, right: boolean, on?: string): Promise<string | null> {
+  return page.evaluate(({ right, on }) => {
     const main = document.querySelector('main')!;
+    if (on && ![...main.querySelectorAll('h1, h2')].some((h) => h.textContent === on)) return null;
     const shown = (e: Element) => (e as HTMLElement).offsetParent !== null || getComputedStyle(e).position === 'fixed';
     const buttons = [...main.querySelectorAll('button')].filter((b) => !b.disabled && shown(b));
     const by = (...texts: string[]) => buttons.find((b) => texts.includes(b.textContent!.trim()));
@@ -69,5 +70,5 @@ export function doNext(page: Page, right: boolean): Promise<string | null> {
     const options = [...main.querySelectorAll<HTMLButtonElement>('.option')].filter((b) => !b.disabled);
     if (options.length) return press(options[0]!, `${block}: choose`);
     return null;
-  }, right);
+  }, { right, on });
 }
