@@ -39,6 +39,18 @@ describe('Learning', () => {
     expect([third.fresh.length, third.phrases.length]).toEqual([6, 2]);
   });
 
+  it('listening along counts as practice today, in minutes', async () => {
+    const { learning, svc, p } = await setup();
+    await learning.listened(p, 0.3);
+    expect((await svc.profileState(p)).practisedDays.size).toBe(0);
+    await learning.listened(p, 10);
+    const st = await svc.profileState(p);
+    expect(st.practisedDays.has(learning.today())).toBe(true);
+    expect(st.minutesByDay[learning.today()]).toBe(10);
+    expect(st.xpTotal).toBe(10);
+    expect(st.attemptsBySkill.listening.count).toBe(0);
+  });
+
   it('a star is kept, and the last tap decides', async () => {
     const { learning, svc, p } = await setup();
     const w = 'w:u01:l-naam';

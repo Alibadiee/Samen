@@ -1,0 +1,63 @@
+import { describe, expect, it } from 'vitest';
+import { UNITS } from '../../src/content/load';
+import { foldProfile, type ProfileState } from '../../src/core/fold';
+import { aloud, beatsOf, GROUP, makeTape, trackMs, wordsToHear, type Track } from '../../src/learn/listen';
+import { cardStates } from '../../src/learn/srs';
+
+const NOW = Date.UTC(2027, 0, 20, 19);
+const DAY = 86_400_000;
+const dayStart = NOW - 19 * 3_600_000;
+
+/** Someone who met this many words of the first unit, one of them tonight. */
+function learner(words: number): ProfileState {
+  const st = foldProfile('p', []);
+  UNITS[0]!.lexicon.slice(0, words).forEach((l, i) => {
+    st.reviewsByCard[`w:u01:${l.id}:r`] = [{ rating: 3, wall: i === 0 ? NOW - 60_000 : NOW - (i + 1) * DAY, durationMs: 4000, eventId: `e${i}` }];
+  });
+  return st;
+}
+const tapeOf = (st: ProfileState, minutes: number, english = true, seed = 'a') => makeTape({ units: UNITS, st, cards: cardStates(st.reviewsByCard, st.settings.targetRetention, NOW), dayStart, minutes, english, seed });
+const ms = (tape: Track[], english = true) => tape.reduce((a, t) => a + trackMs(t, english), 0);
+const shape = (tape: Track[]) => tape.map((t) => (t.kind === 'word' ? t.ask : 'talk'));
+
+describe('listening along', () => {
+  it('gives words, a conversation, and the same words the other way round', () => {
+    const tape = tapeOf(learner(12), 10);
+    expect(shape(tape).slice(0, 11)).toEqual([...Array<string>(GROUP).fill('nl'), 'talk', ...Array<string>(GROUP).fill('en')]);
+    const ids = (from: number) => tape.slice(from, from + GROUP).map((t) => t.kind === 'word' && t.id).sort();
+    expect(ids(0)).toEqual(ids(GROUP + 1));
+  });
+
+  it.each([5, 10, 20])('%i minutes are about that long, for a beginner and for someone further on', (minutes) => {
+    for (const words of [0, 30])
+      for (const english of [true, false]) {
+        const length = ms(tapeOf(learner(words), minutes, english), english) / 60_000;
+        expect(length).toBeGreaterThanOrEqual(minutes);
+        // The last conversation is not cut off.
+        expect(length).toBeLessThan(minutes + 4);
+      }
+  });
+
+  it('what was met today comes first, and someone without words hears everyday phrases', () => {
+    const st = learner(8);
+    expect(wordsToHear(st, cardStates(st.reviewsByCard, 0.9, NOW), dayStart)[0]).toBe(`w:u01:${UNITS[0]!.lexicon[0]!.id}`);
+    expect(tapeOf(learner(0), 5).every((t) => t.kind === 'talk' || t.l.pos === 'phrase')).toBe(true);
+  });
+
+  it('without English nothing waits for it, and every line is there to repeat', () => {
+    for (const t of tapeOf(learner(12), 10, false)) {
+      const beats = beatsOf(t, false);
+      expect(t.kind === 'talk' || t.ask === 'nl').toBe(true);
+      expect(beats.some((b) => 'say' in b && b.say === 'en')).toBe(false);
+      expect(beats.some((b) => 'pause' in b && b.why === 'repeat')).toBe(true);
+    }
+  });
+
+  it('a beginner hears only the easiest stories', () => {
+    for (const seed of ['a', 'b', 'c']) for (const t of tapeOf(learner(5), 20, true, seed)) if (t.kind === 'talk' && t.story) expect(t.story.level).toBe('A1.2');
+  });
+
+  it('English is read without brackets and slashes', () => {
+    expect(aloud('(male) neighbour; man')).toBe('male neighbour, man');
+  });
+});

@@ -96,6 +96,8 @@ export const LessonCompletedPayload = z.object({
 export const XpAwardedPayload = z.object({
   amount: z.number().int().min(0).max(10_000),
   reason: z.string().min(1).max(100),
+  /** Minutes of Dutch listened to without answering anything (added later). They count as practice. */
+  listened: z.number().min(0).max(240).optional(),
 });
 
 export const CoopResultPayload = z.object({

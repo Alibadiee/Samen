@@ -16,6 +16,7 @@ import { Coop } from './screens/Coop';
 import { Friends } from './screens/Friends';
 import { Home } from './screens/Home';
 import { LessonRunner } from './screens/LessonRunner';
+import { ListenAlong } from './screens/ListenAlong';
 import { Placement } from './screens/Placement';
 import { ProfilePicker } from './screens/ProfilePicker';
 import { Report } from './screens/Report';
@@ -39,7 +40,7 @@ const NAV: { route: Route; label: string; /** On a phone, where five have to fit
 
 /** Screens reached from the nav stay highlighted while you are inside them. */
 function navSection(r: Route): Route['name'] {
-  if (r.name === 'session' || r.name === 'placement' || r.name === 'stories') return 'home';
+  if (r.name === 'session' || r.name === 'placement' || r.name === 'stories' || r.name === 'listen') return 'home';
   if (r.name === 'lesson') return 'units';
   if (r.name === 'trouble' || r.name === 'saved') return 'words';
   return r.name;
@@ -88,6 +89,8 @@ function Screen({ route, signedIn }: { route: Route; signedIn: boolean }) {
       return <Saved />;
     case 'stories':
       return <Stories key={route.id} id={route.id} />;
+    case 'listen':
+      return <ListenAlong />;
     case 'settings':
       return <Settings />;
   }

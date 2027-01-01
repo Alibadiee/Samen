@@ -631,3 +631,21 @@ td, th { padding: 0.4rem 0.5rem; border-bottom: 1px solid var(--line); text-alig
 .story-tonight { display: grid; grid-template-columns: minmax(0, 17rem) 1fr; gap: 1.4rem; align-items: center; }
 .story-tonight .ghost { padding-inline: 1rem; }
 @media (max-width: 600px) { .story-tonight { grid-template-columns: 1fr; gap: 0.8rem; } }
+
+/* Luister mee: for the ears, and to be read from a distance */
+.listen-along .ride { margin-block: 1.2rem; }
+.listen-card { display: flex; align-items: center; justify-content: space-between; gap: 1rem 2rem; flex-wrap: wrap; }
+.listen-card > div { flex: 1 1 18rem; }
+.hear { display: flex; flex-direction: column; justify-content: center; text-align: center; }
+.hear-word { display: flex; flex-direction: column; align-items: center; }
+.hear-pic { height: 6.5rem; display: grid; place-items: center; }
+.hear-word .headword { font-size: clamp(2.4rem, 9vw, 4rem); line-height: 1.1; }
+.hear-word .headword.long { font-size: clamp(1.7rem, 6vw, 2.6rem); }
+.hear-cue { min-height: 2rem; font-weight: 700; color: var(--accent-2); }
+.hear-line { min-height: 8rem; }
+.hear-line .nl { font-size: clamp(1.4rem, 5vw, 2rem); }
+.hear-talk .stage { height: 42vh; max-height: 26rem; aspect-ratio: auto; }
+@media (max-width: 560px) { .hear-talk .stage { height: auto; aspect-ratio: 16 / 10; } }
+.hear-buttons { position: sticky; bottom: 0; background: var(--bg); display: flex; justify-content: center; align-items: center; gap: 1rem; padding: 1rem 0 calc(1.5rem + env(safe-area-inset-bottom)); }
+.hear-buttons button { min-width: 4.5rem; min-height: 4.5rem; border-radius: 999px; font-size: 1.5rem; }
+.hear-buttons .primary { min-width: 9rem; }
