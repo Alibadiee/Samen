@@ -1,3 +1,4 @@
+import { TALKS } from '../../src/content/talks';
 import { UNITS } from '../../src/content/load';
 import { foldProfile, type ProfileState } from '../../src/core/fold';
 import { weakTagScores } from '../../src/app/learning';
@@ -169,6 +170,9 @@ function simulate(nights: number, minutes: number, skip: (day: number) => boolea
             spend(200);
             const u = UNITS.find((x) => x.id === it.unitId)!;
             attempt(`${u.id}/${u.dialogue.id}-role`, [], true);
+          } else if (it.kind === 'talk') {
+            spend(200);
+            attempt(`talk/${it.talkId}`, [], true);
           } else {
             spend(40);
             attempt(`${it.unitId}/${it.exercise.id}`, it.exercise.tags, random() < accuracy);
@@ -243,6 +247,21 @@ describe('what an evening chooses', () => {
     expect(recalled()).toEqual([{ kind: 'recall', word: id }]);
     st.reviewsByCard[`${id}:r`]![0]!.wall = T0;
     expect(recalled()).toEqual([]);
+  });
+
+  it('there is one conversation an evening: in your own words or a part you know, in turn', () => {
+    const st = foldProfile('p', []);
+    const first = () => itemsFor('speak', at(st), { misses: [] })[0]!;
+    expect(first()).toEqual({ kind: 'talk', talkId: TALKS[0]!.id });
+    st.exerciseLastWall[`talk/${TALKS[0]!.id}`] = T0 - 2 * DAY;
+    expect(first()).toEqual({ kind: 'talk', talkId: TALKS[1]!.id });
+    // The conversation of the first unit was heard, so that can be acted out.
+    st.exerciseLastWall[`u01/${UNITS[0]!.dialogue.id}`] = T0 - 2 * DAY;
+    expect(first()).toEqual({ kind: 'role', unitId: 'u01' });
+    st.exerciseLastWall[`u01/${UNITS[0]!.dialogue.id}-role`] = T0 - DAY;
+    expect(first().kind).toBe('talk');
+    st.exerciseLastWall[`talk/${TALKS[1]!.id}`] = T0;
+    expect(first().kind).toBe('exercise');
   });
 
   it('de/het, spelling and dictation get no practice of their own', () => {

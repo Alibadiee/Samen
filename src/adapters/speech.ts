@@ -44,6 +44,8 @@ export interface WordScore {
 
 export interface SpeechResult {
   text: string;
+  /** Everything it may have been, the likeliest first, where the recogniser says so. */
+  alternatives?: string[];
   /** Scores 0 to 100. From Azure pronunciation assessment when the service returns it, otherwise from word matching. */
   pronunciation: { accuracy: number; fluency: number | undefined; completeness: number; words: WordScore[]; source: 'azure' | 'wordMatch' } | undefined;
 }
@@ -346,10 +348,11 @@ export class WebSpeechStt implements SttAdapter {
         done = true;
         clearTimeout(timer);
         const alts = Array.from(e.results[0] ?? []);
+        const alternatives = alts.map((a) => a.transcript);
         // With an expected sentence, take the alternative closest to it (recognisers often hear learners "almost right").
         const best = opts.expected ? alts.sort((a, b) => wordMatch(opts.expected!, b.transcript).accuracy - wordMatch(opts.expected!, a.transcript).accuracy)[0] : alts[0];
         const text = best?.transcript ?? '';
-        resolve({ text, pronunciation: opts.expected ? wordMatch(opts.expected, text) : undefined });
+        resolve({ text, alternatives, pronunciation: opts.expected ? wordMatch(opts.expected, text) : undefined });
       };
       rec.onerror = (e) => {
         clearTimeout(timer);

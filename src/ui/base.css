@@ -663,3 +663,27 @@ td, th { padding: 0.4rem 0.5rem; border-bottom: 1px solid var(--line); text-alig
 .hear-buttons { position: sticky; bottom: 0; background: var(--bg); display: flex; justify-content: center; align-items: center; gap: 1rem; padding: 1rem 0 calc(1.5rem + env(safe-area-inset-bottom)); }
 .hear-buttons button { min-width: 4.5rem; min-height: 4.5rem; border-radius: 999px; font-size: 1.5rem; }
 .hear-buttons .primary { min-width: 9rem; }
+
+/* A conversation in your own words: what was said before, whose turn it is, and the way to answer. */
+.i-said { justify-self: end; align-self: flex-end; max-width: 90%; padding: 0.55rem 1rem; border-radius: 18px 18px 4px 18px; background: var(--surface-2); animation: pop 0.2s ease; }
+.i-said p { margin: 0; }
+.i-said .who { font-size: 0.85rem; color: var(--muted); margin-right: 0.3rem; }
+.i-said .better { margin-top: 0.3rem; padding-top: 0.3rem; border-top: 1px solid var(--line); }
+/* The words matter more than the picture, and the answer has to fit under them. */
+.talk .stage { aspect-ratio: auto; height: 32vh; }
+.talk .i-said .better { display: flex; flex-wrap: wrap; align-items: center; gap: 0.1rem 0.5rem; }
+.hint p { display: flex; align-items: center; gap: 0.5rem; }
+.my-turn { padding-top: 0.3rem; }
+.my-turn p { margin: 0; }
+.hint { padding: 0.6rem 0.9rem; border-radius: 14px; background: color-mix(in srgb, var(--lamp) 22%, var(--surface)); }
+.hint p + p { margin-top: 0.35rem; }
+.talk-input { scroll-margin-bottom: 7rem; display: flex; flex-wrap: wrap; gap: 0.6rem; align-items: center; }
+.talk-input input { flex: 1 1 12rem; min-width: 0; width: auto; }
+.recap { list-style: none; margin: 0; padding: 0; display: grid; gap: 0.9rem; }
+.recap li { display: flex; gap: 0.7rem; align-items: flex-start; }
+.recap li > span { display: grid; }
+.recap .mine { color: var(--muted); }
+.levels h2 { margin-top: 1.8rem; }
+@media (max-width: 700px) { .talk .stage { height: 23vh; } .talk.story h1 { font-size: 1.15rem; } .talk .says .nl { font-size: 1.2rem; } .talk .says { padding: 0.5rem 0.9rem; } }
+.talk > .stage + h1 { margin-top: 1rem; }
+.play-body.talk { padding-top: 0.5rem; }

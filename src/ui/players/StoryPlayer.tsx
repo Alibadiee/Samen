@@ -14,14 +14,14 @@ import { Questions } from './ContentViews';
 import { RolePart } from './RolePart';
 
 const XP = 5;
-const wait = (ms: number, signal: AbortSignal) =>
+export const wait = (ms: number, signal: AbortSignal) =>
   new Promise<void>((resolve) => {
     const t = setTimeout(resolve, ms);
     signal.addEventListener('abort', () => (clearTimeout(t), resolve()), { once: true });
   });
 
 /** What is being said, with the word that sounds now marked. A tail points at the speaker. */
-function Bubble({ text, en, speaker, x }: { text: string; en?: string; speaker: string; x: number }) {
+export function Bubble({ text, en, speaker, x }: { text: string; en?: string; speaker: string; x: number }) {
   const speaking = useSpeaking();
   const box = useRef<HTMLDivElement>(null);
   const line = speaking?.text === text && speaking.speaker === speaker ? speaking : null;

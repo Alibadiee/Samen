@@ -143,6 +143,12 @@ describe('the evening', () => {
     const { service, learning } = await setup();
     const p = await service.createProfile('Negar', 'tulip');
     const u = UNITS[0]!;
+    // Yesterday there was a conversation in their own words, so tonight it is a part they know.
+    const tonight = learning.tonight.bind(learning);
+    learning.tonight = async (id) => {
+      const t = await tonight(id);
+      return { ...t, st: { ...t.st, exerciseLastWall: { ...t.st.exerciseLastWall, 'talk/tk-terras': t.dayStart - 1 } } };
+    };
     await learning.attempt(p, { unitId: 'u01', exercise: { id: u.dialogue.id, skill: 'listening', tags: [] }, score: 1, errorTags: [], durationMs: 1000, evaluator: 'exact' });
     storeEvening(p, { ...newEvening(learning.today(), 60, 0, Date.now()), block: 5, ms: 44 * 60_000 });
     const ctx = ctxFor(service, learning, p);

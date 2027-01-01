@@ -4,12 +4,13 @@ import type { Exercise, GrammarPoint } from '../../content/schema';
 import type { GrammarTag } from '../../content/taxonomy';
 import { checkAnswer, goodEnough, retryHint, type CheckIssue, type Testing } from '../../learn/checker';
 import { playSound } from '../sound';
+import { sameMeaning, wordsOf } from '../../learn/talk';
 import { countAnswer, inRow, restoreRow } from '../streak';
 import { diffWords } from '../../learn/diff';
 import { Continue, Dock } from '../components/Dock';
 import { Dutch } from '../components/Dutch';
 import { Portrait } from '../street/Portrait';
-import { IssueList, PersianNote, Speak } from '../components/bits';
+import { IssueList, Listen, PersianNote, Speak } from '../components/bits';
 import { PronunciationView, SpeechInput } from '../components/SpeechInput';
 import { useApp } from '../context';
 
@@ -31,6 +32,8 @@ interface Judged {
   evaluator: ExerciseOutcome['evaluator'];
   note?: ReactNode;
   title?: string;
+  /** Nobody can mark this but the learner: shown beside an example. */
+  compare?: boolean;
   /** Right answers in a row with this one, and before it. */
   row?: number;
   rowBefore?: number;
@@ -165,8 +168,19 @@ export function ExercisePlayer({ exercise: e, grammar, level = 'A2', test = fals
         return;
       case 'shadowing':
         return;
-      default:
-        finish(judgeTyped(answerOf(), 'answers' in e ? e.answers : [], e.tags, testingOf(e)), last);
+      default: {
+        const answers = 'answers' in e ? e.answers : [];
+        const j = judgeTyped(answerOf(), answers, e.tags, testingOf(e));
+        const spoken = !test && !oneTry && (e.kind === 'speakAnswer' || (e.kind === 'dialogueComplete' && e.skill === 'speaking'));
+        if (spoken && !j.correct && !last) {
+          // Speaking is about being understood. The example shows how it sounds best.
+          const close = sameMeaning(answerOf(), answers);
+          if (close) return finish({ correct: true, score: SLIP_SCORE, issues: [], evaluator: 'rule', closest: close, title: 'Understood!', note: <>It can sound like this: <strong lang="nl">{close}</strong></> });
+          // A question about yourself has as many answers as people.
+          if (e.kind === 'speakAnswer' && wordsOf(answerOf()).length > 1) return setJudged({ correct: false, compare: true, score: 0.4, issues: [], evaluator: 'self', closest: answers[0] });
+        }
+        finish(j, last);
+      }
     }
   };
 
@@ -197,6 +211,7 @@ export function ExercisePlayer({ exercise: e, grammar, level = 'A2', test = fals
   const onKey = (ev: React.KeyboardEvent) => {
     if (ev.key === 'Enter' && !ev.shiftKey) {
       ev.preventDefault();
+      if (judged?.compare) return;
       if (judged) cont();
       else submit();
     }
@@ -205,7 +220,7 @@ export function ExercisePlayer({ exercise: e, grammar, level = 'A2', test = fals
     if (!judged) return;
     report({ score: judged.score, correct: judged.correct, errorTags: judged.correct ? [] : [...new Set(judged.issues.flatMap((i) => i.tags.slice(0, 2)))], evaluator: judged.evaluator, durationMs: elapsed(started.current), answer: judged.closest });
   };
-  const inputClass = `answer ${judged ? (judged.correct ? 'good' : 'bad') : ''}`;
+  const inputClass = `answer ${judged && !judged.compare ? (judged.correct ? 'good' : 'bad') : ''}`;
 
   const body = (() => {
     switch (e.kind) {
@@ -467,7 +482,30 @@ export function ExercisePlayer({ exercise: e, grammar, level = 'A2', test = fals
         {!test && <PersianNote text={e.fa} />}
         {hint && !judged && <p className="feedback warn">{hint}</p>}
       </div>
-      {judged ? (
+      {judged?.compare ? (
+        <Dock
+          tone="warn"
+          title="Compare it with an example"
+          coach={{ seed: e.id }}
+          actions={
+            <>
+              <button type="button" onClick={() => report({ score: 0.4, correct: false, errorTags: [], evaluator: 'self', durationMs: elapsed(started.current), answer: judged.closest })}>
+                Not yet
+              </button>
+              <button type="button" className="primary" autoFocus onClick={() => (playSound('right'), countAnswer(true), report({ score: SLIP_SCORE, correct: true, errorTags: [], evaluator: 'self', durationMs: elapsed(started.current), answer: judged.closest }))}>
+                Mine was fine
+              </button>
+            </>
+          }
+        >
+          <p>Your own answer can be different and still be right. A Dutch answer could be:</p>
+          {'answers' in e && e.answers.slice(0, 2).map((a) => (
+            <p key={a}>
+              <Listen text={a} /> <strong><Dutch text={a} /></strong>
+            </p>
+          ))}
+        </Dock>
+      ) : judged ? (
         <Dock
           coach={{ seed: e.id, row: judged.row }}
           tone={judged.correct ? 'good' : 'bad'}

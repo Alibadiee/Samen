@@ -25,6 +25,7 @@ import { Saved } from './screens/Saved';
 import { Settings } from './screens/Settings';
 import { Stories } from './screens/Stories';
 import { Street } from './screens/Street';
+import { Talks } from './screens/Talks';
 import { Trouble } from './screens/Trouble';
 import { Words } from './screens/Words';
 import { withMouths } from './cast/live';
@@ -40,7 +41,7 @@ const NAV: { route: Route; label: string; /** On a phone, where five have to fit
 
 /** Screens reached from the nav stay highlighted while you are inside them. */
 function navSection(r: Route): Route['name'] {
-  if (r.name === 'session' || r.name === 'placement' || r.name === 'stories' || r.name === 'listen') return 'home';
+  if (r.name === 'session' || r.name === 'placement' || r.name === 'stories' || r.name === 'talks' || r.name === 'listen') return 'home';
   if (r.name === 'lesson') return 'units';
   if (r.name === 'trouble' || r.name === 'saved') return 'words';
   return r.name;
@@ -89,6 +90,8 @@ function Screen({ route, signedIn }: { route: Route; signedIn: boolean }) {
       return <Saved />;
     case 'stories':
       return <Stories key={route.id} id={route.id} />;
+    case 'talks':
+      return <Talks key={route.id} id={route.id} />;
     case 'listen':
       return <ListenAlong />;
     case 'settings':
