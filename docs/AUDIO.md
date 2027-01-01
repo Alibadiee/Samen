@@ -4,8 +4,7 @@ Samen plays recordings that ship with the app (`public/audio`), made once with E
 audio, with no key and no waiting. Lines without a recording, such as free conversation with Claude, use the voice chosen in
 Settings, or the best Dutch voice the browser has.
 
-Recorded so far (2026-12-31): the first five lessons, without the extra example sentences. The rest uses the browser voice. Microsoft
-Edge offers natural online voices; Chrome usually has only older ones.
+Recorded so far (2027-01-01): units 1 to 4, which is the first 28 lessons. The rest uses the browser voice. Microsoft Edge offers natural online voices; Chrome usually has only older ones.
 
 ## What it costs
 Pay as you go, $5 minimum top-up, credits last 12 months, prices without tax (seen 2026-12-31). Once recorded, playing
@@ -32,8 +31,11 @@ has a voice that none of them has. It is all in `castVoice` in `src/content/spok
 3. `npm run audio:record -- --dry-run` shows what is missing and the price; without `--dry-run` it records. Add
    `--model turbo` for the cheaper model. Then commit `public/audio`.
 
-Native Dutch voices come from the Voice Library, which ElevenLabs does not open to its free plan through the API. Whether
-added credits lift that is not documented; if not, one month of the Starter plan does.
+`--parts u05,u06` records only those units (`phrases` and `stories` work too). Through the API, v4 took about 0.22 credit a
+character (2027-01-01). The balance in ElevenLabs can lag a few minutes behind.
+
+The voices differ in loudness, so each recording is brought to one level without encoding it again (`LEVEL` in
+`scripts/record-course.ts`).
 
 The run can be stopped and repeated: it makes only what is missing, and removes recordings no longer used.
 

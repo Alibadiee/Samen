@@ -36,7 +36,7 @@ test('tonight’s evening: new words are learned, XP is earned, and it carries o
   const board = page.getByRole('heading', { name: 'Put them together' });
   await expect(board).toBeVisible();
   for (let i = 0; i < 300 && (await board.isVisible()); i++) {
-    await doNext(page, true);
+    await doNext(page, true, 'Put them together');
     await page.waitForTimeout(60);
   }
   // A reload carries on with the next words.
