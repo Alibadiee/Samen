@@ -2,14 +2,14 @@ import { useEffect, useMemo, useRef, useState, type ReactNode } from 'react';
 import type { Exercise } from '../../content/schema';
 import { spokenLines } from '../../content/spoken';
 import type { GrammarTag } from '../../content/taxonomy';
-import { lessonSteps, partEnds, PART_STEPS, STEP_SECONDS, type Step } from '../../learn/lesson';
+import { partEnds, PART_STEPS, STEP_SECONDS, type Step } from '../../learn/lesson';
 import { PASS_SCORE } from '../../learn/readiness';
 import { ProgressBar } from '../components/bits';
 import { useApp } from '../context';
 import { Dock } from '../components/Dock';
 import { byPhone, placeOfUnit } from '../cast/places';
 import { DialogueView, GrammarView, ReadingView, RoleplayView, WritingView, type ContentOutcome } from '../players/ContentViews';
-import { readPlace, savePlace, type Inner } from '../lessonPlace';
+import { openLesson, savePlace, type Inner } from '../lessonPlace';
 import { playSound } from '../sound';
 import { useLive } from '../useService';
 import { Finish, type Miss } from '../street/Finish';
@@ -60,8 +60,7 @@ export function LessonRunner({ unitId, lessonId, evening }: { unitId: string; le
   const me = useLive((s) => s.profileState(profileId), [profileId]);
   const isTest = lessonId === 'test';
   const lesson = unit.lessons.find((l) => l.id === lessonId);
-  const steps = useMemo(() => lessonSteps(unit, lessonId), [unit, lessonId]);
-  const [place] = useState(() => readPlace(profileId, unitId, lessonId, steps.length));
+  const [{ steps, place, v }] = useState(() => openLesson(profileId, unit, lessonId));
   const [i, setI] = useState(place?.step ?? 0);
   const [scores, setScores] = useState<number[]>(place?.scores ?? []);
   /** Exercises answered wrong: they come back once after the last step. Their first answer is the one that counts. */
@@ -88,7 +87,7 @@ export function LessonRunner({ unitId, lessonId, evening }: { unitId: string; le
   /** Keep the place inside a longer step, so a phone can carry on in the middle of a text. */
   const keepInner = (inner: Inner) => {
     if (i >= steps.length) return;
-    savePlace(profileId, unitId, lessonId, { step: i, of: steps.length, scores, again, open, bonus, ms: Date.now() - start, at: Date.now(), inner });
+    savePlace(profileId, unitId, lessonId, { ...(v && { v }), step: i, of: steps.length, scores, again, open, bonus, ms: Date.now() - start, at: Date.now(), inner });
     service.nudge();
   };
   const inner = i === (place?.step ?? 0) ? place?.inner : undefined;
@@ -112,7 +111,7 @@ export function LessonRunner({ unitId, lessonId, evening }: { unitId: string; le
     const last = steps.length + back.length;
     if (at < last) {
       // Another round after the lesson was finished is not a place to come back to.
-      if (!rounds) savePlace(profileId, unitId, lessonId, { step: at, of: steps.length, scores: next, again: back, open: left, bonus: extra, ms: Date.now() - start, at: Date.now() });
+      if (!rounds) savePlace(profileId, unitId, lessonId, { ...(v && { v }), step: at, of: steps.length, scores: next, again: back, open: left, bonus: extra, ms: Date.now() - start, at: Date.now() });
       const end = partEnd(at, last);
       const coming = steps[at]?.kind ?? 'exercise';
       if (evening?.leave(end ? 'part' : 'task', STEP_SECONDS[coming] * 1000)) return evening.onLeave();

@@ -5,7 +5,7 @@ import type { GrammarTag } from '../../content/taxonomy';
 import { checkAnswer, goodEnough, retryHint, type CheckIssue, type Testing } from '../../learn/checker';
 import { playSound } from '../sound';
 import { diffWords } from '../../learn/diff';
-import { Dock } from '../components/Dock';
+import { Continue, Dock } from '../components/Dock';
 import { Dutch } from '../components/Dutch';
 import { Portrait } from '../street/Portrait';
 import { IssueList, PersianNote, Speak } from '../components/bits';
@@ -70,6 +70,7 @@ export function ExercisePlayer({ exercise: e, grammar, level = 'A2', test = fals
   const [speech, setSpeech] = useState<SpeechResult | null>(null);
   const tiles = useMemo(() => (e.kind === 'wordOrder' ? [...e.tiles].map((t, i) => ({ t, i })).sort((a, b) => (a.t + a.i).localeCompare(b.t + b.i, 'nl')) : []), [e]);
 
+  const oneTap = e.kind === 'multipleChoice' || e.kind === 'listenChoose' || e.kind === 'minimalPair';
   const typed = e.kind !== 'multipleChoice' && e.kind !== 'listenChoose' && e.kind !== 'minimalPair' && e.kind !== 'shadowing';
 
   const reported = useRef(false);
@@ -109,6 +110,28 @@ export function ExercisePlayer({ exercise: e, grammar, level = 'A2', test = fals
     }
   };
 
+  const judgePick = (i: number) => {
+    if (e.kind !== 'multipleChoice' && e.kind !== 'listenChoose' && e.kind !== 'minimalPair') return;
+    const correctIdx = e.kind === 'minimalPair' ? e.say : e.correct;
+    const ok = i === correctIdx;
+    const label = e.kind === 'minimalPair' ? e.pair[correctIdx] : e.options[correctIdx];
+    finish({ correct: ok, score: ok ? 1 : 0, issues: ok ? [] : [{ kind: 'form', tags: e.tags, message: `The answer is "${label}".` }], evaluator: 'exact', closest: label });
+  };
+  /** One tap answers. In a test nothing tells you about a slip of the finger, so there it still takes "Check". */
+  const pick = (i: number) => {
+    if (judged) return;
+    setPicked(i);
+    if (!test) judgePick(i);
+  };
+  /** The last tile of a right sentence checks it. Anything else waits for "Check", so the tiles can still be moved. */
+  const lay = (i: number) => {
+    const next = [...order, i];
+    setOrder(next);
+    if (e.kind !== 'wordOrder' || test || next.length < e.tiles.length) return;
+    const j = judgeTyped(next.map((k) => e.tiles[k]).join(' '), e.answers, e.tags, testingOf(e));
+    if (j.correct && j.score === 1) finish(j);
+  };
+
   /** `last`: show the answer, whatever is there now. */
   const submit = (last = false) => {
     switch (e.kind) {
@@ -131,13 +154,9 @@ export function ExercisePlayer({ exercise: e, grammar, level = 'A2', test = fals
       }
       case 'multipleChoice':
       case 'listenChoose':
-      case 'minimalPair': {
-        const correctIdx = e.kind === 'minimalPair' ? e.say : e.correct;
-        const ok = picked === correctIdx;
-        const label = e.kind === 'minimalPair' ? e.pair[correctIdx] : e.options[correctIdx];
-        finish({ correct: ok, score: ok ? 1 : 0, issues: ok ? [] : [{ kind: 'form', tags: e.tags, message: `The answer is "${label}".` }], evaluator: 'exact', closest: label });
+      case 'minimalPair':
+        if (picked !== null) judgePick(picked);
         return;
-      }
       case 'shadowing':
         return;
       default:
@@ -178,7 +197,7 @@ export function ExercisePlayer({ exercise: e, grammar, level = 'A2', test = fals
   };
   const cont = () => {
     if (!judged) return;
-    report({ score: judged.score, correct: judged.correct, errorTags: judged.correct ? [] : [...new Set(judged.issues.flatMap((i) => i.tags.slice(0, 2)))], evaluator: judged.evaluator, durationMs: Date.now() - started.current, answer: judged.closest });
+    report({ score: judged.score, correct: judged.correct, errorTags: judged.correct ? [] : [...new Set(judged.issues.flatMap((i) => i.tags.slice(0, 2)))], evaluator: judged.evaluator, durationMs: elapsed(started.current), answer: judged.closest });
   };
   const inputClass = `answer ${judged ? (judged.correct ? 'good' : 'bad') : ''}`;
 
@@ -227,7 +246,7 @@ export function ExercisePlayer({ exercise: e, grammar, level = 'A2', test = fals
             </div>
             <div className="tiles" aria-label="Words">
               {tiles.map(({ t, i }) => (
-                <button type="button" key={i} className={`tile ${order.includes(i) ? 'used' : ''}`} disabled={disabled || order.includes(i)} onClick={() => setOrder([...order, i])}>
+                <button type="button" key={i} className={`tile ${order.includes(i) ? 'used' : ''}`} disabled={disabled || order.includes(i)} onClick={() => lay(i)}>
                   {t}
                 </button>
               ))}
@@ -295,7 +314,7 @@ export function ExercisePlayer({ exercise: e, grammar, level = 'A2', test = fals
                   disabled={disabled}
                   className={`option ${judged ? (i === e.correct ? 'good' : picked === i ? 'bad' : '') : ''}`}
                   aria-pressed={picked === i}
-                  onClick={() => setPicked(i)}
+                  onClick={() => pick(i)}
                 >
                   {o}
                 </button>
@@ -365,7 +384,7 @@ export function ExercisePlayer({ exercise: e, grammar, level = 'A2', test = fals
             <p className="small">Focus: {e.focus}</p>
             <div className="options">
               {e.pair.map((o, i) => (
-                <button type="button" key={i} disabled={disabled} className={`option ${judged ? (i === e.say ? 'good' : picked === i ? 'bad' : '') : ''}`} aria-pressed={picked === i} onClick={() => setPicked(i)}>
+                <button type="button" key={i} disabled={disabled} className={`option ${judged ? (i === e.say ? 'good' : picked === i ? 'bad' : '') : ''}`} aria-pressed={picked === i} onClick={() => pick(i)}>
                   {o}
                 </button>
               ))}
@@ -391,14 +410,14 @@ export function ExercisePlayer({ exercise: e, grammar, level = 'A2', test = fals
     }
   })();
 
-  // Number keys pick an answer, Enter checks it.
+  // Number keys answer; in a test Enter checks the one picked.
   const choices = e.kind === 'multipleChoice' || e.kind === 'listenChoose' ? e.options.length : 0;
   useEffect(() => {
     if (!choices || disabled) return;
     const onDigit = (ev: KeyboardEvent) => {
       if (ev.ctrlKey || ev.metaKey || ev.altKey || ev.target instanceof HTMLInputElement) return;
       const n = Number(ev.key);
-      if (n >= 1 && n <= choices) setPicked(n - 1);
+      if (n >= 1 && n <= choices) pick(n - 1);
       else if (ev.key === 'Enter' && ev.target === document.body && picked !== null) {
         ev.preventDefault();
         submit();
@@ -432,7 +451,7 @@ export function ExercisePlayer({ exercise: e, grammar, level = 'A2', test = fals
 
   // The marked words already show what is missing or extra, and an answer that is mostly different needs the model, not a list.
   const wrongWords = diff?.model.filter((w) => w.changed).length ?? 0;
-  const issues = !judged ? [] : diff && wrongWords > Math.max(2, diff.model.length / 2) ? [] : showDiff ? judged.issues.filter((x) => !/ is (missing|not needed)\.$/.test(x.message)) : judged.issues;
+  const issues = !judged || oneTap ? [] : diff && wrongWords > Math.max(2, diff.model.length / 2) ? [] : showDiff ? judged.issues.filter((x) => !/ is (missing|not needed)\.$/.test(x.message)) : judged.issues;
 
   return (
     <div className="card play" onKeyDown={e.kind === 'wordOrder' || e.kind === 'multipleChoice' ? onKey : undefined}>
@@ -458,9 +477,7 @@ export function ExercisePlayer({ exercise: e, grammar, level = 'A2', test = fals
                   {asking ? 'Asking Claude…' : 'Ask Claude to mark it'}
                 </button>
               )}
-              <button type="button" className="primary" onClick={cont} autoFocus>
-                Continue
-              </button>
+              <Continue auto={judged.correct && judged.score === 1 && judged.evaluator !== 'self' && !judged.note} onPress={cont} />
             </>
           }
         >
@@ -478,7 +495,7 @@ export function ExercisePlayer({ exercise: e, grammar, level = 'A2', test = fals
           <IssueList issues={issues} />
         </Dock>
       ) : (
-        e.kind !== 'shadowing' && (
+        e.kind !== 'shadowing' && (test || !oneTap) && (
           <Dock
             {...(tried && { tone: 'warn' as const, title: 'Not yet. Try once more.' })}
             actions={

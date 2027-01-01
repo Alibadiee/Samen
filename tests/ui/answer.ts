@@ -18,6 +18,8 @@ export function answer(e: Exercise, right: boolean, scope = screen as Pick<typeo
         if (!btn) throw new Error(`No tile for ${t}`);
         fireEvent.click(btn);
       }
+      // The last tile of a right sentence checks it.
+      if (!scope.queryByText('Check')) return;
       // A reversed order can be right for a two-word palindrome; the content never has one.
       break;
     }
@@ -25,10 +27,13 @@ export function answer(e: Exercise, right: boolean, scope = screen as Pick<typeo
     case 'listenChoose': {
       const idx = right ? e.correct : (e.correct + 1) % e.options.length;
       fireEvent.click(scope.getAllByRole('radio')[idx]!);
+      // One tap answers; only a test still has "Check".
+      if (!scope.queryByText('Check')) return;
       break;
     }
     case 'minimalPair':
       fireEvent.click(scope.getByText(e.pair[right ? e.say : ((1 - e.say) as 0 | 1)]));
+      if (!scope.queryByText('Check')) return;
       break;
     case 'shadowing':
       fireEvent.click(scope.getByText(right ? 'OK' : 'Hard'));

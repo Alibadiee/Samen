@@ -1,6 +1,7 @@
 import { useState } from 'react';
 import type { SettingField } from '../../core/events';
 import { useApp } from '../context';
+import { goesOn, setGoesOn } from '../goOn';
 import { playSound, setSounds, soundsOn } from '../sound';
 import { useLive } from '../useService';
 import { AccountPanel } from './AccountPanel';
@@ -14,6 +15,7 @@ function ProfileSettings() {
   const st = useLive((s) => s.profileState(profileId), [profileId]);
   const [err, setErr] = useState<string | null>(null);
   const [sounds, setSoundsState] = useState(soundsOn);
+  const [goOn, setGoOn] = useState(goesOn);
   const [name, setName] = useState<string | null>(null);
   if (!st) return null;
   const change = async (field: SettingField, value: unknown) => {
@@ -55,6 +57,17 @@ function ProfileSettings() {
           }}
         />{' '}
         Sounds on this device
+      </label>
+      <label className="row">
+        <input
+          type="checkbox"
+          checked={goOn}
+          onChange={(e) => {
+            setGoesOn(e.target.checked);
+            setGoOn(e.target.checked);
+          }}
+        />{' '}
+        Go on by itself after a right answer, on this device
       </label>
       <button type="button" onClick={() => go({ name: 'placement' })}>
         Retake the placement test

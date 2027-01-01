@@ -84,7 +84,6 @@ describe('a little story', () => {
     fireEvent.click(screen.getByText('Answer questions'));
     for (const q of story.questions) {
       fireEvent.click(screen.getByRole('radio', { name: q.options[q.correct]! }));
-      fireEvent.click(screen.getByText('Check'));
       fireEvent.click(screen.getByText('Continue'));
     }
     expect(screen.getByText(story.tips[0]!.nl)).toBeTruthy();

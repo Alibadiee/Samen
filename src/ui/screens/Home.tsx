@@ -7,7 +7,7 @@ import { BACKLOG, newEvening, outline, resize, tenMore, totalMinutes } from '../
 import { currentLesson, decorations, houses, weekEvenings, weekGoal } from '../../learn/street';
 import { ProgressBar } from '../components/bits';
 import { HomeScreenTip } from '../components/HomeScreenTip';
-import { loadEvening, readPlace, storeEvening, takeOwed } from '../lessonPlace';
+import { loadEvening, openLesson, storeEvening, takeOwed } from '../lessonPlace';
 import { useApp } from '../context';
 import { House, isWinter, Rider, riderLook, Scene, timeOfDay, Tree } from '../street/Scene';
 import { Week } from '../street/Week';
@@ -17,7 +17,6 @@ import { useLive } from '../useService';
 import { ConflictCenter } from './ConflictCenter';
 import { nextStory } from '../watched';
 import { StoryPicture } from './Stories';
-import { lessonSteps } from '../../learn/lesson';
 import { savedLabel, statusLabel } from './SyncSettings';
 
 const NUMBER = ['No', 'One', 'Two', 'Three', 'Four', 'Five', 'Six', 'Seven'];
@@ -79,8 +78,9 @@ export function Home() {
   const evenings = weekEvenings(learners, today);
   const target = weekGoal(learners.length);
   const winter = isWinter(now);
-  const steps = lesson ? lessonSteps(lesson.unit, lesson.lesson.id).length : 0;
-  const place = lesson ? readPlace(profileId, lesson.unit.id, lesson.lesson.id, steps) : null;
+  const begun = lesson ? openLesson(profileId, lesson.unit, lesson.lesson.id) : null;
+  const place = begun?.place;
+  const steps = begun?.steps.length ?? 0;
 
   const { work, parts } = plan;
   const ride = [

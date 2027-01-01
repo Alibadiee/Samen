@@ -3,10 +3,9 @@ import { localDay } from '../../core/days';
 import { lessonKey } from '../../learn/planner';
 import { decorations, houses, HOUSES_PER_STREET, NEIGHBOURHOODS, tulips, type HouseState } from '../../learn/street';
 import { profileStreak, type ProfileState } from '../../core/fold';
-import { readPlace } from '../lessonPlace';
+import { openLesson } from '../lessonPlace';
 import { useApp } from '../context';
 import { Garden, House, isWinter, Rider, riderLook, Scene } from '../street/Scene';
-import { lessonSteps } from '../../learn/lesson';
 import { useLive } from '../useService';
 
 const W = 1240;
@@ -161,7 +160,7 @@ function UnitPanel({ h, me }: { h: HouseState; me: ProfileState }) {
         {u.lessons.map((l, i) => {
           const done = !!me.lessons[lessonKey(u.id, l.id)];
           const half = h.windows[i] === 'half';
-          const place = readPlace(profileId, u.id, l.id, lessonSteps(u, l.id).length);
+          const place = openLesson(profileId, u, l.id).place;
           return (
             <li key={l.id}>
               <button type="button" className={`option lesson${done ? (half ? ' done half' : ' done') : ''}${next?.id === l.id && h.built ? ' next' : ''}`} onClick={() => go({ name: 'lesson', unitId: u.id, lessonId: l.id })}>

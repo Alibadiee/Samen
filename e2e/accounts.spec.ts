@@ -215,7 +215,6 @@ test('back, reload and the phone all keep your place, without a code', async ({ 
   await a.page.getByRole('button', { name: 'Show the text' }).click();
   await a.page.getByRole('button', { name: 'Answer questions' }).click();
   await a.page.getByRole('radio').first().click();
-  await a.page.getByRole('button', { name: 'Check' }).click();
   await a.page.getByRole('button', { name: 'Continue' }).click();
   await expect(a.page.getByText('Question 2 of 4')).toBeVisible();
   await a.page.reload();
