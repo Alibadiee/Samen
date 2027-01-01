@@ -1,36 +1,46 @@
+import { REAL } from '../../content/real';
 import { SOUNDS } from '../../content/sounds';
-import { soundKey } from '../../learn/sounds';
+import { earsById, soundKey } from '../../learn/sounds';
 import { useApp } from '../context';
-import { SoundPlayer } from '../players/SoundPlayer';
+import { EarsPlayer } from '../players/EarsPlayer';
 import { useLive } from '../useService';
 
-/** All the hard sounds. */
+/** For the ears: the hard sounds, and Dutch as people say it. */
 export function Sounds({ id }: { id?: string }) {
   const { go, profileId } = useApp();
   const st = useLive((s) => s.profileState(profileId), [profileId]);
-  const sound = SOUNDS.find((s) => s.id === id);
+  const lesson = id ? earsById(id) : undefined;
   const all = () => go({ name: 'sounds' });
-  if (sound)
+  if (lesson)
     return (
       <section className="stack runner">
-        <SoundPlayer sound={sound} onClose={all} onDone={all} />
+        <EarsPlayer lesson={lesson} onClose={all} onDone={all} />
       </section>
     );
   return (
     <section className="wide levels">
-      <h1>Hard sounds</h1>
-      <p className="lead">Dutch has sounds that Persian and English don’t. First hear the difference, in many voices, and then say it. Two minutes each.</p>
-      <ul className="gym-list">
-        {SOUNDS.map((s) => (
-          <li key={s.id}>
-            <button type="button" onClick={() => go({ name: 'sounds', id: s.id })}>
-              <strong>{s.title}</strong>
-              <span className="muted small">{s.level}</span>
-              {st?.exerciseLastWall[soundKey(s.id)] !== undefined && <span className="badge good">Done</span>}
-            </button>
-          </li>
-        ))}
-      </ul>
+      <h1>Train your ears</h1>
+      <p className="lead">Two minutes each: first hear it, in many voices, and then say it.</p>
+      {[
+        { title: 'Hard sounds', about: 'Dutch has sounds that Persian and English don’t.', rows: SOUNDS.map((s) => ({ id: s.id, title: s.title, sub: s.level })) },
+        { title: 'Real Dutch', about: 'What people really say: words that shrink, and little words that no book explains.', rows: REAL.map((r) => ({ id: r.id, title: r.title, sub: r.lines[0]!.nl.replaceAll('*', '') })) },
+      ].map((part) => (
+        <div key={part.title}>
+          <h2>{part.title}</h2>
+          <p className="muted">{part.about}</p>
+          <ul className="gym-list">
+            {part.rows.map((s) => (
+              <li key={s.id}>
+                <button type="button" onClick={() => go({ name: 'sounds', id: s.id })}>
+                  <strong>{s.title}</strong>
+                  <span className="muted small">{s.sub}</span>
+                  {st?.exerciseLastWall[soundKey(s.id)] !== undefined && <span className="badge good">Done</span>}
+                </button>
+              </li>
+            ))}
+          </ul>
+        </div>
+      ))}
     </section>
   );
 }

@@ -19,7 +19,7 @@ import { useLive } from '../useService';
 import { ConflictCenter } from './ConflictCenter';
 import { CHAPTERS, BOOK } from '../../content/book';
 import { chapterTonight, nextChapter } from '../../learn/chapters';
-import { soundFor } from '../../learn/sounds';
+import { earsFor } from '../../learn/sounds';
 import { SOUNDS } from '../../content/sounds';
 import { ladderFor } from '../../learn/gym';
 import { talkFor } from '../../learn/talk';
@@ -101,7 +101,7 @@ export function Home() {
   const { work, parts } = plan;
   const level = lesson?.unit.level ?? 'B1';
   const ladder = ladderFor(state, level, tonight.weak)!;
-  const sound = soundFor(state) ?? SOUNDS[0]!;
+  const sound = earsFor(state, level) ?? SOUNDS[0]!;
   const bookmark = nextChapter(state);
   const reading = length >= LONG_FROM && chapterTonight(tonight);
   const talk = plan.talk ?? talkFor(state, level)!;
@@ -361,16 +361,16 @@ export function Home() {
           </div>
           <div className="card">
             <MouthPicture />
-            <h2>Hard sounds</h2>
+            <h2>Train your ears</h2>
             <p>
-              <strong lang="nl">{sound.title}</strong>. Hear the difference in many voices, then say it.
+              <strong lang="nl">{sound.title}</strong>. {'lines' in sound ? 'What people really say, and what it means.' : 'Hear the difference in many voices, then say it.'}
             </p>
             <div className="row">
               <button type="button" className="say" onClick={() => go({ name: 'sounds', id: sound.id })}>
                 Train my ears
               </button>
               <button type="button" className="ghost" onClick={() => go({ name: 'sounds' })}>
-                All sounds
+                All of them
               </button>
             </div>
           </div>

@@ -1,23 +1,12 @@
-import { useEffect, useMemo, useRef, useState } from 'react';
+import { useMemo, useRef, useState } from 'react';
 import { bare, rounds, toSay, type Sound } from '../../content/sounds';
 import { SOUND_UNIT } from '../../learn/sounds';
 import { Listen, PersianNote, ProgressBar } from '../components/bits';
 import { Continue, Dock } from '../components/Dock';
 import { useApp } from '../context';
+import { Marked, SayAfter } from './SayAfter';
 import { playSound } from '../sound';
 import { countAnswer } from '../streak';
-
-/** A word with the letters of its sound marked. */
-export function Marked({ word }: { word: string }) {
-  return (
-    <span lang="nl">
-      {word.split(/(\*[^*]+\*)/).map((p, i) => (p.startsWith('*') ? <b key={i} className="verb">{p.slice(1, -1)}</b> : <span key={i}>{p}</span>))}
-    </span>
-  );
-}
-
-/** Time to say a word after the voice. */
-const TURN_MS = 1800;
 
 /** One hard sound: how to make it, hearing it in many words and voices, and saying it after the voice. */
 export function SoundPlayer({ sound, inEvening = false, onClose, onDone }: { sound: Sound; inEvening?: boolean; onClose: () => void; /** With the XP it earned. */ onDone: (xp: number) => void }) {
@@ -29,10 +18,7 @@ export function SoundPlayer({ sound, inEvening = false, onClose, onDone }: { sou
   const [at, setAt] = useState(-1);
   const [picked, setPicked] = useState<number | null>(null);
   const [right, setRight] = useState(0);
-  const [turn, setTurn] = useState<{ i: number; you: boolean } | null>(null);
-  const [said, setSaid] = useState(false);
   const round = quiz[at];
-  const saying = at >= quiz.length;
 
   const hear = (word: string) => adapters.tts.speak(bare(word)).catch(() => {});
   const ahead = (to: number) => {
@@ -50,28 +36,6 @@ export function SoundPlayer({ sound, inEvening = false, onClose, onDone }: { sou
     else void hear(round!.word);
   };
 
-  const live = useRef(true);
-  useEffect(() => {
-    live.current = true;
-    return () => {
-      live.current = false;
-      adapters.tts.stop();
-    };
-  }, [adapters.tts]);
-  const repeat = async () => {
-    for (const [i, w] of say.entries()) {
-      if (!live.current) return;
-      setTurn({ i, you: false });
-      await hear(w);
-      if (!live.current) return;
-      setTurn({ i, you: true });
-      await new Promise((r) => setTimeout(r, TURN_MS));
-    }
-    if (!live.current) return;
-    setTurn(null);
-    setSaid(true);
-  };
-
   const saved = useRef(false);
   const xp = 4 + Math.round(right / 2);
   const finish = () => {
@@ -85,16 +49,18 @@ export function SoundPlayer({ sound, inEvening = false, onClose, onDone }: { sou
     onDone(xp);
   };
 
-  return (
-    <>
-      {!inEvening && (
+  const top = !inEvening && (
         <div className="runner-top">
           <button type="button" onClick={onClose}>
             Stop
           </button>
           <ProgressBar value={(at + 1) / (quiz.length + 1)} label="Sound" />
         </div>
-      )}
+      );
+  if (at >= quiz.length) return <SayAfter title={sound.title} sub={sound.level} lines={say} last={inEvening ? 'Carry on' : 'Finish'} onDone={finish} top={top} />;
+  return (
+    <>
+      {top}
       <div className="card play">
         <div className="play-body stack sound-play">
           <h1>
@@ -140,20 +106,6 @@ export function SoundPlayer({ sound, inEvening = false, onClose, onDone }: { sou
               </div>
             </div>
           )}
-          {saying && (
-            <div className="stack">
-              <p>{said ? 'Once more, or go on.' : 'Now you: hear the word, and say it right after the voice. It goes on by itself, and nobody marks it.'}</p>
-              <ol className="ladder">
-                {say.map((w, i) => (
-                  <li key={w} className={turn?.i === i ? 'now' : undefined}>
-                    <Listen text={bare(w)} />
-                    <Marked word={w} />
-                    {turn?.i === i && <span className="badge">{turn.you ? 'Your turn' : 'Listen'}</span>}
-                  </li>
-                ))}
-              </ol>
-            </div>
-          )}
         </div>
         {at < 0 ? (
           <Dock
@@ -178,21 +130,7 @@ export function SoundPlayer({ sound, inEvening = false, onClose, onDone }: { sou
               {picked !== round.group && <p>{sound.groups[round.group]!.how}</p>}
             </Dock>
           )
-        ) : (
-          <Dock
-            actions={
-              <>
-                <button type="button" className={said ? undefined : 'say'} disabled={turn !== null} onClick={() => void repeat()}>
-                  {said ? 'Once more' : 'Say them with me'}
-                </button>
-                <button type="button" className={said ? 'primary' : 'ghost'} onClick={finish}>
-                  {inEvening ? 'Carry on' : 'Finish'}
-                </button>
-              </>
-            }
-          >
-          </Dock>
-        )}
+        ) : null}
       </div>
     </>
   );

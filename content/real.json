@@ -1,0 +1,758 @@
+[
+ {
+  "id": "het-hem-haar",
+  "title": "'t, 'm, 'r",
+  "level": "A1.2",
+  "why": "In a sentence nobody says het, hem or haar in full. Only a small 't, 'm or 'r is left, stuck to the word before it.",
+  "fa": "در حرف زدن، het و hem و haar کوتاه می‌شوند و به کلمه‌ی قبلی می‌چسبند: «ت»، «م»، «ر».",
+  "lines": [
+   {
+    "nl": "Ik heb *'t* gezien.",
+    "full": "Ik heb het gezien.",
+    "en": "I have seen it.",
+    "wrong": [
+     "I have to see it.",
+     "I have seen her."
+    ]
+   },
+   {
+    "nl": "Ken je *'m*?",
+    "full": "Ken je hem?",
+    "en": "Do you know him?",
+    "wrong": [
+     "Do you know me?",
+     "Can you do it?"
+    ]
+   },
+   {
+    "nl": "Ik bel *'r* morgen.",
+    "full": "Ik bel haar morgen.",
+    "en": "I’ll call her tomorrow.",
+    "wrong": [
+     "I’ll call him tomorrow.",
+     "I’ll call there tomorrow."
+    ]
+   },
+   {
+    "nl": "Heb je *'t* koud?",
+    "full": "Heb je het koud?",
+    "en": "Are you cold?",
+    "wrong": [
+     "Do you have a cold drink?",
+     "Is it cold outside?"
+    ]
+   },
+   {
+    "nl": "Ik heb *'m* in mijn tas.",
+    "full": "Ik heb hem in mijn tas.",
+    "en": "It’s in my bag.",
+    "wrong": [
+     "It’s in his bag.",
+     "I have a bag for him."
+    ]
+   },
+   {
+    "nl": "Zeg *'t* maar!",
+    "full": "Zeg het maar!",
+    "en": "Tell me, what would you like?",
+    "wrong": [
+     "Don’t say it!",
+     "Did you say something?"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "mijn-zijn",
+  "title": "m'n, z'n, d'r",
+  "level": "A1.2",
+  "why": "My, his and her get a short vowel, like the e in the English word the: m'n, z'n, d'r. In a message you see them written like this too.",
+  "fa": "mijn و zijn و haar در حرف زدن می‌شوند «مِن»، «زِن»، «دِر».",
+  "lines": [
+   {
+    "nl": "Dat is *m'n* broer.",
+    "full": "Dat is mijn broer.",
+    "en": "That is my brother.",
+    "wrong": [
+     "That is a man.",
+     "That is his brother."
+    ]
+   },
+   {
+    "nl": "Hij is *z'n* sleutels kwijt.",
+    "full": "Hij is zijn sleutels kwijt.",
+    "en": "He has lost his keys.",
+    "wrong": [
+     "He has found his keys.",
+     "He has lost my keys."
+    ]
+   },
+   {
+    "nl": "Ze is met *d'r* moeder.",
+    "full": "Ze is met haar moeder.",
+    "en": "She is with her mother.",
+    "wrong": [
+     "She is there with a mother.",
+     "She is a mother."
+    ]
+   },
+   {
+    "nl": "Waar is *m'n* jas?",
+    "full": "Waar is mijn jas?",
+    "en": "Where is my coat?",
+    "wrong": [
+     "Where is his coat?",
+     "Where is the man’s coat?"
+    ]
+   },
+   {
+    "nl": "Ze belt *d'r* zus.",
+    "full": "Ze belt haar zus.",
+    "en": "She is calling her sister.",
+    "wrong": [
+     "Her sister is calling.",
+     "She is calling my sister."
+    ]
+   },
+   {
+    "nl": "Hij is op *z'n* werk.",
+    "full": "Hij is op zijn werk.",
+    "en": "He is at work.",
+    "wrong": [
+     "He is looking for work.",
+     "He likes his work."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "dats",
+  "title": "Da's, 't is",
+  "level": "A1.2",
+  "why": "Dat is becomes da's, and het is becomes 't is. You hear them many times a day.",
+  "fa": "«dat is» می‌شود «داس» و «het is» می‌شود «تیس».",
+  "lines": [
+   {
+    "nl": "*Da's* goed.",
+    "full": "Dat is goed.",
+    "en": "That’s fine.",
+    "wrong": [
+     "It’s too good.",
+     "That was good."
+    ]
+   },
+   {
+    "nl": "*Da's* jammer!",
+    "full": "Dat is jammer!",
+    "en": "That’s a pity!",
+    "wrong": [
+     "That’s great!",
+     "That’s far!"
+    ]
+   },
+   {
+    "nl": "*'t Is* al laat.",
+    "full": "Het is al laat.",
+    "en": "It’s late already.",
+    "wrong": [
+     "It’s never too late.",
+     "He is late again."
+    ]
+   },
+   {
+    "nl": "*Da's* niet nodig.",
+    "full": "Dat is niet nodig.",
+    "en": "You don’t have to.",
+    "wrong": [
+     "That is not new.",
+     "That is not right."
+    ]
+   },
+   {
+    "nl": "*'t Maakt* niet uit.",
+    "full": "Het maakt niet uit.",
+    "en": "It doesn’t matter.",
+    "wrong": [
+     "It doesn’t work.",
+     "It isn’t finished."
+    ]
+   },
+   {
+    "nl": "*Da's* waar.",
+    "full": "Dat is waar.",
+    "en": "That’s true.",
+    "wrong": [
+     "Where is that?",
+     "That was him."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "even",
+  "title": "even, effe",
+  "level": "A1.2",
+  "why": "Even makes something small and quick, so it sounds friendly. Without it, a request can sound like an order. In fast speech it is effe.",
+  "fa": "«even» یعنی «یه لحظه، یه کوچولو». درخواست را نرم و دوستانه می‌کند. در حرف زدن تند: «اِفه».",
+  "lines": [
+   {
+    "nl": "Wacht *even*.",
+    "full": "Wacht een moment.",
+    "en": "Hold on a second.",
+    "wrong": [
+     "Wait until the evening.",
+     "Keep waiting."
+    ]
+   },
+   {
+    "nl": "Ik ga *even* naar de winkel.",
+    "full": "Ik ga kort naar de winkel.",
+    "en": "I’m just popping to the shop.",
+    "wrong": [
+     "I even go to the shop.",
+     "I go to the shop every evening."
+    ]
+   },
+   {
+    "nl": "Kun je me *even* helpen?",
+    "full": "Kun je me kort helpen?",
+    "en": "Could you help me for a second?",
+    "wrong": [
+     "Can you help me this evening?",
+     "Can you never help me?"
+    ]
+   },
+   {
+    "nl": "Mag ik *even* langs?",
+    "full": "Mag ik erlangs?",
+    "en": "May I get past?",
+    "wrong": [
+     "May I visit you tonight?",
+     "May I stay longer?"
+    ]
+   },
+   {
+    "nl": "Ik kijk *effe* in mijn agenda.",
+    "full": "Ik kijk kort in mijn agenda.",
+    "en": "Let me check my calendar.",
+    "wrong": [
+     "My calendar is full.",
+     "I look at my calendar every day."
+    ]
+   },
+   {
+    "nl": "We moeten *even* praten.",
+    "full": "We moeten kort praten.",
+    "en": "We need to have a little talk.",
+    "wrong": [
+     "We must talk equally.",
+     "We have to stop talking."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "maar",
+  "title": "maar, as a friendly push",
+  "level": "A2.1",
+  "why": "At the start of a part, maar means but. In the middle of an invitation it means: go ahead, feel free.",
+  "fa": "وسط جمله‌ی دعوت، «maar» معنی «ولی» نمی‌دهد. یعنی «بفرما، راحت باش».",
+  "lines": [
+   {
+    "nl": "Kom *maar* binnen.",
+    "full": "Je mag binnenkomen.",
+    "en": "Come on in.",
+    "wrong": [
+     "But come inside.",
+     "You can’t come in."
+    ]
+   },
+   {
+    "nl": "Ga *maar* zitten.",
+    "full": "Je mag gaan zitten.",
+    "en": "Please, have a seat.",
+    "wrong": [
+     "But you are sitting.",
+     "Only sit there."
+    ]
+   },
+   {
+    "nl": "Doe *maar* een koffie.",
+    "full": "Een koffie, graag.",
+    "en": "I’ll have a coffee, please.",
+    "wrong": [
+     "But do you drink coffee?",
+     "Only make coffee."
+    ]
+   },
+   {
+    "nl": "Laat *maar*.",
+    "full": "Het hoeft niet meer.",
+    "en": "Never mind.",
+    "wrong": [
+     "Let me do it.",
+     "But it’s late."
+    ]
+   },
+   {
+    "nl": "Bel *maar* als je er bent.",
+    "full": "Je kunt bellen als je er bent.",
+    "en": "Just call when you’re there.",
+    "wrong": [
+     "But call me now.",
+     "Only call if it’s important."
+    ]
+   },
+   {
+    "nl": "Ik heb *maar* tien euro.",
+    "full": "Ik heb niet meer dan tien euro.",
+    "en": "I only have ten euros.",
+    "wrong": [
+     "But I have ten euros.",
+     "I have more than ten euros."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "hoor",
+  "title": "hoor",
+  "level": "A2.1",
+  "why": "At the end, hoor has nothing to do with hearing. It makes a sentence kind and sure: don’t worry, really.",
+  "fa": "«hoor» در آخر جمله ربطی به شنیدن ندارد. یعنی «خیالت راحت» یا «واقعاً می‌گم».",
+  "lines": [
+   {
+    "nl": "Geen probleem, *hoor*.",
+    "full": "Echt geen probleem.",
+    "en": "No problem at all.",
+    "wrong": [
+     "I can’t hear the problem.",
+     "Did you hear about the problem?"
+    ]
+   },
+   {
+    "nl": "Ja *hoor*, dat kan.",
+    "full": "Ja, natuurlijk kan dat.",
+    "en": "Sure, that’s possible.",
+    "wrong": [
+     "Yes, I heard that.",
+     "Can you hear me?"
+    ]
+   },
+   {
+    "nl": "Nee *hoor*, het is niet duur.",
+    "full": "Nee, het is echt niet duur.",
+    "en": "No, really, it isn’t expensive.",
+    "wrong": [
+     "No, I hear it’s expensive.",
+     "No, that is too expensive."
+    ]
+   },
+   {
+    "nl": "Dag *hoor*!",
+    "full": "Dag!",
+    "en": "Bye now!",
+    "wrong": [
+     "Listen, a day!",
+     "Good day, can you hear me?"
+    ]
+   },
+   {
+    "nl": "Rustig aan, *hoor*.",
+    "full": "Doe maar rustig.",
+    "en": "Take your time, don’t rush.",
+    "wrong": [
+     "It’s quiet, listen.",
+     "Be quiet!"
+    ]
+   },
+   {
+    "nl": "Niet vergeten, *hoor*!",
+    "full": "Vergeet het niet!",
+    "en": "Don’t forget, OK?",
+    "wrong": [
+     "I haven’t heard it.",
+     "I have forgotten it."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "toch",
+  "title": "toch",
+  "level": "A2.1",
+  "why": "At the end, toch asks: am I right? In the middle it means: still, after all.",
+  "fa": "آخر جمله: «مگه نه؟». وسط جمله: «با این حال، بالاخره».",
+  "lines": [
+   {
+    "nl": "Jij komt ook, *toch*?",
+    "full": "Jij komt ook, hè?",
+    "en": "You’re coming too, right?",
+    "wrong": [
+     "You’re coming, but still not.",
+     "Are you coming or not coming?"
+    ]
+   },
+   {
+    "nl": "We gaan *toch* niet.",
+    "full": "We hebben ons bedacht: we gaan niet.",
+    "en": "We’re not going after all.",
+    "wrong": [
+     "We’re not going, right?",
+     "We never go."
+    ]
+   },
+   {
+    "nl": "Ik heb het *toch* gedaan.",
+    "full": "Ik heb het gedaan, al was het lastig.",
+    "en": "I did it anyway.",
+    "wrong": [
+     "I have done it, right?",
+     "I didn’t do it."
+    ]
+   },
+   {
+    "nl": "Dat weet je *toch*!",
+    "full": "Dat weet je al!",
+    "en": "You know that!",
+    "wrong": [
+     "Do you know that?",
+     "You don’t know that."
+    ]
+   },
+   {
+    "nl": "Het is *toch* vandaag?",
+    "full": "Het is vandaag, hè?",
+    "en": "It’s today, isn’t it?",
+    "wrong": [
+     "It’s today after all.",
+     "It isn’t today."
+    ]
+   },
+   {
+    "nl": "Kom *toch* mee!",
+    "full": "Kom alsjeblieft mee!",
+    "en": "Oh, do come along!",
+    "wrong": [
+     "You came along, right?",
+     "Don’t come along."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "wel",
+  "title": "wel",
+  "level": "A2.1",
+  "why": "Wel is the opposite of niet. It can also mean: quite, or: it will be fine.",
+  "fa": "«wel» برعکسِ «niet» است: «چرا، هست». گاهی هم یعنی «نسبتاً» یا «نگران نباش، درست می‌شه».",
+  "lines": [
+   {
+    "nl": "Ik kan *wel*, maar hij niet.",
+    "full": "Ik kan, maar hij kan niet.",
+    "en": "I can, but he can’t.",
+    "wrong": [
+     "I can’t, and he can’t.",
+     "I can do it well."
+    ]
+   },
+   {
+    "nl": "Dat is *wel* goed zo.",
+    "full": "Dat is genoeg.",
+    "en": "That’s fine like this.",
+    "wrong": [
+     "That is a well.",
+     "That isn’t good."
+    ]
+   },
+   {
+    "nl": "Het komt *wel* goed.",
+    "full": "Maak je geen zorgen.",
+    "en": "It’ll be all right.",
+    "wrong": [
+     "It came too late.",
+     "He is coming, good."
+    ]
+   },
+   {
+    "nl": "Ik vind het *wel* leuk.",
+    "full": "Ik vind het best leuk.",
+    "en": "I quite like it.",
+    "wrong": [
+     "I don’t like it.",
+     "I like it very, very much."
+    ]
+   },
+   {
+    "nl": "Je bent *wel* laat.",
+    "full": "Je bent nogal laat.",
+    "en": "You are rather late.",
+    "wrong": [
+     "You are on time.",
+     "You aren’t late."
+    ]
+   },
+   {
+    "nl": "Jawel, dat heb ik *wel* gezegd.",
+    "full": "Dat heb ik echt gezegd.",
+    "en": "Yes I did, I did say that.",
+    "wrong": [
+     "I said that well.",
+     "I never said that."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "he",
+  "title": "hè, hè hè, hé",
+  "level": "A2.1",
+  "why": "Hè? at the end means: don’t you think? Hè hè is a sigh: finally. Hé! calls someone.",
+  "fa": "«hè» آخر جمله: «نه؟». «hè hè»: آخیش، بالاخره. «hé!»: آهای!",
+  "lines": [
+   {
+    "nl": "Lekker weer, *hè*?",
+    "full": "Het is lekker weer, vind je niet?",
+    "en": "Nice weather, isn’t it?",
+    "wrong": [
+     "What is the weather like?",
+     "The weather isn’t nice."
+    ]
+   },
+   {
+    "nl": "*Hè hè*, we zijn er!",
+    "full": "Eindelijk, we zijn er!",
+    "en": "Phew, we’re here at last!",
+    "wrong": [
+     "Ha ha, we are here!",
+     "Hey, are we there?"
+    ]
+   },
+   {
+    "nl": "*Hé*, hoe gaat het?",
+    "full": "Hoi, hoe gaat het?",
+    "en": "Hey, how are you?",
+    "wrong": [
+     "He is fine.",
+     "How did it go with him?"
+    ]
+   },
+   {
+    "nl": "Dat is duur, *hè*!",
+    "full": "Dat is duur, vind je niet?",
+    "en": "That’s expensive, isn’t it!",
+    "wrong": [
+     "How expensive is that?",
+     "He is expensive."
+    ]
+   },
+   {
+    "nl": "*Hè*, wat jammer.",
+    "full": "Ach, wat jammer.",
+    "en": "Oh, what a pity.",
+    "wrong": [
+     "What is a pity?",
+     "Hey, how nice."
+    ]
+   },
+   {
+    "nl": "Je bent moe, *hè*?",
+    "full": "Je bent moe, zie ik.",
+    "en": "You’re tired, aren’t you?",
+    "wrong": [
+     "Why are you tired?",
+     "He is tired."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "nou",
+  "title": "nou, nou ja",
+  "level": "A2.1",
+  "why": "Nou is a small now, but mostly it starts a sentence, like well. Nou ja means: oh well, never mind.",
+  "fa": "«nou» بیشتر یعنی «خب». «nou ja» یعنی «خب حالا، بی‌خیال». «nou en of!» یعنی «چه جور هم!».",
+  "lines": [
+   {
+    "nl": "*Nou*, ik weet het niet.",
+    "full": "Tja, ik weet het niet.",
+    "en": "Well, I don’t know.",
+    "wrong": [
+     "Now I know it.",
+     "No, I know that."
+    ]
+   },
+   {
+    "nl": "*Nou ja*, morgen dan.",
+    "full": "Goed, dan morgen.",
+    "en": "Oh well, tomorrow then.",
+    "wrong": [
+     "Yes, now!",
+     "No, yes, tomorrow is fine."
+    ]
+   },
+   {
+    "nl": "Kom *nou*!",
+    "full": "Kom toch, schiet op!",
+    "en": "Come on!",
+    "wrong": [
+     "Come at nine!",
+     "I am coming now."
+    ]
+   },
+   {
+    "nl": "*Nou en?*",
+    "full": "Wat maakt dat uit?",
+    "en": "So what?",
+    "wrong": [
+     "And now?",
+     "How many?"
+    ]
+   },
+   {
+    "nl": "Wat is er *nou*?",
+    "full": "Wat is er toch?",
+    "en": "What is it now?",
+    "wrong": [
+     "What time is it?",
+     "What is new?"
+    ]
+   },
+   {
+    "nl": "*Nou*, tot morgen!",
+    "full": "Goed, tot morgen!",
+    "en": "Right, see you tomorrow!",
+    "wrong": [
+     "Not until tomorrow!",
+     "It is tomorrow already!"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "eens",
+  "title": "eens, een keer",
+  "level": "A2.2",
+  "why": "Eens, in speech often just 's, makes a plan loose: some time, no hurry.",
+  "fa": "«eens» که گاهی فقط «اِس» شنیده می‌شود، یعنی «یه وقتی، بدون عجله».",
+  "lines": [
+   {
+    "nl": "Kom *eens* langs!",
+    "full": "Kom een keer op bezoek.",
+    "en": "Come by some time!",
+    "wrong": [
+     "Come by at one o’clock!",
+     "You came by once."
+    ]
+   },
+   {
+    "nl": "Kijk *eens*!",
+    "full": "Kijk, hier.",
+    "en": "Look at this!",
+    "wrong": [
+     "Look once only!",
+     "Did you look?"
+    ]
+   },
+   {
+    "nl": "Ik moet hem *eens* bellen.",
+    "full": "Ik moet hem een keer bellen.",
+    "en": "I should call him some time.",
+    "wrong": [
+     "I have to call him at one.",
+     "I have called him once."
+    ]
+   },
+   {
+    "nl": "Denk er nog *eens* over na.",
+    "full": "Denk er nog een keer over na.",
+    "en": "Think it over again.",
+    "wrong": [
+     "Stop thinking about it.",
+     "We agree about it."
+    ]
+   },
+   {
+    "nl": "We moeten *een keer* uit eten.",
+    "full": "We moeten binnenkort uit eten.",
+    "en": "We should eat out some time.",
+    "wrong": [
+     "We ate out once.",
+     "We have to eat at one."
+    ]
+   },
+   {
+    "nl": "Nou, zeg het *eens*.",
+    "full": "Vertel het maar.",
+    "en": "Well, go on, tell me.",
+    "wrong": [
+     "You said it once.",
+     "Don’t tell anyone."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "vulwoorden",
+  "title": "zeg maar, gewoon, eigenlijk",
+  "level": "A2.2",
+  "why": "Words that fill a sentence. They carry little meaning, so let them pass and listen for the rest.",
+  "fa": "کلمه‌های پُرکننده، مثل «مثلاً، یعنی، راستش». معنی زیادی ندارند، پس رد شوید و به بقیه گوش کنید.",
+  "lines": [
+   {
+    "nl": "Het is, *zeg maar*, een klein feestje.",
+    "full": "Het is een soort klein feestje.",
+    "en": "It’s, like, a small party.",
+    "wrong": [
+     "Tell them it’s a small party.",
+     "Say it, the party is small."
+    ]
+   },
+   {
+    "nl": "Ik blijf *gewoon* thuis.",
+    "full": "Ik blijf thuis, niets bijzonders.",
+    "en": "I’m just staying at home.",
+    "wrong": [
+     "I usually stay at home.",
+     "I like to stay at home."
+    ]
+   },
+   {
+    "nl": "*Eigenlijk* heb ik geen tijd.",
+    "full": "Om eerlijk te zijn heb ik geen tijd.",
+    "en": "Actually, I don’t have time.",
+    "wrong": [
+     "Finally I have time.",
+     "I have my own time."
+    ]
+   },
+   {
+    "nl": "We gaan naar het strand *of zo*.",
+    "full": "We gaan misschien naar het strand.",
+    "en": "We’re going to the beach or something.",
+    "wrong": [
+     "We’re going to the beach or the zoo.",
+     "We’re going to the beach like that."
+    ]
+   },
+   {
+    "nl": "Dat is *best* moeilijk.",
+    "full": "Dat is vrij moeilijk.",
+    "en": "That’s quite difficult.",
+    "wrong": [
+     "That’s the most difficult.",
+     "It’s best when it’s difficult."
+    ]
+   },
+   {
+    "nl": "Ik heb *echt* geen idee.",
+    "full": "Ik heb helemaal geen idee.",
+    "en": "I really have no idea.",
+    "wrong": [
+     "I have a real idea.",
+     "I have a good idea."
+    ]
+   }
+  ]
+ }
+]
