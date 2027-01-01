@@ -5,6 +5,7 @@
  *   npm run audio:record -- --dry-run            what is still to be made, and what it costs (no key needed)
  *   npm run audio:record -- --samples            the same lines in the most used Dutch voices, in both models (audio-samples/)
  *   npm run audio:record -- --max-dollars 5      record until this much is spent, from the first unit on
+ *   npm run audio:record -- --parts u01,u02      only these units (also: phrases, stories)
  *   npm run audio:record                         record everything that is missing, then drop recordings no longer used
  *
  * Add `--model turbo` for the cheaper model. The key comes from ELEVENLABS_API_KEY. Leave it unset when a network secret
@@ -15,13 +16,14 @@ import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { PHRASES } from '../src/content/phrases';
 import type { Unit } from '../src/content/schema';
-import { cardLines, castVoice, recordingId, spokenLines, type SpokenLine } from '../src/content/spoken';
+import { cardLines, castVoice, recordingId, spokenLines, VOICES, type SpokenLine } from '../src/content/spoken';
 import { STORIES, storyLines } from '../src/content/stories';
 import { TALKS, talkLines } from '../src/content/talks';
 import { CHAPTERS, chapterLines } from '../src/content/book';
 import { togetherLines } from '../src/content/together';
 import { unitFiles } from './content-node';
 import { ElevenLabs, MODELS, type Model } from './elevenlabs';
+import { gainMp3 } from './mp3gain';
 
 const root = fileURLToPath(new URL('..', import.meta.url));
 const outDir = join(root, 'public/audio');
@@ -31,6 +33,9 @@ const value = (n: string) => (flag(n) ? args[args.indexOf(`--${n}`) + 1] : undef
 
 /** A brake on cost for a run without --max-dollars. */
 const LIMIT = 30;
+
+/** Brings the voices to the same loudness, in steps of 1.5 dB. Measured over about 100 recordings of each. */
+const LEVEL: Record<string, number> = { [VOICES.Arjen]: 1, [VOICES.Emma]: -4, [VOICES.Ido]: 1, [VOICES.Lotte]: 1, [VOICES.Marceles]: 5 };
 
 interface Job {
   id: string;
@@ -95,7 +100,8 @@ async function main() {
 
   const units = unitFiles().map((f) => JSON.parse(readFileSync(join(root, 'content/units', f), 'utf8')) as Unit);
   const jobs = collect(units);
-  const missing = jobs.filter((j) => !existsSync(fileOf(j.id)));
+  const only = value('parts')?.split(',');
+  const missing = jobs.filter((j) => !existsSync(fileOf(j.id)) && (!only || only.includes(j.part)));
   const cost = (list: Job[], m: Model) => (list.reduce((n, j) => n + j.text.length, 0) / 1000) * MODELS[m].price;
   const chars = missing.reduce((n, j) => n + j.text.length, 0);
   console.log(`${jobs.length} recordings, ${missing.length} still to make: ${chars.toLocaleString('en')} characters, $${cost(missing, 'v4').toFixed(2)} with v4 or $${cost(missing, 'turbo').toFixed(2)} with v4 Turbo, without tax.`);
@@ -105,7 +111,7 @@ async function main() {
   if (flag('dry-run')) return;
   if (budget === undefined && cost(todo, model) > LIMIT) throw new Error(`That costs more than $${LIMIT}. Pass --max-dollars to allow it.`);
 
-  const complete = todo.length === missing.length;
+  const complete = !only && todo.length === missing.length;
   let done = 0;
   let failure: unknown;
   await Promise.all(
@@ -113,7 +119,7 @@ async function main() {
     Array.from({ length: 3 }, async () => {
       for (let j = todo.shift(); j && !failure; j = todo.shift()) {
         try {
-          const audio = await eleven.synthesize(j.text, j.voice, model);
+          const audio = gainMp3(await eleven.synthesize(j.text, j.voice, model), LEVEL[j.voice] ?? 0);
           mkdirSync(dirname(fileOf(j.id)), { recursive: true });
           // Written under another name first, so a stopped run never leaves half a recording.
           writeFileSync(`${fileOf(j.id)}.part`, audio);
