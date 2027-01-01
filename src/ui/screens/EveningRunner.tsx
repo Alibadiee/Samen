@@ -4,6 +4,7 @@ import { GRAMMAR_TAGS } from '../../content/taxonomy';
 import { BLOCK_NAMES, blockEnds, blockOf, blocksOf, grownTonight, itemsFor, mustLeave, newEvening, nextBlock, roleId, tenMore, totalMinutes, workFor, type Evening, type Item } from '../../learn/evening';
 import { STEP_SECONDS } from '../../learn/lesson';
 import { PHRASE_UNIT } from '../../content/phrases';
+import { TALKS } from '../../content/talks';
 import { lemmaLabel } from '../../content/spoken';
 import { lexemeForCard, lexemeOf } from '../../learn/planner';
 import { alike, choiceFor } from '../../learn/forms';
@@ -19,6 +20,7 @@ import { Deck } from '../players/Deck';
 import { ExercisePlayer, type ExerciseOutcome } from '../players/ExercisePlayer';
 import { MatchBoard } from '../players/MatchBoard';
 import { RolePart } from '../players/RolePart';
+import { TalkPlayer } from '../players/TalkPlayer';
 import { WordCard } from '../players/WordCard';
 import { playSound } from '../sound';
 import { Arrival } from '../street/Finish';
@@ -329,6 +331,11 @@ function ItemView({ item, next, onMet }: { item: Item; next: Next; /** A new wor
         }
       />
     );
+  }
+  if (item.kind === 'talk') {
+    const talk = TALKS.find((t) => t.id === item.talkId)!;
+    // It writes itself down, also when the learner stops after the last word.
+    return <TalkPlayer talk={talk} inEvening onSkip={() => void next(false, { uncounted: true })} onDone={(xp) => void once(async () => {}, () => next(true, { xp }))} />;
   }
   if (item.kind === 'deck') {
     const cards = item.words.flatMap((id) => {

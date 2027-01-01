@@ -2,6 +2,7 @@ import { CORE_WORDS } from './coreWords';
 import { z } from 'zod';
 import { LexemeEntry, Unit, type Exercise } from './schema';
 import { GULL, Item, StoryFile } from './stories';
+import { TalkFile } from './talks';
 import { tokenize } from './text';
 
 export interface ContentIssue {
@@ -254,6 +255,39 @@ export function validateStories(raw: unknown, dictionary?: Set<string>): Content
       for (const tok of tokenize(l.nl)) if (dictionary && !dictionary.has(tok) && ![...speakers].some((n) => n.toLowerCase() === tok) && !/['-]/.test(tok)) issues.push(issue('warning', `${s.id} line ${i + 1}`, `"${tok}" is not in the OpenTaal word list (typo?)`));
     });
     for (const q of s.questions) if (q.correct >= q.options.length) issues.push(issue('error', `${s.id} ${q.id}`, 'correct is out of range'));
+  }
+  return issues;
+}
+
+/** The conversations: their shape, that every way leads to an end, and spelling. */
+export function validateTalks(raw: unknown, dictionary?: Set<string>): ContentIssue[] {
+  const issue = (severity: ContentIssue['severity'], where: string, message: string): ContentIssue => ({ unitId: 'talks', severity, where, message });
+  const parsed = TalkFile.safeParse(raw);
+  if (!parsed.success) return parsed.error.issues.slice(0, 50).map((i) => issue('error', i.path.join('.'), i.message));
+  const issues: ContentIssue[] = [];
+  const seen = new Set<string>();
+  for (const t of parsed.data) {
+    if (seen.has(t.id)) issues.push(issue('error', t.id, 'is listed twice'));
+    seen.add(t.id);
+    const reached = new Set([t.start]);
+    for (const id of reached) for (const r of t.turns[id]?.replies ?? []) reached.add(r.to);
+    for (const id of reached) if (!t.turns[id]) issues.push(issue('error', t.id, `leads to "${id}", which does not exist`));
+    for (const [id, x] of Object.entries(t.turns)) {
+      const where = `${t.id} ${id}`;
+      if (!reached.has(id)) issues.push(issue('error', where, 'is never reached'));
+      if (!x.task !== !x.replies) issues.push(issue('error', where, 'needs both a task and replies, or neither'));
+      for (const r of x.replies ?? []) if (!r.keys.length && !r.words) issues.push(issue('error', where, 'a reply without words to look for needs a length'));
+      const said = [x.nl, ...(x.replies ?? []).flatMap((r) => r.say)].join(' ');
+      const names = new Set([...said.matchAll(/(?<![.!?…] |^)\b([A-Z][a-zà-ÿ]+)/g)].map((m) => m[1]!.toLowerCase()));
+      for (const tok of tokenize(said.replaceAll('{me}', ''))) if (dictionary && !dictionary.has(tok) && !names.has(tok) && !/['-]/.test(tok)) issues.push(issue('warning', where, `"${tok}" is not in the OpenTaal word list (typo?)`));
+    }
+    // From every turn some way goes to an end.
+    const ends = new Set(Object.keys(t.turns).filter((id) => !t.turns[id]!.replies));
+    for (let grew = true; grew; ) {
+      grew = false;
+      for (const [id, x] of Object.entries(t.turns)) if (!ends.has(id) && x.replies?.some((r) => ends.has(r.to))) grew = !!ends.add(id);
+    }
+    for (const id of Object.keys(t.turns)) if (!ends.has(id)) issues.push(issue('error', `${t.id} ${id}`, 'never comes to an end'));
   }
   return issues;
 }

@@ -16,6 +16,7 @@ export type Route =
   | { name: 'trouble' }
   | { name: 'saved' }
   | { name: 'stories'; /** The story to play; without it, all of them. */ id?: string }
+  | { name: 'talks'; /** The conversation to have; without it, all of them. */ id?: string }
   | { name: 'listen' }
   | { name: 'settings' };
 

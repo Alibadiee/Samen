@@ -54,8 +54,9 @@ describe('ExercisePlayer', () => {
     const done = vi.fn<(o: ExerciseOutcome) => void>();
     wrap(<ExercisePlayer exercise={e} onDone={done} />);
     answer(e, false);
-    expect(screen.getByRole('status').textContent).toContain('Not quite.');
-    fireEvent.click(screen.getByText('Continue'));
+    // Only the learner can judge an answer about themselves, beside an example.
+    expect(screen.getByRole('status').textContent).toContain(kind === 'speakAnswer' ? 'Compare it with an example' : 'Not quite.');
+    fireEvent.click(screen.getByText(kind === 'speakAnswer' ? 'Not yet' : 'Continue'));
     const o = done.mock.calls[0]![0];
     expect(o.correct).toBe(false);
     expect(o.score).toBeLessThan(1);

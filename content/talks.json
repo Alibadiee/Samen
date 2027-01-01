@@ -1,0 +1,3710 @@
+[
+ {
+  "id": "tk-terras",
+  "title": "Op het terras",
+  "titleEn": "On the terrace",
+  "level": "A1.2",
+  "place": "cafe",
+  "setting": "It is sunny and you have a table. Karin comes to take your order.",
+  "you": "a customer",
+  "who": {
+   "name": "Karin",
+   "role": "the waitress",
+   "voice": "female"
+  },
+  "formal": true,
+  "start": "hi",
+  "turns": {
+   "hi": {
+    "nl": "Goedemiddag! Wat wilt u drinken?",
+    "en": "Good afternoon! What would you like to drink?",
+    "task": "Order a coffee, a tea or something cold.",
+    "replies": [
+     {
+      "keys": [
+       [
+        "koffie",
+        "cappuccino",
+        "espresso",
+        "latte"
+       ]
+      ],
+      "say": [
+       "Mag ik een koffie, alstublieft?",
+       "Ik wil graag een koffie.",
+       "Een koffie, alstublieft."
+      ],
+      "to": "melk"
+     },
+     {
+      "keys": [
+       [
+        "thee",
+        "muntthee"
+       ]
+      ],
+      "say": [
+       "Ik wil graag een thee.",
+       "Mag ik een thee, alstublieft?"
+      ],
+      "to": "thee"
+     },
+     {
+      "keys": [
+       [
+        "water",
+        "cola",
+        "bier",
+        "biertje",
+        "wijn",
+        "wijntje",
+        "sap",
+        "sinaasappelsap",
+        "limonade",
+        "melk"
+       ]
+      ],
+      "say": [
+       "Ik wil graag een glas water.",
+       "Mag ik een cola, alstublieft?",
+       "Een biertje, alstublieft."
+      ],
+      "to": "erbij"
+     }
+    ]
+   },
+   "melk": {
+    "nl": "Met melk en suiker?",
+    "en": "With milk and sugar?",
+    "task": "Say how you like your coffee.",
+    "replies": [
+     {
+      "keys": [
+       [
+        "nee",
+        "zwart",
+        "zonder",
+        "niets",
+        "niks"
+       ]
+      ],
+      "say": [
+       "Nee, zwart graag.",
+       "Nee, zonder melk en suiker."
+      ],
+      "to": "erbij"
+     },
+     {
+      "keys": [
+       [
+        "ja",
+        "melk",
+        "suiker",
+        "graag",
+        "allebei"
+       ]
+      ],
+      "say": [
+       "Ja, met melk graag.",
+       "Ja graag, met melk en suiker.",
+       "Alleen melk, graag."
+      ],
+      "to": "erbij"
+     }
+    ]
+   },
+   "thee": {
+    "nl": "Wat voor thee? We hebben verse muntthee en groene thee.",
+    "en": "What kind of tea? We have fresh mint tea and green tea.",
+    "task": "Choose one.",
+    "replies": [
+     {
+      "keys": [
+       [
+        "munt",
+        "muntthee",
+        "verse"
+       ]
+      ],
+      "say": [
+       "Muntthee, graag.",
+       "Doe maar verse muntthee."
+      ],
+      "to": "erbij"
+     },
+     {
+      "keys": [
+       [
+        "groen",
+        "groene"
+       ]
+      ],
+      "say": [
+       "Groene thee, graag.",
+       "Doe maar groene thee."
+      ],
+      "to": "erbij"
+     },
+     {
+      "keys": [
+       [
+        "zwart",
+        "zwarte",
+        "gewone",
+        "gewoon"
+       ]
+      ],
+      "say": [
+       "Hebt u ook gewone thee?"
+      ],
+      "to": "erbij"
+     }
+    ]
+   },
+   "erbij": {
+    "nl": "Komt eraan! Wilt u er iets bij eten? We hebben appeltaart en tosti’s.",
+    "en": "Coming up! Would you like something to eat with it? We have apple pie and toasties.",
+    "task": "Ask for apple pie or a toastie, or say no.",
+    "replies": [
+     {
+      "keys": [
+       [
+        "appeltaart",
+        "taart"
+       ]
+      ],
+      "say": [
+       "Een stuk appeltaart, graag.",
+       "Ja, ik wil graag appeltaart."
+      ],
+      "to": "op"
+     },
+     {
+      "keys": [
+       [
+        "tosti",
+        "tosti's",
+        "kaas"
+       ]
+      ],
+      "say": [
+       "Een tosti met kaas, graag.",
+       "Doe maar een tosti."
+      ],
+      "to": "eten"
+     },
+     {
+      "keys": [
+       [
+        "nee",
+        "niets",
+        "niks",
+        "geen",
+        "niet"
+       ]
+      ],
+      "say": [
+       "Nee, dank u.",
+       "Nee, alleen drinken, dank u."
+      ],
+      "to": "drinken"
+     }
+    ]
+   },
+   "op": {
+    "nl": "O, wat jammer! De appeltaart is net op. Wilt u iets anders?",
+    "en": "Oh, what a pity! We have just run out of apple pie. Would you like something else?",
+    "task": "No pie left. Choose something else, or say it does not matter.",
+    "replies": [
+     {
+      "keys": [
+       [
+        "tosti",
+        "tosti's",
+        "kaas",
+        "koekje",
+        "brood"
+       ]
+      ],
+      "say": [
+       "Doe dan maar een tosti.",
+       "Dan wil ik graag een tosti."
+      ],
+      "to": "eten"
+     },
+     {
+      "keys": [
+       [
+        "nee",
+        "geeft niet",
+        "laat maar",
+        "niets",
+        "niks",
+        "maakt niet uit",
+        "geen"
+       ]
+      ],
+      "say": [
+       "Geeft niet. Alleen drinken, dank u.",
+       "Nee, laat maar. Dank u."
+      ],
+      "to": "drinken"
+     }
+    ],
+    "pose": "shrug",
+    "mood": "sad"
+   },
+   "eten": {
+    "nl": "Alstublieft, een warme tosti. Eet smakelijk!",
+    "en": "Here you are, a warm toastie. Enjoy your meal!",
+    "task": "Thank her.",
+    "replies": [
+     {
+      "keys": [
+       [
+        "dank*",
+        "bedankt",
+        "lekker",
+        "dankjewel"
+       ]
+      ],
+      "say": [
+       "Dank u wel!",
+       "Bedankt!",
+       "Dank u wel, dat ziet er lekker uit."
+      ],
+      "to": "nog"
+     }
+    ],
+    "pose": "give",
+    "mood": "happy"
+   },
+   "drinken": {
+    "nl": "Prima. Alstublieft, uw drankje.",
+    "en": "Fine. Here you are, your drink.",
+    "task": "Thank her.",
+    "replies": [
+     {
+      "keys": [
+       [
+        "dank*",
+        "bedankt",
+        "lekker",
+        "dankjewel"
+       ]
+      ],
+      "say": [
+       "Dank u wel!",
+       "Bedankt!"
+      ],
+      "to": "nog"
+     }
+    ],
+    "pose": "give",
+    "mood": "happy"
+   },
+   "nog": {
+    "nl": "Kan ik verder nog iets voor u doen?",
+    "en": "Can I do anything else for you?",
+    "task": "You want to leave. Ask for the bill.",
+    "replies": [
+     {
+      "keys": [
+       [
+        "rekening",
+        "betalen",
+        "afrekenen",
+        "bonnetje"
+       ]
+      ],
+      "say": [
+       "Mag ik de rekening, alstublieft?",
+       "Ja, ik wil graag betalen.",
+       "Ik wil graag afrekenen."
+      ],
+      "to": "pin"
+     }
+    ]
+   },
+   "pin": {
+    "nl": "Natuurlijk. Dat is zeven euro vijftig. Wilt u pinnen of contant betalen?",
+    "en": "Of course. That is seven euros fifty. Would you like to pay by card or in cash?",
+    "task": "Say how you want to pay.",
+    "replies": [
+     {
+      "keys": [
+       [
+        "pin",
+        "pinnen",
+        "kaart",
+        "pas",
+        "telefoon"
+       ]
+      ],
+      "say": [
+       "Pinnen, graag.",
+       "Ik wil graag pinnen.",
+       "Kan ik met mijn telefoon betalen?"
+      ],
+      "to": "dag"
+     },
+     {
+      "keys": [
+       [
+        "contant",
+        "cash",
+        "geld"
+       ]
+      ],
+      "say": [
+       "Contant, alstublieft.",
+       "Ik betaal contant."
+      ],
+      "to": "dag"
+     }
+    ]
+   },
+   "dag": {
+    "nl": "Dank u wel. Nog een fijne dag!",
+    "en": "Thank you. Have a nice day!",
+    "pose": "wave",
+    "mood": "happy"
+   }
+  }
+ },
+ {
+  "id": "tk-buurman",
+  "title": "De nieuwe buur",
+  "titleEn": "The new neighbour",
+  "level": "A1.2",
+  "place": "street",
+  "setting": "You have just moved in. Your neighbour Daan is outside and says hello.",
+  "you": "yourself",
+  "who": {
+   "name": "Daan",
+   "role": "your neighbour",
+   "voice": "male"
+  },
+  "formal": false,
+  "start": "hi",
+  "turns": {
+   "hi": {
+    "nl": "Hoi! Jij woont hier nieuw, hè? Ik ben Daan. Hoe heet jij?",
+    "en": "Hi! You’re new here, aren’t you? I’m Daan. What’s your name?",
+    "task": "Say hello and tell him your name.",
+    "replies": [
+     {
+      "keys": [],
+      "say": [
+       "Hoi Daan! Ik ben {me}.",
+       "Hoi, ik heet {me}.",
+       "Mijn naam is {me}."
+      ],
+      "to": "vandaan",
+      "words": 1
+     }
+    ],
+    "pose": "wave",
+    "mood": "happy"
+   },
+   "vandaan": {
+    "nl": "Leuk je te ontmoeten! Waar kom je vandaan?",
+    "en": "Nice to meet you! Where are you from?",
+    "task": "Tell him where you come from.",
+    "replies": [
+     {
+      "keys": [
+       [
+        "uit",
+        "kom",
+        "iran",
+        "geboren"
+       ]
+      ],
+      "say": [
+       "Ik kom uit Iran.",
+       "Ik kom oorspronkelijk uit Iran."
+      ],
+      "to": "lang"
+     }
+    ]
+   },
+   "lang": {
+    "nl": "Wat leuk! Woon je al lang in Nederland?",
+    "en": "How nice! Have you lived in the Netherlands for long?",
+    "task": "Say how long you have been here.",
+    "replies": [
+     {
+      "keys": [
+       [
+        "nee",
+        "pas",
+        "net",
+        "nog niet",
+        "maand",
+        "maanden",
+        "week",
+        "weken",
+        "kort"
+       ]
+      ],
+      "say": [
+       "Nee, nog niet zo lang.",
+       "Nee, pas een paar maanden."
+      ],
+      "to": "werk"
+     },
+     {
+      "keys": [
+       [
+        "ja",
+        "jaar",
+        "jaren",
+        "lang",
+        "sinds"
+       ]
+      ],
+      "say": [
+       "Ja, al drie jaar.",
+       "Ik woon hier nu twee jaar."
+      ],
+      "to": "werk"
+     }
+    ]
+   },
+   "werk": {
+    "nl": "O ja? En wat voor werk doe je?",
+    "en": "Oh yes? And what kind of work do you do?",
+    "task": "Tell him what you do.",
+    "replies": [
+     {
+      "keys": [
+       [
+        "ben",
+        "werk",
+        "studeer",
+        "zoek",
+        "leer",
+        "geen werk",
+        "ingenieur",
+        "econoom",
+        "student"
+       ]
+      ],
+      "say": [
+       "Ik ben ingenieur.",
+       "Ik werk op een kantoor.",
+       "Ik zoek nog werk."
+      ],
+      "to": "fiets"
+     }
+    ]
+   },
+   "fiets": {
+    "nl": "Interessant! Ik werk in een fietsenwinkel. Heb jij al een fiets?",
+    "en": "Interesting! I work in a bike shop. Do you have a bike yet?",
+    "task": "Answer him.",
+    "replies": [
+     {
+      "keys": [
+       [
+        "nee",
+        "nog niet",
+        "geen"
+       ]
+      ],
+      "say": [
+       "Nee, nog niet.",
+       "Nee, ik heb nog geen fiets."
+      ],
+      "to": "fietsnee"
+     },
+     {
+      "keys": [
+       [
+        "ja",
+        "heb",
+        "natuurlijk",
+        "fiets",
+        "twee"
+       ]
+      ],
+      "say": [
+       "Ja, ik heb een fiets.",
+       "Ja, natuurlijk!"
+      ],
+      "to": "vraag"
+     }
+    ]
+   },
+   "fietsnee": {
+    "nl": "Dan moet je bij mij langskomen. Ik geef jou korting! Heb je nog een vraag over de buurt?",
+    "en": "Then you must come and see me. I’ll give you a discount! Do you have a question about the neighbourhood?",
+    "task": "Ask him where the supermarket is.",
+    "replies": [
+     {
+      "keys": [
+       [
+        "supermarkt",
+        "winkel",
+        "winkels",
+        "boodschappen"
+       ]
+      ],
+      "say": [
+       "Ja, waar is de supermarkt?",
+       "Is er een supermarkt in de buurt?"
+      ],
+      "to": "hoek"
+     }
+    ],
+    "mood": "sly"
+   },
+   "vraag": {
+    "nl": "Goed zo! Dan hoor je er al bij. Heb je nog een vraag over de buurt?",
+    "en": "Well done! Then you already belong here. Do you have a question about the neighbourhood?",
+    "task": "Ask him where the supermarket is.",
+    "replies": [
+     {
+      "keys": [
+       [
+        "supermarkt",
+        "winkel",
+        "winkels",
+        "boodschappen"
+       ]
+      ],
+      "say": [
+       "Ja, waar is de supermarkt?",
+       "Is er een supermarkt in de buurt?"
+      ],
+      "to": "hoek"
+     }
+    ]
+   },
+   "hoek": {
+    "nl": "Die is hier om de hoek, naast de bakker. Zeg, zullen we zaterdag samen koffie drinken?",
+    "en": "It’s just around the corner, next to the baker. Say, shall we have coffee together on Saturday?",
+    "task": "Say yes, or say that you can’t.",
+    "replies": [
+     {
+      "keys": [
+       [
+        "nee",
+        "helaas",
+        "kan niet",
+        "druk",
+        "geen tijd",
+        "niet"
+       ]
+      ],
+      "say": [
+       "Nee, sorry, zaterdag kan ik niet.",
+       "Helaas, ik heb geen tijd."
+      ],
+      "to": "neen"
+     },
+     {
+      "keys": [
+       [
+        "ja",
+        "graag",
+        "prima",
+        "goed",
+        "oké",
+        "ok",
+        "natuurlijk",
+        "zeker",
+        "lekker",
+        "leuk",
+        "gezellig",
+        "doe maar",
+        "dat kan"
+       ]
+      ],
+      "say": [
+       "Ja, leuk!",
+       "Ja graag, gezellig!"
+      ],
+      "to": "elf"
+     }
+    ]
+   },
+   "elf": {
+    "nl": "Gezellig! Om elf uur bij mij?",
+    "en": "Great! At eleven at my place?",
+    "task": "Agree, or suggest another time.",
+    "replies": [
+     {
+      "keys": [
+       [
+        "ja",
+        "prima",
+        "goed",
+        "oké",
+        "tot",
+        "kan",
+        "is goed"
+       ]
+      ],
+      "say": [
+       "Prima, tot zaterdag!",
+       "Ja, elf uur is goed."
+      ],
+      "to": "tot"
+     },
+     {
+      "keys": [
+       [
+        "later",
+        "eerder",
+        "twaalf",
+        "tien",
+        "uur",
+        "nee",
+        "liever",
+        "half"
+       ]
+      ],
+      "say": [
+       "Kan het ook om twaalf uur?",
+       "Liever om tien uur."
+      ],
+      "to": "tot"
+     }
+    ],
+    "mood": "happy"
+   },
+   "tot": {
+    "nl": "Helemaal goed. Tot zaterdag!",
+    "en": "Perfect. See you Saturday!",
+    "pose": "wave",
+    "mood": "happy"
+   },
+   "neen": {
+    "nl": "Geen probleem, dan doen we het een andere keer. Fijne dag nog!",
+    "en": "No problem, then we’ll do it another time. Have a nice day!",
+    "pose": "wave",
+    "mood": "happy"
+   }
+  }
+ },
+ {
+  "id": "tk-kaas",
+  "title": "Bij de kaasboer",
+  "titleEn": "At the cheese stall",
+  "level": "A1.2",
+  "place": "cheese",
+  "setting": "Saturday morning at the market. It is your turn.",
+  "you": "a customer",
+  "who": {
+   "name": "Joost",
+   "role": "the cheese seller",
+   "voice": "male"
+  },
+  "formal": true,
+  "start": "hi",
+  "turns": {
+   "hi": {
+    "nl": "Goedemorgen! Zegt u het maar.",
+    "en": "Good morning! What can I get you?",
+    "task": "Say that you would like some cheese.",
+    "replies": [
+     {
+      "keys": [
+       [
+        "oude",
+        "oud"
+       ]
+      ],
+      "say": [
+       "Ik wil graag een stuk oude kaas."
+      ],
+      "to": "veel"
+     },
+     {
+      "keys": [
+       [
+        "jonge",
+        "jong"
+       ]
+      ],
+      "say": [
+       "Ik wil graag een stuk jonge kaas."
+      ],
+      "to": "veel"
+     },
+     {
+      "keys": [
+       [
+        "kaas",
+        "belegen"
+       ]
+      ],
+      "say": [
+       "Ik wil graag een stuk kaas.",
+       "Mag ik een stuk kaas, alstublieft?"
+      ],
+      "to": "soort"
+     }
+    ],
+    "mood": "happy"
+   },
+   "soort": {
+    "nl": "Lekker! Wilt u jonge kaas of oude kaas?",
+    "en": "Lovely! Would you like young cheese or old cheese?",
+    "task": "Choose, or ask what is good.",
+    "replies": [
+     {
+      "keys": [
+       [
+        "jong",
+        "jonge"
+       ]
+      ],
+      "say": [
+       "Jonge kaas, graag.",
+       "Doe maar jonge kaas."
+      ],
+      "to": "veel"
+     },
+     {
+      "keys": [
+       [
+        "oud",
+        "oude"
+       ]
+      ],
+      "say": [
+       "Oude kaas, graag.",
+       "Doe maar oude kaas."
+      ],
+      "to": "veel"
+     },
+     {
+      "keys": [
+       [
+        "weet",
+        "welke",
+        "lekker",
+        "verschil",
+        "proeven",
+        "beste"
+       ]
+      ],
+      "say": [
+       "Welke is het lekkerst?",
+       "Ik weet het niet. Mag ik proeven?"
+      ],
+      "to": "proef"
+     }
+    ]
+   },
+   "proef": {
+    "nl": "Proeft u deze maar. Oude kaas, twee jaar oud. En?",
+    "en": "Try this one. Old cheese, two years old. Well?",
+    "task": "Say what you think of it.",
+    "replies": [
+     {
+      "keys": [
+       [
+        "lekker",
+        "heerlijk",
+        "goed",
+        "neem",
+        "mooi",
+        "wil",
+        "graag"
+       ]
+      ],
+      "say": [
+       "Heerlijk! Die neem ik.",
+       "Mmm, lekker. Die wil ik graag."
+      ],
+      "to": "veel"
+     },
+     {
+      "keys": [
+       [
+        "niet",
+        "nee",
+        "sterk",
+        "zout",
+        "liever",
+        "jonge",
+        "te"
+       ]
+      ],
+      "say": [
+       "Die is te sterk voor mij. Liever jonge kaas.",
+       "Nee, liever jonge kaas."
+      ],
+      "to": "veel"
+     }
+    ],
+    "pose": "give"
+   },
+   "veel": {
+    "nl": "Hoeveel mag het zijn?",
+    "en": "How much would you like?",
+    "task": "Say how much: a pound, half a kilo, 300 grams …",
+    "replies": [
+     {
+      "keys": [
+       [
+        "pond",
+        "kilo",
+        "gram",
+        "ons",
+        "stuk",
+        "stukje",
+        "half",
+        "halve",
+        "beetje",
+        "klein"
+       ]
+      ],
+      "say": [
+       "Een pond, alstublieft.",
+       "Driehonderd gram, graag.",
+       "Een halve kilo, alstublieft."
+      ],
+      "to": "meer"
+     }
+    ]
+   },
+   "meer": {
+    "nl": "Even kijken … Het is iets meer. Is dat goed?",
+    "en": "Let’s see … It’s a little more. Is that all right?",
+    "task": "Say that it is fine, or ask for less.",
+    "replies": [
+     {
+      "keys": [
+       [
+        "nee",
+        "minder",
+        "liever",
+        "te veel",
+        "niet"
+       ]
+      ],
+      "say": [
+       "Nee, liever iets minder."
+      ],
+      "to": "anders"
+     },
+     {
+      "keys": [
+       [
+        "ja",
+        "prima",
+        "goed",
+        "oké",
+        "hoor",
+        "geen probleem",
+        "natuurlijk",
+        "maakt niet uit"
+       ]
+      ],
+      "say": [
+       "Ja hoor, prima.",
+       "Ja, dat is goed."
+      ],
+      "to": "anders"
+     }
+    ],
+    "pose": "think"
+   },
+   "anders": {
+    "nl": "Zo! Anders nog iets?",
+    "en": "There! Anything else?",
+    "task": "Ask for ten eggs, or say that is all.",
+    "replies": [
+     {
+      "keys": [
+       [
+        "ei",
+        "eieren",
+        "eitjes",
+        "boter",
+        "melk",
+        "noten",
+        "olijven",
+        "yoghurt",
+        "brood"
+       ]
+      ],
+      "say": [
+       "Ja, tien eieren, alstublieft.",
+       "Ja, ik wil ook graag eieren."
+      ],
+      "to": "eieren"
+     },
+     {
+      "keys": [
+       [
+        "nee",
+        "dat was",
+        "dat is",
+        "alles",
+        "niets",
+        "klaar"
+       ]
+      ],
+      "say": [
+       "Nee, dat was het.",
+       "Nee, dat is alles, dank u."
+      ],
+      "to": "prijs"
+     }
+    ]
+   },
+   "eieren": {
+    "nl": "Komt voor elkaar. Dat was het?",
+    "en": "No problem. Was that all?",
+    "task": "Say that was everything.",
+    "replies": [
+     {
+      "keys": [
+       [
+        "ja",
+        "dat was",
+        "dat is",
+        "alles",
+        "klopt",
+        "klaar",
+        "meer"
+       ]
+      ],
+      "say": [
+       "Ja, dat was het.",
+       "Ja, dat is alles."
+      ],
+      "to": "prijs"
+     }
+    ]
+   },
+   "prijs": {
+    "nl": "Dat is dan elf euro twintig. Wilt u een tasje?",
+    "en": "That’s eleven euros twenty then. Would you like a bag?",
+    "task": "Yes please, or no because you have one.",
+    "replies": [
+     {
+      "keys": [
+       [
+        "nee",
+        "niet",
+        "hoeft",
+        "zelf",
+        "eigen",
+        "heb"
+       ]
+      ],
+      "say": [
+       "Nee, dank u, ik heb zelf een tas.",
+       "Nee, dat hoeft niet."
+      ],
+      "to": "dag"
+     },
+     {
+      "keys": [
+       [
+        "ja",
+        "graag",
+        "tasje",
+        "alstublieft"
+       ]
+      ],
+      "say": [
+       "Ja, graag.",
+       "Ja, een tasje graag."
+      ],
+      "to": "dag"
+     }
+    ]
+   },
+   "dag": {
+    "nl": "Alstublieft! Fijn weekend, en eet smakelijk!",
+    "en": "Here you are! Have a good weekend, and enjoy!",
+    "pose": "wave",
+    "mood": "happy"
+   }
+  }
+ },
+ {
+  "id": "tk-station",
+  "title": "Waar is het station?",
+  "titleEn": "Where is the station?",
+  "level": "A1.2",
+  "place": "street",
+  "setting": "You are lost. A friendly woman stops to help.",
+  "you": "a traveller",
+  "who": {
+   "name": "Mevrouw Smit",
+   "role": "a passer-by",
+   "voice": "female"
+  },
+  "formal": true,
+  "start": "hi",
+  "turns": {
+   "hi": {
+    "nl": "Hallo! Zoekt u iets? Kan ik u helpen?",
+    "en": "Hello! Are you looking for something? Can I help you?",
+    "task": "Ask where the station is.",
+    "replies": [
+     {
+      "keys": [
+       [
+        "station",
+        "trein",
+        "treinen"
+       ]
+      ],
+      "say": [
+       "Ja graag. Waar is het station?",
+       "Ja, ik zoek het station.",
+       "Hoe kom ik bij het station?"
+      ],
+      "to": "route"
+     }
+    ],
+    "mood": "happy"
+   },
+   "route": {
+    "nl": "Het station is niet ver. U gaat hier rechtdoor, en bij de kerk gaat u links.",
+    "en": "The station is not far. You go straight on here, and at the church you go left.",
+    "task": "Repeat the way to check it, or ask her to say it slowly.",
+    "replies": [
+     {
+      "keys": [
+       [
+        "links"
+       ],
+       [
+        "kerk",
+        "rechtdoor"
+       ]
+      ],
+      "say": [
+       "Dus rechtdoor, en bij de kerk links?",
+       "Ik ga rechtdoor en dan links bij de kerk."
+      ],
+      "to": "lopen"
+     },
+     {
+      "keys": [
+       [
+        "links",
+        "rechtdoor",
+        "kerk"
+       ]
+      ],
+      "say": [
+       "Links bij de kerk?",
+       "Dus eerst rechtdoor?"
+      ],
+      "to": "lopen"
+     },
+     {
+      "keys": [
+       [
+        "langzaam",
+        "langzamer",
+        "herhalen",
+        "nog een keer",
+        "nog eens",
+        "sorry",
+        "begrijp",
+        "versta",
+        "wat"
+       ]
+      ],
+      "say": [
+       "Sorry, kunt u dat nog een keer zeggen?",
+       "Kunt u iets langzamer praten?"
+      ],
+      "to": "rustig"
+     }
+    ],
+    "pose": "point"
+   },
+   "rustig": {
+    "nl": "Natuurlijk! Eerst rechtdoor. Dan ziet u een kerk. Daar gaat u links.",
+    "en": "Of course! First straight on. Then you see a church. There you go left.",
+    "task": "Repeat the way to check it.",
+    "replies": [
+     {
+      "keys": [
+       [
+        "links",
+        "rechtdoor",
+        "kerk"
+       ]
+      ],
+      "say": [
+       "Dus rechtdoor, en bij de kerk links?",
+       "Oké, bij de kerk links."
+      ],
+      "to": "lopen"
+     }
+    ],
+    "pose": "point"
+   },
+   "lopen": {
+    "nl": "Precies! Het is tien minuten lopen. Of wilt u liever met de bus?",
+    "en": "Exactly! It’s a ten-minute walk. Or would you rather take the bus?",
+    "task": "Say whether you will walk or take the bus.",
+    "replies": [
+     {
+      "keys": [
+       [
+        "bus"
+       ]
+      ],
+      "say": [
+       "Liever met de bus.",
+       "Ik ga met de bus."
+      ],
+      "to": "bus"
+     },
+     {
+      "keys": [
+       [
+        "lopen",
+        "loop",
+        "wandel",
+        "wandelen",
+        "nee",
+        "te voet"
+       ]
+      ],
+      "say": [
+       "Nee, ik ga lopen.",
+       "Ik loop wel, dank u."
+      ],
+      "to": "laat"
+     }
+    ]
+   },
+   "bus": {
+    "nl": "Dan hebt u lijn twee nodig. De halte is daar. De bus komt om kwart over drie.",
+    "en": "Then you need line two. The stop is over there. The bus comes at a quarter past three.",
+    "task": "Check the number of the bus or the time.",
+    "replies": [
+     {
+      "keys": [
+       [
+        "kwart over drie",
+        "lijn twee",
+        "twee",
+        "drie",
+        "hoe laat",
+        "kwart"
+       ]
+      ],
+      "say": [
+       "Lijn twee, om kwart over drie?",
+       "Dus om kwart over drie?"
+      ],
+      "to": "laat"
+     }
+    ],
+    "pose": "point"
+   },
+   "laat": {
+    "nl": "Ja, goed zo. En hoe laat gaat uw trein?",
+    "en": "Yes, that’s it. And what time is your train?",
+    "task": "Tell her a time.",
+    "replies": [
+     {
+      "keys": [
+       [
+        "uur",
+        "half",
+        "kwart",
+        "minuten",
+        "over",
+        "voor",
+        "weet",
+        "straks",
+        "snel",
+        "om"
+       ]
+      ],
+      "say": [
+       "Om vier uur.",
+       "Om half vier.",
+       "Over twintig minuten.",
+       "Dat weet ik niet."
+      ],
+      "to": "dank"
+     }
+    ]
+   },
+   "dank": {
+    "nl": "O, dan hebt u nog genoeg tijd. Goede reis!",
+    "en": "Oh, then you still have plenty of time. Have a good trip!",
+    "task": "Thank her.",
+    "replies": [
+     {
+      "keys": [
+       [
+        "dank*",
+        "bedankt",
+        "dankjewel"
+       ]
+      ],
+      "say": [
+       "Dank u wel!",
+       "Bedankt voor uw hulp!",
+       "Heel erg bedankt!"
+      ],
+      "to": "dag"
+     }
+    ]
+   },
+   "dag": {
+    "nl": "Graag gedaan! Dag!",
+    "en": "You’re welcome! Bye!",
+    "pose": "wave",
+    "mood": "happy"
+   }
+  }
+ },
+ {
+  "id": "tk-huisarts",
+  "title": "Bellen met de huisarts",
+  "titleEn": "Calling the GP",
+  "level": "A2.1",
+  "place": "office",
+  "setting": "You don’t feel well, so you call the practice. Karin answers the phone.",
+  "you": "a patient",
+  "who": {
+   "name": "Karin",
+   "role": "the assistant",
+   "voice": "female"
+  },
+  "formal": true,
+  "phone": true,
+  "start": "hi",
+  "turns": {
+   "hi": {
+    "nl": "Huisartsenpraktijk De Gracht, goedemorgen. Waarmee kan ik u helpen?",
+    "en": "De Gracht medical practice, good morning. How can I help you?",
+    "task": "Say that you want to make an appointment.",
+    "replies": [
+     {
+      "keys": [
+       [
+        "afspraak",
+        "dokter",
+        "huisarts",
+        "langskomen"
+       ]
+      ],
+      "say": [
+       "Goedemorgen. Ik wil graag een afspraak maken.",
+       "Kan ik een afspraak maken met de dokter?"
+      ],
+      "to": "klacht"
+     }
+    ]
+   },
+   "klacht": {
+    "nl": "Dat kan. Wat zijn uw klachten?",
+    "en": "You can. What are your symptoms?",
+    "task": "Say what is wrong.",
+    "replies": [
+     {
+      "keys": [
+       [
+        "pijn",
+        "hoofdpijn",
+        "keelpijn",
+        "buikpijn",
+        "rugpijn",
+        "oorpijn",
+        "koorts",
+        "hoest",
+        "hoesten",
+        "ziek",
+        "moe",
+        "griep",
+        "verkouden",
+        "misselijk",
+        "last",
+        "duizelig",
+        "jeuk",
+        "slaap",
+        "slecht"
+       ]
+      ],
+      "say": [
+       "Ik heb al een week keelpijn.",
+       "Ik heb pijn in mijn rug.",
+       "Ik ben heel moe en ik hoest veel."
+      ],
+      "to": "koorts"
+     }
+    ]
+   },
+   "koorts": {
+    "nl": "Wat vervelend. Hebt u ook koorts?",
+    "en": "How annoying. Do you have a fever too?",
+    "task": "Answer her.",
+    "replies": [
+     {
+      "keys": [
+       [
+        "nee",
+        "geen",
+        "niet"
+       ]
+      ],
+      "say": [
+       "Nee, ik heb geen koorts.",
+       "Nee, gelukkig niet."
+      ],
+      "to": "morgen"
+     },
+     {
+      "keys": [
+       [
+        "ja",
+        "graden",
+        "beetje",
+        "koorts",
+        "negenendertig",
+        "achtendertig"
+       ]
+      ],
+      "say": [
+       "Ja, 38 graden.",
+       "Ja, een beetje."
+      ],
+      "to": "morgen"
+     }
+    ],
+    "mood": "sad"
+   },
+   "morgen": {
+    "nl": "Ik begrijp het. Kunt u morgen om half tien komen?",
+    "en": "I see. Can you come tomorrow at half past nine?",
+    "task": "Accept, or explain that you have to work.",
+    "replies": [
+     {
+      "keys": [
+       [
+        "nee",
+        "niet",
+        "werk",
+        "werken",
+        "helaas",
+        "later",
+        "middag"
+       ]
+      ],
+      "say": [
+       "Nee, dan moet ik werken. Kan het ook in de middag?",
+       "Helaas, dan kan ik niet."
+      ],
+      "to": "donderdag"
+     },
+     {
+      "keys": [
+       [
+        "ja",
+        "goed",
+        "prima",
+        "kan",
+        "graag",
+        "oké",
+        "half tien"
+       ]
+      ],
+      "say": [
+       "Ja, dat is goed.",
+       "Prima, half tien."
+      ],
+      "to": "datum"
+     }
+    ]
+   },
+   "donderdag": {
+    "nl": "Even kijken. Donderdagmiddag om drie uur dan?",
+    "en": "Let me see. Thursday afternoon at three then?",
+    "task": "Accept, or say that does not work either.",
+    "replies": [
+     {
+      "keys": [
+       [
+        "nee",
+        "niet",
+        "helaas",
+        "kan niet"
+       ]
+      ],
+      "say": [
+       "Nee, donderdag kan ik ook niet."
+      ],
+      "to": "terug"
+     },
+     {
+      "keys": [
+       [
+        "ja",
+        "goed",
+        "prima",
+        "kan",
+        "graag",
+        "oké",
+        "drie uur",
+        "fijn"
+       ]
+      ],
+      "say": [
+       "Ja, dat kan. Dank u wel.",
+       "Donderdag om drie uur is goed."
+      ],
+      "to": "datum"
+     }
+    ],
+    "pose": "think"
+   },
+   "terug": {
+    "nl": "Dan zoek ik een ander moment en bel ik u vanmiddag terug. Beterschap!",
+    "en": "Then I’ll look for another time and call you back this afternoon. Get well soon!"
+   },
+   "datum": {
+    "nl": "Mooi. Wat is uw geboortedatum?",
+    "en": "Good. What is your date of birth?",
+    "task": "Say a date of birth (day, month, year).",
+    "replies": [
+     {
+      "keys": [
+       [
+        "januari",
+        "februari",
+        "maart",
+        "april",
+        "mei",
+        "juni",
+        "juli",
+        "augustus",
+        "september",
+        "oktober",
+        "november",
+        "december"
+       ]
+      ],
+      "say": [
+       "Drie mei negentiennegentig.",
+       "Ik ben geboren op 3 mei 1990."
+      ],
+      "to": "vragen"
+     },
+     {
+      "keys": [],
+      "say": [
+       "Drie mei negentiennegentig."
+      ],
+      "to": "vragen",
+      "words": 2
+     }
+    ]
+   },
+   "vragen": {
+    "nl": "Dank u, het staat in de agenda. Hebt u nog vragen?",
+    "en": "Thank you, it’s in the diary. Do you have any questions?",
+    "task": "Ask if you need to bring something, or say no.",
+    "replies": [
+     {
+      "keys": [
+       [
+        "meenemen",
+        "meebrengen",
+        "nodig",
+        "mee",
+        "waar",
+        "adres",
+        "parkeren",
+        "lang",
+        "hoe",
+        "kost"
+       ]
+      ],
+      "say": [
+       "Moet ik iets meenemen?",
+       "Waar is de praktijk precies?"
+      ],
+      "to": "mee"
+     },
+     {
+      "keys": [
+       [
+        "nee",
+        "geen",
+        "duidelijk",
+        "dank*",
+        "alles"
+       ]
+      ],
+      "say": [
+       "Nee, alles is duidelijk. Dank u wel.",
+       "Nee, dank u."
+      ],
+      "to": "dag"
+     }
+    ]
+   },
+   "mee": {
+    "nl": "Neem uw identiteitskaart mee, en kom vijf minuten eerder. Dan wijzen we u de weg.",
+    "en": "Bring your identity card, and come five minutes early. Then we’ll show you the way.",
+    "task": "Say that it is clear, and thank her.",
+    "replies": [
+     {
+      "keys": [
+       [
+        "dank*",
+        "bedankt",
+        "goed",
+        "oké",
+        "duidelijk",
+        "prima",
+        "doe ik"
+       ]
+      ],
+      "say": [
+       "Oké, dat doe ik. Dank u wel.",
+       "Duidelijk, bedankt!"
+      ],
+      "to": "dag"
+     }
+    ]
+   },
+   "dag": {
+    "nl": "Graag gedaan. Beterschap, en tot dan!",
+    "en": "You’re welcome. Get well soon, and see you then!",
+    "mood": "happy"
+   }
+  }
+ },
+ {
+  "id": "tk-conducteur",
+  "title": "Uw kaartje, alstublieft",
+  "titleEn": "Your ticket, please",
+  "level": "A2.1",
+  "place": "train",
+  "setting": "You are on the train to Utrecht. The conductor is coming, and your pocket is empty …",
+  "you": "a passenger",
+  "who": {
+   "name": "De conducteur",
+   "role": "the conductor",
+   "voice": "male"
+  },
+  "formal": true,
+  "start": "hi",
+  "turns": {
+   "hi": {
+    "nl": "Goedemiddag! Uw kaartje, alstublieft.",
+    "en": "Good afternoon! Your ticket, please.",
+    "task": "Oops. Say that you can’t find your card.",
+    "replies": [
+     {
+      "keys": [
+       [
+        "kwijt",
+        "vinden",
+        "verloren",
+        "vergeten",
+        "zoek",
+        "weg",
+        "moment",
+        "momentje",
+        "waar"
+       ]
+      ],
+      "say": [
+       "Sorry, ik kan mijn kaart niet vinden.",
+       "O nee, ik ben mijn kaart kwijt!",
+       "Momentje, ik zoek mijn kaart."
+      ],
+      "to": "jas"
+     },
+     {
+      "keys": [
+       [
+        "hier",
+        "alstublieft",
+        "kijk",
+        "telefoon"
+       ]
+      ],
+      "say": [
+       "Alstublieft, hier is mijn kaart."
+      ],
+      "to": "stopt"
+     }
+    ]
+   },
+   "jas": {
+    "nl": "Rustig maar. Kijkt u nog eens in uw jas.",
+    "en": "Take it easy. Have another look in your coat.",
+    "task": "You find it! Or not …",
+    "replies": [
+     {
+      "keys": [
+       [
+        "nee",
+        "niet",
+        "kwijt",
+        "ook niet"
+       ]
+      ],
+      "say": [
+       "Nee, daar zit hij ook niet.",
+       "Nee, ik vind hem niet."
+      ],
+      "to": "pas"
+     },
+     {
+      "keys": [
+       [
+        "ja",
+        "hier",
+        "gevonden",
+        "gelukkig",
+        "heb",
+        "alstublieft",
+        "hebbes"
+       ]
+      ],
+      "say": [
+       "Ja, hier is hij! Gelukkig.",
+       "Ik heb hem gevonden!"
+      ],
+      "to": "stopt"
+     }
+    ],
+    "pose": "point",
+    "mood": "happy"
+   },
+   "pas": {
+    "nl": "Hebt u misschien met uw telefoon of bankpas ingecheckt?",
+    "en": "Did you perhaps check in with your phone or bank card?",
+    "task": "Say yes or no.",
+    "replies": [
+     {
+      "keys": [
+       [
+        "nee",
+        "niet",
+        "geen"
+       ]
+      ],
+      "say": [
+       "Nee, ik heb niet ingecheckt.",
+       "Nee, sorry."
+      ],
+      "to": "boete"
+     },
+     {
+      "keys": [
+       [
+        "ja",
+        "telefoon",
+        "bankpas",
+        "pas",
+        "ingecheckt",
+        "klopt"
+       ]
+      ],
+      "say": [
+       "Ja, met mijn bankpas!",
+       "O ja, ik heb met mijn telefoon ingecheckt."
+      ],
+      "to": "stopt"
+     }
+    ],
+    "pose": "think"
+   },
+   "boete": {
+    "nl": "Dan moet u eigenlijk een boete betalen. Maar ik geloof u. Koop straks even een kaartje, goed?",
+    "en": "Then you really have to pay a fine. But I believe you. Just buy a ticket later, all right?",
+    "task": "Promise it, and thank him.",
+    "replies": [
+     {
+      "keys": [
+       [
+        "dank*",
+        "bedankt",
+        "goed",
+        "doe ik",
+        "zal",
+        "beloof",
+        "oké",
+        "ja",
+        "lief",
+        "aardig"
+       ]
+      ],
+      "say": [
+       "Dat zal ik doen. Dank u wel!",
+       "Dat is heel aardig van u."
+      ],
+      "to": "stopt"
+     }
+    ],
+    "mood": "sly"
+   },
+   "stopt": {
+    "nl": "In orde. U weet dat deze trein vandaag niet in Utrecht stopt?",
+    "en": "That’s fine. You do know that this train doesn’t stop in Utrecht today?",
+    "task": "You did not know. React!",
+    "replies": [
+     {
+      "keys": [
+       [
+        "ja",
+        "weet",
+        "gehoord",
+        "gelezen"
+       ]
+      ],
+      "say": [
+       "Ja, dat weet ik.",
+       "Ja, dat heb ik gehoord."
+      ],
+      "to": "over"
+     },
+     {
+      "keys": [
+       [
+        "nee",
+        "niet",
+        "wat",
+        "echt",
+        "o",
+        "oh",
+        "hoezo",
+        "waarom",
+        "help"
+       ]
+      ],
+      "say": [
+       "O nee, dat wist ik niet!",
+       "Wat? Waarom niet?",
+       "Nee, echt niet?"
+      ],
+      "to": "over"
+     }
+    ],
+    "mood": "surprised"
+   },
+   "over": {
+    "nl": "Er wordt aan het spoor gewerkt. U kunt in Amersfoort overstappen.",
+    "en": "They are working on the track. You can change trains in Amersfoort.",
+    "task": "Ask what time the train to Utrecht leaves.",
+    "replies": [
+     {
+      "keys": [
+       [
+        "hoe laat",
+        "wanneer",
+        "laat",
+        "tijd"
+       ]
+      ],
+      "say": [
+       "Hoe laat gaat de trein naar Utrecht?",
+       "Wanneer vertrekt die trein?"
+      ],
+      "to": "vier"
+     },
+     {
+      "keys": [
+       [
+        "welk",
+        "spoor",
+        "perron",
+        "waar"
+       ]
+      ],
+      "say": [
+       "Van welk spoor vertrekt die trein?"
+      ],
+      "to": "vier"
+     }
+    ]
+   },
+   "vier": {
+    "nl": "Om tien over vier, van spoor drie.",
+    "en": "At ten past four, from platform three.",
+    "task": "Repeat it to be sure.",
+    "replies": [
+     {
+      "keys": [
+       [
+        "tien over vier",
+        "spoor drie",
+        "vier",
+        "drie",
+        "tien"
+       ]
+      ],
+      "say": [
+       "Tien over vier, spoor drie. Klopt dat?",
+       "Dus om tien over vier?"
+      ],
+      "to": "haast"
+     }
+    ]
+   },
+   "haast": {
+    "nl": "Precies. U bent dan een half uur later in Utrecht. Hebt u haast?",
+    "en": "Exactly. You’ll be in Utrecht half an hour later. Are you in a hurry?",
+    "task": "Tell him.",
+    "replies": [
+     {
+      "keys": [
+       [
+        "nee",
+        "geen haast",
+        "niet",
+        "rustig",
+        "tijd genoeg"
+       ]
+      ],
+      "say": [
+       "Nee, ik heb geen haast.",
+       "Nee hoor, ik heb tijd genoeg."
+      ],
+      "to": "koffie"
+     },
+     {
+      "keys": [
+       [
+        "ja",
+        "haast",
+        "afspraak",
+        "werk",
+        "moet",
+        "laat",
+        "beetje",
+        "vergadering"
+       ]
+      ],
+      "say": [
+       "Ja, ik heb een afspraak om half vijf.",
+       "Ja, ik moet op tijd op mijn werk zijn."
+      ],
+      "to": "bel"
+     }
+    ]
+   },
+   "koffie": {
+    "nl": "Mooi zo. Dan kunt u op het station nog een kop koffie drinken. Goede reis!",
+    "en": "Good. Then you can have a cup of coffee at the station. Have a good trip!",
+    "pose": "wave",
+    "mood": "happy"
+   },
+   "bel": {
+    "nl": "Dan zou ik even bellen dat u later komt. Het spijt me! Toch een goede reis.",
+    "en": "Then I would call to say you’ll be late. I’m sorry! Have a good trip anyway.",
+    "pose": "wave",
+    "mood": "sad"
+   }
+  }
+ },
+ {
+  "id": "tk-maandag",
+  "title": "Hoe was je weekend?",
+  "titleEn": "How was your weekend?",
+  "level": "A2.1",
+  "place": "office",
+  "setting": "Monday morning at the coffee machine. Daan is already there.",
+  "you": "a colleague",
+  "who": {
+   "name": "Daan",
+   "role": "your colleague",
+   "voice": "male"
+  },
+  "formal": false,
+  "start": "hi",
+  "turns": {
+   "hi": {
+    "nl": "Goedemorgen! Hoe was je weekend?",
+    "en": "Good morning! How was your weekend?",
+    "task": "Say how it was.",
+    "replies": [
+     {
+      "keys": [
+       [
+        "goed",
+        "leuk",
+        "lekker",
+        "rustig",
+        "gezellig",
+        "druk",
+        "saai",
+        "kort",
+        "fijn",
+        "mooi",
+        "heerlijk",
+        "geweldig",
+        "prima",
+        "slecht",
+        "vermoeiend",
+        "niet"
+       ]
+      ],
+      "say": [
+       "Heel leuk, dank je. En dat van jou?",
+       "Lekker rustig.",
+       "Druk, maar gezellig."
+      ],
+      "to": "gedaan"
+     }
+    ],
+    "mood": "happy"
+   },
+   "gedaan": {
+    "nl": "Bij mij was het druk, want mijn broer was er. Wat heb jij gedaan?",
+    "en": "Mine was busy, because my brother was there. What did you do?",
+    "task": "Tell him what you did. Use “ik heb …” or “ik ben …”.",
+    "replies": [
+     {
+      "keys": [
+       [
+        "heb",
+        "ben",
+        "hebben",
+        "zijn",
+        "was",
+        "niets",
+        "niks",
+        "waren"
+       ]
+      ],
+      "say": [
+       "Ik heb gewandeld en gekookt.",
+       "Ik ben naar de markt geweest.",
+       "Ik heb niets gedaan. Heerlijk!"
+      ],
+      "to": "alleen"
+     }
+    ]
+   },
+   "alleen": {
+    "nl": "Leuk! Was je alleen?",
+    "en": "Nice! Were you on your own?",
+    "task": "Say who you were with.",
+    "replies": [
+     {
+      "keys": [
+       [
+        "met",
+        "samen",
+        "vrouw",
+        "man",
+        "vrienden",
+        "familie",
+        "nee",
+        "wij",
+        "we"
+       ]
+      ],
+      "say": [
+       "Nee, ik was met mijn vrouw.",
+       "Nee, samen met vrienden."
+      ],
+      "to": "weer"
+     },
+     {
+      "keys": [
+       [
+        "ja",
+        "alleen"
+       ]
+      ],
+      "say": [
+       "Ja, helemaal alleen."
+      ],
+      "to": "weer"
+     }
+    ]
+   },
+   "weer": {
+    "nl": "En het weer! Ben je ook zo nat geworden?",
+    "en": "And the weather! Did you get so wet too?",
+    "task": "Tell him.",
+    "replies": [
+     {
+      "keys": [
+       [
+        "nee",
+        "niet",
+        "binnen",
+        "thuis",
+        "droog",
+        "gelukkig"
+       ]
+      ],
+      "say": [
+       "Nee, ik ben binnen gebleven.",
+       "Nee, gelukkig niet."
+      ],
+      "to": "volgend"
+     },
+     {
+      "keys": [
+       [
+        "ja",
+        "nat",
+        "regen",
+        "geregend",
+        "verschrikkelijk",
+        "helemaal"
+       ]
+      ],
+      "say": [
+       "Ja, helemaal nat!",
+       "Ja, het heeft de hele dag geregend."
+      ],
+      "to": "volgend"
+     }
+    ],
+    "mood": "surprised"
+   },
+   "volgend": {
+    "nl": "Typisch Nederland. Wat ga je volgend weekend doen?",
+    "en": "Typical Netherlands. What are you going to do next weekend?",
+    "task": "Tell him your plan. Use “ik ga …”.",
+    "replies": [
+     {
+      "keys": [
+       [
+        "ga",
+        "gaan",
+        "wil",
+        "willen",
+        "misschien",
+        "weet",
+        "niets",
+        "moet",
+        "blijf"
+       ]
+      ],
+      "say": [
+       "Ik ga mijn familie bezoeken.",
+       "Ik ga naar het strand.",
+       "Ik weet het nog niet."
+      ],
+      "to": "lunch"
+     }
+    ]
+   },
+   "lunch": {
+    "nl": "Klinkt goed. Zeg, zullen we vandaag samen lunchen?",
+    "en": "Sounds good. Say, shall we have lunch together today?",
+    "task": "Agree, or say why you can’t.",
+    "replies": [
+     {
+      "keys": [
+       [
+        "nee",
+        "helaas",
+        "kan niet",
+        "geen tijd",
+        "druk",
+        "niet",
+        "vergadering",
+        "morgen"
+       ]
+      ],
+      "say": [
+       "Sorry, ik heb een vergadering. Morgen misschien?",
+       "Nee, vandaag kan ik niet."
+      ],
+      "to": "morgen"
+     },
+     {
+      "keys": [
+       [
+        "ja",
+        "graag",
+        "prima",
+        "goed",
+        "oké",
+        "ok",
+        "natuurlijk",
+        "zeker",
+        "lekker",
+        "leuk",
+        "gezellig",
+        "doe maar",
+        "dat kan",
+        "idee"
+       ]
+      ],
+      "say": [
+       "Ja, goed idee!",
+       "Ja, gezellig. Hoe laat?"
+      ],
+      "to": "tot"
+     }
+    ]
+   },
+   "tot": {
+    "nl": "Mooi! Half één bij de lift. En nu: koffie.",
+    "en": "Great! Half past twelve at the lift. And now: coffee.",
+    "mood": "happy",
+    "hold": "cup"
+   },
+   "morgen": {
+    "nl": "Geen probleem, dan morgen. Werk ze!",
+    "en": "No problem, tomorrow then. Have a good day at work!",
+    "pose": "wave",
+    "mood": "happy"
+   }
+  }
+ },
+ {
+  "id": "tk-eten",
+  "title": "Eten bij Marieke",
+  "titleEn": "Dinner at Marieke’s",
+  "level": "A2.1",
+  "place": "home",
+  "setting": "Marieke has invited you to dinner. You are at her door with flowers.",
+  "you": "a guest",
+  "who": {
+   "name": "Marieke",
+   "role": "your neighbour",
+   "voice": "female"
+  },
+  "formal": false,
+  "start": "hi",
+  "turns": {
+   "hi": {
+    "nl": "Kom binnen! Wat leuk dat je er bent.",
+    "en": "Come in! How nice that you’re here.",
+    "task": "Say thank you and give her the flowers.",
+    "replies": [
+     {
+      "keys": [
+       [
+        "bloemen",
+        "bloemetje",
+        "voor jou",
+        "alsjeblieft",
+        "dank*",
+        "bedankt",
+        "uitnodiging"
+       ]
+      ],
+      "say": [
+       "Dank je wel voor de uitnodiging. Deze bloemen zijn voor jou.",
+       "Alsjeblieft, deze zijn voor jou."
+      ],
+      "to": "jas"
+     }
+    ],
+    "mood": "happy"
+   },
+   "jas": {
+    "nl": "O, wat lief van je! Geef je jas maar. Wat wil je drinken?",
+    "en": "Oh, how sweet of you! Give me your coat. What would you like to drink?",
+    "task": "Ask for something to drink.",
+    "replies": [
+     {
+      "keys": [
+       [
+        "water",
+        "wijn",
+        "sap",
+        "thee",
+        "koffie",
+        "bier",
+        "cola",
+        "limonade",
+        "graag",
+        "iets"
+       ]
+      ],
+      "say": [
+       "Een glas water, graag.",
+       "Doe maar een kopje thee.",
+       "Heb je ook sap?"
+      ],
+      "to": "stamppot"
+     },
+     {
+      "keys": [
+       [
+        "nee",
+        "niets",
+        "niks"
+       ]
+      ],
+      "say": [
+       "Nee, dank je, nu even niet."
+      ],
+      "to": "stamppot"
+     }
+    ],
+    "hold": "flowers",
+    "mood": "happy"
+   },
+   "stamppot": {
+    "nl": "We eten stamppot met worst. Eet je alles?",
+    "en": "We’re having mash with sausage. Do you eat everything?",
+    "task": "Say yes, or say what you don’t eat.",
+    "replies": [
+     {
+      "keys": [
+       [
+        "geen",
+        "niet",
+        "nee",
+        "vegetarisch",
+        "vegetariër",
+        "allergisch",
+        "varkensvlees",
+        "vlees",
+        "halal"
+       ]
+      ],
+      "say": [
+       "Ik eet geen varkensvlees.",
+       "Nee, ik eet geen vlees."
+      ],
+      "to": "geenworst"
+     },
+     {
+      "keys": [
+       [
+        "ja",
+        "alles",
+        "lekker",
+        "heerlijk",
+        "graag"
+       ]
+      ],
+      "say": [
+       "Ja, ik eet alles.",
+       "Ja hoor, ik lust alles."
+      ],
+      "to": "nederlands"
+     }
+    ]
+   },
+   "geenworst": {
+    "nl": "Geen probleem! Ik heb ook een vegetarische worst. En, hoe gaat het met je Nederlands?",
+    "en": "No problem! I have a vegetarian sausage too. So, how is your Dutch going?",
+    "task": "Tell her how it is going, and what is hard.",
+    "replies": [
+     {
+      "keys": [],
+      "say": [
+       "Het gaat steeds beter, maar de woordvolgorde is moeilijk.",
+       "Goed, ik oefen elke avond."
+      ],
+      "to": "prima",
+      "words": 2
+     }
+    ],
+    "mood": "happy"
+   },
+   "nederlands": {
+    "nl": "Goed zo! En, hoe gaat het met je Nederlands?",
+    "en": "Good! So, how is your Dutch going?",
+    "task": "Tell her how it is going, and what is hard.",
+    "replies": [
+     {
+      "keys": [],
+      "say": [
+       "Het gaat steeds beter, maar de woordvolgorde is moeilijk.",
+       "Goed, ik oefen elke avond."
+      ],
+      "to": "prima",
+      "words": 2
+     }
+    ],
+    "mood": "happy"
+   },
+   "prima": {
+    "nl": "Nou, ik versta je prima! Wil je nog een beetje stamppot?",
+    "en": "Well, I understand you perfectly! Would you like some more mash?",
+    "task": "Say yes please, or politely say that you are full.",
+    "replies": [
+     {
+      "keys": [
+       [
+        "nee",
+        "vol",
+        "genoeg",
+        "heerlijk",
+        "niet meer"
+       ]
+      ],
+      "say": [
+       "Nee, dank je, ik zit vol. Het was heerlijk.",
+       "Het was heerlijk, maar ik heb genoeg gehad."
+      ],
+      "to": "koek"
+     },
+     {
+      "keys": [
+       [
+        "ja",
+        "graag",
+        "beetje",
+        "lekker",
+        "klein"
+       ]
+      ],
+      "say": [
+       "Ja graag, een klein beetje.",
+       "Ja, lekker!"
+      ],
+      "to": "koek"
+     }
+    ]
+   },
+   "koek": {
+    "nl": "Dan is er koffie, met een koekje. Eentje, hè?",
+    "en": "Then there’s coffee, with a biscuit. Just one, mind you!",
+    "task": "She is joking about a Dutch habit. React, and thank her.",
+    "replies": [
+     {
+      "keys": [
+       [
+        "dank*",
+        "lekker",
+        "één",
+        "eentje",
+        "een",
+        "twee",
+        "ja",
+        "grappig",
+        "natuurlijk",
+        "haha",
+        "graag",
+        "bedankt"
+       ]
+      ],
+      "say": [
+       "Haha, één koekje is genoeg. Dank je wel!",
+       "Lekker! Ik neem er één, ik beloof het."
+      ],
+      "to": "dag"
+     }
+    ],
+    "mood": "sly",
+    "pose": "explain"
+   },
+   "dag": {
+    "nl": "Gezellig! Kom je snel weer een keer langs?",
+    "en": "That was lovely! Will you come round again soon?",
+    "task": "Say goodbye and invite her too.",
+    "replies": [
+     {
+      "keys": [
+       [
+        "ja",
+        "graag",
+        "volgende",
+        "bij ons",
+        "bij mij",
+        "kom",
+        "tot",
+        "dank*",
+        "leuk",
+        "gezellig",
+        "natuurlijk"
+       ]
+      ],
+      "say": [
+       "Graag! De volgende keer bij ons?",
+       "Ja, leuk! Kom jij dan een keer bij mij eten?"
+      ],
+      "to": "eind"
+     }
+    ]
+   },
+   "eind": {
+    "nl": "Dat lijkt me heel leuk. Welterusten, en pas op de trap!",
+    "en": "I’d like that very much. Good night, and mind the stairs!",
+    "pose": "wave",
+    "mood": "happy"
+   }
+  }
+ },
+ {
+  "id": "tk-fiets",
+  "title": "Mijn fiets is weg!",
+  "titleEn": "My bike is gone!",
+  "level": "A2.2",
+  "place": "bikes",
+  "setting": "You come out of the station and your bike is not there. You talk to a police officer.",
+  "you": "the owner of the bike",
+  "who": {
+   "name": "Agent De Boer",
+   "role": "a police officer",
+   "voice": "male"
+  },
+  "formal": true,
+  "start": "hi",
+  "turns": {
+   "hi": {
+    "nl": "Goedemiddag. U kijkt boos. Wat is er gebeurd?",
+    "en": "Good afternoon. You look angry. What happened?",
+    "task": "Tell him about your bike.",
+    "replies": [
+     {
+      "keys": [
+       [
+        "fiets"
+       ],
+       [
+        "gestolen",
+        "weg",
+        "kwijt",
+        "verdwenen",
+        "niet",
+        "vinden"
+       ]
+      ],
+      "say": [
+       "Mijn fiets is gestolen!",
+       "Mijn fiets is weg. Ik kan hem nergens vinden."
+      ],
+      "to": "wanneer"
+     },
+     {
+      "keys": [
+       [
+        "fiets",
+        "gestolen"
+       ]
+      ],
+      "say": [
+       "Mijn fiets is gestolen!"
+      ],
+      "to": "wanneer"
+     }
+    ]
+   },
+   "wanneer": {
+    "nl": "Dat is vervelend. Wanneer hebt u hem voor het laatst gezien?",
+    "en": "That’s annoying. When did you last see it?",
+    "task": "Say when.",
+    "replies": [
+     {
+      "keys": [
+       [
+        "gisteren",
+        "vanochtend",
+        "vanmorgen",
+        "vanmiddag",
+        "uur",
+        "geleden",
+        "ochtend",
+        "vandaag",
+        "maandag",
+        "dinsdag",
+        "woensdag",
+        "donderdag",
+        "vrijdag",
+        "zaterdag",
+        "zondag",
+        "net",
+        "avond",
+        "half"
+       ]
+      ],
+      "say": [
+       "Vanochtend om acht uur.",
+       "Gisteravond, rond zeven uur.",
+       "Een uur geleden."
+      ],
+      "to": "waar"
+     }
+    ],
+    "pose": "think"
+   },
+   "waar": {
+    "nl": "En waar stond hij precies?",
+    "en": "And where exactly was it?",
+    "task": "Say where you had put it.",
+    "replies": [
+     {
+      "keys": [
+       [
+        "bij",
+        "voor",
+        "naast",
+        "achter",
+        "op",
+        "in",
+        "hier",
+        "daar",
+        "station",
+        "tegen",
+        "onder",
+        "tussen"
+       ]
+      ],
+      "say": [
+       "Hij stond hier, naast de ingang van het station.",
+       "Voor het station, bij de trap."
+      ],
+      "to": "uiterlijk"
+     }
+    ]
+   },
+   "uiterlijk": {
+    "nl": "Kunt u de fiets beschrijven?",
+    "en": "Can you describe the bike?",
+    "task": "Say what it looks like: colour, old or new, basket …",
+    "replies": [
+     {
+      "keys": [
+       [
+        "blauw",
+        "blauwe",
+        "rood",
+        "rode",
+        "zwart",
+        "zwarte",
+        "groen",
+        "groene",
+        "geel",
+        "gele",
+        "wit",
+        "witte",
+        "grijs",
+        "grijze",
+        "oranje",
+        "oud",
+        "oude",
+        "nieuw",
+        "nieuwe",
+        "mand",
+        "mandje",
+        "krat",
+        "elektrische",
+        "elektrisch",
+        "damesfiets",
+        "herenfiets",
+        "groot",
+        "grote",
+        "merk",
+        "licht"
+       ]
+      ],
+      "say": [
+       "Het is een oude, blauwe fiets met een mandje.",
+       "Hij is zwart en bijna nieuw."
+      ],
+      "to": "slot"
+     }
+    ]
+   },
+   "slot": {
+    "nl": "Stond hij op slot?",
+    "en": "Was it locked?",
+    "task": "Be honest …",
+    "replies": [
+     {
+      "keys": [
+       [
+        "nee",
+        "vergeten",
+        "niet",
+        "helaas"
+       ]
+      ],
+      "say": [
+       "Nee, ik ben het vergeten.",
+       "Eh, nee. Dat was dom."
+      ],
+      "to": "geenslot"
+     },
+     {
+      "keys": [
+       [
+        "ja",
+        "slot",
+        "sloten",
+        "natuurlijk",
+        "twee",
+        "zeker"
+       ]
+      ],
+      "say": [
+       "Ja, natuurlijk. Met twee sloten!",
+       "Ja, hij stond op slot."
+      ],
+      "to": "nummer"
+     }
+    ],
+    "mood": "sly"
+   },
+   "geenslot": {
+    "nl": "Tja. In Nederland doe je je fiets altijd op slot, zelfs voor vijf minuten. Hebt u het framenummer?",
+    "en": "Well. In the Netherlands you always lock your bike, even for five minutes. Do you have the frame number?",
+    "task": "Say yes, or say that you don’t know it.",
+    "replies": [
+     {
+      "keys": [
+       [
+        "nee",
+        "niet",
+        "weet",
+        "geen",
+        "wat",
+        "thuis"
+       ]
+      ],
+      "say": [
+       "Nee, dat weet ik niet.",
+       "Dat heb ik thuis. Ik kan het opzoeken."
+      ],
+      "to": "aangifte"
+     },
+     {
+      "keys": [
+       [
+        "ja",
+        "foto",
+        "telefoon",
+        "heb"
+       ]
+      ],
+      "say": [
+       "Ja, ik heb een foto op mijn telefoon."
+      ],
+      "to": "aangifte"
+     }
+    ],
+    "pose": "shrug"
+   },
+   "nummer": {
+    "nl": "Heel verstandig. Hebt u het framenummer?",
+    "en": "Very sensible. Do you have the frame number?",
+    "task": "Say yes, or say that you don’t know it.",
+    "replies": [
+     {
+      "keys": [
+       [
+        "nee",
+        "niet",
+        "weet",
+        "geen",
+        "wat",
+        "thuis"
+       ]
+      ],
+      "say": [
+       "Nee, dat weet ik niet.",
+       "Dat heb ik thuis. Ik kan het opzoeken."
+      ],
+      "to": "aangifte"
+     },
+     {
+      "keys": [
+       [
+        "ja",
+        "foto",
+        "telefoon",
+        "heb"
+       ]
+      ],
+      "say": [
+       "Ja, ik heb een foto op mijn telefoon."
+      ],
+      "to": "aangifte"
+     }
+    ]
+   },
+   "aangifte": {
+    "nl": "Goed. U kunt op internet aangifte doen, met uw DigiD. Weet u hoe dat werkt?",
+    "en": "All right. You can report it online, with your DigiD. Do you know how that works?",
+    "task": "Ask him to explain, or say that you know.",
+    "replies": [
+     {
+      "keys": [
+       [
+        "nee",
+        "niet",
+        "hoe",
+        "uitleggen",
+        "vertellen",
+        "helpen"
+       ]
+      ],
+      "say": [
+       "Nee, kunt u dat uitleggen?",
+       "Nee, hoe werkt dat?"
+      ],
+      "to": "uitleg"
+     },
+     {
+      "keys": [
+       [
+        "ja",
+        "weet",
+        "dank*",
+        "lukt"
+       ]
+      ],
+      "say": [
+       "Ja, dat weet ik. Dank u wel.",
+       "Ja, dat lukt wel."
+      ],
+      "to": "kijk"
+     }
+    ]
+   },
+   "uitleg": {
+    "nl": "U gaat naar de site van de politie en klikt op “aangifte doen”. Daarna vult u alles in.",
+    "en": "You go to the police website and click on “report a crime”. Then you fill everything in.",
+    "task": "Say that you will do that tonight.",
+    "replies": [
+     {
+      "keys": [
+       [
+        "doe",
+        "zal",
+        "ga",
+        "vanavond",
+        "dank*",
+        "oké",
+        "goed",
+        "duidelijk",
+        "bedankt",
+        "prima"
+       ]
+      ],
+      "say": [
+       "Dat zal ik vanavond doen. Dank u wel.",
+       "Duidelijk. Ik doe het vanavond."
+      ],
+      "to": "kijk"
+     }
+    ],
+    "pose": "explain"
+   },
+   "kijk": {
+    "nl": "Eén vraagje nog. Staat daar niet toevallig een fiets, achter die boom?",
+    "en": "One more question. Isn’t that a bike over there, by any chance, behind that tree?",
+    "task": "It is yours! React.",
+    "replies": [
+     {
+      "keys": [],
+      "say": [
+       "O ja! Dat is mijn fiets! Wat stom van mij.",
+       "Hé, daar is hij! Sorry voor de moeite."
+      ],
+      "to": "dag",
+      "words": 1
+     }
+    ],
+    "pose": "point",
+    "mood": "sly"
+   },
+   "dag": {
+    "nl": "Dat gebeurt elke dag, hoor. Fijne avond, en zet hem op slot!",
+    "en": "That happens every day, you know. Have a nice evening, and lock it!",
+    "pose": "wave",
+    "mood": "happy"
+   }
+  }
+ },
+ {
+  "id": "tk-lekkage",
+  "title": "Water uit het plafond",
+  "titleEn": "Water from the ceiling",
+  "level": "A2.2",
+  "place": "home",
+  "setting": "Water is dripping into your living room. You call your landlord, who is in no hurry.",
+  "you": "the tenant",
+  "who": {
+   "name": "Meneer Visser",
+   "role": "your landlord",
+   "voice": "male"
+  },
+  "formal": true,
+  "phone": true,
+  "start": "hi",
+  "turns": {
+   "hi": {
+    "nl": "Met Visser. Wat kan ik voor u doen?",
+    "en": "Visser speaking. What can I do for you?",
+    "task": "Explain the problem.",
+    "replies": [
+     {
+      "keys": [
+       [
+        "water",
+        "lekkage",
+        "lek",
+        "lekt",
+        "druppelt",
+        "plafond",
+        "nat"
+       ]
+      ],
+      "say": [
+       "Goedemiddag. Er komt water uit het plafond.",
+       "Er is een lekkage in mijn woonkamer.",
+       "Het plafond lekt!"
+      ],
+      "to": "sinds"
+     }
+    ]
+   },
+   "sinds": {
+    "nl": "O jee. Hoelang hebt u daar al last van?",
+    "en": "Oh dear. How long have you been having trouble with that?",
+    "task": "Say since when.",
+    "replies": [
+     {
+      "keys": [
+       [
+        "sinds",
+        "gisteren",
+        "uur",
+        "dagen",
+        "dag",
+        "week",
+        "vanochtend",
+        "vanmorgen",
+        "vannacht",
+        "net",
+        "al",
+        "vandaag",
+        "pas"
+       ]
+      ],
+      "say": [
+       "Sinds vanochtend.",
+       "Al twee dagen, en het wordt erger."
+      ],
+      "to": "kraan"
+     }
+    ],
+    "mood": "surprised"
+   },
+   "kraan": {
+    "nl": "Hebt u de hoofdkraan al dichtgedraaid?",
+    "en": "Have you turned off the main tap yet?",
+    "task": "Say yes, or ask where it is.",
+    "replies": [
+     {
+      "keys": [
+       [
+        "nee",
+        "niet",
+        "waar",
+        "weet",
+        "welke",
+        "wat"
+       ]
+      ],
+      "say": [
+       "Nee, waar zit die?",
+       "Nee, ik weet niet waar die zit."
+      ],
+      "to": "meterkast"
+     },
+     {
+      "keys": [
+       [
+        "ja",
+        "al",
+        "dicht",
+        "gedaan",
+        "meteen",
+        "natuurlijk"
+       ]
+      ],
+      "say": [
+       "Ja, dat heb ik meteen gedaan.",
+       "Ja, die is dicht."
+      ],
+      "to": "dinsdag"
+     }
+    ]
+   },
+   "meterkast": {
+    "nl": "Die zit meestal in de meterkast, naast de voordeur. Draait u hem even dicht?",
+    "en": "It’s usually in the meter cupboard, next to the front door. Could you turn it off?",
+    "task": "Say that you are doing it now.",
+    "replies": [
+     {
+      "keys": [
+       [
+        "ja",
+        "doe",
+        "ga",
+        "oké",
+        "goed",
+        "moment",
+        "momentje",
+        "dicht",
+        "gelukt",
+        "gedaan",
+        "zal"
+       ]
+      ],
+      "say": [
+       "Ja, dat doe ik nu meteen.",
+       "Momentje … Ja, hij is dicht."
+      ],
+      "to": "dinsdag"
+     }
+    ]
+   },
+   "dinsdag": {
+    "nl": "Mooi. Ik kan volgende week dinsdag iemand sturen.",
+    "en": "Good. I can send someone on Tuesday next week.",
+    "task": "That is far too late. Say so, politely but firmly.",
+    "replies": [
+     {
+      "keys": [
+       [
+        "te laat",
+        "eerder",
+        "vandaag",
+        "sneller",
+        "dringend",
+        "niet",
+        "nee",
+        "nu",
+        "zo lang",
+        "wachten",
+        "meteen",
+        "direct",
+        "spoed",
+        "morgen",
+        "te lang"
+       ]
+      ],
+      "say": [
+       "Dat is te laat. Kan er vandaag iemand komen?",
+       "Zo lang kan ik niet wachten, want alles wordt nat.",
+       "Sorry, maar dit is echt dringend."
+      ],
+      "to": "gelijk"
+     },
+     {
+      "keys": [
+       [
+        "goed",
+        "oké",
+        "prima",
+        "dinsdag",
+        "ja"
+       ]
+      ],
+      "say": [
+       "Goed, dinsdag dan."
+      ],
+      "to": "emmer"
+     }
+    ],
+    "pose": "shrug",
+    "mood": "neutral"
+   },
+   "emmer": {
+    "nl": "Zet u er dan zolang een emmer onder. Of is het echt heel veel water?",
+    "en": "Put a bucket under it for now then. Or is it really a lot of water?",
+    "task": "Tell him it can’t wait.",
+    "replies": [
+     {
+      "keys": [
+       [
+        "ja",
+        "veel",
+        "echt",
+        "heel",
+        "erg",
+        "niet",
+        "nat",
+        "vandaag",
+        "eerder",
+        "emmers",
+        "vol",
+        "hele"
+       ]
+      ],
+      "say": [
+       "Ja, het is echt heel veel. Mijn bank is al nat!",
+       "Ja, de emmer is al vol. Kan het eerder?"
+      ],
+      "to": "gelijk"
+     }
+    ]
+   },
+   "gelijk": {
+    "nl": "U hebt gelijk, dat kan niet wachten. Ik bel nu de loodgieter. Bent u vanmiddag thuis?",
+    "en": "You’re right, that can’t wait. I’ll call the plumber now. Will you be home this afternoon?",
+    "task": "Say yes, or explain that a neighbour can open the door.",
+    "replies": [
+     {
+      "keys": [
+       [
+        "nee",
+        "niet",
+        "werk",
+        "werken",
+        "buurvrouw",
+        "buurman",
+        "buren",
+        "later",
+        "na"
+       ]
+      ],
+      "say": [
+       "Nee, ik moet werken, maar mijn buurvrouw kan de deur opendoen.",
+       "Nee, pas na vijf uur."
+      ],
+      "to": "buur"
+     },
+     {
+      "keys": [
+       [
+        "ja",
+        "thuis",
+        "hele",
+        "blijf",
+        "zeker"
+       ]
+      ],
+      "say": [
+       "Ja, ik ben de hele middag thuis.",
+       "Ja, ik blijf thuis."
+      ],
+      "to": "betaalt"
+     }
+    ]
+   },
+   "buur": {
+    "nl": "Dat is ook goed. Ik geef het door aan de loodgieter.",
+    "en": "That’s fine too. I’ll pass it on to the plumber.",
+    "task": "Ask who pays for the repair.",
+    "replies": [
+     {
+      "keys": [
+       [
+        "betaalt",
+        "betalen",
+        "kost",
+        "kosten",
+        "rekening"
+       ]
+      ],
+      "say": [
+       "En wie betaalt de reparatie?",
+       "Moet ik iets betalen?"
+      ],
+      "to": "kosten"
+     }
+    ]
+   },
+   "betaalt": {
+    "nl": "Dan komt hij tussen twee en vier. Is verder alles duidelijk?",
+    "en": "Then he’ll come between two and four. Is everything else clear?",
+    "task": "Ask who pays for the repair.",
+    "replies": [
+     {
+      "keys": [
+       [
+        "betaalt",
+        "betalen",
+        "kost",
+        "kosten",
+        "rekening"
+       ]
+      ],
+      "say": [
+       "En wie betaalt de reparatie?",
+       "Moet ik iets betalen?"
+      ],
+      "to": "kosten"
+     }
+    ]
+   },
+   "kosten": {
+    "nl": "Ik natuurlijk, het is mijn huis. Maar maakt u wel foto’s voor de verzekering.",
+    "en": "I do, of course, it’s my house. But do take photos for the insurance.",
+    "task": "Say that you will, and thank him.",
+    "replies": [
+     {
+      "keys": [
+       [
+        "dank*",
+        "bedankt",
+        "doe",
+        "zal",
+        "foto",
+        "foto's",
+        "goed",
+        "oké",
+        "prima"
+       ]
+      ],
+      "say": [
+       "Dat zal ik doen. Bedankt voor uw hulp.",
+       "Ik maak meteen foto’s. Dank u wel."
+      ],
+      "to": "dag"
+     }
+    ],
+    "pose": "explain",
+    "mood": "happy"
+   },
+   "dag": {
+    "nl": "Graag gedaan. Sterkte ermee, en tot horens!",
+    "en": "You’re welcome. Good luck with it, and speak to you soon!",
+    "mood": "happy"
+   }
+  }
+ },
+ {
+  "id": "tk-gesprek",
+  "title": "Het sollicitatiegesprek",
+  "titleEn": "The job interview",
+  "level": "B1",
+  "place": "office",
+  "setting": "You have applied for a job at a small company. Mevrouw Bakker asks the questions.",
+  "you": "the applicant",
+  "who": {
+   "name": "Mevrouw Bakker",
+   "role": "the manager",
+   "voice": "female"
+  },
+  "formal": true,
+  "start": "hi",
+  "turns": {
+   "hi": {
+    "nl": "Goedemorgen, welkom. Kunt u iets over uzelf vertellen?",
+    "en": "Good morning, welcome. Can you tell me something about yourself?",
+    "task": "Introduce yourself in two or three sentences.",
+    "replies": [
+     {
+      "keys": [],
+      "say": [
+       "Ik ben {me}. Ik kom uit Iran en ik woon nu in Nederland. Ik heb veel ervaring in mijn vak."
+      ],
+      "to": "waarom",
+      "words": 6
+     }
+    ],
+    "mood": "happy"
+   },
+   "waarom": {
+    "nl": "Dank u. Waarom wilt u graag bij ons werken?",
+    "en": "Thank you. Why would you like to work for us?",
+    "task": "Give a reason with “omdat” or “want”.",
+    "replies": [
+     {
+      "keys": [
+       [
+        "omdat",
+        "want",
+        "graag",
+        "bedrijf",
+        "team",
+        "interessant",
+        "leuk",
+        "leren",
+        "ervaring",
+        "projecten"
+       ]
+      ],
+      "say": [
+       "Omdat ik graag in een klein team werk.",
+       "Omdat uw bedrijf interessante projecten heeft."
+      ],
+      "to": "sterk"
+     }
+    ]
+   },
+   "sterk": {
+    "nl": "Mooi om te horen. Wat is uw sterkste kant?",
+    "en": "Good to hear. What is your greatest strength?",
+    "task": "Name something you are good at.",
+    "replies": [
+     {
+      "keys": [],
+      "say": [
+       "Ik blijf rustig als het druk is.",
+       "Ik werk nauwkeurig en ik leer snel."
+      ],
+      "to": "zwak",
+      "words": 3
+     }
+    ]
+   },
+   "zwak": {
+    "nl": "En wat vindt u nog lastig?",
+    "en": "And what do you still find difficult?",
+    "task": "Name something, and what you do about it.",
+    "replies": [
+     {
+      "keys": [],
+      "say": [
+       "Ik vind telefoneren in het Nederlands nog lastig, maar ik oefen elke dag.",
+       "Soms wil ik alles zelf doen, maar ik leer om hulp te vragen."
+      ],
+      "to": "kritiek",
+      "words": 4
+     }
+    ],
+    "pose": "think"
+   },
+   "kritiek": {
+    "nl": "Dat is eerlijk. Stel, een collega is het niet met u eens. Wat doet u dan?",
+    "en": "That’s honest. Suppose a colleague disagrees with you. What do you do then?",
+    "task": "Say what you would do.",
+    "replies": [
+     {
+      "keys": [],
+      "say": [
+       "Dan luister ik eerst en daarna leg ik mijn mening uit.",
+       "Ik zou er rustig met hem over praten."
+      ],
+      "to": "begin",
+      "words": 4
+     }
+    ]
+   },
+   "begin": {
+    "nl": "Goed antwoord. Wanneer zou u kunnen beginnen?",
+    "en": "Good answer. When could you start?",
+    "task": "Say when.",
+    "replies": [
+     {
+      "keys": [
+       [
+        "januari",
+        "februari",
+        "maart",
+        "april",
+        "mei",
+        "juni",
+        "juli",
+        "augustus",
+        "september",
+        "oktober",
+        "november",
+        "december",
+        "maand",
+        "week",
+        "weken",
+        "direct",
+        "meteen",
+        "maandag",
+        "morgen",
+        "vanaf",
+        "volgende",
+        "per",
+        "snel"
+       ]
+      ],
+      "say": [
+       "Ik zou over een maand kunnen beginnen.",
+       "Vanaf 1 maart.",
+       "Ik kan meteen beginnen."
+      ],
+      "to": "vragen"
+     }
+    ]
+   },
+   "vragen": {
+    "nl": "Uitstekend. Hebt u nog vragen voor ons?",
+    "en": "Excellent. Do you have any questions for us?",
+    "task": "Ask about working from home, the hours or the team.",
+    "replies": [
+     {
+      "keys": [
+       [
+        "thuis",
+        "thuiswerken",
+        "uur",
+        "uren",
+        "team",
+        "collega's",
+        "salaris",
+        "vakantie",
+        "vakantiedagen",
+        "cursus",
+        "opleiding",
+        "hoeveel",
+        "wanneer",
+        "hoe",
+        "wat",
+        "kan",
+        "mag",
+        "is er"
+       ]
+      ],
+      "say": [
+       "Kan ik soms thuiswerken?",
+       "Hoe groot is het team?",
+       "Hoeveel uur per week is de baan?"
+      ],
+      "to": "goed"
+     },
+     {
+      "keys": [
+       [
+        "nee",
+        "geen",
+        "duidelijk"
+       ]
+      ],
+      "say": [
+       "Nee, alles is duidelijk."
+      ],
+      "to": "tweede"
+     }
+    ]
+   },
+   "goed": {
+    "nl": "Een goede vraag. Daar praten we graag over in een tweede gesprek. Hebt u volgende week tijd?",
+    "en": "A good question. We’d be happy to talk about that in a second interview. Do you have time next week?",
+    "task": "Accept, and say which day suits you.",
+    "replies": [
+     {
+      "keys": [
+       [
+        "ja",
+        "graag",
+        "maandag",
+        "dinsdag",
+        "woensdag",
+        "donderdag",
+        "vrijdag",
+        "kan",
+        "prima",
+        "tijd",
+        "past"
+       ]
+      ],
+      "say": [
+       "Ja, graag. Woensdag komt mij goed uit.",
+       "Ja, dinsdagochtend kan ik."
+      ],
+      "to": "dag"
+     },
+     {
+      "keys": [
+       [
+        "nee",
+        "niet",
+        "helaas",
+        "week daarna",
+        "later"
+       ]
+      ],
+      "say": [
+       "Helaas niet, maar de week daarna wel."
+      ],
+      "to": "dag"
+     }
+    ],
+    "mood": "happy"
+   },
+   "tweede": {
+    "nl": "Dan nodigen we u graag uit voor een tweede gesprek. Hebt u volgende week tijd?",
+    "en": "Then we’d like to invite you to a second interview. Do you have time next week?",
+    "task": "Accept, and say which day suits you.",
+    "replies": [
+     {
+      "keys": [
+       [
+        "ja",
+        "graag",
+        "maandag",
+        "dinsdag",
+        "woensdag",
+        "donderdag",
+        "vrijdag",
+        "kan",
+        "prima",
+        "tijd",
+        "past"
+       ]
+      ],
+      "say": [
+       "Ja, graag. Woensdag komt mij goed uit.",
+       "Ja, dinsdagochtend kan ik."
+      ],
+      "to": "dag"
+     },
+     {
+      "keys": [
+       [
+        "nee",
+        "niet",
+        "helaas",
+        "week daarna",
+        "later"
+       ]
+      ],
+      "say": [
+       "Helaas niet, maar de week daarna wel."
+      ],
+      "to": "dag"
+     }
+    ],
+    "mood": "happy"
+   },
+   "dag": {
+    "nl": "Afgesproken. U krijgt vandaag een mail. Bedankt voor uw komst!",
+    "en": "Agreed. You’ll get an email today. Thank you for coming!",
+    "pose": "wave",
+    "mood": "happy"
+   }
+  }
+ },
+ {
+  "id": "tk-mening",
+  "title": "Geen auto’s meer",
+  "titleEn": "No more cars",
+  "level": "B1",
+  "place": "cafe",
+  "setting": "Daan has read the paper and wants to know what you think.",
+  "you": "yourself",
+  "who": {
+   "name": "Daan",
+   "role": "a friend",
+   "voice": "male"
+  },
+  "formal": false,
+  "start": "hi",
+  "turns": {
+   "hi": {
+    "nl": "Heb je het gelezen? De gemeente wil geen auto’s meer in het centrum. Wat vind jij daarvan?",
+    "en": "Have you read it? The council wants no more cars in the centre. What do you think about that?",
+    "task": "Give your opinion: “Ik vind het een goed idee, want …” or “Ik ben het er niet mee eens.”",
+    "replies": [
+     {
+      "keys": [
+       [
+        "slecht",
+        "tegen",
+        "oneens",
+        "niet mee eens",
+        "niet goed",
+        "geen goed",
+        "onzin",
+        "vervelend",
+        "lastig",
+        "niks",
+        "belachelijk",
+        "onhandig",
+        "jammer"
+       ]
+      ],
+      "say": [
+       "Ik vind het geen goed plan, want veel mensen hebben een auto nodig.",
+       "Ik ben het er niet mee eens."
+      ],
+      "to": "tegen"
+     },
+     {
+      "keys": [
+       [
+        "goed",
+        "voor",
+        "eens",
+        "mooi",
+        "prima",
+        "beter",
+        "leuk",
+        "fijn",
+        "super",
+        "geweldig",
+        "rustig",
+        "schoon",
+        "schoner"
+       ]
+      ],
+      "say": [
+       "Ik vind het een goed idee, want dan is het rustiger.",
+       "Daar ben ik voor."
+      ],
+      "to": "voor"
+     }
+    ],
+    "mood": "surprised"
+   },
+   "voor": {
+    "nl": "Hm. Maar hoe komen oude mensen dan bij de winkels?",
+    "en": "Hm. But how will old people get to the shops then?",
+    "task": "Think of a solution.",
+    "replies": [
+     {
+      "keys": [
+       [
+        "bus",
+        "taxi",
+        "tram",
+        "fiets",
+        "lopen",
+        "hulp",
+        "helpen",
+        "uitzondering",
+        "familie",
+        "busje",
+        "openbaar",
+        "vervoer",
+        "bezorgen",
+        "parkeren",
+        "buiten"
+       ]
+      ],
+      "say": [
+       "Zij kunnen de bus of een taxi nemen.",
+       "Er moet een uitzondering komen voor oudere mensen."
+      ],
+      "to": "winkels"
+     },
+     {
+      "keys": [],
+      "say": [
+       "Dat is een goed punt. Misschien komt er een klein busje."
+      ],
+      "to": "winkels",
+      "words": 4
+     }
+    ],
+    "pose": "think"
+   },
+   "tegen": {
+    "nl": "Maar de lucht wordt dan toch veel schoner?",
+    "en": "But won’t the air become much cleaner then?",
+    "task": "Agree partly, and say “maar …”.",
+    "replies": [
+     {
+      "keys": [],
+      "say": [
+       "Dat klopt, maar elektrische auto’s zijn ook schoon.",
+       "Ja, dat is waar, maar ik heb mijn auto nodig voor mijn werk."
+      ],
+      "to": "winkels",
+      "words": 4
+     }
+    ],
+    "pose": "explain"
+   },
+   "winkels": {
+    "nl": "Daar zit wat in. En denk je dat de winkels dan minder klanten krijgen?",
+    "en": "You have a point. And do you think the shops will get fewer customers then?",
+    "task": "Say what you think, and why.",
+    "replies": [
+     {
+      "keys": [],
+      "say": [
+       "Nee, ik denk dat er juist meer mensen komen wandelen.",
+       "Ja, want mensen willen hun auto dichtbij parkeren."
+      ],
+      "to": "baas",
+      "words": 4
+     }
+    ]
+   },
+   "baas": {
+    "nl": "Oké. Stel dat jij de burgemeester bent. Wat zou je doen?",
+    "en": "Okay. Suppose you are the mayor. What would you do?",
+    "task": "Use “ik zou …”.",
+    "replies": [
+     {
+      "keys": [
+       [
+        "zou",
+        "zouden",
+        "ga",
+        "wil",
+        "maak",
+        "moet"
+       ]
+      ],
+      "say": [
+       "Ik zou het eerst in één straat proberen.",
+       "Ik zou meer parkeerplaatsen buiten de stad maken."
+      ],
+      "to": "stem"
+     },
+     {
+      "keys": [],
+      "say": [
+       "Ik zou het eerst in één straat proberen."
+      ],
+      "to": "stem",
+      "words": 4
+     }
+    ],
+    "mood": "sly"
+   },
+   "stem": {
+    "nl": "Ha! Op jou zou ik stemmen. Nog een kopje koffie, burgemeester?",
+    "en": "Ha! I’d vote for you. Another cup of coffee, Mayor?",
+    "task": "Say yes or no.",
+    "replies": [
+     {
+      "keys": [
+       [
+        "nee",
+        "niet",
+        "genoeg",
+        "moet gaan"
+       ]
+      ],
+      "say": [
+       "Nee, dank je. Ik moet weer regeren!",
+       "Nee, ik heb genoeg gehad."
+      ],
+      "to": "dag"
+     },
+     {
+      "keys": [
+       [
+        "ja",
+        "graag",
+        "prima",
+        "goed",
+        "oké",
+        "ok",
+        "natuurlijk",
+        "zeker",
+        "lekker",
+        "leuk",
+        "gezellig",
+        "doe maar",
+        "dat kan"
+       ]
+      ],
+      "say": [
+       "Ja, graag. En een koekje!",
+       "Lekker, ja."
+      ],
+      "to": "dag"
+     }
+    ],
+    "mood": "happy"
+   },
+   "dag": {
+    "nl": "Haha! Zo ken ik je weer. Ik betaal deze keer.",
+    "en": "Haha! That’s more like you. I’m paying this time.",
+    "pose": "cheer",
+    "mood": "happy"
+   }
+  }
+ }
+]

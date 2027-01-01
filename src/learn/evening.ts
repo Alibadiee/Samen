@@ -6,6 +6,8 @@ import { currentLesson } from './street';
 import { lessonKey, openedUnits, WEAK_TAG_MIN_ERRORS } from './planner';
 import { cardStates, unitWordCards, type CardState } from './srs';
 import { strengthOf } from './strength';
+import { TALKS, type Talk } from '../content/talks';
+import { TALK_UNIT, talkFor } from './talk';
 
 /**
  * One evening, from the first word to the last. The learner picks how long it lasts; each block ends at a time on that
@@ -414,13 +416,15 @@ export type Item =
   /** A word met before, from English to Dutch for the first time. */
   | { kind: 'recall'; word: string }
   | { kind: 'exercise'; unitId: string; exercise: Exercise; /** The mistake of tonight this puts right. */ fixes?: string; tag?: GrammarTag }
-  | { kind: 'role'; unitId: string };
+  | { kind: 'role'; unitId: string }
+  /** A conversation with one of the characters, in your own words. */
+  | { kind: 'talk'; talkId: string };
 
 /** Usual time with one new flashcard: read it, hear it, turn it over, look at the examples. */
 export const CARD_SECONDS = 20;
 
 /** Usual time for one task, for planning only. */
-export const itemSeconds = (i: Item, review = 12) => (i.kind === 'card' ? review : i.kind === 'deck' ? CARD_SECONDS * i.words.length : i.kind === 'recall' ? 10 : i.kind === 'match' ? 30 : i.kind === 'role' ? 200 : 35);
+export const itemSeconds = (i: Item, review = 12) => (i.kind === 'card' ? review : i.kind === 'deck' ? CARD_SECONDS * i.words.length : i.kind === 'recall' ? 10 : i.kind === 'match' ? 30 : i.kind === 'role' || i.kind === 'talk' ? 200 : 35);
 
 /** Id of "say a part" of a unit's conversation, as it is recorded. */
 export const roleId = (unit: Unit) => `${unit.dialogue.id}-role`;
@@ -431,6 +435,18 @@ function roleFor(t: Tonight): Unit | undefined {
   return opened(t.units, t.st)
     .filter((u) => at(u, u.dialogue.id) !== undefined && (at(u, roleId(u)) ?? 0) < t.dayStart)
     .sort((a, b) => (at(a, roleId(a)) ?? 0) - (at(b, roleId(b)) ?? 0) || b.number - a.number)[0];
+}
+
+/** One conversation an evening: in your own words, or a part you know from a lesson, whichever was longest ago. */
+function conversationFor(t: Tonight): Item | undefined {
+  const role = roleFor(t);
+  const talk = talkFor(t.st, opened(t.units, t.st).at(-1)?.level ?? 'A1.2', t.dayStart);
+  const last = (want: (id: string) => boolean) => Math.max(0, ...Object.entries(t.st.exerciseLastWall).flatMap(([id, at]) => (want(id) ? [at] : [])));
+  const talked = last((id) => id.startsWith(`${TALK_UNIT}/`));
+  const acted = last((id) => id.endsWith('-role'));
+  if (Math.max(talked, acted) >= t.dayStart) return undefined;
+  if (talk && (!role || talked <= acted)) return { kind: 'talk', talkId: talk.id };
+  return role && { kind: 'role', unitId: role.id };
 }
 
 /** Five words, the phrases of tonight, the other words, and then the words of earlier evenings from English to Dutch. */
@@ -460,9 +476,9 @@ export function itemsFor(kind: BlockKind, t: Tonight, e: Pick<Evening, 'misses'>
     case 'words':
       return t.waiting > BACKLOG ? t.due.map(cardItem) : [...learnItems(t), ...t.due.map(cardItem)];
     case 'speak': {
-      const role = roleFor(t);
+      const first = conversationFor(t);
       const of = (want: (x: Exercise) => boolean, max: number) => pickExercises(t.units, t.st, t.dayStart, want, max).map((p): Item => ({ kind: 'exercise', ...p }));
-      return [...(role ? [{ kind: 'role', unitId: role.id } as Item] : []), ...of(isSpeaking, 12), ...of(isListening, 12)];
+      return [...(first ? [first] : []), ...of(isSpeaking, 12), ...of(isListening, 12)];
     }
     case 'fix':
       return [
@@ -487,6 +503,8 @@ export interface Outline {
   weak: GrammarTag[];
   work: Work | undefined;
   role: boolean;
+  /** The conversation in your own words, when it is one of those tonight. */
+  talk: Talk | undefined;
   /** Estimated minutes for each part, adding up to the evening. */
   parts: { warm: number; words: number; lesson: number; speak: number; fix: number };
 }
@@ -502,6 +520,7 @@ export function outline(t: Tonight, minutes: number): Outline {
   const speak = Math.round(Math.min(planned('speak'), need('speak')));
   const fix = Math.round(planned('fix'));
   const quick = minutes < QUICK_BELOW;
+  const first = itemsFor('speak', t, { misses: [] })[0];
   return {
     minutes,
     reviews: t.due.length,
@@ -509,7 +528,8 @@ export function outline(t: Tonight, minutes: number): Outline {
     phrases: t.waiting > BACKLOG ? 0 : t.phrases.length,
     weak: t.weak,
     work: workFor(t, 0),
-    role: itemsFor('speak', t, { misses: [] })[0]?.kind === 'role',
+    role: first?.kind === 'role',
+    talk: first?.kind === 'talk' ? TALKS.find((x) => x.id === first.talkId) : undefined,
     parts: { warm, words, speak, fix, lesson: quick ? 0 : minutes - warm - words - speak - fix },
   };
 }

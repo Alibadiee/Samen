@@ -17,8 +17,10 @@ import { useFriends } from '../useFriends';
 import { useOpenGame } from '../useOpenGame';
 import { useLive } from '../useService';
 import { ConflictCenter } from './ConflictCenter';
+import { talkFor } from '../../learn/talk';
 import { nextStory } from '../watched';
 import { EarsPicture, StoryPicture } from './Stories';
+import { TalkPicture } from './Talks';
 import { savedLabel, statusLabel } from './SyncSettings';
 
 const NUMBER = ['No', 'One', 'Two', 'Three', 'Four', 'Five', 'Six', 'Seven'];
@@ -88,11 +90,12 @@ export function Home() {
   const steps = begun?.steps.length ?? 0;
 
   const { work, parts } = plan;
+  const talk = plan.talk ?? talkFor(state, lesson?.unit.level ?? 'B1')!;
   const ride = [
     { title: 'Warm up', what: plan.reviews ? `${plural(plan.reviews, 'word')} to review` : 'Nothing to review yet', min: parts.warm },
     { title: 'New words', what: plan.words || plan.phrases ? [plan.words && plural(plan.words, 'new word'), plan.phrases && plural(plan.phrases, 'phrase')].filter(Boolean).join(', ') : tonight.waiting > BACKLOG ? 'First the words that are waiting' : 'You had them all today', min: parts.words },
     { title: 'Lesson', what: !work ? 'A mix of what you know' : work.lessonId === 'test' ? `Test of unit ${work.unit.number}` : work.lesson!.title, min: parts.lesson },
-    { title: 'Speak', what: plan.role ? 'Act out a conversation' : 'Say it aloud', min: parts.speak },
+    { title: 'Speak', what: plan.talk ? `A conversation: ${plan.talk.titleEn.toLowerCase()}` : plan.role ? 'Act out a conversation' : 'Say it aloud', min: parts.speak },
     { title: 'Fix mistakes', what: plan.weak.length ? plan.weak.map((w) => GRAMMAR_TAGS[w]).join(', ') : 'What goes wrong tonight', min: parts.fix },
   ];
   const gone = evening ? Math.round(evening.ms / 60_000) : 0;
@@ -267,6 +270,21 @@ export function Home() {
         </div>
 
         <div className="two-ways">
+          <div className="card">
+            <TalkPicture talk={talk} />
+            <h2>Just talk</h2>
+            <p>
+              <strong lang="nl">{talk.title}</strong>. Answer {talk.who.name} in your own words. There is no single right answer.
+            </p>
+            <div className="row">
+              <button type="button" className="say" onClick={() => go({ name: 'talks', id: talk.id })}>
+                Start talking
+              </button>
+              <button type="button" className="ghost" onClick={() => go({ name: 'talks' })}>
+                All talks
+              </button>
+            </div>
+          </div>
           <div className="card">
             <StoryPicture story={story} />
             <h2>A little story</h2>
