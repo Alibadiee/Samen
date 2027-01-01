@@ -77,6 +77,12 @@ describe('the evening', () => {
     // The one put back comes once more, and an arrow key passes it.
     await waitFor(() => expect(head()).toBe(lemmaLabel(words[2]!)));
     fireEvent.keyDown(window, { key: 'ArrowRight' });
+    // Then the five are put with their meanings.
+    await screen.findByText('Put them together');
+    for (const w of words) {
+      fireEvent.click(within(screen.getByRole('group', { name: 'Dutch' })).getByText((_, el) => el?.tagName === 'BUTTON' && el.textContent === lemmaLabel(w)));
+      fireEvent.click(within(screen.getByRole('group', { name: 'English' })).getByText(w.en));
+    }
     await waitFor(() => expect(head()).toBe(PHRASES[0]!.lemma));
     const st = await service.profileState(p);
     expect(Object.keys(st.starred)).toEqual([`w:u01:${words[1]!.id}`]);

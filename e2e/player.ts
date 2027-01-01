@@ -51,6 +51,17 @@ export function doNext(page: Page, right: boolean): Promise<string | null> {
     if (check) return press(check, `${block}: check`);
     const empty = [...main.querySelectorAll<HTMLInputElement>('input[type="text"]')].filter((i) => !i.disabled && !i.value);
     if (empty.length) return empty.forEach((i) => type(i, 'dat weet ik niet')), `${block}: type`;
+    const match = main.querySelector('.match');
+    if (match) {
+      const [nl, en] = [...match.children].map((c) => [...c.querySelectorAll('button')].filter((b) => !b.disabled));
+      if (!nl!.length) return null;
+      const on = nl!.find((b) => b.getAttribute('aria-pressed') === 'true');
+      if (!on) return press(nl![0]!, `${block}: match`);
+      // Another meaning each time, until it is the right one.
+      const tries = window as unknown as { tries?: number };
+      tries.tries = (tries.tries ?? 0) + 1;
+      return press(en![tries.tries % en!.length]!, `${block}: match`);
+    }
     const options = [...main.querySelectorAll<HTMLButtonElement>('.option')].filter((b) => !b.disabled);
     if (options.length) return press(options[0]!, `${block}: choose`);
     return null;

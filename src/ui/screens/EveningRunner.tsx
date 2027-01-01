@@ -1,19 +1,23 @@
-import { useCallback, useEffect, useRef, useState, type ReactNode } from 'react';
+import { useCallback, useEffect, useMemo, useRef, useState, type ReactNode } from 'react';
 import { XP } from '../../app/learning';
 import { GRAMMAR_TAGS } from '../../content/taxonomy';
-import { BLOCK_NAMES, blockEnds, blockOf, blocksOf, itemsFor, mustLeave, newEvening, nextBlock, roleId, tenMore, totalMinutes, workFor, type Evening, type Item } from '../../learn/evening';
+import { BLOCK_NAMES, blockEnds, blockOf, blocksOf, grownTonight, itemsFor, mustLeave, newEvening, nextBlock, roleId, tenMore, totalMinutes, workFor, type Evening, type Item } from '../../learn/evening';
 import { STEP_SECONDS } from '../../learn/lesson';
 import { PHRASE_UNIT } from '../../content/phrases';
 import { lemmaLabel } from '../../content/spoken';
 import { lexemeForCard, lexemeOf } from '../../learn/planner';
+import { alike, choiceFor } from '../../learn/forms';
 import { parseCardId } from '../../learn/srs';
+import { STRENGTH } from '../../learn/strength';
 import { Lemma } from '../components/Lemma';
 import { Pic } from '../components/Pic';
 import { Star } from '../components/Star';
 import { useApp } from '../context';
 import { loadEvening, openLesson, storeEvening } from '../lessonPlace';
+import { ChoiceCard } from '../players/ChoiceCard';
 import { Deck } from '../players/Deck';
 import { ExercisePlayer, type ExerciseOutcome } from '../players/ExercisePlayer';
+import { MatchBoard } from '../players/MatchBoard';
 import { RolePart } from '../players/RolePart';
 import { WordCard } from '../players/WordCard';
 import { playSound } from '../sound';
@@ -278,7 +282,7 @@ const plural = (n: number, one: string) => `${n} ${one}${n === 1 ? '' : 's'}`;
 type Next = (ok: boolean, extra?: { xp?: number; again?: Item; miss?: string; fixed?: string; uncounted?: boolean }) => Promise<void>;
 
 function ItemView({ item, next, onMet }: { item: Item; next: Next; /** A new word or phrase was passed. */ onMet: (id: string) => void }) {
-  const { learning, profileId } = useApp();
+  const { learning, profileId, adapters } = useApp();
   // Each task is recorded once, however often its button is pressed.
   const taken = useRef(false);
   const saving = useRef(Promise.resolve());
@@ -345,23 +349,26 @@ function ItemView({ item, next, onMet }: { item: Item; next: Next; /** A new wor
       />
     );
   }
+  if (item.kind === 'match') {
+    const words = item.words.flatMap((id) => lexemeOf(learning.units, id)?.lexeme ?? []);
+    const clear = words.filter((w, i) => !words.slice(0, i).some((x) => alike(x, w)));
+    if (clear.length < 2) return skip;
+    return <MatchBoard title="Put them together" words={clear} onDone={() => void once(async () => {}, () => next(true, { uncounted: true }))} />;
+  }
   const cardId = item.kind === 'card' ? item.cardId : `${item.word}:p`;
   const found = lexemeForCard(learning.units, cardId);
   const ref = parseCardId(cardId);
   if (!found || !ref) return skip;
-  return (
-    <WordCard
-      id={cardId.slice(0, -2)}
-      lexeme={found.lexeme}
-      direction={ref.direction}
-      onRated={(g, ms) => {
-        // A word asked for the first time is never "easy" yet.
-        const rating = item.kind === 'recall' && g === 4 ? 3 : g;
-        const again = g === 1 && !(item.kind === 'card' && item.again);
-        void once(() => learning.review(profileId, cardId, rating, ms), () => next(g >= 3, { xp: g >= 3 ? XP.reviewCorrect : 0, ...(again && { again: { kind: 'card', cardId, again: true } }) }));
-      }}
-    />
-  );
+  const onRated = (g: 1 | 2 | 3 | 4, ms: number) => {
+    // A word asked for the first time is never "easy" yet.
+    const rating = item.kind === 'recall' && g === 4 ? 3 : g;
+    const again = g === 1 && !(item.kind === 'card' && item.again);
+    void once(() => learning.review(profileId, cardId, rating, ms), () => next(g >= 3, { xp: g >= 3 ? XP.reviewCorrect : 0, ...(again && { again: { kind: 'card', cardId, again: true } }) }));
+  };
+  // A word that was just missed comes as the plain card, to be remembered without help.
+  const choice = item.kind === 'card' && item.again ? undefined : choiceFor(learning.units, cardId, found.lexeme, item.kind === 'card' ? (item.reviews ?? 0) : 0, adapters.tts.available({ text: lemmaLabel(found.lexeme) }));
+  if (choice) return <ChoiceCard id={cardId.slice(0, -2)} lexeme={found.lexeme} choice={choice} onRated={onRated} />;
+  return <WordCard id={cardId.slice(0, -2)} lexeme={found.lexeme} direction={ref.direction} onRated={onRated} />;
 }
 
 const PAUSES = ['Stand up and stretch.', 'Get a glass of water.', 'Look out of the window for a moment.', 'Tell each other one new word.'];
@@ -406,8 +413,10 @@ function Break({ top, onDone }: { top: ReactNode; onDone: () => void }) {
 /** The end of the evening: what it brought, and a choice between stopping and ten minutes more. */
 function Wrap({ e, onMore }: { e: Evening; onMore: () => void }) {
   const { learning, profileId, go } = useApp();
-  const st = useLive((s) => s.profileState(profileId), [profileId]);
-  if (!st) return <p>Loading…</p>;
+  const tonight = useLive(() => learning.tonight(profileId), [profileId]);
+  const grown = useMemo(() => (tonight ? grownTonight(tonight) : []), [tonight]);
+  if (!tonight) return <p>Loading…</p>;
+  const { st } = tonight;
   const words = e.words.flatMap((id) => {
     const l = lexemeOf(learning.units, id)?.lexeme;
     const missed = ['r', 'p'].some((d) => st.reviewsByCard[`${id}:${d}`]?.some((r) => r.rating === 1));
@@ -444,6 +453,24 @@ function Wrap({ e, onMore }: { e: Evening; onMore: () => void }) {
           Ten more minutes
         </button>
       </div>
+      {grown.length > 0 && (
+        <div className="misses">
+          <h2>{plural(grown.length, 'word')} got stronger tonight</h2>
+          <ul className="grown">
+            {grown.slice(0, 12).map(({ id, to }) => {
+              const l = lexemeOf(learning.units, id)?.lexeme;
+              return (
+                l && (
+                  <li key={id} className={to}>
+                    <Pic l={l} /> <Lemma l={l} /> <span className="small muted">{STRENGTH[to].toLowerCase()}</span>
+                  </li>
+                )
+              );
+            })}
+            {grown.length > 12 && <li className="muted">and {grown.length - 12} more</li>}
+          </ul>
+        </div>
+      )}
       <PlayAfter />
       {words.length > 0 && (
         <div className="misses">

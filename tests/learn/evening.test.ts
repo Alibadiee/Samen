@@ -20,7 +20,7 @@ function rng(seed: number) {
 }
 
 describe('the blocks of an evening', () => {
-  it.each([20, 30, 45, 60, 90])('%i minutes add up', (m) => {
+  it.each([10, 20, 30, 45, 60, 90])('%i minutes add up', (m) => {
     expect(blocksFor(m).reduce((n, b) => n + b.minutes, 0)).toBeCloseTo(m);
   });
 
@@ -160,6 +160,8 @@ function simulate(nights: number, minutes: number, skip: (day: number) => boolea
               if (!w.startsWith('w:u00:')) row.words++;
               review(`${w}:r`, random() < 0.9);
             }
+          } else if (it.kind === 'match') {
+            spend(30);
           } else if (it.kind === 'recall') {
             spend(10);
             review(`${it.word}:p`, random() < 0.75);
@@ -198,6 +200,15 @@ describe('simulated evenings', () => {
     expect(Math.max(...log.map((r) => r.words))).toBeLessThanOrEqual(10);
   }, 120_000);
 
+  it('a quick evening is ten minutes of words, without a lesson', () => {
+    const { log } = simulate(12, 10);
+    for (const r of log) {
+      expect(r.kinds.filter((k) => !['warm', 'words', 'fix'].includes(k)), `night ${r.day + 1}`).toEqual([]);
+      expect(r.minutes, `night ${r.day + 1}`).toBeLessThanOrEqual(13);
+    }
+    expect(log.at(-1)!.minutes).toBeGreaterThanOrEqual(7);
+  });
+
   it.each([20, 30, 45])('%i minutes are kept within five', (m) => {
     for (const r of simulate(12, m).log) expect(Math.abs(r.minutes - m), `night ${r.day + 1}`).toBeLessThanOrEqual(5);
   }, 60_000);
@@ -215,8 +226,10 @@ describe('simulated evenings', () => {
 describe('what an evening chooses', () => {
   const at = (st: ProfileState) => tonightOf(UNITS, st, T0, T0 - 18 * 3_600_000, weakTagScores(st, T0));
 
-  it('new words and phrases come as three short decks of flashcards', () => {
-    const decks = itemsFor('words', at(foldProfile('p', [])), { misses: [] }) as Extract<Item, { kind: 'deck' }>[];
+  it('new words and phrases come as three short decks of flashcards, and the words are then put with their meaning', () => {
+    const all = itemsFor('words', at(foldProfile('p', [])), { misses: [] });
+    expect(all.map((i) => i.kind)).toEqual(['deck', 'match', 'deck', 'deck', 'match']);
+    const decks = all.filter((i): i is Extract<Item, { kind: 'deck' }> => i.kind === 'deck');
     expect(decks.map((d) => [d.kind, d.words.length])).toEqual([['deck', 5], ['deck', 3], ['deck', 5]]);
     expect(lexemeForCard(UNITS, `${decks[0]!.words[0]}:r`)?.lexeme).toBe(UNITS[0]!.lexicon[0]);
     expect(lexemeForCard(UNITS, `${decks[1]!.words[0]}:r`)?.lexeme).toBe(PHRASES[0]);
