@@ -3,11 +3,12 @@ import { PHRASES, phraseId } from '../content/phrases';
 import type { GrammarTag } from '../content/taxonomy';
 import type { ProfileState } from '../core/fold';
 import { currentLesson } from './street';
-import { lessonKey, openedUnits, WEAK_TAG_MIN_ERRORS } from './planner';
-import { cardStates, unitWordCards, type CardState } from './srs';
+import { lessonKey, lexemeOf, openedUnits, WEAK_TAG_MIN_ERRORS } from './planner';
+import { parseCardId, cardStates, unitWordCards, type CardState } from './srs';
 import { strengthOf } from './strength';
 import { TALKS, type Talk } from '../content/talks';
 import { ladderFor } from './gym';
+import { OWN_UNIT, ownId } from './ownWords';
 import { soundFor } from './sounds';
 import { TALK_UNIT, talkFor } from './talk';
 
@@ -330,6 +331,15 @@ export function newWords(units: readonly Unit[], st: ProfileState, cards: Readon
     .map(({ ref }) => without(ref.cardId));
 }
 
+/** New words the learner asked for: their own ones, and words of any house saved with the star. They come first. */
+function wanted(units: readonly Unit[], st: ProfileState, cards: ReadonlyMap<string, CardState>): string[] {
+  const starred = Object.entries(st.starred)
+    .sort((a, b) => a[1] - b[1])
+    .map(([id]) => id)
+    .filter((id) => units.some((u) => id.startsWith(`w:${u.id}:`)) && lexemeOf(units, id));
+  return [...Object.keys(st.ownWords).map(ownId), ...starred].filter((id) => !cards.has(`${id}:r`));
+}
+
 /** Words met on an earlier evening and not yet asked the other way round, from English to Dutch. The night in between is what makes it stick. */
 function toRecall(st: ProfileState, dayStart: number): string[] {
   return Object.entries(st.reviewsByCard)
@@ -380,6 +390,11 @@ export const BACKLOG = 20;
 
 export function tonightOf(units: readonly Unit[], st: ProfileState, now: number, dayStart: number, weakScores: Readonly<Record<string, number>>): Tonight {
   const cards = cardStates(st.reviewsByCard, st.settings.targetRetention, now);
+  // A word of their own that was taken away does not come back.
+  for (const id of cards.keys()) {
+    const ref = parseCardId(id);
+    if (ref?.unitId === OWN_UNIT && !st.ownWords[ref.lexemeId]) cards.delete(id);
+  }
   const all = [...cards.values()];
   const due = all
     .filter((c) => c.isDue && !c.isLeech)
@@ -388,6 +403,8 @@ export function tonightOf(units: readonly Unit[], st: ProfileState, now: number,
   const today = new Set<string>();
   for (const [id, logs] of Object.entries(st.reviewsByCard)) if (id.endsWith(':r') && logs.length && Math.min(...logs.map((l) => l.wall)) >= dayStart) today.add(without(id));
   const phrasesToday = PHRASES.filter((l) => today.has(phraseId(l))).length;
+  const room = Math.max(0, NEW_WORDS_PER_DAY - (today.size - phrasesToday));
+  const asked = wanted(units, st, cards).slice(0, Math.min(room, WORD_GROUP));
   return {
     units,
     st,
@@ -397,7 +414,7 @@ export function tonightOf(units: readonly Unit[], st: ProfileState, now: number,
     due,
     waiting: due.filter((id) => (cards.get(id)!.card.last_review?.getTime() ?? 0) < dayStart).length,
     leeches: all.filter((c) => c.isLeech).map((c) => c.cardId).sort(),
-    fresh: newWords(units, st, cards, Math.max(0, NEW_WORDS_PER_DAY - (today.size - phrasesToday))),
+    fresh: [...asked, ...newWords(units, st, cards, NEW_WORDS_PER_DAY + asked.length).filter((id) => !asked.includes(id))].slice(0, room),
     phrases: PHRASES.map(phraseId).filter((id) => !cards.has(`${id}:r`)).slice(0, Math.max(0, NEW_PHRASES_PER_DAY - phrasesToday)),
     recall: toRecall(st, dayStart).slice(0, NEW_WORDS_PER_DAY + NEW_PHRASES_PER_DAY),
     weak: Object.entries(weakScores)

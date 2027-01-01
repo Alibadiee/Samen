@@ -6,6 +6,7 @@ import { localDay } from '../core/days';
 import { lessonKey } from '../learn/planner';
 import { tonightOf, type Tonight } from '../learn/evening';
 import type { Placing } from '../learn/placement';
+import type { OwnWord } from '../learn/ownWords';
 import type { CoopMode } from '../learn/coop';
 import { PASS_SCORE, readiness, type ReadinessReport } from '../learn/readiness';
 import { cardStates, type CardState } from '../learn/srs';
@@ -114,6 +115,17 @@ export class Learning {
   /** Save a word or phrase to the learner's own list, or take it off. */
   async star(profileId: string, item: string, on: boolean): Promise<void> {
     await this.service.store.record((f) => [f.create(profileId, 'starred', { item, on })]);
+  }
+
+  /** Put in a word from outside the course. */
+  async addWord(profileId: string, w: Omit<OwnWord, 'id'>): Promise<string> {
+    const id = crypto.randomUUID().slice(0, 13);
+    await this.service.store.record((f) => [f.create(profileId, 'ownWord', { ...w, id, on: true })]);
+    return id;
+  }
+
+  async removeWord(profileId: string, w: OwnWord): Promise<void> {
+    await this.service.store.record((f) => [f.create(profileId, 'ownWord', { ...w, on: false })]);
   }
 
   async awardXp(profileId: string, amount: number, reason: string): Promise<void> {

@@ -115,6 +115,17 @@ export const StarredPayload = z.object({
   on: z.boolean(),
 });
 
+/** A word the learner brought in, changed or took away again (added later). */
+export const OwnWordPayload = z.object({
+  id: z.string().regex(/^[a-z0-9][a-z0-9-]{0,39}$/),
+  nl: z.string().min(1).max(60),
+  article: z.enum(['de', 'het']).optional(),
+  /** What it means, in any language. */
+  en: z.string().min(1).max(120),
+  example: z.object({ nl: z.string().min(1).max(200), en: z.string().min(1).max(200) }).optional(),
+  on: z.boolean(),
+});
+
 export const RolledBackPayload = z.object({
   /** Events of this profile after this stamp and before the rollback itself are ignored. */
   toHlc: z.string().regex(/^\d{15}:\d{5}:.+$/),
@@ -143,6 +154,7 @@ export const EventSchema = z.discriminatedUnion('type', [
   z.object({ ...envelope, type: z.literal('xpAwarded'), payload: XpAwardedPayload }),
   z.object({ ...envelope, type: z.literal('coopResult'), payload: CoopResultPayload }),
   z.object({ ...envelope, type: z.literal('starred'), payload: StarredPayload }),
+  z.object({ ...envelope, type: z.literal('ownWord'), payload: OwnWordPayload }),
   z.object({ ...envelope, type: z.literal('rolledBack'), payload: RolledBackPayload }),
 ]);
 

@@ -1,3 +1,4 @@
+import { rememberOwn } from '../learn/ownWords';
 import type { AccountHub } from '../account/hub';
 import { createBackup, previewImport, readBackup, type ImportPreview } from '../core/backup';
 import type { ConflictField, SettingField, SamenEvent } from '../core/events';
@@ -248,7 +249,9 @@ export class SamenService {
   }
 
   async profileState(profileId: string): Promise<ProfileState> {
-    return foldProfile(profileId, await this.store.eventsForProfile(profileId));
+    const st = foldProfile(profileId, await this.store.eventsForProfile(profileId));
+    rememberOwn(st.ownWords);
+    return st;
   }
 
   /** The person sharing the street: the other learner here, or the partner's account. */

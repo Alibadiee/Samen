@@ -12,7 +12,7 @@ export type Route =
   | { name: 'placement' }
   | { name: 'report' }
   | { name: 'coop'; /** A game to join. */ join?: string; /** A friend to start tonight's ten minutes with. */ play?: string; /** Opened from the end of an evening: goes back there. */ evening?: boolean }
-  | { name: 'words' }
+  | { name: 'words'; /** A word to put in, and where it was found. */ add?: string; sentence?: string }
   | { name: 'trouble' }
   | { name: 'saved' }
   | { name: 'stories'; /** The story to play; without it, all of them. */ id?: string }

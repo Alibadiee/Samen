@@ -66,6 +66,8 @@ export interface ProfileState {
   coopResults: PayloadOf<'coopResult'>[];
   /** Words and phrases saved with the star, with the time that was done. */
   starred: Record<string, number>;
+  /** Words the learner brought in, by id. */
+  ownWords: Record<string, Omit<PayloadOf<'ownWord'>, 'on'>>;
   eventCount: number;
   lastHlc: string | undefined;
 }
@@ -117,6 +119,7 @@ export function foldProfile(profileId: string, allEvents: SamenEvent[], upToHlc?
     reviewsByCard: {},
     coopResults: [],
     starred: {},
+    ownWords: {},
     eventCount: events.length,
     lastHlc: events.at(-1)?.hlc,
   };
@@ -203,6 +206,12 @@ export function foldProfile(profileId: string, allEvents: SamenEvent[], upToHlc?
         if (e.payload.on) state.starred[e.payload.item] = wall;
         else delete state.starred[e.payload.item];
         break;
+      case 'ownWord': {
+        const { on, ...word } = e.payload;
+        if (on) state.ownWords[word.id] = word;
+        else delete state.ownWords[word.id];
+        break;
+      }
       default:
         break;
     }
