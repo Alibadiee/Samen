@@ -486,8 +486,8 @@ function Wrap({ e, onMore }: { e: Evening; onMore: () => void }) {
         </div>
         {e.answered > 0 && (
           <div>
-            <strong>{Math.round((e.right / e.answered) * 100)}%</strong>
-            <span>right</span>
+            <strong>{e.right}</strong>
+            <span>right answers</span>
           </div>
         )}
         <div>

@@ -239,7 +239,7 @@ export function TalkPlayer({ talk, inEvening = false, onSkip, onDone }: { talk: 
             <div className="stack">
               <p className="story-intro">{talk.setting}</p>
               <p>
-                {talk.you} You talk with <strong>{talk.who.name}</strong>, {talk.who.role}. Answer in your own words, aloud or typed. Small mistakes don’t matter.
+                {talk.you === 'yourself' ? 'Be yourself' : `You are ${talk.you}`}. You talk with <strong>{talk.who.name}</strong>, {talk.who.role}. Answer in your own words, aloud or typed. Small mistakes don’t matter.
               </p>
             </div>
           ) : (
