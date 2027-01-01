@@ -1,0 +1,4525 @@
+[
+ {
+  "id": "de-markt",
+  "level": "A1.2",
+  "title": "De man op de markt",
+  "titleEn": "The man at the market",
+  "place": "bikes",
+  "cast": [
+   {
+    "name": "Negar",
+    "x": 200,
+    "pose": "think"
+   },
+   {
+    "name": "Willem",
+    "x": 460,
+    "pose": "explain"
+   }
+  ],
+  "text": [
+   [
+    {
+     "nl": "Negar wil een fiets kopen.",
+     "en": "Negar wants to buy a bike."
+    },
+    {
+     "nl": "Een nieuwe fiets is duur, dus ze gaat naar de markt.",
+     "en": "A new bike is expensive, so she goes to the market."
+    },
+    {
+     "nl": "Ali gaat mee.",
+     "en": "Ali comes along."
+    }
+   ],
+   [
+    {
+     "nl": "Op de markt staat een oude man met drie fietsen.",
+     "en": "At the market there is an old man with three bikes."
+    },
+    {
+     "nl": "Zijn handen zijn zwart van de olie.",
+     "en": "His hands are black with oil."
+    },
+    {
+     "nl": "Negar ziet een blauwe fiets.",
+     "en": "Negar sees a blue bike."
+    },
+    {
+     "nl": "De fiets is oud, maar heel mooi.",
+     "en": "The bike is old, but very beautiful."
+    }
+   ],
+   [
+    {
+     "nl": "‘Hoeveel kost deze fiets?’ vraagt Negar.",
+     "en": "“How much is this bike?” asks Negar."
+    },
+    {
+     "nl": "De man kijkt naar de fiets.",
+     "en": "The man looks at the bike."
+    },
+    {
+     "nl": "Hij zegt eerst niets.",
+     "en": "At first he says nothing."
+    },
+    {
+     "nl": "‘Veertig euro,’ zegt hij dan.",
+     "en": "“Forty euros,” he says then."
+    },
+    {
+     "nl": "‘Dat is niet duur!’ zegt Ali.",
+     "en": "“That is not expensive!” says Ali."
+    }
+   ],
+   [
+    {
+     "nl": "Negar betaalt.",
+     "en": "Negar pays."
+    },
+    {
+     "nl": "De man legt zijn hand nog één keer op het zadel.",
+     "en": "The man puts his hand on the saddle one more time."
+    },
+    {
+     "nl": "‘Wees lief voor haar,’ zegt hij zacht.",
+     "en": "“Be kind to her,” he says softly."
+    }
+   ],
+   [
+    {
+     "nl": "Negar fietst naar huis.",
+     "en": "Negar cycles home."
+    },
+    {
+     "nl": "Maar wat is dat?",
+     "en": "But what is that?"
+    },
+    {
+     "nl": "Tik, tik, tik.",
+     "en": "Tick, tick, tick."
+    },
+    {
+     "nl": "Er zit iets in de fiets.",
+     "en": "There is something inside the bike."
+    }
+   ]
+  ],
+  "words": [
+   {
+    "nl": "handen",
+    "en": "hands"
+   },
+   {
+    "nl": "legt",
+    "en": "puts"
+   },
+   {
+    "nl": "wees",
+    "en": "be"
+   },
+   {
+    "nl": "zadel",
+    "en": "saddle"
+   },
+   {
+    "nl": "olie",
+    "en": "oil"
+   },
+   {
+    "nl": "tik",
+    "en": "tick"
+   },
+   {
+    "nl": "zacht",
+    "en": "softly"
+   }
+  ],
+  "questions": [
+   {
+    "id": "de-markt-q1",
+    "question": "What does Negar buy?",
+    "options": [
+     "An old blue bike",
+     "A new red bike",
+     "A bike for Ali"
+    ],
+    "correct": 0
+   },
+   {
+    "id": "de-markt-q2",
+    "question": "How much does it cost?",
+    "options": [
+     "€14",
+     "€40",
+     "€400"
+    ],
+    "correct": 1
+   },
+   {
+    "id": "de-markt-q3",
+    "question": "What does she hear on the way home?",
+    "options": [
+     "Her phone",
+     "The bell",
+     "Something inside the bike"
+    ],
+    "correct": 2
+   }
+  ]
+ },
+ {
+  "id": "de-brief",
+  "level": "A1.2",
+  "title": "Tik, tik, tik",
+  "titleEn": "Tick, tick, tick",
+  "place": "home",
+  "cast": [
+   {
+    "name": "Ali",
+    "x": 200,
+    "pose": "think"
+   },
+   {
+    "name": "Negar",
+    "x": 440,
+    "pose": "point",
+    "mood": "surprised"
+   }
+  ],
+  "text": [
+   [
+    {
+     "nl": "Het is zeven uur.",
+     "en": "It is seven o’clock."
+    },
+    {
+     "nl": "De fiets staat in de gang.",
+     "en": "The bike is in the hall."
+    },
+    {
+     "nl": "Ali pakt de fiets en luistert.",
+     "en": "Ali picks up the bike and listens."
+    },
+    {
+     "nl": "Tik, tik, tik.",
+     "en": "Tick, tick, tick."
+    }
+   ],
+   [
+    {
+     "nl": "‘Het komt van hier,’ zegt Ali.",
+     "en": "“It comes from here,” says Ali."
+    },
+    {
+     "nl": "Hij wijst naar het zadel.",
+     "en": "He points at the saddle."
+    },
+    {
+     "nl": "Ali haalt het zadel van de fiets.",
+     "en": "Ali takes the saddle off the bike."
+    },
+    {
+     "nl": "Negar kijkt in de buis.",
+     "en": "Negar looks into the tube."
+    },
+    {
+     "nl": "‘Het is heel donker. Ik zie niets.’",
+     "en": "“It is very dark. I can’t see anything.”"
+    }
+   ],
+   [
+    {
+     "nl": "Ali houdt de fiets op zijn kop.",
+     "en": "Ali holds the bike upside down."
+    },
+    {
+     "nl": "Tik!",
+     "en": "Tick!"
+    },
+    {
+     "nl": "Er valt een kleine sleutel op de vloer.",
+     "en": "A little key falls on the floor."
+    },
+    {
+     "nl": "En daarna komt er nog iets uit de fiets.",
+     "en": "And then something else comes out of the bike."
+    },
+    {
+     "nl": "Het is papier.",
+     "en": "It is paper."
+    },
+    {
+     "nl": "Het papier is geel en heel oud.",
+     "en": "The paper is yellow and very old."
+    }
+   ],
+   [
+    {
+     "nl": "‘Het is een brief!’ zegt Negar.",
+     "en": "“It is a letter!” says Negar."
+    },
+    {
+     "nl": "Ze leest de eerste woorden: ‘Lieve Johanna’.",
+     "en": "She reads the first words: “Dear Johanna”."
+    },
+    {
+     "nl": "Maar de rest kan ze niet lezen.",
+     "en": "But she can’t read the rest."
+    },
+    {
+     "nl": "De letters zijn zo klein en zo vreemd.",
+     "en": "The letters are so small and so strange."
+    }
+   ],
+   [
+    {
+     "nl": "‘Wie is Johanna?’ vraagt Ali.",
+     "en": "“Who is Johanna?” asks Ali."
+    }
+   ]
+  ],
+  "words": [
+   {
+    "nl": "pakt",
+    "en": "picks up"
+   },
+   {
+    "nl": "luistert",
+    "en": "listens"
+   },
+   {
+    "nl": "wijst",
+    "en": "points"
+   },
+   {
+    "nl": "letters",
+    "en": "letters"
+   },
+   {
+    "nl": "buis",
+    "en": "tube"
+   },
+   {
+    "nl": "zadel",
+    "en": "saddle"
+   },
+   {
+    "nl": "brief",
+    "en": "letter"
+   },
+   {
+    "nl": "geel",
+    "en": "yellow"
+   },
+   {
+    "nl": "papier",
+    "en": "paper"
+   },
+   {
+    "nl": "letter",
+    "en": "letter"
+   },
+   {
+    "nl": "kop",
+    "en": "op zijn kop: upside down"
+   },
+   {
+    "nl": "tik",
+    "en": "tick"
+   },
+   {
+    "nl": "vreemd",
+    "en": "strange"
+   },
+   {
+    "nl": "rest",
+    "en": "rest"
+   }
+  ],
+  "questions": [
+   {
+    "id": "de-brief-q1",
+    "question": "Where was the sound coming from?",
+    "options": [
+     "The wheels",
+     "The tube under the saddle",
+     "The bell"
+    ],
+    "correct": 1
+   },
+   {
+    "id": "de-brief-q2",
+    "question": "What falls out first?",
+    "options": [
+     "A key",
+     "Money",
+     "A photo"
+    ],
+    "correct": 0
+   },
+   {
+    "id": "de-brief-q3",
+    "question": "Why can’t Negar read the letter?",
+    "options": [
+     "It is in English",
+     "It is wet",
+     "The handwriting is small and strange"
+    ],
+    "correct": 2
+   }
+  ]
+ },
+ {
+  "id": "marieke-leest",
+  "level": "A1.2",
+  "title": "Marieke leest de brief",
+  "titleEn": "Marieke reads the letter",
+  "place": "home",
+  "cast": [
+   {
+    "name": "Marieke",
+    "x": 210,
+    "pose": "explain",
+    "mood": "happy"
+   },
+   {
+    "name": "Negar",
+    "x": 450,
+    "pose": "think",
+    "mood": "surprised"
+   }
+  ],
+  "text": [
+   [
+    {
+     "nl": "Marieke woont naast Ali en Negar.",
+     "en": "Marieke lives next door to Ali and Negar."
+    },
+    {
+     "nl": "Ze is al zeventig jaar.",
+     "en": "She is already seventy."
+    },
+    {
+     "nl": "Oude brieven zijn voor haar geen probleem.",
+     "en": "Old letters are no problem for her."
+    }
+   ],
+   [
+    {
+     "nl": "‘Kom binnen!’ zegt ze.",
+     "en": "“Come in!” she says."
+    },
+    {
+     "nl": "‘Willen jullie koffie?’",
+     "en": "“Would you like coffee?”"
+    },
+    {
+     "nl": "‘Graag,’ zegt Negar. ‘Maar eerst de brief!’",
+     "en": "“Yes please,” says Negar. “But first the letter!”"
+    }
+   ],
+   [
+    {
+     "nl": "Marieke zet haar bril op.",
+     "en": "Marieke puts on her glasses."
+    },
+    {
+     "nl": "Ze leest langzaam:",
+     "en": "She reads slowly:"
+    }
+   ],
+   [
+    {
+     "nl": "‘Lieve Johanna,",
+     "en": "“Dear Johanna,"
+    },
+    {
+     "nl": "Ik ga weg uit Utrecht.",
+     "en": "I am leaving Utrecht."
+    },
+    {
+     "nl": "Ga je met me mee?",
+     "en": "Will you come with me?"
+    },
+    {
+     "nl": "Ik wacht zaterdag om drie uur op de brug.",
+     "en": "I will wait on the bridge on Saturday at three o’clock."
+    },
+    {
+     "nl": "Neem de sleutel mee.",
+     "en": "Bring the key."
+    },
+    {
+     "nl": "Zonder jou ga ik niet.",
+     "en": "Without you I won’t go."
+    },
+    {
+     "nl": "Je Willem.’",
+     "en": "Your Willem.”"
+    }
+   ],
+   [
+    {
+     "nl": "Het is stil in de kamer.",
+     "en": "It is quiet in the room."
+    },
+    {
+     "nl": "‘Er staat ook een datum,’ zegt Marieke. ‘Eén mei 1974.’",
+     "en": "“There is a date too,” says Marieke. “The first of May 1974.”"
+    },
+    {
+     "nl": "Negar kijkt naar Ali.",
+     "en": "Negar looks at Ali."
+    },
+    {
+     "nl": "‘De brief zat nog in de fiets,’ zegt ze.",
+     "en": "“The letter was still in the bike,” she says."
+    },
+    {
+     "nl": "‘Dus Johanna heeft hem nooit gelezen!’",
+     "en": "“So Johanna never read it!”"
+    }
+   ]
+  ],
+  "words": [
+   {
+    "nl": "eén",
+    "en": "one"
+   },
+   {
+    "nl": "bril",
+    "en": "glasses"
+   },
+   {
+    "nl": "stil",
+    "en": "quiet"
+   },
+   {
+    "nl": "brief",
+    "en": "letter"
+   },
+   {
+    "nl": "brieven",
+    "en": "letters"
+   },
+   {
+    "nl": "zonder",
+    "en": "without"
+   },
+   {
+    "nl": "zet",
+    "en": "puts"
+   },
+   {
+    "nl": "weg",
+    "en": "away"
+   },
+   {
+    "nl": "probleem",
+    "en": "problem"
+   },
+   {
+    "nl": "nooit",
+    "en": "never"
+   },
+   {
+    "nl": "gelezen",
+    "en": "read"
+   }
+  ],
+  "questions": [
+   {
+    "id": "marieke-leest-q1",
+    "question": "Who wrote the letter?",
+    "options": [
+     "Johanna",
+     "Marieke",
+     "Willem"
+    ],
+    "correct": 2
+   },
+   {
+    "id": "marieke-leest-q2",
+    "question": "Where did he want to meet?",
+    "options": [
+     "At the station",
+     "On the bridge",
+     "At the market"
+    ],
+    "correct": 1
+   },
+   {
+    "id": "marieke-leest-q3",
+    "question": "What does Negar understand?",
+    "options": [
+     "Johanna never read the letter",
+     "Johanna lives next door",
+     "The letter is from last year"
+    ],
+    "correct": 0
+   }
+  ]
+ },
+ {
+  "id": "de-brug",
+  "level": "A1.2",
+  "title": "Bij de brug",
+  "titleEn": "At the bridge",
+  "place": "cafe",
+  "cast": [
+   {
+    "name": "Karin",
+    "x": 200,
+    "pose": "explain",
+    "mood": "happy"
+   },
+   {
+    "name": "Negar",
+    "x": 460,
+    "pose": "rest",
+    "mood": "surprised"
+   }
+  ],
+  "text": [
+   [
+    {
+     "nl": "Het is zaterdag.",
+     "en": "It is Saturday."
+    },
+    {
+     "nl": "Negar en Ali lopen langs de gracht.",
+     "en": "Negar and Ali walk along the canal."
+    },
+    {
+     "nl": "‘Welke brug is het?’ vraagt Ali. ‘Utrecht heeft zo veel bruggen!’",
+     "en": "“Which bridge is it?” asks Ali. “Utrecht has so many bridges!”"
+    }
+   ],
+   [
+    {
+     "nl": "Bij een oude brug is een klein café.",
+     "en": "Near an old bridge there is a small café."
+    },
+    {
+     "nl": "Ze gaan binnen zitten en bestellen thee.",
+     "en": "They sit down inside and order tea."
+    },
+    {
+     "nl": "Negar laat de brief zien aan Karin.",
+     "en": "Negar shows the letter to Karin."
+    },
+    {
+     "nl": "Karin werkt al lang in het café.",
+     "en": "Karin has worked in the café for a long time."
+    }
+   ],
+   [
+    {
+     "nl": "‘Wat mooi!’ zegt Karin. ‘En hoe ziet de fiets eruit?’",
+     "en": "“How beautiful!” says Karin. “And what does the bike look like?”"
+    },
+    {
+     "nl": "‘Hij is blauw,’ zegt Negar. ‘Met een witte bel.’",
+     "en": "“It is blue,” says Negar. “With a white bell.”"
+    },
+    {
+     "nl": "Karin is even stil.",
+     "en": "Karin is quiet for a moment."
+    },
+    {
+     "nl": "‘Een blauwe fiets met een witte bel?’",
+     "en": "“A blue bike with a white bell?”"
+    },
+    {
+     "nl": "‘Kom eens mee.’",
+     "en": "“Come with me.”"
+    }
+   ],
+   [
+    {
+     "nl": "Aan de muur hangen oude foto’s.",
+     "en": "Old photos hang on the wall."
+    },
+    {
+     "nl": "Karin wijst naar een kleine foto.",
+     "en": "Karin points at a small photo."
+    },
+    {
+     "nl": "Daar staat een meisje van twintig jaar.",
+     "en": "There is a girl of twenty."
+    },
+    {
+     "nl": "Ze lacht.",
+     "en": "She is laughing."
+    },
+    {
+     "nl": "Naast haar staat een blauwe fiets met een witte bel.",
+     "en": "Next to her is a blue bike with a white bell."
+    }
+   ]
+  ],
+  "words": [
+   {
+    "nl": "eruit",
+    "en": "out of it (uitzien: to look like)"
+   },
+   {
+    "nl": "wijst",
+    "en": "points"
+   },
+   {
+    "nl": "brief",
+    "en": "letter"
+   },
+   {
+    "nl": "bel",
+    "en": "bell"
+   },
+   {
+    "nl": "muur",
+    "en": "wall"
+   },
+   {
+    "nl": "stil",
+    "en": "quiet"
+   },
+   {
+    "nl": "meisje",
+    "en": "girl"
+   },
+   {
+    "nl": "thee",
+    "en": "tea"
+   },
+   {
+    "nl": "witte",
+    "en": "white"
+   },
+   {
+    "nl": "lacht",
+    "en": "is laughing"
+   },
+   {
+    "nl": "bruggen",
+    "en": "bridges"
+   }
+  ],
+  "questions": [
+   {
+    "id": "de-brug-q1",
+    "question": "Where do they meet Karin?",
+    "options": [
+     "At the market",
+     "In a café near a bridge",
+     "At home"
+    ],
+    "correct": 1
+   },
+   {
+    "id": "de-brug-q2",
+    "question": "What is special about the bike?",
+    "options": [
+     "It has a white bell",
+     "It has no saddle",
+     "It is very fast"
+    ],
+    "correct": 0
+   },
+   {
+    "id": "de-brug-q3",
+    "question": "What is in the photo?",
+    "options": [
+     "Willem on the bridge",
+     "The café",
+     "A girl with the same bike"
+    ],
+    "correct": 2
+   }
+  ]
+ },
+ {
+  "id": "de-foto",
+  "level": "A1.2",
+  "title": "Het meisje op de foto",
+  "titleEn": "The girl in the photo",
+  "place": "cafe",
+  "cast": [
+   {
+    "name": "Negar",
+    "x": 200,
+    "pose": "point",
+    "mood": "happy"
+   },
+   {
+    "name": "Ali",
+    "x": 440,
+    "pose": "think"
+   }
+  ],
+  "text": [
+   [
+    {
+     "nl": "Karin haalt de foto van de muur.",
+     "en": "Karin takes the photo off the wall."
+    },
+    {
+     "nl": "Op de achterkant staan een naam en een jaar.",
+     "en": "On the back there are a name and a year."
+    },
+    {
+     "nl": "‘Johanna Smit, 1973,’ leest Ali.",
+     "en": "“Johanna Smit, 1973,” reads Ali."
+    },
+    {
+     "nl": "‘Dat is ze!’ zegt Negar.",
+     "en": "“That’s her!” says Negar."
+    }
+   ],
+   [
+    {
+     "nl": "‘Ken je haar?’ vraagt ze aan Karin.",
+     "en": "“Do you know her?” she asks Karin."
+    },
+    {
+     "nl": "‘Nee,’ zegt Karin. ‘Dat was voor mijn tijd.",
+     "en": "“No,” says Karin. “That was before my time."
+    },
+    {
+     "nl": "Maar mijn baas vertelt vaak over vroeger.",
+     "en": "But my boss often talks about the old days."
+    },
+    {
+     "nl": "Haar vader was bakker.",
+     "en": "Her father was a baker."
+    },
+    {
+     "nl": "De bakkerij was hier, naast het café.’",
+     "en": "The bakery was here, next to the café.”"
+    }
+   ],
+   [
+    {
+     "nl": "Ali kijkt uit het raam.",
+     "en": "Ali looks out of the window."
+    },
+    {
+     "nl": "Naast het café is nu een winkel met telefoons.",
+     "en": "Next to the café there is now a phone shop."
+    },
+    {
+     "nl": "‘De bakkerij is weg,’ zegt hij.",
+     "en": "“The bakery is gone,” he says."
+    },
+    {
+     "nl": "‘En waar is de familie nu?’",
+     "en": "“And where is the family now?”"
+    },
+    {
+     "nl": "‘Dat weet niemand,’ zegt Karin.",
+     "en": "“Nobody knows,” says Karin."
+    }
+   ],
+   [
+    {
+     "nl": "Negar maakt een foto van de foto.",
+     "en": "Negar takes a photo of the photo."
+    },
+    {
+     "nl": "‘Ik wil haar vinden,’ zegt ze.",
+     "en": "“I want to find her,” she says."
+    },
+    {
+     "nl": "‘Die brief is voor haar.",
+     "en": "“That letter is for her."
+    },
+    {
+     "nl": "Ook na vijftig jaar.’",
+     "en": "Even after fifty years.”"
+    }
+   ]
+  ],
+  "words": [
+   {
+    "nl": "muur",
+    "en": "wall"
+   },
+   {
+    "nl": "achterkant",
+    "en": "back"
+   },
+   {
+    "nl": "bakkerij",
+    "en": "bakery"
+   },
+   {
+    "nl": "bakker",
+    "en": "baker"
+   },
+   {
+    "nl": "baas",
+    "en": "boss"
+   },
+   {
+    "nl": "weg",
+    "en": "gone"
+   },
+   {
+    "nl": "niemand",
+    "en": "nobody"
+   },
+   {
+    "nl": "vinden",
+    "en": "find"
+   },
+   {
+    "nl": "brief",
+    "en": "letter"
+   },
+   {
+    "nl": "meisje",
+    "en": "girl"
+   },
+   {
+    "nl": "vroeger",
+    "en": "the old days"
+   },
+   {
+    "nl": "telefoons",
+    "en": "phones"
+   }
+  ],
+  "questions": [
+   {
+    "id": "de-foto-q1",
+    "question": "What is the girl’s full name?",
+    "options": [
+     "Karin Smit",
+     "Johanna Smit",
+     "Johanna Bakker"
+    ],
+    "correct": 1
+   },
+   {
+    "id": "de-foto-q2",
+    "question": "What was her father’s job?",
+    "options": [
+     "He was a baker",
+     "He sold phones",
+     "He had the café"
+    ],
+    "correct": 0
+   },
+   {
+    "id": "de-foto-q3",
+    "question": "What does Negar want to do?",
+    "options": [
+     "Sell the bike",
+     "Go home",
+     "Find Johanna"
+    ],
+    "correct": 2
+   }
+  ]
+ },
+ {
+  "id": "bellen",
+  "level": "A2.1",
+  "title": "Negar belt",
+  "titleEn": "Negar makes a call",
+  "place": "office",
+  "cast": [
+   {
+    "name": "Negar",
+    "x": 320,
+    "pose": "phone",
+    "hold": "phone",
+    "mood": "neutral"
+   }
+  ],
+  "text": [
+   [
+    {
+     "nl": "‘Het archief weet alles over oude families,’ zegt Marieke.",
+     "en": "“The archive knows everything about old families,” says Marieke."
+    },
+    {
+     "nl": "‘Je moet ze gewoon bellen.’",
+     "en": "“You just have to call them.”"
+    },
+    {
+     "nl": "Gewoon bellen!",
+     "en": "Just call!"
+    },
+    {
+     "nl": "Voor Marieke is dat makkelijk.",
+     "en": "For Marieke that is easy."
+    },
+    {
+     "nl": "Negar vindt bellen in het Nederlands nog altijd spannend.",
+     "en": "Negar still finds phoning in Dutch nerve-racking."
+    }
+   ],
+   [
+    {
+     "nl": "Ze schrijft eerst op wat ze wil zeggen.",
+     "en": "First she writes down what she wants to say."
+    },
+    {
+     "nl": "Dan belt ze het nummer.",
+     "en": "Then she calls the number."
+    },
+    {
+     "nl": "‘Goedemorgen, met het archief.’",
+     "en": "“Good morning, this is the archive.”"
+    },
+    {
+     "nl": "‘Goedemorgen, u spreekt met Negar.",
+     "en": "“Good morning, this is Negar."
+    },
+    {
+     "nl": "Ik zoek informatie over een bakkerij.’",
+     "en": "I am looking for information about a bakery.”"
+    }
+   ],
+   [
+    {
+     "nl": "De man praat heel snel.",
+     "en": "The man talks very fast."
+    },
+    {
+     "nl": "Negar begrijpt maar drie woorden.",
+     "en": "Negar understands only three words."
+    },
+    {
+     "nl": "Ze kijkt op haar papier.",
+     "en": "She looks at her paper."
+    },
+    {
+     "nl": "‘Sorry, kunt u dat langzamer zeggen?’",
+     "en": "“Sorry, could you say that more slowly?”"
+    },
+    {
+     "nl": "‘Natuurlijk, mevrouw,’ zegt de man vriendelijk.",
+     "en": "“Of course, madam,” says the man kindly."
+    },
+    {
+     "nl": "En dan gaat het goed.",
+     "en": "And then it goes well."
+    }
+   ],
+   [
+    {
+     "nl": "Na vijf minuten hangt ze op.",
+     "en": "After five minutes she hangs up."
+    },
+    {
+     "nl": "‘En?’ vraagt Ali.",
+     "en": "“So?” asks Ali."
+    },
+    {
+     "nl": "‘Ik heb een afspraak,’ zegt Negar. ‘Dinsdag om tien uur.’",
+     "en": "“I have an appointment,” says Negar. “Tuesday at ten.”"
+    },
+    {
+     "nl": "Ze lacht. ‘En ik heb alles in het Nederlands gedaan!’",
+     "en": "She laughs. “And I did it all in Dutch!”"
+    }
+   ]
+  ],
+  "words": [
+   {
+    "nl": "archief",
+    "en": "archive"
+   },
+   {
+    "nl": "informatie",
+    "en": "information"
+   },
+   {
+    "nl": "bakkerij",
+    "en": "bakery"
+   },
+   {
+    "nl": "papier",
+    "en": "paper"
+   },
+   {
+    "nl": "vriendelijk",
+    "en": "kindly"
+   },
+   {
+    "nl": "lacht",
+    "en": "laughs"
+   },
+   {
+    "nl": "makkelijk",
+    "en": "easy"
+   },
+   {
+    "nl": "gewoon",
+    "en": "just"
+   },
+   {
+    "nl": "gedaan",
+    "en": "done"
+   },
+   {
+    "nl": "mevrouw",
+    "en": "madam"
+   },
+   {
+    "nl": "families",
+    "en": "families"
+   }
+  ],
+  "questions": [
+   {
+    "id": "bellen-q1",
+    "question": "How does Negar feel about phoning in Dutch?",
+    "options": [
+     "It is easy for her",
+     "It is scary for her",
+     "She never does it"
+    ],
+    "correct": 1
+   },
+   {
+    "id": "bellen-q2",
+    "question": "What helps her when he speaks too fast?",
+    "options": [
+     "She hangs up",
+     "Ali takes the phone",
+     "She asks him to speak more slowly"
+    ],
+    "correct": 2
+   },
+   {
+    "id": "bellen-q3",
+    "question": "When is the appointment?",
+    "options": [
+     "Tuesday at ten",
+     "Thursday at two",
+     "Tuesday at twelve"
+    ],
+    "correct": 0
+   }
+  ]
+ },
+ {
+  "id": "het-archief",
+  "level": "A2.1",
+  "title": "Een klein bericht",
+  "titleEn": "A small report",
+  "place": "office",
+  "cast": [
+   {
+    "name": "Negar",
+    "x": 200,
+    "pose": "point",
+    "mood": "surprised"
+   },
+   {
+    "name": "Ali",
+    "x": 440,
+    "pose": "rest",
+    "mood": "surprised"
+   }
+  ],
+  "text": [
+   [
+    {
+     "nl": "In het archief is het heel stil.",
+     "en": "It is very quiet in the archive."
+    },
+    {
+     "nl": "Een man brengt een grote doos met oude kranten.",
+     "en": "A man brings a big box of old newspapers."
+    },
+    {
+     "nl": "‘Alles uit 1974,’ zegt hij. ‘Veel succes!’",
+     "en": "“Everything from 1974,” he says. “Good luck!”"
+    }
+   ],
+   [
+    {
+     "nl": "Negar en Ali lezen twee uur lang.",
+     "en": "Negar and Ali read for two hours."
+    },
+    {
+     "nl": "Ze lezen over voetbal, over het weer en over de prijs van melk.",
+     "en": "They read about football, about the weather and about the price of milk."
+    },
+    {
+     "nl": "‘Mijn ogen doen pijn,’ zegt Ali.",
+     "en": "“My eyes hurt,” says Ali."
+    },
+    {
+     "nl": "‘Nog één krant,’ zegt Negar.",
+     "en": "“One more newspaper,” says Negar."
+    }
+   ],
+   [
+    {
+     "nl": "En dan ziet ze het.",
+     "en": "And then she sees it."
+    },
+    {
+     "nl": "Het is maar een klein bericht, onderaan de pagina.",
+     "en": "It is only a small report, at the bottom of the page."
+    },
+    {
+     "nl": "‘Bakkerij Smit is gesloten,’ leest ze.",
+     "en": "“Smit’s bakery has closed,” she reads."
+    },
+    {
+     "nl": "‘De familie is op vier mei verhuisd.",
+     "en": "“The family moved on the fourth of May."
+    },
+    {
+     "nl": "Op Texel begint meneer Smit een nieuwe bakkerij.’",
+     "en": "On Texel Mr Smit is starting a new bakery.”"
+    }
+   ],
+   [
+    {
+     "nl": "‘Vier mei 1974!’ zegt Ali. ‘Dat was een zaterdag.’",
+     "en": "“The fourth of May 1974!” says Ali. “That was a Saturday.”"
+    },
+    {
+     "nl": "‘Die zaterdag stond Willem op de brug,’ zegt Negar zacht.",
+     "en": "“That Saturday Willem was standing on the bridge,” says Negar softly."
+    },
+    {
+     "nl": "‘En Johanna zat op de boot naar Texel.’",
+     "en": "“And Johanna was on the boat to Texel.”"
+    },
+    {
+     "nl": "Ali pakt zijn telefoon.",
+     "en": "Ali takes his phone."
+    },
+    {
+     "nl": "‘Hoe laat gaat de trein?’",
+     "en": "“What time does the train leave?”"
+    }
+   ]
+  ],
+  "words": [
+   {
+    "nl": "pakt",
+    "en": "takes"
+   },
+   {
+    "nl": "archief",
+    "en": "archive"
+   },
+   {
+    "nl": "stil",
+    "en": "quiet"
+   },
+   {
+    "nl": "bakkerij",
+    "en": "bakery"
+   },
+   {
+    "nl": "voetbal",
+    "en": "football"
+   },
+   {
+    "nl": "pagina",
+    "en": "page"
+   },
+   {
+    "nl": "onderaan",
+    "en": "at the bottom of"
+   },
+   {
+    "nl": "gesloten",
+    "en": "closed"
+   },
+   {
+    "nl": "succes",
+    "en": "luck"
+   },
+   {
+    "nl": "boot",
+    "en": "boat"
+   },
+   {
+    "nl": "brief",
+    "en": "letter"
+   },
+   {
+    "nl": "ogen",
+    "en": "eyes"
+   },
+   {
+    "nl": "zacht",
+    "en": "softly"
+   },
+   {
+    "nl": "meneer",
+    "en": "Mr"
+   },
+   {
+    "nl": "grote",
+    "en": "big"
+   },
+   {
+    "nl": "kranten",
+    "en": "newspapers"
+   }
+  ],
+  "questions": [
+   {
+    "id": "het-archief-q1",
+    "question": "What are they reading?",
+    "options": [
+     "Old letters",
+     "Newspapers from 1974",
+     "A book about Texel"
+    ],
+    "correct": 1
+   },
+   {
+    "id": "het-archief-q2",
+    "question": "What happened to the bakery?",
+    "options": [
+     "It is still there",
+     "It burned down",
+     "The family moved to Texel"
+    ],
+    "correct": 2
+   },
+   {
+    "id": "het-archief-q3",
+    "question": "What happened on the fourth of May?",
+    "options": [
+     "Willem waited, and Johanna left with her family",
+     "Johanna waited on the bridge",
+     "Willem went to Texel"
+    ],
+    "correct": 0
+   }
+  ]
+ },
+ {
+  "id": "nummer-27",
+  "level": "A2.1",
+  "title": "Nummer 27",
+  "titleEn": "Number 27",
+  "place": "train",
+  "cast": [
+   {
+    "name": "Negar",
+    "x": 160,
+    "pose": "explain",
+    "mood": "happy"
+   },
+   {
+    "name": "Ali",
+    "x": 330,
+    "pose": "rest"
+   },
+   {
+    "name": "Conducteur",
+    "x": 520,
+    "pose": "point",
+    "mood": "surprised"
+   }
+  ],
+  "text": [
+   [
+    {
+     "nl": "De trein naar Den Helder heeft vertraging.",
+     "en": "The train to Den Helder is delayed."
+    },
+    {
+     "nl": "Natuurlijk.",
+     "en": "Of course."
+    },
+    {
+     "nl": "Maar Negar vindt het niet erg.",
+     "en": "But Negar doesn’t mind."
+    },
+    {
+     "nl": "Ze heeft de brief, de foto en de kleine sleutel in haar tas.",
+     "en": "She has the letter, the photo and the little key in her bag."
+    }
+   ],
+   [
+    {
+     "nl": "‘Ik snap de sleutel niet,’ zegt ze.",
+     "en": "“I don’t understand the key,” she says."
+    },
+    {
+     "nl": "‘Hij is te klein voor een deur.",
+     "en": "“It is too small for a door."
+    },
+    {
+     "nl": "En waarom staat er 27 op?’",
+     "en": "And why does it say 27 on it?”"
+    }
+   ],
+   [
+    {
+     "nl": "De conducteur komt langs en controleert hun kaartjes.",
+     "en": "The conductor comes by and checks their tickets."
+    },
+    {
+     "nl": "Hij is een oudere man met een grijze snor.",
+     "en": "He is an older man with a grey moustache."
+    },
+    {
+     "nl": "Dan ziet hij de sleutel op het tafeltje.",
+     "en": "Then he sees the key on the little table."
+    },
+    {
+     "nl": "‘Zo!’ zegt hij. ‘Die heb ik lang niet gezien.’",
+     "en": "“Well!” he says. “I haven’t seen one of those for a long time.”"
+    }
+   ],
+   [
+    {
+     "nl": "‘Kent u deze sleutel?’ vraagt Negar.",
+     "en": "“Do you know this key?” asks Negar."
+    },
+    {
+     "nl": "‘Jazeker. Vroeger stonden er kluisjes op elk station.",
+     "en": "“I certainly do. There used to be lockers at every station."
+    },
+    {
+     "nl": "Daar deed je je koffer in.",
+     "en": "You put your suitcase in there."
+    },
+    {
+     "nl": "Dit is de sleutel van kluisje 27.’",
+     "en": "This is the key to locker 27.”"
+    }
+   ],
+   [
+    {
+     "nl": "‘En waar zijn die kluisjes nu?’ vraagt Ali.",
+     "en": "“And where are those lockers now?” asks Ali."
+    },
+    {
+     "nl": "De conducteur lacht.",
+     "en": "The conductor laughs."
+    },
+    {
+     "nl": "‘Al dertig jaar weg, meneer. Al dertig jaar weg.’",
+     "en": "“Gone for thirty years, sir. Gone for thirty years.”"
+    }
+   ]
+  ],
+  "words": [
+   {
+    "nl": "brief",
+    "en": "letter"
+   },
+   {
+    "nl": "erg",
+    "en": "bad"
+   },
+   {
+    "nl": "grijze",
+    "en": "grey"
+   },
+   {
+    "nl": "snor",
+    "en": "moustache"
+   },
+   {
+    "nl": "tafeltje",
+    "en": "little table"
+   },
+   {
+    "nl": "kluisjes",
+    "en": "lockers"
+   },
+   {
+    "nl": "kluisje",
+    "en": "locker"
+   },
+   {
+    "nl": "jazeker",
+    "en": "certainly"
+   },
+   {
+    "nl": "weg",
+    "en": "gone"
+   },
+   {
+    "nl": "vroeger",
+    "en": "in the past"
+   },
+   {
+    "nl": "elk",
+    "en": "every"
+   },
+   {
+    "nl": "lacht",
+    "en": "laughs"
+   },
+   {
+    "nl": "meneer",
+    "en": "sir"
+   },
+   {
+    "nl": "gezien",
+    "en": "seen"
+   },
+   {
+    "nl": "stonden",
+    "en": "stood"
+   },
+   {
+    "nl": "deed",
+    "en": "put"
+   },
+   {
+    "nl": "oudere",
+    "en": "older"
+   },
+   {
+    "nl": "kaartjes",
+    "en": "tickets"
+   }
+  ],
+  "questions": [
+   {
+    "id": "nummer-27-q1",
+    "question": "What is odd about the key?",
+    "options": [
+     "It is made of gold",
+     "It is small and has the number 27",
+     "It opens the bike lock"
+    ],
+    "correct": 1
+   },
+   {
+    "id": "nummer-27-q2",
+    "question": "What was the key for?",
+    "options": [
+     "The front door of the bakery",
+     "A suitcase",
+     "A locker at a station"
+    ],
+    "correct": 2
+   },
+   {
+    "id": "nummer-27-q3",
+    "question": "Where are the lockers now?",
+    "options": [
+     "They have been gone for years",
+     "In Den Helder",
+     "On Texel"
+    ],
+    "correct": 0
+   }
+  ]
+ },
+ {
+  "id": "de-boot",
+  "level": "A2.1",
+  "title": "De boot naar Texel",
+  "titleEn": "The boat to Texel",
+  "place": "beach",
+  "cast": [
+   {
+    "name": "Ali",
+    "x": 200,
+    "pose": "hips",
+    "mood": "angry"
+   },
+   {
+    "name": "Negar",
+    "x": 430,
+    "pose": "cheer",
+    "mood": "happy"
+   },
+   {
+    "name": "Meeuw",
+    "x": 560,
+    "pose": "rest",
+    "hold": "fries"
+   }
+  ],
+  "text": [
+   [
+    {
+     "nl": "De boot is groot en wit.",
+     "en": "The boat is big and white."
+    },
+    {
+     "nl": "Het waait hard, maar de zon schijnt.",
+     "en": "It is windy, but the sun is shining."
+    },
+    {
+     "nl": "Ali koopt een grote bak friet en gaat buiten zitten.",
+     "en": "Ali buys a big tray of chips and sits down outside."
+    }
+   ],
+   [
+    {
+     "nl": "‘Pas op voor de meeuwen!’ zegt een vrouw.",
+     "en": "“Watch out for the seagulls!” says a woman."
+    },
+    {
+     "nl": "‘Ach,’ zegt Ali, ‘dat is toch maar een vogel?’",
+     "en": "“Oh,” says Ali, “it is only a bird, isn’t it?”"
+    },
+    {
+     "nl": "Twee seconden later is zijn friet weg.",
+     "en": "Two seconds later his chips are gone."
+    },
+    {
+     "nl": "Negar lacht zo hard dat ze moet huilen.",
+     "en": "Negar laughs so hard that she cries."
+    }
+   ],
+   [
+    {
+     "nl": "Na twintig minuten zijn ze op het eiland.",
+     "en": "After twenty minutes they are on the island."
+    },
+    {
+     "nl": "Ze huren twee fietsen en rijden naar het dorp.",
+     "en": "They rent two bikes and ride to the village."
+    },
+    {
+     "nl": "Overal zien ze schapen.",
+     "en": "They see sheep everywhere."
+    },
+    {
+     "nl": "‘Zoek jij de bakkerij?’ vraagt Ali.",
+     "en": "“Will you look for the bakery?” asks Ali."
+    },
+    {
+     "nl": "‘Ik zoek de lekkerste geur,’ zegt Negar.",
+     "en": "“I am looking for the nicest smell,” says Negar."
+    }
+   ],
+   [
+    {
+     "nl": "En daar, naast de kerk, ruiken ze vers brood.",
+     "en": "And there, next to the church, they smell fresh bread."
+    },
+    {
+     "nl": "Boven de deur staat in oude letters: ‘Smit’.",
+     "en": "Above the door it says in old letters: “Smit”."
+    },
+    {
+     "nl": "Negar voelt haar hart kloppen.",
+     "en": "Negar feels her heart beating."
+    },
+    {
+     "nl": "Ze doet de deur open.",
+     "en": "She opens the door."
+    }
+   ]
+  ],
+  "words": [
+   {
+    "nl": "letters",
+    "en": "letters"
+   },
+   {
+    "nl": "boot",
+    "en": "boat"
+   },
+   {
+    "nl": "bak",
+    "en": "tray"
+   },
+   {
+    "nl": "friet",
+    "en": "chips"
+   },
+   {
+    "nl": "meeuwen",
+    "en": "seagulls"
+   },
+   {
+    "nl": "vogel",
+    "en": "bird"
+   },
+   {
+    "nl": "seconden",
+    "en": "seconds"
+   },
+   {
+    "nl": "weg",
+    "en": "gone"
+   },
+   {
+    "nl": "lacht",
+    "en": "laughs"
+   },
+   {
+    "nl": "huilen",
+    "en": "to cry"
+   },
+   {
+    "nl": "schapen",
+    "en": "sheep"
+   },
+   {
+    "nl": "overal",
+    "en": "everywhere"
+   },
+   {
+    "nl": "bakkerij",
+    "en": "bakery"
+   },
+   {
+    "nl": "geur",
+    "en": "smell"
+   },
+   {
+    "nl": "lekkerste",
+    "en": "nicest"
+   },
+   {
+    "nl": "kerk",
+    "en": "church"
+   },
+   {
+    "nl": "ruiken",
+    "en": "smell"
+   },
+   {
+    "nl": "vers",
+    "en": "fresh"
+   },
+   {
+    "nl": "brood",
+    "en": "bread"
+   },
+   {
+    "nl": "hart",
+    "en": "heart"
+   },
+   {
+    "nl": "boven",
+    "en": "above"
+   },
+   {
+    "nl": "pas",
+    "en": "pas op: watch out"
+   },
+   {
+    "nl": "ach",
+    "en": "oh"
+   },
+   {
+    "nl": "grote",
+    "en": "big"
+   }
+  ],
+  "questions": [
+   {
+    "id": "de-boot-q1",
+    "question": "What happens to Ali’s chips?",
+    "options": [
+     "He drops them in the sea",
+     "A seagull takes them",
+     "He gives them to Negar"
+    ],
+    "correct": 1
+   },
+   {
+    "id": "de-boot-q2",
+    "question": "How do they travel on the island?",
+    "options": [
+     "By bus",
+     "On foot",
+     "By bike"
+    ],
+    "correct": 2
+   },
+   {
+    "id": "de-boot-q3",
+    "question": "What do they find next to the church?",
+    "options": [
+     "The bakery",
+     "Johanna’s house",
+     "A bike shop"
+    ],
+    "correct": 0
+   }
+  ]
+ },
+ {
+  "id": "de-bakkerij",
+  "level": "A2.1",
+  "title": "Bakkerij Smit",
+  "titleEn": "Smit’s bakery",
+  "place": "supermarket",
+  "cast": [
+   {
+    "name": "Negar",
+    "x": 190,
+    "pose": "give",
+    "mood": "happy"
+   },
+   {
+    "name": "Eva",
+    "x": 450,
+    "pose": "think",
+    "mood": "surprised"
+   }
+  ],
+  "text": [
+   [
+    {
+     "nl": "Achter de toonbank staat een vrouw van een jaar of veertig.",
+     "en": "Behind the counter is a woman of about forty."
+    },
+    {
+     "nl": "‘Goedemiddag! Zegt u het maar.’",
+     "en": "“Good afternoon! What can I get you?”"
+    },
+    {
+     "nl": "‘Goedemiddag,’ zegt Negar. ‘Wij zoeken Johanna Smit.’",
+     "en": "“Good afternoon,” says Negar. “We are looking for Johanna Smit.”"
+    }
+   ],
+   [
+    {
+     "nl": "De vrouw legt het brood neer.",
+     "en": "The woman puts the bread down."
+    },
+    {
+     "nl": "‘Dat is mijn moeder,’ zegt ze. ‘Ik ben Eva. Waarom zoekt u haar?’",
+     "en": "“That is my mother,” she says. “I am Eva. Why are you looking for her?”"
+    },
+    {
+     "nl": "Negar vertelt over de markt, de fiets en de brief.",
+     "en": "Negar tells her about the market, the bike and the letter."
+    },
+    {
+     "nl": "Ze laat de foto zien.",
+     "en": "She shows the photo."
+    }
+   ],
+   [
+    {
+     "nl": "Eva kijkt lang naar het meisje op de foto.",
+     "en": "Eva looks at the girl in the photo for a long time."
+    },
+    {
+     "nl": "‘Ik heb mijn moeder nog nooit zo zien lachen,’ zegt ze.",
+     "en": "“I have never seen my mother laugh like that,” she says."
+    },
+    {
+     "nl": "‘Kent u de naam Willem?’ vraagt Ali.",
+     "en": "“Do you know the name Willem?” asks Ali."
+    },
+    {
+     "nl": "Eva schrikt.",
+     "en": "Eva is startled."
+    },
+    {
+     "nl": "‘Die naam mogen wij thuis niet zeggen.",
+     "en": "“We are not allowed to say that name at home."
+    },
+    {
+     "nl": "Mijn oom heeft het één keer gedaan.",
+     "en": "My uncle did it once."
+    },
+    {
+     "nl": "Toen is mijn moeder een hele dag boos geweest.’",
+     "en": "Then my mother was angry for a whole day.”"
+    }
+   ],
+   [
+    {
+     "nl": "‘Maar waarom?’ vraagt Negar.",
+     "en": "“But why?” asks Negar."
+    },
+    {
+     "nl": "‘Omdat hij haar alleen heeft gelaten,’ zegt Eva.",
+     "en": "“Because he left her alone,” says Eva."
+    },
+    {
+     "nl": "‘Zonder één woord.’",
+     "en": "“Without one word.”"
+    },
+    {
+     "nl": "Negar kijkt naar de brief in haar hand.",
+     "en": "Negar looks at the letter in her hand."
+    },
+    {
+     "nl": "‘Nee,’ zegt ze. ‘Dat is niet waar.’",
+     "en": "“No,” she says. “That is not true.”"
+    }
+   ]
+  ],
+  "words": [
+   {
+    "nl": "legt",
+    "en": "puts"
+   },
+   {
+    "nl": "toonbank",
+    "en": "counter"
+   },
+   {
+    "nl": "brood",
+    "en": "bread"
+   },
+   {
+    "nl": "neer",
+    "en": "down"
+   },
+   {
+    "nl": "brief",
+    "en": "letter"
+   },
+   {
+    "nl": "meisje",
+    "en": "girl"
+   },
+   {
+    "nl": "boos",
+    "en": "angry"
+   },
+   {
+    "nl": "schrikt",
+    "en": "is startled"
+   },
+   {
+    "nl": "gelaten",
+    "en": "left"
+   },
+   {
+    "nl": "zonder",
+    "en": "without"
+   },
+   {
+    "nl": "waar",
+    "en": "true"
+   },
+   {
+    "nl": "nooit",
+    "en": "never"
+   },
+   {
+    "nl": "gedaan",
+    "en": "done"
+   },
+   {
+    "nl": "geweest",
+    "en": "been"
+   },
+   {
+    "nl": "hele",
+    "en": "whole"
+   }
+  ],
+  "questions": [
+   {
+    "id": "de-bakkerij-q1",
+    "question": "Who is Eva?",
+    "options": [
+     "Johanna’s sister",
+     "Johanna’s daughter",
+     "A customer"
+    ],
+    "correct": 1
+   },
+   {
+    "id": "de-bakkerij-q2",
+    "question": "Why is Johanna angry with Willem?",
+    "options": [
+     "He took her bike",
+     "He married someone else",
+     "She thinks he left without a word"
+    ],
+    "correct": 2
+   },
+   {
+    "id": "de-bakkerij-q3",
+    "question": "Why does Negar say that is not true?",
+    "options": [
+     "She has the letter",
+     "She knows Willem",
+     "Eva told her"
+    ],
+    "correct": 0
+   }
+  ]
+ },
+ {
+  "id": "johanna",
+  "level": "A2.2",
+  "title": "Johanna",
+  "titleEn": "Johanna",
+  "place": "home",
+  "cast": [
+   {
+    "name": "Johanna",
+    "x": 210,
+    "pose": "explain",
+    "mood": "surprised"
+   },
+   {
+    "name": "Negar",
+    "x": 450,
+    "pose": "rest",
+    "mood": "neutral"
+   }
+  ],
+  "text": [
+   [
+    {
+     "nl": "Johanna woont in een klein huis bij de duinen.",
+     "en": "Johanna lives in a small house near the dunes."
+    },
+    {
+     "nl": "Ze is drieënzeventig, maar ze staat heel recht.",
+     "en": "She is seventy-three, but she stands very straight."
+    },
+    {
+     "nl": "‘Koffie?’ vraagt ze.",
+     "en": "“Coffee?” she asks."
+    },
+    {
+     "nl": "Ze heeft nog niet gehoord waarom er bezoek is.",
+     "en": "She hasn’t heard yet why there are visitors."
+    }
+   ],
+   [
+    {
+     "nl": "Eva gaat naast haar zitten.",
+     "en": "Eva sits down next to her."
+    },
+    {
+     "nl": "‘Mam, deze mensen hebben je oude fiets gevonden.",
+     "en": "“Mum, these people have found your old bike."
+    },
+    {
+     "nl": "De blauwe.’",
+     "en": "The blue one.”"
+    },
+    {
+     "nl": "‘Die lelijke oude fiets?’ zegt Johanna. ‘Die heb ik verkocht voor we verhuisden.’",
+     "en": "“That ugly old bike?” says Johanna. “I sold it before we moved.”"
+    },
+    {
+     "nl": "Maar haar stem klinkt anders dan daarnet.",
+     "en": "But her voice sounds different from a moment ago."
+    }
+   ],
+   [
+    {
+     "nl": "‘Er zat iets in,’ zegt Negar.",
+     "en": "“There was something in it,” says Negar."
+    },
+    {
+     "nl": "Ze legt de brief en de sleutel op tafel.",
+     "en": "She puts the letter and the key on the table."
+    },
+    {
+     "nl": "Johanna ziet het handschrift en wordt wit.",
+     "en": "Johanna sees the handwriting and turns white."
+    },
+    {
+     "nl": "Ze leest de brief één keer.",
+     "en": "She reads the letter once."
+    },
+    {
+     "nl": "Dan leest ze hem nog een keer.",
+     "en": "Then she reads it again."
+    }
+   ],
+   [
+    {
+     "nl": "Buiten roept een meeuw.",
+     "en": "Outside a seagull calls."
+    },
+    {
+     "nl": "Niemand zegt iets.",
+     "en": "Nobody says anything."
+    },
+    {
+     "nl": "‘Waar zat hij?’ vraagt Johanna eindelijk.",
+     "en": "“Where was it?” asks Johanna at last."
+    },
+    {
+     "nl": "‘Onder het zadel,’ zegt Ali.",
+     "en": "“Under the saddle,” says Ali."
+    },
+    {
+     "nl": "Johanna doet haar ogen dicht.",
+     "en": "Johanna closes her eyes."
+    },
+    {
+     "nl": "‘Onder het zadel,’ zegt ze. ‘O, Kees. Domme, kleine Kees.’",
+     "en": "“Under the saddle,” she says. “Oh, Kees. Silly little Kees.”"
+    }
+   ]
+  ],
+  "words": [
+   {
+    "nl": "drieënzeventig",
+    "en": "seventy-three"
+   },
+   {
+    "nl": "legt",
+    "en": "puts"
+   },
+   {
+    "nl": "o",
+    "en": "oh"
+   },
+   {
+    "nl": "duinen",
+    "en": "dunes"
+   },
+   {
+    "nl": "recht",
+    "en": "straight"
+   },
+   {
+    "nl": "bezoek",
+    "en": "visitors"
+   },
+   {
+    "nl": "gevonden",
+    "en": "found"
+   },
+   {
+    "nl": "lelijke",
+    "en": "ugly"
+   },
+   {
+    "nl": "stem",
+    "en": "voice"
+   },
+   {
+    "nl": "klinkt",
+    "en": "sounds"
+   },
+   {
+    "nl": "anders",
+    "en": "different"
+   },
+   {
+    "nl": "daarnet",
+    "en": "a moment ago"
+   },
+   {
+    "nl": "brief",
+    "en": "letter"
+   },
+   {
+    "nl": "handschrift",
+    "en": "handwriting"
+   },
+   {
+    "nl": "wit",
+    "en": "white"
+   },
+   {
+    "nl": "meeuw",
+    "en": "seagull"
+   },
+   {
+    "nl": "niemand",
+    "en": "nobody"
+   },
+   {
+    "nl": "zadel",
+    "en": "saddle"
+   },
+   {
+    "nl": "ogen",
+    "en": "eyes"
+   },
+   {
+    "nl": "dicht",
+    "en": "closed"
+   },
+   {
+    "nl": "domme",
+    "en": "silly"
+   },
+   {
+    "nl": "mam",
+    "en": "mum"
+   },
+   {
+    "nl": "verkocht",
+    "en": "sold"
+   },
+   {
+    "nl": "gehoord",
+    "en": "heard"
+   },
+   {
+    "nl": "roept",
+    "en": "calls"
+   }
+  ],
+  "questions": [
+   {
+    "id": "johanna-q1",
+    "question": "What did Johanna do with the bike?",
+    "options": [
+     "She gave it to Eva",
+     "She took it to Texel",
+     "She sold it before they moved"
+    ],
+    "correct": 2
+   },
+   {
+    "id": "johanna-q2",
+    "question": "How does she react to the letter?",
+    "options": [
+     "She turns white and reads it twice",
+     "She throws it away",
+     "She laughs"
+    ],
+    "correct": 0
+   },
+   {
+    "id": "johanna-q3",
+    "question": "Who does she think of at the end?",
+    "options": [
+     "Willem",
+     "Kees",
+     "Her father"
+    ],
+    "correct": 1
+   }
+  ]
+ },
+ {
+  "id": "vroeger",
+  "level": "A2.2",
+  "title": "Toen ik twintig was",
+  "titleEn": "When I was twenty",
+  "place": "bikes",
+  "cast": [
+   {
+    "name": "Willem-toen",
+    "x": 210,
+    "pose": "give",
+    "mood": "happy"
+   },
+   {
+    "name": "Johanna-toen",
+    "x": 440,
+    "pose": "rest",
+    "mood": "happy"
+   }
+  ],
+  "text": [
+   [
+    {
+     "nl": "‘Willem repareerde fietsen,’ vertelt Johanna.",
+     "en": "“Willem repaired bikes,” Johanna tells them."
+    },
+    {
+     "nl": "‘Hij had een kleine werkplaats achter onze bakkerij.",
+     "en": "“He had a small workshop behind our bakery."
+    },
+    {
+     "nl": "Elke ochtend bracht ik hem een warm broodje.",
+     "en": "Every morning I brought him a warm roll."
+    },
+    {
+     "nl": "Eerst omdat mijn vader het vroeg.",
+     "en": "At first because my father asked me to."
+    },
+    {
+     "nl": "Later omdat ik het zelf wilde.",
+     "en": "Later because I wanted to."
+    }
+   ],
+   [
+    {
+     "nl": "Hij maakte die blauwe fiets voor mijn verjaardag.",
+     "en": "He made that blue bike for my birthday."
+    },
+    {
+     "nl": "Van oude onderdelen, want we hadden geen geld.",
+     "en": "From old parts, because we had no money."
+    },
+    {
+     "nl": "Ik vond hem de mooiste fiets van Utrecht.",
+     "en": "I thought it was the most beautiful bike in Utrecht."
+    }
+   ],
+   [
+    {
+     "nl": "Mijn vader vond Willem geen goede man voor mij.",
+     "en": "My father didn’t think Willem was the right man for me."
+    },
+    {
+     "nl": "Toen hij hoorde dat we wilden trouwen, werd hij kwaad.",
+     "en": "When he heard that we wanted to get married, he got angry."
+    },
+    {
+     "nl": "Een week later zei hij dat we naar Texel gingen.",
+     "en": "A week later he said that we were going to Texel."
+    },
+    {
+     "nl": "Ik mocht Willem niet meer zien.",
+     "en": "I was not allowed to see Willem any more."
+    }
+   ],
+   [
+    {
+     "nl": "Ik heb dagen gewacht op een bericht.",
+     "en": "I waited for a message for days."
+    },
+    {
+     "nl": "Maar er kwam niets.",
+     "en": "But nothing came."
+    },
+    {
+     "nl": "Mijn broertje Kees zei alleen:",
+     "en": "My little brother Kees only said:"
+    },
+    {
+     "nl": "‘Willem zegt dat er iets is met je zadel.’",
+     "en": "‘Willem says there is something with your saddle.’"
+    },
+    {
+     "nl": "Hij was zes jaar.",
+     "en": "He was six years old."
+    }
+   ],
+   [
+    {
+     "nl": "Ik dacht: mijn zadel?",
+     "en": "I thought: my saddle?"
+    },
+    {
+     "nl": "Ik ga weg en hij praat over mijn zadel?",
+     "en": "I am leaving and he talks about my saddle?"
+    },
+    {
+     "nl": "Ik was zo boos dat ik de fiets dezelfde dag heb verkocht.’",
+     "en": "I was so angry that I sold the bike that same day.”"
+    }
+   ]
+  ],
+  "words": [
+   {
+    "nl": "werkplaats",
+    "en": "workshop"
+   },
+   {
+    "nl": "bakkerij",
+    "en": "bakery"
+   },
+   {
+    "nl": "onderdelen",
+    "en": "parts"
+   },
+   {
+    "nl": "mooiste",
+    "en": "most beautiful"
+   },
+   {
+    "nl": "trouwen",
+    "en": "to get married"
+   },
+   {
+    "nl": "kwaad",
+    "en": "angry"
+   },
+   {
+    "nl": "mocht",
+    "en": "was allowed"
+   },
+   {
+    "nl": "zadel",
+    "en": "saddle"
+   },
+   {
+    "nl": "dacht",
+    "en": "thought"
+   },
+   {
+    "nl": "weg",
+    "en": "away"
+   },
+   {
+    "nl": "boos",
+    "en": "angry"
+   },
+   {
+    "nl": "dezelfde",
+    "en": "the same"
+   },
+   {
+    "nl": "elke",
+    "en": "every"
+   },
+   {
+    "nl": "bracht",
+    "en": "brought"
+   },
+   {
+    "nl": "vroeg",
+    "en": "asked"
+   },
+   {
+    "nl": "zelf",
+    "en": "myself"
+   },
+   {
+    "nl": "wilde",
+    "en": "wanted"
+   },
+   {
+    "nl": "gewacht",
+    "en": "waited"
+   },
+   {
+    "nl": "hoorde",
+    "en": "heard"
+   },
+   {
+    "nl": "gingen",
+    "en": "went"
+   },
+   {
+    "nl": "alleen",
+    "en": "only"
+   },
+   {
+    "nl": "verkocht",
+    "en": "sold"
+   }
+  ],
+  "questions": [
+   {
+    "id": "vroeger-q1",
+    "question": "What was Willem’s work?",
+    "options": [
+     "He was a baker",
+     "He repaired bikes",
+     "He sold newspapers"
+    ],
+    "correct": 1
+   },
+   {
+    "id": "vroeger-q2",
+    "question": "Why did the family move to Texel?",
+    "options": [
+     "Her father didn’t want her to marry Willem",
+     "The bakery was too small",
+     "Johanna was ill"
+    ],
+    "correct": 0
+   },
+   {
+    "id": "vroeger-q3",
+    "question": "What did Kees forget to explain?",
+    "options": [
+     "That Willem was ill",
+     "That the bike was stolen",
+     "That there was something under the saddle"
+    ],
+    "correct": 2
+   }
+  ]
+ },
+ {
+  "id": "het-antwoord",
+  "level": "A2.2",
+  "title": "Zoek hem",
+  "titleEn": "Find him",
+  "place": "home",
+  "cast": [
+   {
+    "name": "Negar",
+    "x": 200,
+    "pose": "phone",
+    "hold": "phone",
+    "mood": "surprised"
+   },
+   {
+    "name": "Ali",
+    "x": 440,
+    "pose": "think"
+   }
+  ],
+  "text": [
+   [
+    {
+     "nl": "‘Zullen we hem zoeken?’ vraagt Negar.",
+     "en": "“Shall we look for him?” asks Negar."
+    },
+    {
+     "nl": "Johanna schudt haar hoofd.",
+     "en": "Johanna shakes her head."
+    },
+    {
+     "nl": "‘Het is te laat, meisje.",
+     "en": "“It is too late, my girl."
+    },
+    {
+     "nl": "Ik ben getrouwd geweest, ik heb een dochter en twee kleinkinderen.",
+     "en": "I have been married, I have a daughter and two grandchildren."
+    },
+    {
+     "nl": "Mijn leven was goed.’",
+     "en": "My life was good.”"
+    }
+   ],
+   [
+    {
+     "nl": "‘Maar u wilt toch weten hoe het met hem gaat?’",
+     "en": "“But surely you want to know how he is?”"
+    },
+    {
+     "nl": "‘Nee,’ zegt Johanna. ‘Sommige dingen moet je laten rusten.’",
+     "en": "“No,” says Johanna. “Some things you have to let rest.”"
+    }
+   ],
+   [
+    {
+     "nl": "Die avond zijn Ali en Negar weer thuis.",
+     "en": "That evening Ali and Negar are home again."
+    },
+    {
+     "nl": "Ze zijn allebei een beetje verdrietig.",
+     "en": "They are both a little sad."
+    },
+    {
+     "nl": "‘We hebben gedaan wat we konden,’ zegt Ali.",
+     "en": "“We did what we could,” says Ali."
+    },
+    {
+     "nl": "‘Ze heeft haar brief.’",
+     "en": "“She has her letter.”"
+    }
+   ],
+   [
+    {
+     "nl": "Om elf uur gaat de telefoon.",
+     "en": "At eleven o’clock the phone rings."
+    },
+    {
+     "nl": "Het is een nummer dat Negar niet kent.",
+     "en": "It is a number that Negar doesn’t know."
+    },
+    {
+     "nl": "‘Met Johanna,’ zegt een zachte stem.",
+     "en": "“This is Johanna,” says a soft voice."
+    },
+    {
+     "nl": "‘Ik kan niet slapen.",
+     "en": "“I can’t sleep."
+    },
+    {
+     "nl": "Ik denk steeds aan die brug.",
+     "en": "I keep thinking of that bridge."
+    },
+    {
+     "nl": "Hij heeft daar gestaan, en ik wist het niet.’",
+     "en": "He stood there, and I didn’t know.”"
+    }
+   ],
+   [
+    {
+     "nl": "Het is even stil.",
+     "en": "It is quiet for a moment."
+    },
+    {
+     "nl": "‘Hij heet De Boer,’ zegt ze dan. ‘Willem de Boer.",
+     "en": "“His name is De Boer,” she says then. “Willem de Boer."
+    },
+    {
+     "nl": "Zoek hem. Alsjeblieft.’",
+     "en": "Find him. Please.”"
+    }
+   ]
+  ],
+  "words": [
+   {
+    "nl": "schudt",
+    "en": "shakes"
+   },
+   {
+    "nl": "meisje",
+    "en": "girl"
+   },
+   {
+    "nl": "geweest",
+    "en": "been"
+   },
+   {
+    "nl": "leven",
+    "en": "life"
+   },
+   {
+    "nl": "sommige",
+    "en": "some"
+   },
+   {
+    "nl": "dingen",
+    "en": "things"
+   },
+   {
+    "nl": "allebei",
+    "en": "both"
+   },
+   {
+    "nl": "verdrietig",
+    "en": "sad"
+   },
+   {
+    "nl": "gedaan",
+    "en": "done"
+   },
+   {
+    "nl": "brief",
+    "en": "letter"
+   },
+   {
+    "nl": "zachte",
+    "en": "soft"
+   },
+   {
+    "nl": "stem",
+    "en": "voice"
+   },
+   {
+    "nl": "gestaan",
+    "en": "stood"
+   },
+   {
+    "nl": "wist",
+    "en": "knew"
+   },
+   {
+    "nl": "stil",
+    "en": "quiet"
+   },
+   {
+    "nl": "konden",
+    "en": "could"
+   },
+   {
+    "nl": "weten",
+    "en": "to know"
+   },
+   {
+    "nl": "rusten",
+    "en": "rest"
+   },
+   {
+    "nl": "laten",
+    "en": "let"
+   }
+  ],
+  "questions": [
+   {
+    "id": "het-antwoord-q1",
+    "question": "What does Johanna say first?",
+    "options": [
+     "That it is too late",
+     "That she wants to call him",
+     "That she forgot him"
+    ],
+    "correct": 0
+   },
+   {
+    "id": "het-antwoord-q2",
+    "question": "When does she phone?",
+    "options": [
+     "In the morning",
+     "Late in the evening",
+     "A week later"
+    ],
+    "correct": 1
+   },
+   {
+    "id": "het-antwoord-q3",
+    "question": "What does she ask?",
+    "options": [
+     "To get the bike back",
+     "To come to Utrecht",
+     "To look for Willem de Boer"
+    ],
+    "correct": 2
+   }
+  ]
+ },
+ {
+  "id": "tweeduizend",
+  "level": "A2.2",
+  "title": "Tweeduizend Willems",
+  "titleEn": "Two thousand Willems",
+  "place": "office",
+  "cast": [
+   {
+    "name": "Daan",
+    "x": 200,
+    "pose": "explain",
+    "mood": "happy"
+   },
+   {
+    "name": "Negar",
+    "x": 440,
+    "pose": "think",
+    "mood": "sad"
+   }
+  ],
+  "text": [
+   [
+    {
+     "nl": "Weet je hoeveel mannen in Nederland Willem de Boer heten?",
+     "en": "Do you know how many men in the Netherlands are called Willem de Boer?"
+    },
+    {
+     "nl": "Ali heeft het opgezocht en hij werd er moe van.",
+     "en": "Ali looked it up and it made him tired."
+    },
+    {
+     "nl": "‘We kunnen ze niet allemaal bellen,’ zegt hij.",
+     "en": "“We can’t call them all,” he says."
+    },
+    {
+     "nl": "‘Gelukkig niet,’ zegt Negar.",
+     "en": "“Luckily not,” says Negar."
+    }
+   ],
+   [
+    {
+     "nl": "Op haar werk vertelt Negar het verhaal aan Daan.",
+     "en": "At work Negar tells the story to Daan."
+    },
+    {
+     "nl": "Daan vergeet zijn koffie, zo spannend vindt hij het.",
+     "en": "Daan forgets his coffee, he finds it so exciting."
+    },
+    {
+     "nl": "‘Jullie hebben nog iets wat jullie niet gebruikt hebben,’ zegt hij.",
+     "en": "“You still have something that you haven’t used,” he says."
+    },
+    {
+     "nl": "‘De sleutel!’",
+     "en": "“The key!”"
+    }
+   ],
+   [
+    {
+     "nl": "‘Maar die kluisjes zijn al dertig jaar weg,’ zegt Negar.",
+     "en": "“But those lockers have been gone for thirty years,” says Negar."
+    },
+    {
+     "nl": "‘De kluisjes wel,’ zegt Daan.",
+     "en": "“The lockers have,” says Daan."
+    },
+    {
+     "nl": "‘Maar wat erin zat?",
+     "en": "“But what was in them?"
+    },
+    {
+     "nl": "Mijn oom werkt als vrijwilliger bij het Spoorwegmuseum, hier in Utrecht.",
+     "en": "My uncle works as a volunteer at the Railway Museum, here in Utrecht."
+    },
+    {
+     "nl": "Ze bewaren daar alles wat ooit in een station is blijven liggen.",
+     "en": "They keep everything there that was ever left behind in a station."
+    },
+    {
+     "nl": "Ik heb een keer een houten been gezien!’",
+     "en": "I once saw a wooden leg!”"
+    }
+   ],
+   [
+    {
+     "nl": "Negar kijkt naar de sleutel op haar bureau.",
+     "en": "Negar looks at the key on her desk."
+    },
+    {
+     "nl": "Nummer 27.",
+     "en": "Number 27."
+    },
+    {
+     "nl": "Willem had geschreven: neem de sleutel mee.",
+     "en": "Willem had written: bring the key."
+    },
+    {
+     "nl": "Er moest dus iets in dat kluisje zitten.",
+     "en": "So there had to be something in that locker."
+    },
+    {
+     "nl": "‘Bel je oom,’ zegt ze.",
+     "en": "“Call your uncle,” she says."
+    }
+   ]
+  ],
+  "words": [
+   {
+    "nl": "opgezocht",
+    "en": "looked up"
+   },
+   {
+    "nl": "kluisjes",
+    "en": "lockers"
+   },
+   {
+    "nl": "kluisje",
+    "en": "locker"
+   },
+   {
+    "nl": "weg",
+    "en": "gone"
+   },
+   {
+    "nl": "gebruikt",
+    "en": "used"
+   },
+   {
+    "nl": "bewaren",
+    "en": "keep"
+   },
+   {
+    "nl": "ooit",
+    "en": "ever"
+   },
+   {
+    "nl": "houten",
+    "en": "wooden"
+   },
+   {
+    "nl": "been",
+    "en": "leg"
+   },
+   {
+    "nl": "bureau",
+    "en": "desk"
+   },
+   {
+    "nl": "geschreven",
+    "en": "written"
+   },
+   {
+    "nl": "allemaal",
+    "en": "all"
+   },
+   {
+    "nl": "gezien",
+    "en": "seen"
+   },
+   {
+    "nl": "vrijwilliger",
+    "en": "volunteer"
+   },
+   {
+    "nl": "spoorwegmuseum",
+    "en": "railway museum"
+   },
+   {
+    "nl": "mannen",
+    "en": "men"
+   },
+   {
+    "nl": "moest",
+    "en": "had to"
+   },
+   {
+    "nl": "erin",
+    "en": "in them"
+   },
+   {
+    "nl": "gebleven",
+    "en": "stayed"
+   }
+  ],
+  "questions": [
+   {
+    "id": "tweeduizend-q1",
+    "question": "Why can’t they just call Willem?",
+    "options": [
+     "He has no phone",
+     "Too many men have that name",
+     "Johanna forgot his name"
+    ],
+    "correct": 1
+   },
+   {
+    "id": "tweeduizend-q2",
+    "question": "Who can help them?",
+    "options": [
+     "The conductor",
+     "The police",
+     "Daan’s uncle"
+    ],
+    "correct": 2
+   },
+   {
+    "id": "tweeduizend-q3",
+    "question": "What does the museum keep?",
+    "options": [
+     "Things that were left behind in stations",
+     "Only old trains",
+     "Old letters"
+    ],
+    "correct": 0
+   }
+  ]
+ },
+ {
+  "id": "de-koffer",
+  "level": "A2.2",
+  "title": "De koffer van Willem",
+  "titleEn": "Willem’s suitcase",
+  "place": "train",
+  "cast": [
+   {
+    "name": "Ali",
+    "x": 180,
+    "pose": "point",
+    "mood": "surprised"
+   },
+   {
+    "name": "Negar",
+    "x": 320,
+    "pose": "rest",
+    "mood": "surprised"
+   },
+   {
+    "name": "Oom Piet",
+    "x": 500,
+    "pose": "explain",
+    "mood": "happy"
+   }
+  ],
+  "text": [
+   [
+    {
+     "nl": "Oom Piet heeft een grote grijze baard en nog grotere sleutels.",
+     "en": "Uncle Piet has a big grey beard and even bigger keys."
+    },
+    {
+     "nl": "‘Kluisje 27,’ zegt hij, terwijl ze door een lange gang lopen.",
+     "en": "“Locker 27,” he says, while they walk through a long corridor."
+    },
+    {
+     "nl": "‘Toen ze de kluisjes weghaalden, waren er drie nog op slot.",
+     "en": "“When they took the lockers away, three were still locked."
+    },
+    {
+     "nl": "Niemand had de sleutel.",
+     "en": "Nobody had the key."
+    },
+    {
+     "nl": "Nummer 27 was er één van.’",
+     "en": "Number 27 was one of them.”"
+    }
+   ],
+   [
+    {
+     "nl": "Ze stoppen bij een plank met stoffige dozen.",
+     "en": "They stop at a shelf with dusty boxes."
+    },
+    {
+     "nl": "Oom Piet haalt er een kleine bruine koffer uit.",
+     "en": "Uncle Piet takes out a small brown suitcase."
+    },
+    {
+     "nl": "‘Wij hebben hem nooit opengemaakt,’ zegt hij.",
+     "en": "“We have never opened it,” he says."
+    },
+    {
+     "nl": "‘Maar jullie hebben de sleutel, dus het mag.’",
+     "en": "“But you have the key, so you may.”"
+    }
+   ],
+   [
+    {
+     "nl": "In de koffer liggen een trui, een fietsbel en een envelop.",
+     "en": "In the suitcase there are a jumper, a bicycle bell and an envelope."
+    },
+    {
+     "nl": "In de envelop zitten twee treinkaartjes naar Parijs.",
+     "en": "In the envelope are two train tickets to Paris."
+    },
+    {
+     "nl": "‘4 mei 1974, vijf uur,’ leest Ali.",
+     "en": "“4 May 1974, five o’clock,” reads Ali."
+    },
+    {
+     "nl": "‘Hij had alles al geregeld.’",
+     "en": "“He had already arranged everything.”"
+    }
+   ],
+   [
+    {
+     "nl": "Negar moet even slikken.",
+     "en": "Negar has to swallow."
+    },
+    {
+     "nl": "Dan ziet ze iets onder de trui.",
+     "en": "Then she sees something under the jumper."
+    },
+    {
+     "nl": "Het is een kaartje met een adres:",
+     "en": "It is a card with an address:"
+    },
+    {
+     "nl": "‘Rijwielhandel De Boer, Langestraat, Amersfoort’.",
+     "en": "“De Boer bicycle shop, Langestraat, Amersfoort”."
+    },
+    {
+     "nl": "‘Een fietsenwinkel,’ zegt ze. ‘Van zijn familie!’",
+     "en": "“A bike shop,” she says. “His family’s!”"
+    }
+   ]
+  ],
+  "words": [
+   {
+    "nl": "grijze",
+    "en": "grey"
+   },
+   {
+    "nl": "baard",
+    "en": "beard"
+   },
+   {
+    "nl": "grotere",
+    "en": "bigger"
+   },
+   {
+    "nl": "kluisje",
+    "en": "locker"
+   },
+   {
+    "nl": "kluisjes",
+    "en": "lockers"
+   },
+   {
+    "nl": "lange",
+    "en": "long"
+   },
+   {
+    "nl": "niemand",
+    "en": "nobody"
+   },
+   {
+    "nl": "plank",
+    "en": "shelf"
+   },
+   {
+    "nl": "stoffige",
+    "en": "dusty"
+   },
+   {
+    "nl": "bruine",
+    "en": "brown"
+   },
+   {
+    "nl": "opengemaakt",
+    "en": "opened"
+   },
+   {
+    "nl": "fietsbel",
+    "en": "bicycle bell"
+   },
+   {
+    "nl": "envelop",
+    "en": "envelope"
+   },
+   {
+    "nl": "treinkaartjes",
+    "en": "train tickets"
+   },
+   {
+    "nl": "rijwielhandel",
+    "en": "bicycle shop"
+   },
+   {
+    "nl": "fietsenwinkel",
+    "en": "bike shop"
+   },
+   {
+    "nl": "weghaalden",
+    "en": "took away"
+   },
+   {
+    "nl": "grote",
+    "en": "big"
+   },
+   {
+    "nl": "dozen",
+    "en": "boxes"
+   },
+   {
+    "nl": "sleutels",
+    "en": "keys"
+   },
+   {
+    "nl": "nooit",
+    "en": "never"
+   },
+   {
+    "nl": "kaartje",
+    "en": "card"
+   },
+   {
+    "nl": "geregeld",
+    "en": "arranged"
+   }
+  ],
+  "questions": [
+   {
+    "id": "de-koffer-q1",
+    "question": "Why was the suitcase never opened?",
+    "options": [
+     "It was empty",
+     "Nobody had the key",
+     "It was too old"
+    ],
+    "correct": 1
+   },
+   {
+    "id": "de-koffer-q2",
+    "question": "Where did Willem want to go with Johanna?",
+    "options": [
+     "To Paris",
+     "To Texel",
+     "To Amersfoort"
+    ],
+    "correct": 0
+   },
+   {
+    "id": "de-koffer-q3",
+    "question": "What is the new clue?",
+    "options": [
+     "The jumper",
+     "The bell",
+     "A card with the address of a bike shop"
+    ],
+    "correct": 2
+   }
+  ]
+ },
+ {
+  "id": "amersfoort",
+  "level": "A2.2",
+  "title": "De winkel in Amersfoort",
+  "titleEn": "The shop in Amersfoort",
+  "place": "bikes",
+  "cast": [
+   {
+    "name": "Negar",
+    "x": 180,
+    "pose": "explain"
+   },
+   {
+    "name": "Ali",
+    "x": 320,
+    "pose": "rest"
+   },
+   {
+    "name": "Bas",
+    "x": 500,
+    "pose": "think",
+    "mood": "happy"
+   }
+  ],
+  "text": [
+   [
+    {
+     "nl": "De winkel bestaat nog steeds.",
+     "en": "The shop still exists."
+    },
+    {
+     "nl": "Hij heet nu ‘De Boer Bikes’ en verkoopt vooral elektrische fietsen.",
+     "en": "It is now called “De Boer Bikes” and mostly sells electric bikes."
+    },
+    {
+     "nl": "Een jongen van een jaar of twintig komt naar hen toe.",
+     "en": "A young man of about twenty comes up to them."
+    },
+    {
+     "nl": "‘Kan ik jullie helpen?’",
+     "en": "“Can I help you?”"
+    }
+   ],
+   [
+    {
+     "nl": "‘We zoeken iemand die Willem de Boer heet,’ zegt Negar.",
+     "en": "“We are looking for someone called Willem de Boer,” says Negar."
+    },
+    {
+     "nl": "‘Hij repareerde vroeger fietsen in Utrecht.’",
+     "en": "“He used to repair bikes in Utrecht.”"
+    },
+    {
+     "nl": "‘Dat is mijn opa!’ zegt de jongen. ‘Ik ben Bas.’",
+     "en": "“That’s my grandpa!” says the young man. “I am Bas.”"
+    }
+   ],
+   [
+    {
+     "nl": "Ali en Negar kijken elkaar aan.",
+     "en": "Ali and Negar look at each other."
+    },
+    {
+     "nl": "‘Leeft hij nog?’ vraagt Ali voorzichtig.",
+     "en": "“Is he still alive?” asks Ali carefully."
+    },
+    {
+     "nl": "Bas begint te lachen.",
+     "en": "Bas starts to laugh."
+    },
+    {
+     "nl": "‘Nou en of! Hij is vijfenzeventig en hij wil niet stoppen met werken.",
+     "en": "“He certainly is! He is seventy-five and he doesn’t want to stop working."
+    },
+    {
+     "nl": "Hij knapt oude fietsen op en verkoopt ze op de markt.",
+     "en": "He does up old bikes and sells them at the market."
+    },
+    {
+     "nl": "Elke zaterdag, in Utrecht.’",
+     "en": "Every Saturday, in Utrecht.”"
+    }
+   ],
+   [
+    {
+     "nl": "Negar houdt haar adem in.",
+     "en": "Negar holds her breath."
+    },
+    {
+     "nl": "‘Heeft hij zwarte handen van de olie?’ vraagt ze.",
+     "en": "“Does he have hands black with oil?” she asks."
+    },
+    {
+     "nl": "‘Altijd,’ zegt Bas.",
+     "en": "“Always,” says Bas."
+    },
+    {
+     "nl": "‘En heeft hij kortgeleden een blauwe fiets verkocht?’",
+     "en": "“And did he recently sell a blue bike?”"
+    },
+    {
+     "nl": "Bas kijkt haar verbaasd aan.",
+     "en": "Bas looks at her in surprise."
+    },
+    {
+     "nl": "‘Ja. Die heeft hij vorig jaar ergens gevonden.",
+     "en": "“Yes. He found it somewhere last year."
+    },
+    {
+     "nl": "Hij wilde eerst niet vertellen waarom die fiets zo bijzonder was.",
+     "en": "At first he didn’t want to say why that bike was so special."
+    },
+    {
+     "nl": "Hoe weet jij dat?’",
+     "en": "How do you know that?”"
+    }
+   ]
+  ],
+  "words": [
+   {
+    "nl": "knapt",
+    "en": "knapt op: does up"
+   },
+   {
+    "nl": "handen",
+    "en": "hands"
+   },
+   {
+    "nl": "vooral",
+    "en": "mostly"
+   },
+   {
+    "nl": "elektrische",
+    "en": "electric"
+   },
+   {
+    "nl": "jongen",
+    "en": "young man"
+   },
+   {
+    "nl": "iemand",
+    "en": "someone"
+   },
+   {
+    "nl": "elkaar",
+    "en": "each other"
+   },
+   {
+    "nl": "leeft",
+    "en": "is alive"
+   },
+   {
+    "nl": "voorzichtig",
+    "en": "carefully"
+   },
+   {
+    "nl": "adem",
+    "en": "breath"
+   },
+   {
+    "nl": "olie",
+    "en": "oil"
+   },
+   {
+    "nl": "kortgeleden",
+    "en": "recently"
+   },
+   {
+    "nl": "ergens",
+    "en": "somewhere"
+   },
+   {
+    "nl": "bijzonder",
+    "en": "special"
+   },
+   {
+    "nl": "bestaat",
+    "en": "exists"
+   },
+   {
+    "nl": "gevonden",
+    "en": "found"
+   },
+   {
+    "nl": "verkocht",
+    "en": "sold"
+   },
+   {
+    "nl": "verkoopt",
+    "en": "sells"
+   },
+   {
+    "nl": "elke",
+    "en": "every"
+   },
+   {
+    "nl": "zwarte",
+    "en": "black"
+   },
+   {
+    "nl": "vroeger",
+    "en": "in the past"
+   },
+   {
+    "nl": "hen",
+    "en": "them"
+   },
+   {
+    "nl": "wilde",
+    "en": "wanted"
+   },
+   {
+    "nl": "toe",
+    "en": "towards"
+   }
+  ],
+  "questions": [
+   {
+    "id": "amersfoort-q1",
+    "question": "Who is Bas?",
+    "options": [
+     "Willem’s son",
+     "Willem’s grandson",
+     "Johanna’s grandson"
+    ],
+    "correct": 1
+   },
+   {
+    "id": "amersfoort-q2",
+    "question": "What does Willem do now?",
+    "options": [
+     "He is retired and lives in Paris",
+     "He sells electric bikes",
+     "He sells old bikes at the market"
+    ],
+    "correct": 2
+   },
+   {
+    "id": "amersfoort-q3",
+    "question": "What does Negar suddenly understand?",
+    "options": [
+     "Willem was the man who sold her the bike",
+     "Bas has the letter",
+     "The bike was stolen"
+    ],
+    "correct": 0
+   }
+  ]
+ },
+ {
+  "id": "willem",
+  "level": "B1",
+  "title": "Wat Willem niet wist",
+  "titleEn": "What Willem didn’t know",
+  "place": "bikes",
+  "cast": [
+   {
+    "name": "Willem",
+    "x": 210,
+    "pose": "think",
+    "mood": "sad"
+   },
+   {
+    "name": "Negar",
+    "x": 450,
+    "pose": "give",
+    "mood": "neutral"
+   }
+  ],
+  "text": [
+   [
+    {
+     "nl": "Zaterdagochtend om negen uur staan ze op de markt.",
+     "en": "On Saturday morning at nine they are at the market."
+    },
+    {
+     "nl": "De oude man zet net zijn fietsen neer als hij de blauwe fiets ziet aankomen.",
+     "en": "The old man is just putting out his bikes when he sees the blue bike coming."
+    },
+    {
+     "nl": "‘Is er iets mis mee?’ vraagt hij bezorgd.",
+     "en": "“Is there something wrong with it?” he asks, worried."
+    }
+   ],
+   [
+    {
+     "nl": "‘Nee,’ zegt Negar. ‘Maar we hebben iets gevonden wat van u is.’",
+     "en": "“No,” says Negar. “But we have found something that is yours.”"
+    },
+    {
+     "nl": "Ze geeft hem een kopie van de brief, want het origineel ligt op Texel.",
+     "en": "She gives him a copy of the letter, because the original is on Texel."
+    },
+    {
+     "nl": "Willem leest de eerste regel en gaat op een kist zitten.",
+     "en": "Willem reads the first line and sits down on a crate."
+    }
+   ],
+   [
+    {
+     "nl": "‘Waar zat die?’",
+     "en": "“Where was it?”"
+    },
+    {
+     "nl": "‘Onder het zadel. Hij heeft er al die jaren in gezeten.’",
+     "en": "“Under the saddle. It was in there all those years.”"
+    },
+    {
+     "nl": "‘Maar dat kan niet,’ zegt Willem.",
+     "en": "“But that is impossible,” says Willem."
+    },
+    {
+     "nl": "‘Ik had tegen haar broertje gezegd dat ze onder haar zadel moest kijken.",
+     "en": "“I had told her little brother that she should look under her saddle."
+    },
+    {
+     "nl": "Ik heb drie uur op die brug gestaan.",
+     "en": "I stood on that bridge for three hours."
+    },
+    {
+     "nl": "Toen ze niet kwam, dacht ik dat ze een antwoord had gegeven.’",
+     "en": "When she didn’t come, I thought that she had given her answer.”"
+    }
+   ],
+   [
+    {
+     "nl": "Hij veegt met een zwarte hand langs zijn ogen.",
+     "en": "He wipes his eyes with a black hand."
+    },
+    {
+     "nl": "‘Vorig jaar vond ik die fiets in een oude schuur.",
+     "en": "“Last year I found that bike in an old shed."
+    },
+    {
+     "nl": "Ik herkende hem meteen, want ik had hem zelf gemaakt.",
+     "en": "I recognised it at once, because I had made it myself."
+    },
+    {
+     "nl": "Ik heb hem opgeknapt, maar ik werd er verdrietig van.",
+     "en": "I did it up, but it made me sad."
+    },
+    {
+     "nl": "Daarom heb ik hem verkocht.’",
+     "en": "That is why I sold it.”"
+    }
+   ],
+   [
+    {
+     "nl": "‘Ze heeft uw brief pas vorige week gelezen,’ zegt Negar.",
+     "en": "“She only read your letter last week,” says Negar."
+    },
+    {
+     "nl": "‘En weet u wat ze zei? Dat ze steeds aan die brug moet denken.’",
+     "en": "“And do you know what she said? That she keeps thinking of that bridge.”"
+    }
+   ]
+  ],
+  "words": [
+   {
+    "nl": "zaterdagochtend",
+    "en": "Saturday morning"
+   },
+   {
+    "nl": "mis",
+    "en": "wrong"
+   },
+   {
+    "nl": "bezorgd",
+    "en": "worried"
+   },
+   {
+    "nl": "kopie",
+    "en": "copy"
+   },
+   {
+    "nl": "origineel",
+    "en": "original"
+   },
+   {
+    "nl": "regel",
+    "en": "line"
+   },
+   {
+    "nl": "kist",
+    "en": "crate"
+   },
+   {
+    "nl": "zadel",
+    "en": "saddle"
+   },
+   {
+    "nl": "gezeten",
+    "en": "been"
+   },
+   {
+    "nl": "gestaan",
+    "en": "stood"
+   },
+   {
+    "nl": "gegeven",
+    "en": "given"
+   },
+   {
+    "nl": "veegt",
+    "en": "wipes"
+   },
+   {
+    "nl": "herkende",
+    "en": "recognised"
+   },
+   {
+    "nl": "meteen",
+    "en": "at once"
+   },
+   {
+    "nl": "opgeknapt",
+    "en": "done up"
+   },
+   {
+    "nl": "verdrietig",
+    "en": "sad"
+   },
+   {
+    "nl": "brief",
+    "en": "letter"
+   },
+   {
+    "nl": "gelezen",
+    "en": "read"
+   },
+   {
+    "nl": "ogen",
+    "en": "eyes"
+   },
+   {
+    "nl": "zelf",
+    "en": "myself"
+   },
+   {
+    "nl": "wist",
+    "en": "knew"
+   },
+   {
+    "nl": "gevonden",
+    "en": "found"
+   },
+   {
+    "nl": "verkocht",
+    "en": "sold"
+   },
+   {
+    "nl": "zwarte",
+    "en": "black"
+   },
+   {
+    "nl": "neer",
+    "en": "down"
+   },
+   {
+    "nl": "net",
+    "en": "just"
+   },
+   {
+    "nl": "gezegd",
+    "en": "said"
+   },
+   {
+    "nl": "dacht",
+    "en": "thought"
+   },
+   {
+    "nl": "pas",
+    "en": "only"
+   },
+   {
+    "nl": "broertje",
+    "en": "little brother"
+   },
+   {
+    "nl": "gemaakt",
+    "en": "made"
+   },
+   {
+    "nl": "jaren",
+    "en": "years"
+   },
+   {
+    "nl": "aankomen",
+    "en": "coming"
+   },
+   {
+    "nl": "schuur",
+    "en": "shed"
+   },
+   {
+    "nl": "moest",
+    "en": "should"
+   }
+  ],
+  "questions": [
+   {
+    "id": "willem-q1",
+    "question": "What did Willem think when Johanna didn’t come?",
+    "options": [
+     "That she was ill",
+     "That her answer was no",
+     "That Kees had forgotten"
+    ],
+    "correct": 1
+   },
+   {
+    "id": "willem-q2",
+    "question": "Why did he sell the bike?",
+    "options": [
+     "It made him sad",
+     "It was broken",
+     "He needed the money"
+    ],
+    "correct": 0
+   },
+   {
+    "id": "willem-q3",
+    "question": "Where is the real letter?",
+    "options": [
+     "In the suitcase",
+     "At the market",
+     "With Johanna on Texel"
+    ],
+    "correct": 2
+   }
+  ]
+ },
+ {
+  "id": "drie-uur",
+  "level": "B1",
+  "title": "Zaterdag, drie uur",
+  "titleEn": "Saturday, three o’clock",
+  "place": "street",
+  "cast": [
+   {
+    "name": "Johanna",
+    "x": 220,
+    "pose": "rest",
+    "mood": "happy"
+   },
+   {
+    "name": "Willem",
+    "x": 430,
+    "pose": "hold",
+    "hold": "flowers",
+    "mood": "happy"
+   }
+  ],
+  "text": [
+   [
+    {
+     "nl": "Een week later staat Willem weer op de brug.",
+     "en": "A week later Willem is standing on the bridge again."
+    },
+    {
+     "nl": "Hij heeft zijn handen wel tien keer gewassen en hij draagt een net pak dat hem te groot is.",
+     "en": "He has washed his hands at least ten times and he is wearing a smart suit that is too big for him."
+    },
+    {
+     "nl": "In zijn hand houdt hij een bos bloemen.",
+     "en": "In his hand he holds a bunch of flowers."
+    },
+    {
+     "nl": "Het is vijf voor drie.",
+     "en": "It is five to three."
+    }
+   ],
+   [
+    {
+     "nl": "Negar, Ali en Marieke zitten bij Karin in het café en doen alsof ze koffiedrinken.",
+     "en": "Negar, Ali and Marieke are in Karin’s café, pretending to drink coffee."
+    },
+    {
+     "nl": "‘En als ze weer niet komt?’ fluistert Ali.",
+     "en": "“And what if she doesn’t come again?” whispers Ali."
+    },
+    {
+     "nl": "‘Stil,’ zegt Marieke. ‘Kijk.’",
+     "en": "“Hush,” says Marieke. “Look.”"
+    }
+   ],
+   [
+    {
+     "nl": "Aan de overkant van de gracht stapt een vrouw uit een taxi.",
+     "en": "On the other side of the canal a woman gets out of a taxi."
+    },
+    {
+     "nl": "Ze loopt langzaam, maar ze staat heel recht.",
+     "en": "She walks slowly, but very upright."
+    },
+    {
+     "nl": "Halverwege de brug blijft ze staan.",
+     "en": "Halfway across the bridge she stops."
+    },
+    {
+     "nl": "De klok van de Domtoren slaat drie keer.",
+     "en": "The bell of the Dom Tower strikes three."
+    }
+   ],
+   [
+    {
+     "nl": "‘Je bent op tijd,’ zegt Willem.",
+     "en": "“You are on time,” says Willem."
+    },
+    {
+     "nl": "‘Ik ben tweeënvijftig jaar te laat,’ zegt Johanna.",
+     "en": "“I am fifty-two years late,” says Johanna."
+    },
+    {
+     "nl": "‘Dat geeft niet. Ik had vandaag toch niets anders te doen.’",
+     "en": "“That doesn’t matter. I had nothing else to do today anyway.”"
+    }
+   ],
+   [
+    {
+     "nl": "Johanna begint te lachen, precies zoals op de foto.",
+     "en": "Johanna starts to laugh, exactly as in the photo."
+    },
+    {
+     "nl": "‘Je had het ook gewoon tegen mij kunnen zeggen, Willem de Boer, in plaats van een brief in een fiets te stoppen.’",
+     "en": "“You could also have just told me, Willem de Boer, instead of putting a letter in a bike.”"
+    },
+    {
+     "nl": "‘Dat weet ik,’ zegt Willem. ‘Ik heb er lang over na kunnen denken.’",
+     "en": "“I know,” says Willem. “I have had a long time to think about it.”"
+    }
+   ],
+   [
+    {
+     "nl": "In het café zoekt iedereen tegelijk naar een zakdoek.",
+     "en": "In the café everyone looks for a handkerchief at the same time."
+    }
+   ]
+  ],
+  "words": [
+   {
+    "nl": "plaats",
+    "en": "in plaats van: instead of"
+   },
+   {
+    "nl": "gewassen",
+    "en": "washed"
+   },
+   {
+    "nl": "bloemen",
+    "en": "flowers"
+   },
+   {
+    "nl": "bos",
+    "en": "bunch"
+   },
+   {
+    "nl": "alsof",
+    "en": "as if"
+   },
+   {
+    "nl": "koffiedrinken",
+    "en": "to drink coffee"
+   },
+   {
+    "nl": "fluistert",
+    "en": "whispers"
+   },
+   {
+    "nl": "stil",
+    "en": "hush"
+   },
+   {
+    "nl": "overkant",
+    "en": "other side"
+   },
+   {
+    "nl": "stapt",
+    "en": "steps"
+   },
+   {
+    "nl": "taxi",
+    "en": "taxi"
+   },
+   {
+    "nl": "recht",
+    "en": "straight"
+   },
+   {
+    "nl": "halverwege",
+    "en": "halfway"
+   },
+   {
+    "nl": "slaat",
+    "en": "strikes"
+   },
+   {
+    "nl": "domtoren",
+    "en": "Dom Tower"
+   },
+   {
+    "nl": "brief",
+    "en": "letter"
+   },
+   {
+    "nl": "iedereen",
+    "en": "everyone"
+   },
+   {
+    "nl": "tegelijk",
+    "en": "at the same time"
+   },
+   {
+    "nl": "zakdoek",
+    "en": "handkerchief"
+   },
+   {
+    "nl": "zoals",
+    "en": "as"
+   },
+   {
+    "nl": "gewoon",
+    "en": "just"
+   },
+   {
+    "nl": "net",
+    "en": "smart"
+   },
+   {
+    "nl": "anders",
+    "en": "else"
+   },
+   {
+    "nl": "handen",
+    "en": "hands"
+   },
+   {
+    "nl": "tweeënvijftig",
+    "en": "fifty-two"
+   },
+   {
+    "nl": "stoppen",
+    "en": "to put"
+   }
+  ],
+  "questions": [
+   {
+    "id": "drie-uur-q1",
+    "question": "How does Willem prepare?",
+    "options": [
+     "He washes his hands and wears a suit",
+     "He buys a new bike",
+     "He writes another letter"
+    ],
+    "correct": 0
+   },
+   {
+    "id": "drie-uur-q2",
+    "question": "What does Johanna joke about?",
+    "options": [
+     "The weather",
+     "That she is fifty-two years late",
+     "That the bridge is too old"
+    ],
+    "correct": 1
+   },
+   {
+    "id": "drie-uur-q3",
+    "question": "What are the others doing in the café?",
+    "options": [
+     "Arguing",
+     "Cooking",
+     "Watching and pretending to drink coffee"
+    ],
+    "correct": 2
+   }
+  ]
+ },
+ {
+  "id": "parijs",
+  "level": "B1",
+  "title": "De trein van vijf uur",
+  "titleEn": "The five o’clock train",
+  "place": "train",
+  "cast": [
+   {
+    "name": "Johanna",
+    "x": 180,
+    "pose": "explain",
+    "mood": "happy"
+   },
+   {
+    "name": "Willem",
+    "x": 330,
+    "pose": "rest",
+    "mood": "happy"
+   },
+   {
+    "name": "Oom Piet",
+    "x": 520,
+    "pose": "explain",
+    "mood": "happy"
+   }
+  ],
+  "text": [
+   [
+    {
+     "nl": "Oom Piet van het museum had een verrassing.",
+     "en": "Uncle Piet from the museum had a surprise."
+    },
+    {
+     "nl": "‘De spoorwegen hebben het verhaal gehoord,’ zei hij, terwijl hij de bruine koffer op tafel zette.",
+     "en": "“The railways have heard the story,” he said as he put the brown suitcase on the table."
+    },
+    {
+     "nl": "‘Deze kaartjes zijn nooit gebruikt.",
+     "en": "“These tickets were never used."
+    },
+    {
+     "nl": "Officieel zijn ze al meer dan vijftig jaar verlopen, maar de directeur vond dat ze nog geldig waren.’",
+     "en": "Officially they expired more than fifty years ago, but the director thought that they were still valid.”"
+    }
+   ],
+   [
+    {
+     "nl": "Johanna keek naar de twee kaartjes naar Parijs.",
+     "en": "Johanna looked at the two tickets to Paris."
+    },
+    {
+     "nl": "Eva had gedacht dat haar moeder nee zou zeggen, omdat ze nooit van het eiland af wilde.",
+     "en": "Eva had thought that her mother would say no, because she never wanted to leave the island."
+    },
+    {
+     "nl": "Maar Johanna vroeg alleen: ‘Hoe laat vertrekt hij?’",
+     "en": "But Johanna only asked: “What time does it leave?”"
+    },
+    {
+     "nl": "‘Om vijf uur,’ zei Willem. ‘Net als toen.’",
+     "en": "“At five o’clock,” said Willem. “Just like then.”"
+    }
+   ],
+   [
+    {
+     "nl": "Op het perron stond een hele groep: Eva met haar kinderen, Bas, Marieke, Daan, Ali en Negar.",
+     "en": "A whole group stood on the platform: Eva with her children, Bas, Marieke, Daan, Ali and Negar."
+    },
+    {
+     "nl": "Zelfs Kees was er, een man van achtenvijftig met een rood hoofd.",
+     "en": "Even Kees was there, a man of fifty-eight with a red face."
+    },
+    {
+     "nl": "‘Ik was zes,’ zei hij voor de tiende keer.",
+     "en": "“I was six,” he said for the tenth time."
+    },
+    {
+     "nl": "‘Ik dacht dat het zadel te hoog stond!’",
+     "en": "“I thought the saddle was too high!”"
+    }
+   ],
+   [
+    {
+     "nl": "Johanna gaf hem een kus op zijn wang.",
+     "en": "Johanna kissed him on the cheek."
+    },
+    {
+     "nl": "‘Als jij het goed had gezegd, had ik Eva niet gehad,’ zei ze.",
+     "en": "“If you had said it right, I wouldn’t have had Eva,” she said."
+    },
+    {
+     "nl": "‘Het is goed zoals het is gegaan.’",
+     "en": "“It is good the way it went.”"
+    }
+   ],
+   [
+    {
+     "nl": "De trein vertrok, en voor één keer had hij geen vertraging.",
+     "en": "The train left, and for once it was not delayed."
+    }
+   ]
+  ],
+  "words": [
+   {
+    "nl": "net",
+    "en": "just"
+   },
+   {
+    "nl": "spoorwegen",
+    "en": "railways"
+   },
+   {
+    "nl": "gehoord",
+    "en": "heard"
+   },
+   {
+    "nl": "bruine",
+    "en": "brown"
+   },
+   {
+    "nl": "gebruikt",
+    "en": "used"
+   },
+   {
+    "nl": "gedacht",
+    "en": "thought"
+   },
+   {
+    "nl": "zou",
+    "en": "would"
+   },
+   {
+    "nl": "groep",
+    "en": "group"
+   },
+   {
+    "nl": "zelfs",
+    "en": "even"
+   },
+   {
+    "nl": "rood",
+    "en": "red"
+   },
+   {
+    "nl": "tiende",
+    "en": "tenth"
+   },
+   {
+    "nl": "dacht",
+    "en": "thought"
+   },
+   {
+    "nl": "zadel",
+    "en": "saddle"
+   },
+   {
+    "nl": "hoog",
+    "en": "high"
+   },
+   {
+    "nl": "kus",
+    "en": "kiss"
+   },
+   {
+    "nl": "wang",
+    "en": "cheek"
+   },
+   {
+    "nl": "gezegd",
+    "en": "said"
+   },
+   {
+    "nl": "gehad",
+    "en": "had"
+   },
+   {
+    "nl": "gegaan",
+    "en": "gone"
+   },
+   {
+    "nl": "zoals",
+    "en": "the way"
+   },
+   {
+    "nl": "vertrok",
+    "en": "left"
+   },
+   {
+    "nl": "hele",
+    "en": "whole"
+   },
+   {
+    "nl": "kinderen",
+    "en": "children"
+   },
+   {
+    "nl": "nooit",
+    "en": "never"
+   },
+   {
+    "nl": "zette",
+    "en": "put"
+   },
+   {
+    "nl": "keek",
+    "en": "looked"
+   },
+   {
+    "nl": "vroeg",
+    "en": "asked"
+   },
+   {
+    "nl": "alleen",
+    "en": "only"
+   },
+   {
+    "nl": "gaf",
+    "en": "gave"
+   },
+   {
+    "nl": "wilde",
+    "en": "wanted"
+   },
+   {
+    "nl": "achtenvijftig",
+    "en": "fifty-eight"
+   },
+   {
+    "nl": "kaartjes",
+    "en": "tickets"
+   },
+   {
+    "nl": "af",
+    "en": "off"
+   },
+   {
+    "nl": "directeur",
+    "en": "director"
+   }
+  ],
+  "questions": [
+   {
+    "id": "parijs-q1",
+    "question": "What surprise did Uncle Piet have?",
+    "options": [
+     "A new suitcase",
+     "The old tickets could still be used",
+     "A photo of Paris"
+    ],
+    "correct": 1
+   },
+   {
+    "id": "parijs-q2",
+    "question": "Why does Kees have a red face?",
+    "options": [
+     "He is ashamed of his mistake long ago",
+     "He ran to the train",
+     "He is angry"
+    ],
+    "correct": 0
+   },
+   {
+    "id": "parijs-q3",
+    "question": "What does Johanna tell Kees?",
+    "options": [
+     "That she is still angry",
+     "That he must come too",
+     "That it is good the way it went"
+    ],
+    "correct": 2
+   }
+  ]
+ },
+ {
+  "id": "het-verhaal",
+  "level": "B1",
+  "title": "Het verhaal van Negar",
+  "titleEn": "Negar’s story",
+  "place": "party",
+  "cast": [
+   {
+    "name": "Negar",
+    "x": 220,
+    "pose": "explain",
+    "mood": "happy"
+   },
+   {
+    "name": "Ali",
+    "x": 420,
+    "pose": "cheer",
+    "mood": "happy"
+   }
+  ],
+  "text": [
+   [
+    {
+     "nl": "Een paar weken later kwam er een ansichtkaart uit Parijs.",
+     "en": "A few weeks later a postcard came from Paris."
+    },
+    {
+     "nl": "Op de voorkant stond de Eiffeltoren, en op de achterkant stonden maar twee woorden: ‘Eindelijk. Dank.’",
+     "en": "On the front was the Eiffel Tower, and on the back were only two words: “At last. Thanks.”"
+    }
+   ],
+   [
+    {
+     "nl": "Die avond was het buurtfeest.",
+     "en": "That evening was the neighbourhood party."
+    },
+    {
+     "nl": "Iedereen had natuurlijk al iets over de blauwe fiets gehoord, en iedereen wilde weten hoe het precies zat.",
+     "en": "Of course everyone had already heard something about the blue bike, and everyone wanted to know exactly what had happened."
+    },
+    {
+     "nl": "‘Vertel jij het maar,’ zei Ali tegen Negar. ‘Jij bent begonnen.’",
+     "en": "“You tell it,” said Ali to Negar. “You started it.”"
+    }
+   ],
+   [
+    {
+     "nl": "Dus ging Negar op een stoel staan en begon te vertellen.",
+     "en": "So Negar stood on a chair and started to tell the story."
+    },
+    {
+     "nl": "Ze vertelde over de man met de zwarte handen, over de brief die Marieke had voorgelezen en over de meeuw die Ali’s friet had gestolen.",
+     "en": "She told them about the man with the black hands, about the letter that Marieke had read aloud and about the seagull that had stolen Ali’s chips."
+    },
+    {
+     "nl": "De mensen lachten, en daarna werden ze stil.",
+     "en": "People laughed, and then they fell silent."
+    },
+    {
+     "nl": "Toen ze bij de brug was aangekomen, pakte een buurman zijn zakdoek.",
+     "en": "When she got to the bridge, a neighbour took out his handkerchief."
+    }
+   ],
+   [
+    {
+     "nl": "Pas toen ze weer op de grond stond, zag ze dat Ali haar vreemd aankeek.",
+     "en": "Only when she was back on the ground did she see that Ali was giving her a strange look."
+    },
+    {
+     "nl": "‘Wat is er?’ vroeg ze. ‘Heb ik iets verkeerds gezegd?’",
+     "en": "“What is it?” she asked. “Did I say something wrong?”"
+    },
+    {
+     "nl": "‘Nee,’ zei Ali. ‘Je hebt twintig minuten Nederlands gesproken. Zonder papiertje.’",
+     "en": "“No,” said Ali. “You spoke Dutch for twenty minutes. Without your piece of paper.”"
+    }
+   ],
+   [
+    {
+     "nl": "Negar dacht aan het telefoongesprek met het archief, waar ze toen zo zenuwachtig voor was geweest.",
+     "en": "Negar thought of the phone call to the archive, which she had been so nervous about back then."
+    },
+    {
+     "nl": "Ze had het niet eens gemerkt.",
+     "en": "She hadn’t even noticed."
+    }
+   ],
+   [
+    {
+     "nl": "De volgende ochtend fietste ze naar haar werk, langs de gracht en over de oude brug.",
+     "en": "The next morning she cycled to work, along the canal and over the old bridge."
+    },
+    {
+     "nl": "Aan het stuur zat een nieuwe bel: die uit de koffer van Willem.",
+     "en": "On the handlebars was a new bell: the one from Willem’s suitcase."
+    },
+    {
+     "nl": "Tring, tring.",
+     "en": "Ring, ring."
+    },
+    {
+     "nl": "En verder hoorde ze niets.",
+     "en": "And apart from that she heard nothing."
+    },
+    {
+     "nl": "Geen getik meer.",
+     "en": "No more ticking."
+    }
+   ]
+  ],
+  "words": [
+   {
+    "nl": "ansichtkaart",
+    "en": "postcard"
+   },
+   {
+    "nl": "voorkant",
+    "en": "front"
+   },
+   {
+    "nl": "achterkant",
+    "en": "back"
+   },
+   {
+    "nl": "eiffeltoren",
+    "en": "Eiffel Tower"
+   },
+   {
+    "nl": "dank",
+    "en": "thanks"
+   },
+   {
+    "nl": "paar",
+    "en": "few"
+   },
+   {
+    "nl": "iedereen",
+    "en": "everyone"
+   },
+   {
+    "nl": "gehoord",
+    "en": "heard"
+   },
+   {
+    "nl": "weten",
+    "en": "to know"
+   },
+   {
+    "nl": "begonnen",
+    "en": "started"
+   },
+   {
+    "nl": "zwarte",
+    "en": "black"
+   },
+   {
+    "nl": "brief",
+    "en": "letter"
+   },
+   {
+    "nl": "voorgelezen",
+    "en": "read aloud"
+   },
+   {
+    "nl": "meeuw",
+    "en": "seagull"
+   },
+   {
+    "nl": "friet",
+    "en": "chips"
+   },
+   {
+    "nl": "gestolen",
+    "en": "stolen"
+   },
+   {
+    "nl": "lachten",
+    "en": "laughed"
+   },
+   {
+    "nl": "stil",
+    "en": "quiet"
+   },
+   {
+    "nl": "aangekomen",
+    "en": "arrived"
+   },
+   {
+    "nl": "zakdoek",
+    "en": "handkerchief"
+   },
+   {
+    "nl": "grond",
+    "en": "ground"
+   },
+   {
+    "nl": "vreemd",
+    "en": "strangely"
+   },
+   {
+    "nl": "aankeek",
+    "en": "looked at"
+   },
+   {
+    "nl": "verkeerds",
+    "en": "wrong"
+   },
+   {
+    "nl": "gezegd",
+    "en": "said"
+   },
+   {
+    "nl": "gesproken",
+    "en": "spoken"
+   },
+   {
+    "nl": "zonder",
+    "en": "without"
+   },
+   {
+    "nl": "papiertje",
+    "en": "piece of paper"
+   },
+   {
+    "nl": "telefoongesprek",
+    "en": "phone call"
+   },
+   {
+    "nl": "archief",
+    "en": "archive"
+   },
+   {
+    "nl": "geweest",
+    "en": "been"
+   },
+   {
+    "nl": "gemerkt",
+    "en": "noticed"
+   },
+   {
+    "nl": "stuur",
+    "en": "handlebars"
+   },
+   {
+    "nl": "bel",
+    "en": "bell"
+   },
+   {
+    "nl": "tring",
+    "en": "ring"
+   },
+   {
+    "nl": "getik",
+    "en": "ticking"
+   },
+   {
+    "nl": "verder",
+    "en": "apart from that"
+   },
+   {
+    "nl": "dacht",
+    "en": "thought"
+   },
+   {
+    "nl": "eens",
+    "en": "even"
+   },
+   {
+    "nl": "pas",
+    "en": "only"
+   },
+   {
+    "nl": "weken",
+    "en": "weeks"
+   },
+   {
+    "nl": "zag",
+    "en": "saw"
+   },
+   {
+    "nl": "vroeg",
+    "en": "asked"
+   },
+   {
+    "nl": "kwam",
+    "en": "came"
+   },
+   {
+    "nl": "begon",
+    "en": "started"
+   },
+   {
+    "nl": "handen",
+    "en": "hands"
+   },
+   {
+    "nl": "wilde",
+    "en": "wanted"
+   },
+   {
+    "nl": "stonden",
+    "en": "were"
+   },
+   {
+    "nl": "werden",
+    "en": "became"
+   },
+   {
+    "nl": "hoorde",
+    "en": "heard"
+   },
+   {
+    "nl": "ging",
+    "en": "went"
+   },
+   {
+    "nl": "buurtfeest",
+    "en": "neighbourhood party"
+   },
+   {
+    "nl": "pakte",
+    "en": "took"
+   },
+   {
+    "nl": "fietste",
+    "en": "cycled"
+   },
+   {
+    "nl": "vertelde",
+    "en": "told"
+   }
+  ],
+  "questions": [
+   {
+    "id": "het-verhaal-q1",
+    "question": "What does the postcard say?",
+    "options": [
+     "At last. Thanks.",
+     "Come to Paris!",
+     "We are lost."
+    ],
+    "correct": 0
+   },
+   {
+    "id": "het-verhaal-q2",
+    "question": "Why is Ali looking at her strangely?",
+    "options": [
+     "She told the story wrong",
+     "She spoke Dutch for twenty minutes without notes",
+     "She stood on a chair"
+    ],
+    "correct": 1
+   },
+   {
+    "id": "het-verhaal-q3",
+    "question": "What is new on the bike?",
+    "options": [
+     "The saddle",
+     "The colour",
+     "The bell from Willem’s suitcase"
+    ],
+    "correct": 2
+   }
+  ]
+ }
+]

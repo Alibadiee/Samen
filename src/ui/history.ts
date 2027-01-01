@@ -4,7 +4,7 @@ import type { Route } from './context';
  * Screens in the browser's own history, so Back goes to the previous screen instead of out of Samen,
  * and a reload stays where you were. The address itself does not change.
  */
-const NAMES = new Set<Route['name']>(['home', 'session', 'units', 'lesson', 'placement', 'report', 'coop', 'words', 'trouble', 'saved', 'stories', 'talks', 'listen', 'settings']);
+const NAMES = new Set<Route['name']>(['home', 'session', 'units', 'lesson', 'placement', 'report', 'coop', 'words', 'trouble', 'saved', 'stories', 'talks', 'book', 'listen', 'settings']);
 /** Screens you work through: leaving one takes its place, so Back does not return into something you stopped or finished. */
 const RUNNERS = new Set<Route['name']>(['session', 'lesson', 'placement', 'saved']);
 

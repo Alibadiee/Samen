@@ -2,6 +2,7 @@ import { CORE_WORDS } from './coreWords';
 import { z } from 'zod';
 import { LexemeEntry, Unit, type Exercise } from './schema';
 import { GULL, Item, StoryFile } from './stories';
+import { Book, BOOK_NAMES } from './book';
 import { TalkFile } from './talks';
 import { tokenize } from './text';
 
@@ -257,6 +258,22 @@ export function validateStories(raw: unknown, dictionary?: Set<string>): Content
     for (const q of s.questions) if (q.correct >= q.options.length) issues.push(issue('error', `${s.id} ${q.id}`, 'correct is out of range'));
   }
   return issues;
+}
+
+/** The book: its shape and its spelling. */
+export function validateBook(raw: unknown, dictionary?: Set<string>): ContentIssue[] {
+  const parsed = Book.safeParse(raw);
+  const issue = (severity: ContentIssue['severity'], where: string, message: string): ContentIssue => ({ unitId: 'book', severity, where, message });
+  if (!parsed.success) return parsed.error.issues.slice(0, 50).map((i) => issue('error', i.path.join('.'), i.message));
+  const names = new Set(BOOK_NAMES.map((n) => n.toLowerCase()));
+  const ids = parsed.data.map((c) => c.id);
+  return [
+    ...ids.filter((id, i) => ids.indexOf(id) !== i).map((id) => issue('error', id, 'is listed twice')),
+    ...parsed.data.flatMap((c) => {
+      const words = new Set(tokenize([c.title, ...c.text.flat().map((s) => s.nl)].join(' ')));
+      return [...words].filter((w) => dictionary && !dictionary.has(w) && !names.has(w) && !names.has(w.replace(/s$/, '')) && !/['-]/.test(w)).map((w) => issue('warning', c.id, `"${w}" is not in the OpenTaal word list (typo?)`));
+    }),
+  ];
 }
 
 /** The conversations: their shape, that every way leads to an end, and spelling. */
