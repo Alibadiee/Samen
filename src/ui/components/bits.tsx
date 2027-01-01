@@ -96,9 +96,9 @@ export function Speak({ big = false, text, voice, speaker, label = 'Listen', aut
   );
 }
 
-export function PersianNote({ text }: { text?: string }) {
+export function PersianNote({ text, shown = false }: { text?: string; /** Open from the start. */ shown?: boolean }) {
   const { showPersian } = useApp();
-  const [open, setOpen] = useState(false);
+  const [open, setOpen] = useState(shown);
   if (!text || !showPersian) return null;
   return (
     <div>

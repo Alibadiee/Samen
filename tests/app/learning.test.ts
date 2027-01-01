@@ -115,7 +115,7 @@ describe('Learning', () => {
     const { learning, p } = await setup();
     const s = new PlacementSession(UNITS, 'p');
     for (let i = s.next(); i; i = s.next()) s.answer(i.position <= 10);
-    await learning.savePlacement(p, s);
+    await learning.savePlacement(p, s.result());
     const { st } = await learning.tonight(p);
     expect(st.placement?.startUnitId).toBe(s.result().startUnitId);
     expect(nextWork(UNITS, st)?.unit.id).toBe(s.result().startUnitId);
@@ -140,13 +140,13 @@ describe('Learning', () => {
       for (let i = s.next(); i; i = s.next()) s.answer(i.position <= cut);
       return s;
     };
-    await la.savePlacement(p, take('a', 6));
-    await lb.savePlacement(p, take('b', 20));
+    await la.savePlacement(p, take('a', 6).result());
+    await lb.savePlacement(p, take('b', 20).result());
     await a.syncNow();
     await b.syncNow();
     await a.syncNow();
     const st = await a.profileState(p);
     expect(st.conflicts.map((c) => c.field)).toEqual(['placement']);
-    await expect(la.savePlacement(p, take('c', 10))).rejects.toThrow(/both computers/);
+    await expect(la.savePlacement(p, take('c', 10).result())).rejects.toThrow(/both computers/);
   });
 });

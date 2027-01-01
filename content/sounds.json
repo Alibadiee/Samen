@@ -1,0 +1,45 @@
+[
+ {"id":"a-aa","title":"man and maan","level":"short and long a","fa":"«aa» کشیده و روشن است. «a» کوتاه و تیره است، مثل یک «آ»ی خیلی کوتاه. فرقشان معنی را عوض می‌کند.",
+  "groups":[
+   {"sound":"a","how":"Short and dark, mouth only a little open. Cut it off quickly.","words":["m*a*n","z*a*k","n*a*t","de t*a*s","zw*a*rt","de k*a*st"]},
+   {"sound":"aa","how":"Long and bright, mouth wide open.","words":["m*aa*n","n*aa*d","v*aa*k","l*aa*t","de k*aa*s","de n*aa*m"]}]},
+ {"id":"o-oo","title":"zon and zoon","level":"short and long o","fa":"«oo» را بکشید و لب‌ها را گرد نگه دارید، مثل «اُو». «o» کوتاه است، مثل «اُ» در «بُز» ولی بازتر.",
+  "groups":[
+   {"sound":"o","how":"Short, with an open mouth.","words":["z*o*n","b*o*s","v*o*l","k*o*p","de h*o*nd","de kl*o*k"]},
+   {"sound":"oo","how":"Long, with round lips that close a little at the end.","words":["z*oo*n","b*oo*n","b*oo*m","l*oo*t","de *oo*m","r*oo*d"]}]},
+ {"id":"i-ie","title":"wil and wiel","level":"i and ie","fa":"«ie» همان «ای» فارسی است، فقط کوتاه‌تر. «i» در فارسی نیست: جایی بین «اِ» و «ای». دهان را شل نگه دارید.",
+  "groups":[
+   {"sound":"i","how":"Short and loose, between the e of bed and the ie of vier.","words":["w*i*l","z*i*n","p*i*l","k*i*p","d*i*k","de v*i*s"]},
+   {"sound":"ie","how":"Smile: lips wide, tongue high.","words":["w*ie*l","v*ie*l","v*ie*r","z*ie*k","l*ie*f","de gr*ie*p"]}]},
+ {"id":"e-ee","title":"bel and lees","level":"e and ee","fa":"«e» مثل «اِ» کوتاه و باز است. «ee» کشیده است و آخرش کمی به «ای» نزدیک می‌شود.",
+  "groups":[
+   {"sound":"e","how":"Short and open.","words":["b*e*l","b*e*n","z*e*s","het b*e*d","het m*e*s","de fl*e*s"]},
+   {"sound":"ee","how":"Long, and it slides a little towards ie.","words":["l*ee*s","h*ee*t","k*ee*l","het vl*ee*s","l*e*zen","n*e*men"]}]},
+ {"id":"uu-oe","title":"duur and boer","level":"uu and oe","fa":"«oe» همان «او» فارسی است. «uu» در فارسی نیست: زبان را مثل «ای» بگذارید و فقط لب‌ها را گرد کنید، مثل u فرانسوی.",
+  "groups":[
+   {"sound":"uu","how":"Say ie, hold it, and now make your lips round. Your tongue doesn’t move.","words":["d*uu*r","*uu*r","de b*uu*rt","de m*uu*r","de b*uu*rman","st*u*ren"]},
+   {"sound":"oe","how":"The oo of the English word food.","words":["b*oe*r","m*oe*","z*oe*ken","de sch*oe*n","de br*oe*k","de s*oe*p"]}]},
+ {"id":"eu-ui","title":"deur and tuin","level":"eu and ui","fa":"هیچ‌کدام در فارسی نیست. «eu»: «ee» را با لب گرد بگویید. «ui»: با «اِ»ی باز و لب گرد شروع کنید و به «uu» برسید. نه «اوی» است و نه «آی».",
+  "groups":[
+   {"sound":"eu","how":"Say ee and make your lips round. It stays nearly the same from start to end.","words":["d*eu*r","d*eu*k","de n*eu*s","de kl*eu*r","de sl*eu*tel","de k*eu*ken"]},
+   {"sound":"ui","how":"Start with an open mouth and close it while your lips get round. It moves.","words":["h*ui*s","t*ui*n","b*ui*k","*ui*t","br*ui*n","b*ui*ten"]}]},
+ {"id":"ij-ou","title":"prijs, koud and uit","level":"ij, ou and ui","fa":"«ij» و «ei» یک صدا هستند: نزدیک به «اِی» ولی بازتر. «ou» و «au» هم یک صدا هستند: «آو». «ui» بین این دو، با لب گرد است.",
+  "groups":[
+   {"sound":"ij, ei","how":"From an open e to ie. The spelling ij or ei makes no difference.","words":["r*ei*s","de pr*ij*s","de p*ij*n","r*ij*den","het *ij*s","het pl*ei*n"]},
+   {"sound":"ou, au","how":"From an open o to oe. Spelled ou or au, it sounds the same.","words":["k*ou*d","bl*au*w","de m*ou*w","ben*au*wd"]},
+   {"sound":"ui","how":"Between the two, with round lips.","words":["h*ui*s","*ui*t","b*ui*","de *ui*"]}]},
+ {"id":"u-o","title":"bus and bos","level":"short u","fa":"«u»ی کوتاه نه «اُ» است و نه «او». مثل «اِ»ی بی‌فشار با لب کمی گرد: bus, dus, dun.",
+  "groups":[
+   {"sound":"u","how":"Like the e in the English word the, with your lips a little round.","words":["de b*u*s","d*u*s","dr*u*k","d*u*n","de br*u*g","de r*u*g"]},
+   {"sound":"o","how":"Short, further back in the mouth, mouth open.","words":["b*o*s","v*o*l","de z*o*n","het *o*ntbijt","de v*o*rk","k*o*p"]}]},
+ {"id":"v-w","title":"vol and wol","level":"v and w","fa":"«w» نزدیک «و» فارسی است، خیلی نرم. «v» را با هوای بیشتر بگویید، تقریباً بین «و» و «ف».",
+  "groups":[
+   {"sound":"v","how":"Blow air between your teeth and lip, almost an f.","words":["*v*ol","*v*ier","*v*iel","*v*ers","*v*aak","de *v*is"]},
+   {"sound":"w","how":"Teeth touch the lip softly and let go. No air to hear.","words":["*w*ol","*w*iel","*w*it","*w*arm","*w*achten","de *w*inkel"]}]},
+ {"id":"st","title":"stoel, spreken, straf","level":"st, sp, str at the start","fa":"پیش از s صدای «اِ» نگذارید: stoel، نه «اِستول». با خودِ سسسس شروع کنید و مستقیم به حرف بعدی بروید.",
+  "groups":[{"sound":"st, sp, str","how":"Start with the s itself, ssss, and go straight on. No little e in front.","words":["*st*aan","de *st*oel","*sp*elen","*sp*reken","het *st*rand","*st*rak"]}]},
+ {"id":"g-sch","title":"gracht, schoen","level":"g, ch and sch","fa":"«g» و «ch» تقریباً همان «خ» هستند، پس برای شما آسان است. «sch» می‌شود «سخ»، هیچ‌وقت «ش». در آخر کلمه (isch) فقط «س» است.",
+  "groups":[{"sound":"g, ch, sch","how":"A soft scrape at the back of the mouth. Sch is s and then that scrape, never the English sh.","words":["de *g*ra*ch*t","*g*oedkoop","la*ch*en","de *sch*oen","*sch*oonmaken","de na*ch*t"]}]},
+ {"id":"endings","title":"lopen, hond, bed","level":"how words end","fa":"در آخر کلمه «d» را «ت» و «b» را «پ» بگویید: hond می‌شود «هونت». در «-en» بیشتر هلندی‌ها n را نمی‌گویند: lopen می‌شود «لوپه».",
+  "groups":[{"sound":"-en, -d","how":"Most people leave out the n of -en: you hear lope. And a d at the end sounds like a t.","words":["lop*en*","kom*en*","et*en*","de hon*d*","het be*d*","kou*d*"]}]}
+]

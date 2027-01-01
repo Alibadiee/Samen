@@ -6,6 +6,7 @@ import { STEP_SECONDS } from '../../learn/lesson';
 import { PHRASE_UNIT } from '../../content/phrases';
 import { CHAPTERS, type Chapter } from '../../content/book';
 import { chapterTonight, nextChapter } from '../../learn/chapters';
+import { SOUNDS } from '../../content/sounds';
 import { LADDERS } from '../../content/gym';
 import { TALKS } from '../../content/talks';
 import { lemmaLabel } from '../../content/spoken';
@@ -21,6 +22,7 @@ import { loadEvening, openLesson, storeEvening } from '../lessonPlace';
 import { ChoiceCard } from '../players/ChoiceCard';
 import { Deck } from '../players/Deck';
 import { ExercisePlayer, type ExerciseOutcome } from '../players/ExercisePlayer';
+import { SoundPlayer } from '../players/SoundPlayer';
 import { LadderPlayer } from '../players/LadderPlayer';
 import { MatchBoard } from '../players/MatchBoard';
 import { RolePart } from '../players/RolePart';
@@ -368,6 +370,10 @@ function ItemView({ item, next, onMet }: { item: Item; next: Next; /** A new wor
     const talk = TALKS.find((t) => t.id === item.talkId)!;
     // It writes itself down, also when the learner stops after the last word.
     return <TalkPlayer talk={talk} inEvening onSkip={() => void next(false, { uncounted: true })} onDone={(xp) => void once(async () => {}, () => next(true, { xp }))} />;
+  }
+  if (item.kind === 'sound') {
+    const sound = SOUNDS.find((s) => s.id === item.soundId)!;
+    return <SoundPlayer sound={sound} inEvening onClose={() => void next(false, { uncounted: true })} onDone={(xp) => void once(async () => {}, () => next(true, { xp }))} />;
   }
   if (item.kind === 'gym') {
     const ladder = LADDERS.find((l) => l.id === item.ladderId)!;

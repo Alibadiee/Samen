@@ -173,6 +173,9 @@ function simulate(nights: number, minutes: number, skip: (day: number) => boolea
           } else if (it.kind === 'talk') {
             spend(200);
             attempt(`talk/${it.talkId}`, [], true);
+          } else if (it.kind === 'sound') {
+            spend(90);
+            attempt(`sounds/${it.soundId}`, [], true);
           } else if (it.kind === 'gym') {
             spend(110);
             attempt(`gym/${it.ladderId}`, [], true);
@@ -254,7 +257,10 @@ describe('what an evening chooses', () => {
 
   it('there is one conversation an evening: in your own words or a part you know, in turn', () => {
     const st = foldProfile('p', []);
-    const first = () => itemsFor('speak', at(st), { misses: [] })[0]!;
+    const items = (minutes: number) => itemsFor('speak', at(st), { misses: [], minutes });
+    // A long evening warms up with a sound first.
+    expect(items(60)[0]).toEqual({ kind: 'sound', soundId: 'a-aa' });
+    const first = () => items(30)[0]!;
     expect(first()).toEqual({ kind: 'talk', talkId: TALKS[0]!.id });
     st.exerciseLastWall[`talk/${TALKS[0]!.id}`] = T0 - 2 * DAY;
     expect(first()).toEqual({ kind: 'talk', talkId: TALKS[1]!.id });

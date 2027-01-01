@@ -158,6 +158,9 @@ describe('the evening', () => {
     const ctx = ctxFor(service, learning, p);
     ctx.adapters.tts.speak = async () => {};
     mount(ctx, <EveningRunner />);
+    // A hard sound comes first; it can be left out.
+    await screen.findByText('man and maan');
+    fireEvent.click(screen.getByText('Not now'));
     fireEvent.click(await screen.findByText('Be Negar'));
     const mine = u.dialogue.lines.filter((l) => l.speaker === 'Negar').slice(0, 6);
     for (const l of mine) {

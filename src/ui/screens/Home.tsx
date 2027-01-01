@@ -19,11 +19,14 @@ import { useLive } from '../useService';
 import { ConflictCenter } from './ConflictCenter';
 import { CHAPTERS, BOOK } from '../../content/book';
 import { chapterTonight, nextChapter } from '../../learn/chapters';
+import { soundFor } from '../../learn/sounds';
+import { SOUNDS } from '../../content/sounds';
 import { ladderFor } from '../../learn/gym';
 import { talkFor } from '../../learn/talk';
 import { nextStory } from '../watched';
 import { ChapterPicture } from './BookScreen';
 import { LadderPicture } from './Gym';
+import { MouthPicture } from './Sounds';
 import { EarsPicture, StoryPicture } from './Stories';
 import { TalkPicture } from './Talks';
 import { savedLabel, statusLabel } from './SyncSettings';
@@ -97,6 +100,7 @@ export function Home() {
   const { work, parts } = plan;
   const level = lesson?.unit.level ?? 'B1';
   const ladder = ladderFor(state, level, tonight.weak)!;
+  const sound = soundFor(state) ?? SOUNDS[0]!;
   const bookmark = nextChapter(state);
   const reading = length >= LONG_FROM && chapterTonight(tonight);
   const talk = plan.talk ?? talkFor(state, level)!;
@@ -174,7 +178,7 @@ export function Home() {
             </button>
             <button type="button" className="way" onClick={() => go({ name: 'placement' })}>
               <strong>Find my house</strong>
-              <span>A 15-minute placement test, so you skip what you already know.</span>
+              <span>A 4-minute check, or choose it yourself. You skip what you already know.</span>
             </button>
           </div>
         )}
@@ -182,10 +186,10 @@ export function Home() {
           <div className="card soft between">
             <div>
               <strong>Find your starting point</strong>
-              <p className="small">A 15-minute placement test, so you skip what you already know.</p>
+              <p className="small">Too easy or too hard? A 4-minute check, or choose the house yourself. Nothing you did is lost.</p>
             </div>
             <button type="button" onClick={() => go({ name: 'placement' })}>
-              Take the test
+              Find my house
             </button>
           </div>
         )}
@@ -335,6 +339,21 @@ export function Home() {
               </button>
               <button type="button" className="ghost" onClick={() => go({ name: 'stories' })}>
                 All stories
+              </button>
+            </div>
+          </div>
+          <div className="card">
+            <MouthPicture />
+            <h2>Hard sounds</h2>
+            <p>
+              <strong lang="nl">{sound.title}</strong>. Hear the difference in many voices, then say it.
+            </p>
+            <div className="row">
+              <button type="button" className="say" onClick={() => go({ name: 'sounds', id: sound.id })}>
+                Train my ears
+              </button>
+              <button type="button" className="ghost" onClick={() => go({ name: 'sounds' })}>
+                All sounds
               </button>
             </div>
           </div>

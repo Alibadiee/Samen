@@ -70,7 +70,7 @@ function ProfileSettings() {
         Go on by itself after a right answer, on this device
       </label>
       <button type="button" onClick={() => go({ name: 'placement' })}>
-        Retake the placement test
+        Change my starting point
       </button>
       {err && <p role="alert" className="feedback bad">{err}</p>}
       {st.conflicts.length > 0 && <ConflictCenter profileId={profileId} conflicts={st.conflicts} />}

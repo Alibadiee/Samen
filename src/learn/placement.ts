@@ -6,12 +6,16 @@ import { SKILLS } from '../core/events';
  * Placement test: an adaptive staircase per skill over the course's own exercises.
  * Each item comes from a unit; a right answer moves the next item later in the course, a wrong one earlier,
  * with steps that shrink at each reversal (6, 4, 2, 1). The estimate is the average position from the first reversal on.
- * About 30 items, 15 to 20 minutes. It is deterministic for a given seed so a test can be resumed or re-checked.
+ * About 30 items, 15 to 20 minutes. The quick check has one staircase for all skills together and 12 items. It is deterministic for a given seed so a test can be resumed or re-checked.
  */
 
 export const ITEMS_PER_SKILL: Record<Skill, number> = { grammar: 8, reading: 6, listening: 6, writing: 5, speaking: 5 };
 const STEPS = [6, 4, 2, 1];
 export const START_POSITION = 8;
+/** The quick check: what can be answered in a few taps or words. */
+const QUICK_ORDER: Skill[] = ['grammar', 'reading', 'listening', 'writing', 'grammar', 'reading', 'grammar', 'listening', 'writing', 'reading', 'grammar', 'listening'];
+/** One measure for five skills says less about each of them. */
+const QUICK_CONFIDENCE = 0.6;
 
 /** Exercise kinds that can be marked automatically, per skill. */
 const KINDS: Record<Skill, Exercise['kind'][]> = {
@@ -31,6 +35,23 @@ export function levelOfPosition(position: number): CefrLevel {
   if (position < 23) return 'A2.2';
   if (position < 28) return 'B1.1';
   return 'B1.2';
+}
+
+/** Where someone starts, and how good they are thought to be. */
+export interface Placing {
+  startUnitId: string;
+  testedOutUnitIds: string[];
+  perSkill: Record<Skill, { level: CefrLevel; confidence: number }>;
+}
+
+/** The same, starting at another house: one the learner picked, in place of or after a test. */
+export function placedAt(units: readonly Unit[], number: number, tested?: Placing): Placing {
+  const level = levelOfPosition(number);
+  return {
+    startUnitId: units.find((u) => u.number === number)!.id,
+    testedOutUnitIds: units.filter((u) => u.number < number).map((u) => u.id),
+    perSkill: tested?.perSkill ?? (Object.fromEntries(SKILLS.map((s) => [s, { level, confidence: 0.3 }])) as Placing['perSkill']),
+  };
 }
 
 export interface PlacementItem {
@@ -66,8 +87,14 @@ export class PlacementSession {
   constructor(
     private readonly units: readonly Unit[],
     private readonly seed: string,
+    private readonly quick = false,
   ) {
     this.tracks = Object.fromEntries(SKILLS.map((s): [Skill, SkillTrack] => [s, { position: START_POSITION, asked: 0, stepIdx: 0, firstReversal: undefined, positions: [], results: [] }])) as Record<Skill, SkillTrack>;
+    if (quick) {
+      for (const s of SKILLS) this.tracks[s] = this.tracks.grammar;
+      this.order = QUICK_ORDER;
+      return;
+    }
     // Interleave skills so the test doesn't feel like five separate tests.
     this.order = [];
     const max = Math.max(...Object.values(ITEMS_PER_SKILL));
@@ -79,6 +106,7 @@ export class PlacementSession {
   }
 
   get answered(): number {
+    if (this.quick) return this.tracks.grammar.asked;
     return SKILLS.reduce((n, s) => n + this.tracks[s].asked, 0);
   }
 
@@ -145,7 +173,7 @@ export class PlacementSession {
       const position = pts.reduce((a, b) => a + b, 0) / pts.length;
       const spread = Math.sqrt(pts.reduce((a, b) => a + (b - position) ** 2, 0) / pts.length);
       const answered = t.results.length;
-      const confidence = Math.max(0, Math.min(1, (answered / ITEMS_PER_SKILL[s]) * (1 - spread / 12)));
+      const confidence = Math.max(0, Math.min(1, (answered / (this.quick ? QUICK_ORDER.length : ITEMS_PER_SKILL[s])) * (1 - spread / 12))) * (this.quick ? QUICK_CONFIDENCE : 1);
       // Too few answers (skipped items): fall back to a cautious A1.2 start.
       const pos = answered >= 2 ? position : Math.min(position, 4);
       out[s] = { position: Math.round(pos * 10) / 10, level: levelOfPosition(pos), confidence: Math.round(confidence * 100) / 100 };
@@ -157,7 +185,7 @@ export class PlacementSession {
    * The suggested start unit and the units the learner can skip. The start follows the weaker skills
    * (the course teaches all five together), so it is the lower of the median and the mean of the skills, minus one unit.
    */
-  result(): { startUnitId: string; testedOutUnitIds: string[]; perSkill: Record<Skill, { level: CefrLevel; confidence: number }>; positions: Record<Skill, number> } {
+  result(): Placing & { positions: Record<Skill, number> } {
     const est = this.estimates();
     const ps = SKILLS.map((s) => est[s].position).sort((a, b) => a - b);
     const median = ps[2]!;

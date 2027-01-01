@@ -5,7 +5,7 @@ import type { ProfileState } from '../core/fold';
 import { localDay } from '../core/days';
 import { lessonKey } from '../learn/planner';
 import { tonightOf, type Tonight } from '../learn/evening';
-import type { PlacementSession } from '../learn/placement';
+import type { Placing } from '../learn/placement';
 import type { CoopMode } from '../learn/coop';
 import { PASS_SCORE, readiness, type ReadinessReport } from '../learn/readiness';
 import { cardStates, type CardState } from '../learn/srs';
@@ -132,10 +132,9 @@ export class Learning {
    * Save a placement result. If the placement was also changed on the other computer and not yet resolved,
    * this refuses (the conflict centre asks which to keep).
    */
-  async savePlacement(profileId: string, session: PlacementSession): Promise<void> {
+  async savePlacement(profileId: string, r: Placing): Promise<void> {
     const state = await this.service.profileState(profileId);
     if (state.placementHeadId === undefined) throw new Error('The placement was changed on both computers. Choose which result to keep first.');
-    const r = session.result();
     await this.service.store.record((f) => [
       f.create(profileId, 'placementTaken', { perSkill: r.perSkill, startUnitId: r.startUnitId, testedOutUnitIds: r.testedOutUnitIds, base: state.placementHeadId ?? null }),
     ]);
