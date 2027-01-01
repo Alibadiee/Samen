@@ -7,6 +7,8 @@ import { PHRASE_UNIT, PHRASES } from '../../content/phrases';
 import { lexemeOf, openedUnits } from '../../learn/planner';
 import type { CardState } from '../../learn/srs';
 import { strengthOf, STRENGTH, type Strength } from '../../learn/strength';
+import { ownId, ownLexeme } from '../../learn/ownWords';
+import { AddWord } from '../components/AddWord';
 import { Lemma } from '../components/Lemma';
 import { Pic } from '../components/Pic';
 import { Star } from '../components/Star';
@@ -27,10 +29,11 @@ interface Row {
   strength: Strength;
 }
 
-type Filter = Strength | 'all' | 'saved' | 'phrases';
+type Filter = Strength | 'all' | 'saved' | 'phrases' | 'own';
 const FILTERS: { id: Filter; label: string }[] = [
   { id: 'all', label: 'All' },
   { id: 'saved', label: 'Saved' },
+  { id: 'own', label: 'My own' },
   { id: 'phrases', label: 'Phrases' },
   { id: 'trouble', label: 'Trouble' },
   { id: 'learning', label: 'Learning' },
@@ -48,16 +51,17 @@ function nextReview(r: Row, now: number): string {
 }
 
 /** Every word of the units you have opened, and how well you know each one. */
-export function Words() {
+export function Words({ add, sentence }: { add?: string; sentence?: string }) {
   const { learning, profileId, go } = useApp();
   const [now] = useState(() => Date.now());
   const [filter, setFilter] = useState<Filter>('all');
+  const [adding, setAdding] = useState(add !== undefined);
   const [query, setQuery] = useState('');
   const [open, setOpen] = useState<string | null>(null);
   const [game, setGame] = useState<LexemeEntry[] | null>(null);
   const state = useLive((s) => s.profileState(profileId), [profileId]);
-  const { rows, phrases, saved } = useMemo<{ rows: Row[]; phrases: Row[]; saved: Row[] }>(() => {
-    if (!state) return { rows: [], phrases: [], saved: [] };
+  const { rows, phrases, saved, own } = useMemo<Record<'rows' | 'phrases' | 'saved' | 'own', Row[]>>(() => {
+    if (!state) return { rows: [], phrases: [], saved: [], own: [] };
     const cards = learning.cards(state);
     const units = openedUnits({
       units: learning.units,
@@ -73,6 +77,12 @@ export function Words() {
     return {
       rows: units.flatMap((u) => u.lexicon.map((l) => row(`w:${u.id}:${l.id}`, u.number, l))),
       phrases: PHRASES.map((l) => row(`w:${PHRASE_UNIT}:${l.id}`, 0, l)),
+      own: Object.keys(state.ownWords)
+        .reverse()
+        .flatMap((id) => {
+          const l = ownLexeme(id);
+          return l ? [row(ownId(id), 0, l)] : [];
+        }),
       // Newest first, also from houses not reached yet: any word in a text can be saved.
       saved: Object.entries(state.starred)
         .sort((a, b) => b[1] - a[1])
@@ -85,11 +95,11 @@ export function Words() {
   if (!state) return <p>Loading…</p>;
   if (game) return <MatchGame words={game} onDone={() => setGame(null)} />;
 
-  const of = (id: Filter) => (id === 'all' ? rows : id === 'saved' ? saved : id === 'phrases' ? phrases : rows.filter((r) => r.strength === id));
+  const of = (id: Filter) => (id === 'all' ? rows : id === 'saved' ? saved : id === 'phrases' ? phrases : id === 'own' ? own : rows.filter((r) => r.strength === id));
   const count = (id: Filter) => of(id).length;
   const q = stripAccents(query.trim().toLowerCase());
   // A search from "All" also looks through the phrases.
-  const shown = (filter === 'all' && q ? [...rows, ...phrases] : of(filter)).filter((r) => (!q || stripAccents(`${lemmaLabel(r.l)} ${r.l.en}`.toLowerCase()).includes(q)));
+  const shown = (filter === 'all' && q ? [...rows, ...own, ...phrases] : of(filter)).filter((r) => (!q || stripAccents(`${lemmaLabel(r.l)} ${r.l.en}`.toLowerCase()).includes(q)));
   const met = rows.filter((r) => r.strength !== 'new');
   const gameWords = () => seededShuffle(met.length >= 10 ? met : rows, crypto.randomUUID()).slice(0, 15).map((r) => r.l);
 
@@ -108,6 +118,9 @@ export function Words() {
               Review saved words
             </button>
           )}
+          <button type="button" aria-expanded={adding} onClick={() => setAdding(!adding)}>
+            Add a word
+          </button>
           <button type="button" className="primary" onClick={() => setGame(gameWords())}>
             Play word match
           </button>
@@ -119,6 +132,7 @@ export function Words() {
       <div className="meter" role="img" aria-label={(['strong', 'known', 'learning', 'trouble', 'new'] as const).map((s) => `${STRENGTH[s]}: ${count(s)}`).join(', ')}>
         {(['strong', 'known', 'learning', 'trouble', 'new'] as const).map((s) => count(s) > 0 && <span key={s} className={s} style={{ flexGrow: count(s) }} />)}
       </div>
+      {adding && <AddWord word={add} sentence={sentence} met={(id) => !!state.reviewsByCard[`${id}:r`]?.length} />}
       <input type="text" aria-label="Search your words" placeholder="Search in Dutch or English" value={query} onChange={(e) => setQuery(e.target.value)} />
       <div className="row" role="group" aria-label="Show">
         {FILTERS.map((f) => (
@@ -128,7 +142,7 @@ export function Words() {
         ))}
       </div>
       {shown.length === 0 ? (
-        <p className="muted">{filter === 'saved' ? 'Nothing saved yet. Tap the star on a card, or tap a word in a text and then the star.' : 'No words here.'}</p>
+        <p className="muted">{filter === 'saved' ? 'Nothing saved yet. Tap the star on a card, or tap a word in a text and then the star.' : filter === 'own' ? 'None yet. Press “Add a word” when you hear or read a new one.' : 'No words here.'}</p>
       ) : (
         <ul className="words">
           {shown.map((r) => (
@@ -166,6 +180,13 @@ export function Words() {
                   <p className="muted small">
                     {STRENGTH[r.strength]}{r.unit > 0 && `, from unit ${r.unit}`}. {nextReview(r, now)}
                   </p>
+                  {state.ownWords[r.l.id] && r.key === ownId(r.l.id) && (
+                    <div className="row">
+                      <button type="button" className="ghost small" onClick={() => void learning.removeWord(profileId, state.ownWords[r.l.id]!)}>
+                        Take this word away
+                      </button>
+                    </div>
+                  )}
                 </div>
               )}
             </li>

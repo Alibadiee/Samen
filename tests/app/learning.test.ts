@@ -4,7 +4,9 @@ import { SamenService } from '../../src/app/service';
 import { UNITS } from '../../src/content/load';
 import { nextWork, outline, workFor } from '../../src/learn/evening';
 import { PlacementSession } from '../../src/learn/placement';
-import { lessonKey } from '../../src/learn/planner';
+import { choiceFor } from '../../src/learn/forms';
+import { ownId } from '../../src/learn/ownWords';
+import { lessonKey, lexemeOf } from '../../src/learn/planner';
 import { FakeRelay } from '../../src/sync/fakeRelay';
 
 async function setup() {
@@ -49,6 +51,26 @@ describe('Learning', () => {
     expect(st.minutesByDay[learning.today()]).toBe(10);
     expect(st.xpTotal).toBe(10);
     expect(st.attemptsBySkill.listening.count).toBe(0);
+  });
+
+  it('a word of their own comes first tonight, with a sentence of the course, and stays away when it is taken away', async () => {
+    const { learning, svc, p } = await setup();
+    const id = await learning.addWord(p, { nl: 'bezorgd', en: 'worried' });
+    const withOwn = await learning.addWord(p, { nl: 'brievenbus', article: 'de', en: 'letter box', example: { nl: 'De brief ligt in de brievenbus.', en: 'The letter is in the letter box.' } });
+    await learning.star(p, 'w:u12:l-rooster', true);
+    const t = await learning.tonight(p);
+    expect(t.fresh).toHaveLength(10);
+    expect(t.fresh.slice(0, 4)).toEqual([ownId(id), ownId(withOwn), 'w:u12:l-rooster', 'w:u01:l-naam']);
+    expect(lexemeOf(UNITS, ownId(withOwn))!.lexeme).toMatchObject({ lemma: 'brievenbus', article: 'de', pos: 'noun', example: { nl: 'De brief ligt in de brievenbus.' } });
+    // It is reviewed like any other word, in every form there is.
+    await learning.review(p, `${ownId(withOwn)}:r`, 3, 4000);
+    expect((await learning.tonight(p)).fresh).toHaveLength(9);
+    const choice = choiceFor(UNITS, `${ownId(withOwn)}:r`, lexemeOf(UNITS, ownId(withOwn))!.lexeme, 1, true)!;
+    expect(choice.options).toHaveLength(4);
+    const st = await svc.profileState(p);
+    await learning.removeWord(p, st.ownWords[withOwn]!);
+    expect([...(await learning.tonight(p)).cards.keys()]).toEqual([]);
+    expect(Object.keys((await svc.profileState(p)).ownWords)).toEqual([id]);
   });
 
   it('a star is kept, and the last tap decides', async () => {

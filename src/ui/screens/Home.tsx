@@ -42,6 +42,7 @@ export function Home() {
   const tz = -now.getTimezoneOffset();
   const today = localDay(now.getTime(), tz);
   useEffect(() => void learning.awardXp(profileId, takeOwed(profileId), 'Evening practice'), [learning, profileId]);
+  const [heard, setHeard] = useState('');
   const [minutes, setMinutes] = useState<number | null>(null);
   const data = useLive(
     async (s) => {
@@ -282,6 +283,22 @@ export function Home() {
             </p>
           </div>
         </div>
+
+        <form
+          className="card soft heard"
+          onSubmit={(e) => {
+            e.preventDefault();
+            go({ name: 'words', add: heard.trim() });
+          }}
+        >
+          <label htmlFor="heard">
+            <strong>Heard a new word today?</strong>
+          </label>
+          <input id="heard" type="text" lang="nl" autoComplete="off" spellCheck={false} maxLength={60} placeholder="de bezorger" value={heard} onChange={(e) => setHeard(e.target.value)} />
+          <button type="submit" disabled={!heard.trim()}>
+            Add it
+          </button>
+        </form>
 
         <div className="two-ways">
           <div className="card">

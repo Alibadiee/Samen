@@ -69,6 +69,14 @@ export function buildGlossary(units: readonly Unit[]): Glossary {
   return map;
 }
 
+const cache = new WeakMap<object, Glossary>();
+/** The same, made once for a course. */
+export function glossaryFor(units: readonly Unit[]): Glossary {
+  let g = cache.get(units);
+  if (!g) cache.set(units, (g = buildGlossary(units)));
+  return g;
+}
+
 export interface TextPart {
   text: string;
   /** Set on words, so punctuation and spaces stay plain. */

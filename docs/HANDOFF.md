@@ -52,7 +52,7 @@ npm run docs:schemas     # regenerate docs/SCHEMAS.md after changing src/core/ev
 | `e2e/` | Playwright specs; `e2e/fixtures.ts` routes the Supabase URL to the harness so two browser contexts sync for real |
 
 ## Decisions
-`docs/adr/` 0001 to 0023. The ones to read first: event log (0002), sync without sign-in (0003, transport in 0008), adapters and
+`docs/adr/` 0001 to 0024. The ones to read first: event log (0002), sync without sign-in (0003, transport in 0008), adapters and
 model routing (0005), one tab and offline (0007).
 
 ## Things that are easy to get wrong
@@ -72,6 +72,7 @@ model routing (0005), one tab and offline (0007).
 - The sentence gym: `content/gym.json`, ladders of six steps, one an evening in the "fix" block (`src/learn/gym.ts`). Stars mark the verbs; `also` holds other good answers; a `cue` ("Start with …", "Use …") narrows what counts. Done ladders are attempts on `gym/<id>`.
 - Hard sounds: `content/sounds.json`, one a long evening at the start of Speak (`src/learn/sounds.ts`), made only of words that are recorded (tested). Done ones are attempts on `sounds/<id>`.
 - Starting point: quick check, full test or your own choice, all saved as `placementTaken` (`src/learn/placement.ts`, `placedAt`).
+- Words of their own: event `ownWord`, cards `w:u99:<id>` (`src/learn/ownWords.ts`). They and starred words come first among the new words of an evening (`wanted` in `src/learn/evening.ts`).
 - The evening's clock is tested with `e2e/evenings.spec.ts` (two evenings; `NIGHTS=14` before a release).
 - The course content is its own build chunk (`vite.config.ts`), so app updates leave it cached.
 - The street is worked out from recorded learning (`src/learn/street.ts`) and never stored, so it needs no sync of its own.

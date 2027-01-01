@@ -86,7 +86,7 @@ function Screen({ route, signedIn }: { route: Route; signedIn: boolean }) {
     case 'coop':
       return signedIn ? <Friends key={route.join ?? route.play} join={route.join} play={route.play} evening={route.evening} /> : <Coop key={route.join} join={route.join} />;
     case 'words':
-      return <Words />;
+      return <Words key={route.add} add={route.add} sentence={route.sentence} />;
     case 'trouble':
       return <Trouble />;
     case 'saved':

@@ -1,3 +1,4 @@
+import { OWN_UNIT, ownLexeme } from './ownWords';
 import type { Lesson, Unit } from '../content/schema';
 import { PHRASE_UNIT, PHRASES } from '../content/phrases';
 import { parseCardId } from './srs';
@@ -45,7 +46,7 @@ export function lexemeForCard(units: readonly Unit[], cardId: string) {
   const ref = parseCardId(cardId);
   if (!ref) return undefined;
   const unit = units.find((u) => u.id === ref.unitId);
-  const lexeme = (ref.unitId === PHRASE_UNIT ? PHRASES : unit?.lexicon)?.find((l) => l.id === ref.lexemeId);
+  const lexeme = ref.unitId === OWN_UNIT ? ownLexeme(ref.lexemeId) : (ref.unitId === PHRASE_UNIT ? PHRASES : unit?.lexicon)?.find((l) => l.id === ref.lexemeId);
   return lexeme && { unit, lexeme, direction: ref.direction };
 }
 

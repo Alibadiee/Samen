@@ -1,17 +1,9 @@
 import { createContext, useContext, useEffect, useMemo, useRef, useState, type MouseEvent } from 'react';
 import { createPortal } from 'react-dom';
-import { buildGlossary, lookUp, splitWords, type Gloss } from '../../learn/glossary';
-import type { Unit } from '../../content/schema';
+import { glossaryFor, lookUp, splitWords, type Gloss } from '../../learn/glossary';
 import { AppContext } from '../context';
 import { Pic } from './Pic';
 import { Star } from './Star';
-
-const cache = new WeakMap<object, ReturnType<typeof buildGlossary>>();
-function glossaryOf(units: readonly Unit[]) {
-  let g = cache.get(units);
-  if (!g) cache.set(units, (g = buildGlossary(units)));
-  return g;
-}
 
 /** Word help written for the text on screen, tried before the course words. */
 export const LocalWords = createContext<{ nl: string; en: string }[]>([]);
@@ -59,7 +51,7 @@ export function Dutch({ text, className }: { text: string; className?: string })
     const word = parts[index]!.text;
     const own = local.find((x) => x.nl.toLowerCase().replace(/^(de|het|een) /, '') === word.toLowerCase());
     const r = el.getBoundingClientRect();
-    setOpen({ word, index, gloss: own ? { label: own.nl, en: own.en } : lookUp(glossaryOf(units), word), x: Math.min(Math.max(r.left + r.width / 2, 140), window.innerWidth - 140), y: r.top });
+    setOpen({ word, index, gloss: own ? { label: own.nl, en: own.en } : lookUp(glossaryFor(units), word), x: Math.min(Math.max(r.left + r.width / 2, 140), window.innerWidth - 140), y: r.top });
     void app.adapters.tts.speak(word).catch(() => {});
   };
 
@@ -82,6 +74,11 @@ export function Dutch({ text, className }: { text: string; className?: string })
           <span>{open.gloss?.en ?? 'This word is not in the course yet.'}</span>
           {open.gloss?.word?.lexeme.fa && app.showPersian && <span lang="fa" dir="rtl">{open.gloss.word.lexeme.fa}</span>}
           {open.gloss?.word && <Star key={open.index} id={`w:${open.gloss.word.unitId}:${open.gloss.word.lexeme.id}`} label={open.gloss.label} />}
+          {!open.gloss && (
+            <button type="button" className="ghost small" onClick={() => app.go({ name: 'words', add: open.word, sentence: text })}>
+              Add it to my words
+            </button>
+          )}
         </span>,
         document.body,
       )}
