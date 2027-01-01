@@ -750,9 +750,25 @@ td, th { padding: 0.4rem 0.5rem; border-bottom: 1px solid var(--line); text-alig
 .sound-picks .option { text-align: center; font: 800 1.6rem/1.2 var(--display); min-height: 4.5rem; }
 .ladder li.now { border-color: var(--accent-2); box-shadow: 0 0 0 2px var(--accent-2); }
 .ladder li.now .badge { margin-left: auto; }
-.ladder li > .listen + span { display: inline; }
+.sound-play .ladder li > span { display: inline; }
 .mouth-picture { width: 100%; border-radius: 20px; }
 .house-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 0.5rem; }
 .house-list button { width: 100%; text-align: left; display: grid; gap: 0.1rem; }
 .sound-play .verb { padding: 0; border-radius: 3px; }
 .sound-play h1 { margin-bottom: 0.2rem; }
+
+/* Three buttons don't fit beside each other on a phone: the main one gets a row of its own. */
+@media (max-width: 640px) {
+  .dock-actions { flex-wrap: wrap; }
+  .dock-actions:has(> :nth-child(3)) { justify-content: space-between; }
+  .dock-actions:has(> :nth-child(3)) .primary { flex-basis: 100%; }
+  /* While you try again, the hints above the bar matter more than who says it. */
+  .dock-place:has(.dock.warn) .coach { display: none; }
+}
+@media (max-width: 560px) {
+  .met-words li { display: grid; grid-template-columns: auto auto 1fr; justify-items: start; column-gap: 0.7rem; row-gap: 0; }
+  .met-words li > strong { grid-column: 3; }
+  .met-words li > .star { grid-row: 1 / span 2; }
+  .met-words li > strong ~ span { grid-column: 3; }
+}
+.finish .row + .together, .finish .together { margin-top: 1.2rem; }

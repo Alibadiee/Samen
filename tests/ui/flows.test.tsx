@@ -105,7 +105,8 @@ describe('the evening', () => {
     const ctx = ctxFor(service, learning, p);
     mount(ctx, <EveningRunner />);
     expect(await screen.findByText('That was your evening')).toBeTruthy();
-    expect(screen.getByText('75%')).toBeTruthy();
+    // How many went right, not a mark out of a hundred.
+    expect(screen.getByText('9').nextSibling!.textContent).toBe('right answers');
     expect(evening(p).done).toBe(true);
     fireEvent.click(screen.getByText('Ten more minutes'));
     expect(await screen.findByText('New neighbours', { exact: false, selector: 'h1' })).toBeTruthy();
