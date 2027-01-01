@@ -3,7 +3,7 @@ import { SKILLS, type Skill } from '../../src/core/events';
 import { foldProfile } from '../../src/core/fold';
 import type { SamenEvent } from '../../src/core/events';
 import { lessonKey } from '../../src/learn/planner';
-import { ITEMS_PER_SKILL, levelOfPosition, PlacementSession } from '../../src/learn/placement';
+import { ITEMS_PER_SKILL, levelOfPosition, placedAt, PlacementSession } from '../../src/learn/placement';
 import { describeSkill, readiness } from '../../src/learn/readiness';
 import { makeDevice, newProfileId } from '../helpers';
 
@@ -17,9 +17,9 @@ function rng(seed: number) {
 }
 
 /** A simulated learner who knows the course up to `ability` in each skill. Multiple choice can be guessed. */
-function takeTest(ability: Record<Skill, number>, seed: number) {
+function takeTest(ability: Record<Skill, number>, seed: number, quick = false) {
   const random = rng(seed);
-  const s = new PlacementSession(UNITS, `seed-${seed}`);
+  const s = new PlacementSession(UNITS, `seed-${seed}`, quick);
   for (let item = s.next(); item; item = s.next()) {
     const guess = item.exercise.kind === 'multipleChoice' || item.exercise.kind === 'listenChoose' ? 0.25 : 0.02;
     const p = guess + (1 - guess) / (1 + Math.exp(-(ability[item.skill] - item.position) / 1.5));
@@ -111,6 +111,37 @@ describe('placement', () => {
     }
     expect(within / total).toBeGreaterThan(0.7);
     expect(startOk / 60).toBeGreaterThan(0.85);
+  });
+});
+
+describe('the quick check', () => {
+  it('has twelve questions and finds the house nearly as well', () => {
+    const random = rng(11);
+    let near = 0;
+    let far = 0;
+    for (let k = 0; k < 200; k++) {
+      const base = 1 + random() * 27;
+      const s = takeTest(Object.fromEntries(SKILLS.map((x) => [x, base])) as Record<Skill, number>, k, true);
+      expect(s.answered).toBe(12);
+      const start = UNITS.find((u) => u.id === s.result().startUnitId)!.number;
+      if (Math.abs(start - base) <= 4) near++;
+      if (start > base + 4) far++;
+      expect(s.result().perSkill.grammar.confidence).toBeLessThanOrEqual(0.6);
+    }
+    expect(near / 200).toBeGreaterThan(0.75);
+    // Too far into the course is worse than a little too easy.
+    expect(far / 200).toBeLessThan(0.08);
+  });
+
+  it('starts at the first house when nothing was right, and where the learner says', () => {
+    const s = new PlacementSession(UNITS, 'x', true);
+    while (s.next()) s.answer(false);
+    expect(s.result().startUnitId).toBe('u01');
+    const p = placedAt(UNITS, 9);
+    expect(p.startUnitId).toBe('u09');
+    expect(p.testedOutUnitIds).toHaveLength(8);
+    expect(p.perSkill.reading.level).toBe('A2.1');
+    expect(placedAt(UNITS, 3, s.result()).perSkill).toEqual(s.result().perSkill);
   });
 });
 

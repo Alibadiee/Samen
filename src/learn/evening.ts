@@ -8,6 +8,7 @@ import { cardStates, unitWordCards, type CardState } from './srs';
 import { strengthOf } from './strength';
 import { TALKS, type Talk } from '../content/talks';
 import { ladderFor } from './gym';
+import { soundFor } from './sounds';
 import { TALK_UNIT, talkFor } from './talk';
 
 /**
@@ -421,13 +422,15 @@ export type Item =
   /** A conversation with one of the characters, in your own words. */
   | { kind: 'talk'; talkId: string }
   /** One sentence built up step by step. */
-  | { kind: 'gym'; ladderId: string };
+  | { kind: 'gym'; ladderId: string }
+  /** One sound that is hard for Persian speakers. */
+  | { kind: 'sound'; soundId: string };
 
 /** Usual time with one new flashcard: read it, hear it, turn it over, look at the examples. */
 export const CARD_SECONDS = 20;
 
 /** Usual time for one task, for planning only. */
-export const itemSeconds = (i: Item, review = 12) => (i.kind === 'card' ? review : i.kind === 'deck' ? CARD_SECONDS * i.words.length : i.kind === 'recall' ? 10 : i.kind === 'match' ? 30 : i.kind === 'gym' ? 110 : i.kind === 'role' || i.kind === 'talk' ? 200 : 35);
+export const itemSeconds = (i: Item, review = 12) => (i.kind === 'card' ? review : i.kind === 'deck' ? CARD_SECONDS * i.words.length : i.kind === 'recall' ? 10 : i.kind === 'match' ? 30 : i.kind === 'gym' ? 110 : i.kind === 'sound' ? 90 : i.kind === 'role' || i.kind === 'talk' ? 200 : 35);
 
 /** Id of "say a part" of a unit's conversation, as it is recorded. */
 export const roleId = (unit: Unit) => `${unit.dialogue.id}-role`;
@@ -480,8 +483,9 @@ export function itemsFor(kind: BlockKind, t: Tonight, e: Pick<Evening, 'misses'>
       return t.waiting > BACKLOG ? t.due.map(cardItem) : [...learnItems(t), ...t.due.map(cardItem)];
     case 'speak': {
       const first = conversationFor(t);
+      const sound = (e.minutes ?? LONG_FROM) >= LONG_FROM ? soundFor(t.st, t.dayStart) : undefined;
       const of = (want: (x: Exercise) => boolean, max: number) => pickExercises(t.units, t.st, t.dayStart, want, max).map((p): Item => ({ kind: 'exercise', ...p }));
-      return [...(first ? [first] : []), ...of(isSpeaking, 12), ...of(isListening, 12)];
+      return [...(sound ? [{ kind: 'sound', soundId: sound.id } as Item] : []), ...(first ? [first] : []), ...of(isSpeaking, 12), ...of(isListening, 12)];
     }
     case 'fix': {
       const fixes = fixesFor(t.units, t.st, e.misses, t.dayStart).map((p): Item => ({ kind: 'exercise', ...p }));
@@ -522,13 +526,13 @@ export function outline(t: Tonight, minutes: number): Outline {
   const blocks = blocksFor(minutes);
   const planned = (k: BlockKind) => blocks.find((b) => b.kind === k)?.minutes ?? 0;
   const pace = reviewSeconds(t.st);
-  const need = (k: BlockKind) => itemsFor(k, t, { misses: [] }).reduce((n, i) => n + itemSeconds(i, pace), 0) / 60;
+  const need = (k: BlockKind) => itemsFor(k, t, { misses: [], minutes }).reduce((n, i) => n + itemSeconds(i, pace), 0) / 60;
   const warm = Math.round(Math.min(planned('warm'), need('warm')));
   const words = Math.round(Math.min(planned('words'), need('words')));
   const speak = Math.round(Math.min(planned('speak'), need('speak')));
   const fix = Math.round(planned('fix'));
   const quick = minutes < QUICK_BELOW;
-  const first = itemsFor('speak', t, { misses: [] })[0];
+  const first = itemsFor('speak', t, { misses: [], minutes }).find((i) => i.kind !== 'sound');
   return {
     minutes,
     reviews: t.due.length,

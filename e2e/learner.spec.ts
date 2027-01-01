@@ -54,12 +54,12 @@ test('tonight’s evening: new words are learned, XP is earned, and it carries o
   expect(errors).toEqual([]);
 });
 
-test('placement test: thirty items without feedback, then a saved starting point', async ({ page }) => {
+test('quick check: twelve items without feedback, then a saved starting point', async ({ page }) => {
   const errors = watchErrors(page);
   await addLearner(page, 'Ali');
   await page.getByRole('button', { name: /Find my house/ }).click();
-  await page.getByRole('button', { name: 'Start' }).click();
-  for (let i = 0; i < 40; i++) {
+  await page.getByRole('button', { name: /^Quick check/ }).click();
+  for (let i = 0; i < 15; i++) {
     if (await page.getByRole('heading', { name: 'Your starting point' }).isVisible()) break;
     const counter = await page.getByText(/^\d+ \/ \d+$/).textContent();
     await expect(page.getByText('Not quite.')).toHaveCount(0);
@@ -71,7 +71,9 @@ test('placement test: thirty items without feedback, then a saved starting point
     await expect(page.getByText(/^\d+ \/ \d+$/).or(page.getByRole('heading', { name: 'Your starting point' }))).not.toHaveText(counter ?? '');
   }
   await expect(page.getByRole('heading', { name: 'Your starting point' })).toBeVisible();
-  await expect(page.getByText(/Suggested start: unit 1/)).toBeVisible();
+  await expect(page.getByText('House 1: Meeting people')).toBeVisible();
+  await page.getByRole('button', { name: 'A house harder' }).click();
+  await expect(page.getByText('House 2: Supermarket and market')).toBeVisible();
   await page.getByRole('button', { name: 'Save and start' }).click();
   await expect(page.getByText('Find your starting point')).toHaveCount(0);
   expect(errors).toEqual([]);

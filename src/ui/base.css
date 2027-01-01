@@ -736,3 +736,23 @@ td, th { padding: 0.4rem 0.5rem; border-bottom: 1px solid var(--line); text-alig
   .two-ways .row { grid-column: 1 / -1; }
   .two-ways .ladder-picture { font-size: 0.62rem; padding: 0.4rem; gap: 0.2rem; white-space: nowrap; }
 }
+
+/* The hard sounds */
+.sound-groups { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr)); gap: 0.8rem; }
+.sound-group { padding: 0.9rem 1rem; border-radius: 16px; background: var(--surface); border: 1px solid var(--line); }
+.sound-group p { margin: 0.3rem 0 0.7rem; }
+.sound-group ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 0.35rem; font-size: 1.15rem; }
+.sound-name { font: 800 1.9rem/1.1 var(--display); color: var(--accent-2); }
+.sound-word { display: grid; justify-items: center; gap: 0.8rem; padding: 1rem 0; }
+.sound-word .big { min-height: 2.4rem; font-size: 1.8rem; margin: 0; }
+.big-listen { width: 6rem; height: 6rem; border-radius: 50%; font-size: 2rem; background: var(--accent-2); color: #fff; border: 0; }
+.sound-picks { display: grid; grid-auto-flow: column; grid-auto-columns: 1fr; gap: 0.7rem; }
+.sound-picks .option { text-align: center; font: 800 1.6rem/1.2 var(--display); min-height: 4.5rem; }
+.ladder li.now { border-color: var(--accent-2); box-shadow: 0 0 0 2px var(--accent-2); }
+.ladder li.now .badge { margin-left: auto; }
+.ladder li > .listen + span { display: inline; }
+.mouth-picture { width: 100%; border-radius: 20px; }
+.house-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 0.5rem; }
+.house-list button { width: 100%; text-align: left; display: grid; gap: 0.1rem; }
+.sound-play .verb { padding: 0; border-radius: 3px; }
+.sound-play h1 { margin-bottom: 0.2rem; }

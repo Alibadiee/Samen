@@ -4,6 +4,7 @@ import { LexemeEntry, Unit, type Exercise } from './schema';
 import { GULL, Item, StoryFile } from './stories';
 import { Book, BOOK_NAMES } from './book';
 import { allAnswers, answersOf, LadderFile, plain } from './gym';
+import { SoundFile } from './sounds';
 import { TalkFile } from './talks';
 import { tokenize } from './text';
 
@@ -275,6 +276,12 @@ export function validateLadders(raw: unknown, dictionary?: Set<string>): Content
       ...[...new Set(allAnswers(s).flatMap(tokenize))].filter((w) => dictionary && !dictionary.has(w) && !names.has(w) && !/['-]/.test(w)).map((w) => issue('warning', l.id, `"${w}" is not in the OpenTaal word list (typo?)`)),
     ]),
   ]);
+}
+
+/** The hard sounds: their shape. That every word is recorded is checked in the tests. */
+export function validateSounds(raw: unknown): ContentIssue[] {
+  const parsed = SoundFile.safeParse(raw);
+  return parsed.success ? [] : parsed.error.issues.slice(0, 50).map((i) => ({ unitId: 'sounds', severity: 'error', where: i.path.join('.'), message: i.message }));
 }
 
 /** The book: its shape and its spelling. */
