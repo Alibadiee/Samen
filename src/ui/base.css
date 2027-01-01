@@ -412,6 +412,19 @@ input.answer.bad { border-color: var(--bad); background: var(--bad-soft); }
 .gloss .pic { width: 2.8rem; margin-bottom: 0.2rem; }
 .match .option { display: flex; align-items: center; justify-content: center; gap: 0.3em 0.6rem; }
 
+/* Reviews with answers to pick */
+.review .options.two { max-width: 34rem; margin-inline: auto; width: 100%; }
+@media (min-width: 560px) { .options.two { grid-template-columns: 1fr 1fr; } }
+.blank { display: inline-block; min-width: 4.5em; border-bottom: 3px solid var(--accent-2); text-align: center; }
+.blank.filled { min-width: 0; padding: 0 0.15em; font-weight: 700; }
+.answer-word { display: flex; align-items: center; gap: 0.7rem; margin-top: 0.4rem; }
+.answer-word p { margin: 0; }
+.misses .grown { list-style: none; padding: 0; display: flex; flex-wrap: wrap; gap: 0.5rem; }
+.misses .grown li { display: flex; align-items: center; gap: 0.4rem; padding: 0.35rem 0.8rem 0.35rem 0.4rem; border-radius: 14px; background: var(--surface); }
+.grown .pic { width: 1.9rem; }
+/* The teacher looks over the bar without hiding an answer. */
+@media (max-width: 560px) { .review .corner { margin-top: -2.2rem; } }
+
 /* Tap a word */
 .tap { cursor: pointer; border-radius: 5px; }
 .tap:hover { background: var(--accent-soft); }

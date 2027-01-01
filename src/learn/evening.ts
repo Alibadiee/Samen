@@ -5,6 +5,7 @@ import type { ProfileState } from '../core/fold';
 import { currentLesson } from './street';
 import { lessonKey, openedUnits, WEAK_TAG_MIN_ERRORS } from './planner';
 import { cardStates, unitWordCards, type CardState } from './srs';
+import { strengthOf } from './strength';
 
 /**
  * One evening, from the first word to the last. The learner picks how long it lasts; each block ends at a time on that
@@ -51,12 +52,23 @@ const SHORT: Block[] = [
   { kind: 'extra', minutes: 0 },
   { kind: 'wrap', minutes: 1 },
 ];
+/** A busy night: the words that are due and a few new ones. No lesson, so nothing is left half done. */
+const QUICK: Block[] = [
+  { kind: 'warm', minutes: 5 },
+  { kind: 'words', minutes: 3 },
+  { kind: 'fix', minutes: 1 },
+  { kind: 'extra', minutes: 0 },
+  { kind: 'wrap', minutes: 1 },
+];
+/** Length of a quick evening; anything below QUICK_BELOW is one. */
+export const QUICK_MINUTES = 10;
+const QUICK_BELOW = 15;
 /** From this length on there is a break and a second lesson part. */
 export const LONG_FROM = 45;
 
 /** The blocks of an evening of this many minutes. The break and the look back keep their length; the rest stretches. */
 export function blocksFor(minutes: number): Block[] {
-  const base = minutes >= LONG_FROM ? LONG : SHORT;
+  const base = minutes >= LONG_FROM ? LONG : minutes < QUICK_BELOW ? QUICK : SHORT;
   const fixed = (b: Block) => b.kind === 'break' || b.kind === 'wrap';
   const kept = base.filter(fixed).reduce((n, b) => n + b.minutes, 0);
   const rest = base.reduce((n, b) => n + b.minutes, 0) - kept;
@@ -132,7 +144,7 @@ export function resize(e: Evening, minutes: number): Evening {
   const kind = blockOf(e).kind;
   const blocks = blocksFor(minutes);
   const same = blocks.findIndex((b) => b.kind === kind);
-  return { ...e, minutes, block: same >= 0 ? same : blocks.findIndex((b) => b.kind === 'lesson') };
+  return { ...e, minutes, block: same >= 0 ? same : Math.max(0, blocks.findIndex((b) => b.kind === 'lesson')) };
 }
 
 /**
@@ -155,6 +167,8 @@ export function nextBlock(e: Evening): number {
   for (let i = e.block + 1; i < blocks.length - 1; i++) {
     const { kind } = blocks[i]!;
     if (e.ms >= practiceEnds(e)) break;
+    // With the words done early, a quick evening is over early too.
+    if (kind === 'extra' && !e.more && e.minutes < QUICK_BELOW) break;
     // A break only when there was something to rest from.
     if (kind === 'break' && e.ms < 15 * MIN) continue;
     const least = kind === 'break' || kind === 'fix' ? 1 : kind === 'lesson' || kind === 'more' || kind === 'extra' ? 3 : 2;
@@ -391,9 +405,12 @@ export function tonightOf(units: readonly Unit[], st: ProfileState, now: number,
 }
 
 export type Item =
-  | { kind: 'card'; cardId: string; again?: boolean }
+  /** `reviews`: how often it was asked before, which decides how it is asked now. */
+  | { kind: 'card'; cardId: string; again?: boolean; reviews?: number }
   /** New words or phrases as flashcards, passed one after another. */
   | { kind: 'deck'; words: string[] }
+  /** The new words of a deck once more, to put with their meaning. */
+  | { kind: 'match'; words: string[] }
   /** A word met before, from English to Dutch for the first time. */
   | { kind: 'recall'; word: string }
   | { kind: 'exercise'; unitId: string; exercise: Exercise; /** The mistake of tonight this puts right. */ fixes?: string; tag?: GrammarTag }
@@ -403,7 +420,7 @@ export type Item =
 export const CARD_SECONDS = 20;
 
 /** Usual time for one task, for planning only. */
-export const itemSeconds = (i: Item, review = 12) => (i.kind === 'card' ? review : i.kind === 'deck' ? CARD_SECONDS * i.words.length : i.kind === 'recall' ? 10 : i.kind === 'role' ? 200 : 35);
+export const itemSeconds = (i: Item, review = 12) => (i.kind === 'card' ? review : i.kind === 'deck' ? CARD_SECONDS * i.words.length : i.kind === 'recall' ? 10 : i.kind === 'match' ? 30 : i.kind === 'role' ? 200 : 35);
 
 /** Id of "say a part" of a unit's conversation, as it is recorded. */
 export const roleId = (unit: Unit) => `${unit.dialogue.id}-role`;
@@ -421,13 +438,12 @@ export function learnItems(t: Pick<Tonight, 'fresh' | 'phrases' | 'recall'>): It
   // Counted from the end, so an evening that was left after the first five carries on with the phrases.
   const first = Math.max(0, t.fresh.length - WORD_GROUP);
   const decks = [t.fresh.slice(0, first), t.phrases, t.fresh.slice(first)].filter((words) => words.length > 0);
-  return [...decks.map((words): Item => ({ kind: 'deck', words })), ...t.recall.map((word): Item => ({ kind: 'recall', word }))];
+  return [...decks.flatMap((words): Item[] => (words === t.phrases || words.length < 3 ? [{ kind: 'deck', words }] : [{ kind: 'deck', words }, { kind: 'match', words }])), ...t.recall.map((word): Item => ({ kind: 'recall', word }))];
 }
-
-const cardItem = (cardId: string): Item => ({ kind: 'card', cardId });
 
 /** What a block has to do. More than fits: the clock ends the block. Lessons, the break and the look back have no list. */
 export function itemsFor(kind: BlockKind, t: Tonight, e: Pick<Evening, 'misses'>): Item[] {
+  const cardItem = (cardId: string): Item => ({ kind: 'card', cardId, reviews: t.st.reviewsByCard[cardId]?.length ?? 0 });
   switch (kind) {
     case 'warm': {
       const grammar = grammarDue(t.st, t.now)
@@ -485,6 +501,7 @@ export function outline(t: Tonight, minutes: number): Outline {
   const words = Math.round(Math.min(planned('words'), need('words')));
   const speak = Math.round(Math.min(planned('speak'), need('speak')));
   const fix = Math.round(planned('fix'));
+  const quick = minutes < QUICK_BELOW;
   return {
     minutes,
     reviews: t.due.length,
@@ -493,6 +510,22 @@ export function outline(t: Tonight, minutes: number): Outline {
     weak: t.weak,
     work: workFor(t, 0),
     role: itemsFor('speak', t, { misses: [] })[0]?.kind === 'role',
-    parts: { warm, words, speak, fix, lesson: minutes - warm - words - speak - fix },
+    parts: { warm, words, speak, fix, lesson: quick ? 0 : minutes - warm - words - speak - fix },
   };
+}
+
+/** Words that got stronger since the start of the day: from learning to known, or from known to strong. */
+export function grownTonight({ st, now, dayStart }: Pick<Tonight, 'st' | 'now' | 'dayStart'>): { id: string; to: 'known' | 'strong' }[] {
+  const ids = [...new Set(Object.entries(st.reviewsByCard).flatMap(([id, logs]) => (logs.some((l) => l.wall >= dayStart) ? [without(id)] : [])))];
+  const strength = (until: number) => {
+    const logs = ids.flatMap((id) => [`${id}:r`, `${id}:p`]).map((id) => [id, (st.reviewsByCard[id] ?? []).filter((l) => l.wall < until)] as const);
+    const cards = cardStates(Object.fromEntries(logs), st.settings.targetRetention, now);
+    return (id: string) => strengthOf(cards.get(`${id}:r`), cards.get(`${id}:p`));
+  };
+  const [before, after] = [strength(dayStart), strength(Infinity)];
+  const rank = { new: 0, trouble: 0, learning: 0, known: 1, strong: 2 };
+  return ids.flatMap((id) => {
+    const to = after(id);
+    return (to === 'known' || to === 'strong') && rank[to] > rank[before(id)] ? [{ id, to }] : [];
+  });
 }

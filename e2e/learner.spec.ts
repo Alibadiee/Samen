@@ -1,5 +1,6 @@
 import { expect, test } from '@playwright/test';
 import { addLearner, learnFiveWords, watchErrors } from './fixtures';
+import { doNext } from './player';
 
 test('first run: add a learner, visit every section, and come back after a reload', async ({ page }) => {
   const errors = watchErrors(page);
@@ -31,6 +32,13 @@ test('tonight’s evening: new words are learned, XP is earned, and it carries o
   await learnFiveWords(page);
   const evening = page.getByRole('progressbar', { name: 'Your evening' });
   await expect(evening).toHaveAttribute('aria-valuemax', '60');
+  // The five are put with their meanings. Wrong pairs are tried until one fits.
+  const board = page.getByRole('heading', { name: 'Put them together' });
+  await expect(board).toBeVisible();
+  for (let i = 0; i < 80 && (await board.isVisible()); i++) {
+    await doNext(page, true);
+    await page.waitForTimeout(60);
+  }
   // A reload carries on with the next words.
   await expect(page.getByRole('button', { name: 'Turn over' })).toBeVisible();
   const word = await page.locator('.headword').textContent();

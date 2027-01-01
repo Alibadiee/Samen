@@ -3,7 +3,7 @@ import { GRAMMAR_TAGS } from '../../content/taxonomy';
 import { localDay } from '../../core/days';
 import { coupleStreak, profileStreak } from '../../core/fold';
 import { COOP_INFO } from '../../learn/coop';
-import { BACKLOG, newEvening, outline, resize, tenMore, totalMinutes } from '../../learn/evening';
+import { BACKLOG, newEvening, outline, QUICK_MINUTES, resize, tenMore, totalMinutes } from '../../learn/evening';
 import { currentLesson, decorations, houses, weekEvenings, weekGoal } from '../../learn/street';
 import { ProgressBar } from '../components/bits';
 import { HomeScreenTip } from '../components/HomeScreenTip';
@@ -47,13 +47,14 @@ export function Home() {
   const evening = loadEvening(profileId, today, now.getTime());
   const length = minutes ?? evening?.minutes ?? goal;
   const plan = outline(tonight, length);
-  const lengths = [...new Set([20, 30, 45, 60, length])].sort((a, b) => a - b);
-  /** The length is remembered for the next evenings too. */
+  const lengths = [...new Set([QUICK_MINUTES, 20, 30, 45, 60, length])].sort((a, b) => a - b);
+  const quick = length === QUICK_MINUTES;
+  /** The length is remembered for the next evenings too, but a quick one is only for tonight. */
   const choose = (m: number) => {
     setMinutes(m);
     if (evening && !evening.done) storeEvening(profileId, resize(evening, m));
     // Two devices can disagree about it; the question about that is on this screen already, and tonight goes on with this length.
-    service.changeSetting(profileId, 'dailyGoalMinutes', m).catch(() => {});
+    if (m !== QUICK_MINUTES) service.changeSetting(profileId, 'dailyGoalMinutes', m).catch(() => {});
   };
   const begin = () => {
     storeEvening(profileId, evening ? (evening.done ? tenMore(evening) : evening) : newEvening(today, length, state.xpTotal, now.getTime()));
@@ -91,7 +92,7 @@ export function Home() {
     { title: 'Fix mistakes', what: plan.weak.length ? plan.weak.map((w) => GRAMMAR_TAGS[w]).join(', ') : 'What goes wrong tonight', min: parts.fix },
   ];
   const gone = evening ? Math.round(evening.ms / 60_000) : 0;
-  const startLabel = !evening ? length === 60 ? 'Start tonight’s hour' : `Start tonight’s ${length} minutes` : evening.done ? 'Ten more minutes' : 'Carry on with tonight';
+  const startLabel = !evening ? quick ? 'Start ten quick minutes' : length === 60 ? 'Start tonight’s hour' : `Start tonight’s ${length} minutes` : evening.done ? 'Ten more minutes' : 'Carry on with tonight';
 
   return (
     <>
@@ -189,7 +190,7 @@ export function Home() {
           </div>
         </div>
         <ol className="ride">
-          {ride.map((r) => (
+          {(quick ? ride.filter((r) => r.title !== 'Lesson' && r.title !== 'Speak') : ride).map((r) => (
             <li key={r.title}>
               <strong>{r.title}</strong>
               <span>{r.what}</span>
@@ -197,6 +198,7 @@ export function Home() {
             </li>
           ))}
         </ol>
+        {quick && <p className="muted">For a busy night: the words that are due and a few new ones. Your street and your row of days stay alive, and tomorrow has its usual length.</p>}
         <div className="row">
           {lesson && (
             <button type="button" className="ghost" onClick={() => go({ name: 'lesson', unitId: lesson.unit.id, lessonId: lesson.lesson.id })}>
