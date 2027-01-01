@@ -7,6 +7,7 @@ import { lessonKey, openedUnits, WEAK_TAG_MIN_ERRORS } from './planner';
 import { cardStates, unitWordCards, type CardState } from './srs';
 import { strengthOf } from './strength';
 import { TALKS, type Talk } from '../content/talks';
+import { ladderFor } from './gym';
 import { TALK_UNIT, talkFor } from './talk';
 
 /**
@@ -418,13 +419,15 @@ export type Item =
   | { kind: 'exercise'; unitId: string; exercise: Exercise; /** The mistake of tonight this puts right. */ fixes?: string; tag?: GrammarTag }
   | { kind: 'role'; unitId: string }
   /** A conversation with one of the characters, in your own words. */
-  | { kind: 'talk'; talkId: string };
+  | { kind: 'talk'; talkId: string }
+  /** One sentence built up step by step. */
+  | { kind: 'gym'; ladderId: string };
 
 /** Usual time with one new flashcard: read it, hear it, turn it over, look at the examples. */
 export const CARD_SECONDS = 20;
 
 /** Usual time for one task, for planning only. */
-export const itemSeconds = (i: Item, review = 12) => (i.kind === 'card' ? review : i.kind === 'deck' ? CARD_SECONDS * i.words.length : i.kind === 'recall' ? 10 : i.kind === 'match' ? 30 : i.kind === 'role' || i.kind === 'talk' ? 200 : 35);
+export const itemSeconds = (i: Item, review = 12) => (i.kind === 'card' ? review : i.kind === 'deck' ? CARD_SECONDS * i.words.length : i.kind === 'recall' ? 10 : i.kind === 'match' ? 30 : i.kind === 'gym' ? 110 : i.kind === 'role' || i.kind === 'talk' ? 200 : 35);
 
 /** Id of "say a part" of a unit's conversation, as it is recorded. */
 export const roleId = (unit: Unit) => `${unit.dialogue.id}-role`;
@@ -458,7 +461,7 @@ export function learnItems(t: Pick<Tonight, 'fresh' | 'phrases' | 'recall'>): It
 }
 
 /** What a block has to do. More than fits: the clock ends the block. Lessons, the break and the look back have no list. */
-export function itemsFor(kind: BlockKind, t: Tonight, e: Pick<Evening, 'misses'>): Item[] {
+export function itemsFor(kind: BlockKind, t: Tonight, e: Pick<Evening, 'misses'> & { minutes?: number }): Item[] {
   const cardItem = (cardId: string): Item => ({ kind: 'card', cardId, reviews: t.st.reviewsByCard[cardId]?.length ?? 0 });
   switch (kind) {
     case 'warm': {
@@ -480,11 +483,16 @@ export function itemsFor(kind: BlockKind, t: Tonight, e: Pick<Evening, 'misses'>
       const of = (want: (x: Exercise) => boolean, max: number) => pickExercises(t.units, t.st, t.dayStart, want, max).map((p): Item => ({ kind: 'exercise', ...p }));
       return [...(first ? [first] : []), ...of(isSpeaking, 12), ...of(isListening, 12)];
     }
-    case 'fix':
+    case 'fix': {
+      const fixes = fixesFor(t.units, t.st, e.misses, t.dayStart).map((p): Item => ({ kind: 'exercise', ...p }));
+      const ladder = (e.minutes ?? LONG_FROM) >= QUICK_BELOW ? ladderFor(t.st, opened(t.units, t.st).at(-1)?.level ?? 'A1.2', t.weak, t.dayStart) : undefined;
       return [
-        ...fixesFor(t.units, t.st, e.misses, t.dayStart).map((p): Item => ({ kind: 'exercise', ...p })),
+        ...fixes.slice(0, 2),
+        ...(ladder ? [{ kind: 'gym', ladderId: ladder.id } as Item] : []),
+        ...fixes.slice(2),
         ...t.weak.flatMap((tag) => pickExercises(t.units, t.st, t.dayStart, (x) => x.kind !== 'shadowing' && x.tags.includes(tag), 4).map((p): Item => ({ kind: 'exercise', ...p, tag }))),
       ];
+    }
     case 'lesson':
     case 'more':
     case 'extra':

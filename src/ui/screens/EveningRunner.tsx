@@ -6,6 +6,7 @@ import { STEP_SECONDS } from '../../learn/lesson';
 import { PHRASE_UNIT } from '../../content/phrases';
 import { CHAPTERS, type Chapter } from '../../content/book';
 import { chapterTonight, nextChapter } from '../../learn/chapters';
+import { LADDERS } from '../../content/gym';
 import { TALKS } from '../../content/talks';
 import { lemmaLabel } from '../../content/spoken';
 import { lexemeForCard, lexemeOf } from '../../learn/planner';
@@ -20,6 +21,7 @@ import { loadEvening, openLesson, storeEvening } from '../lessonPlace';
 import { ChoiceCard } from '../players/ChoiceCard';
 import { Deck } from '../players/Deck';
 import { ExercisePlayer, type ExerciseOutcome } from '../players/ExercisePlayer';
+import { LadderPlayer } from '../players/LadderPlayer';
 import { MatchBoard } from '../players/MatchBoard';
 import { RolePart } from '../players/RolePart';
 import { ChapterPlayer } from '../players/ChapterPlayer';
@@ -366,6 +368,10 @@ function ItemView({ item, next, onMet }: { item: Item; next: Next; /** A new wor
     const talk = TALKS.find((t) => t.id === item.talkId)!;
     // It writes itself down, also when the learner stops after the last word.
     return <TalkPlayer talk={talk} inEvening onSkip={() => void next(false, { uncounted: true })} onDone={(xp) => void once(async () => {}, () => next(true, { xp }))} />;
+  }
+  if (item.kind === 'gym') {
+    const ladder = LADDERS.find((l) => l.id === item.ladderId)!;
+    return <LadderPlayer ladder={ladder} inEvening onClose={() => void next(false, { uncounted: true })} onDone={(xp, score) => void once(async () => {}, () => next(score >= 0.5, { xp }))} />;
   }
   if (item.kind === 'deck') {
     const cards = item.words.flatMap((id) => {
