@@ -43,6 +43,7 @@
       "lemma": "weekend",
       "pos": "noun",
       "article": "het",
+      "pic": "smiling-face-with-sunglasses",
       "en": "weekend",
       "example": {
         "nl": "Ik heb een rustig weekend gehad.",
@@ -66,6 +67,7 @@
       "lemma": "taart",
       "pos": "noun",
       "article": "de",
+      "pic": "shortcake",
       "en": "cake, tart",
       "example": {
         "nl": "Ik heb een taart met appel gebakken.",
@@ -89,6 +91,7 @@
       "lemma": "wandeling",
       "pos": "noun",
       "article": "de",
+      "pic": "hiking-boot",
       "en": "walk",
       "example": {
         "nl": "Na het eten hebben we een wandeling gemaakt.",
@@ -112,6 +115,7 @@
       "lemma": "bos",
       "pos": "noun",
       "article": "het",
+      "pic": "evergreen-tree",
       "en": "forest, woods",
       "example": {
         "nl": "We hebben in het bos gewandeld.",
@@ -135,6 +139,7 @@
       "lemma": "museum",
       "pos": "noun",
       "article": "het",
+      "pic": "classical-building",
       "en": "museum",
       "example": {
         "nl": "Heb je het museum al bezocht?",
@@ -158,6 +163,7 @@
       "lemma": "bioscoop",
       "pos": "noun",
       "article": "de",
+      "pic": "popcorn",
       "en": "cinema",
       "example": {
         "nl": "We hebben in de bioscoop een film gezien.",
@@ -181,6 +187,7 @@
       "lemma": "film",
       "pos": "noun",
       "article": "de",
+      "pic": "clapper-board",
       "en": "film",
       "example": {
         "nl": "De film heeft twee uur geduurd.",
@@ -204,6 +211,7 @@
       "lemma": "wedstrijd",
       "pos": "noun",
       "article": "de",
+      "pic": "soccer-ball",
       "en": "match, competition",
       "example": {
         "nl": "Daan heeft zaterdag een wedstrijd gespeeld.",
@@ -227,6 +235,7 @@
       "lemma": "boodschappen",
       "pos": "noun",
       "article": "de",
+      "pic": "shopping-cart",
       "en": "groceries (plural word)",
       "example": {
         "nl": "Ik heb de boodschappen al gedaan.",
@@ -249,6 +258,7 @@
       "lemma": "was",
       "pos": "noun",
       "article": "de",
+      "pic": "basket",
       "en": "laundry",
       "example": {
         "nl": "Heb jij de was gedaan?",
@@ -271,6 +281,7 @@
       "lemma": "afwas",
       "pos": "noun",
       "article": "de",
+      "pic": "sponge",
       "en": "washing-up, dishes",
       "example": {
         "nl": "Na het eten heeft Ali de afwas gedaan.",
@@ -299,6 +310,7 @@
         "aux": "hebben",
         "irregular": false
       },
+      "pic": "cupcake",
       "en": "to bake, fry",
       "example": {
         "nl": "Negar heeft een taart gebakken.",
@@ -328,6 +340,7 @@
         "aux": "hebben",
         "irregular": false
       },
+      "pic": "person-walking",
       "en": "to walk, stroll",
       "example": {
         "nl": "We hebben langs de gracht gewandeld.",
@@ -356,6 +369,7 @@
         "aux": "hebben",
         "irregular": false
       },
+      "pic": "video-game",
       "en": "to play",
       "example": {
         "nl": "De kinderen hebben buiten gespeeld.",
@@ -386,6 +400,7 @@
         "irregular": true,
         "separablePrefix": "uit"
       },
+      "pic": "sleeping-face",
       "en": "to sleep in",
       "example": {
         "nl": "Zondag hebben we lekker uitgeslapen.",
@@ -414,6 +429,7 @@
         "aux": "hebben",
         "irregular": true
       },
+      "pic": "eyes",
       "en": "to look, watch",
       "example": {
         "nl": "We hebben een serie gekeken.",
@@ -444,6 +460,7 @@
         "irregular": false,
         "separablePrefix": "schoon"
       },
+      "pic": "broom",
       "en": "to clean",
       "example": {
         "nl": "We hebben de keuken schoongemaakt.",
@@ -473,6 +490,7 @@
         "aux": "hebben",
         "irregular": true
       },
+      "pic": "handshake",
       "en": "to help",
       "example": {
         "nl": "Ali heeft de buurvrouw geholpen.",
@@ -502,6 +520,7 @@
         "aux": "hebben",
         "irregular": false
       },
+      "pic": "waving-hand",
       "en": "to meet",
       "example": {
         "nl": "Op het feest heb ik leuke mensen ontmoet.",
@@ -531,6 +550,7 @@
         "aux": "hebben",
         "irregular": false
       },
+      "pic": "speaking-head",
       "en": "to tell",
       "example": {
         "nl": "Marieke heeft over vroeger verteld.",
@@ -560,6 +580,7 @@
         "aux": "hebben",
         "irregular": true
       },
+      "pic": "face-with-tears-of-joy",
       "en": "to laugh",
       "example": {
         "nl": "We hebben veel gelachen.",
@@ -589,6 +610,7 @@
         "aux": "hebben",
         "irregular": false
       },
+      "pic": "cloud-with-rain",
       "en": "to rain",
       "example": {
         "nl": "Het heeft de hele zaterdag geregend.",
@@ -618,6 +640,7 @@
         "aux": "hebben",
         "irregular": true
       },
+      "pic": "fork-and-knife-with-plate",
       "en": "to eat",
       "example": {
         "nl": "We hebben bij Marieke gegeten.",
@@ -638,6 +661,7 @@
       "id": "l-gezellig",
       "lemma": "gezellig",
       "pos": "adj",
+      "pic": "candle",
       "en": "cosy, sociable, pleasant",
       "example": {
         "nl": "Het was een gezellige avond.",
@@ -659,6 +683,7 @@
       "id": "l-saai",
       "lemma": "saai",
       "pos": "adj",
+      "pic": "neutral-face",
       "en": "boring",
       "example": {
         "nl": "De wedstrijd was een beetje saai.",
@@ -700,6 +725,7 @@
       "id": "l-buiten",
       "lemma": "buiten",
       "pos": "adv",
+      "pic": "deciduous-tree",
       "en": "outside",
       "example": {
         "nl": "We hebben buiten koffie gedronken.",
@@ -749,6 +775,7 @@
         "aux": "hebben",
         "irregular": false
       },
+      "pic": "woman-dancing",
       "en": "to dance",
       "example": {
         "nl": "We hebben tot twaalf uur gedanst.",
@@ -778,6 +805,7 @@
         "aux": "hebben",
         "irregular": true
       },
+      "pic": "trophy",
       "en": "to win",
       "example": {
         "nl": "Hebben jullie gewonnen?",
@@ -807,6 +835,7 @@
         "aux": "hebben",
         "irregular": true
       },
+      "pic": "thumbs-down",
       "en": "to lose",
       "example": {
         "nl": "We hebben met drie-nul verloren.",
@@ -836,6 +865,7 @@
         "aux": "hebben",
         "irregular": false
       },
+      "pic": "person-lifting-weights",
       "en": "to do sport, exercise",
       "example": {
         "nl": "Heb je dit weekend nog gesport?",
@@ -858,6 +888,7 @@
       "lemma": "gracht",
       "pos": "noun",
       "article": "de",
+      "pic": "canoe",
       "en": "canal",
       "example": {
         "nl": "We hebben langs de gracht gewandeld.",
@@ -879,6 +910,7 @@
       "id": "l-spannend",
       "lemma": "spannend",
       "pos": "adj",
+      "pic": "face-screaming-in-fear",
       "en": "exciting, thrilling",
       "example": {
         "nl": "De wedstrijd was heel spannend.",
@@ -901,6 +933,7 @@
       "lemma": "concert",
       "pos": "noun",
       "article": "het",
+      "pic": "musical-note",
       "en": "concert",
       "example": {
         "nl": "Vrijdagavond zijn we naar een concert geweest.",
@@ -924,6 +957,7 @@
       "lemma": "tentoonstelling",
       "pos": "noun",
       "article": "de",
+      "pic": "framed-picture",
       "en": "exhibition",
       "example": {
         "nl": "We hebben een mooie tentoonstelling gezien.",
@@ -947,6 +981,7 @@
       "lemma": "uitje",
       "pos": "noun",
       "article": "het",
+      "pic": "ferris-wheel",
       "en": "outing, trip",
       "example": {
         "nl": "Zondag hebben we een leuk uitje gemaakt.",
@@ -976,6 +1011,7 @@
         "aux": "hebben",
         "irregular": true
       },
+      "pic": "smiling-face",
       "en": "to enjoy",
       "example": {
         "nl": "We hebben erg van het weekend genoten.",

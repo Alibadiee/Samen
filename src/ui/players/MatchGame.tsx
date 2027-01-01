@@ -4,6 +4,7 @@ import { lemmaLabel } from '../../content/spoken';
 import { seededShuffle } from '../../learn/coop';
 import { Dock } from '../components/Dock';
 import { Lemma } from '../components/Lemma';
+import { Pic } from '../components/Pic';
 import { ProgressBar } from '../components/bits';
 import { useApp } from '../context';
 import { playSound } from '../sound';
@@ -103,7 +104,14 @@ export function MatchGame({ words, onDone }: { words: LexemeEntry[]; onDone: () 
         const bad = clash?.[side === 'nl' ? 0 : 1] === id;
         return (
           <button type="button" key={id} className={`option${done ? ' good gone' : ''}${bad ? ' bad' : ''}`} disabled={done} aria-pressed={picked?.side === side && picked.id === id} onClick={() => pick(side, w)}>
-            {side === 'nl' ? <Lemma l={w} /> : w.en}
+            {side === 'nl' ? (
+              <Lemma l={w} />
+            ) : (
+              <>
+                <Pic l={w} />
+                <span>{w.en}</span>
+              </>
+            )}
           </button>
         );
       })}

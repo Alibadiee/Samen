@@ -43,6 +43,7 @@
    "lemma": "nieuws",
    "pos": "noun",
    "article": "het",
+   "pic": "newspaper",
    "en": "news",
    "fa": "خبر، اخبار",
    "example": {
@@ -66,6 +67,7 @@
    "pos": "noun",
    "article": "het",
    "plural": "nieuwsberichten",
+   "pic": "rolled-up-newspaper",
    "en": "news item",
    "example": {
     "nl": "Ik las een kort nieuwsbericht over de storm.",
@@ -88,6 +90,7 @@
    "pos": "noun",
    "article": "het",
    "plural": "artikelen",
+   "pic": "page-facing-up",
    "en": "article",
    "fa": "مقاله",
    "example": {
@@ -133,6 +136,7 @@
    "pos": "noun",
    "article": "de",
    "plural": "journalisten",
+   "pic": "microphone",
    "en": "journalist",
    "fa": "روزنامه‌نگار",
    "example": {
@@ -156,6 +160,7 @@
    "pos": "noun",
    "article": "de",
    "plural": "uitzendingen",
+   "pic": "satellite-antenna",
    "en": "broadcast, programme",
    "example": {
     "nl": "De uitzending begint om acht uur.",
@@ -200,6 +205,7 @@
    "pos": "noun",
    "article": "het",
    "plural": "journaals",
+   "pic": "television",
    "en": "TV/radio news programme",
    "example": {
     "nl": "Wij kijken elke avond naar het journaal.",
@@ -222,6 +228,7 @@
    "pos": "noun",
    "article": "de",
    "plural": "radio's",
+   "pic": "radio",
    "en": "radio",
    "fa": "رادیو",
    "example": {
@@ -268,6 +275,7 @@
    "pos": "noun",
    "article": "de",
    "plural": "stakingen",
+   "pic": "raised-fist",
    "en": "strike",
    "fa": "اعتصاب",
    "example": {
@@ -291,6 +299,7 @@
    "pos": "noun",
    "article": "de",
    "plural": "waarschuwingen",
+   "pic": "warning",
    "en": "warning",
    "fa": "هشدار",
    "example": {
@@ -314,6 +323,7 @@
    "pos": "noun",
    "article": "de",
    "plural": "inwoners",
+   "pic": "houses",
    "en": "resident",
    "example": {
     "nl": "Alle inwoners krijgen een brief.",
@@ -335,6 +345,7 @@
    "lemma": "nepnieuws",
    "pos": "noun",
    "article": "het",
+   "pic": "lying-face",
    "en": "fake news",
    "example": {
     "nl": "Op internet staat veel nepnieuws.",
@@ -357,6 +368,7 @@
    "pos": "noun",
    "article": "de",
    "plural": "meldingen",
+   "pic": "bell",
    "en": "notification, alert",
    "example": {
     "nl": "Ik kreeg een melding op mijn telefoon.",
@@ -387,6 +399,7 @@
     "reflexive": true,
     "irregular": true
    },
+   "pic": "thinking-face",
    "en": "to wonder",
    "example": {
     "nl": "Ik vraag me af of de bus wel rijdt.",
@@ -415,6 +428,7 @@
     "aux": "hebben",
     "irregular": false
    },
+   "pic": "folded-hands",
    "en": "to believe",
    "fa": "باور کردن",
    "example": {
@@ -444,6 +458,7 @@
     "aux": "hebben",
     "irregular": false
    },
+   "pic": "check-mark-button",
    "en": "to be correct; to knock",
    "example": {
     "nl": "Klopt het dat de school dicht is?",
@@ -472,6 +487,7 @@
     "aux": "hebben",
     "irregular": false
    },
+   "pic": "crystal-ball",
    "en": "to expect",
    "example": {
     "nl": "Ze verwachten veel regen.",
@@ -500,6 +516,7 @@
     "aux": "hebben",
     "irregular": false
    },
+   "pic": "police-car-light",
    "en": "to warn",
    "example": {
     "nl": "De politie waarschuwt voor gladde wegen.",
@@ -528,6 +545,7 @@
     "aux": "hebben",
     "irregular": false
    },
+   "pic": "placard",
    "en": "to go on strike",
    "example": {
     "nl": "Het personeel staakt op donderdag.",
@@ -590,6 +608,7 @@
    "id": "l-betrouwbaar",
    "lemma": "betrouwbaar",
    "pos": "adj",
+   "pic": "handshake",
    "en": "reliable",
    "fa": "قابل اعتماد",
    "example": {
@@ -631,6 +650,7 @@
    "id": "l-landelijk",
    "lemma": "landelijk",
    "pos": "adj",
+   "pic": "world-map",
    "en": "national, nationwide",
    "example": {
     "nl": "Er komt een landelijke staking.",
@@ -719,6 +739,7 @@
    "pos": "noun",
    "article": "de",
    "plural": "verslaggevers",
+   "pic": "studio-microphone",
    "en": "reporter",
    "example": {
     "nl": "De verslaggever staat op het station.",
@@ -741,6 +762,7 @@
    "pos": "noun",
    "article": "de",
    "plural": "lezers",
+   "pic": "nerd-face",
    "en": "reader",
    "example": {
     "nl": "Veel lezers reageerden op het artikel.",
@@ -763,6 +785,7 @@
    "pos": "noun",
    "article": "de",
    "plural": "regeringen",
+   "pic": "classical-building",
    "en": "government",
    "fa": "دولت",
    "example": {
@@ -786,6 +809,7 @@
    "pos": "noun",
    "article": "de",
    "plural": "ministers",
+   "pic": "office-worker",
    "en": "minister",
    "example": {
     "nl": "De minister geeft vanavond uitleg.",
@@ -808,6 +832,7 @@
    "pos": "noun",
    "article": "het",
    "plural": "ongelukken",
+   "pic": "collision",
    "en": "accident",
    "fa": "تصادف",
    "example": {
@@ -831,6 +856,7 @@
    "pos": "noun",
    "article": "de",
    "plural": "branden",
+   "pic": "fire",
    "en": "fire",
    "fa": "آتش‌سوزی",
    "example": {
@@ -861,6 +887,7 @@
     "separablePrefix": "aan",
     "irregular": false
    },
+   "pic": "megaphone",
    "en": "to announce",
    "example": {
     "nl": "De vakbond heeft een staking aangekondigd.",
@@ -882,6 +909,7 @@
    "lemma": "personeel",
    "pos": "noun",
    "article": "het",
+   "pic": "busts-in-silhouette",
    "en": "staff",
    "example": {
     "nl": "Het personeel wil meer salaris.",

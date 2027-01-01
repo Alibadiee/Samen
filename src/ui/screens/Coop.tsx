@@ -6,6 +6,7 @@ import { reach } from '../../account/street';
 import { lexemeOf } from '../../learn/planner';
 import { Speak, XpBurst } from '../components/bits';
 import { Lemma } from '../components/Lemma';
+import { Pic } from '../components/Pic';
 import { Star } from '../components/Star';
 import { useApp } from '../context';
 import { Dock } from '../components/Dock';
@@ -176,6 +177,7 @@ function Compared({ players, answers }: { players: Player[]; answers: CoopAnswer
                     l && (
                       <li key={id}>
                         <Star id={key} label={lemmaLabel(l)} />
+                        <Pic l={l} />
                         <strong>
                           <Lemma l={l} />
                         </strong>

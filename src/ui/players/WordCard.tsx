@@ -6,7 +6,9 @@ import { gradeFromResult, produceAnswers, type CardDirection } from '../../learn
 import { Continue, Dock } from '../components/Dock';
 import { Dutch } from '../components/Dutch';
 import { Lemma } from '../components/Lemma';
+import { Pic } from '../components/Pic';
 import { playSound } from '../sound';
+import { countAnswer } from '../streak';
 import { CardVoice, IssueList, Listen, Speak } from '../components/bits';
 import { Star } from '../components/Star';
 import { useApp } from '../context';
@@ -57,7 +59,7 @@ export function WordBack({ l }: { l: LexemeEntry }) {
   return (
     <>
       <p className="card-nl">
-        <Lemma l={l} /> <Listen text={lemmaLabel(l)} />
+        <Pic l={l} /> <Lemma l={l} /> <Listen text={lemmaLabel(l)} />
       </p>
       <p className="big">{l.en}</p>
       {l.fa && showPersian && (
@@ -83,6 +85,7 @@ export function WordCard({ id, lexeme: l, direction, onRated }: { /** Card id wi
   const [typed, setTyped] = useState('');
   const [tried, setTried] = useState<{ text: string; hint: string } | null>(null);
   const [result, setResult] = useState<CheckResult | null>(null);
+  const [row, setRow] = useState(0);
   const flips = direction === 'r' || l.pos === 'phrase';
 
   const rated = useRef(false);
@@ -127,6 +130,7 @@ export function WordCard({ id, lexeme: l, direction, onRated }: { /** Card id wi
               front={
                 <>
                   <h2>{direction === 'r' ? 'What does it mean?' : 'How do you say this in Dutch?'}</h2>
+                  {direction === 'p' && <Pic l={l} size="m" />}
                   <p className={`headword${(direction === 'r' ? lemmaLabel(l) : l.en).length > 18 ? ' long' : ''}`}>{direction === 'r' ? <Lemma l={l} /> : l.en}</p>
                   {direction === 'r' && <Speak text={lemmaLabel(l)} autoPlay />}
                 </>
@@ -164,6 +168,7 @@ export function WordCard({ id, lexeme: l, direction, onRated }: { /** Card id wi
     // One more try after a wrong answer, unless nothing was changed.
     if (!goodEnough(r) && !last && !tried) return setTried({ text, hint: retryHint(text, r) });
     playSound(goodEnough(r) ? 'right' : 'wrong');
+    setRow(countAnswer(goodEnough(r)));
     setResult(r);
   };
   const ok = !!result && goodEnough(result);
@@ -174,6 +179,7 @@ export function WordCard({ id, lexeme: l, direction, onRated }: { /** Card id wi
       <div className="play-body stack word">
         {star && <div className="corner">{star}</div>}
         <h2>Say it in Dutch{l.pos === 'noun' ? ', with de or het' : ''}</h2>
+        <Pic l={l} size="l" />
         <p className="headword">{l.en}</p>
         <input
           type="text"
@@ -195,7 +201,7 @@ export function WordCard({ id, lexeme: l, direction, onRated }: { /** Card id wi
       </div>
       {!result ? (
         <Dock
-          {...(tried && { tone: 'warn' as const, title: 'Not yet. Try once more.' })}
+          {...(tried && { tone: 'warn' as const, title: 'Not yet. Try once more.', coach: { seed: l.id } })}
           actions={
             <>
               <button type="button" className="ghost" onClick={() => check(tried?.text ?? '', true)}>
@@ -211,6 +217,7 @@ export function WordCard({ id, lexeme: l, direction, onRated }: { /** Card id wi
         </Dock>
       ) : (
         <Dock
+          coach={{ seed: l.id, row }}
           tone={ok ? 'good' : 'bad'}
           title={!ok ? 'Not quite.' : result.slip ? 'Good, with a small slip' : 'Goed zo!'}
           actions={

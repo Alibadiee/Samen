@@ -67,6 +67,7 @@
    "pos": "noun",
    "article": "de",
    "plural": "ouders",
+   "pic": "person-feeding-baby",
    "en": "parent",
    "example": {
     "nl": "Mijn ouders zijn in Iran.",
@@ -90,6 +91,7 @@
    "pos": "noun",
    "article": "de",
    "plural": "zonen",
+   "pic": "boy",
    "en": "son",
    "example": {
     "nl": "Hun zoon is acht jaar.",
@@ -113,6 +115,7 @@
    "pos": "noun",
    "article": "de",
    "plural": "dochters",
+   "pic": "girl",
    "en": "daughter",
    "example": {
     "nl": "Hun dochter heet Lina.",
@@ -136,6 +139,7 @@
    "pos": "noun",
    "article": "de",
    "plural": "opa's",
+   "pic": "old-man",
    "en": "grandpa",
    "example": {
     "nl": "Mijn opa is tachtig.",
@@ -159,6 +163,7 @@
    "pos": "noun",
    "article": "de",
    "plural": "oma's",
+   "pic": "old-woman",
    "en": "grandma",
    "example": {
     "nl": "Mijn oma kan heel goed koken.",
@@ -182,6 +187,7 @@
    "pos": "noun",
    "article": "het",
    "plural": "kleinkinderen",
+   "pic": "baby",
    "en": "grandchild",
    "example": {
     "nl": "Marieke heeft vier kleinkinderen.",
@@ -205,6 +211,7 @@
    "pos": "noun",
    "article": "de",
    "plural": "ooms",
+   "pic": "man",
    "en": "uncle",
    "example": {
     "nl": "Mijn oom woont in Teheran.",
@@ -228,6 +235,7 @@
    "pos": "noun",
    "article": "de",
    "plural": "tantes",
+   "pic": "woman",
    "en": "aunt",
    "example": {
     "nl": "Mijn tante belt elke week.",
@@ -383,6 +391,7 @@
    "pos": "noun",
    "article": "de",
    "plural": "buren",
+   "pic": "houses",
    "en": "neighbour",
    "example": {
     "nl": "Onze buren zijn heel aardig.",
@@ -406,6 +415,7 @@
    "pos": "noun",
    "article": "de",
    "plural": "honden",
+   "pic": "dog",
    "en": "dog",
    "example": {
     "nl": "De hond van Marieke is oud.",
@@ -429,6 +439,7 @@
    "pos": "noun",
    "article": "de",
    "plural": "katten",
+   "pic": "cat",
    "en": "cat",
    "example": {
     "nl": "Wij hebben geen kat.",
@@ -452,6 +463,7 @@
    "pos": "noun",
    "article": "de",
    "plural": "foto's",
+   "pic": "camera",
    "en": "photo",
    "example": {
     "nl": "Dit is een foto van mijn ouders.",
@@ -475,6 +487,7 @@
    "pos": "noun",
    "article": "de",
    "plural": "verjaardagen",
+   "pic": "birthday-cake",
    "en": "birthday",
    "example": {
     "nl": "Wanneer is je verjaardag?",
@@ -498,6 +511,7 @@
    "pos": "noun",
    "article": "het",
    "plural": "feesten",
+   "pic": "party-popper",
    "en": "party",
    "example": {
     "nl": "Het feest is bij Marieke thuis.",
@@ -521,6 +535,7 @@
    "pos": "noun",
    "article": "het",
    "plural": "cadeaus",
+   "pic": "wrapped-gift",
    "en": "present",
    "example": {
     "nl": "We kopen een cadeau voor haar.",
@@ -544,6 +559,7 @@
    "pos": "noun",
    "article": "het",
    "plural": "pensioenen",
+   "pic": "beach-with-umbrella",
    "en": "pension; retirement",
    "example": {
     "nl": "Mijn vader is met pensioen.",
@@ -573,6 +589,7 @@
     "aux": "hebben",
     "irregular": false
    },
+   "pic": "pleading-face",
    "en": "to miss",
    "example": {
     "nl": "Ik mis mijn familie.",
@@ -602,6 +619,7 @@
     "aux": "hebben",
     "irregular": false
    },
+   "pic": "telephone-receiver",
    "en": "to call, phone",
    "example": {
     "nl": "Ik bel mijn moeder elke zondag.",
@@ -631,6 +649,7 @@
     "aux": "hebben",
     "irregular": true
    },
+   "pic": "door",
    "en": "to visit",
    "example": {
     "nl": "We bezoeken mijn ouders in de zomer.",
@@ -660,6 +679,7 @@
     "aux": "hebben",
     "irregular": false
    },
+   "pic": "partying-face",
    "en": "to celebrate",
    "example": {
     "nl": "Wij vieren Norooz in maart.",
@@ -689,6 +709,7 @@
     "aux": "hebben",
     "irregular": true
    },
+   "pic": "person-with-bunny-ears",
    "en": "to resemble (lijken op); to seem",
    "example": {
     "nl": "Je lijkt op je vader.",
@@ -718,6 +739,7 @@
     "aux": "hebben",
     "irregular": false
    },
+   "pic": "person-in-bed",
    "en": "to stay over (as a guest)",
    "example": {
     "nl": "Mijn ouders logeren bij ons.",
@@ -738,6 +760,7 @@
    "id": "l-gescheiden",
    "lemma": "gescheiden",
    "pos": "adj",
+   "pic": "broken-heart",
    "en": "divorced",
    "example": {
     "nl": "Haar ouders zijn gescheiden.",
@@ -758,6 +781,7 @@
    "id": "l-alleen",
    "lemma": "alleen",
    "pos": "adv",
+   "pic": "person-standing",
    "en": "alone; only",
    "example": {
     "nl": "Marieke woont alleen.",
@@ -779,6 +803,7 @@
    "id": "l-lief",
    "lemma": "lief",
    "pos": "adj",
+   "pic": "smiling-face-with-hearts",
    "en": "sweet, dear",
    "example": {
     "nl": "Wat een lief kind!",
@@ -800,6 +825,7 @@
    "id": "l-jong",
    "lemma": "jong",
    "pos": "adj",
+   "pic": "hatching-chick",
    "en": "young",
    "example": {
     "nl": "Zijn moeder is nog jong.",
@@ -821,6 +847,7 @@
    "id": "l-grappig",
    "lemma": "grappig",
    "pos": "adj",
+   "pic": "face-with-tears-of-joy",
    "en": "funny",
    "example": {
     "nl": "Mijn opa is een grappige man.",
@@ -842,6 +869,7 @@
    "id": "l-streng",
    "lemma": "streng",
    "pos": "adj",
+   "pic": "face-with-monocle",
    "en": "strict",
    "example": {
     "nl": "Mijn vader was niet streng.",
@@ -863,6 +891,7 @@
    "id": "l-donker",
    "lemma": "donker",
    "pos": "adj",
+   "pic": "new-moon",
    "en": "dark",
    "example": {
     "nl": "Ze heeft donker haar.",
@@ -886,6 +915,7 @@
    "pos": "noun",
    "article": "het",
    "plural": "haren",
+   "pic": "person-getting-haircut",
    "en": "hair",
    "example": {
     "nl": "Hij heeft kort haar.",
@@ -909,6 +939,7 @@
    "pos": "noun",
    "article": "het",
    "plural": "ogen",
+   "pic": "eye",
    "en": "eye",
    "example": {
     "nl": "Mijn zoon heeft bruine ogen.",
@@ -930,6 +961,7 @@
    "id": "l-bruin",
    "lemma": "bruin",
    "pos": "adj",
+   "pic": "brown-circle",
    "en": "brown",
    "example": {
     "nl": "Onze hond is bruin.",

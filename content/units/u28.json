@@ -39,6 +39,7 @@
       "pos": "noun",
       "article": "de",
       "plural": "samenlevingen",
+      "pic": "busts-in-silhouette",
       "en": "society",
       "example": {
         "nl": "In de Nederlandse samenleving is iedereen vrij om te kiezen.",
@@ -107,6 +108,7 @@
       "lemma": "Koningsdag",
       "pos": "noun",
       "article": "de",
+      "pic": "crown",
       "en": "King's Day (27 April)",
       "example": {
         "nl": "Op Koningsdag is bijna iedereen in het oranje.",
@@ -129,6 +131,7 @@
       "pos": "noun",
       "article": "de",
       "plural": "vrijmarkten",
+      "pic": "teddy-bear",
       "en": "street market where anyone may sell",
       "example": {
         "nl": "Op de vrijmarkt verkopen kinderen hun oude speelgoed.",
@@ -150,6 +153,7 @@
       "lemma": "Sinterklaas",
       "pos": "noun",
       "article": "de",
+      "pic": "santa-claus",
       "en": "Saint Nicholas celebration (5 December)",
       "example": {
         "nl": "Met Sinterklaas geven we elkaar kleine cadeaus.",
@@ -172,6 +176,7 @@
       "pos": "noun",
       "article": "de",
       "plural": "pakjesavonden",
+      "pic": "wrapped-gift",
       "en": "present evening on 5 December",
       "example": {
         "nl": "Op pakjesavond lezen we gedichten voor.",
@@ -194,6 +199,7 @@
       "pos": "noun",
       "article": "het",
       "plural": "gedichten",
+      "pic": "scroll",
       "en": "poem",
       "example": {
         "nl": "Ik heb een gedicht voor je geschreven.",
@@ -217,6 +223,7 @@
       "pos": "noun",
       "article": "de",
       "plural": "herdenkingen",
+      "pic": "candle",
       "en": "commemoration",
       "example": {
         "nl": "Op 4 mei is er een herdenking op de Dam.",
@@ -239,6 +246,7 @@
       "lemma": "bevrijding",
       "pos": "noun",
       "article": "de",
+      "pic": "party-popper",
       "en": "liberation",
       "example": {
         "nl": "Op 5 mei vieren we de bevrijding.",
@@ -262,6 +270,7 @@
       "pos": "noun",
       "article": "de",
       "plural": "stiltes",
+      "pic": "shushing-face",
       "en": "silence",
       "example": {
         "nl": "Om acht uur volgen twee minuten stilte.",
@@ -285,6 +294,7 @@
       "pos": "noun",
       "article": "de",
       "plural": "kringen",
+      "pic": "hollow-red-circle",
       "en": "circle",
       "example": {
         "nl": "We zaten in een kring met koffie en gebak.",
@@ -307,6 +317,7 @@
       "lemma": "gebak",
       "pos": "noun",
       "article": "het",
+      "pic": "shortcake",
       "en": "cake, pastry",
       "example": {
         "nl": "Zij trakteert op gebak.",
@@ -329,6 +340,7 @@
       "pos": "noun",
       "article": "de",
       "plural": "oliebollen",
+      "pic": "doughnut",
       "en": "Dutch doughnut ball (New Year)",
       "example": {
         "nl": "Met oud en nieuw eten we oliebollen.",
@@ -373,6 +385,7 @@
       "pos": "noun",
       "article": "de",
       "plural": "geboorten",
+      "pic": "baby",
       "en": "birth",
       "example": {
         "nl": "Na de geboorte komen de buren op bezoek.",
@@ -396,6 +409,7 @@
       "pos": "noun",
       "article": "de",
       "plural": "vrijheden",
+      "pic": "dove",
       "en": "freedom",
       "example": {
         "nl": "Vrijheid is niet vanzelfsprekend.",
@@ -418,6 +432,7 @@
       "lemma": "gelijkheid",
       "pos": "noun",
       "article": "de",
+      "pic": "balance-scale",
       "en": "equality",
       "example": {
         "nl": "Gelijkheid tussen mannen en vrouwen is belangrijk.",
@@ -440,6 +455,7 @@
       "lemma": "mantelzorg",
       "pos": "noun",
       "article": "de",
+      "pic": "person-in-manual-wheelchair",
       "en": "informal care for family or neighbours",
       "example": {
         "nl": "Zij geeft mantelzorg aan haar vader.",
@@ -462,6 +478,7 @@
       "pos": "noun",
       "article": "de",
       "plural": "vrijwilligers",
+      "pic": "person-raising-hand",
       "en": "volunteer",
       "example": {
         "nl": "Veel Nederlanders werken als vrijwilliger.",
@@ -485,6 +502,7 @@
       "pos": "noun",
       "article": "de",
       "plural": "verenigingen",
+      "pic": "field-hockey",
       "en": "club, association",
       "example": {
         "nl": "Hij is lid van een sportvereniging of een andere vereniging.",
@@ -514,6 +532,7 @@
         "aux": "hebben",
         "irregular": true
       },
+      "pic": "bouquet",
       "en": "to commemorate",
       "example": {
         "nl": "Op 4 mei herdenken we de doden.",
@@ -542,6 +561,7 @@
         "aux": "hebben",
         "irregular": false
       },
+      "pic": "cupcake",
       "en": "to treat (others to food)",
       "example": {
         "nl": "Op je werk trakteer je zelf op je verjaardag.",
@@ -601,6 +621,7 @@
         "irregular": false,
         "reflexive": true
       },
+      "pic": "face-with-open-mouth",
       "en": "to be surprised",
       "example": {
         "nl": "Ik verbaas me over de directheid.",
@@ -631,6 +652,7 @@
         "irregular": true,
         "separablePrefix": "uit"
       },
+      "pic": "thinking-face",
       "en": "to assume",
       "example": {
         "nl": "Ga er niet van uit dat iedereen thuis is.",
@@ -653,6 +675,7 @@
       "pos": "noun",
       "article": "het",
       "plural": "lootjes",
+      "pic": "admission-tickets",
       "en": "lot, name drawn from a hat",
       "example": {
         "nl": "We trekken lootjes voor Sinterklaas.",
@@ -705,6 +728,7 @@
         "irregular": false,
         "reflexive": true
       },
+      "pic": "star-struck",
       "en": "to look forward to (zich verheugen op)",
       "example": {
         "nl": "Ik verheug me op het feest.",
@@ -733,6 +757,7 @@
         "aux": "hebben",
         "irregular": false
       },
+      "pic": "winking-face-with-tongue",
       "en": "to tease",
       "example": {
         "nl": "Je mag elkaar in het gedicht een beetje plagen.",
@@ -775,6 +800,7 @@
       "id": "l-beleefd",
       "lemma": "beleefd",
       "pos": "adj",
+      "pic": "person-bowing",
       "en": "polite",
       "example": {
         "nl": "Het is beleefd om op tijd te komen.",
@@ -796,6 +822,7 @@
       "id": "l-onbeleefd",
       "lemma": "onbeleefd",
       "pos": "adj",
+      "pic": "face-with-steam-from-nose",
       "en": "impolite",
       "example": {
         "nl": "Te laat komen vinden ze onbeleefd.",
@@ -858,6 +885,7 @@
       "id": "l-nieuwkomer",
       "lemma": "nieuwkomer",
       "pos": "noun",
+      "pic": "luggage",
       "en": "newcomer",
       "example": {
         "nl": "Als nieuwkomer begrijp je niet alles meteen.",

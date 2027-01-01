@@ -39,6 +39,7 @@
    "pos": "noun",
    "article": "de",
    "plural": "huisartsen",
+   "pic": "health-worker",
    "en": "GP, family doctor",
    "example": {
     "nl": "De huisarts stuurt u door naar het ziekenhuis.",
@@ -85,6 +86,7 @@
    "pos": "noun",
    "article": "de",
    "plural": "pijnen",
+   "pic": "confounded-face",
    "en": "pain",
    "example": {
     "nl": "Waar heeft u pijn?",
@@ -107,6 +109,7 @@
    "lemma": "koorts",
    "pos": "noun",
    "article": "de",
+   "pic": "face-with-thermometer",
    "en": "fever",
    "example": {
     "nl": "Ik heb sinds gisteren koorts.",
@@ -129,6 +132,7 @@
    "lemma": "hoofdpijn",
    "pos": "noun",
    "article": "de",
+   "pic": "face-with-head-bandage",
    "en": "headache",
    "example": {
     "nl": "Ik heb veel hoofdpijn.",
@@ -221,6 +225,7 @@
    "pos": "noun",
    "article": "het",
    "plural": "hoofden",
+   "pic": "bust-in-silhouette",
    "en": "head",
    "example": {
     "nl": "Mijn hoofd is warm.",
@@ -244,6 +249,7 @@
    "pos": "noun",
    "article": "de",
    "plural": "neuzen",
+   "pic": "nose",
    "en": "nose",
    "example": {
     "nl": "Mijn neus zit dicht.",
@@ -267,6 +273,7 @@
    "pos": "noun",
    "article": "het",
    "plural": "oren",
+   "pic": "ear",
    "en": "ear",
    "example": {
     "nl": "Het kind heeft pijn aan zijn oor.",
@@ -290,6 +297,7 @@
    "pos": "noun",
    "article": "de",
    "plural": "borsten",
+   "pic": "lungs",
    "en": "chest",
    "example": {
     "nl": "Ik voel een druk op mijn borst.",
@@ -312,6 +320,7 @@
    "lemma": "griep",
    "pos": "noun",
    "article": "de",
+   "pic": "microbe",
    "en": "flu",
    "example": {
     "nl": "Ik denk dat het griep is.",
@@ -380,6 +389,7 @@
    "pos": "noun",
    "article": "het",
    "plural": "recepten",
+   "pic": "memo",
    "en": "prescription (also: recipe)",
    "example": {
     "nl": "De dokter schrijft een recept.",
@@ -403,6 +413,7 @@
    "pos": "noun",
    "article": "het",
    "plural": "medicijnen",
+   "pic": "pill",
    "en": "medicine",
    "example": {
     "nl": "Gebruikt u medicijnen?",
@@ -447,6 +458,7 @@
    "pos": "noun",
    "article": "het",
    "plural": "onderzoeken",
+   "pic": "microscope",
    "en": "examination; test",
    "example": {
     "nl": "Het onderzoek duurt niet lang.",
@@ -500,6 +512,7 @@
     "irregular": false,
     "reflexive": true
    },
+   "pic": "raised-hand",
    "en": "to feel",
    "example": {
     "nl": "Ik voel me niet lekker.",
@@ -530,6 +543,7 @@
     "irregular": false,
     "reflexive": true
    },
+   "pic": "telephone-receiver",
    "en": "to report sick",
    "example": {
     "nl": "Ik moet me ziek melden.",
@@ -559,6 +573,7 @@
     "irregular": true,
     "reflexive": true
    },
+   "pic": "soap",
    "en": "to wash (oneself)",
    "example": {
     "nl": "Was je handen en was je goed.",
@@ -589,6 +604,7 @@
     "separablePrefix": "aan",
     "reflexive": true
    },
+   "pic": "t-shirt",
    "en": "to get dressed",
    "example": {
     "nl": "U kunt zich weer aankleden.",
@@ -649,6 +665,7 @@
     "irregular": false,
     "reflexive": true
    },
+   "pic": "person-facepalming",
    "en": "to be mistaken",
    "example": {
     "nl": "Sorry, ik vergis me.",
@@ -678,6 +695,7 @@
     "aux": "hebben",
     "irregular": false
    },
+   "pic": "face-with-medical-mask",
    "en": "to cough",
    "example": {
     "nl": "Ik moet de hele nacht hoesten.",
@@ -707,6 +725,7 @@
     "aux": "hebben",
     "irregular": false
    },
+   "pic": "sneezing-face",
    "en": "to sneeze",
    "example": {
     "nl": "Hij niest veel.",
@@ -765,6 +784,7 @@
     "aux": "hebben",
     "irregular": false
    },
+   "pic": "person-in-bed",
    "en": "to rest",
    "example": {
     "nl": "U moet een paar dagen rusten.",
@@ -794,6 +814,7 @@
     "aux": "hebben",
     "irregular": false
    },
+   "pic": "face-exhaling",
    "en": "to breathe",
    "example": {
     "nl": "Adem rustig in en uit.",
@@ -823,6 +844,7 @@
     "aux": "hebben",
     "irregular": true
    },
+   "pic": "stethoscope",
    "en": "to examine",
    "example": {
     "nl": "Ik ga even uw keel onderzoeken.",
@@ -903,6 +925,7 @@
    "id": "l-ziek",
    "lemma": "ziek",
    "pos": "adj",
+   "pic": "nauseated-face",
    "en": "ill, sick",
    "example": {
     "nl": "Mijn vrouw is ziek.",
@@ -944,6 +967,7 @@
    "id": "l-duizelig",
    "lemma": "duizelig",
    "pos": "adj",
+   "pic": "face-with-spiral-eyes",
    "en": "dizzy",
    "example": {
     "nl": "Ik voel me duizelig.",
@@ -965,6 +989,7 @@
    "id": "l-misselijk",
    "lemma": "misselijk",
    "pos": "adj",
+   "pic": "face-vomiting",
    "en": "nauseous",
    "example": {
     "nl": "Zij is misselijk.",
@@ -985,6 +1010,7 @@
    "id": "l-benauwd",
    "lemma": "benauwd",
    "pos": "adj",
+   "pic": "hot-face",
    "en": "short of breath",
    "example": {
     "nl": "Ik ben soms benauwd.",
@@ -1026,6 +1052,7 @@
    "id": "l-beterschap",
    "lemma": "beterschap",
    "pos": "interj",
+   "pic": "bouquet",
    "en": "get well soon",
    "example": {
     "nl": "Beterschap en tot ziens!",
@@ -1071,6 +1098,7 @@
    "pos": "noun",
    "article": "het",
    "plural": "ziekenhuizen",
+   "pic": "hospital",
    "en": "hospital",
    "example": {
     "nl": "Het ziekenhuis is in Utrecht.",

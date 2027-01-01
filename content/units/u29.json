@@ -37,6 +37,7 @@
       "lemma": "apparaat",
       "pos": "noun",
       "article": "het",
+      "pic": "mobile-phone",
       "en": "device, appliance",
       "example": {
         "nl": "Zet het apparaat eerst uit.",
@@ -105,6 +106,7 @@
       "lemma": "snelheid",
       "pos": "noun",
       "article": "de",
+      "pic": "rocket",
       "en": "speed",
       "example": {
         "nl": "De snelheid van het internet is te laag.",
@@ -128,6 +130,7 @@
       "lemma": "tijdvak",
       "pos": "noun",
       "article": "het",
+      "pic": "one-oclock",
       "en": "time slot",
       "example": {
         "nl": "Het tijdvak is van acht tot twaalf uur.",
@@ -158,6 +161,7 @@
         "aux": "hebben",
         "irregular": true
       },
+      "pic": "wrench",
       "en": "to fix, to remedy",
       "example": {
         "nl": "De storing is inmiddels verholpen.",
@@ -188,6 +192,7 @@
         "irregular": false,
         "separablePrefix": "door"
       },
+      "pic": "shuffle-tracks-button",
       "en": "to forward, to put through",
       "example": {
         "nl": "Ik schakel u door naar de juiste afdeling.",
@@ -218,6 +223,7 @@
         "irregular": true,
         "separablePrefix": "na"
       },
+      "pic": "magnifying-glass-tilted-left",
       "en": "to check, to find out",
       "example": {
         "nl": "Ik zal voor u nagaan wat er is gebeurd.",
@@ -239,6 +245,7 @@
     {
       "lemma": "kosteloos",
       "pos": "adj",
+      "pic": "free-button",
       "en": "free of charge",
       "example": {
         "nl": "Wij repareren de fout kosteloos.",
@@ -260,6 +267,7 @@
     {
       "lemma": "opnieuw",
       "pos": "adv",
+      "pic": "repeat-button",
       "en": "again, anew",
       "example": {
         "nl": "Start de router opnieuw op.",
@@ -281,6 +289,7 @@
     {
       "lemma": "een ogenblik geduld",
       "pos": "phrase",
+      "pic": "raised-hand",
       "en": "one moment please",
       "example": {
         "nl": "Een ogenblik geduld, alstublieft.",
@@ -324,6 +333,7 @@
       "lemma": "snoer",
       "pos": "noun",
       "article": "het",
+      "pic": "curly-loop",
       "en": "cord, cable",
       "example": {
         "nl": "Het snoer van de router is beschadigd.",
@@ -347,6 +357,7 @@
       "lemma": "modem",
       "pos": "noun",
       "article": "het",
+      "pic": "antenna-bars",
       "en": "modem",
       "example": {
         "nl": "Het modem staat in de meterkast.",
@@ -370,6 +381,7 @@
       "lemma": "terugbelverzoek",
       "pos": "noun",
       "article": "het",
+      "pic": "mobile-phone-with-arrow",
       "en": "callback request",
       "example": {
         "nl": "U kunt een terugbelverzoek achterlaten.",
@@ -400,6 +412,7 @@
         "irregular": true,
         "separablePrefix": "weg"
       },
+      "pic": "no-mobile-phones",
       "en": "to drop out, to be lost",
       "example": {
         "nl": "Als de verbinding wegvalt, bel ik u terug.",
@@ -430,6 +443,7 @@
         "irregular": false,
         "separablePrefix": "af"
       },
+      "pic": "package",
       "en": "to deliver",
       "example": {
         "nl": "Het pakket is bij de buren afgeleverd.",
@@ -459,6 +473,7 @@
         "aux": "hebben",
         "irregular": false
       },
+      "pic": "right-arrow-curving-left",
       "en": "to return (goods)",
       "example": {
         "nl": "U kunt het apparaat gratis retourneren.",
@@ -480,6 +495,7 @@
     {
       "lemma": "defect",
       "pos": "adj",
+      "pic": "broken-heart",
       "en": "faulty, broken",
       "example": {
         "nl": "De router blijkt defect te zijn.",
@@ -525,6 +541,7 @@
       "lemma": "signaal",
       "pos": "noun",
       "article": "het",
+      "pic": "satellite-antenna",
       "en": "signal",
       "example": {
         "nl": "Er komt geen signaal binnen.",
@@ -548,6 +565,7 @@
       "lemma": "oplader",
       "pos": "noun",
       "article": "de",
+      "pic": "battery",
       "en": "charger",
       "example": {
         "nl": "Ik ben mijn oplader vergeten.",
@@ -578,6 +596,7 @@
         "aux": "hebben",
         "irregular": false
       },
+      "pic": "cross-mark",
       "en": "to cancel",
       "example": {
         "nl": "U kunt de afspraak gratis annuleren.",
@@ -621,6 +640,7 @@
       "lemma": "verbinding",
       "pos": "noun",
       "article": "de",
+      "pic": "link",
       "en": "connection",
       "example": {
         "nl": "De verbinding valt steeds weg.",
@@ -667,6 +687,7 @@
       "lemma": "lampje",
       "pos": "noun",
       "article": "het",
+      "pic": "police-car-light",
       "en": "small light (indicator)",
       "example": {
         "nl": "Het lampje op de router knippert.",
@@ -690,6 +711,7 @@
       "lemma": "stekker",
       "pos": "noun",
       "article": "de",
+      "pic": "electric-plug",
       "en": "plug",
       "example": {
         "nl": "Haal de stekker uit het stopcontact.",
@@ -736,6 +758,7 @@
       "lemma": "wachttijd",
       "pos": "noun",
       "article": "de",
+      "pic": "hourglass-not-done",
       "en": "waiting time",
       "example": {
         "nl": "De wachttijd is ongeveer tien minuten.",
@@ -759,6 +782,7 @@
       "lemma": "keuzemenu",
       "pos": "noun",
       "article": "het",
+      "pic": "telephone",
       "en": "phone menu",
       "example": {
         "nl": "In het keuzemenu moet u op de twee drukken.",
@@ -788,6 +812,7 @@
         "aux": "hebben",
         "irregular": false
       },
+      "pic": "counterclockwise-arrows-button",
       "en": "to restart",
       "example": {
         "nl": "Hebt u de router al herstart?",
@@ -817,6 +842,7 @@
         "aux": "hebben",
         "irregular": false
       },
+      "pic": "light-bulb",
       "en": "to blink",
       "example": {
         "nl": "Als het lampje rood knippert, is er iets mis.",
@@ -846,6 +872,7 @@
         "aux": "hebben",
         "irregular": true
       },
+      "pic": "folded-hands",
       "en": "to request (formal)",
       "example": {
         "nl": "Wij verzoeken u thuis te zijn.",
@@ -867,6 +894,7 @@
     {
       "lemma": "geduldig",
       "pos": "adj",
+      "pic": "relieved-face",
       "en": "patient",
       "example": {
         "nl": "Blijf alstublieft geduldig aan de lijn.",
@@ -972,6 +1000,7 @@
     {
       "lemma": "aan de lijn blijven",
       "pos": "phrase",
+      "pic": "telephone-receiver",
       "en": "to hold the line",
       "example": {
         "nl": "Wilt u even aan de lijn blijven?",

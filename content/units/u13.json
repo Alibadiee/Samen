@@ -43,6 +43,7 @@
       "pos": "noun",
       "article": "de",
       "plural": "betekenissen",
+      "pic": "light-bulb",
       "en": "meaning",
       "fa": "معنی",
       "example": {
@@ -124,6 +125,7 @@
       "lemma": "uitleg",
       "pos": "noun",
       "article": "de",
+      "pic": "teacher",
       "en": "explanation",
       "fa": "توضیح",
       "example": {
@@ -153,6 +155,7 @@
         "aux": "hebben",
         "irregular": false
       },
+      "pic": "nerd-face",
       "en": "to get, understand (informal)",
       "example": {
         "nl": "Ik snap het niet.",
@@ -182,6 +185,7 @@
         "separablePrefix": "uit",
         "irregular": true
       },
+      "pic": "speaking-head",
       "en": "to pronounce",
       "fa": "تلفظ کردن",
       "example": {
@@ -205,6 +209,7 @@
       "pos": "noun",
       "article": "de",
       "plural": "uitspraken",
+      "pic": "mouth",
       "en": "pronunciation",
       "fa": "تلفظ",
       "example": {
@@ -234,6 +239,7 @@
         "aux": "hebben",
         "irregular": true
       },
+      "pic": "person-raising-hand",
       "en": "to ask",
       "fa": "پرسیدن",
       "example": {
@@ -257,6 +263,7 @@
       "pos": "noun",
       "article": "de",
       "plural": "vragen",
+      "pic": "red-question-mark",
       "en": "question",
       "fa": "سؤال",
       "example": {
@@ -308,6 +315,7 @@
       "pos": "noun",
       "article": "het",
       "plural": "antwoorden",
+      "pic": "speech-balloon",
       "en": "answer",
       "fa": "پاسخ",
       "example": {
@@ -338,6 +346,7 @@
         "separablePrefix": "op",
         "irregular": true
       },
+      "pic": "magnifying-glass-tilted-right",
       "en": "to look up",
       "example": {
         "nl": "Ik zoek het woord even op.",
@@ -360,6 +369,7 @@
       "pos": "noun",
       "article": "het",
       "plural": "woordenboeken",
+      "pic": "open-book",
       "en": "dictionary",
       "fa": "فرهنگ لغت",
       "example": {
@@ -383,6 +393,7 @@
       "pos": "noun",
       "article": "de",
       "plural": "zinnen",
+      "pic": "pencil",
       "en": "sentence",
       "fa": "جمله",
       "example": {
@@ -475,6 +486,7 @@
       "pos": "noun",
       "article": "de",
       "plural": "betaaldagen",
+      "pic": "euro-banknote",
       "en": "pay day",
       "example": {
         "nl": "De betaaldag is de vijfentwintigste.",
@@ -497,6 +509,7 @@
       "pos": "noun",
       "article": "het",
       "plural": "overleggen",
+      "pic": "busts-in-silhouette",
       "en": "meeting, consultation",
       "example": {
         "nl": "Het overleg begint om tien uur.",
@@ -526,6 +539,7 @@
         "separablePrefix": "terug",
         "irregular": false
       },
+      "pic": "right-arrow-curving-left",
       "en": "to report back, give feedback",
       "example": {
         "nl": "Ik koppel het morgen terug.",
@@ -547,6 +561,7 @@
     {
       "lemma": "precies",
       "pos": "adv",
+      "pic": "bullseye",
       "en": "exactly",
       "fa": "دقیقاً",
       "example": {
@@ -568,6 +583,7 @@
     {
       "lemma": "hetzelfde",
       "pos": "pron",
+      "pic": "heavy-equals-sign",
       "en": "the same",
       "example": {
         "nl": "Die twee woorden betekenen hetzelfde.",
@@ -588,6 +604,7 @@
     {
       "lemma": "langzaam",
       "pos": "adj",
+      "pic": "turtle",
       "en": "slow",
       "fa": "آهسته",
       "example": {
@@ -609,6 +626,7 @@
     {
       "lemma": "lastig",
       "pos": "adj",
+      "pic": "persevering-face",
       "en": "tricky, difficult",
       "example": {
         "nl": "Nederlandse uitdrukkingen zijn soms lastig.",
@@ -651,6 +669,7 @@
       "pos": "noun",
       "article": "de",
       "plural": "borrels",
+      "pic": "clinking-beer-mugs",
       "en": "drinks (social gathering)",
       "example": {
         "nl": "Vrijdag is er een borrel.",
@@ -693,6 +712,7 @@
       "pos": "noun",
       "article": "de",
       "plural": "klemtonen",
+      "pic": "speaker-high-volume",
       "en": "stress (in a word)",
       "example": {
         "nl": "De klemtoon ligt op het eerste deel.",
@@ -713,6 +733,7 @@
     {
       "lemma": "onduidelijk",
       "pos": "adj",
+      "pic": "fog",
       "en": "unclear",
       "example": {
         "nl": "De e-mail was een beetje onduidelijk.",
@@ -761,6 +782,7 @@
         "aux": "hebben",
         "irregular": false
       },
+      "pic": "globe-with-meridians",
       "en": "to translate",
       "fa": "ترجمه کردن",
       "example": {
@@ -830,6 +852,7 @@
       "pos": "noun",
       "article": "het",
       "plural": "appjes",
+      "pic": "mobile-phone-with-arrow",
       "en": "WhatsApp message",
       "example": {
         "nl": "Ik stuur je een appje.",
@@ -852,6 +875,7 @@
       "pos": "noun",
       "article": "de",
       "plural": "kantines",
+      "pic": "fork-and-knife-with-plate",
       "en": "canteen",
       "example": {
         "nl": "We lunchen in de kantine.",

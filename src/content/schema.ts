@@ -35,6 +35,8 @@ export const LexemeEntry = z
         irregular: z.boolean(),
       })
       .optional(),
+    /** Picture that shows the meaning: a file in `public/pics`. Left out where a picture would mislead. */
+    pic: z.string().regex(/^[a-z0-9-]+$/).optional(),
     en: z.string().min(1).max(120),
     fa: z.string().max(120).optional(),
     example: z.object({ nl: Nl, en: En }),

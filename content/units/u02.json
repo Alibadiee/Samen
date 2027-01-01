@@ -44,6 +44,7 @@
    "pos": "noun",
    "article": "de",
    "plural": "supermarkten",
+   "pic": "convenience-store",
    "en": "supermarket",
    "fa": "سوپرمارکت",
    "example": {
@@ -67,6 +68,7 @@
    "pos": "noun",
    "article": "de",
    "plural": "markten",
+   "pic": "basket",
    "en": "market",
    "fa": "بازار",
    "example": {
@@ -90,6 +92,7 @@
    "pos": "noun",
    "article": "de",
    "plural": "kramen",
+   "pic": "circus-tent",
    "en": "stall",
    "fa": "غرفه",
    "example": {
@@ -137,6 +140,7 @@
    "pos": "noun",
    "article": "de",
    "plural": "winkelwagens",
+   "pic": "shopping-cart",
    "en": "shopping trolley",
    "fa": "چرخ خرید",
    "example": {
@@ -183,6 +187,7 @@
    "pos": "noun",
    "article": "de",
    "plural": "bonnen",
+   "pic": "receipt",
    "en": "receipt",
    "fa": "رسید",
    "example": {
@@ -206,6 +211,7 @@
    "pos": "noun",
    "article": "de",
    "plural": "prijzen",
+   "pic": "label",
    "en": "price",
    "fa": "قیمت",
    "example": {
@@ -252,6 +258,7 @@
    "pos": "noun",
    "article": "de",
    "plural": "tassen",
+   "pic": "handbag",
    "en": "bag",
    "fa": "کیف، ساک",
    "example": {
@@ -275,6 +282,7 @@
    "pos": "noun",
    "article": "de",
    "plural": "appels",
+   "pic": "red-apple",
    "en": "apple",
    "fa": "سیب",
    "example": {
@@ -298,6 +306,7 @@
    "pos": "noun",
    "article": "de",
    "plural": "bananen",
+   "pic": "banana",
    "en": "banana",
    "fa": "موز",
    "example": {
@@ -321,6 +330,7 @@
    "pos": "noun",
    "article": "de",
    "plural": "sinaasappels",
+   "pic": "tangerine",
    "en": "orange",
    "fa": "پرتقال",
    "example": {
@@ -344,6 +354,7 @@
    "pos": "noun",
    "article": "de",
    "plural": "tomaten",
+   "pic": "tomato",
    "en": "tomato",
    "fa": "گوجه‌فرنگی",
    "example": {
@@ -367,6 +378,7 @@
    "pos": "noun",
    "article": "de",
    "plural": "aardappelen",
+   "pic": "potato",
    "en": "potato",
    "fa": "سیب‌زمینی",
    "example": {
@@ -391,6 +403,7 @@
    "pos": "noun",
    "article": "de",
    "plural": "uien",
+   "pic": "onion",
    "en": "onion",
    "fa": "پیاز",
    "example": {
@@ -414,6 +427,7 @@
    "pos": "noun",
    "article": "de",
    "plural": "wortels",
+   "pic": "carrot",
    "en": "carrot",
    "fa": "هویج",
    "example": {
@@ -437,6 +451,7 @@
    "pos": "noun",
    "article": "de",
    "plural": "kazen",
+   "pic": "cheese-wedge",
    "en": "cheese",
    "fa": "پنیر",
    "example": {
@@ -459,6 +474,7 @@
    "lemma": "melk",
    "pos": "noun",
    "article": "de",
+   "pic": "glass-of-milk",
    "en": "milk",
    "fa": "شیر",
    "example": {
@@ -482,6 +498,7 @@
    "pos": "noun",
    "article": "het",
    "plural": "eieren",
+   "pic": "egg",
    "en": "egg",
    "fa": "تخم‌مرغ",
    "example": {
@@ -505,6 +522,7 @@
    "pos": "noun",
    "article": "de",
    "plural": "kippen",
+   "pic": "chicken",
    "en": "chicken",
    "fa": "مرغ",
    "example": {
@@ -528,6 +546,7 @@
    "pos": "noun",
    "article": "de",
    "plural": "vissen",
+   "pic": "fish",
    "en": "fish",
    "fa": "ماهی",
    "example": {
@@ -550,6 +569,7 @@
    "lemma": "rijst",
    "pos": "noun",
    "article": "de",
+   "pic": "cooked-rice",
    "en": "rice",
    "fa": "برنج",
    "example": {
@@ -573,6 +593,7 @@
    "pos": "noun",
    "article": "het",
    "plural": "broodjes",
+   "pic": "baguette-bread",
    "en": "bread roll",
    "fa": "نان کوچک، ساندویچ",
    "example": {
@@ -596,6 +617,7 @@
    "pos": "noun",
    "article": "de",
    "plural": "flessen",
+   "pic": "bottle-with-popping-cork",
    "en": "bottle",
    "fa": "بطری",
    "example": {
@@ -619,6 +641,7 @@
    "pos": "noun",
    "article": "het",
    "plural": "pakken",
+   "pic": "beverage-box",
    "en": "carton, packet",
    "fa": "بسته، پاکت",
    "example": {
@@ -642,6 +665,7 @@
    "pos": "noun",
    "article": "de",
    "plural": "zakken",
+   "pic": "shopping-bags",
    "en": "bag, sack",
    "fa": "کیسه",
    "example": {
@@ -665,6 +689,7 @@
    "pos": "noun",
    "article": "de",
    "plural": "dozen",
+   "pic": "package",
    "en": "box",
    "fa": "جعبه",
    "example": {
@@ -688,6 +713,7 @@
    "pos": "noun",
    "article": "de",
    "plural": "kilo's",
+   "pic": "balance-scale",
    "en": "kilo",
    "fa": "کیلو",
    "example": {
@@ -735,6 +761,7 @@
    "pos": "noun",
    "article": "het",
    "plural": "stukken",
+   "pic": "pizza",
    "en": "piece",
    "fa": "تکه، دانه",
    "example": {
@@ -757,6 +784,7 @@
    "lemma": "statiegeld",
    "pos": "noun",
    "article": "het",
+   "pic": "recycling-symbol",
    "en": "bottle deposit",
    "fa": "ودیعه بطری",
    "example": {
@@ -786,6 +814,7 @@
     "aux": "hebben",
     "irregular": true
    },
+   "pic": "euro-banknote",
    "en": "to buy",
    "fa": "خریدن",
    "example": {
@@ -844,6 +873,7 @@
     "aux": "hebben",
     "irregular": false
    },
+   "pic": "money-with-wings",
    "en": "to pay",
    "fa": "پرداخت کردن",
    "example": {
@@ -873,6 +903,7 @@
     "aux": "hebben",
     "irregular": false
    },
+   "pic": "credit-card",
    "en": "to pay by card",
    "fa": "با کارت پرداخت کردن",
    "example": {
@@ -902,6 +933,7 @@
     "aux": "hebben",
     "irregular": true
    },
+   "pic": "magnifying-glass-tilted-left",
    "en": "to look for",
    "fa": "دنبال (چیزی) گشتن",
    "example": {
@@ -931,6 +963,7 @@
     "aux": "hebben",
     "irregular": true
    },
+   "pic": "palms-up-together",
    "en": "to take, to have",
    "fa": "برداشتن",
    "example": {
@@ -960,6 +993,7 @@
     "aux": "hebben",
     "irregular": false
    },
+   "pic": "tongue",
    "en": "to taste",
    "fa": "چشیدن",
    "example": {
@@ -981,6 +1015,7 @@
    "id": "l-duur",
    "lemma": "duur",
    "pos": "adj",
+   "pic": "gem-stone",
    "en": "expensive",
    "fa": "گران",
    "example": {
@@ -1002,6 +1037,7 @@
    "id": "l-goedkoop",
    "lemma": "goedkoop",
    "pos": "adj",
+   "pic": "coin",
    "en": "cheap",
    "fa": "ارزان",
    "example": {
@@ -1023,6 +1059,7 @@
    "id": "l-vers",
    "lemma": "vers",
    "pos": "adj",
+   "pic": "leafy-green",
    "en": "fresh",
    "fa": "تازه",
    "example": {
@@ -1065,6 +1102,7 @@
    "id": "l-lekker",
    "lemma": "lekker",
    "pos": "adj",
+   "pic": "face-savoring-food",
    "en": "tasty",
    "fa": "خوشمزه",
    "example": {
@@ -1086,6 +1124,7 @@
    "id": "l-half",
    "lemma": "half",
    "pos": "adj",
+   "pic": "last-quarter-moon",
    "en": "half",
    "fa": "نیم",
    "example": {
@@ -1107,6 +1146,7 @@
    "id": "l-contant",
    "lemma": "contant",
    "pos": "adv",
+   "pic": "dollar-banknote",
    "en": "in cash",
    "fa": "نقدی",
    "example": {

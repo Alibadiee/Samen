@@ -44,6 +44,7 @@
    "pos": "noun",
    "article": "de",
    "plural": "vacatures",
+   "pic": "loudspeaker",
    "en": "job vacancy",
    "fa": "موقعیت شغلی خالی",
    "example": {
@@ -67,6 +68,7 @@
    "pos": "noun",
    "article": "de",
    "plural": "sollicitaties",
+   "pic": "briefcase",
    "en": "job application",
    "example": {
     "nl": "Mijn sollicitatie is verstuurd.",
@@ -89,6 +91,7 @@
    "pos": "noun",
    "article": "de",
    "plural": "sollicitatiebrieven",
+   "pic": "envelope",
    "en": "cover letter",
    "example": {
     "nl": "Ik schrijf een sollicitatiebrief.",
@@ -111,6 +114,7 @@
    "pos": "noun",
    "article": "het",
    "plural": "cv's",
+   "pic": "page-facing-up",
    "en": "CV, résumé",
    "fa": "رزومه",
    "example": {
@@ -156,6 +160,7 @@
    "pos": "noun",
    "article": "de",
    "plural": "werkgevers",
+   "pic": "person-in-tuxedo",
    "en": "employer",
    "fa": "کارفرما",
    "example": {
@@ -179,6 +184,7 @@
    "pos": "noun",
    "article": "de",
    "plural": "werknemers",
+   "pic": "construction-worker",
    "en": "employee",
    "fa": "کارمند",
    "example": {
@@ -202,6 +208,7 @@
    "pos": "noun",
    "article": "de",
    "plural": "vaardigheden",
+   "pic": "hammer-and-wrench",
    "en": "skill",
    "fa": "مهارت",
    "example": {
@@ -247,6 +254,7 @@
    "pos": "noun",
    "article": "het",
    "plural": "contracten",
+   "pic": "scroll",
    "en": "contract",
    "fa": "قرارداد",
    "example": {
@@ -270,6 +278,7 @@
    "pos": "noun",
    "article": "het",
    "plural": "salarissen",
+   "pic": "euro-banknote",
    "en": "salary",
    "fa": "حقوق",
    "example": {
@@ -315,6 +324,7 @@
    "pos": "noun",
    "article": "de",
    "plural": "uitkeringen",
+   "pic": "bank",
    "en": "benefit (social security)",
    "example": {
     "nl": "Hij krijgt een uitkering.",
@@ -359,6 +369,7 @@
    "pos": "noun",
    "article": "de",
    "plural": "organisaties",
+   "pic": "office-building",
    "en": "organisation",
    "example": {
     "nl": "Onze organisatie zoekt nieuwe mensen.",
@@ -381,6 +392,7 @@
    "pos": "noun",
    "article": "de",
    "plural": "afwijzingen",
+   "pic": "person-gesturing-no",
    "en": "rejection",
    "example": {
     "nl": "Ik heb al drie afwijzingen gekregen.",
@@ -410,6 +422,7 @@
     "separablePrefix": "af",
     "irregular": true
    },
+   "pic": "cross-mark",
    "en": "to reject",
    "fa": "رد کردن",
    "example": {
@@ -439,6 +452,7 @@
     "aux": "hebben",
     "irregular": false
    },
+   "pic": "speech-balloon",
    "en": "to respond, to react",
    "example": {
     "nl": "U kunt tot 1 juni reageren.",
@@ -468,6 +482,7 @@
     "separablePrefix": "aan",
     "irregular": true
    },
+   "pic": "palms-up-together",
    "en": "to offer",
    "fa": "پیشنهاد دادن",
    "example": {
@@ -497,6 +512,7 @@
     "aux": "hebben",
     "irregular": true
    },
+   "pic": "package",
    "en": "to dismiss, to sack",
    "fa": "اخراج کردن",
    "example": {
@@ -576,6 +592,7 @@
    "id": "l-gemotiveerd",
    "lemma": "gemotiveerd",
    "pos": "adj",
+   "pic": "flexed-biceps",
    "en": "motivated",
    "fa": "باانگیزه",
    "example": {
@@ -597,6 +614,7 @@
    "id": "l-nauwkeurig",
    "lemma": "nauwkeurig",
    "pos": "adj",
+   "pic": "bullseye",
    "en": "precise, accurate",
    "fa": "دقیق",
    "example": {
@@ -618,6 +636,7 @@
    "id": "l-zelfstandig",
    "lemma": "zelfstandig",
    "pos": "adj",
+   "pic": "eagle",
    "en": "independent(ly)",
    "example": {
     "nl": "Je kunt goed zelfstandig werken.",
@@ -638,6 +657,7 @@
    "id": "l-flexibel",
    "lemma": "flexibel",
    "pos": "adj",
+   "pic": "person-cartwheeling",
    "en": "flexible",
    "example": {
     "nl": "We zoeken een flexibele collega.",
@@ -658,6 +678,7 @@
    "id": "l-geschikt",
    "lemma": "geschikt",
    "pos": "adj",
+   "pic": "thumbs-up",
    "en": "suitable",
    "fa": "مناسب",
    "example": {
@@ -679,6 +700,7 @@
    "id": "l-parttime",
    "lemma": "parttime",
    "pos": "adv",
+   "pic": "last-quarter-moon",
    "en": "part-time",
    "example": {
     "nl": "Ik wil graag parttime werken.",
@@ -781,6 +803,7 @@
    "id": "l-graag",
    "lemma": "graag",
    "pos": "adv",
+   "pic": "smiling-face-with-smiling-eyes",
    "en": "gladly; would like to",
    "example": {
     "nl": "Ik kom graag langs voor een gesprek.",
@@ -845,6 +868,7 @@
    "pos": "noun",
    "article": "de",
    "plural": "planners",
+   "pic": "spiral-calendar",
    "en": "planner, scheduler",
    "example": {
     "nl": "De planner maakt elke week het rooster.",
@@ -866,6 +890,7 @@
    "lemma": "thuiszorg",
    "pos": "noun",
    "article": "de",
+   "pic": "house-with-garden",
    "en": "home care",
    "example": {
     "nl": "Ik werk in de thuiszorg.",
@@ -922,6 +947,7 @@
     "aux": "hebben",
     "irregular": false
    },
+   "pic": "plus",
    "en": "to extend, to renew",
    "example": {
     "nl": "Ze hebben mijn contract verlengd.",

@@ -70,7 +70,6 @@ export function LessonRunner({ unitId, lessonId, evening }: { unitId: string; le
   const [bonus, setBonus] = useState(place?.bonus ?? 0);
   const [paused, setPaused] = useState(false);
   const [misses, setMisses] = useState<Miss[]>([]);
-  const [inRow, setInRow] = useState(0);
   const [start, setStart] = useState(() => Date.now() - (place?.ms ?? 0));
   const [rounds, setRounds] = useState(0);
   const [result, setResult] = useState<{ xp: number; passedUnit: boolean; newlyLit: boolean; score: number } | null>(null);
@@ -142,7 +141,6 @@ export function LessonRunner({ unitId, lessonId, evening }: { unitId: string; le
   const onExercise = async (step: Extract<Step, { kind: 'exercise' }>, o: ExerciseOutcome) => {
     if (!claim()) return;
     await learning.attempt(profileId, { unitId, exercise: step.exercise, score: o.score, errorTags: o.errorTags, durationMs: o.durationMs, evaluator: o.evaluator });
-    setInRow(o.correct ? inRow + 1 : 0);
     if (!o.correct && o.answer) setMisses((m) => (m.some((x) => x.id === step.id) ? m : [...m, { id: step.id, prompt: askedIn(step.exercise), answer: o.answer! }]));
     const id = `${unitId}/${step.id}`;
     if (i < steps.length) evening?.onStep({ id, ok: o.correct || step.exercise.kind === 'shadowing' });
@@ -221,7 +219,6 @@ export function LessonRunner({ unitId, lessonId, evening }: { unitId: string; le
           {isTest ? 'Unit test' : lesson?.title} <span className="muted small">Unit {unit.number}</span>
         </h1>
         {evening && steps.length > 1 && <span className="count small muted">{i >= steps.length ? 'One more try' : `${i + 1} of ${steps.length}`}</span>}
-        {!evening && !isTest && inRow >= 3 && <span className="badge lamp" key={inRow}>{inRow} right in a row</span>}
       </div>
       <div key={`${step.id}-${i}`} className="step">
         {step.kind === 'exercise' && <ExercisePlayer exercise={step.exercise} grammar={grammarFor(step.exercise.tags)} level={unit.level} test={isTest} onDone={(o) => void onExercise(step, o)} />}

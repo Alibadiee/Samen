@@ -44,6 +44,7 @@
    "pos": "noun",
    "article": "de",
    "plural": "ochtenden",
+   "pic": "sunrise",
    "en": "morning",
    "fa": "صبح",
    "example": {
@@ -67,6 +68,7 @@
    "pos": "noun",
    "article": "de",
    "plural": "middagen",
+   "pic": "sun",
    "en": "afternoon, midday",
    "fa": "بعدازظهر",
    "example": {
@@ -90,6 +92,7 @@
    "pos": "noun",
    "article": "de",
    "plural": "avonden",
+   "pic": "cityscape-at-dusk",
    "en": "evening",
    "fa": "عصر، شب",
    "example": {
@@ -113,6 +116,7 @@
    "pos": "noun",
    "article": "de",
    "plural": "nachten",
+   "pic": "night-with-stars",
    "en": "night",
    "fa": "شب",
    "example": {
@@ -136,6 +140,7 @@
    "pos": "noun",
    "article": "de",
    "plural": "klokken",
+   "pic": "mantelpiece-clock",
    "en": "clock",
    "fa": "ساعت (دیواری)",
    "example": {
@@ -159,6 +164,7 @@
    "pos": "noun",
    "article": "de",
    "plural": "wekkers",
+   "pic": "alarm-clock",
    "en": "alarm clock",
    "fa": "ساعت زنگ‌دار",
    "example": {
@@ -205,6 +211,7 @@
    "pos": "noun",
    "article": "het",
    "plural": "ontbijten",
+   "pic": "croissant",
    "en": "breakfast",
    "fa": "صبحانه",
    "example": {
@@ -228,6 +235,7 @@
    "pos": "noun",
    "article": "de",
    "plural": "lunches",
+   "pic": "sandwich",
    "en": "lunch",
    "fa": "ناهار",
    "example": {
@@ -250,6 +258,7 @@
    "lemma": "avondeten",
    "pos": "noun",
    "article": "het",
+   "pic": "fork-and-knife-with-plate",
    "en": "dinner, evening meal",
    "fa": "شام",
    "example": {
@@ -273,6 +282,7 @@
    "pos": "noun",
    "article": "de",
    "plural": "douches",
+   "pic": "shower",
    "en": "shower",
    "fa": "دوش",
    "example": {
@@ -296,6 +306,7 @@
    "pos": "noun",
    "article": "de",
    "plural": "fietsen",
+   "pic": "bicycle",
    "en": "bicycle",
    "fa": "دوچرخه",
    "example": {
@@ -319,6 +330,7 @@
    "pos": "noun",
    "article": "de",
    "plural": "bussen",
+   "pic": "bus",
    "en": "bus",
    "fa": "اتوبوس",
    "example": {
@@ -342,6 +354,7 @@
    "pos": "noun",
    "article": "de",
    "plural": "pauzes",
+   "pic": "pause-button",
    "en": "break",
    "fa": "استراحت",
    "example": {
@@ -365,6 +378,7 @@
    "pos": "noun",
    "article": "de",
    "plural": "lessen",
+   "pic": "teacher",
    "en": "lesson",
    "fa": "درس، کلاس",
    "example": {
@@ -388,6 +402,7 @@
    "pos": "noun",
    "article": "de",
    "plural": "sportscholen",
+   "pic": "person-lifting-weights",
    "en": "gym",
    "fa": "باشگاه ورزشی",
    "example": {
@@ -411,6 +426,7 @@
    "pos": "noun",
    "article": "de",
    "plural": "kranten",
+   "pic": "newspaper",
    "en": "newspaper",
    "fa": "روزنامه",
    "example": {
@@ -434,6 +450,7 @@
    "pos": "noun",
    "article": "het",
    "plural": "bedden",
+   "pic": "bed",
    "en": "bed",
    "fa": "تخت",
    "example": {
@@ -464,6 +481,7 @@
     "separablePrefix": "op",
     "irregular": true
    },
+   "pic": "yawning-face",
    "en": "to get up",
    "fa": "بیدار شدن (از تخت بلند شدن)",
    "example": {
@@ -493,6 +511,7 @@
     "aux": "hebben",
     "irregular": false
    },
+   "pic": "soap",
    "en": "to shower",
    "fa": "دوش گرفتن",
    "example": {
@@ -524,6 +543,7 @@
     "reflexive": true,
     "irregular": false
    },
+   "pic": "t-shirt",
    "en": "to get dressed",
    "fa": "لباس پوشیدن",
    "example": {
@@ -553,6 +573,7 @@
     "aux": "hebben",
     "irregular": true
    },
+   "pic": "bowl-with-spoon",
    "en": "to have breakfast",
    "fa": "صبحانه خوردن",
    "example": {
@@ -582,6 +603,7 @@
     "aux": "zijn",
     "irregular": true
    },
+   "pic": "door",
    "en": "to leave, to depart",
    "fa": "حرکت کردن",
    "example": {
@@ -611,6 +633,7 @@
     "aux": "hebben/zijn",
     "irregular": false
    },
+   "pic": "person-biking",
    "en": "to cycle",
    "fa": "دوچرخه‌سواری کردن",
    "example": {
@@ -640,6 +663,7 @@
     "aux": "zijn",
     "irregular": true
    },
+   "pic": "play-button",
    "en": "to begin",
    "fa": "شروع شدن",
    "example": {
@@ -699,6 +723,7 @@
     "separablePrefix": "thuis",
     "irregular": true
    },
+   "pic": "house-with-garden",
    "en": "to come home",
    "fa": "به خانه رسیدن",
    "example": {
@@ -728,6 +753,7 @@
     "aux": "hebben",
     "irregular": false
    },
+   "pic": "cooking",
    "en": "to cook",
    "fa": "آشپزی کردن",
    "example": {
@@ -758,6 +784,7 @@
     "separablePrefix": "af",
     "irregular": false
    },
+   "pic": "sponge",
    "en": "to do the dishes",
    "fa": "ظرف شستن",
    "example": {
@@ -788,6 +815,7 @@
     "separablePrefix": "op",
     "irregular": false
    },
+   "pic": "broom",
    "en": "to tidy up",
    "fa": "مرتب کردن",
    "example": {
@@ -818,6 +846,7 @@
     "separablePrefix": "uit",
     "irregular": false
    },
+   "pic": "couch-and-lamp",
    "en": "to rest",
    "fa": "استراحت کردن",
    "example": {
@@ -847,6 +876,7 @@
     "aux": "hebben",
     "irregular": true
    },
+   "pic": "sleeping-face",
    "en": "to sleep",
    "fa": "خوابیدن",
    "example": {
@@ -876,6 +906,7 @@
     "aux": "hebben",
     "irregular": true
    },
+   "pic": "open-book",
    "en": "to read",
    "fa": "خواندن",
    "example": {
@@ -897,6 +928,7 @@
    "id": "l-vroeg",
    "lemma": "vroeg",
    "pos": "adj",
+   "pic": "rooster",
    "en": "early",
    "fa": "زود",
    "example": {
@@ -918,6 +950,7 @@
    "id": "l-laat",
    "lemma": "laat",
    "pos": "adj",
+   "pic": "owl",
    "en": "late",
    "fa": "دیر",
    "example": {
@@ -940,6 +973,7 @@
    "id": "l-moe",
    "lemma": "moe",
    "pos": "adj",
+   "pic": "weary-face",
    "en": "tired",
    "fa": "خسته",
    "example": {
@@ -961,6 +995,7 @@
    "id": "l-klaar",
    "lemma": "klaar",
    "pos": "adj",
+   "pic": "check-mark-button",
    "en": "ready, finished",
    "fa": "آماده، تمام",
    "example": {
@@ -1171,6 +1206,7 @@
    "id": "l-hoe-laat",
    "lemma": "hoe laat",
    "pos": "phrase",
+   "pic": "watch",
    "en": "what time",
    "fa": "چه ساعتی",
    "example": {

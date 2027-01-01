@@ -44,6 +44,7 @@
    "pos": "noun",
    "article": "het",
    "plural": "sollicitatiegesprekken",
+   "pic": "speaking-head",
    "en": "job interview",
    "fa": "مصاحبهٔ شغلی",
    "example": {
@@ -67,6 +68,7 @@
    "pos": "noun",
    "article": "de",
    "plural": "kandidaten",
+   "pic": "person-raising-hand",
    "en": "candidate",
    "example": {
     "nl": "Er zijn nog twee andere kandidaten.",
@@ -89,6 +91,7 @@
    "pos": "noun",
    "article": "de",
    "plural": "kwaliteiten",
+   "pic": "star",
    "en": "quality, strength; quality (standard)",
    "example": {
     "nl": "Wat zijn uw kwaliteiten?",
@@ -111,6 +114,7 @@
    "pos": "noun",
    "article": "de",
    "plural": "valkuilen",
+   "pic": "hole",
    "en": "pitfall, weakness",
    "example": {
     "nl": "Mijn valkuil is dat ik te veel zelf wil doen.",
@@ -134,6 +138,7 @@
    "pos": "noun",
    "article": "de",
    "plural": "uitdagingen",
+   "pic": "person-climbing",
    "en": "challenge",
    "fa": "چالش",
    "example": {
@@ -157,6 +162,7 @@
    "pos": "noun",
    "article": "de",
    "plural": "ambities",
+   "pic": "rocket",
    "en": "ambition",
    "fa": "بلندپروازی، هدف",
    "example": {
@@ -187,6 +193,7 @@
     "separablePrefix": "door",
     "irregular": false
    },
+   "pic": "seedling",
    "en": "to advance, to grow (in a career)",
    "example": {
     "nl": "Ik zou graag willen doorgroeien.",
@@ -215,6 +222,7 @@
     "aux": "hebben",
     "irregular": false
    },
+   "pic": "chart-increasing",
    "en": "to develop",
    "fa": "توسعه دادن، پیشرفت کردن",
    "example": {
@@ -245,6 +253,7 @@
     "separablePrefix": "samen",
     "irregular": false
    },
+   "pic": "handshake",
    "en": "to work together, to cooperate",
    "fa": "همکاری کردن",
    "example": {
@@ -274,6 +283,7 @@
     "aux": "hebben",
     "irregular": false
    },
+   "pic": "speech-balloon",
    "en": "to consult, to discuss",
    "fa": "مشورت کردن",
    "example": {
@@ -326,6 +336,7 @@
    "lemma": "stress",
    "pos": "noun",
    "article": "de",
+   "pic": "tired-face",
    "en": "stress",
    "fa": "استرس",
    "example": {
@@ -349,6 +360,7 @@
    "pos": "noun",
    "article": "het",
    "plural": "teams",
+   "pic": "busts-in-silhouette",
    "en": "team",
    "fa": "تیم، گروه",
    "example": {
@@ -417,6 +429,7 @@
    "pos": "noun",
    "article": "de",
    "plural": "vakantiedagen",
+   "pic": "beach-with-umbrella",
    "en": "holiday, day of leave",
    "example": {
     "nl": "Ik krijg 25 vakantiedagen per jaar.",
@@ -446,6 +459,7 @@
     "separablePrefix": "aan",
     "irregular": true
    },
+   "pic": "thumbs-up",
    "en": "to hire; to accept",
    "fa": "استخدام کردن",
    "example": {
@@ -490,6 +504,7 @@
    "id": "l-zelfverzekerd",
    "lemma": "zelfverzekerd",
    "pos": "adj",
+   "pic": "smiling-face-with-sunglasses",
    "en": "self-confident",
    "fa": "بااعتمادبه‌نفس",
    "example": {
@@ -511,6 +526,7 @@
    "id": "l-benieuwd",
    "lemma": "benieuwd",
    "pos": "adj",
+   "pic": "thinking-face",
    "en": "curious, keen to know (+ naar)",
    "example": {
     "nl": "Ik ben benieuwd naar uw reactie.",
@@ -531,6 +547,7 @@
    "id": "l-enthousiast",
    "lemma": "enthousiast",
    "pos": "adj",
+   "pic": "star-struck",
    "en": "enthusiastic",
    "example": {
     "nl": "Hij is erg enthousiast over het project.",
@@ -572,6 +589,7 @@
    "lemma": "motivatie",
    "pos": "noun",
    "article": "de",
+   "pic": "fire",
    "en": "motivation",
    "fa": "انگیزه",
    "example": {
@@ -595,6 +613,7 @@
    "pos": "noun",
    "article": "het",
    "plural": "projecten",
+   "pic": "file-folder",
    "en": "project",
    "fa": "پروژه",
    "example": {
@@ -715,6 +734,7 @@
    "pos": "noun",
    "article": "de",
    "plural": "prioriteiten",
+   "pic": "1st-place-medal",
    "en": "priority",
    "fa": "اولویت",
    "example": {
@@ -736,6 +756,7 @@
    "id": "l-sterk",
    "lemma": "sterk",
    "pos": "adj",
+   "pic": "flexed-biceps",
    "en": "strong",
    "fa": "قوی",
    "example": {
@@ -757,6 +778,7 @@
    "id": "l-zwak",
    "lemma": "zwak",
    "pos": "adj",
+   "pic": "wilted-flower",
    "en": "weak",
    "fa": "ضعیف",
    "example": {
@@ -780,6 +802,7 @@
    "pos": "noun",
    "article": "het",
    "plural": "punten",
+   "pic": "round-pushpin",
    "en": "point",
    "example": {
     "nl": "Dat is een goed punt.",
@@ -800,6 +823,7 @@
    "id": "l-dat-klopt",
    "lemma": "dat klopt",
    "pos": "phrase",
+   "pic": "check-mark-button",
    "en": "that’s right",
    "example": {
     "nl": "Dat klopt, ik heb economie gestudeerd.",

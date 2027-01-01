@@ -8,6 +8,7 @@ import { lexemeOf, openedUnits } from '../../learn/planner';
 import type { CardState } from '../../learn/srs';
 import { strengthOf, STRENGTH, type Strength } from '../../learn/strength';
 import { Lemma } from '../components/Lemma';
+import { Pic } from '../components/Pic';
 import { Star } from '../components/Star';
 import { PersianNote, Speak } from '../components/bits';
 import { Examples } from '../players/WordCard';
@@ -138,6 +139,9 @@ export function Words() {
                   <i />
                   <i />
                   <i />
+                </span>
+                <span>
+                  <Pic l={r.l} />
                 </span>
                 <span className="word-nl">
                   <Lemma l={r.l} />

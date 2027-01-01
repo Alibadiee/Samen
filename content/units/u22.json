@@ -44,6 +44,7 @@
    "pos": "noun",
    "article": "de",
    "plural": "uitnodigingen",
+   "pic": "love-letter",
    "en": "invitation",
    "fa": "دعوت‌نامه",
    "example": {
@@ -74,6 +75,7 @@
     "separablePrefix": "uit",
     "irregular": false
    },
+   "pic": "incoming-envelope",
    "en": "to invite",
    "fa": "دعوت کردن",
    "example": {
@@ -95,6 +97,7 @@
    "id": "l-jarig",
    "lemma": "jarig",
    "pos": "adj",
+   "pic": "birthday-cake",
    "en": "having a birthday",
    "example": {
     "nl": "Morgen ben ik jarig.",
@@ -123,6 +126,7 @@
     "aux": "hebben",
     "irregular": false
    },
+   "pic": "confetti-ball",
    "en": "to congratulate",
    "fa": "تبریک گفتن",
    "example": {
@@ -146,6 +150,7 @@
    "pos": "noun",
    "article": "de",
    "plural": "gasten",
+   "pic": "luggage",
    "en": "guest",
    "fa": "مهمان",
    "example": {
@@ -169,6 +174,7 @@
    "pos": "noun",
    "article": "het",
    "plural": "hapjes",
+   "pic": "cheese-wedge",
    "en": "snack, nibble",
    "example": {
     "nl": "Ik maak een paar Perzische hapjes.",
@@ -198,6 +204,7 @@
     "separablePrefix": "langs",
     "irregular": true
    },
+   "pic": "door",
    "en": "to drop by",
    "example": {
     "nl": "Kom gerust even langs.",
@@ -227,6 +234,7 @@
     "separablePrefix": "af",
     "irregular": true
    },
+   "pic": "calendar",
    "en": "to agree, to arrange to meet",
    "fa": "قرار گذاشتن",
    "example": {
@@ -257,6 +265,7 @@
     "reflexive": true,
     "irregular": false
    },
+   "pic": "star-struck",
    "en": "to look forward to (+ op)",
    "example": {
     "nl": "Ik verheug me op het feest.",
@@ -287,6 +296,7 @@
     "reflexive": true,
     "irregular": false
    },
+   "pic": "thought-balloon",
    "en": "to remember",
    "fa": "به یاد آوردن",
    "example": {
@@ -317,6 +327,7 @@
     "reflexive": true,
     "irregular": false
    },
+   "pic": "grinning-face-with-smiling-eyes",
    "en": "to have a good time, to enjoy oneself",
    "fa": "خوش گذراندن",
    "example": {
@@ -347,6 +358,7 @@
     "reflexive": true,
     "irregular": false
    },
+   "pic": "yawning-face",
    "en": "to be bored",
    "example": {
     "nl": "Op dat feest heb ik me niet verveeld.",
@@ -377,6 +389,7 @@
     "reflexive": true,
     "irregular": false
    },
+   "pic": "person-raising-hand",
    "en": "to introduce oneself",
    "example": {
     "nl": "Mag ik me even voorstellen?",
@@ -437,6 +450,7 @@
     "reflexive": true,
     "irregular": false
    },
+   "pic": "person-running",
    "en": "to hurry",
    "fa": "عجله کردن",
    "example": {
@@ -466,6 +480,7 @@
     "aux": "hebben",
     "irregular": false
    },
+   "pic": "clinking-glasses",
    "en": "to toast, to say cheers",
    "example": {
     "nl": "Laten we proosten op Marieke!",
@@ -571,6 +586,7 @@
    "pos": "noun",
    "article": "de",
    "plural": "slingers",
+   "pic": "carp-streamer",
    "en": "party garland",
    "example": {
     "nl": "We hangen slingers op in de kamer.",
@@ -593,6 +609,7 @@
    "pos": "noun",
    "article": "de",
    "plural": "gastvrouwen",
+   "pic": "woman-tipping-hand",
    "en": "hostess",
    "example": {
     "nl": "De gastvrouw bedankte iedereen.",
@@ -615,6 +632,7 @@
    "pos": "noun",
    "article": "het",
    "plural": "buurtfeesten",
+   "pic": "party-popper",
    "en": "neighbourhood party",
    "example": {
     "nl": "Elk jaar is er een buurtfeest.",
@@ -637,6 +655,7 @@
    "pos": "noun",
    "article": "het",
    "plural": "spelletjes",
+   "pic": "game-die",
    "en": "(little) game",
    "example": {
     "nl": "Na het eten doen we een spelletje.",
@@ -659,6 +678,7 @@
    "pos": "noun",
    "article": "de",
    "plural": "verrassingen",
+   "pic": "wrapped-gift",
    "en": "surprise",
    "fa": "سورپرایز، غافلگیری",
    "example": {
@@ -680,6 +700,7 @@
    "id": "l-jammer",
    "lemma": "jammer",
    "pos": "adj",
+   "pic": "confused-face",
    "en": "a pity, a shame",
    "fa": "حیف",
    "example": {
@@ -701,6 +722,7 @@
    "id": "l-gezamenlijk",
    "lemma": "gezamenlijk",
    "pos": "adj",
+   "pic": "handshake",
    "en": "joint, together",
    "example": {
     "nl": "We doen een gezamenlijk cadeau.",
@@ -745,6 +767,7 @@
    "pos": "noun",
    "article": "de",
    "plural": "speeltuinen",
+   "pic": "playground-slide",
    "en": "playground",
    "example": {
     "nl": "De kinderen spelen in de speeltuin.",
@@ -767,6 +790,7 @@
    "pos": "noun",
    "article": "het",
    "plural": "springkussens",
+   "pic": "castle",
    "en": "bouncy castle",
    "example": {
     "nl": "Er is een springkussen voor de kinderen.",
@@ -811,6 +835,7 @@
    "pos": "noun",
    "article": "de",
    "plural": "gymzalen",
+   "pic": "basketball",
    "en": "school gym",
    "example": {
     "nl": "Als het regent, vieren we het in de gymzaal.",
@@ -831,6 +856,7 @@
    "id": "l-jaarlijks",
    "lemma": "jaarlijks",
    "pos": "adj",
+   "pic": "tear-off-calendar",
    "en": "annual, yearly",
    "example": {
     "nl": "Het buurtfeest is een jaarlijks feest.",
@@ -871,6 +897,7 @@
    "id": "l-om-de-hoek",
    "lemma": "om de hoek",
    "pos": "phrase",
+   "pic": "left-arrow-curving-right",
    "en": "round the corner",
    "example": {
     "nl": "De school is om de hoek.",

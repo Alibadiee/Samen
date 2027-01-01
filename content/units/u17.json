@@ -44,6 +44,7 @@
    "pos": "noun",
    "article": "het",
    "plural": "fotoalbums",
+   "pic": "notebook-with-decorative-cover",
    "en": "photo album",
    "example": {
     "nl": "Marieke pakte een oud fotoalbum.",
@@ -67,6 +68,7 @@
    "pos": "noun",
    "article": "de",
    "plural": "pannenkoeken",
+   "pic": "pancakes",
    "en": "pancake",
    "example": {
     "nl": "Op woensdag aten we pannenkoeken.",
@@ -90,6 +92,7 @@
    "pos": "noun",
    "article": "het",
    "plural": "koekjes",
+   "pic": "cookie",
    "en": "biscuit, cookie",
    "example": {
     "nl": "Bij de thee kregen we een koekje.",
@@ -113,6 +116,7 @@
    "pos": "noun",
    "article": "het",
    "plural": "huisdieren",
+   "pic": "hamster",
    "en": "pet",
    "example": {
     "nl": "Had jij als kind een huisdier?",
@@ -136,6 +140,7 @@
    "pos": "noun",
    "article": "de",
    "plural": "oorlogen",
+   "pic": "crossed-swords",
    "en": "war",
    "example": {
     "nl": "Mijn oma vertelde over de oorlog.",
@@ -159,6 +164,7 @@
    "pos": "noun",
    "article": "de",
    "plural": "televisies",
+   "pic": "television",
    "en": "television",
    "example": {
     "nl": "Wij hadden thuis geen televisie.",
@@ -189,6 +195,7 @@
     "irregular": false,
     "reflexive": true
    },
+   "pic": "yawning-face",
    "en": "to be bored (zich vervelen)",
    "example": {
     "nl": "Wij verveelden ons nooit.",
@@ -219,6 +226,7 @@
     "irregular": true,
     "separablePrefix": "voor"
    },
+   "pic": "open-book",
    "en": "to read aloud",
    "example": {
     "nl": "Mijn vader las elke avond voor.",
@@ -249,6 +257,7 @@
     "irregular": true,
     "separablePrefix": "op"
    },
+   "pic": "crescent-moon",
    "en": "to stay up",
    "example": {
     "nl": "Ik mocht niet laat opblijven.",
@@ -278,6 +287,7 @@
     "aux": "hebben",
     "irregular": false
    },
+   "pic": "lion",
    "en": "to dare",
    "example": {
     "nl": "Ik durfde niets te zeggen.",
@@ -300,6 +310,7 @@
    "lemma": "jeugd",
    "pos": "noun",
    "article": "de",
+   "pic": "child",
    "en": "youth, childhood",
    "example": {
     "nl": "Ik had een fijne jeugd.",
@@ -321,6 +332,7 @@
    "id": "l-vroeger",
    "lemma": "vroeger",
    "pos": "adv",
+   "pic": "scroll",
    "en": "in the past, back then",
    "example": {
     "nl": "Vroeger woonde ik in een klein dorp.",
@@ -351,6 +363,7 @@
     "irregular": false,
     "separablePrefix": "op"
    },
+   "pic": "seedling",
    "en": "to grow up",
    "example": {
     "nl": "Ik groeide op in Shiraz.",
@@ -374,6 +387,7 @@
    "pos": "noun",
    "article": "de",
    "plural": "herinneringen",
+   "pic": "thought-balloon",
    "en": "memory",
    "example": {
     "nl": "Dat is een mooie herinnering.",
@@ -428,6 +442,7 @@
    "pos": "noun",
    "article": "het",
    "plural": "dorpen",
+   "pic": "houses",
    "en": "village",
    "example": {
     "nl": "Het dorp had maar één school.",
@@ -450,6 +465,7 @@
    "lemma": "platteland",
    "pos": "noun",
    "article": "het",
+   "pic": "sheaf-of-rice",
    "en": "countryside",
    "example": {
     "nl": "Ze groeide op op het platteland.",
@@ -473,6 +489,7 @@
    "pos": "noun",
    "article": "de",
    "plural": "boerderijen",
+   "pic": "tractor",
    "en": "farm",
    "example": {
     "nl": "Mijn opa had een boerderij.",
@@ -503,6 +520,7 @@
     "irregular": false,
     "separablePrefix": "buiten"
    },
+   "pic": "soccer-ball",
    "en": "to play outside",
    "example": {
     "nl": "Kinderen speelden vroeger veel buiten.",
@@ -524,6 +542,7 @@
    "lemma": "speelgoed",
    "pos": "noun",
    "article": "het",
+   "pic": "teddy-bear",
    "en": "toys",
    "example": {
     "nl": "Wij hadden niet veel speelgoed.",
@@ -547,6 +566,7 @@
    "pos": "noun",
    "article": "de",
    "plural": "poppen",
+   "pic": "nesting-dolls",
    "en": "doll",
    "example": {
     "nl": "Mijn pop heette Lisa.",
@@ -570,6 +590,7 @@
    "pos": "noun",
    "article": "de",
    "plural": "knikkers",
+   "pic": "crystal-ball",
    "en": "marble",
    "example": {
     "nl": "Op het schoolplein speelden we met knikkers.",
@@ -592,6 +613,7 @@
    "lemma": "verstoppertje",
    "pos": "noun",
    "article": "het",
+   "pic": "see-no-evil-monkey",
    "en": "hide-and-seek",
    "example": {
     "nl": "We speelden verstoppertje in de tuin.",
@@ -615,6 +637,7 @@
    "pos": "noun",
    "article": "het",
    "plural": "schoolpleinen",
+   "pic": "school",
    "en": "schoolyard",
    "example": {
     "nl": "Het schoolplein was klein.",
@@ -638,6 +661,7 @@
    "pos": "noun",
    "article": "de",
    "plural": "juffen",
+   "pic": "woman-teacher",
    "en": "(female) primary school teacher",
    "example": {
     "nl": "Onze juf was heel lief.",
@@ -661,6 +685,7 @@
    "pos": "noun",
    "article": "de",
    "plural": "meesters",
+   "pic": "man-teacher",
    "en": "(male) primary school teacher",
    "example": {
     "nl": "De meester las elke middag voor.",
@@ -736,6 +761,7 @@
     "aux": "hebben",
     "irregular": true
    },
+   "pic": "t-shirt",
    "en": "to wear, to carry",
    "example": {
     "nl": "Vroeger droeg ik altijd een bril.",
@@ -757,6 +783,7 @@
    "id": "l-verlegen",
    "lemma": "verlegen",
    "pos": "adj",
+   "pic": "flushed-face",
    "en": "shy",
    "example": {
     "nl": "Als kind was ik erg verlegen.",
@@ -778,6 +805,7 @@
    "id": "l-ondeugend",
    "lemma": "ondeugend",
    "pos": "adj",
+   "pic": "smiling-face-with-horns",
    "en": "naughty",
    "example": {
     "nl": "Mijn broer was een ondeugend jongetje.",
@@ -800,6 +828,7 @@
    "lemma": "kattenkwaad",
    "pos": "noun",
    "article": "het",
+   "pic": "cat-with-wry-smile",
    "en": "mischief",
    "example": {
     "nl": "Wij haalden vaak kattenkwaad uit.",
@@ -845,6 +874,7 @@
    "lemma": "zakgeld",
    "pos": "noun",
    "article": "het",
+   "pic": "coin",
    "en": "pocket money",
    "example": {
     "nl": "Van mijn zakgeld kocht ik snoep.",
@@ -867,6 +897,7 @@
    "lemma": "snoep",
    "pos": "noun",
    "article": "het",
+   "pic": "candy",
    "en": "sweets, candy",
    "example": {
     "nl": "We mochten alleen in het weekend snoep.",
@@ -896,6 +927,7 @@
     "aux": "hebben/zijn",
     "irregular": true
    },
+   "pic": "person-climbing",
    "en": "to climb",
    "example": {
     "nl": "We klommen in de hoge boom.",
@@ -919,6 +951,7 @@
    "pos": "noun",
    "article": "de",
    "plural": "bomen",
+   "pic": "deciduous-tree",
    "en": "tree",
    "example": {
     "nl": "Achter het huis stond een oude boom.",
@@ -942,6 +975,7 @@
    "pos": "noun",
    "article": "het",
    "plural": "verhalen",
+   "pic": "books",
    "en": "story",
    "example": {
     "nl": "Het verhaal was heel spannend.",
@@ -971,6 +1005,7 @@
     "aux": "hebben/zijn",
     "irregular": true
    },
+   "pic": "person-swimming",
    "en": "to swim",
    "example": {
     "nl": "In de zomer zwommen we in de rivier.",
@@ -994,6 +1029,7 @@
    "pos": "noun",
    "article": "de",
    "plural": "zwemlessen",
+   "pic": "diving-mask",
    "en": "swimming lesson",
    "example": {
     "nl": "Nederlandse kinderen hebben vroeg zwemles.",
@@ -1023,6 +1059,7 @@
     "aux": "hebben/zijn",
     "irregular": false
    },
+   "pic": "ice-skate",
    "en": "to skate",
    "example": {
     "nl": "In de winter schaatsten we op de sloot.",

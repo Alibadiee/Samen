@@ -43,6 +43,7 @@
       "pos": "noun",
       "article": "de",
       "plural": "gemeenten",
+      "pic": "classical-building",
       "en": "municipality",
       "fa": "شهرداری",
       "example": {
@@ -66,6 +67,7 @@
       "pos": "noun",
       "article": "de",
       "plural": "balies",
+      "pic": "bellhop-bell",
       "en": "front desk",
       "example": {
         "nl": "Ik vraag het even aan de balie.",
@@ -88,6 +90,7 @@
       "pos": "noun",
       "article": "de",
       "plural": "ambtenaren",
+      "pic": "office-worker",
       "en": "civil servant",
       "example": {
         "nl": "De ambtenaar controleert mijn paspoort.",
@@ -110,6 +113,7 @@
       "pos": "noun",
       "article": "het",
       "plural": "burgerservicenummers",
+      "pic": "id-button",
       "en": "citizen service number (BSN)",
       "example": {
         "nl": "Uw burgerservicenummer staat op uw Nederlandse paspoort of identiteitskaart.",
@@ -133,6 +137,7 @@
       "pos": "noun",
       "article": "het",
       "plural": "paspoorten",
+      "pic": "passport-control",
       "en": "passport",
       "fa": "گذرنامه",
       "example": {
@@ -156,6 +161,7 @@
       "pos": "noun",
       "article": "het",
       "plural": "identiteitsbewijzen",
+      "pic": "identification-card",
       "en": "proof of identity, ID",
       "fa": "مدرک شناسایی",
       "example": {
@@ -202,6 +208,7 @@
       "pos": "noun",
       "article": "het",
       "plural": "formulieren",
+      "pic": "page-facing-up",
       "en": "form",
       "fa": "فرم",
       "example": {
@@ -225,6 +232,7 @@
       "pos": "noun",
       "article": "de",
       "plural": "handtekeningen",
+      "pic": "writing-hand",
       "en": "signature",
       "fa": "امضا",
       "example": {
@@ -248,6 +256,7 @@
       "pos": "noun",
       "article": "de",
       "plural": "verhuizingen",
+      "pic": "delivery-truck",
       "en": "move (to a new home)",
       "fa": "اسباب‌کشی",
       "example": {
@@ -331,6 +340,7 @@
         "separablePrefix": "aan",
         "irregular": true
       },
+      "pic": "person-raising-hand",
       "en": "to apply for, request",
       "fa": "درخواست دادن",
       "example": {
@@ -354,6 +364,7 @@
       "pos": "noun",
       "article": "de",
       "plural": "aanvragen",
+      "pic": "incoming-envelope",
       "en": "application, request",
       "fa": "درخواست",
       "example": {
@@ -411,6 +422,7 @@
         "aux": "hebben",
         "irregular": false
       },
+      "pic": "outbox-tray",
       "en": "to send",
       "example": {
         "nl": "De brief wordt morgen verstuurd.",
@@ -439,6 +451,7 @@
         "aux": "hebben",
         "irregular": true
       },
+      "pic": "inbox-tray",
       "en": "to receive",
       "fa": "دریافت کردن",
       "example": {
@@ -468,6 +481,7 @@
         "aux": "hebben",
         "irregular": false
       },
+      "pic": "fountain-pen",
       "en": "to sign",
       "fa": "امضا کردن",
       "example": {
@@ -498,6 +512,7 @@
         "separablePrefix": "in",
         "irregular": false
       },
+      "pic": "unlocked",
       "en": "to log in",
       "example": {
         "nl": "Ik kan niet inloggen.",
@@ -520,6 +535,7 @@
       "pos": "noun",
       "article": "de",
       "plural": "gegevens",
+      "pic": "card-index-dividers",
       "en": "details, data",
       "fa": "اطلاعات",
       "example": {
@@ -543,6 +559,7 @@
       "pos": "noun",
       "article": "de",
       "plural": "gebruikersnamen",
+      "pic": "bust-in-silhouette",
       "en": "username",
       "example": {
         "nl": "Vul uw gebruikersnaam in.",
@@ -565,6 +582,7 @@
       "pos": "noun",
       "article": "de",
       "plural": "activeringscodes",
+      "pic": "input-numbers",
       "en": "activation code",
       "example": {
         "nl": "De activeringscode komt per brief.",
@@ -587,6 +605,7 @@
       "pos": "noun",
       "article": "de",
       "plural": "toeslagen",
+      "pic": "euro-banknote",
       "en": "allowance, benefit",
       "example": {
         "nl": "Met DigiD kunt u een toeslag aanvragen.",
@@ -609,6 +628,7 @@
       "pos": "noun",
       "article": "de",
       "plural": "belastingen",
+      "pic": "money-bag",
       "en": "tax",
       "fa": "مالیات",
       "example": {
@@ -652,6 +672,7 @@
     {
       "lemma": "geldig",
       "pos": "adj",
+      "pic": "check-mark-button",
       "en": "valid",
       "fa": "معتبر",
       "example": {
@@ -673,6 +694,7 @@
     {
       "lemma": "verplicht",
       "pos": "adj",
+      "pic": "red-exclamation-mark",
       "en": "compulsory",
       "fa": "اجباری",
       "example": {
@@ -694,6 +716,7 @@
     {
       "lemma": "officieel",
       "pos": "adj",
+      "pic": "scroll",
       "en": "official",
       "fa": "رسمی",
       "example": {
@@ -736,6 +759,7 @@
       "id": "l-per-post",
       "lemma": "per post",
       "pos": "phrase",
+      "pic": "envelope",
       "en": "by post",
       "example": {
         "nl": "U krijgt de brief per post.",
@@ -783,6 +807,7 @@
         "aux": "zijn",
         "irregular": true
       },
+      "pic": "hourglass-done",
       "en": "to expire",
       "example": {
         "nl": "Mijn paspoort verloopt in mei.",
@@ -811,6 +836,7 @@
         "aux": "hebben",
         "irregular": false
       },
+      "pic": "on-arrow",
       "en": "to activate",
       "fa": "فعال کردن",
       "example": {

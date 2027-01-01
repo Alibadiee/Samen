@@ -15,6 +15,7 @@ Last updated: 2026-12-21 (all four milestones built; see [READINESS.md](READINES
 - 2026-12-31, flashcards (ADR 0013): new words as cards to swipe, everyday phrases, two more examples a word, stars, small slips accepted, flashcards for two; voices only from ElevenLabs, recorded so far for lessons 1 to 5 only, without the extra examples (docs/AUDIO.md).
 - 2026-12-31, characters (ADR 0014): eight animated stories, lesson conversations acted out, a character beside the flashcards, mouths in step with the voice.
 - 2027-01-01, lighter lessons (ADR 0015): one tap answers a choice, a right answer goes on by itself, lessons have at most 18 varied steps.
+- 2027-01-01, pictures and reactions (ADR 0016): most words have a picture (`pic`, files in `public/pics`), a character reacts to answers, and right answers in a row are counted through the evening.
 - Waiting on Ali: create the Supabase project (docs/SUPABASE-SETUP.md) and choose hosting (docs/SETUP.md, Cloudflare Pages recommended).
 
 ## How to run
@@ -48,7 +49,7 @@ npm run docs:schemas     # regenerate docs/SCHEMAS.md after changing src/core/ev
 | `e2e/` | Playwright specs; `e2e/fixtures.ts` routes the Supabase URL to the harness so two browser contexts sync for real |
 
 ## Decisions
-`docs/adr/` 0001 to 0015. The ones to read first: event log (0002), sync without sign-in (0003, transport in 0008), adapters and
+`docs/adr/` 0001 to 0016. The ones to read first: event log (0002), sync without sign-in (0003, transport in 0008), adapters and
 model routing (0005), one tab and offline (0007).
 
 ## Things that are easy to get wrong

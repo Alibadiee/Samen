@@ -3,6 +3,7 @@ import { createPortal } from 'react-dom';
 import { buildGlossary, lookUp, splitWords, type Gloss } from '../../learn/glossary';
 import type { Unit } from '../../content/schema';
 import { AppContext } from '../context';
+import { Pic } from './Pic';
 import { Star } from './Star';
 
 const cache = new WeakMap<object, ReturnType<typeof buildGlossary>>();
@@ -76,6 +77,7 @@ export function Dutch({ text, className }: { text: string; className?: string })
       {open && createPortal(
         // Outside the text, because a flashcard turns and moves everything inside it.
         <span ref={help} className={`gloss${open.y < 120 ? ' below' : ''}`} role="status" lang="en" style={{ left: open.x, top: open.y }}>
+          {open.gloss?.word && <Pic l={open.gloss.word.lexeme} />}
           <strong lang="nl">{open.gloss?.label ?? open.word}</strong>
           <span>{open.gloss?.en ?? 'This word is not in the course yet.'}</span>
           {open.gloss?.word?.lexeme.fa && app.showPersian && <span lang="fa" dir="rtl">{open.gloss.word.lexeme.fa}</span>}

@@ -44,6 +44,7 @@
    "pos": "noun",
    "article": "de",
    "plural": "capsules",
+   "pic": "pill",
    "en": "capsule",
    "example": {
     "nl": "Neem 's ochtends één capsule.",
@@ -67,6 +68,7 @@
    "pos": "noun",
    "article": "de",
    "plural": "ontstekingen",
+   "pic": "fire",
    "en": "infection, inflammation",
    "example": {
     "nl": "De ontsteking is bijna weg.",
@@ -89,6 +91,7 @@
    "lemma": "hooikoorts",
    "pos": "noun",
    "article": "de",
+   "pic": "sneezing-face",
    "en": "hay fever",
    "example": {
     "nl": "In het voorjaar heb ik hooikoorts.",
@@ -111,6 +114,7 @@
    "lemma": "huid",
    "pos": "noun",
    "article": "de",
+   "pic": "raised-back-of-hand",
    "en": "skin",
    "example": {
     "nl": "Mijn huid is rood en droog.",
@@ -134,6 +138,7 @@
    "pos": "noun",
    "article": "het",
    "plural": "legitimatiebewijzen",
+   "pic": "identification-card",
    "en": "proof of identity",
    "example": {
     "nl": "Neem een geldig legitimatiebewijs mee.",
@@ -194,6 +199,7 @@
     "irregular": true,
     "separablePrefix": "terug"
    },
+   "pic": "back-arrow",
    "en": "to come back",
    "example": {
     "nl": "De pijn kwam na een dag terug.",
@@ -215,6 +221,7 @@
    "id": "l-zenuwachtig",
    "lemma": "zenuwachtig",
    "pos": "adj",
+   "pic": "grimacing-face",
    "en": "nervous",
    "example": {
     "nl": "Voor de ingreep was ik zenuwachtig.",
@@ -237,6 +244,7 @@
    "lemma": "bloeddruk",
    "pos": "noun",
    "article": "de",
+   "pic": "stethoscope",
    "en": "blood pressure",
    "example": {
     "nl": "Mijn bloeddruk is een beetje hoog.",
@@ -281,6 +289,7 @@
    "pos": "noun",
    "article": "de",
    "plural": "apothekers",
+   "pic": "health-worker",
    "en": "pharmacist",
    "example": {
     "nl": "De apotheker legt uit hoe je het middel gebruikt.",
@@ -304,6 +313,7 @@
    "pos": "noun",
    "article": "het",
    "plural": "herhaalrecepten",
+   "pic": "repeat-button",
    "en": "repeat prescription",
    "example": {
     "nl": "Voor mijn pillen vraag ik online een herhaalrecept aan.",
@@ -350,6 +360,7 @@
    "pos": "noun",
    "article": "de",
    "plural": "zalven",
+   "pic": "lotion-bottle",
    "en": "ointment",
    "example": {
     "nl": "Smeer de zalf twee keer per dag op de huid.",
@@ -373,6 +384,7 @@
    "pos": "noun",
    "article": "de",
    "plural": "druppels",
+   "pic": "droplet",
    "en": "drop",
    "example": {
     "nl": "Doe drie druppels in elk oor.",
@@ -418,6 +430,7 @@
    "lemma": "antibiotica",
    "pos": "noun",
    "article": "de",
+   "pic": "microbe",
    "en": "antibiotics",
    "example": {
     "nl": "U moet de antibiotica helemaal opmaken.",
@@ -464,6 +477,7 @@
    "pos": "noun",
    "article": "de",
    "plural": "bijsluiters",
+   "pic": "page-with-curl",
    "en": "patient leaflet",
    "example": {
     "nl": "Lees eerst de bijsluiter.",
@@ -487,6 +501,7 @@
    "pos": "noun",
    "article": "de",
    "plural": "bijwerkingen",
+   "pic": "nauseated-face",
    "en": "side effect",
    "example": {
     "nl": "Duizeligheid is een bekende bijwerking.",
@@ -517,6 +532,7 @@
     "irregular": true,
     "separablePrefix": "in"
    },
+   "pic": "glass-of-milk",
    "en": "to take (medicine)",
    "example": {
     "nl": "Neem de tablet in met een glas water.",
@@ -546,6 +562,7 @@
     "aux": "hebben",
     "irregular": false
    },
+   "pic": "butter",
    "en": "to spread, to apply (ointment)",
    "example": {
     "nl": "Ik smeer de zalf op mijn arm.",
@@ -576,6 +593,7 @@
     "irregular": false,
     "separablePrefix": "op"
    },
+   "pic": "shopping-bags",
    "en": "to pick up, to collect",
    "example": {
     "nl": "Ik haal mijn medicijnen na het werk op.",
@@ -628,6 +646,7 @@
    "pos": "noun",
    "article": "de",
    "plural": "verwijsbrieven",
+   "pic": "envelope",
    "en": "referral letter",
    "example": {
     "nl": "Voor de specialist heeft u een verwijsbrief nodig.",
@@ -651,6 +670,7 @@
    "pos": "noun",
    "article": "de",
    "plural": "uitslagen",
+   "pic": "bar-chart",
    "en": "result",
    "example": {
     "nl": "Wanneer krijg ik de uitslag?",
@@ -680,6 +700,7 @@
     "aux": "hebben",
     "irregular": false
    },
+   "pic": "syringe",
    "en": "to take / have blood taken",
    "example": {
     "nl": "Morgen moet ik bloedprikken.",
@@ -727,6 +748,7 @@
    "pos": "noun",
    "article": "de",
    "plural": "operaties",
+   "pic": "hospital",
    "en": "operation",
    "example": {
     "nl": "Na de operatie mocht ze naar huis.",
@@ -750,6 +772,7 @@
    "pos": "noun",
    "article": "de",
    "plural": "verdovingen",
+   "pic": "sleeping-face",
    "en": "anaesthetic",
    "example": {
     "nl": "U krijgt een plaatselijke verdoving.",
@@ -794,6 +817,7 @@
    "pos": "noun",
    "article": "de",
    "plural": "wonden",
+   "pic": "adhesive-bandage",
    "en": "wound",
    "example": {
     "nl": "Houd de wond droog.",
