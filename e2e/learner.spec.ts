@@ -110,8 +110,13 @@ test('works offline after the first visit (installable app with an offline cache
 
 test('listening along: one press, then it goes on by itself', async ({ page }) => {
   const errors = watchErrors(page);
-  // A voice that says every line in a tenth of a second.
+  // Every line takes a tenth of a second, in the browser's voice and in the recordings.
   await page.addInitScript(() => {
+    HTMLMediaElement.prototype.play = function () {
+      this.dispatchEvent(new Event('playing'));
+      setTimeout(() => this.dispatchEvent(new Event('ended')), 100);
+      return Promise.resolve();
+    };
     const voices = ['nl-NL', 'en-GB'].map((lang) => ({ lang, name: lang, voiceURI: lang, localService: true, default: false }));
     window.SpeechSynthesisUtterance = class { text: string; constructor(t: string) { this.text = t; } } as unknown as typeof SpeechSynthesisUtterance;
     const speak = (u: SpeechSynthesisUtterance) => setTimeout(() => (u.onstart?.({} as SpeechSynthesisEvent), u.onend?.({} as SpeechSynthesisEvent)), 100);
