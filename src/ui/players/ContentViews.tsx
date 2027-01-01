@@ -9,7 +9,7 @@ import { stageAt } from '../cast/act';
 import { useSpeaking } from '../cast/live';
 import { Stage } from '../cast/Stage';
 import { playSound } from '../sound';
-import { Dock } from '../components/Dock';
+import { Continue, Dock } from '../components/Dock';
 import { Dutch, LocalWords } from '../components/Dutch';
 import { PersianNote, Speak } from '../components/bits';
 import { SpeechInput } from '../components/SpeechInput';
@@ -40,9 +40,12 @@ export function Questions({ questions, saved, onKeep, onDone }: { questions: Que
   const [checked, setChecked] = useState(false);
   const q = questions[k]!;
   const ok = picked === q.correct;
-  const check = () => {
-    playSound(ok ? 'right' : 'wrong');
-    if (ok) setRight(right + 1);
+  const pick = (i: number) => {
+    if (checked) return;
+    const good = i === q.correct;
+    playSound(good ? 'right' : 'wrong');
+    setPicked(i);
+    if (good) setRight(right + 1);
     setChecked(true);
   };
   const next = () => {
@@ -56,11 +59,11 @@ export function Questions({ questions, saved, onKeep, onDone }: { questions: Que
     if (checked) return;
     const onKey = (e: KeyboardEvent) => {
       const n = Number(e.key);
-      if (n >= 1 && n <= q.options.length) setPicked(n - 1);
+      if (n >= 1 && n <= q.options.length) pick(n - 1);
     };
     window.addEventListener('keydown', onKey);
     return () => window.removeEventListener('keydown', onKey);
-  }, [checked, q]);
+  });
   return (
     <>
       <div className="play-body stack" key={q.id}>
@@ -70,28 +73,18 @@ export function Questions({ questions, saved, onKeep, onDone }: { questions: Que
         <h2>{q.question}</h2>
         <div className="options numbered" role="radiogroup" aria-label={q.question}>
           {q.options.map((o, i) => (
-            <button type="button" role="radio" key={i} className={`option ${checked ? (i === q.correct ? 'good' : picked === i ? 'bad' : '') : ''}`} aria-checked={picked === i} disabled={checked} onClick={() => setPicked(i)}>
+            <button type="button" role="radio" key={i} className={`option ${checked ? (i === q.correct ? 'good' : picked === i ? 'bad' : '') : ''}`} aria-checked={picked === i} disabled={checked} onClick={() => pick(i)}>
               {o}
             </button>
           ))}
         </div>
       </div>
-      {!checked ? (
-        <Dock
-          actions={
-            <button type="button" className="primary" disabled={picked === null} onClick={check}>
-              Check
-            </button>
-          }
-        />
-      ) : (
+      {checked && (
         <Dock
           tone={ok ? 'good' : 'bad'}
           title={ok ? 'Goed zo!' : 'Not quite.'}
           actions={
-            <button type="button" className="primary" autoFocus onClick={next}>
-              Continue
-            </button>
+            <Continue key={q.id} auto={ok} onPress={next} />
           }
         >
           {!ok && (

@@ -14,6 +14,7 @@ Last updated: 2026-12-21 (all four milestones built; see [READINESS.md](READINES
 - 2026-12-30, the one-hour evening (ADR 0012): blocks on a clock, resume anywhere, lesson parts, half-lit windows, speaking parts, ten minutes for two; no codes in view for accounts.
 - 2026-12-31, flashcards (ADR 0013): new words as cards to swipe, everyday phrases, two more examples a word, stars, small slips accepted, flashcards for two; voices only from ElevenLabs, recorded so far for lessons 1 to 5 only, without the extra examples (docs/AUDIO.md).
 - 2026-12-31, characters (ADR 0014): eight animated stories, lesson conversations acted out, a character beside the flashcards, mouths in step with the voice.
+- 2027-01-01, lighter lessons (ADR 0015): one tap answers a choice, a right answer goes on by itself, lessons have at most 18 varied steps.
 - Waiting on Ali: create the Supabase project (docs/SUPABASE-SETUP.md) and choose hosting (docs/SETUP.md, Cloudflare Pages recommended).
 
 ## How to run
@@ -47,7 +48,7 @@ npm run docs:schemas     # regenerate docs/SCHEMAS.md after changing src/core/ev
 | `e2e/` | Playwright specs; `e2e/fixtures.ts` routes the Supabase URL to the harness so two browser contexts sync for real |
 
 ## Decisions
-`docs/adr/` 0001 to 0014. The ones to read first: event log (0002), sync without sign-in (0003, transport in 0008), adapters and
+`docs/adr/` 0001 to 0015. The ones to read first: event log (0002), sync without sign-in (0003, transport in 0008), adapters and
 model routing (0005), one tab and offline (0007).
 
 ## Things that are easy to get wrong
@@ -60,6 +61,7 @@ model routing (0005), one tab and offline (0007).
 - Answers and reviews are reported once per item even on double clicks (guards in the players); keep that when editing.
 - Word help (`src/learn/glossary.ts`) comes from the course words, their forms and `src/content/coreGlosses.ts`; a word it does not know says so.
 - Where a learner stopped in a lesson (`src/ui/lessonPlace.ts`) is synced for accounts (`src/account/places.ts`); the sound setting stays on that device.
+- `lessonSteps` is the lesson as it is played, `allSteps` the one in the course file. Places in lessons without `v: 2` belong to `allSteps`.
 - The evening's clock is tested with `e2e/evenings.spec.ts` (two evenings; `NIGHTS=14` before a release).
 - The course content is its own build chunk (`vite.config.ts`), so app updates leave it cached.
 - The street is worked out from recorded learning (`src/learn/street.ts`) and never stored, so it needs no sync of its own.

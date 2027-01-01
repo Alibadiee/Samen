@@ -13,10 +13,10 @@ import { FakeRelay } from '../../src/sync/fakeRelay';
 import { AppContext, type AppCtx } from '../../src/ui/context';
 import { MatchGame } from '../../src/ui/players/MatchGame';
 import { Coop } from '../../src/ui/screens/Coop';
-import { lessonSteps } from '../../src/learn/lesson';
+import { allSteps, lessonSteps } from '../../src/learn/lesson';
 import { LessonRunner } from '../../src/ui/screens/LessonRunner';
 import { newEvening, type Evening } from '../../src/learn/evening';
-import { storeEvening } from '../../src/ui/lessonPlace';
+import { savePlace, storeEvening } from '../../src/ui/lessonPlace';
 import { EveningRunner } from '../../src/ui/screens/EveningRunner';
 import { Saved } from '../../src/ui/screens/Saved';
 import { Words } from '../../src/ui/screens/Words';
@@ -167,7 +167,6 @@ describe('lessons', () => {
     fireEvent.click(screen.getByText('Answer questions'));
     qs.forEach((q, k) => {
       fireEvent.click(screen.getAllByRole('radio')[q.correct]!);
-      fireEvent.click(screen.getByText('Check'));
       const cont = screen.getByText('Continue');
       fireEvent.click(cont);
       if (k === qs.length - 1) fireEvent.click(cont); // a double click still records the step once
@@ -301,6 +300,18 @@ describe('coming back to a lesson', () => {
     first.unmount();
     mount(ctx, <LessonRunner unitId={unit.id} lessonId={lesson.id} />);
     expect(screen.getByRole('progressbar').getAttribute('aria-valuenow')).toBe(pct(1));
+  });
+
+  it('a lesson begun when lessons were longer is finished in that form, and keeps its answers', async () => {
+    const { service, learning } = await setup();
+    const p = await service.createProfile('Ali', 'tulip');
+    const long = unit.lessons.find((l) => allSteps(unit, l.id).length > lessonSteps(unit, l.id).length + 10)!;
+    const before = allSteps(unit, long.id);
+    savePlace(p, unit.id, long.id, { step: 20, of: before.length, scores: Array(18).fill(1), again: [], ms: 60_000, at: Date.now() });
+    mount(ctxFor(service, learning, p), <LessonRunner unitId={unit.id} lessonId={long.id} />);
+    expect(screen.getByText(`21 of ${before.length}`)).toBeTruthy();
+    const step = before[20]!;
+    expect(step.kind === 'exercise' && screen.getByText(step.exercise.prompt)).toBeTruthy();
   });
 
   it('asks a wrong answer once more at the end, and lists it', async () => {

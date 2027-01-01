@@ -1,4 +1,5 @@
-import type { ReactNode } from 'react';
+import { useEffect, useRef, useState, type ReactNode } from 'react';
+import { goesOn } from '../goOn';
 
 /** The bar at the bottom of a task: always the same place for the answer, the marking and the way on. */
 export function Dock({ tone, title, actions, children }: { tone?: 'good' | 'bad' | 'warn'; title?: string; actions: ReactNode; children?: ReactNode }) {
@@ -20,5 +21,41 @@ export function Dock({ tone, title, actions, children }: { tone?: 'good' | 'bad'
       )}
       <div className="dock-actions">{actions}</div>
     </div>
+  );
+}
+
+/** How long a right answer stays before the next task comes by itself. */
+const GO_ON_MS = 1100;
+
+/**
+ * The way on after an answer. With `auto` it presses itself after a moment; touching anything else or pressing another key
+ * keeps the screen, so there is always time to look again.
+ */
+export function Continue({ auto = false, onPress }: { auto?: boolean; onPress: () => void }) {
+  const [going, setGoing] = useState(() => auto && goesOn());
+  const button = useRef<HTMLButtonElement>(null);
+  const press = useRef(onPress);
+  useEffect(() => {
+    press.current = onPress;
+  });
+  useEffect(() => {
+    if (!going) return;
+    const t = setTimeout(() => press.current(), GO_ON_MS);
+    const hold = (e: Event) => {
+      if (e.target instanceof Node && button.current?.contains(e.target)) return;
+      setGoing(false);
+    };
+    document.addEventListener('pointerdown', hold, true);
+    document.addEventListener('keydown', hold, true);
+    return () => {
+      clearTimeout(t);
+      document.removeEventListener('pointerdown', hold, true);
+      document.removeEventListener('keydown', hold, true);
+    };
+  }, [going]);
+  return (
+    <button ref={button} type="button" className={`primary${going ? ' going' : ''}`} autoFocus onClick={onPress}>
+      Continue
+    </button>
   );
 }

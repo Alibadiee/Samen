@@ -318,6 +318,10 @@ input.answer.bad { border-color: var(--bad); background: var(--bad-soft); }
 .dock.good { background: var(--good-soft); box-shadow: 0 0 0 100vmax var(--good-soft); animation: rise-in 0.22s ease-out; }
 .dock.bad { background: var(--bad-soft); box-shadow: 0 0 0 100vmax var(--bad-soft); animation: rise-in 0.22s ease-out; }
 .dock.warn { background: var(--warn-soft); box-shadow: 0 0 0 100vmax var(--warn-soft); }
+/* Going on by itself after a right answer: the button fills while it waits. */
+.going { position: relative; overflow: hidden; }
+.going::after { content: ''; position: absolute; inset: 0; background: rgb(255 255 255 / 22%); transform-origin: left; animation: fill 1.1s linear both; pointer-events: none; }
+@keyframes fill { from { transform: scaleX(0); } }
 @keyframes rise-in { from { transform: translateY(40%); opacity: 0; } }
 .dock-said { flex: 1 1 18rem; min-width: 0; max-height: 45vh; overflow-y: auto; }
 .dock-said p, .dock-said ul { margin: 0.25rem 0 0; }
@@ -522,9 +526,9 @@ td, th { padding: 0.4rem 0.5rem; border-bottom: 1px solid var(--line); text-alig
 @keyframes nod { 30% { transform: rotate(-2deg) translateY(1px); } 70% { transform: rotate(2deg) translateY(-1px); } }
 .person .waving { animation: wag 0.55s ease-in-out infinite alternate; }
 @keyframes wag { from { transform: rotate(-16deg); } to { transform: rotate(18deg); } }
-.person.walking .leg { animation: step 0.36s ease-in-out infinite alternate; }
+.person.walking .leg { animation: stride 0.36s ease-in-out infinite alternate; }
 .person.walking .leg.other { animation-direction: alternate-reverse; }
-@keyframes step { from { transform: rotate(-17deg); } to { transform: rotate(17deg); } }
+@keyframes stride { from { transform: rotate(-17deg); } to { transform: rotate(17deg); } }
 .gull.flying .wing { animation: flap 0.24s ease-in-out infinite alternate; }
 @keyframes flap { from { transform: rotate(-8deg); } to { transform: scaleY(0.2) rotate(10deg); } }
 .rain { animation: rain 0.7s linear infinite; }

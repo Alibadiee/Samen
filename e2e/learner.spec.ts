@@ -114,7 +114,6 @@ test('a little story: the characters act it out line by line, then questions and
   await page.getByRole('button', { name: 'Answer questions' }).click();
   for (const a of ['Syrup waffles', 'You take it', 'The gull']) {
     await page.getByRole('radio', { name: a }).click();
-    await page.getByRole('button', { name: 'Check' }).click();
     await page.getByRole('button', { name: 'Continue' }).click();
   }
   await page.getByRole('button', { name: 'All stories' }).click();

@@ -221,16 +221,34 @@ export interface Picked {
   exercise: Exercise;
 }
 
-/** Exercises from the units reached, not answered since `since`: the ones done longest ago first, then new ones. */
+/** Exercises of finished lessons that were left out to keep the lesson short, in course order. */
+function leftOver(units: readonly Unit[], st: ProfileState): Set<string> {
+  const out = new Set<string>();
+  for (const u of units)
+    for (const l of u.lessons)
+      if (st.lessons[lessonKey(u.id, l.id)]) for (const id of l.steps) if (st.exerciseLastWall[`${u.id}/${id}`] === undefined) out.add(`${u.id}/${id}`);
+  return out;
+}
+
+/**
+ * Exercises from the units reached, not answered since `since`. First what finished lessons left out and what was done
+ * longest ago, in turn, then the ones of lessons still to come.
+ */
 export function pickExercises(units: readonly Unit[], st: ProfileState, since: number, want: (e: Exercise) => boolean, max: number): Picked[] {
   const last = (p: Picked) => st.exerciseLastWall[`${p.unitId}/${p.exercise.id}`] ?? Infinity;
-  return opened(units, st)
+  const all = opened(units, st)
     .flatMap((u) => u.exercises.filter(want).map((exercise) => ({ unitId: u.id, exercise })))
     .filter((p) => !(last(p) >= since && last(p) !== Infinity))
     .map((p, i) => ({ p, i, last: last(p) }))
     .sort((a, b) => (a.last === b.last ? a.i - b.i : a.last - b.last))
-    .slice(0, max)
     .map((x) => x.p);
+  const left = leftOver(units, st);
+  const isLeft = (p: Picked) => left.has(`${p.unitId}/${p.exercise.id}`);
+  const fresh = all.filter(isLeft);
+  const rest = all.filter((p) => !isLeft(p));
+  const done = rest.filter((p) => last(p) !== Infinity);
+  const turns = Array.from({ length: Math.max(fresh.length, done.length) }, (_, i) => [fresh[i], done[i]]).flat().filter((p): p is Picked => !!p);
+  return [...turns, ...rest.filter((p) => last(p) === Infinity)].slice(0, max);
 }
 
 export const isSpeaking = (e: Exercise) => e.kind === 'shadowing' || e.kind === 'speakAnswer' || (e.kind === 'dialogueComplete' && e.skill === 'speaking');

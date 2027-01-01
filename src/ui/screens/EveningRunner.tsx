@@ -2,7 +2,7 @@ import { useCallback, useEffect, useRef, useState, type ReactNode } from 'react'
 import { XP } from '../../app/learning';
 import { GRAMMAR_TAGS } from '../../content/taxonomy';
 import { BLOCK_NAMES, blockEnds, blockOf, blocksOf, itemsFor, mustLeave, newEvening, nextBlock, roleId, tenMore, totalMinutes, workFor, type Evening, type Item } from '../../learn/evening';
-import { lessonSteps, STEP_SECONDS } from '../../learn/lesson';
+import { STEP_SECONDS } from '../../learn/lesson';
 import { PHRASE_UNIT } from '../../content/phrases';
 import { lemmaLabel } from '../../content/spoken';
 import { lexemeForCard, lexemeOf } from '../../learn/planner';
@@ -10,7 +10,7 @@ import { parseCardId } from '../../learn/srs';
 import { Lemma } from '../components/Lemma';
 import { Star } from '../components/Star';
 import { useApp } from '../context';
-import { loadEvening, readPlace, storeEvening } from '../lessonPlace';
+import { loadEvening, openLesson, storeEvening } from '../lessonPlace';
 import { Deck } from '../players/Deck';
 import { ExercisePlayer, type ExerciseOutcome } from '../players/ExercisePlayer';
 import { RolePart } from '../players/RolePart';
@@ -122,8 +122,8 @@ export function EveningRunner() {
       if (!alive.current) return;
       const w = kind === 'lesson' || kind === 'more' || kind === 'extra' ? workFor(t, e.lessons.length) : undefined;
       if (w) {
-        const steps = lessonSteps(w.unit, w.lessonId);
-        const first = steps[readPlace(profileId, w.unit.id, w.lessonId, steps.length)?.step ?? 0];
+        const { steps, place } = openLesson(profileId, w.unit, w.lessonId);
+        const first = steps[place?.step ?? 0];
         if (!mustLeave(e, 'part', first ? STEP_SECONDS[first.kind] * 1000 : 0)) return setView({ kind: 'lesson', unitId: w.unit.id, lessonId: w.lessonId, n: lessons.current++ });
       } else {
         const items = itemsFor(kind, t, e);

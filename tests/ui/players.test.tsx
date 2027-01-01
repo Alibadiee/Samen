@@ -1,5 +1,5 @@
 // @vitest-environment jsdom
-import { cleanup, fireEvent, render, screen } from '@testing-library/react';
+import { act, cleanup, fireEvent, render, screen } from '@testing-library/react';
 import { answer } from './answer';
 import type { ReactNode } from 'react';
 import { OfflineLlm, type LlmAdapter } from '../../src/adapters/llm';
@@ -7,6 +7,7 @@ import { NoStt, SilentTts } from '../../src/adapters/speech';
 import { UNITS } from '../../src/content/load';
 import type { Exercise } from '../../src/content/schema';
 import { AppContext, type AppCtx } from '../../src/ui/context';
+import { setGoesOn } from '../../src/ui/goOn';
 import { ExercisePlayer, type ExerciseOutcome } from '../../src/ui/players/ExercisePlayer';
 import { WordCard } from '../../src/ui/players/WordCard';
 
@@ -68,6 +69,43 @@ describe('ExercisePlayer', () => {
     fireEvent.click(screen.getByText('I was right'));
     fireEvent.click(screen.getByText('Continue'));
     expect(done.mock.calls[0]![0]).toMatchObject({ correct: true, evaluator: 'self' });
+  });
+
+  describe('going on by itself', () => {
+    afterEach(() => vi.useRealTimers());
+    const e = first('multipleChoice');
+    const tap = (i: number) => {
+      vi.useFakeTimers();
+      const done = vi.fn();
+      wrap(<ExercisePlayer exercise={e} onDone={done} />);
+      fireEvent.click(screen.getAllByRole('radio')[i]!);
+      return done;
+    };
+
+    it('one tap answers, and a right answer leads on once', () => {
+      const done = tap(e.correct);
+      expect(screen.getByText('Goed zo!')).toBeTruthy();
+      expect(done).not.toHaveBeenCalled();
+      act(() => void vi.advanceTimersByTime(5000));
+      expect(done).toHaveBeenCalledOnce();
+    });
+
+    it('a wrong answer waits, and so does a right one once the screen is touched or the setting is off', () => {
+      const wrong = tap((e.correct + 1) % e.options.length);
+      act(() => void vi.advanceTimersByTime(5000));
+      expect(wrong).not.toHaveBeenCalled();
+      cleanup();
+      const held = tap(e.correct);
+      fireEvent.pointerDown(screen.getByText(e.question));
+      act(() => void vi.advanceTimersByTime(5000));
+      expect(held).not.toHaveBeenCalled();
+      cleanup();
+      setGoesOn(false);
+      const off = tap(e.correct);
+      act(() => void vi.advanceTimersByTime(5000));
+      expect(off).not.toHaveBeenCalled();
+      setGoesOn(true);
+    });
   });
 
   it('test mode gives no feedback and no hint, and "I don’t know" scores zero', () => {

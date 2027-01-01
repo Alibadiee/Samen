@@ -3,7 +3,7 @@ import type { LexemeEntry } from '../../content/schema';
 import { lemmaLabel } from '../../content/spoken';
 import { checkAnswer, goodEnough, retryHint, type CheckResult } from '../../learn/checker';
 import { gradeFromResult, produceAnswers, type CardDirection } from '../../learn/srs';
-import { Dock } from '../components/Dock';
+import { Continue, Dock } from '../components/Dock';
 import { Dutch } from '../components/Dutch';
 import { Lemma } from '../components/Lemma';
 import { playSound } from '../sound';
@@ -220,9 +220,7 @@ export function WordCard({ id, lexeme: l, direction, onRated }: { /** Card id wi
                   I was right
                 </button>
               )}
-              <button type="button" className="primary" autoFocus onClick={go}>
-                Continue
-              </button>
+              <Continue auto={ok && !tried && !result.slip && result.verdict === 'correct'} onPress={go} />
             </>
           }
         >

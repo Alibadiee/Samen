@@ -1,4 +1,6 @@
+import type { Unit } from '../content/schema';
 import { readEvening, type Evening } from '../learn/evening';
+import { allSteps, lessonSteps, type Step } from '../learn/lesson';
 
 /** XP an evening still owes, taken out of it: when the phone was locked or closed in the middle, or on another day. */
 export function takeOwed(profileId: string): number {
@@ -14,6 +16,8 @@ export function takeOwed(profileId: string): number {
 
 /** Where a learner stopped in a lesson, until it is finished. Signed in, it follows them to other devices (src/account/places.ts). */
 export interface LessonPlace {
+  /** 2: in the steps of `lessonSteps`. Without it, in the longer lessons from before 2027 (`allSteps`). */
+  v?: 2;
   step: number;
   of: number;
   scores: number[];
@@ -66,6 +70,16 @@ export function readPlace(profileId: string, unitId: string, lessonId: string, o
   } catch {
     return null;
   }
+}
+
+/** The steps of a lesson with the place in them. A lesson begun in its older, longer form is finished in that form. */
+export function openLesson(profileId: string, unit: Unit, lessonId: string): { steps: Step[]; place: LessonPlace | null; v?: 2 } {
+  const now = lessonSteps(unit, lessonId);
+  const place = readPlace(profileId, unit.id, lessonId, now.length);
+  if (place?.v === 2) return { steps: now, place, v: 2 };
+  const before = allSteps(unit, lessonId);
+  const older = readPlace(profileId, unit.id, lessonId, before.length);
+  return older && !older.v ? { steps: before, place: older } : { steps: now, place: null, v: 2 };
 }
 
 export function savePlace(profileId: string, unitId: string, lessonId: string, place: LessonPlace | null) {
