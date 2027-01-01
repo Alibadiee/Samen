@@ -4,8 +4,8 @@ Samen plays recordings that ship with the app (`public/audio`), made once with E
 audio, with no key and no waiting. Lines without a recording, such as free conversation with Claude, use the voice chosen in
 Settings, or the best Dutch voice the browser has.
 
-Recorded so far (2027-01-01): the everyday phrases, the little
-stories and units 1 to 18, which is the first 126 lessons. Units 1 to 4 are in `v4`, the rest in `turbo`. What is not recorded uses the browser voice. Microsoft Edge offers natural online voices; Chrome usually has only older ones.
+Recorded (2027-01-01): everything the app says by itself, which is the whole course, the phrases, the stories, the talks, the
+book and the sentence gym. Units 1 to 4 are in `v4`, the rest in `turbo`. New text uses the browser voice until it is recorded. Microsoft Edge offers natural online voices; Chrome usually has only older ones.
 
 ## What it costs
 Pay as you go, $5 minimum top-up, credits last 12 months, prices without tax (seen 2026-12-31). Once recorded, playing

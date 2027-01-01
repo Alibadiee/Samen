@@ -12,7 +12,7 @@ Last updated: 2026-12-21 (all four milestones built; see [READINESS.md](READINES
 - 2026-12-26, accounts (docs/ACCOUNTS.md, ADR 0010 and 0011): usernames and passwords, managing accounts, private storage per person, moving older progress, friends,
   partners, games without codes. Off until the two public build values are set.
 - 2026-12-30, the one-hour evening (ADR 0012): blocks on a clock, resume anywhere, lesson parts, half-lit windows, speaking parts, ten minutes for two; no codes in view for accounts.
-- 2026-12-31, flashcards (ADR 0013): new words as cards to swipe, everyday phrases, two more examples a word, stars, small slips accepted, flashcards for two; voices only from ElevenLabs, recorded so far for the phrases, the stories and units 1 to 18 (docs/AUDIO.md).
+- 2026-12-31, flashcards (ADR 0013): new words as cards to swipe, everyday phrases, two more examples a word, stars, small slips accepted, flashcards for two; voices only from ElevenLabs, all recorded on 2027-01-01 (docs/AUDIO.md).
 - 2026-12-31, characters (ADR 0014): eight animated stories, lesson conversations acted out, a character beside the flashcards, mouths in step with the voice.
 - 2027-01-01, lighter lessons (ADR 0015): one tap answers a choice, a right answer goes on by itself, lessons have at most 18 varied steps.
 - 2027-01-01, pictures and reactions (ADR 0016): most words have a picture (`pic`, files in `public/pics`), a character reacts to answers, and right answers in a row are counted through the evening.
