@@ -4,6 +4,7 @@ import { LexemeEntry, Unit, type Exercise } from './schema';
 import { GULL, Item, StoryFile } from './stories';
 import { Book, BOOK_NAMES } from './book';
 import { allAnswers, answersOf, LadderFile, plain } from './gym';
+import { RealFile } from './real';
 import { SoundFile } from './sounds';
 import { TalkFile } from './talks';
 import { tokenize } from './text';
@@ -282,6 +283,14 @@ export function validateLadders(raw: unknown, dictionary?: Set<string>): Content
 export function validateSounds(raw: unknown): ContentIssue[] {
   const parsed = SoundFile.safeParse(raw);
   return parsed.success ? [] : parsed.error.issues.slice(0, 50).map((i) => ({ unitId: 'sounds', severity: 'error', where: i.path.join('.'), message: i.message }));
+}
+
+/** Spoken Dutch: shape, and no option twice. */
+export function validateReal(raw: unknown): ContentIssue[] {
+  const parsed = RealFile.safeParse(raw);
+  const issue = (where: string, message: string): ContentIssue => ({ unitId: 'real', severity: 'error', where, message });
+  if (!parsed.success) return parsed.error.issues.slice(0, 50).map((i) => issue(i.path.join('.'), i.message));
+  return parsed.data.flatMap((r) => r.lines.filter((l) => new Set([l.en, ...l.wrong]).size < 3).map((l) => issue(r.id, `"${l.nl}" has the same meaning twice`)));
 }
 
 /** The book: its shape and its spelling. */

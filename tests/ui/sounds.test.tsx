@@ -4,7 +4,8 @@ import { OfflineLlm } from '../../src/adapters/llm';
 import { NoStt, type TtsAdapter } from '../../src/adapters/speech';
 import { bare, SOUNDS, toSay } from '../../src/content/sounds';
 import { AppContext, type AppCtx } from '../../src/ui/context';
-import { SoundPlayer } from '../../src/ui/players/SoundPlayer';
+import { REAL } from '../../src/content/real';
+import { EarsPlayer } from '../../src/ui/players/EarsPlayer';
 
 beforeEach(() => vi.useFakeTimers());
 afterEach(() => {
@@ -22,7 +23,7 @@ describe('a hard sound', () => {
     const s = SOUNDS[0]!;
     render(
       <AppContext.Provider value={ctx}>
-        <SoundPlayer sound={s} onClose={vi.fn()} onDone={onDone} />
+        <EarsPlayer lesson={s} onClose={vi.fn()} onDone={onDone} />
       </AppContext.Provider>,
     );
     expect(screen.getByText(s.fa)).toBeTruthy();
@@ -38,10 +39,37 @@ describe('a hard sound', () => {
     fireEvent.click(screen.getByText('Say them with me'));
     await act(() => vi.advanceTimersByTimeAsync(1000));
     expect(screen.getByText('Your turn')).toBeTruthy();
-    await act(() => vi.advanceTimersByTimeAsync(15_000));
+    await act(() => vi.advanceTimersByTimeAsync(20_000));
     expect(said).toEqual(toSay(s).map(bare));
     fireEvent.click(screen.getByText('Finish'));
     expect(learning.attempt).toHaveBeenCalledExactlyOnceWith('p1', expect.objectContaining({ unitId: 'sounds', score: 7 / 8 }));
     expect(onDone).toHaveBeenCalledOnce();
+  });
+
+  it('real Dutch is understood by ear first, and only then seen', async () => {
+    const said: string[] = [];
+    const tts: TtsAdapter = { name: 'webspeech', available: () => true, speak: (t: string) => (said.push(t), Promise.resolve()), stop: () => {} };
+    const learning = { attempt: vi.fn(() => Promise.resolve()), awardXp: vi.fn(() => Promise.resolve()) };
+    const ctx = { adapters: { llm: new OfflineLlm(), tts, stt: new NoStt() }, learning, profileId: 'p1', showPersian: true, go: vi.fn() } as unknown as AppCtx;
+    const onDone = vi.fn();
+    const r = REAL[0]!;
+    const view = render(
+      <AppContext.Provider value={ctx}>
+        <EarsPlayer lesson={r} inEvening onClose={vi.fn()} onDone={onDone} />
+      </AppContext.Provider>,
+    );
+    fireEvent.click(screen.getByText('Start'));
+    for (let i = 0; i < 6; i++) {
+      const line = r.lines.find((l) => bare(l.nl) === said.at(-1))!;
+      expect(view.container.textContent).not.toContain(bare(line.nl));
+      fireEvent.click(screen.getByText(line.en));
+      expect(view.container.textContent).toContain(bare(line.nl));
+      expect(screen.getByText(line.full)).toBeTruthy();
+      fireEvent.click(screen.getByText('Continue'));
+    }
+    fireEvent.click(screen.getByText('Carry on'));
+    expect(learning.attempt).toHaveBeenCalledExactlyOnceWith('p1', expect.objectContaining({ unitId: 'sounds', score: 1, exercise: { id: r.id, skill: 'listening', tags: [] } }));
+    expect(learning.awardXp).not.toHaveBeenCalled();
+    expect(onDone).toHaveBeenCalledWith(10);
   });
 });

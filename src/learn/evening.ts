@@ -9,7 +9,7 @@ import { strengthOf } from './strength';
 import { TALKS, type Talk } from '../content/talks';
 import { ladderFor } from './gym';
 import { OWN_UNIT, ownId } from './ownWords';
-import { soundFor } from './sounds';
+import { earsFor } from './sounds';
 import { TALK_UNIT, talkFor } from './talk';
 
 /**
@@ -440,7 +440,7 @@ export type Item =
   | { kind: 'talk'; talkId: string }
   /** One sentence built up step by step. */
   | { kind: 'gym'; ladderId: string }
-  /** One sound that is hard for Persian speakers. */
+  /** For the ears: a hard sound, or Dutch as people really say it. */
   | { kind: 'sound'; soundId: string };
 
 /** Usual time with one new flashcard: read it, hear it, turn it over, look at the examples. */
@@ -500,7 +500,7 @@ export function itemsFor(kind: BlockKind, t: Tonight, e: Pick<Evening, 'misses'>
       return t.waiting > BACKLOG ? t.due.map(cardItem) : [...learnItems(t), ...t.due.map(cardItem)];
     case 'speak': {
       const first = conversationFor(t);
-      const sound = (e.minutes ?? LONG_FROM) >= LONG_FROM ? soundFor(t.st, t.dayStart) : undefined;
+      const sound = (e.minutes ?? LONG_FROM) >= LONG_FROM ? earsFor(t.st, opened(t.units, t.st).at(-1)?.level ?? 'A1.2', t.dayStart) : undefined;
       const of = (want: (x: Exercise) => boolean, max: number) => pickExercises(t.units, t.st, t.dayStart, want, max).map((p): Item => ({ kind: 'exercise', ...p }));
       return [...(sound ? [{ kind: 'sound', soundId: sound.id } as Item] : []), ...(first ? [first] : []), ...of(isSpeaking, 12), ...of(isListening, 12)];
     }
