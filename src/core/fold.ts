@@ -175,9 +175,12 @@ export function foldProfile(profileId: string, allEvents: SamenEvent[], upToHlc?
         break;
       }
       case 'attempt': {
-        const s = state.attemptsBySkill[e.payload.skill];
-        s.count++;
-        s.scoreSum += e.payload.score;
+        // A mission outside is ticked off by the learner: it says nothing of a score.
+        if (!e.payload.exerciseId.startsWith('mission/')) {
+          const s = state.attemptsBySkill[e.payload.skill];
+          s.count++;
+          s.scoreSum += e.payload.score;
+        }
         for (const t of e.payload.errorTags) state.errorTagCounts[t] = (state.errorTagCounts[t] ?? 0) + 1;
         state.exerciseLastWall[e.payload.exerciseId] = wall;
         for (const t of new Set([...(e.payload.tags ?? []), ...e.payload.errorTags])) {

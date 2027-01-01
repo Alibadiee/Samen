@@ -447,7 +447,10 @@ export type Item =
 export const CARD_SECONDS = 20;
 
 /** Usual time for one task, for planning only. */
-export const itemSeconds = (i: Item, review = 12) => (i.kind === 'card' ? review : i.kind === 'deck' ? CARD_SECONDS * i.words.length : i.kind === 'recall' ? 10 : i.kind === 'match' ? 30 : i.kind === 'gym' ? 110 : i.kind === 'sound' ? 90 : i.kind === 'role' || i.kind === 'talk' ? 200 : 35);
+export const itemSeconds = (i: Item, review = 12) => (i.kind === 'card' ? review : i.kind === 'deck' ? CARD_SECONDS * i.words.length : i.kind === 'recall' ? 10 : i.kind === 'match' ? 30 : i.kind === 'gym' ? 150 : i.kind === 'sound' ? 90 : i.kind === 'role' || i.kind === 'talk' ? 200 : 35);
+
+/** Whether a long task can still be finished in the evening: a conversation or a ladder is not begun in the last minutes. */
+export const fits = (i: Item, e: Evening) => itemSeconds(i) <= 60 || e.ms + itemSeconds(i) * 1000 <= practiceEnds(e);
 
 /** Id of "say a part" of a unit's conversation, as it is recorded. */
 export const roleId = (unit: Unit) => `${unit.dialogue.id}-role`;
@@ -507,10 +510,10 @@ export function itemsFor(kind: BlockKind, t: Tonight, e: Pick<Evening, 'misses'>
     case 'fix': {
       const fixes = fixesFor(t.units, t.st, e.misses, t.dayStart).map((p): Item => ({ kind: 'exercise', ...p }));
       const ladder = (e.minutes ?? LONG_FROM) >= QUICK_BELOW ? ladderFor(t.st, opened(t.units, t.st).at(-1)?.level ?? 'A1.2', t.weak, t.dayStart) : undefined;
+      const gym: Item[] = ladder ? [{ kind: 'gym', ladderId: ladder.id }] : [];
+      // First in a long evening, while there is time for it. A short one has two minutes here: those are for tonight's mistakes.
       return [
-        ...fixes.slice(0, 2),
-        ...(ladder ? [{ kind: 'gym', ladderId: ladder.id } as Item] : []),
-        ...fixes.slice(2),
+        ...((e.minutes ?? LONG_FROM) >= LONG_FROM ? [...gym, ...fixes] : [...fixes, ...gym]),
         ...t.weak.flatMap((tag) => pickExercises(t.units, t.st, t.dayStart, (x) => x.kind !== 'shadowing' && x.tags.includes(tag), 4).map((p): Item => ({ kind: 'exercise', ...p, tag }))),
       ];
     }
