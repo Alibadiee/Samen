@@ -3,6 +3,7 @@ import { z } from 'zod';
 import { LexemeEntry, Unit, type Exercise } from './schema';
 import { GULL, Item, StoryFile } from './stories';
 import { Book, BOOK_NAMES } from './book';
+import { allAnswers, answersOf, LadderFile, plain } from './gym';
 import { TalkFile } from './talks';
 import { tokenize } from './text';
 
@@ -258,6 +259,22 @@ export function validateStories(raw: unknown, dictionary?: Set<string>): Content
     for (const q of s.questions) if (q.correct >= q.options.length) issues.push(issue('error', `${s.id} ${q.id}`, 'correct is out of range'));
   }
   return issues;
+}
+
+/** The sentence ladders: shape and spelling. */
+export function validateLadders(raw: unknown, dictionary?: Set<string>): ContentIssue[] {
+  const parsed = LadderFile.safeParse(raw);
+  const issue = (severity: ContentIssue['severity'], where: string, message: string): ContentIssue => ({ unitId: 'gym', severity, where, message });
+  if (!parsed.success) return parsed.error.issues.slice(0, 50).map((i) => issue('error', i.path.join('.'), i.message));
+  const names = new Set(['amsterdam', 'utrecht', 'spanje']);
+  return parsed.data.flatMap((l, i) => [
+    ...(parsed.data.findIndex((x) => x.id === l.id) !== i ? [issue('error', l.id, 'is listed twice')] : []),
+    ...l.steps.flatMap((s) => [
+      ...(new Set(allAnswers(s).map((a) => a.toLowerCase())).size !== allAnswers(s).length ? [issue('error', l.id, `"${plain(s.nl)}" has the same answer twice`)] : []),
+      ...(answersOf(s)[0] !== plain(s.nl) ? [issue('error', l.id, `"${plain(s.nl)}" does not do what "${s.cue}" asks`)] : []),
+      ...[...new Set(allAnswers(s).flatMap(tokenize))].filter((w) => dictionary && !dictionary.has(w) && !names.has(w) && !/['-]/.test(w)).map((w) => issue('warning', l.id, `"${w}" is not in the OpenTaal word list (typo?)`)),
+    ]),
+  ]);
 }
 
 /** The book: its shape and its spelling. */

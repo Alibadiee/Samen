@@ -1,0 +1,1241 @@
+[
+ {
+  "id": "thuis-werken",
+  "level": "A1.2",
+  "title": "Vandaag thuis",
+  "titleEn": "Working from home today",
+  "tags": [
+   "v2",
+   "inversion",
+   "modalInf"
+  ],
+  "steps": [
+   {
+    "en": "I work.",
+    "nl": "Ik *werk*.",
+    "rule": "The verb comes second."
+   },
+   {
+    "en": "I work at home.",
+    "nl": "Ik *werk* thuis."
+   },
+   {
+    "en": "I work at home today.",
+    "nl": "Ik *werk* vandaag thuis.",
+    "also": [
+     "Vandaag werk ik thuis"
+    ],
+    "rule": "First when, then where."
+   },
+   {
+    "en": "Today I work at home.",
+    "nl": "Vandaag *werk* ik thuis.",
+    "also": [
+     "Ik werk vandaag thuis"
+    ],
+    "rule": "Today comes first, so the verb stays second and ik moves behind it.",
+    "cue": "Start with vandaag"
+   },
+   {
+    "en": "I want to work at home today.",
+    "nl": "Ik *wil* vandaag thuis *werken*.",
+    "also": [
+     "Vandaag wil ik thuis werken"
+    ],
+    "rule": "Two verbs: one second, the other at the very end."
+   },
+   {
+    "en": "Today I want to work at home.",
+    "nl": "Vandaag *wil* ik thuis *werken*.",
+    "also": [
+     "Ik wil vandaag thuis werken"
+    ],
+    "rule": "The same again: willen second, werken last.",
+    "cue": "Start with vandaag"
+   }
+  ]
+ },
+ {
+  "id": "koffie-drinken",
+  "level": "A1.2",
+  "title": "Koffie zonder suiker",
+  "titleEn": "Coffee without sugar",
+  "tags": [
+   "v2",
+   "questions",
+   "nietGeen"
+  ],
+  "steps": [
+   {
+    "en": "You drink coffee.",
+    "nl": "Je *drinkt* koffie.",
+    "also": [
+     "Jij drinkt koffie"
+    ],
+    "rule": "After je the verb gets a -t."
+   },
+   {
+    "en": "Do you drink coffee?",
+    "nl": "*Drink* je koffie?",
+    "also": [
+     "Drink jij koffie"
+    ],
+    "rule": "In a question the verb comes first, and before je it loses its -t."
+   },
+   {
+    "en": "What do you drink?",
+    "nl": "Wat *drink* je?",
+    "also": [
+     "Wat drink jij"
+    ],
+    "rule": "Question word first, then the verb. No word for “do”."
+   },
+   {
+    "en": "What do you drink in the morning?",
+    "nl": "Wat *drink* je 's ochtends?",
+    "also": [
+     "Wat drink jij 's ochtends",
+     "Wat drink je in de ochtend",
+     "Wat drink jij in de ochtend"
+    ]
+   },
+   {
+    "en": "I don’t drink coffee.",
+    "nl": "Ik *drink* geen koffie.",
+    "rule": "Not with a thing: geen."
+   },
+   {
+    "en": "I don’t want to drink coffee today.",
+    "nl": "Ik *wil* vandaag geen koffie *drinken*.",
+    "also": [
+     "Vandaag wil ik geen koffie drinken"
+    ],
+    "rule": "Willen second, drinken at the end."
+   }
+  ]
+ },
+ {
+  "id": "opstaan",
+  "level": "A1.2",
+  "title": "Vroeg opstaan",
+  "titleEn": "Getting up early",
+  "tags": [
+   "separable",
+   "inversion"
+  ],
+  "steps": [
+   {
+    "en": "I get up.",
+    "nl": "Ik *sta* *op*.",
+    "rule": "Opstaan splits in two."
+   },
+   {
+    "en": "I get up at seven.",
+    "nl": "Ik *sta* om zeven uur *op*.",
+    "also": [
+     "Om zeven uur sta ik op"
+    ],
+    "rule": "The little word op waits at the end."
+   },
+   {
+    "en": "I always get up at seven.",
+    "nl": "Ik *sta* altijd om zeven uur *op*.",
+    "also": [
+     "Om zeven uur sta ik altijd op"
+    ]
+   },
+   {
+    "en": "Tomorrow I get up at six.",
+    "nl": "Morgen *sta* ik om zes uur *op*.",
+    "also": [
+     "Ik sta morgen om zes uur op"
+    ],
+    "rule": "Morgen first, verb second, op last.",
+    "cue": "Start with morgen"
+   },
+   {
+    "en": "Tomorrow I have to get up at six.",
+    "nl": "Morgen *moet* ik om zes uur *opstaan*.",
+    "also": [
+     "Ik moet morgen om zes uur opstaan"
+    ],
+    "rule": "At the end of the sentence opstaan is one word again.",
+    "cue": "Start with morgen"
+   },
+   {
+    "en": "Do you have to get up early tomorrow?",
+    "nl": "*Moet* je morgen vroeg *opstaan*?",
+    "also": [
+     "Moet jij morgen vroeg opstaan"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "boodschappen",
+  "level": "A1.2",
+  "title": "Naar de markt",
+  "titleEn": "To the market",
+  "tags": [
+   "v2",
+   "inversion",
+   "gaanFuture"
+  ],
+  "steps": [
+   {
+    "en": "We go to the market.",
+    "nl": "We *gaan* naar de markt.",
+    "also": [
+     "Wij gaan naar de markt"
+    ]
+   },
+   {
+    "en": "On Saturday we go to the market.",
+    "nl": "Zaterdag *gaan* we naar de markt.",
+    "also": [
+     "Zaterdag gaan wij naar de markt",
+     "Op zaterdag gaan we naar de markt",
+     "We gaan zaterdag naar de markt",
+     "We gaan op zaterdag naar de markt"
+    ],
+    "rule": "The day first, then the verb.",
+    "cue": "Start with zaterdag"
+   },
+   {
+    "en": "On Saturday we go to the market by bike.",
+    "nl": "Zaterdag *gaan* we met de fiets naar de markt.",
+    "also": [
+     "Zaterdag gaan we op de fiets naar de markt",
+     "Op zaterdag gaan we met de fiets naar de markt",
+     "We gaan zaterdag met de fiets naar de markt"
+    ],
+    "rule": "When, how, where: in that order.",
+    "cue": "Start with zaterdag"
+   },
+   {
+    "en": "We are going to buy cheese.",
+    "nl": "We *gaan* kaas *kopen*.",
+    "also": [
+     "Wij gaan kaas kopen"
+    ],
+    "rule": "Gaan with a second verb is about the future."
+   },
+   {
+    "en": "On Saturday we are going to buy cheese at the market.",
+    "nl": "Zaterdag *gaan* we op de markt kaas *kopen*.",
+    "also": [
+     "Zaterdag gaan we kaas kopen op de markt",
+     "Op zaterdag gaan we op de markt kaas kopen",
+     "We gaan zaterdag op de markt kaas kopen",
+     "We gaan zaterdag kaas kopen op de markt"
+    ],
+    "cue": "Start with zaterdag"
+   },
+   {
+    "en": "Are we going to buy cheese on Saturday?",
+    "nl": "*Gaan* we zaterdag kaas *kopen*?",
+    "also": [
+     "Gaan wij zaterdag kaas kopen",
+     "Gaan we op zaterdag kaas kopen"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "niet",
+  "level": "A1.2",
+  "title": "Nee, niet vandaag",
+  "titleEn": "No, not today",
+  "tags": [
+   "nietGeen",
+   "negationPosition"
+  ],
+  "steps": [
+   {
+    "en": "I work.",
+    "nl": "Ik *werk*."
+   },
+   {
+    "en": "I don’t work.",
+    "nl": "Ik *werk* niet.",
+    "rule": "Niet often stands at the end."
+   },
+   {
+    "en": "I don’t work today.",
+    "nl": "Ik *werk* vandaag niet.",
+    "also": [
+     "Vandaag werk ik niet"
+    ]
+   },
+   {
+    "en": "I don’t work in Utrecht.",
+    "nl": "Ik *werk* niet in Utrecht.",
+    "rule": "Before a place with in, op or naar: niet comes first."
+   },
+   {
+    "en": "I don’t have a car.",
+    "nl": "Ik *heb* geen auto.",
+    "rule": "Not a … is geen."
+   },
+   {
+    "en": "I don’t want to work today.",
+    "nl": "Ik *wil* vandaag niet *werken*.",
+    "also": [
+     "Vandaag wil ik niet werken"
+    ],
+    "rule": "Niet stands just before the last verb."
+   }
+  ]
+ },
+ {
+  "id": "hij-werkt",
+  "level": "A1.2",
+  "title": "Hij en zij",
+  "titleEn": "He and she",
+  "tags": [
+   "presentTense",
+   "questions"
+  ],
+  "steps": [
+   {
+    "en": "She lives in Utrecht.",
+    "nl": "Ze *woont* in Utrecht.",
+    "also": [
+     "Zij woont in Utrecht",
+     "In Utrecht woont ze"
+    ],
+    "rule": "Hij and zij: verb with -t."
+   },
+   {
+    "en": "He works in Amsterdam.",
+    "nl": "Hij *werkt* in Amsterdam.",
+    "also": [
+     "In Amsterdam werkt hij"
+    ]
+   },
+   {
+    "en": "She lives in Utrecht, but he works in Amsterdam.",
+    "nl": "Ze *woont* in Utrecht, maar hij *werkt* in Amsterdam.",
+    "also": [
+     "Zij woont in Utrecht, maar hij werkt in Amsterdam"
+    ],
+    "rule": "After maar everything stays as it was."
+   },
+   {
+    "en": "Where does she work?",
+    "nl": "Waar *werkt* ze?",
+    "also": [
+     "Waar werkt zij"
+    ]
+   },
+   {
+    "en": "Does he work on Saturday?",
+    "nl": "*Werkt* hij op zaterdag?",
+    "also": [
+     "Werkt hij zaterdag"
+    ]
+   },
+   {
+    "en": "Why doesn’t he work on Saturday?",
+    "nl": "Waarom *werkt* hij niet op zaterdag?",
+    "also": [
+     "Waarom werkt hij op zaterdag niet",
+     "Waarom werkt hij zaterdag niet"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "gekookt",
+  "level": "A2.1",
+  "title": "Gisteren gekookt",
+  "titleEn": "Cooked yesterday",
+  "tags": [
+   "perfectHebben",
+   "participle",
+   "inversion"
+  ],
+  "steps": [
+   {
+    "en": "I cook.",
+    "nl": "Ik *kook*."
+   },
+   {
+    "en": "I cooked.",
+    "nl": "Ik *heb* *gekookt*.",
+    "rule": "The past in a conversation: hebben plus ge-…-t."
+   },
+   {
+    "en": "I cooked yesterday.",
+    "nl": "Ik *heb* gisteren *gekookt*.",
+    "also": [
+     "Gisteren heb ik gekookt"
+    ],
+    "rule": "Heb second, gekookt at the end."
+   },
+   {
+    "en": "Yesterday I cooked for my family.",
+    "nl": "Gisteren *heb* ik voor mijn familie *gekookt*.",
+    "also": [
+     "Ik heb gisteren voor mijn familie gekookt",
+     "Gisteren heb ik gekookt voor mijn familie"
+    ],
+    "cue": "Start with gisteren"
+   },
+   {
+    "en": "Did you cook yesterday?",
+    "nl": "*Heb* je gisteren *gekookt*?",
+    "also": [
+     "Heb jij gisteren gekookt"
+    ]
+   },
+   {
+    "en": "No, I didn’t cook yesterday.",
+    "nl": "Nee, ik *heb* gisteren niet *gekookt*.",
+    "also": [
+     "Nee, gisteren heb ik niet gekookt"
+    ],
+    "rule": "Niet just before the last verb, as always."
+   }
+  ]
+ },
+ {
+  "id": "geweest",
+  "level": "A2.1",
+  "title": "Naar het strand",
+  "titleEn": "To the beach",
+  "tags": [
+   "perfectZijn",
+   "perfectHebben",
+   "inversion"
+  ],
+  "steps": [
+   {
+    "en": "We went to the beach.",
+    "nl": "We *zijn* naar het strand *gegaan*.",
+    "also": [
+     "Wij zijn naar het strand gegaan",
+     "We zijn naar het strand geweest"
+    ],
+    "rule": "From here to there: zijn, not hebben."
+   },
+   {
+    "en": "Last week we went to the beach.",
+    "nl": "Vorige week *zijn* we naar het strand *gegaan*.",
+    "also": [
+     "We zijn vorige week naar het strand gegaan",
+     "Vorige week zijn we naar het strand geweest"
+    ],
+    "cue": "Start with vorige week"
+   },
+   {
+    "en": "We walked there.",
+    "nl": "We *hebben* daar *gewandeld*.",
+    "also": [
+     "Daar hebben we gewandeld",
+     "Wij hebben daar gewandeld"
+    ],
+    "rule": "No goal, just doing something: hebben."
+   },
+   {
+    "en": "Then we took the train home.",
+    "nl": "Daarna *hebben* we de trein naar huis *genomen*.",
+    "also": [
+     "Daarna hebben wij de trein naar huis genomen",
+     "We hebben daarna de trein naar huis genomen"
+    ],
+    "cue": "Start with daarna"
+   },
+   {
+    "en": "We came home late.",
+    "nl": "We *zijn* laat *thuisgekomen*.",
+    "also": [
+     "Wij zijn laat thuisgekomen"
+    ],
+    "rule": "Thuis and gekomen become one word."
+   },
+   {
+    "en": "What time did you come home?",
+    "nl": "Hoe laat *ben* je *thuisgekomen*?",
+    "also": [
+     "Hoe laat ben jij thuisgekomen",
+     "Hoe laat zijn jullie thuisgekomen"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "afspraak",
+  "level": "A2.1",
+  "title": "Een afspraak maken",
+  "titleEn": "Making an appointment",
+  "tags": [
+   "modalInf",
+   "politeRegister",
+   "questions"
+  ],
+  "steps": [
+   {
+    "en": "I want to make an appointment.",
+    "nl": "Ik *wil* een afspraak *maken*."
+   },
+   {
+    "en": "I would like to make an appointment.",
+    "nl": "Ik *wil* graag een afspraak *maken*.",
+    "also": [
+     "Ik zou graag een afspraak willen maken",
+     "Ik zou graag een afspraak maken"
+    ],
+    "rule": "One little word, graag, makes it polite."
+   },
+   {
+    "en": "Can I make an appointment for tomorrow?",
+    "nl": "*Kan* ik een afspraak voor morgen *maken*?",
+    "also": [
+     "Kan ik een afspraak maken voor morgen",
+     "Kan ik voor morgen een afspraak maken",
+     "Mag ik een afspraak voor morgen maken"
+    ]
+   },
+   {
+    "en": "Can you call me back tomorrow?",
+    "nl": "*Kunt* u mij morgen *terugbellen*?",
+    "also": [
+     "Kunt u me morgen terugbellen",
+     "Kan u mij morgen terugbellen",
+     "Kun je me morgen terugbellen",
+     "Kun je mij morgen terugbellen"
+    ],
+    "rule": "Terugbellen stays together at the end.",
+    "cue": "Use u"
+   },
+   {
+    "en": "I can’t come tomorrow.",
+    "nl": "Ik *kan* morgen niet *komen*.",
+    "also": [
+     "Morgen kan ik niet komen"
+    ]
+   },
+   {
+    "en": "Unfortunately I can’t come tomorrow.",
+    "nl": "Helaas *kan* ik morgen niet *komen*.",
+    "also": [
+     "Ik kan morgen helaas niet komen",
+     "Ik kan helaas morgen niet komen"
+    ],
+    "rule": "Helaas first, and the verb is still second.",
+    "cue": "Start with helaas"
+   }
+  ]
+ },
+ {
+  "id": "omdat-ziek",
+  "level": "A2.1",
+  "title": "Omdat ik moe ben",
+  "titleEn": "Because I am tired",
+  "tags": [
+   "omdatWant",
+   "verbFinal"
+  ],
+  "steps": [
+   {
+    "en": "I am tired.",
+    "nl": "Ik *ben* moe."
+   },
+   {
+    "en": "I am going home, because I am tired.",
+    "nl": "Ik *ga* naar huis, want ik *ben* moe.",
+    "rule": "Want changes nothing.",
+    "cue": "Use want"
+   },
+   {
+    "en": "I am going home because I am tired.",
+    "nl": "Ik *ga* naar huis omdat ik moe *ben*.",
+    "rule": "After omdat the verb goes to the end.",
+    "cue": "Use omdat"
+   },
+   {
+    "en": "I am going home because I have to get up early tomorrow.",
+    "nl": "Ik *ga* naar huis omdat ik morgen vroeg *moet* *opstaan*.",
+    "also": [
+     "Ik ga naar huis omdat ik morgen vroeg op moet staan",
+     "Ik ga naar huis omdat ik morgen vroeg opstaan moet"
+    ],
+    "rule": "Both verbs go to the end.",
+    "cue": "Use omdat"
+   },
+   {
+    "en": "I didn’t come because I was ill.",
+    "nl": "Ik *ben* niet *gekomen* omdat ik ziek *was*.",
+    "cue": "Use omdat"
+   },
+   {
+    "en": "Because I was ill, I didn’t come.",
+    "nl": "Omdat ik ziek *was*, *ben* ik niet *gekomen*.",
+    "rule": "The omdat part fills the first place, so the next verb comes right after the comma.",
+    "cue": "Start with omdat"
+   }
+  ]
+ },
+ {
+  "id": "zich",
+  "level": "A2.1",
+  "title": "Hoe voel je je?",
+  "titleEn": "How do you feel?",
+  "tags": [
+   "reflexive",
+   "questions"
+  ],
+  "steps": [
+   {
+    "en": "I feel good.",
+    "nl": "Ik *voel* me goed.",
+    "also": [
+     "Ik voel mij goed"
+    ],
+    "rule": "Dutch says: I feel me good."
+   },
+   {
+    "en": "Do you feel good?",
+    "nl": "*Voel* je je goed?",
+    "also": [
+     "Voel jij je goed"
+    ],
+    "rule": "Twice je: the first is you, the second is yourself."
+   },
+   {
+    "en": "He doesn’t feel good.",
+    "nl": "Hij *voelt* zich niet goed."
+   },
+   {
+    "en": "We don’t feel good today.",
+    "nl": "We *voelen* ons vandaag niet goed.",
+    "also": [
+     "Vandaag voelen we ons niet goed",
+     "Wij voelen ons vandaag niet goed",
+     "We voelen ons niet goed vandaag"
+    ]
+   },
+   {
+    "en": "I have to call in sick.",
+    "nl": "Ik *moet* me *ziekmelden*.",
+    "also": [
+     "Ik moet mij ziekmelden",
+     "Ik moet me ziek melden",
+     "Ik moet mij ziek melden"
+    ],
+    "rule": "Me comes early, right after the first verb."
+   },
+   {
+    "en": "He called in sick yesterday.",
+    "nl": "Hij *heeft* zich gisteren *ziekgemeld*.",
+    "also": [
+     "Gisteren heeft hij zich ziekgemeld",
+     "Hij heeft zich gisteren ziek gemeld",
+     "Gisteren heeft hij zich ziek gemeld"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "vergelijken",
+  "level": "A2.1",
+  "title": "Groter en goedkoper",
+  "titleEn": "Bigger and cheaper",
+  "tags": [
+   "comparative",
+   "adjEnding"
+  ],
+  "steps": [
+   {
+    "en": "This jacket is expensive.",
+    "nl": "Deze jas *is* duur."
+   },
+   {
+    "en": "That jacket is more expensive.",
+    "nl": "Die jas *is* duurder.",
+    "rule": "Duur, duurder: never “meer duur”."
+   },
+   {
+    "en": "This jacket is cheaper than that jacket.",
+    "nl": "Deze jas *is* goedkoper dan die jas.",
+    "also": [
+     "Deze jas is goedkoper dan die"
+    ],
+    "rule": "Cheaper than: dan."
+   },
+   {
+    "en": "This jacket is as expensive as that jacket.",
+    "nl": "Deze jas *is* even duur als die jas.",
+    "also": [
+     "Deze jas is net zo duur als die jas",
+     "Deze jas is even duur als die",
+     "Deze jas is net zo duur als die"
+    ],
+    "rule": "As … as: even … als."
+   },
+   {
+    "en": "I am looking for a cheaper jacket.",
+    "nl": "Ik *zoek* een goedkopere jas.",
+    "rule": "Before a word with de it gets an extra -e."
+   },
+   {
+    "en": "This is the cheapest jacket in the shop.",
+    "nl": "Dit *is* de goedkoopste jas van de winkel.",
+    "also": [
+     "Dit is de goedkoopste jas in de winkel",
+     "Dit is de goedkoopste jas uit de winkel"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "om-te",
+  "level": "A2.2",
+  "title": "Om Nederlands te leren",
+  "titleEn": "To learn Dutch",
+  "tags": [
+   "omTe",
+   "teInfinitive"
+  ],
+  "steps": [
+   {
+    "en": "I am here to work.",
+    "nl": "Ik *ben* hier om te *werken*.",
+    "rule": "A goal: om … te plus the verb."
+   },
+   {
+    "en": "I am here to learn Dutch.",
+    "nl": "Ik *ben* hier om Nederlands te *leren*.",
+    "rule": "What you learn goes between om and te."
+   },
+   {
+    "en": "I try to speak Dutch every day.",
+    "nl": "Ik *probeer* elke dag Nederlands te *spreken*.",
+    "also": [
+     "Ik probeer iedere dag Nederlands te spreken",
+     "Elke dag probeer ik Nederlands te spreken",
+     "Ik probeer om elke dag Nederlands te spreken"
+    ],
+    "rule": "After proberen: te."
+   },
+   {
+    "en": "I forgot to call you.",
+    "nl": "Ik *ben* *vergeten* je te *bellen*.",
+    "also": [
+     "Ik ben vergeten om je te bellen",
+     "Ik ben vergeten jou te bellen"
+    ]
+   },
+   {
+    "en": "I got up early to catch the train.",
+    "nl": "Ik *ben* vroeg *opgestaan* om de trein te *halen*."
+   },
+   {
+    "en": "To get up on time, I set my alarm clock.",
+    "nl": "Om op tijd op te *staan*, *zet* ik mijn wekker.",
+    "rule": "With a splitting verb te goes in the middle: op te staan.",
+    "cue": "Start with om"
+   }
+  ]
+ },
+ {
+  "id": "ik-denk-dat",
+  "level": "A2.2",
+  "title": "Ik denk dat het lukt",
+  "titleEn": "I think it will work",
+  "tags": [
+   "subordinators",
+   "verbFinal"
+  ],
+  "steps": [
+   {
+    "en": "It is expensive.",
+    "nl": "Het *is* duur."
+   },
+   {
+    "en": "I think that it is expensive.",
+    "nl": "Ik *denk* dat het duur *is*.",
+    "also": [
+     "Ik vind dat het duur is"
+    ],
+    "rule": "After dat the verb goes to the end, and you can’t leave dat out."
+   },
+   {
+    "en": "I think that he is coming tomorrow.",
+    "nl": "Ik *denk* dat hij morgen *komt*."
+   },
+   {
+    "en": "I think that he can’t come tomorrow.",
+    "nl": "Ik *denk* dat hij morgen niet *kan* *komen*.",
+    "also": [
+     "Ik denk dat hij morgen niet komen kan"
+    ]
+   },
+   {
+    "en": "I don’t know if he is coming.",
+    "nl": "Ik *weet* niet of hij *komt*.",
+    "rule": "If, in the sense of whether: of."
+   },
+   {
+    "en": "Do you know where he lives?",
+    "nl": "*Weet* je waar hij *woont*?",
+    "also": [
+     "Weet jij waar hij woont",
+     "Weet u waar hij woont"
+    ],
+    "rule": "In the second part the verb goes to the end again."
+   }
+  ]
+ },
+ {
+  "id": "als-het-regent",
+  "level": "A2.2",
+  "title": "Als het regent",
+  "titleEn": "If it rains",
+  "tags": [
+   "timeClauses",
+   "verbFinal",
+   "inversion"
+  ],
+  "steps": [
+   {
+    "en": "It is raining.",
+    "nl": "Het *regent*."
+   },
+   {
+    "en": "I take the bus if it rains.",
+    "nl": "Ik *neem* de bus als het *regent*."
+   },
+   {
+    "en": "If it rains, I take the bus.",
+    "nl": "Als het *regent*, *neem* ik de bus.",
+    "also": [
+     "Als het regent, dan neem ik de bus"
+    ],
+    "rule": "Verb, comma, verb: they meet in the middle.",
+    "cue": "Start with als"
+   },
+   {
+    "en": "When I was young, I lived in a village.",
+    "nl": "Toen ik jong *was*, *woonde* ik in een dorp.",
+    "rule": "Once, in the past: toen."
+   },
+   {
+    "en": "When I come home, I am going to cook.",
+    "nl": "Als ik *thuiskom*, *ga* ik *koken*.",
+    "also": [
+     "Wanneer ik thuiskom, ga ik koken",
+     "Als ik thuis kom, ga ik koken"
+    ],
+    "cue": "Start with als"
+   },
+   {
+    "en": "Before I go to sleep, I read a book.",
+    "nl": "Voordat ik *ga* *slapen*, *lees* ik een boek.",
+    "also": [
+     "Voor ik ga slapen, lees ik een boek",
+     "Voordat ik ga slapen lees ik een boek"
+    ],
+    "cue": "Start with voordat"
+   }
+  ]
+ },
+ {
+  "id": "de-man-die",
+  "level": "A2.2",
+  "title": "De man die hier woont",
+  "titleEn": "The man who lives here",
+  "tags": [
+   "relativeClause",
+   "verbFinal"
+  ],
+  "steps": [
+   {
+    "en": "The man lives here.",
+    "nl": "De man *woont* hier."
+   },
+   {
+    "en": "The man who lives here is a doctor.",
+    "nl": "De man die hier *woont*, *is* dokter.",
+    "also": [
+     "De man die hier woont, is arts",
+     "De man die hier woont is een dokter"
+    ],
+    "rule": "Who, for a de-word: die. The verb goes to the end of that part."
+   },
+   {
+    "en": "The house that we rent is small.",
+    "nl": "Het huis dat we *huren*, *is* klein.",
+    "also": [
+     "Het huis dat wij huren, is klein"
+    ],
+    "rule": "For a het-word: dat."
+   },
+   {
+    "en": "I am looking for a house that has a garden.",
+    "nl": "Ik *zoek* een huis dat een tuin *heeft*."
+   },
+   {
+    "en": "This is the book that I bought yesterday.",
+    "nl": "Dit *is* het boek dat ik gisteren *heb* *gekocht*.",
+    "also": [
+     "Dit is het boek dat ik gisteren gekocht heb"
+    ]
+   },
+   {
+    "en": "The colleague I work with comes from Spain.",
+    "nl": "De collega met wie ik *werk*, *komt* uit Spanje.",
+    "also": [
+     "De collega waarmee ik werk, komt uit Spanje"
+    ],
+    "rule": "With a person: met wie."
+   }
+  ]
+ },
+ {
+  "id": "vroeger",
+  "level": "A2.2",
+  "title": "Vroeger was alles anders",
+  "titleEn": "Things used to be different",
+  "tags": [
+   "imperfect",
+   "inversion"
+  ],
+  "steps": [
+   {
+    "en": "I lived in a village.",
+    "nl": "Ik *woonde* in een dorp.",
+    "also": [
+     "In een dorp woonde ik"
+    ],
+    "rule": "A story about the past: woonde, werkte."
+   },
+   {
+    "en": "I used to live in a village.",
+    "nl": "Vroeger *woonde* ik in een dorp.",
+    "also": [
+     "Ik woonde vroeger in een dorp"
+    ],
+    "rule": "Used to: just vroeger.",
+    "cue": "Start with vroeger"
+   },
+   {
+    "en": "Every day we walked to school.",
+    "nl": "Elke dag *liepen* we naar school.",
+    "also": [
+     "We liepen elke dag naar school",
+     "Iedere dag liepen we naar school",
+     "Elke dag liepen wij naar school"
+    ],
+    "cue": "Start with elke dag"
+   },
+   {
+    "en": "We had no car.",
+    "nl": "We *hadden* geen auto.",
+    "also": [
+     "Wij hadden geen auto"
+    ]
+   },
+   {
+    "en": "My father had to work a lot.",
+    "nl": "Mijn vader *moest* veel *werken*."
+   },
+   {
+    "en": "When he came home, we ate together.",
+    "nl": "Als hij *thuiskwam*, *aten* we samen.",
+    "also": [
+     "Als hij thuiskwam, aten wij samen",
+     "Toen hij thuiskwam, aten we samen",
+     "Wanneer hij thuiskwam, aten we samen"
+    ],
+    "rule": "Every time again in the past: als. Once: toen.",
+    "cue": "Start with als"
+   }
+  ]
+ },
+ {
+  "id": "er",
+  "level": "A2.2",
+  "title": "Er is iets",
+  "titleEn": "There is something",
+  "tags": [
+   "erUses",
+   "inversion"
+  ],
+  "steps": [
+   {
+    "en": "There is a problem.",
+    "nl": "Er *is* een probleem.",
+    "rule": "Something new in the story: start with er."
+   },
+   {
+    "en": "There is a problem with the heating.",
+    "nl": "Er *is* een probleem met de verwarming."
+   },
+   {
+    "en": "There are two people at the door.",
+    "nl": "Er *staan* twee mensen voor de deur.",
+    "also": [
+     "Er staan twee mensen aan de deur",
+     "Er zijn twee mensen aan de deur",
+     "Er zijn twee mensen voor de deur"
+    ],
+    "rule": "People stand, so Dutch says staan."
+   },
+   {
+    "en": "Is there still coffee?",
+    "nl": "*Is* er nog koffie?"
+   },
+   {
+    "en": "Yesterday there was no water.",
+    "nl": "Gisteren *was* er geen water.",
+    "also": [
+     "Er was gisteren geen water"
+    ],
+    "cue": "Start with gisteren"
+   },
+   {
+    "en": "How many people were there?",
+    "nl": "Hoeveel mensen *waren* er?"
+   }
+  ]
+ },
+ {
+  "id": "zou",
+  "level": "B1",
+  "title": "Ik zou het anders doen",
+  "titleEn": "I would do it differently",
+  "tags": [
+   "conditional",
+   "verbFinal"
+  ],
+  "steps": [
+   {
+    "en": "I would like to live here.",
+    "nl": "Ik *zou* hier graag *willen* *wonen*.",
+    "also": [
+     "Ik zou hier graag wonen",
+     "Ik zou graag hier willen wonen",
+     "Ik zou graag hier wonen"
+    ],
+    "rule": "Would: zou, with the other verbs at the end."
+   },
+   {
+    "en": "Could you help me?",
+    "nl": "*Zou* je me *kunnen* *helpen*?",
+    "also": [
+     "Zou je mij kunnen helpen",
+     "Zou u mij kunnen helpen",
+     "Zou u me kunnen helpen",
+     "Zou jij me kunnen helpen"
+    ],
+    "rule": "Softer than kun je."
+   },
+   {
+    "en": "If I had time, I would read more.",
+    "nl": "Als ik tijd *had*, *zou* ik meer *lezen*.",
+    "also": [
+     "Als ik tijd zou hebben, zou ik meer lezen"
+    ],
+    "rule": "Not real now, so the past: had.",
+    "cue": "Start with als"
+   },
+   {
+    "en": "If I were you, I would call him.",
+    "nl": "Als ik jou *was*, *zou* ik hem *bellen*.",
+    "cue": "Start with als"
+   },
+   {
+    "en": "If I had known that, I would have called you.",
+    "nl": "Als ik dat *had* *geweten*, *had* ik je *gebeld*.",
+    "also": [
+     "Als ik dat had geweten, zou ik je hebben gebeld",
+     "Als ik dat had geweten, zou ik je gebeld hebben",
+     "Als ik dat geweten had, had ik je gebeld"
+    ],
+    "rule": "Twice had: for what didn’t happen.",
+    "cue": "Start with als"
+   },
+   {
+    "en": "What would you do if you won a million?",
+    "nl": "Wat *zou* je *doen* als je een miljoen *won*?",
+    "also": [
+     "Wat zou jij doen als je een miljoen won",
+     "Wat zou je doen als je een miljoen zou winnen"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "passief",
+  "level": "B1",
+  "title": "Het wordt gemaakt",
+  "titleEn": "It is being made",
+  "tags": [
+   "passive",
+   "pluperfect"
+  ],
+  "steps": [
+   {
+    "en": "They repair the bridge.",
+    "nl": "Ze *repareren* de brug.",
+    "also": [
+     "Zij repareren de brug"
+    ]
+   },
+   {
+    "en": "The bridge is being repaired.",
+    "nl": "De brug *wordt* *gerepareerd*.",
+    "rule": "Who does it doesn’t matter: worden plus gerepareerd."
+   },
+   {
+    "en": "The bridge was being repaired last year.",
+    "nl": "De brug *werd* vorig jaar *gerepareerd*.",
+    "also": [
+     "Vorig jaar werd de brug gerepareerd"
+    ]
+   },
+   {
+    "en": "The bridge has been repaired.",
+    "nl": "De brug *is* *gerepareerd*.",
+    "rule": "Finished: is, without another word."
+   },
+   {
+    "en": "The bridge has to be repaired.",
+    "nl": "De brug *moet* *gerepareerd* *worden*.",
+    "also": [
+     "De brug moet worden gerepareerd"
+    ]
+   },
+   {
+    "en": "The bridge was repaired by two men.",
+    "nl": "De brug *is* door twee mannen *gerepareerd*.",
+    "also": [
+     "De brug werd door twee mannen gerepareerd",
+     "De brug werd gerepareerd door twee mannen",
+     "De brug is gerepareerd door twee mannen"
+    ],
+    "rule": "By: door."
+   }
+  ]
+ },
+ {
+  "id": "erover",
+  "level": "B1",
+  "title": "Ik denk erover na",
+  "titleEn": "I am thinking about it",
+  "tags": [
+   "erPreposition",
+   "separable"
+  ],
+  "steps": [
+   {
+    "en": "I am thinking about the plan.",
+    "nl": "Ik *denk* over het plan *na*.",
+    "also": [
+     "Ik denk na over het plan"
+    ],
+    "rule": "Nadenken over something."
+   },
+   {
+    "en": "I am thinking about it.",
+    "nl": "Ik *denk* erover *na*.",
+    "also": [
+     "Ik denk er over na"
+    ],
+    "rule": "A thing after over: erover."
+   },
+   {
+    "en": "I have to think about it.",
+    "nl": "Ik *moet* erover *nadenken*.",
+    "also": [
+     "Ik moet er over nadenken"
+    ]
+   },
+   {
+    "en": "What are you thinking about?",
+    "nl": "Waar *denk* je over *na*?",
+    "also": [
+     "Waarover denk je na",
+     "Waar denk jij over na"
+    ],
+    "rule": "In a question: waar … over."
+   },
+   {
+    "en": "I have thought about it for a long time.",
+    "nl": "Ik *heb* er lang over *nagedacht*.",
+    "also": [
+     "Ik heb lang erover nagedacht"
+    ],
+    "rule": "Er and over can stand apart."
+   },
+   {
+    "en": "I am looking forward to it.",
+    "nl": "Ik *verheug* me erop.",
+    "also": [
+     "Ik verheug mij erop",
+     "Ik kijk ernaar uit"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "mening",
+  "level": "B1",
+  "title": "Aan de ene kant",
+  "titleEn": "On the one hand",
+  "tags": [
+   "discourse",
+   "subordinators",
+   "inversion"
+  ],
+  "steps": [
+   {
+    "en": "In my opinion that is a good plan.",
+    "nl": "Volgens mij *is* dat een goed plan.",
+    "also": [
+     "Dat is volgens mij een goed plan"
+    ],
+    "rule": "Volgens mij first, so the verb comes next.",
+    "cue": "Start with volgens mij"
+   },
+   {
+    "en": "Although it is expensive, I think it is a good plan.",
+    "nl": "Hoewel het duur *is*, *vind* ik het een goed plan.",
+    "rule": "Hoewel sends the verb to the end.",
+    "cue": "Start with hoewel"
+   },
+   {
+    "en": "It is expensive. Still, I think it is a good plan.",
+    "nl": "Het *is* duur. Toch *vind* ik het een goed plan.",
+    "rule": "Toch is an ordinary first word: the verb follows."
+   },
+   {
+    "en": "On the one hand it is expensive, on the other hand it saves time.",
+    "nl": "Aan de ene kant *is* het duur, aan de andere kant *bespaart* het tijd.",
+    "also": [
+     "Aan de ene kant is het duur, maar aan de andere kant bespaart het tijd",
+     "Aan de ene kant is het duur, aan de andere kant scheelt het tijd"
+    ]
+   },
+   {
+    "en": "I agree with you.",
+    "nl": "Ik *ben* het met je eens.",
+    "also": [
+     "Ik ben het met jou eens",
+     "Ik ben het met u eens"
+    ],
+    "rule": "To agree: het eens zijn met."
+   },
+   {
+    "en": "I agree with you that it is too expensive.",
+    "nl": "Ik *ben* het met je eens dat het te duur *is*.",
+    "also": [
+     "Ik ben het met jou eens dat het te duur is",
+     "Ik ben het met u eens dat het te duur is"
+    ]
+   }
+  ]
+ }
+]

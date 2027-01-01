@@ -1,7 +1,7 @@
 import { existsSync, readdirSync, readFileSync } from 'node:fs';
 import { gunzipSync } from 'node:zlib';
 import type { LexemeEntry } from '../src/content/schema';
-import { validateBook, validatePhrases, validateStories, validateTalks, validateUnit, type ContentIssue } from '../src/content/validate';
+import { validateBook, validateLadders, validatePhrases, validateStories, validateTalks, validateUnit, type ContentIssue } from '../src/content/validate';
 
 const root = new URL('../content/', import.meta.url);
 
@@ -38,6 +38,6 @@ export function checkAll(only?: string[]): { issues: ContentIssue[]; unitCount: 
     }
   }
   const read = (file: string): unknown => JSON.parse(readFileSync(new URL(file, root), 'utf8'));
-  if (!only) issues.push(...validatePhrases(read('phrases.json'), dictionary), ...validateStories(read('stories.json'), dictionary), ...validateTalks(read('talks.json'), dictionary), ...validateBook(read('book.json'), dictionary));
+  if (!only) issues.push(...validatePhrases(read('phrases.json'), dictionary), ...validateStories(read('stories.json'), dictionary), ...validateTalks(read('talks.json'), dictionary), ...validateBook(read('book.json'), dictionary), ...validateLadders(read('gym.json'), dictionary));
   return { issues, unitCount };
 }

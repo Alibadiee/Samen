@@ -173,6 +173,9 @@ function simulate(nights: number, minutes: number, skip: (day: number) => boolea
           } else if (it.kind === 'talk') {
             spend(200);
             attempt(`talk/${it.talkId}`, [], true);
+          } else if (it.kind === 'gym') {
+            spend(110);
+            attempt(`gym/${it.ladderId}`, [], true);
           } else {
             spend(40);
             attempt(`${it.unitId}/${it.exercise.id}`, it.exercise.tags, random() < accuracy);

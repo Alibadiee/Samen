@@ -19,9 +19,11 @@ import { useLive } from '../useService';
 import { ConflictCenter } from './ConflictCenter';
 import { CHAPTERS, BOOK } from '../../content/book';
 import { chapterTonight, nextChapter } from '../../learn/chapters';
+import { ladderFor } from '../../learn/gym';
 import { talkFor } from '../../learn/talk';
 import { nextStory } from '../watched';
 import { ChapterPicture } from './BookScreen';
+import { LadderPicture } from './Gym';
 import { EarsPicture, StoryPicture } from './Stories';
 import { TalkPicture } from './Talks';
 import { savedLabel, statusLabel } from './SyncSettings';
@@ -93,9 +95,11 @@ export function Home() {
   const steps = begun?.steps.length ?? 0;
 
   const { work, parts } = plan;
+  const level = lesson?.unit.level ?? 'B1';
+  const ladder = ladderFor(state, level, tonight.weak)!;
   const bookmark = nextChapter(state);
   const reading = length >= LONG_FROM && chapterTonight(tonight);
-  const talk = plan.talk ?? talkFor(state, lesson?.unit.level ?? 'B1')!;
+  const talk = plan.talk ?? talkFor(state, level)!;
   const ride = [
     { title: 'Warm up', what: plan.reviews ? `${plural(plan.reviews, 'word')} to review` : 'Nothing to review yet', min: parts.warm },
     { title: 'New words', what: plan.words || plan.phrases ? [plan.words && plural(plan.words, 'new word'), plan.phrases && plural(plan.phrases, 'phrase')].filter(Boolean).join(', ') : tonight.waiting > BACKLOG ? 'First the words that are waiting' : 'You had them all today', min: parts.words },
@@ -303,6 +307,19 @@ export function Home() {
               </button>
               <button type="button" className="ghost" onClick={() => go({ name: 'book' })}>
                 All chapters
+              </button>
+            </div>
+          </div>
+          <div className="card">
+            <LadderPicture ladder={ladder} />
+            <h2>Sentence gym</h2>
+            <p>Build one sentence from two words to ten, and feel where the verb goes. Two minutes.</p>
+            <div className="row">
+              <button type="button" className="say" onClick={() => go({ name: 'gym', id: ladder.id })}>
+                Build a sentence
+              </button>
+              <button type="button" className="ghost" onClick={() => go({ name: 'gym' })}>
+                All ladders
               </button>
             </div>
           </div>
