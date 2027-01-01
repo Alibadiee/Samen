@@ -4,6 +4,7 @@ import { lemmaLabel } from '../../content/spoken';
 import { Dock } from '../components/Dock';
 import { Dutch } from '../components/Dutch';
 import { Lemma } from '../components/Lemma';
+import { fetchPics, Pic } from '../components/Pic';
 import { CardVoice, Speak } from '../components/bits';
 import { Star } from '../components/Star';
 import { Teacher, teacherFor } from '../cast/Teacher';
@@ -28,6 +29,7 @@ export function Deck({ cards, badge, onPassed, onDone }: { cards: DeckCard[]; ba
   const [flipped, setFlipped] = useState(false);
   const [since, setSince] = useState(() => Date.now());
   const moved = useRef(-1);
+  useEffect(() => fetchPics(cards.map((c) => c.lexeme)), [cards]);
   const at = pile[k];
   const card = at === undefined ? undefined : cards[at]!;
 
@@ -76,6 +78,7 @@ export function Deck({ cards, badge, onPassed, onDone }: { cards: DeckCard[]; ba
             front={
               <>
                 <span className="badge accent">{badge(l)}</span>
+                <Pic l={l} size="l" />
                 <p className={`headword${lemmaLabel(l).length > 18 ? ' long' : ''}`}>
                   <Lemma l={l} />
                 </p>

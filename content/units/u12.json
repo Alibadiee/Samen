@@ -43,6 +43,7 @@
       "lemma": "kantoor",
       "pos": "noun",
       "article": "het",
+      "pic": "office-building",
       "en": "office",
       "example": {
         "nl": "Ali werkt drie dagen per week op kantoor.",
@@ -89,6 +90,7 @@
       "lemma": "leidinggevende",
       "pos": "noun",
       "article": "de",
+      "pic": "office-worker",
       "en": "manager, supervisor",
       "example": {
         "nl": "Mijn leidinggevende is heel duidelijk.",
@@ -112,6 +114,7 @@
       "lemma": "vergadering",
       "pos": "noun",
       "article": "de",
+      "pic": "busts-in-silhouette",
       "en": "meeting",
       "example": {
         "nl": "De vergadering begint om tien uur.",
@@ -135,6 +138,7 @@
       "lemma": "taak",
       "pos": "noun",
       "article": "de",
+      "pic": "pushpin",
       "en": "task",
       "example": {
         "nl": "Dat is mijn eerste taak vandaag.",
@@ -158,6 +162,7 @@
       "lemma": "verslag",
       "pos": "noun",
       "article": "het",
+      "pic": "page-facing-up",
       "en": "report",
       "example": {
         "nl": "Ik moet voor vrijdag een verslag inleveren.",
@@ -181,6 +186,7 @@
       "lemma": "rooster",
       "pos": "noun",
       "article": "het",
+      "pic": "spiral-calendar",
       "en": "schedule, timetable",
       "example": {
         "nl": "Staat de cursus al in je rooster?",
@@ -204,6 +210,7 @@
       "lemma": "opleiding",
       "pos": "noun",
       "article": "de",
+      "pic": "graduation-cap",
       "en": "training, study programme",
       "example": {
         "nl": "Negar wil een opleiding volgen.",
@@ -226,6 +233,7 @@
       "lemma": "examen",
       "pos": "noun",
       "article": "het",
+      "pic": "memo",
       "en": "exam",
       "example": {
         "nl": "In juni doe ik examen Nederlands.",
@@ -249,6 +257,7 @@
       "lemma": "diploma",
       "pos": "noun",
       "article": "het",
+      "pic": "scroll",
       "en": "diploma, certificate",
       "example": {
         "nl": "Met dit diploma kan ik verder studeren.",
@@ -295,6 +304,7 @@
       "lemma": "huiswerk",
       "pos": "noun",
       "article": "het",
+      "pic": "books",
       "en": "homework",
       "example": {
         "nl": "Ik maak mijn huiswerk na het eten.",
@@ -317,6 +327,7 @@
       "lemma": "wachtwoord",
       "pos": "noun",
       "article": "het",
+      "pic": "locked-with-key",
       "en": "password",
       "example": {
         "nl": "Ik ben mijn wachtwoord vergeten.",
@@ -340,6 +351,7 @@
       "lemma": "scherm",
       "pos": "noun",
       "article": "het",
+      "pic": "desktop-computer",
       "en": "screen",
       "example": {
         "nl": "Kun je je scherm delen?",
@@ -362,6 +374,7 @@
       "lemma": "bijlage",
       "pos": "noun",
       "article": "de",
+      "pic": "paperclip",
       "en": "attachment",
       "example": {
         "nl": "Het verslag zit in de bijlage.",
@@ -393,6 +406,7 @@
         "irregular": false,
         "separablePrefix": "in"
       },
+      "pic": "inbox-tray",
       "en": "to hand in",
       "example": {
         "nl": "Ik lever het verslag morgen in.",
@@ -423,6 +437,7 @@
         "irregular": false,
         "separablePrefix": "in"
       },
+      "pic": "pen",
       "en": "to fill in",
       "example": {
         "nl": "Vul je dit formulier even in?",
@@ -453,6 +468,7 @@
         "irregular": false,
         "separablePrefix": "op"
       },
+      "pic": "outbox-tray",
       "en": "to send (in)",
       "example": {
         "nl": "Ik stuur de documenten vandaag op.",
@@ -483,6 +499,7 @@
         "irregular": false,
         "separablePrefix": "uit"
       },
+      "pic": "teacher",
       "en": "to explain",
       "example": {
         "nl": "Kun je dat nog een keer uitleggen?",
@@ -513,6 +530,7 @@
         "irregular": false,
         "separablePrefix": "aan"
       },
+      "pic": "light-bulb",
       "en": "to switch on",
       "example": {
         "nl": "Zet je camera even aan.",
@@ -543,6 +561,7 @@
         "irregular": false,
         "separablePrefix": "uit"
       },
+      "pic": "mobile-phone-off",
       "en": "to switch off",
       "example": {
         "nl": "Ik zet mijn telefoon uit tijdens de vergadering.",
@@ -573,6 +592,7 @@
         "irregular": false,
         "separablePrefix": "af"
       },
+      "pic": "chequered-flag",
       "en": "to finish",
       "example": {
         "nl": "Ik wil dit eerst afmaken.",
@@ -664,6 +684,7 @@
         "irregular": true,
         "separablePrefix": "mee"
       },
+      "pic": "backpack",
       "en": "to take along, bring",
       "example": {
         "nl": "Neem je laptop mee.",
@@ -694,6 +715,7 @@
         "irregular": true,
         "separablePrefix": "na"
       },
+      "pic": "thinking-face",
       "en": "to think (about), reflect",
       "example": {
         "nl": "Ik moet er even over nadenken.",
@@ -724,6 +746,7 @@
         "irregular": true,
         "separablePrefix": "door"
       },
+      "pic": "megaphone",
       "en": "to pass on, report",
       "example": {
         "nl": "Ik geef mijn uren elke vrijdag door.",
@@ -754,6 +777,7 @@
         "irregular": true,
         "separablePrefix": "op"
       },
+      "pic": "writing-hand",
       "en": "to write down",
       "example": {
         "nl": "Ik schrijf nieuwe woorden altijd op.",
@@ -784,6 +808,7 @@
         "irregular": false,
         "separablePrefix": "thuis"
       },
+      "pic": "house",
       "en": "to work from home",
       "example": {
         "nl": "Op vrijdag werk ik thuis.",
@@ -843,6 +868,7 @@
         "aux": "hebben",
         "irregular": false
       },
+      "pic": "student",
       "en": "to study",
       "example": {
         "nl": "Negar heeft in Iran gestudeerd.",
@@ -872,6 +898,7 @@
         "aux": "hebben",
         "irregular": false
       },
+      "pic": "flexed-biceps",
       "en": "to practise",
       "example": {
         "nl": "Ik oefen elke avond Nederlands.",
@@ -901,6 +928,7 @@
         "aux": "zijn",
         "irregular": false
       },
+      "pic": "party-popper",
       "en": "to pass, succeed",
       "example": {
         "nl": "Ik ben voor mijn examen geslaagd!",
@@ -930,6 +958,7 @@
         "aux": "hebben",
         "irregular": true
       },
+      "pic": "speech-balloon",
       "en": "to discuss",
       "example": {
         "nl": "We bespreken de taken op maandag.",
@@ -959,6 +988,7 @@
         "aux": "hebben",
         "irregular": false
       },
+      "pic": "bullseye",
       "en": "to try",
       "example": {
         "nl": "Ik probeer op tijd te komen.",
@@ -980,6 +1010,7 @@
       "id": "l-duidelijk",
       "lemma": "duidelijk",
       "pos": "adj",
+      "pic": "ok-hand",
       "en": "clear",
       "example": {
         "nl": "Dat is een duidelijke uitleg.",
@@ -1001,6 +1032,7 @@
       "id": "l-handig",
       "lemma": "handig",
       "pos": "adj",
+      "pic": "hammer-and-wrench",
       "en": "handy, useful",
       "example": {
         "nl": "Het is handig om een agenda te gebruiken.",
@@ -1022,6 +1054,7 @@
       "id": "l-moeilijk",
       "lemma": "moeilijk",
       "pos": "adj",
+      "pic": "exploding-head",
       "en": "difficult",
       "example": {
         "nl": "Het examen was niet moeilijk.",

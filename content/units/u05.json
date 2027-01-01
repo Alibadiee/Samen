@@ -44,6 +44,7 @@
    "pos": "noun",
    "article": "het",
    "plural": "drankjes",
+   "pic": "tropical-drink",
    "en": "a drink",
    "example": {
     "nl": "Wil je nog een drankje?",
@@ -67,6 +68,7 @@
    "pos": "noun",
    "article": "de",
    "plural": "menukaarten",
+   "pic": "scroll",
    "en": "menu (card)",
    "example": {
     "nl": "De menukaart ligt op tafel.",
@@ -89,6 +91,7 @@
    "pos": "noun",
    "article": "de",
    "plural": "reserveringen",
+   "pic": "calendar",
    "en": "reservation",
    "example": {
     "nl": "Ik heb een reservering voor vanavond.",
@@ -111,6 +114,7 @@
    "lemma": "bediening",
    "pos": "noun",
    "article": "de",
+   "pic": "bellhop-bell",
    "en": "service (staff)",
    "example": {
     "nl": "De bediening is hier heel vriendelijk.",
@@ -132,6 +136,7 @@
    "lemma": "kraanwater",
    "pos": "noun",
    "article": "het",
+   "pic": "potable-water",
    "en": "tap water",
    "example": {
     "nl": "Mag ik een glas kraanwater?",
@@ -152,6 +157,7 @@
    "id": "l-heerlijk",
    "lemma": "heerlijk",
    "pos": "adj",
+   "pic": "face-savoring-food",
    "en": "delicious, lovely",
    "example": {
     "nl": "De soep is heerlijk.",
@@ -174,6 +180,7 @@
    "pos": "noun",
    "article": "het",
    "plural": "cafés",
+   "pic": "hot-beverage",
    "en": "café",
    "example": {
     "nl": "Het café is op de hoek.",
@@ -197,6 +204,7 @@
    "pos": "noun",
    "article": "het",
    "plural": "terrassen",
+   "pic": "umbrella-on-ground",
    "en": "terrace, outdoor seating",
    "example": {
     "nl": "We zitten op het terras.",
@@ -219,6 +227,7 @@
    "pos": "noun",
    "article": "de",
    "plural": "kaarten",
+   "pic": "clipboard",
    "en": "menu; card",
    "example": {
     "nl": "Mag ik de kaart?",
@@ -241,6 +250,7 @@
    "pos": "noun",
    "article": "de",
    "plural": "obers",
+   "pic": "person-in-tuxedo",
    "en": "waiter",
    "example": {
     "nl": "De ober brengt de koffie.",
@@ -264,6 +274,7 @@
    "pos": "noun",
    "article": "de",
    "plural": "rekeningen",
+   "pic": "receipt",
    "en": "bill",
    "example": {
     "nl": "Mag ik de rekening?",
@@ -287,6 +298,7 @@
    "pos": "noun",
    "article": "de",
    "plural": "fooien",
+   "pic": "coin",
    "en": "tip",
    "example": {
     "nl": "We geven een kleine fooi.",
@@ -310,6 +322,7 @@
    "pos": "noun",
    "article": "het",
    "plural": "kopjes",
+   "pic": "teacup-without-handle",
    "en": "cup",
    "example": {
     "nl": "Een kopje thee, alstublieft.",
@@ -333,6 +346,7 @@
    "pos": "noun",
    "article": "het",
    "plural": "glazen",
+   "pic": "glass-of-milk",
    "en": "glass",
    "example": {
     "nl": "Mag ik een glas water?",
@@ -356,6 +370,7 @@
    "pos": "noun",
    "article": "het",
    "plural": "borden",
+   "pic": "fork-and-knife-with-plate",
    "en": "plate",
    "example": {
     "nl": "Het bord is nog warm.",
@@ -379,6 +394,7 @@
    "pos": "noun",
    "article": "de",
    "plural": "vorken",
+   "pic": "fork-and-knife",
    "en": "fork",
    "example": {
     "nl": "Ik heb geen vork.",
@@ -402,6 +418,7 @@
    "pos": "noun",
    "article": "het",
    "plural": "messen",
+   "pic": "kitchen-knife",
    "en": "knife",
    "example": {
     "nl": "Mag ik een ander mes?",
@@ -425,6 +442,7 @@
    "pos": "noun",
    "article": "de",
    "plural": "lepels",
+   "pic": "spoon",
    "en": "spoon",
    "example": {
     "nl": "De lepel ligt naast het bord.",
@@ -448,6 +466,7 @@
    "pos": "noun",
    "article": "het",
    "plural": "sappen",
+   "pic": "beverage-box",
    "en": "juice",
    "example": {
     "nl": "Ik wil graag een glas sap.",
@@ -471,6 +490,7 @@
    "pos": "noun",
    "article": "de",
    "plural": "wijnen",
+   "pic": "wine-glass",
    "en": "wine",
    "example": {
     "nl": "De wijn is lekker.",
@@ -494,6 +514,7 @@
    "pos": "noun",
    "article": "het",
    "plural": "biertjes",
+   "pic": "beer-mug",
    "en": "a (glass of) beer",
    "example": {
     "nl": "Twee biertjes, alstublieft.",
@@ -539,6 +560,7 @@
    "pos": "noun",
    "article": "de",
    "plural": "soepen",
+   "pic": "pot-of-food",
    "en": "soup",
    "example": {
     "nl": "De soep is heet.",
@@ -562,6 +584,7 @@
    "pos": "noun",
    "article": "de",
    "plural": "salades",
+   "pic": "green-salad",
    "en": "salad",
    "example": {
     "nl": "Zij kiest een salade.",
@@ -584,6 +607,7 @@
    "lemma": "vlees",
    "pos": "noun",
    "article": "het",
+   "pic": "cut-of-meat",
    "en": "meat",
    "example": {
     "nl": "Ik eet geen vlees.",
@@ -607,6 +631,7 @@
    "pos": "noun",
    "article": "het",
    "plural": "gerechten",
+   "pic": "curry-rice",
    "en": "dish",
    "example": {
     "nl": "Wat is het gerecht van de dag?",
@@ -630,6 +655,7 @@
    "pos": "noun",
    "article": "het",
    "plural": "toetjes",
+   "pic": "custard",
    "en": "dessert",
    "example": {
     "nl": "Wil je nog een toetje?",
@@ -653,6 +679,7 @@
    "pos": "noun",
    "article": "de",
    "plural": "appeltaarten",
+   "pic": "pie",
    "en": "apple pie",
    "example": {
     "nl": "De appeltaart met slagroom is heerlijk.",
@@ -703,6 +730,7 @@
     "aux": "hebben",
     "irregular": false
    },
+   "pic": "person-raising-hand",
    "en": "to order",
    "example": {
     "nl": "Wilt u nu bestellen?",
@@ -761,6 +789,7 @@
     "aux": "hebben",
     "irregular": true
    },
+   "pic": "thinking-face",
    "en": "to choose",
    "example": {
     "nl": "Je mag kiezen.",
@@ -848,6 +877,7 @@
     "aux": "hebben",
     "irregular": false
    },
+   "pic": "tongue",
    "en": "to taste (good)",
    "example": {
     "nl": "Smaakt het?",
@@ -868,6 +898,7 @@
    "id": "l-heet",
    "lemma": "heet",
    "pos": "adj",
+   "pic": "fire",
    "en": "very hot",
    "example": {
     "nl": "Pas op, de thee is heet.",
@@ -889,6 +920,7 @@
    "id": "l-koud",
    "lemma": "koud",
    "pos": "adj",
+   "pic": "ice",
    "en": "cold",
    "example": {
     "nl": "Het biertje is lekker koud.",
@@ -910,6 +942,7 @@
    "id": "l-vegetarisch",
    "lemma": "vegetarisch",
    "pos": "adj",
+   "pic": "broccoli",
    "en": "vegetarian",
    "example": {
     "nl": "Heeft u ook vegetarische gerechten?",
@@ -952,6 +985,7 @@
    "id": "l-allergisch",
    "lemma": "allergisch",
    "pos": "adj",
+   "pic": "sneezing-face",
    "en": "allergic",
    "example": {
     "nl": "Ik ben allergisch voor noten.",
@@ -975,6 +1009,7 @@
    "pos": "noun",
    "article": "de",
    "plural": "noten",
+   "pic": "peanuts",
    "en": "nut",
    "example": {
     "nl": "Zitten er noten in de taart?",
@@ -996,6 +1031,7 @@
    "id": "l-eetsmakelijk",
    "lemma": "eet smakelijk",
    "pos": "phrase",
+   "pic": "cook",
    "en": "enjoy your meal",
    "example": {
     "nl": "Hier is de soep. Eet smakelijk!",

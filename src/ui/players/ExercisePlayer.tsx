@@ -4,6 +4,7 @@ import type { Exercise, GrammarPoint } from '../../content/schema';
 import type { GrammarTag } from '../../content/taxonomy';
 import { checkAnswer, goodEnough, retryHint, type CheckIssue, type Testing } from '../../learn/checker';
 import { playSound } from '../sound';
+import { countAnswer, inRow, restoreRow } from '../streak';
 import { diffWords } from '../../learn/diff';
 import { Continue, Dock } from '../components/Dock';
 import { Dutch } from '../components/Dutch';
@@ -30,6 +31,9 @@ interface Judged {
   evaluator: ExerciseOutcome['evaluator'];
   note?: ReactNode;
   title?: string;
+  /** Right answers in a row with this one, and before it. */
+  row?: number;
+  rowBefore?: number;
 }
 
 const OPEN_KINDS = new Set<Exercise['kind']>(['translate', 'transform', 'dialogueComplete', 'speakAnswer']);
@@ -93,7 +97,9 @@ export function ExercisePlayer({ exercise: e, grammar, level = 'A2', test = fals
     if (test) report(outcome);
     else {
       playSound(j.correct ? 'right' : 'wrong');
-      setJudged(j);
+      // In a game the answers of two people come by turns, and after repeating a sentence you mark yourself.
+      const rowBefore = inRow();
+      setJudged(oneTry || e.kind === 'shadowing' ? j : { ...j, rowBefore, row: countAnswer(j.correct) });
     }
   };
 
@@ -463,12 +469,13 @@ export function ExercisePlayer({ exercise: e, grammar, level = 'A2', test = fals
       </div>
       {judged ? (
         <Dock
+          coach={{ seed: e.id, row: judged.row }}
           tone={judged.correct ? 'good' : 'bad'}
           title={judged.title ?? (judged.correct ? (judged.score < 1 ? 'Almost!' : 'Goed zo!') : 'Not quite.')}
           actions={
             <>
               {!judged.correct && (
-                <button type="button" className="ghost" onClick={() => setJudged({ ...judged, correct: true, score: 1, issues: [], evaluator: 'self', note: 'Marked right by you.' })}>
+                <button type="button" className="ghost" onClick={() => setJudged({ ...judged, correct: true, score: 1, issues: [], evaluator: 'self', note: 'Marked right by you.', ...(judged.rowBefore !== undefined && { row: restoreRow(judged.rowBefore) }) })}>
                   I was right
                 </button>
               )}
@@ -497,7 +504,7 @@ export function ExercisePlayer({ exercise: e, grammar, level = 'A2', test = fals
       ) : (
         e.kind !== 'shadowing' && (test || !oneTap) && (
           <Dock
-            {...(tried && { tone: 'warn' as const, title: 'Not yet. Try once more.' })}
+            {...(tried && { tone: 'warn' as const, title: 'Not yet. Try once more.', coach: { seed: e.id } })}
             actions={
               <>
                 {tried ? (

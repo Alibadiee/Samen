@@ -39,6 +39,7 @@
    "pos": "noun",
    "article": "de",
    "plural": "afspraken",
+   "pic": "calendar",
    "en": "appointment",
    "example": {
     "nl": "Ik wil graag een afspraak maken.",
@@ -62,6 +63,7 @@
    "pos": "noun",
    "article": "de",
    "plural": "telefoons",
+   "pic": "telephone",
    "en": "telephone, phone",
    "example": {
     "nl": "De telefoon gaat.",
@@ -85,6 +87,7 @@
    "pos": "noun",
    "article": "het",
    "plural": "gesprekken",
+   "pic": "speech-balloon",
    "en": "conversation, call",
    "example": {
     "nl": "Het gesprek duurt vijf minuten.",
@@ -108,6 +111,7 @@
    "pos": "noun",
    "article": "de",
    "plural": "tandartsen",
+   "pic": "tooth",
    "en": "dentist",
    "example": {
     "nl": "Morgen ga ik naar de tandarts.",
@@ -131,6 +135,7 @@
    "pos": "noun",
    "article": "de",
    "plural": "kappers",
+   "pic": "barber-pole",
    "en": "hairdresser",
    "example": {
     "nl": "Ik ga zaterdag naar de kapper.",
@@ -154,6 +159,7 @@
    "pos": "noun",
    "article": "de",
    "plural": "praktijken",
+   "pic": "hospital",
    "en": "practice (doctor, dentist)",
    "example": {
     "nl": "De praktijk is om vijf uur dicht.",
@@ -176,6 +182,7 @@
    "pos": "noun",
    "article": "de",
    "plural": "assistentes",
+   "pic": "woman-health-worker",
    "en": "assistant (female), receptionist",
    "example": {
     "nl": "De assistente neemt de telefoon op.",
@@ -198,6 +205,7 @@
    "pos": "noun",
    "article": "de",
    "plural": "agenda's",
+   "pic": "notebook",
    "en": "diary, calendar",
    "example": {
     "nl": "Ik kijk even in mijn agenda.",
@@ -221,6 +229,7 @@
    "pos": "noun",
    "article": "de",
    "plural": "voicemails",
+   "pic": "videocassette",
    "en": "voicemail",
    "example": {
     "nl": "U kunt de voicemail inspreken.",
@@ -243,6 +252,7 @@
    "pos": "noun",
    "article": "het",
    "plural": "berichten",
+   "pic": "envelope",
    "en": "message",
    "example": {
     "nl": "Ik stuur u een bericht.",
@@ -266,6 +276,7 @@
    "pos": "noun",
    "article": "de",
    "plural": "data",
+   "pic": "tear-off-calendar",
    "en": "date",
    "example": {
     "nl": "Welke datum komt u uit?",
@@ -289,6 +300,7 @@
    "pos": "noun",
    "article": "de",
    "plural": "geboortedata",
+   "pic": "birthday-cake",
    "en": "date of birth",
    "example": {
     "nl": "Wat is uw geboortedatum?",
@@ -313,6 +325,7 @@
    "pos": "noun",
    "article": "de",
    "plural": "controles",
+   "pic": "stethoscope",
    "en": "check-up",
    "example": {
     "nl": "Ik kom voor een controle.",
@@ -359,6 +372,7 @@
    "pos": "noun",
    "article": "het",
    "plural": "halfuren",
+   "pic": "twelve-thirty",
    "en": "half an hour",
    "example": {
     "nl": "De controle duurt een halfuur.",
@@ -442,6 +456,7 @@
     "irregular": true,
     "separablePrefix": "af"
    },
+   "pic": "cross-mark",
    "en": "to cancel",
    "example": {
     "nl": "Ik moet de afspraak afzeggen.",
@@ -471,6 +486,7 @@
     "aux": "hebben",
     "irregular": false
    },
+   "pic": "check-mark-button",
    "en": "to confirm",
    "example": {
     "nl": "Kunt u de afspraak bevestigen?",
@@ -530,6 +546,7 @@
     "irregular": false,
     "separablePrefix": "terug"
    },
+   "pic": "mobile-phone-with-arrow",
    "en": "to call back",
    "example": {
     "nl": "Ik bel u vanmiddag terug.",
@@ -588,6 +605,7 @@
     "irregular": true,
     "separablePrefix": "op"
    },
+   "pic": "telephone-receiver",
    "en": "to answer (the phone)",
    "example": {
     "nl": "Niemand neemt de telefoon op.",
@@ -645,6 +663,7 @@
     "aux": "hebben",
     "irregular": false
    },
+   "pic": "memo",
    "en": "to write down, note",
    "example": {
     "nl": "Ik noteer uw nummer.",
@@ -674,6 +693,7 @@
     "aux": "hebben",
     "irregular": true
    },
+   "pic": "ear",
    "en": "to hear and understand (sounds)",
    "example": {
     "nl": "Sorry, ik versta u niet goed.",
@@ -705,6 +725,7 @@
     "irregular": false,
     "separablePrefix": "in"
    },
+   "pic": "spiral-calendar",
    "en": "to schedule",
    "example": {
     "nl": "Ik plan u in voor vrijdag.",
@@ -733,6 +754,7 @@
     "aux": "hebben",
     "irregular": false
    },
+   "pic": "hourglass-not-done",
    "en": "to wait",
    "example": {
     "nl": "Wilt u even wachten?",
@@ -790,6 +812,7 @@
     "aux": "hebben",
     "irregular": false
    },
+   "pic": "outbox-tray",
    "en": "to send",
    "example": {
     "nl": "Wij sturen u een bevestiging.",
@@ -834,6 +857,7 @@
    "id": "l-bezet",
    "lemma": "bezet",
    "pos": "adj",
+   "pic": "no-entry",
    "en": "busy, engaged, taken",
    "example": {
     "nl": "Het nummer is bezet.",
@@ -876,6 +900,7 @@
    "id": "l-dringend",
    "lemma": "dringend",
    "pos": "adj",
+   "pic": "police-car-light",
    "en": "urgent",
    "example": {
     "nl": "Het is niet dringend.",
@@ -897,6 +922,7 @@
    "id": "l-volgende",
    "lemma": "volgende",
    "pos": "adj",
+   "pic": "next-track-button",
    "en": "next",
    "example": {
     "nl": "Kan het volgende week?",
@@ -918,6 +944,7 @@
    "id": "l-vorige",
    "lemma": "vorige",
    "pos": "adj",
+   "pic": "last-track-button",
    "en": "previous, last",
    "example": {
     "nl": "Vorige week was ik ziek.",
@@ -960,6 +987,7 @@
    "id": "l-helaas",
    "lemma": "helaas",
    "pos": "adv",
+   "pic": "pensive-face",
    "en": "unfortunately",
    "example": {
     "nl": "Helaas is er geen plek.",

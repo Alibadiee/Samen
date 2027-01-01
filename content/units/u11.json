@@ -43,6 +43,7 @@
       "lemma": "winkel",
       "pos": "noun",
       "article": "de",
+      "pic": "department-store",
       "en": "shop",
       "example": {
         "nl": "Deze winkel is op zondag open.",
@@ -88,6 +89,7 @@
       "lemma": "broek",
       "pos": "noun",
       "article": "de",
+      "pic": "jeans",
       "en": "trousers",
       "example": {
         "nl": "Die broek is te lang.",
@@ -111,6 +113,7 @@
       "lemma": "jas",
       "pos": "noun",
       "article": "de",
+      "pic": "coat",
       "en": "coat",
       "example": {
         "nl": "Ik zoek een warme jas.",
@@ -134,6 +137,7 @@
       "lemma": "jurk",
       "pos": "noun",
       "article": "de",
+      "pic": "dress",
       "en": "dress",
       "example": {
         "nl": "Wat een mooie jurk!",
@@ -157,6 +161,7 @@
       "lemma": "overhemd",
       "pos": "noun",
       "article": "het",
+      "pic": "necktie",
       "en": "shirt",
       "example": {
         "nl": "Dat witte overhemd staat je goed.",
@@ -180,6 +185,7 @@
       "lemma": "schoen",
       "pos": "noun",
       "article": "de",
+      "pic": "running-shoe",
       "en": "shoe",
       "example": {
         "nl": "Deze schoenen zitten lekker.",
@@ -203,6 +209,7 @@
       "lemma": "maat",
       "pos": "noun",
       "article": "de",
+      "pic": "straight-ruler",
       "en": "size",
       "example": {
         "nl": "Welke maat hebt u?",
@@ -226,6 +233,7 @@
       "lemma": "kleur",
       "pos": "noun",
       "article": "de",
+      "pic": "artist-palette",
       "en": "colour",
       "example": {
         "nl": "Hebt u deze trui in een andere kleur?",
@@ -295,6 +303,7 @@
       "lemma": "verkoper",
       "pos": "noun",
       "article": "de",
+      "pic": "office-worker",
       "en": "sales assistant",
       "example": {
         "nl": "De verkoper heeft me goed geholpen.",
@@ -318,6 +327,7 @@
       "lemma": "klant",
       "pos": "noun",
       "article": "de",
+      "pic": "shopping-bags",
       "en": "customer",
       "example": {
         "nl": "Er zijn veel klanten in de winkel.",
@@ -341,6 +351,7 @@
       "lemma": "uitverkoop",
       "pos": "noun",
       "article": "de",
+      "pic": "label",
       "en": "sales (discount period)",
       "example": {
         "nl": "In de uitverkoop is alles goedkoper.",
@@ -363,6 +374,7 @@
       "lemma": "korting",
       "pos": "noun",
       "article": "de",
+      "pic": "chart-decreasing",
       "en": "discount",
       "example": {
         "nl": "U krijgt twintig procent korting.",
@@ -386,6 +398,7 @@
       "lemma": "geld",
       "pos": "noun",
       "article": "het",
+      "pic": "euro-banknote",
       "en": "money",
       "example": {
         "nl": "Krijg ik mijn geld terug?",
@@ -408,6 +421,7 @@
       "lemma": "pakket",
       "pos": "noun",
       "article": "het",
+      "pic": "package",
       "en": "parcel",
       "example": {
         "nl": "Het pakket is vandaag bezorgd.",
@@ -431,6 +445,7 @@
       "lemma": "webwinkel",
       "pos": "noun",
       "article": "de",
+      "pic": "desktop-computer",
       "en": "online shop",
       "example": {
         "nl": "Ik heb deze schoenen bij een webwinkel besteld.",
@@ -453,6 +468,7 @@
       "lemma": "garantie",
       "pos": "noun",
       "article": "de",
+      "pic": "scroll",
       "en": "guarantee, warranty",
       "example": {
         "nl": "Op deze jas zit een jaar garantie.",
@@ -476,6 +492,7 @@
       "lemma": "gat",
       "pos": "noun",
       "article": "het",
+      "pic": "hole",
       "en": "hole",
       "example": {
         "nl": "Er zit een gat in deze trui.",
@@ -536,6 +553,7 @@
         "aux": "hebben",
         "irregular": false
       },
+      "pic": "counterclockwise-arrows-button",
       "en": "to exchange",
       "example": {
         "nl": "Kan ik dit ruilen?",
@@ -566,6 +584,7 @@
         "irregular": true,
         "separablePrefix": "terug"
       },
+      "pic": "right-arrow-curving-left",
       "en": "to take back, return",
       "example": {
         "nl": "Ik heb de jurk teruggebracht.",
@@ -596,6 +615,7 @@
         "irregular": false,
         "separablePrefix": "terug"
       },
+      "pic": "postbox",
       "en": "to send back",
       "example": {
         "nl": "Je kunt het pakket gratis terugsturen.",
@@ -618,6 +638,7 @@
       "lemma": "rits",
       "pos": "noun",
       "article": "de",
+      "pic": "zipper-mouth-face",
       "en": "zip",
       "example": {
         "nl": "De rits van mijn jas is kapot.",
@@ -648,6 +669,7 @@
         "aux": "hebben",
         "irregular": false
       },
+      "pic": "delivery-truck",
       "en": "to deliver",
       "example": {
         "nl": "Ze bezorgen het pakket morgen.",
@@ -757,6 +779,7 @@
       "id": "l-strak",
       "lemma": "strak",
       "pos": "adj",
+      "pic": "pinching-hand",
       "en": "tight",
       "example": {
         "nl": "Deze broek is te strak.",
@@ -799,6 +822,7 @@
       "id": "l-warm",
       "lemma": "warm",
       "pos": "adj",
+      "pic": "fire",
       "en": "warm",
       "example": {
         "nl": "Deze jas is warmer dan die.",
@@ -862,6 +886,7 @@
       "id": "l-kapot",
       "lemma": "kapot",
       "pos": "adj",
+      "pic": "broken-heart",
       "en": "broken, damaged",
       "example": {
         "nl": "De rits is kapot.",
@@ -883,6 +908,7 @@
       "id": "l-gratis",
       "lemma": "gratis",
       "pos": "adj",
+      "pic": "free-button",
       "en": "free of charge",
       "example": {
         "nl": "Het terugsturen is gratis.",
@@ -904,6 +930,7 @@
       "id": "l-zwart",
       "lemma": "zwart",
       "pos": "adj",
+      "pic": "black-circle",
       "en": "black",
       "example": {
         "nl": "Ik neem de zwarte jas.",
@@ -925,6 +952,7 @@
       "id": "l-wit",
       "lemma": "wit",
       "pos": "adj",
+      "pic": "white-circle",
       "en": "white",
       "example": {
         "nl": "Hij draagt een wit overhemd.",
@@ -946,6 +974,7 @@
       "id": "l-blauw",
       "lemma": "blauw",
       "pos": "adj",
+      "pic": "blue-circle",
       "en": "blue",
       "example": {
         "nl": "Heeft u deze broek in het blauw?",
@@ -967,6 +996,7 @@
       "id": "l-rood",
       "lemma": "rood",
       "pos": "adj",
+      "pic": "red-circle",
       "en": "red",
       "example": {
         "nl": "De rode jurk is mooier.",
@@ -989,6 +1019,7 @@
       "lemma": "voorraad",
       "pos": "noun",
       "article": "de",
+      "pic": "card-file-box",
       "en": "stock",
       "example": {
         "nl": "De blauwe trui is niet meer op voorraad.",

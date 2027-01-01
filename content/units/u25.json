@@ -39,6 +39,7 @@
       "pos": "noun",
       "article": "de",
       "plural": "meningen",
+      "pic": "thought-balloon",
       "en": "opinion",
       "example": {
         "nl": "Ik ben benieuwd naar jouw mening.",
@@ -109,6 +110,7 @@
       "pos": "noun",
       "article": "het",
       "plural": "voordelen",
+      "pic": "plus",
       "en": "advantage",
       "example": {
         "nl": "Het voordeel is dat je geen reistijd hebt.",
@@ -132,6 +134,7 @@
       "pos": "noun",
       "article": "het",
       "plural": "nadelen",
+      "pic": "minus",
       "en": "disadvantage",
       "example": {
         "nl": "Het nadeel is dat je je collega's weinig ziet.",
@@ -155,6 +158,7 @@
       "pos": "noun",
       "article": "de",
       "plural": "discussies",
+      "pic": "speech-balloon",
       "en": "discussion",
       "example": {
         "nl": "We hadden een lange discussie over het plan.",
@@ -178,6 +182,7 @@
       "pos": "noun",
       "article": "de",
       "plural": "voorstanders",
+      "pic": "thumbs-up",
       "en": "supporter, person in favour",
       "example": {
         "nl": "Ik ben een voorstander van gratis openbaar vervoer.",
@@ -201,6 +206,7 @@
       "pos": "noun",
       "article": "de",
       "plural": "tegenstanders",
+      "pic": "thumbs-down",
       "en": "opponent, person against",
       "example": {
         "nl": "Er zijn ook veel tegenstanders van het plan.",
@@ -224,6 +230,7 @@
       "pos": "noun",
       "article": "de",
       "plural": "binnensteden",
+      "pic": "cityscape",
       "en": "city centre",
       "example": {
         "nl": "In de binnenstad mag je niet overal parkeren.",
@@ -246,6 +253,7 @@
       "pos": "noun",
       "article": "de",
       "plural": "bewoners",
+      "pic": "house",
       "en": "resident",
       "example": {
         "nl": "De bewoners klagen over het lawaai.",
@@ -269,6 +277,7 @@
       "pos": "noun",
       "article": "de",
       "plural": "ondernemers",
+      "pic": "office-worker",
       "en": "business owner, entrepreneur",
       "example": {
         "nl": "De ondernemers zijn bang dat er minder klanten komen.",
@@ -290,6 +299,7 @@
       "lemma": "uitstoot",
       "pos": "noun",
       "article": "de",
+      "pic": "factory",
       "en": "emissions",
       "example": {
         "nl": "Minder auto's betekent minder uitstoot.",
@@ -336,6 +346,7 @@
       "pos": "noun",
       "article": "het",
       "plural": "gevolgen",
+      "pic": "water-wave",
       "en": "consequence",
       "example": {
         "nl": "Wat zijn de gevolgen voor de winkels?",
@@ -359,6 +370,7 @@
       "pos": "noun",
       "article": "de",
       "plural": "parkeergarages",
+      "pic": "p-button",
       "en": "car park, parking garage",
       "example": {
         "nl": "De parkeergarage is bijna vol.",
@@ -445,6 +457,7 @@
         "aux": "hebben",
         "irregular": true
       },
+      "pic": "prohibited",
       "en": "to forbid, to ban",
       "example": {
         "nl": "De gemeente wil vuurwerk verbieden.",
@@ -504,6 +517,7 @@
         "irregular": true,
         "separablePrefix": "toe"
       },
+      "pic": "chart-increasing",
       "en": "to increase",
       "example": {
         "nl": "Het aantal fietsers is sterk toegenomen.",
@@ -532,6 +546,7 @@
         "aux": "hebben/zijn",
         "irregular": false
       },
+      "pic": "chart-decreasing",
       "en": "to reduce, to decrease",
       "example": {
         "nl": "Deze maatregel vermindert de overlast.",
@@ -561,6 +576,7 @@
         "aux": "hebben",
         "irregular": false
       },
+      "pic": "chequered-flag",
       "en": "to reach",
       "example": {
         "nl": "Je kunt het centrum goed met de bus bereiken.",
@@ -601,6 +617,7 @@
       "id": "l-eerlijk",
       "lemma": "eerlijk",
       "pos": "adj",
+      "pic": "smiling-face-with-halo",
       "en": "honest, fair",
       "example": {
         "nl": "Eerlijk gezegd ben ik er niet zo blij mee.",
@@ -849,6 +866,7 @@
       "id": "l-volgens-mij",
       "lemma": "volgens mij",
       "pos": "phrase",
+      "pic": "thinking-face",
       "en": "in my opinion, I think",
       "example": {
         "nl": "Volgens mij is dat geen goed idee.",
@@ -870,6 +888,7 @@
       "id": "l-eens-zijn",
       "lemma": "het eens zijn met",
       "pos": "phrase",
+      "pic": "handshake",
       "en": "to agree with",
       "example": {
         "nl": "Ik ben het helemaal met je eens.",
@@ -891,6 +910,7 @@
       "id": "l-gelijk",
       "lemma": "gelijk hebben",
       "pos": "phrase",
+      "pic": "check-mark-button",
       "en": "to be right",
       "example": {
         "nl": "Daar heb je gelijk in.",
@@ -912,6 +932,7 @@
       "id": "l-hangt-af",
       "lemma": "dat hangt ervan af",
       "pos": "phrase",
+      "pic": "balance-scale",
       "en": "that depends",
       "example": {
         "nl": "Dat hangt ervan af hoeveel het kost.",

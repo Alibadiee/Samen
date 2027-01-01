@@ -39,6 +39,7 @@
       "pos": "noun",
       "article": "het",
       "plural": "rekeningnummers",
+      "pic": "bank",
       "en": "account number",
       "example": {
         "nl": "Vul hier uw rekeningnummer in.",
@@ -62,6 +63,7 @@
       "pos": "noun",
       "article": "het",
       "plural": "afschriften",
+      "pic": "receipt",
       "en": "bank statement",
       "example": {
         "nl": "Op mijn afschrift staat het bedrag twee keer.",
@@ -85,6 +87,7 @@
       "pos": "noun",
       "article": "het",
       "plural": "bedragen",
+      "pic": "euro-banknote",
       "en": "amount",
       "example": {
         "nl": "Welk bedrag moet ik betalen?",
@@ -108,6 +111,7 @@
       "pos": "noun",
       "article": "de",
       "plural": "betalingen",
+      "pic": "dollar-banknote",
       "en": "payment",
       "example": {
         "nl": "De betaling is nog niet binnen.",
@@ -153,6 +157,7 @@
       "pos": "noun",
       "article": "de",
       "plural": "aanmaningen",
+      "pic": "incoming-envelope",
       "en": "formal demand for payment",
       "example": {
         "nl": "Na de herinnering volgt een aanmaning.",
@@ -175,6 +180,7 @@
       "pos": "noun",
       "article": "de",
       "plural": "verzekeringen",
+      "pic": "shield",
       "en": "insurance",
       "example": {
         "nl": "Elke inwoner moet een zorgverzekering hebben.",
@@ -198,6 +204,7 @@
       "pos": "noun",
       "article": "de",
       "plural": "zorgverzekeringen",
+      "pic": "hospital",
       "en": "health insurance",
       "example": {
         "nl": "Onze zorgverzekering is dit jaar duurder.",
@@ -266,6 +273,7 @@
       "pos": "noun",
       "article": "de",
       "plural": "pinpassen",
+      "pic": "credit-card",
       "en": "debit card",
       "example": {
         "nl": "Ik ben mijn pinpas kwijt.",
@@ -289,6 +297,7 @@
       "pos": "noun",
       "article": "de",
       "plural": "pincodes",
+      "pic": "input-numbers",
       "en": "PIN code",
       "example": {
         "nl": "Geef je pincode nooit aan iemand anders.",
@@ -312,6 +321,7 @@
       "pos": "noun",
       "article": "het",
       "plural": "klantnummers",
+      "pic": "id-button",
       "en": "customer number",
       "example": {
         "nl": "Mag ik uw klantnummer?",
@@ -334,6 +344,7 @@
       "pos": "noun",
       "article": "de",
       "plural": "voorwaarden",
+      "pic": "scroll",
       "en": "condition, term",
       "example": {
         "nl": "Lees eerst de voorwaarden.",
@@ -357,6 +368,7 @@
       "pos": "noun",
       "article": "de",
       "plural": "termijnen",
+      "pic": "tear-off-calendar",
       "en": "instalment; period",
       "example": {
         "nl": "U kunt in drie termijnen betalen.",
@@ -380,6 +392,7 @@
       "pos": "noun",
       "article": "de",
       "plural": "oplichters",
+      "pic": "person-supervillain",
       "en": "scammer",
       "example": {
         "nl": "Oplichters sturen soms berichten die echt lijken.",
@@ -410,6 +423,7 @@
         "irregular": false,
         "separablePrefix": "over"
       },
+      "pic": "money-with-wings",
       "en": "to transfer (money)",
       "example": {
         "nl": "Ik maak het geld vanavond over.",
@@ -440,6 +454,7 @@
         "irregular": true,
         "separablePrefix": "af"
       },
+      "pic": "minus",
       "en": "to debit",
       "example": {
         "nl": "De premie wordt elke maand afgeschreven.",
@@ -470,6 +485,7 @@
         "irregular": false,
         "separablePrefix": "terug"
       },
+      "pic": "right-arrow-curving-left",
       "en": "to refund, to pay back into the account",
       "example": {
         "nl": "We storten het bedrag binnen vijf dagen terug.",
@@ -498,6 +514,7 @@
         "aux": "hebben",
         "irregular": true
       },
+      "pic": "balance-scale",
       "en": "to compare",
       "example": {
         "nl": "Vergelijk eerst de premies.",
@@ -555,6 +572,7 @@
         "aux": "hebben",
         "irregular": false
       },
+      "pic": "prohibited",
       "en": "to block",
       "example": {
         "nl": "De bank heeft mijn pinpas geblokkeerd.",
@@ -578,6 +596,7 @@
       "pos": "noun",
       "article": "de",
       "plural": "spaarrekeningen",
+      "pic": "pig-face",
       "en": "savings account",
       "example": {
         "nl": "Ik zet elke maand geld op mijn spaarrekening.",
@@ -601,6 +620,7 @@
       "pos": "noun",
       "article": "de",
       "plural": "rentes",
+      "pic": "chart-increasing",
       "en": "interest",
       "example": {
         "nl": "De rente op sparen is laag.",
@@ -624,6 +644,7 @@
       "pos": "noun",
       "article": "de",
       "plural": "schulden",
+      "pic": "chart-decreasing",
       "en": "debt; fault",
       "example": {
         "nl": "Hij heeft geen schulden.",
@@ -698,6 +719,7 @@
         "irregular": false,
         "separablePrefix": "bij"
       },
+      "pic": "coin",
       "en": "to pay extra",
       "example": {
         "nl": "Voor deze bril moet u vijftig euro bijbetalen.",
@@ -726,6 +748,7 @@
         "aux": "hebben",
         "irregular": false
       },
+      "pic": "memo",
       "en": "to state, mention",
       "example": {
         "nl": "Vermeld altijd het factuurnummer.",
@@ -746,6 +769,7 @@
       "id": "l-schriftelijk",
       "lemma": "schriftelijk",
       "pos": "adj",
+      "pic": "writing-hand",
       "en": "in writing, written",
       "example": {
         "nl": "U moet schriftelijk reageren.",
@@ -767,6 +791,7 @@
       "id": "l-dubbel",
       "lemma": "dubbel",
       "pos": "adj",
+      "pic": "person-with-bunny-ears",
       "en": "double",
       "example": {
         "nl": "Ik heb dubbel betaald.",

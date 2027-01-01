@@ -39,6 +39,7 @@
       "pos": "noun",
       "article": "de",
       "plural": "ouderavonden",
+      "pic": "cityscape-at-dusk",
       "en": "parents' evening",
       "example": {
         "nl": "Dinsdag is er een ouderavond op school.",
@@ -62,6 +63,7 @@
       "pos": "noun",
       "article": "het",
       "plural": "tienminutengesprekken",
+      "pic": "stopwatch",
       "en": "short parent-teacher talk",
       "example": {
         "nl": "Ik heb om half acht een tienminutengesprek.",
@@ -84,6 +86,7 @@
       "pos": "noun",
       "article": "de",
       "plural": "leerkrachten",
+      "pic": "teacher",
       "en": "teacher (primary school)",
       "example": {
         "nl": "De leerkracht van Sem is heel geduldig.",
@@ -107,6 +110,7 @@
       "pos": "noun",
       "article": "de",
       "plural": "leerlingen",
+      "pic": "child",
       "en": "pupil",
       "example": {
         "nl": "Er zitten dertig leerlingen in de klas.",
@@ -130,6 +134,7 @@
       "pos": "noun",
       "article": "de",
       "plural": "basisscholen",
+      "pic": "school",
       "en": "primary school",
       "example": {
         "nl": "Sem zit op de basisschool in onze wijk.",
@@ -153,6 +158,7 @@
       "pos": "noun",
       "article": "de",
       "plural": "groepen",
+      "pic": "busts-in-silhouette",
       "en": "group; year class in primary school",
       "example": {
         "nl": "Hij zit nu in groep zeven.",
@@ -176,6 +182,7 @@
       "pos": "noun",
       "article": "het",
       "plural": "rapporten",
+      "pic": "clipboard",
       "en": "school report",
       "example": {
         "nl": "Vrijdag krijgen de kinderen hun rapport.",
@@ -199,6 +206,7 @@
       "pos": "noun",
       "article": "de",
       "plural": "toetsen",
+      "pic": "memo",
       "en": "test",
       "example": {
         "nl": "De toets rekenen was moeilijk.",
@@ -222,6 +230,7 @@
       "pos": "noun",
       "article": "het",
       "plural": "vakken",
+      "pic": "books",
       "en": "subject",
       "example": {
         "nl": "Wat is je beste vak?",
@@ -244,6 +253,7 @@
       "lemma": "vooruitgang",
       "pos": "noun",
       "article": "de",
+      "pic": "chart-increasing",
       "en": "progress",
       "example": {
         "nl": "Er zit veel vooruitgang in zijn lezen.",
@@ -311,6 +321,7 @@
       "pos": "noun",
       "article": "de",
       "plural": "nieuwsbrieven",
+      "pic": "newspaper",
       "en": "newsletter",
       "example": {
         "nl": "De data staan in de nieuwsbrief.",
@@ -355,6 +366,7 @@
       "pos": "noun",
       "article": "de",
       "plural": "schoolreizen",
+      "pic": "bus",
       "en": "school trip",
       "example": {
         "nl": "De schoolreis gaat naar een dierentuin.",
@@ -377,6 +389,7 @@
       "pos": "noun",
       "article": "de",
       "plural": "ouderbijdragen",
+      "pic": "euro-banknote",
       "en": "parental contribution",
       "example": {
         "nl": "De ouderbijdrage is vrijwillig.",
@@ -398,6 +411,7 @@
       "lemma": "concentratie",
       "pos": "noun",
       "article": "de",
+      "pic": "brain",
       "en": "concentration",
       "example": {
         "nl": "Zijn concentratie is na de pauze minder.",
@@ -427,6 +441,7 @@
         "aux": "hebben",
         "irregular": false
       },
+      "pic": "abacus",
       "en": "to do arithmetic",
       "example": {
         "nl": "De kinderen rekenen elke ochtend.",
@@ -457,6 +472,7 @@
         "irregular": false,
         "separablePrefix": "op"
       },
+      "pic": "eyes",
       "en": "to pay attention",
       "example": {
         "nl": "Sem let niet altijd goed op.",
@@ -515,6 +531,7 @@
         "aux": "hebben",
         "irregular": false
       },
+      "pic": "crying-face",
       "en": "to bully",
       "example": {
         "nl": "Op deze school wordt pesten niet geaccepteerd.",
@@ -545,6 +562,7 @@
         "irregular": true,
         "separablePrefix": "na"
       },
+      "pic": "check-mark-button",
       "en": "to mark, to check",
       "example": {
         "nl": "De juf kijkt de toetsen na.",
@@ -602,6 +620,7 @@
         "irregular": false,
         "reflexive": true
       },
+      "pic": "worried-face",
       "en": "to worry",
       "example": {
         "nl": "Ik maak me zorgen over zijn concentratie.",
@@ -632,6 +651,7 @@
         "irregular": true,
         "separablePrefix": "mee"
       },
+      "pic": "person-raising-hand",
       "en": "to join in, take part",
       "example": {
         "nl": "Hij doet goed mee in de klas.",
@@ -652,6 +672,7 @@
       "id": "l-tevreden",
       "lemma": "tevreden",
       "pos": "adj",
+      "pic": "smiling-face-with-smiling-eyes",
       "en": "satisfied",
       "example": {
         "nl": "De juf is tevreden over hem.",
@@ -696,6 +717,7 @@
       "pos": "noun",
       "article": "het",
       "plural": "cijfers",
+      "pic": "keycap-10",
       "en": "mark, grade",
       "example": {
         "nl": "Voor taal had ze een goed cijfer.",
@@ -719,6 +741,7 @@
       "pos": "noun",
       "article": "de",
       "plural": "achterstanden",
+      "pic": "turtle",
       "en": "a lag, being behind",
       "example": {
         "nl": "Na zijn ziekte had hij een kleine achterstand.",
@@ -761,6 +784,7 @@
       "id": "l-begrijpend-lezen",
       "lemma": "begrijpend lezen",
       "pos": "phrase",
+      "pic": "open-book",
       "en": "reading comprehension",
       "example": {
         "nl": "Begrijpend lezen is nog lastig voor hem.",
@@ -803,6 +827,7 @@
       "pos": "noun",
       "article": "de",
       "plural": "directeuren",
+      "pic": "office-worker",
       "en": "head teacher, director",
       "example": {
         "nl": "De directeur opent de ouderavond.",
@@ -825,6 +850,7 @@
       "lemma": "overblijf",
       "pos": "noun",
       "article": "de",
+      "pic": "sandwich",
       "en": "lunchtime supervision at school",
       "example": {
         "nl": "Sem gaat drie dagen per week naar de overblijf.",
@@ -847,6 +873,7 @@
       "pos": "noun",
       "article": "de",
       "plural": "spreekbeurten",
+      "pic": "microphone",
       "en": "class presentation by a pupil",
       "example": {
         "nl": "Volgende week houdt Sem een spreekbeurt over vulkanen.",
@@ -869,6 +896,7 @@
       "lemma": "faalangst",
       "pos": "noun",
       "article": "de",
+      "pic": "anxious-face-with-sweat",
       "en": "fear of failure",
       "example": {
         "nl": "Sommige kinderen hebben last van faalangst.",
@@ -940,6 +968,7 @@
         "aux": "hebben",
         "irregular": false
       },
+      "pic": "guide-dog",
       "en": "to guide, support",
       "example": {
         "nl": "Een extra juf begeleidt de kleine groep.",

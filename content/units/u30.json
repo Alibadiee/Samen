@@ -60,6 +60,7 @@
       "lemma": "sleutelbos",
       "pos": "noun",
       "article": "de",
+      "pic": "key",
       "en": "bunch of keys",
       "example": {
         "nl": "Mijn sleutelbos lag nog op tafel.",
@@ -106,6 +107,7 @@
       "lemma": "getuige",
       "pos": "noun",
       "article": "de",
+      "pic": "eye",
       "en": "witness",
       "example": {
         "nl": "De overbuurman was onze enige getuige.",
@@ -137,6 +139,7 @@
         "irregular": false,
         "separablePrefix": "kwijt"
       },
+      "pic": "weary-face",
       "en": "to lose, to mislay",
       "example": {
         "nl": "Ik ben mijn sleutels kwijtgeraakt.",
@@ -167,6 +170,7 @@
         "irregular": true,
         "separablePrefix": "open"
       },
+      "pic": "door",
       "en": "to be open",
       "example": {
         "nl": "Het keukenraam bleek open te staan.",
@@ -188,6 +192,7 @@
     {
       "lemma": "plotseling",
       "pos": "adv",
+      "pic": "high-voltage",
       "en": "suddenly",
       "example": {
         "nl": "Plotseling hoorden we een stem.",
@@ -231,6 +236,7 @@
       "lemma": "inbreker",
       "pos": "noun",
       "article": "de",
+      "pic": "ninja",
       "en": "burglar",
       "example": {
         "nl": "De overbuurman dacht dat er een inbreker was.",
@@ -254,6 +260,7 @@
       "lemma": "alarm",
       "pos": "noun",
       "article": "het",
+      "pic": "police-car-light",
       "en": "alarm",
       "example": {
         "nl": "Toen ging het alarm af.",
@@ -277,6 +284,7 @@
       "lemma": "brandweer",
       "pos": "noun",
       "article": "de",
+      "pic": "fire-engine",
       "en": "fire brigade",
       "example": {
         "nl": "De brandweer was er binnen vijf minuten.",
@@ -299,6 +307,7 @@
       "lemma": "schuur",
       "pos": "noun",
       "article": "de",
+      "pic": "hut",
       "en": "shed",
       "example": {
         "nl": "De ladder staat in de schuur.",
@@ -322,6 +331,7 @@
       "lemma": "overbuurman",
       "pos": "noun",
       "article": "de",
+      "pic": "waving-hand",
       "en": "neighbour across the street",
       "example": {
         "nl": "Onze overbuurman ziet alles.",
@@ -351,6 +361,7 @@
         "aux": "hebben",
         "irregular": false
       },
+      "pic": "handshake",
       "en": "to trust",
       "example": {
         "nl": "Eerst vertrouwde de agent ons niet.",
@@ -381,6 +392,7 @@
         "irregular": false,
         "separablePrefix": "aan"
       },
+      "pic": "bell",
       "en": "to ring the doorbell",
       "example": {
         "nl": "Waarom heb je niet aangebeld?",
@@ -426,6 +438,7 @@
       "lemma": "toeval",
       "pos": "noun",
       "article": "het",
+      "pic": "game-die",
       "en": "coincidence, chance",
       "example": {
         "nl": "Door toeval kwamen we hem tegen.",
@@ -448,6 +461,7 @@
       "lemma": "paniek",
       "pos": "noun",
       "article": "de",
+      "pic": "face-screaming-in-fear",
       "en": "panic",
       "example": {
         "nl": "Ik raakte helemaal in paniek.",
@@ -470,6 +484,7 @@
       "lemma": "slotenmaker",
       "pos": "noun",
       "article": "de",
+      "pic": "toolbox",
       "en": "locksmith",
       "example": {
         "nl": "De slotenmaker kwam pas om middernacht.",
@@ -493,6 +508,7 @@
       "lemma": "rugzak",
       "pos": "noun",
       "article": "de",
+      "pic": "backpack",
       "en": "backpack",
       "example": {
         "nl": "Mijn sleutels zaten in mijn rugzak.",
@@ -516,6 +532,7 @@
       "lemma": "ladder",
       "pos": "noun",
       "article": "de",
+      "pic": "ladder",
       "en": "ladder",
       "example": {
         "nl": "De buurman haalde een ladder.",
@@ -539,6 +556,7 @@
       "lemma": "politie",
       "pos": "noun",
       "article": "de",
+      "pic": "police-car",
       "en": "police",
       "example": {
         "nl": "Iemand had de politie gebeld.",
@@ -561,6 +579,7 @@
       "lemma": "agent",
       "pos": "noun",
       "article": "de",
+      "pic": "police-officer",
       "en": "police officer",
       "example": {
         "nl": "De agent vroeg of we hier woonden.",
@@ -584,6 +603,7 @@
       "lemma": "bewijs",
       "pos": "noun",
       "article": "het",
+      "pic": "magnifying-glass-tilted-right",
       "en": "proof, evidence",
       "example": {
         "nl": "Kunt u bewijzen dat u hier woont? Een bewijs, graag.",
@@ -607,6 +627,7 @@
       "lemma": "einde",
       "pos": "noun",
       "article": "het",
+      "pic": "end-arrow",
       "en": "end",
       "example": {
         "nl": "Aan het einde moesten we allemaal lachen.",
@@ -638,6 +659,7 @@
         "separablePrefix": "buiten",
         "reflexive": true
       },
+      "pic": "locked-with-key",
       "en": "to lock out",
       "example": {
         "nl": "We hadden onszelf buitengesloten.",
@@ -667,6 +689,7 @@
         "aux": "hebben",
         "irregular": false
       },
+      "pic": "eyes",
       "en": "to notice",
       "example": {
         "nl": "Pas thuis merkte ik dat de sleutel weg was.",
@@ -696,6 +719,7 @@
         "aux": "hebben",
         "irregular": false
       },
+      "pic": "light-bulb",
       "en": "to discover",
       "example": {
         "nl": "Toen ontdekten we dat het raam openstond.",
@@ -725,6 +749,7 @@
         "aux": "zijn",
         "irregular": true
       },
+      "pic": "fearful-face",
       "en": "to be startled",
       "example": {
         "nl": "Ik ben me rot geschrokken.",
@@ -815,6 +840,7 @@
         "irregular": true,
         "separablePrefix": "weg"
       },
+      "pic": "automobile",
       "en": "to drive off",
       "example": {
         "nl": "De bus reed net weg.",
@@ -886,6 +912,7 @@
     {
       "lemma": "verbaasd",
       "pos": "adj",
+      "pic": "astonished-face",
       "en": "surprised",
       "example": {
         "nl": "De agent was verbaasd.",
@@ -907,6 +934,7 @@
     {
       "lemma": "opgelucht",
       "pos": "adj",
+      "pic": "relieved-face",
       "en": "relieved",
       "example": {
         "nl": "We waren enorm opgelucht.",
@@ -969,6 +997,7 @@
     {
       "lemma": "op slot",
       "pos": "phrase",
+      "pic": "locked",
       "en": "locked",
       "example": {
         "nl": "De deur was op slot.",
@@ -990,6 +1019,7 @@
     {
       "lemma": "niet te geloven",
       "pos": "phrase",
+      "pic": "exploding-head",
       "en": "unbelievable",
       "example": {
         "nl": "Echt niet te geloven!",

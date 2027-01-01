@@ -37,6 +37,7 @@
       "lemma": "zeespiegel",
       "pos": "noun",
       "article": "de",
+      "pic": "water-wave",
       "en": "sea level",
       "example": {
         "nl": "De zeespiegel stijgt langzaam.",
@@ -82,6 +83,7 @@
       "lemma": "stroom",
       "pos": "noun",
       "article": "de",
+      "pic": "high-voltage",
       "en": "electricity; stream",
       "example": {
         "nl": "De stroom is dit jaar goedkoper.",
@@ -104,6 +106,7 @@
       "lemma": "vervuiling",
       "pos": "noun",
       "article": "de",
+      "pic": "factory",
       "en": "pollution",
       "example": {
         "nl": "De vervuiling in de rivier neemt af.",
@@ -126,6 +129,7 @@
       "lemma": "opwarming",
       "pos": "noun",
       "article": "de",
+      "pic": "thermometer",
       "en": "warming",
       "example": {
         "nl": "De opwarming van de aarde gaat door.",
@@ -184,6 +188,7 @@
         "aux": "hebben",
         "irregular": false
       },
+      "pic": "fire",
       "en": "to heat",
       "example": {
         "nl": "Een warmtepomp kan het hele huis verwarmen.",
@@ -205,6 +210,7 @@
     {
       "lemma": "milieuvriendelijk",
       "pos": "adj",
+      "pic": "herb",
       "en": "environmentally friendly",
       "example": {
         "nl": "Fietsen is milieuvriendelijk.",
@@ -227,6 +233,7 @@
       "lemma": "duurzaamheid",
       "pos": "noun",
       "article": "de",
+      "pic": "recycling-symbol",
       "en": "sustainability",
       "example": {
         "nl": "Duurzaamheid is een belangrijk onderwerp op school.",
@@ -249,6 +256,7 @@
       "lemma": "klimaat",
       "pos": "noun",
       "article": "het",
+      "pic": "globe-showing-europe-africa",
       "en": "climate",
       "example": {
         "nl": "Het klimaat verandert.",
@@ -272,6 +280,7 @@
       "lemma": "klimaatverandering",
       "pos": "noun",
       "article": "de",
+      "pic": "hot-face",
       "en": "climate change",
       "example": {
         "nl": "Door klimaatverandering zijn de zomers heter.",
@@ -294,6 +303,7 @@
       "lemma": "zonnepaneel",
       "pos": "noun",
       "article": "het",
+      "pic": "bright-button",
       "en": "solar panel",
       "example": {
         "nl": "Op ons dak liggen zonnepanelen.",
@@ -340,6 +350,7 @@
       "lemma": "isolatie",
       "pos": "noun",
       "article": "de",
+      "pic": "brick",
       "en": "insulation",
       "example": {
         "nl": "Goede isolatie bespaart energie.",
@@ -385,6 +396,7 @@
       "lemma": "energierekening",
       "pos": "noun",
       "article": "de",
+      "pic": "receipt",
       "en": "energy bill",
       "example": {
         "nl": "Onze energierekening is flink gestegen.",
@@ -408,6 +420,7 @@
       "lemma": "subsidie",
       "pos": "noun",
       "article": "de",
+      "pic": "euro-banknote",
       "en": "subsidy, grant",
       "example": {
         "nl": "Je kunt subsidie aanvragen voor isolatie.",
@@ -431,6 +444,7 @@
       "lemma": "afval",
       "pos": "noun",
       "article": "het",
+      "pic": "wastebasket",
       "en": "waste",
       "example": {
         "nl": "Wij scheiden ons afval.",
@@ -476,6 +490,7 @@
       "lemma": "overstroming",
       "pos": "noun",
       "article": "de",
+      "pic": "ring-buoy",
       "en": "flood",
       "example": {
         "nl": "Na veel regen was er een overstroming.",
@@ -499,6 +514,7 @@
       "lemma": "droogte",
       "pos": "noun",
       "article": "de",
+      "pic": "desert",
       "en": "drought",
       "example": {
         "nl": "Door de droogte staat het water laag.",
@@ -521,6 +537,7 @@
       "lemma": "overheid",
       "pos": "noun",
       "article": "de",
+      "pic": "classical-building",
       "en": "government, authorities",
       "example": {
         "nl": "De overheid wil minder uitstoot.",
@@ -551,6 +568,7 @@
         "aux": "hebben",
         "irregular": false
       },
+      "pic": "pig-face",
       "en": "to save (energy, money)",
       "example": {
         "nl": "Met isolatie bespaar je veel geld.",
@@ -580,6 +598,7 @@
         "aux": "hebben",
         "irregular": false
       },
+      "pic": "electric-plug",
       "en": "to consume (energy)",
       "example": {
         "nl": "Deze koelkast verbruikt weinig stroom.",
@@ -609,6 +628,7 @@
         "aux": "hebben/zijn",
         "irregular": true
       },
+      "pic": "litter-in-bin-sign",
       "en": "to separate; to divorce",
       "example": {
         "nl": "In Nederland scheiden we plastic en papier.",
@@ -638,6 +658,7 @@
         "aux": "zijn",
         "irregular": true
       },
+      "pic": "chart-increasing",
       "en": "to rise",
       "example": {
         "nl": "De prijzen zijn gestegen.",
@@ -667,6 +688,7 @@
         "aux": "zijn",
         "irregular": false
       },
+      "pic": "chart-decreasing",
       "en": "to fall, drop",
       "example": {
         "nl": "Het gasverbruik is gedaald.",
@@ -697,6 +719,7 @@
         "irregular": false,
         "separablePrefix": "aan"
       },
+      "pic": "building-construction",
       "en": "to install, construct",
       "example": {
         "nl": "Er worden nieuwe leidingen aangelegd.",
@@ -727,6 +750,7 @@
         "irregular": false,
         "separablePrefix": "af"
       },
+      "pic": "prohibited",
       "en": "to abolish",
       "example": {
         "nl": "De regeling wordt afgeschaft.",
@@ -756,6 +780,7 @@
         "aux": "hebben",
         "irregular": false
       },
+      "pic": "shield",
       "en": "to protect",
       "example": {
         "nl": "Dijken beschermen ons tegen het water.",
@@ -806,6 +831,7 @@
     {
       "lemma": "duurzaam",
       "pos": "adj",
+      "pic": "seedling",
       "en": "sustainable",
       "example": {
         "nl": "We willen duurzaam wonen.",
@@ -827,6 +853,7 @@
     {
       "lemma": "zuinig",
       "pos": "adj",
+      "pic": "coin",
       "en": "economical, frugal",
       "example": {
         "nl": "Een zuinige auto is beter voor het milieu.",
@@ -869,6 +896,7 @@
       "lemma": "milieu",
       "pos": "noun",
       "article": "het",
+      "pic": "deciduous-tree",
       "en": "environment",
       "example": {
         "nl": "Vliegen is slecht voor het milieu.",

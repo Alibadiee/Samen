@@ -314,7 +314,8 @@ input.answer.bad { border-color: var(--bad); background: var(--bad-soft); }
 .play-body .big { font-size: 1.5rem; line-height: 1.35; }
 .play-body .nl { font-size: 1.5rem; line-height: 1.6; }
 @keyframes step { from { transform: translateX(24px); opacity: 0; } }
-.dock { position: sticky; bottom: 0; z-index: 10; display: flex; align-items: center; gap: 1rem 2rem; flex-wrap: wrap; padding: 1rem 0 calc(1rem + env(safe-area-inset-bottom)); background: var(--bg); --edge: var(--line); box-shadow: 0 -1px 0 var(--edge), 0 0 0 100vmax var(--bg); clip-path: inset(-1px -100vmax 0); }
+.dock-place { position: sticky; bottom: 0; z-index: 10; }
+.dock { position: relative; z-index: 1; display: flex; align-items: center; gap: 1rem 2rem; flex-wrap: wrap; padding: 1rem 0 calc(1rem + env(safe-area-inset-bottom)); background: var(--bg); --edge: var(--line); box-shadow: 0 -1px 0 var(--edge), 0 0 0 100vmax var(--bg); clip-path: inset(-1px -100vmax 0); }
 .dock.good { background: var(--good-soft); box-shadow: 0 0 0 100vmax var(--good-soft); animation: rise-in 0.22s ease-out; }
 .dock.bad { background: var(--bad-soft); box-shadow: 0 0 0 100vmax var(--bad-soft); animation: rise-in 0.22s ease-out; }
 .dock.warn { background: var(--warn-soft); box-shadow: 0 0 0 100vmax var(--warn-soft); }
@@ -402,6 +403,15 @@ input.answer.bad { border-color: var(--bad); background: var(--bad-soft); }
 .gloss .star svg { stroke: var(--bg); }
 .knew[aria-pressed='true'] { background: var(--good) !important; border-color: var(--good) !important; }
 
+/* Pictures of words */
+.pic { display: inline-grid; place-items: center; flex: none; vertical-align: middle; width: 2.3rem; aspect-ratio: 1; border-radius: 28%; background: #eef4fb; }
+.pic img { width: 72%; height: 72%; }
+.pic.m { width: 5.5rem; }
+.pic.l { width: clamp(5.5rem, 17vh, 8.5rem); animation: pop 0.3s ease; }
+.word > .pic { margin-inline: auto; }
+.gloss .pic { width: 2.8rem; margin-bottom: 0.2rem; }
+.match .option { display: flex; align-items: center; justify-content: center; gap: 0.3em 0.6rem; }
+
 /* Tap a word */
 .tap { cursor: pointer; border-radius: 5px; }
 .tap:hover { background: var(--accent-soft); }
@@ -454,7 +464,12 @@ input.answer.bad { border-color: var(--bad); background: var(--bad-soft); }
 .words li { display: grid; grid-template-columns: auto 1fr; align-items: center; }
 .word-more { grid-column: 1 / -1; }
 .words li + li { border-top: 1px solid var(--line); }
-.word-row { width: 100%; display: grid; grid-template-columns: 2.6rem minmax(8rem, 1fr) 1.4fr; align-items: center; gap: 0.5rem; text-align: left; border: 0; border-radius: 0; background: none; padding: 0.65rem 1rem; }
+.word-row { width: 100%; display: grid; grid-template-columns: 2.6rem 2.6rem minmax(7rem, 1fr) 1.4fr; align-items: center; gap: 0.5rem; text-align: left; border: 0; border-radius: 0; background: none; padding: 0.65rem 1rem; }
+@media (max-width: 600px) {
+  .word-row { grid-template-columns: 2rem 2.6rem 1fr; row-gap: 0; padding-left: 0.4rem; }
+  .word-row > :nth-child(-n + 2) { grid-row: 1 / span 2; }
+  .word-row > .muted { grid-column: 3; }
+}
 .word-row:hover, .word-row[aria-expanded='true'] { background: var(--surface-2); }
 .word-nl { font-weight: 600; }
 .word-more { padding: 0.8rem 1rem 1rem 4.1rem; }
@@ -562,6 +577,30 @@ td, th { padding: 0.4rem 0.5rem; border-bottom: 1px solid var(--line); text-alig
 
 /* On a short phone the full back of a card needs the room. */
 @media (max-width: 700px) and (max-height: 720px) { .teach:has(.flipped) .teacher { display: none; } }
+
+/* Someone looks over the answer bar when an answer is in. */
+.coach { position: absolute; right: 0; bottom: 100%; display: flex; align-items: flex-start; gap: 0.9rem; pointer-events: none; }
+.coach .teacher-says { max-width: 14rem; margin: 0.6rem 0 0; }
+.coach .teacher-says::after { left: auto; right: -8px; bottom: 50%; border-width: 2px 2px 0 0; transform: translateY(50%) rotate(45deg); }
+.coach-who { position: relative; width: 11rem; animation: look-over 0.35s cubic-bezier(0.3, 1.5, 0.5, 1); transform-origin: bottom; }
+.coach-who svg { display: block; width: 100%; overflow: hidden; }
+@keyframes look-over { from { transform: translateY(70%) scaleY(0.6); opacity: 0; } }
+.coach.party .coach-who svg { animation: jump 0.45s 0.3s ease-in-out 2; }
+@keyframes jump { 50% { transform: translateY(-12%); } }
+.sparks { position: absolute; left: 50%; top: 40%; }
+.sparks i { position: absolute; width: 0.5rem; height: 1.1rem; margin: -0.55rem -0.25rem; border-radius: 4px; background: var(--lamp); opacity: 0; animation: spark 0.8s 0.15s ease-out; }
+.sparks i:nth-child(3n) { background: var(--brick); }
+.sparks i:nth-child(3n + 1) { background: var(--accent-2); }
+@keyframes spark { from { opacity: 1; transform: translateY(-2rem) scaleY(0.4); } to { opacity: 0; transform: translateY(-8rem); } }
+.flyover { position: fixed; top: 16vh; left: -9rem; width: 8rem; animation: flyover 1.2s linear; }
+@keyframes flyover { to { transform: translate(calc(100vw + 18rem), -8vh); } }
+@media (max-width: 700px) {
+  .coach { gap: 0.6rem; }
+  .coach-who { width: 6.6rem; }
+  .coach .teacher-says { margin-top: 0; padding: 0.35rem 0.7rem; }
+}
+/* No room between the answers and the bar. */
+@media (max-height: 560px) { .coach { display: none; } }
 
 /* Little stories */
 .story h1 { font-size: 1.4rem; margin: 0; }

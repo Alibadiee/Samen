@@ -44,6 +44,7 @@
    "pos": "noun",
    "article": "de",
    "plural": "namen",
+   "pic": "identification-card",
    "en": "name",
    "fa": "نام",
    "example": {
@@ -113,6 +114,7 @@
    "pos": "noun",
    "article": "de",
    "plural": "buurmannen",
+   "pic": "man-white-hair",
    "en": "(male) neighbour",
    "fa": "همسایه (مرد)",
    "example": {
@@ -137,6 +139,7 @@
    "pos": "noun",
    "article": "de",
    "plural": "buurvrouwen",
+   "pic": "woman-white-hair",
    "en": "(female) neighbour",
    "fa": "همسایه (زن)",
    "example": {
@@ -160,6 +163,7 @@
    "pos": "noun",
    "article": "het",
    "plural": "adressen",
+   "pic": "round-pushpin",
    "en": "address",
    "fa": "نشانی",
    "example": {
@@ -183,6 +187,7 @@
    "pos": "noun",
    "article": "het",
    "plural": "huisnummers",
+   "pic": "input-numbers",
    "en": "house number",
    "fa": "پلاک",
    "example": {
@@ -206,6 +211,7 @@
    "pos": "noun",
    "article": "het",
    "plural": "telefoonnummers",
+   "pic": "mobile-phone",
    "en": "phone number",
    "fa": "شماره تلفن",
    "example": {
@@ -229,6 +235,7 @@
    "pos": "noun",
    "article": "het",
    "plural": "beroepen",
+   "pic": "toolbox",
    "en": "profession",
    "fa": "شغل",
    "example": {
@@ -252,6 +259,7 @@
    "pos": "noun",
    "article": "de",
    "plural": "banen",
+   "pic": "briefcase",
    "en": "job",
    "fa": "کار، شغل",
    "example": {
@@ -275,6 +283,7 @@
    "pos": "noun",
    "article": "de",
    "plural": "ingenieurs",
+   "pic": "construction-worker",
    "en": "engineer",
    "fa": "مهندس",
    "example": {
@@ -299,6 +308,7 @@
    "pos": "noun",
    "article": "de",
    "plural": "leraren",
+   "pic": "teacher",
    "en": "teacher",
    "fa": "معلم",
    "example": {
@@ -322,6 +332,7 @@
    "pos": "noun",
    "article": "de",
    "plural": "verpleegkundigen",
+   "pic": "health-worker",
    "en": "nurse",
    "fa": "پرستار",
    "example": {
@@ -345,6 +356,7 @@
    "pos": "noun",
    "article": "de",
    "plural": "collega's",
+   "pic": "busts-in-silhouette",
    "en": "colleague",
    "fa": "همکار",
    "example": {
@@ -368,6 +380,7 @@
    "pos": "noun",
    "article": "de",
    "plural": "cursussen",
+   "pic": "books",
    "en": "course",
    "fa": "دوره آموزشی",
    "example": {
@@ -391,6 +404,7 @@
    "pos": "noun",
    "article": "de",
    "plural": "hobby's",
+   "pic": "artist-palette",
    "en": "hobby",
    "fa": "سرگرمی",
    "example": {
@@ -449,6 +463,7 @@
     "aux": "hebben",
     "irregular": false
    },
+   "pic": "house",
    "en": "to live (reside)",
    "fa": "زندگی کردن (ساکن بودن)",
    "example": {
@@ -478,6 +493,7 @@
     "aux": "zijn",
     "irregular": true
    },
+   "pic": "person-walking",
    "en": "to come",
    "fa": "آمدن",
    "example": {
@@ -507,6 +523,7 @@
     "aux": "hebben",
     "irregular": false
    },
+   "pic": "technologist",
    "en": "to work",
    "fa": "کار کردن",
    "example": {
@@ -536,6 +553,7 @@
     "aux": "hebben",
     "irregular": true
    },
+   "pic": "speaking-head",
    "en": "to speak",
    "fa": "صحبت کردن",
    "example": {
@@ -565,6 +583,7 @@
     "aux": "hebben",
     "irregular": false
    },
+   "pic": "open-book",
    "en": "to learn",
    "fa": "یاد گرفتن",
    "example": {
@@ -595,6 +614,7 @@
     "separablePrefix": "kennis",
     "irregular": false
    },
+   "pic": "handshake",
    "en": "to get acquainted",
    "fa": "آشنا شدن",
    "example": {
@@ -625,6 +645,7 @@
     "separablePrefix": "voor",
     "irregular": false
    },
+   "pic": "person-raising-hand",
    "en": "to introduce",
    "fa": "معرفی کردن",
    "example": {
@@ -655,6 +676,7 @@
     "aux": "hebben",
     "irregular": true
    },
+   "pic": "light-bulb",
    "en": "to understand",
    "fa": "فهمیدن",
    "example": {
@@ -684,6 +706,7 @@
     "aux": "hebben",
     "irregular": false
    },
+   "pic": "repeat-button",
    "en": "to repeat",
    "fa": "تکرار کردن",
    "example": {
@@ -713,6 +736,7 @@
     "aux": "hebben",
     "irregular": false
    },
+   "pic": "input-latin-letters",
    "en": "to spell",
    "fa": "هجی کردن",
    "example": {
@@ -742,6 +766,7 @@
     "aux": "zijn",
     "irregular": false
    },
+   "pic": "delivery-truck",
    "en": "to move house",
    "fa": "اسباب‌کشی کردن",
    "example": {
@@ -763,6 +788,7 @@
    "id": "l-getrouwd",
    "lemma": "getrouwd",
    "pos": "adj",
+   "pic": "ring",
    "en": "married",
    "fa": "متأهل",
    "example": {
@@ -784,6 +810,7 @@
    "id": "l-aardig",
    "lemma": "aardig",
    "pos": "adj",
+   "pic": "smiling-face-with-smiling-eyes",
    "en": "kind, nice (of people)",
    "fa": "مهربان",
    "example": {
@@ -805,6 +832,7 @@
    "id": "l-druk",
    "lemma": "druk",
    "pos": "adj",
+   "pic": "person-running",
    "en": "busy",
    "fa": "شلوغ، پرمشغله",
    "example": {
@@ -826,6 +854,7 @@
    "id": "l-rustig",
    "lemma": "rustig",
    "pos": "adj",
+   "pic": "relieved-face",
    "en": "quiet, calm",
    "fa": "آرام",
    "example": {
@@ -847,6 +876,7 @@
    "id": "l-langzaam",
    "lemma": "langzaam",
    "pos": "adv",
+   "pic": "snail",
    "en": "slowly",
    "fa": "آهسته",
    "example": {
@@ -868,6 +898,7 @@
    "id": "l-welkom",
    "lemma": "welkom",
    "pos": "adj",
+   "pic": "hugging-face",
    "en": "welcome",
    "fa": "خوش آمدید",
    "example": {
@@ -932,6 +963,7 @@
    "id": "l-samen",
    "lemma": "samen",
    "pos": "adv",
+   "pic": "revolving-hearts",
    "en": "together",
    "fa": "با هم",
    "example": {
@@ -996,6 +1028,7 @@
    "id": "l-goedemorgen",
    "lemma": "goedemorgen",
    "pos": "interj",
+   "pic": "sunrise",
    "en": "good morning",
    "fa": "صبح بخیر",
    "example": {
@@ -1017,6 +1050,7 @@
    "id": "l-goedemiddag",
    "lemma": "goedemiddag",
    "pos": "interj",
+   "pic": "sun",
    "en": "good afternoon",
    "fa": "ظهر بخیر",
    "example": {
@@ -1038,6 +1072,7 @@
    "id": "l-goedenavond",
    "lemma": "goedenavond",
    "pos": "interj",
+   "pic": "cityscape-at-dusk",
    "en": "good evening",
    "fa": "عصر بخیر",
    "example": {
@@ -1059,6 +1094,7 @@
    "id": "l-tot-ziens",
    "lemma": "tot ziens",
    "pos": "phrase",
+   "pic": "waving-hand",
    "en": "goodbye",
    "fa": "خداحافظ",
    "example": {
@@ -1102,6 +1138,7 @@
    "id": "l-allebei",
    "lemma": "allebei",
    "pos": "pron",
+   "pic": "victory-hand",
    "en": "both",
    "fa": "هر دو",
    "example": {

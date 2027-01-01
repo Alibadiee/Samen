@@ -8,6 +8,7 @@ import { lemmaLabel } from '../../content/spoken';
 import { lexemeForCard, lexemeOf } from '../../learn/planner';
 import { parseCardId } from '../../learn/srs';
 import { Lemma } from '../components/Lemma';
+import { Pic } from '../components/Pic';
 import { Star } from '../components/Star';
 import { useApp } from '../context';
 import { loadEvening, openLesson, storeEvening } from '../lessonPlace';
@@ -453,6 +454,7 @@ function Wrap({ e, onMore }: { e: Evening; onMore: () => void }) {
               .map(({ id, l, missed }) => (
                 <li key={id}>
                   <Star id={id} label={lemmaLabel(l)} />
+                  <Pic l={l} />
                   <strong>
                     <Lemma l={l} />
                   </strong>

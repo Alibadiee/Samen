@@ -44,6 +44,7 @@
    "pos": "noun",
    "article": "het",
    "plural": "niveaus",
+   "pic": "antenna-bars",
    "en": "level",
    "example": {
     "nl": "Ik wil niveau B1 halen.",
@@ -67,6 +68,7 @@
    "pos": "noun",
    "article": "de",
    "plural": "kansen",
+   "pic": "game-die",
    "en": "chance",
    "example": {
     "nl": "Met een diploma heb je meer kans op werk.",
@@ -96,6 +98,7 @@
     "aux": "hebben",
     "irregular": false
    },
+   "pic": "cigarette",
    "en": "to smoke",
    "example": {
     "nl": "Hij rookt niet meer.",
@@ -118,6 +121,7 @@
    "lemma": "nieuwjaar",
    "pos": "noun",
    "article": "het",
+   "pic": "fireworks",
    "en": "New Year",
    "example": {
     "nl": "Met nieuwjaar maken mensen voornemens.",
@@ -148,6 +152,7 @@
     "irregular": true,
     "separablePrefix": "door"
    },
+   "pic": "fast-forward-button",
    "en": "to continue",
    "example": {
     "nl": "Ga zo door!",
@@ -177,6 +182,7 @@
     "aux": "zijn",
     "irregular": false
    },
+   "pic": "collision",
    "en": "to fail, to go wrong",
    "example": {
     "nl": "Het plan is mislukt.",
@@ -199,6 +205,7 @@
    "lemma": "toekomst",
    "pos": "noun",
    "article": "de",
+   "pic": "crystal-ball",
    "en": "future",
    "example": {
     "nl": "Wat zijn je plannen voor de toekomst?",
@@ -222,6 +229,7 @@
    "pos": "noun",
    "article": "het",
    "plural": "plannen",
+   "pic": "spiral-notepad",
    "en": "plan",
    "example": {
     "nl": "Ik heb een plan voor het nieuwe jaar.",
@@ -290,6 +298,7 @@
    "pos": "noun",
    "article": "het",
    "plural": "doelen",
+   "pic": "bullseye",
    "en": "goal",
    "example": {
     "nl": "Mijn doel is niveau B1.",
@@ -313,6 +322,7 @@
    "pos": "noun",
    "article": "de",
    "plural": "dromen",
+   "pic": "thought-balloon",
    "en": "dream",
    "example": {
     "nl": "Een eigen bedrijf is mijn droom.",
@@ -342,6 +352,7 @@
     "aux": "hebben",
     "irregular": false
    },
+   "pic": "sleeping-face",
    "en": "to dream",
    "example": {
     "nl": "Ik droom van een huis met een tuin.",
@@ -371,6 +382,7 @@
     "aux": "hebben",
     "irregular": false
    },
+   "pic": "crossed-fingers",
    "en": "to hope",
    "example": {
     "nl": "Ik hoop dat ik het examen haal.",
@@ -400,6 +412,7 @@
     "aux": "hebben",
     "irregular": true
    },
+   "pic": "thinking-face",
    "en": "to think",
    "example": {
     "nl": "Ik denk dat het gaat lukken.",
@@ -429,6 +442,7 @@
     "aux": "zijn",
     "irregular": false
    },
+   "pic": "party-popper",
    "en": "to succeed, to work out",
    "example": {
     "nl": "Het is me gelukt!",
@@ -488,6 +502,7 @@
     "aux": "zijn",
     "irregular": false
    },
+   "pic": "chart-decreasing",
    "en": "to fail (an exam)",
    "example": {
     "nl": "Als je zakt, mag je het opnieuw doen.",
@@ -511,6 +526,7 @@
    "pos": "noun",
    "article": "het",
    "plural": "rijbewijzen",
+   "pic": "identification-card",
    "en": "driving licence",
    "example": {
     "nl": "Mijn Iraanse rijbewijs is hier niet meer geldig.",
@@ -534,6 +550,7 @@
    "pos": "noun",
    "article": "de",
    "plural": "rijlessen",
+   "pic": "automobile",
    "en": "driving lesson",
    "example": {
     "nl": "Volgende week begin ik met rijles.",
@@ -556,6 +573,7 @@
    "lemma": "inburgering",
    "pos": "noun",
    "article": "de",
+   "pic": "graduation-cap",
    "en": "civic integration",
    "example": {
     "nl": "Voor de inburgering moet je examens doen.",
@@ -585,6 +603,7 @@
     "aux": "hebben",
     "irregular": false
    },
+   "pic": "briefcase",
    "en": "to apply for a job",
    "example": {
     "nl": "Na het examen ga ik solliciteren.",
@@ -608,6 +627,7 @@
    "pos": "noun",
    "article": "het",
    "plural": "bedrijven",
+   "pic": "office-building",
    "en": "company, business",
    "example": {
     "nl": "Ze wil later een eigen bedrijf beginnen.",
@@ -630,6 +650,7 @@
    "lemma": "vrijwilligerswerk",
    "pos": "noun",
    "article": "het",
+   "pic": "handshake",
    "en": "voluntary work",
    "example": {
     "nl": "Ik ga vrijwilligerswerk doen in de bibliotheek.",
@@ -659,6 +680,7 @@
     "aux": "hebben",
     "irregular": false
    },
+   "pic": "pig-face",
    "en": "to save (money)",
    "example": {
     "nl": "Wij sparen voor een reis naar Japan.",
@@ -682,6 +704,7 @@
    "pos": "noun",
    "article": "de",
    "plural": "hypotheken",
+   "pic": "bank",
    "en": "mortgage",
    "example": {
     "nl": "Voor een koophuis heb je een hypotheek nodig.",
@@ -705,6 +728,7 @@
    "pos": "noun",
    "article": "het",
    "plural": "koophuizen",
+   "pic": "house-with-garden",
    "en": "owner-occupied house",
    "example": {
     "nl": "Over een paar jaar willen we een koophuis.",
@@ -734,6 +758,7 @@
     "aux": "hebben/zijn",
     "irregular": false
    },
+   "pic": "butterfly",
    "en": "to change",
    "example": {
     "nl": "Volgend jaar verandert er veel.",
@@ -763,6 +788,7 @@
     "aux": "hebben/zijn",
     "irregular": false
    },
+   "pic": "stop-sign",
    "en": "to stop, to quit",
    "example": {
     "nl": "Hij wil stoppen met roken.",
@@ -793,6 +819,7 @@
     "irregular": true,
     "separablePrefix": "vol"
    },
+   "pic": "flexed-biceps",
    "en": "to keep up, to persevere",
    "example": {
     "nl": "Het is moeilijk om dat vol te houden.",
@@ -844,6 +871,7 @@
    "id": "l-misschien",
    "lemma": "misschien",
    "pos": "adv",
+   "pic": "person-shrugging",
    "en": "maybe",
    "example": {
     "nl": "Misschien ga ik volgend jaar studeren.",
@@ -886,6 +914,7 @@
    "id": "l-zeker",
    "lemma": "zeker",
    "pos": "adv",
+   "pic": "hundred-points",
    "en": "certainly, sure",
    "example": {
     "nl": "Ik kom zeker.",
@@ -907,6 +936,7 @@
    "id": "l-binnenkort",
    "lemma": "binnenkort",
    "pos": "adv",
+   "pic": "soon-arrow",
    "en": "soon, shortly",
    "example": {
     "nl": "Binnenkort krijg ik de uitslag.",

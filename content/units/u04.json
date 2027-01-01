@@ -44,6 +44,7 @@
    "pos": "noun",
    "article": "het",
    "plural": "appartementen",
+   "pic": "office-building",
    "en": "apartment",
    "fa": "آپارتمان",
    "example": {
@@ -67,6 +68,7 @@
    "pos": "noun",
    "article": "de",
    "plural": "woonkamers",
+   "pic": "couch-and-lamp",
    "en": "living room",
    "fa": "اتاق نشیمن",
    "example": {
@@ -90,6 +92,7 @@
    "pos": "noun",
    "article": "de",
    "plural": "keukens",
+   "pic": "cooking",
    "en": "kitchen",
    "fa": "آشپزخانه",
    "example": {
@@ -113,6 +116,7 @@
    "pos": "noun",
    "article": "de",
    "plural": "slaapkamers",
+   "pic": "bed",
    "en": "bedroom",
    "fa": "اتاق خواب",
    "example": {
@@ -136,6 +140,7 @@
    "pos": "noun",
    "article": "de",
    "plural": "badkamers",
+   "pic": "bathtub",
    "en": "bathroom",
    "fa": "حمام",
    "example": {
@@ -159,6 +164,7 @@
    "pos": "noun",
    "article": "het",
    "plural": "toiletten",
+   "pic": "toilet",
    "en": "toilet",
    "fa": "توالت",
    "example": {
@@ -228,6 +234,7 @@
    "pos": "noun",
    "article": "de",
    "plural": "tuinen",
+   "pic": "tulip",
    "en": "garden",
    "fa": "حیاط، باغچه",
    "example": {
@@ -274,6 +281,7 @@
    "pos": "noun",
    "article": "de",
    "plural": "deuren",
+   "pic": "door",
    "en": "door",
    "fa": "در",
    "example": {
@@ -297,6 +305,7 @@
    "pos": "noun",
    "article": "het",
    "plural": "ramen",
+   "pic": "window",
    "en": "window",
    "fa": "پنجره",
    "example": {
@@ -343,6 +352,7 @@
    "pos": "noun",
    "article": "de",
    "plural": "stoelen",
+   "pic": "chair",
    "en": "chair",
    "fa": "صندلی",
    "example": {
@@ -390,6 +400,7 @@
    "pos": "noun",
    "article": "de",
    "plural": "kasten",
+   "pic": "file-cabinet",
    "en": "cupboard, wardrobe",
    "fa": "کمد",
    "example": {
@@ -413,6 +424,7 @@
    "pos": "noun",
    "article": "de",
    "plural": "lampen",
+   "pic": "light-bulb",
    "en": "lamp",
    "fa": "چراغ",
    "example": {
@@ -436,6 +448,7 @@
    "pos": "noun",
    "article": "de",
    "plural": "sleutels",
+   "pic": "key",
    "en": "key",
    "fa": "کلید",
    "example": {
@@ -459,6 +472,7 @@
    "pos": "noun",
    "article": "de",
    "plural": "buurten",
+   "pic": "houses",
    "en": "neighbourhood",
    "fa": "محله",
    "example": {
@@ -529,6 +543,7 @@
    "pos": "noun",
    "article": "het",
    "plural": "stoplichten",
+   "pic": "vertical-traffic-light",
    "en": "traffic light",
    "fa": "چراغ راهنمایی",
    "example": {
@@ -552,6 +567,7 @@
    "pos": "noun",
    "article": "de",
    "plural": "bruggen",
+   "pic": "bridge-at-night",
    "en": "bridge",
    "fa": "پل",
    "example": {
@@ -575,6 +591,7 @@
    "pos": "noun",
    "article": "het",
    "plural": "pleinen",
+   "pic": "fountain",
    "en": "square",
    "fa": "میدان",
    "example": {
@@ -598,6 +615,7 @@
    "pos": "noun",
    "article": "het",
    "plural": "parken",
+   "pic": "national-park",
    "en": "park",
    "fa": "پارک",
    "example": {
@@ -621,6 +639,7 @@
    "pos": "noun",
    "article": "de",
    "plural": "haltes",
+   "pic": "bus-stop",
    "en": "stop (bus, tram)",
    "fa": "ایستگاه (اتوبوس)",
    "example": {
@@ -644,6 +663,7 @@
    "pos": "noun",
    "article": "het",
    "plural": "stations",
+   "pic": "station",
    "en": "station",
    "fa": "ایستگاه قطار",
    "example": {
@@ -667,6 +687,7 @@
    "pos": "noun",
    "article": "de",
    "plural": "apotheken",
+   "pic": "pill",
    "en": "pharmacy",
    "fa": "داروخانه",
    "example": {
@@ -690,6 +711,7 @@
    "pos": "noun",
    "article": "de",
    "plural": "bakkers",
+   "pic": "baguette-bread",
    "en": "baker, bakery",
    "fa": "نانوایی",
    "example": {
@@ -713,6 +735,7 @@
    "pos": "noun",
    "article": "het",
    "plural": "gemeentehuizen",
+   "pic": "classical-building",
    "en": "town hall",
    "fa": "شهرداری",
    "example": {
@@ -736,6 +759,7 @@
    "pos": "noun",
    "article": "de",
    "plural": "bibliotheken",
+   "pic": "books",
    "en": "library",
    "fa": "کتابخانه",
    "example": {
@@ -759,6 +783,7 @@
    "pos": "noun",
    "article": "de",
    "plural": "wegen",
+   "pic": "motorway",
    "en": "way, road",
    "fa": "راه",
    "example": {
@@ -788,6 +813,7 @@
     "aux": "hebben/zijn",
     "irregular": true
    },
+   "pic": "person-walking",
    "en": "to walk",
    "fa": "راه رفتن",
    "example": {
@@ -846,6 +872,7 @@
     "aux": "hebben",
     "irregular": true
    },
+   "pic": "person-standing",
    "en": "to stand, be (upright)",
    "fa": "ایستادن، قرار داشتن",
    "example": {
@@ -875,6 +902,7 @@
     "aux": "hebben",
     "irregular": true
    },
+   "pic": "framed-picture",
    "en": "to hang",
    "fa": "آویزان بودن",
    "example": {
@@ -904,6 +932,7 @@
     "aux": "hebben",
     "irregular": true
    },
+   "pic": "person-in-lotus-position",
    "en": "to sit, be (inside)",
    "fa": "نشستن",
    "example": {
@@ -993,6 +1022,7 @@
     "aux": "hebben",
     "irregular": false
    },
+   "pic": "footprints",
    "en": "to follow",
    "fa": "دنبال کردن",
    "example": {
@@ -1022,6 +1052,7 @@
     "aux": "hebben",
     "irregular": true
    },
+   "pic": "magnifying-glass-tilted-right",
    "en": "to find",
    "fa": "پیدا کردن",
    "example": {
@@ -1045,6 +1076,7 @@
    "pos": "noun",
    "article": "de",
    "plural": "muren",
+   "pic": "brick",
    "en": "wall",
    "fa": "دیوار",
    "example": {
@@ -1068,6 +1100,7 @@
    "pos": "noun",
    "article": "de",
    "plural": "kerken",
+   "pic": "church",
    "en": "church",
    "fa": "کلیسا",
    "example": {
@@ -1089,6 +1122,7 @@
    "id": "l-rechtdoor",
    "lemma": "rechtdoor",
    "pos": "adv",
+   "pic": "up-arrow",
    "en": "straight on",
    "fa": "مستقیم",
    "example": {
@@ -1110,6 +1144,7 @@
    "id": "l-linksaf",
    "lemma": "linksaf",
    "pos": "adv",
+   "pic": "left-arrow",
    "en": "(turn) left",
    "fa": "(پیچیدن) به چپ",
    "example": {
@@ -1131,6 +1166,7 @@
    "id": "l-rechtsaf",
    "lemma": "rechtsaf",
    "pos": "adv",
+   "pic": "right-arrow",
    "en": "(turn) right",
    "fa": "(پیچیدن) به راست",
    "example": {
@@ -1194,6 +1230,7 @@
    "id": "l-ver",
    "lemma": "ver",
    "pos": "adj",
+   "pic": "telescope",
    "en": "far",
    "fa": "دور",
    "example": {
@@ -1215,6 +1252,7 @@
    "id": "l-licht",
    "lemma": "licht",
    "pos": "adj",
+   "pic": "bright-button",
    "en": "bright, light",
    "fa": "روشن",
    "example": {
@@ -1236,6 +1274,7 @@
    "id": "l-beneden",
    "lemma": "beneden",
    "pos": "adv",
+   "pic": "down-arrow",
    "en": "downstairs",
    "fa": "طبقه پایین",
    "example": {

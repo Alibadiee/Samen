@@ -26,3 +26,5 @@ External services (all optional except Supabase for sync):
 | GitHub Actions | CI on each push (typecheck, lint, tests, E2E) | Free minutes on private repos |
 
 Data files: `content/wordlists/opentaal-wordlist.txt.gz` from OpenTaal (BSD / CC BY 3.0), see the ATTRIBUTION file next to it.
+
+Pictures: `public/pics` from Fluent Emoji (flat) by Microsoft (MIT), see LICENSE.txt there.

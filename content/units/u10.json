@@ -43,6 +43,7 @@
       "lemma": "trein",
       "pos": "noun",
       "article": "de",
+      "pic": "train",
       "en": "train",
       "example": {
         "nl": "De trein naar Amsterdam vertrekt van spoor vijf.",
@@ -66,6 +67,7 @@
       "lemma": "spoor",
       "pos": "noun",
       "article": "het",
+      "pic": "railway-track",
       "en": "track, platform number",
       "example": {
         "nl": "Onze trein staat op spoor twee.",
@@ -88,6 +90,7 @@
       "lemma": "perron",
       "pos": "noun",
       "article": "het",
+      "pic": "station",
       "en": "platform",
       "example": {
         "nl": "Er staan veel mensen op het perron.",
@@ -111,6 +114,7 @@
       "lemma": "tram",
       "pos": "noun",
       "article": "de",
+      "pic": "tram-car",
       "en": "tram",
       "example": {
         "nl": "Ik ben met de tram gekomen.",
@@ -133,6 +137,7 @@
       "lemma": "ov-chipkaart",
       "pos": "noun",
       "article": "de",
+      "pic": "credit-card",
       "en": "public transport card",
       "example": {
         "nl": "Mijn ov-chipkaart is leeg.",
@@ -156,6 +161,7 @@
       "lemma": "kaartje",
       "pos": "noun",
       "article": "het",
+      "pic": "ticket",
       "en": "ticket",
       "example": {
         "nl": "Ik heb een kaartje bij de automaat gekocht.",
@@ -179,6 +185,7 @@
       "lemma": "saldo",
       "pos": "noun",
       "article": "het",
+      "pic": "money-bag",
       "en": "balance (money on a card)",
       "example": {
         "nl": "Er staat niet genoeg saldo op mijn kaart.",
@@ -201,6 +208,7 @@
       "lemma": "automaat",
       "pos": "noun",
       "article": "de",
+      "pic": "atm-sign",
       "en": "machine (ticket, coffee)",
       "example": {
         "nl": "De automaat is kapot.",
@@ -223,6 +231,7 @@
       "lemma": "vertraging",
       "pos": "noun",
       "article": "de",
+      "pic": "hourglass-not-done",
       "en": "delay",
       "example": {
         "nl": "De trein heeft tien minuten vertraging.",
@@ -246,6 +255,7 @@
       "lemma": "storing",
       "pos": "noun",
       "article": "de",
+      "pic": "warning",
       "en": "breakdown, disruption",
       "example": {
         "nl": "Door een storing rijden er geen treinen.",
@@ -291,6 +301,7 @@
       "lemma": "chauffeur",
       "pos": "noun",
       "article": "de",
+      "pic": "pilot",
       "en": "driver",
       "example": {
         "nl": "De chauffeur heeft even gewacht.",
@@ -314,6 +325,7 @@
       "lemma": "reiziger",
       "pos": "noun",
       "article": "de",
+      "pic": "luggage",
       "en": "traveller, passenger",
       "example": {
         "nl": "Alle reizigers zijn uitgestapt.",
@@ -337,6 +349,7 @@
       "lemma": "richting",
       "pos": "noun",
       "article": "de",
+      "pic": "compass",
       "en": "direction",
       "example": {
         "nl": "Neem de trein in de richting van Den Haag.",
@@ -360,6 +373,7 @@
       "lemma": "overstap",
       "pos": "noun",
       "article": "de",
+      "pic": "shuffle-tracks-button",
       "en": "change (of train)",
       "example": {
         "nl": "Ik heb de overstap in Amersfoort gemist.",
@@ -390,6 +404,7 @@
         "irregular": true,
         "separablePrefix": "aan"
       },
+      "pic": "airplane-arrival",
       "en": "to arrive",
       "example": {
         "nl": "We zijn om negen uur aangekomen.",
@@ -568,6 +583,7 @@
         "irregular": true,
         "separablePrefix": "op"
       },
+      "pic": "battery",
       "en": "to top up, charge",
       "example": {
         "nl": "Ik heb mijn kaart opgeladen.",
@@ -597,6 +613,7 @@
         "aux": "hebben/zijn",
         "irregular": true
       },
+      "pic": "automobile",
       "en": "to drive, run (of trains)",
       "example": {
         "nl": "Vandaag rijden er minder treinen.",
@@ -626,6 +643,7 @@
         "aux": "zijn",
         "irregular": true
       },
+      "pic": "fallen-leaf",
       "en": "to fall",
       "example": {
         "nl": "Er is een boom op het spoor gevallen.",
@@ -656,6 +674,7 @@
         "irregular": true,
         "separablePrefix": "uit"
       },
+      "pic": "cross-mark",
       "en": "to be cancelled",
       "example": {
         "nl": "Mijn trein is uitgevallen.",
@@ -713,6 +732,7 @@
         "aux": "zijn",
         "irregular": false
       },
+      "pic": "collision",
       "en": "to happen",
       "example": {
         "nl": "Wat is er gebeurd?",
@@ -742,6 +762,7 @@
         "aux": "hebben/zijn",
         "irregular": true
       },
+      "pic": "person-facepalming",
       "en": "to forget",
       "example": {
         "nl": "Ik ben mijn kaart vergeten.",
@@ -763,6 +784,7 @@
       "id": "l-te-laat",
       "lemma": "te laat",
       "pos": "phrase",
+      "pic": "alarm-clock",
       "en": "late",
       "example": {
         "nl": "Sorry, ik ben te laat.",
@@ -784,6 +806,7 @@
       "id": "l-op-tijd",
       "lemma": "op tijd",
       "pos": "phrase",
+      "pic": "check-mark-button",
       "en": "on time",
       "example": {
         "nl": "Gelukkig was de bus op tijd.",
@@ -805,6 +828,7 @@
       "id": "l-gelukkig",
       "lemma": "gelukkig",
       "pos": "adv",
+      "pic": "four-leaf-clover",
       "en": "fortunately",
       "example": {
         "nl": "Gelukkig is er niets gebeurd.",
@@ -827,6 +851,7 @@
       "lemma": "dienstregeling",
       "pos": "noun",
       "article": "de",
+      "pic": "clipboard",
       "en": "timetable (transport)",
       "example": {
         "nl": "De dienstregeling is in december veranderd.",
@@ -849,6 +874,7 @@
       "lemma": "loket",
       "pos": "noun",
       "article": "het",
+      "pic": "admission-tickets",
       "en": "ticket window, counter",
       "example": {
         "nl": "Bij het loket kunt u vragen stellen.",
@@ -872,6 +898,7 @@
       "lemma": "spits",
       "pos": "noun",
       "article": "de",
+      "pic": "busts-in-silhouette",
       "en": "rush hour",
       "example": {
         "nl": "In de spits is de trein heel vol.",
@@ -918,6 +945,7 @@
       "lemma": "file",
       "pos": "noun",
       "article": "de",
+      "pic": "sport-utility-vehicle",
       "en": "traffic jam",
       "example": {
         "nl": "Door de file was de bus laat.",
@@ -948,6 +976,7 @@
         "aux": "hebben/zijn",
         "irregular": false
       },
+      "pic": "world-map",
       "en": "to travel",
       "example": {
         "nl": "Ik heb veel met de trein gereisd.",
@@ -977,6 +1006,7 @@
         "aux": "hebben",
         "irregular": false
       },
+      "pic": "magnifying-glass-tilted-left",
       "en": "to check",
       "example": {
         "nl": "De conducteur heeft de kaartjes gecontroleerd.",

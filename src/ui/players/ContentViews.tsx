@@ -9,6 +9,7 @@ import { stageAt } from '../cast/act';
 import { useSpeaking } from '../cast/live';
 import { Stage } from '../cast/Stage';
 import { playSound } from '../sound';
+import { countAnswer } from '../streak';
 import { Continue, Dock } from '../components/Dock';
 import { Dutch, LocalWords } from '../components/Dutch';
 import { PersianNote, Speak } from '../components/bits';
@@ -38,6 +39,7 @@ export function Questions({ questions, saved, onKeep, onDone }: { questions: Que
   const [right, setRight] = useState(() => keptNumber(saved?.right, keptNumber(saved?.k, questions.length - 1)));
   const [picked, setPicked] = useState<number | null>(null);
   const [checked, setChecked] = useState(false);
+  const [row, setRow] = useState(0);
   const q = questions[k]!;
   const ok = picked === q.correct;
   const pick = (i: number) => {
@@ -45,6 +47,7 @@ export function Questions({ questions, saved, onKeep, onDone }: { questions: Que
     const good = i === q.correct;
     playSound(good ? 'right' : 'wrong');
     setPicked(i);
+    setRow(countAnswer(good));
     if (good) setRight(right + 1);
     setChecked(true);
   };
@@ -81,6 +84,7 @@ export function Questions({ questions, saved, onKeep, onDone }: { questions: Que
       </div>
       {checked && (
         <Dock
+          coach={{ seed: q.id, row }}
           tone={ok ? 'good' : 'bad'}
           title={ok ? 'Goed zo!' : 'Not quite.'}
           actions={

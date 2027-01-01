@@ -49,6 +49,7 @@
         "aux": "hebben",
         "irregular": false
       },
+      "pic": "face-with-steam-from-nose",
       "en": "to complain",
       "fa": "شکایت کردن",
       "example": {
@@ -71,6 +72,7 @@
       "lemma": "klantenservice",
       "pos": "noun",
       "article": "de",
+      "pic": "headphone",
       "en": "customer service",
       "example": {
         "nl": "Ik bel de klantenservice.",
@@ -93,6 +95,7 @@
       "pos": "noun",
       "article": "de",
       "plural": "medewerkers",
+      "pic": "office-worker",
       "en": "employee, staff member",
       "fa": "کارمند",
       "example": {
@@ -116,6 +119,7 @@
       "pos": "noun",
       "article": "de",
       "plural": "bestellingen",
+      "pic": "shopping-cart",
       "en": "order",
       "fa": "سفارش",
       "example": {
@@ -139,6 +143,7 @@
       "pos": "noun",
       "article": "het",
       "plural": "bestelnummers",
+      "pic": "input-numbers",
       "en": "order number",
       "example": {
         "nl": "Wat is uw bestelnummer?",
@@ -161,6 +166,7 @@
       "pos": "noun",
       "article": "de",
       "plural": "bezorgingen",
+      "pic": "package",
       "en": "delivery",
       "example": {
         "nl": "De bezorging is gratis.",
@@ -183,6 +189,7 @@
       "pos": "noun",
       "article": "de",
       "plural": "bezorgers",
+      "pic": "delivery-truck",
       "en": "delivery person",
       "example": {
         "nl": "De bezorger belde niet aan.",
@@ -272,6 +279,7 @@
       "pos": "noun",
       "article": "de",
       "plural": "schades",
+      "pic": "collision",
       "en": "damage",
       "fa": "خسارت",
       "example": {
@@ -293,6 +301,7 @@
     {
       "lemma": "beschadigd",
       "pos": "adj",
+      "pic": "broken-heart",
       "en": "damaged",
       "fa": "آسیب‌دیده",
       "example": {
@@ -316,6 +325,7 @@
       "pos": "noun",
       "article": "de",
       "plural": "oplossingen",
+      "pic": "light-bulb",
       "en": "solution",
       "fa": "راه‌حل",
       "example": {
@@ -346,6 +356,7 @@
         "separablePrefix": "op",
         "irregular": false
       },
+      "pic": "puzzle-piece",
       "en": "to solve",
       "fa": "حل کردن",
       "example": {
@@ -375,6 +386,7 @@
         "aux": "hebben",
         "irregular": false
       },
+      "pic": "clipboard",
       "en": "to arrange, sort out",
       "example": {
         "nl": "Ik ga het voor u regelen.",
@@ -403,6 +415,7 @@
         "aux": "hebben",
         "irregular": true
       },
+      "pic": "counterclockwise-arrows-button",
       "en": "to replace",
       "fa": "تعویض کردن",
       "example": {
@@ -432,6 +445,7 @@
         "aux": "hebben",
         "irregular": false
       },
+      "pic": "wrench",
       "en": "to repair",
       "fa": "تعمیر کردن",
       "example": {
@@ -455,6 +469,7 @@
       "pos": "noun",
       "article": "de",
       "plural": "monteurs",
+      "pic": "mechanic",
       "en": "mechanic, service engineer",
       "example": {
         "nl": "De monteur komt tussen acht en twaalf.",
@@ -483,6 +498,7 @@
         "aux": "hebben",
         "irregular": false
       },
+      "pic": "crossed-fingers",
       "en": "to promise",
       "fa": "قول دادن",
       "example": {
@@ -513,6 +529,7 @@
         "separablePrefix": "terug",
         "irregular": false
       },
+      "pic": "money-with-wings",
       "en": "to refund",
       "example": {
         "nl": "Ze betalen het geld terug.",
@@ -535,6 +552,7 @@
       "pos": "noun",
       "article": "de",
       "plural": "vergoedingen",
+      "pic": "euro-banknote",
       "en": "compensation",
       "fa": "غرامت",
       "example": {
@@ -557,6 +575,7 @@
       "lemma": "lawaai",
       "pos": "noun",
       "article": "het",
+      "pic": "speaker-high-volume",
       "en": "noise",
       "fa": "سروصدا",
       "example": {
@@ -579,6 +598,7 @@
       "lemma": "overlast",
       "pos": "noun",
       "article": "de",
+      "pic": "pouting-face",
       "en": "nuisance",
       "example": {
         "nl": "We hebben overlast van de muziek.",
@@ -599,6 +619,7 @@
     {
       "lemma": "ontevreden",
       "pos": "adj",
+      "pic": "angry-face",
       "en": "dissatisfied",
       "fa": "ناراضی",
       "example": {
@@ -620,6 +641,7 @@
     {
       "lemma": "vervelend",
       "pos": "adj",
+      "pic": "unamused-face",
       "en": "annoying, unfortunate",
       "example": {
         "nl": "Wat vervelend voor u.",
@@ -744,6 +766,7 @@
       "id": "l-niet-tevreden",
       "lemma": "niet tevreden",
       "pos": "phrase",
+      "pic": "thumbs-down",
       "en": "not satisfied",
       "example": {
         "nl": "Ik ben niet tevreden.",
@@ -764,6 +787,7 @@
       "id": "l-zo-snel-mogelijk",
       "lemma": "zo snel mogelijk",
       "pos": "phrase",
+      "pic": "high-voltage",
       "en": "as soon as possible",
       "example": {
         "nl": "Ik wil zo snel mogelijk een oplossing.",
@@ -785,6 +809,7 @@
       "pos": "noun",
       "article": "de",
       "plural": "facturen",
+      "pic": "receipt",
       "en": "invoice",
       "example": {
         "nl": "De factuur zit in de bijlage.",
@@ -807,6 +832,7 @@
       "pos": "noun",
       "article": "de",
       "plural": "reacties",
+      "pic": "speech-balloon",
       "en": "response",
       "fa": "پاسخ",
       "example": {
@@ -848,6 +874,7 @@
     {
       "lemma": "eindelijk",
       "pos": "adv",
+      "pic": "face-exhaling",
       "en": "finally",
       "fa": "بالاخره",
       "example": {

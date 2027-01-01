@@ -37,6 +37,7 @@
       "lemma": "lokaal",
       "pos": "noun",
       "article": "het",
+      "pic": "school",
       "en": "classroom, room",
       "example": {
         "nl": "Het examen is in lokaal drie.",
@@ -60,6 +61,7 @@
       "lemma": "examinator",
       "pos": "noun",
       "article": "de",
+      "pic": "face-with-monocle",
       "en": "examiner",
       "example": {
         "nl": "De examinator stelt een vraag.",
@@ -83,6 +85,7 @@
       "lemma": "deelnemer",
       "pos": "noun",
       "article": "de",
+      "pic": "person-raising-hand",
       "en": "participant",
       "example": {
         "nl": "Er zijn twintig deelnemers.",
@@ -129,6 +132,7 @@
       "lemma": "vragenlijst",
       "pos": "noun",
       "article": "de",
+      "pic": "clipboard",
       "en": "questionnaire",
       "example": {
         "nl": "Wilt u deze vragenlijst invullen?",
@@ -152,6 +156,7 @@
       "lemma": "belangstelling",
       "pos": "noun",
       "article": "de",
+      "pic": "eyes",
       "en": "interest",
       "example": {
         "nl": "Hebt u belangstelling?",
@@ -196,6 +201,7 @@
       "lemma": "coördinator",
       "pos": "noun",
       "article": "de",
+      "pic": "office-worker",
       "en": "coordinator",
       "example": {
         "nl": "Stuur een e-mail naar de coördinator.",
@@ -219,6 +225,7 @@
       "lemma": "herkansing",
       "pos": "noun",
       "article": "de",
+      "pic": "repeat-button",
       "en": "resit, second chance",
       "example": {
         "nl": "In juni is er een herkansing.",
@@ -241,6 +248,7 @@
       "lemma": "tijdsdruk",
       "pos": "noun",
       "article": "de",
+      "pic": "stopwatch",
       "en": "time pressure",
       "example": {
         "nl": "Onder tijdsdruk maak ik meer fouten.",
@@ -263,6 +271,7 @@
       "lemma": "strategie",
       "pos": "noun",
       "article": "de",
+      "pic": "chess-pawn",
       "en": "strategy",
       "example": {
         "nl": "Wat is jouw strategie bij het lezen?",
@@ -322,6 +331,7 @@
         "aux": "hebben",
         "irregular": false
       },
+      "pic": "check-mark-button",
       "en": "to assess, to mark",
       "example": {
         "nl": "Twee mensen beoordelen uw tekst.",
@@ -382,6 +392,7 @@
         "irregular": false,
         "separablePrefix": "gerust"
       },
+      "pic": "hugging-face",
       "en": "to reassure",
       "example": {
         "nl": "Dat stelt me gerust.",
@@ -411,6 +422,7 @@
         "aux": "hebben",
         "irregular": false
       },
+      "pic": "crayon",
       "en": "to underline",
       "example": {
         "nl": "Onderstreep de belangrijke woorden.",
@@ -432,6 +444,7 @@
     {
       "lemma": "zorgvuldig",
       "pos": "adj",
+      "pic": "magnifying-glass-tilted-left",
       "en": "careful, thorough",
       "example": {
         "nl": "Lees de opgave zorgvuldig.",
@@ -453,6 +466,7 @@
     {
       "lemma": "volledig",
       "pos": "adj",
+      "pic": "hundred-points",
       "en": "complete",
       "example": {
         "nl": "Is uw antwoord volledig?",
@@ -495,6 +509,7 @@
     {
       "lemma": "minimaal",
       "pos": "adv",
+      "pic": "down-arrow",
       "en": "at least",
       "example": {
         "nl": "Schrijf minimaal tachtig woorden.",
@@ -516,6 +531,7 @@
     {
       "lemma": "alvast",
       "pos": "adv",
+      "pic": "fast-forward-button",
       "en": "in advance, already",
       "example": {
         "nl": "Alvast bedankt voor uw reactie.",
@@ -537,6 +553,7 @@
     {
       "lemma": "ten eerste",
       "pos": "phrase",
+      "pic": "1st-place-medal",
       "en": "firstly",
       "example": {
         "nl": "Ten eerste is het goedkoop.",
@@ -558,6 +575,7 @@
     {
       "lemma": "ten slotte",
       "pos": "phrase",
+      "pic": "chequered-flag",
       "en": "finally",
       "example": {
         "nl": "Ten slotte wil ik u bedanken.",
@@ -579,6 +597,7 @@
     {
       "lemma": "in dienst zijn",
       "pos": "phrase",
+      "pic": "briefcase",
       "en": "to be employed",
       "example": {
         "nl": "Hoe lang bent u al in dienst?",
@@ -601,6 +620,7 @@
       "lemma": "staatsexamen",
       "pos": "noun",
       "article": "het",
+      "pic": "graduation-cap",
       "en": "state exam",
       "example": {
         "nl": "Negar doet in het voorjaar staatsexamen.",
@@ -624,6 +644,7 @@
       "lemma": "onderdeel",
       "pos": "noun",
       "article": "het",
+      "pic": "puzzle-piece",
       "en": "part, section",
       "example": {
         "nl": "Schrijven is het moeilijkste onderdeel voor mij.",
@@ -647,6 +668,7 @@
       "lemma": "opgave",
       "pos": "noun",
       "article": "de",
+      "pic": "memo",
       "en": "exam task, question",
       "example": {
         "nl": "Lees eerst de opgave goed.",
@@ -693,6 +715,7 @@
       "lemma": "certificaat",
       "pos": "noun",
       "article": "het",
+      "pic": "scroll",
       "en": "certificate",
       "example": {
         "nl": "Voor elk onderdeel dat je haalt, krijg je een certificaat.",
@@ -760,6 +783,7 @@
       "lemma": "afsluiting",
       "pos": "noun",
       "article": "de",
+      "pic": "end-arrow",
       "en": "closing (of a letter)",
       "example": {
         "nl": "Vergeet de afsluiting niet.",
@@ -782,6 +806,7 @@
       "lemma": "bijeenkomst",
       "pos": "noun",
       "article": "de",
+      "pic": "busts-in-silhouette",
       "en": "meeting, gathering",
       "example": {
         "nl": "De bijeenkomst is op maandagavond.",
@@ -813,6 +838,7 @@
         "irregular": true,
         "separablePrefix": "samen"
       },
+      "pic": "bookmark-tabs",
       "en": "to summarise",
       "example": {
         "nl": "Kun je de tekst in één zin samenvatten?",
@@ -843,6 +869,7 @@
         "irregular": true,
         "separablePrefix": "over"
       },
+      "pic": "next-track-button",
       "en": "to skip",
       "example": {
         "nl": "Sla een moeilijke vraag over en kom later terug.",
@@ -873,6 +900,7 @@
         "irregular": false,
         "separablePrefix": "toe"
       },
+      "pic": "speech-balloon",
       "en": "to explain, clarify",
       "example": {
         "nl": "Kunt u uw mening toelichten?",
@@ -956,6 +984,7 @@
     {
       "lemma": "Geachte heer, mevrouw",
       "pos": "phrase",
+      "pic": "envelope",
       "en": "Dear Sir or Madam",
       "example": {
         "nl": "Geachte heer, mevrouw, ik heb een vraag.",
