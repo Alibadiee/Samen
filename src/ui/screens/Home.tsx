@@ -1,11 +1,13 @@
 import { useEffect, useState } from 'react';
 import { GRAMMAR_TAGS } from '../../content/taxonomy';
+import { questionOf, treatOf } from '../../content/together';
 import { localDay } from '../../core/days';
 import { coupleStreak, profileStreak } from '../../core/fold';
 import { COOP_INFO } from '../../learn/coop';
 import { BACKLOG, newEvening, outline, QUICK_MINUTES, resize, tenMore, totalMinutes } from '../../learn/evening';
 import { currentLesson, decorations, houses, weekEvenings, weekGoal } from '../../learn/street';
-import { ProgressBar } from '../components/bits';
+import { Listen } from '../components/bits';
+import { Pic } from '../components/Pic';
 import { HomeScreenTip } from '../components/HomeScreenTip';
 import { loadEvening, openLesson, storeEvening, takeOwed } from '../lessonPlace';
 import { useApp } from '../context';
@@ -16,7 +18,7 @@ import { useOpenGame } from '../useOpenGame';
 import { useLive } from '../useService';
 import { ConflictCenter } from './ConflictCenter';
 import { nextStory } from '../watched';
-import { StoryPicture } from './Stories';
+import { EarsPicture, StoryPicture } from './Stories';
 import { savedLabel, statusLabel } from './SyncSettings';
 
 const NUMBER = ['No', 'One', 'Two', 'Three', 'Four', 'Five', 'Six', 'Seven'];
@@ -78,6 +80,8 @@ export function Home() {
   const learners = partner ? [state, partner] : [state];
   const evenings = weekEvenings(learners, today);
   const target = weekGoal(learners.length);
+  const treat = treatOf(today);
+  const question = questionOf(today);
   const winter = isWinter(now);
   const begun = lesson ? openLesson(profileId, lesson.unit, lesson.lesson.id) : null;
   const place = begun?.place;
@@ -161,7 +165,7 @@ export function Home() {
             </button>
           </div>
         )}
-        {!state.placement && !fresh && (
+        {!state.placement && !fresh && street.every((h) => h.done < h.lessons) && (
           <div className="card soft between">
             <div>
               <strong>Find your starting point</strong>
@@ -212,19 +216,59 @@ export function Home() {
           )}
         </div>
 
-        <div className="card listen-card">
+        <div className="us">
           <div>
-            <h2 lang="nl">Luister mee</h2>
-            <p>Hands full? Hear your words and a conversation while you cook, walk or travel. No reading, no pressing.</p>
+            <h2>This week</h2>
+            <p>{evenings >= target ? `You reached ${target} evenings${partner ? ' between you' : ''}. Mooi!` : `${evenings} of ${target} evenings${partner ? ' between you' : ''}.`}</p>
+            <Week learners={learners} today={today} />
+            <div className={`treat${evenings >= target ? ' earned' : ''}`}>
+              <Pic l={treat} />
+              {evenings >= target ? (
+                <p>
+                  <strong>You earned {treat.name}.</strong> Say it in Dutch: <span lang="nl">{treat.nl}</span> <Listen text={treat.nl} />
+                </p>
+              ) : (
+                <p>
+                  {plural(target - evenings, 'more evening')}, and it is time for <strong>{treat.name}</strong>.
+                </p>
+              )}
+            </div>
           </div>
-          <button type="button" className="say" onClick={() => go({ name: 'listen' })}>
-            Start listening
-          </button>
+          <div>
+            <h2>{together ? 'The two of you' : 'Your streak'}</h2>
+            <p>
+              {together && together.current > 0 && <>{plural(together.current, 'day')} in a row together. </>}
+              You: {plural(mineStreak.current, 'day')} in a row{mineStreak.frozenDays.length > 0 && `, ${plural(mineStreak.frozenDays.length, 'rest day')} covered`}.
+              {!mineStreak.practisedToday && mineStreak.current > 0 && ' Practise tonight to keep it.'}
+            </p>
+            {minutesToday > 0 && (
+              <p>
+                Today: {plural(minutesToday, 'minute')}, {state.xpByDay[today] ?? 0} XP.
+              </p>
+            )}
+            <p className="muted">
+              {partner
+                ? `${partner.settings.displayName} ${partner.practisedDays.has(today) ? `practised today, ${partner.xpByDay[today] ?? 0} XP.` : 'has not practised yet today.'}`
+                : service.account
+                  ? 'Invite someone under Play together to build the street with a partner.'
+                  : 'Add your partner with Switch learner to build the street together.'}
+            </p>
+          </div>
+          <div>
+            <h2>{partner ? `Ask ${partner.settings.displayName} tonight` : 'A question for tonight'}</h2>
+            <p className="ask">
+              <span lang="nl">{question.nl}</span> <Listen text={question.nl} />
+            </p>
+            <p className="muted">{question.en}</p>
+            <p>
+              {partner ? 'The answer can begin with' : 'Say your answer aloud. It can begin with'} <em lang="nl">{question.start}</em>
+            </p>
+          </div>
         </div>
 
-        <div className="card story-tonight">
-          <StoryPicture story={story} />
-          <div>
+        <div className="two-ways">
+          <div className="card">
+            <StoryPicture story={story} />
             <h2>A little story</h2>
             <p>
               <strong lang="nl">{story.title}</strong>. {story.setting}
@@ -238,37 +282,15 @@ export function Home() {
               </button>
             </div>
           </div>
-        </div>
-
-        <div className="us">
-          <div>
-            <h2>This week</h2>
-            <p>
-              {evenings >= target ? `You reached ${target} evenings${partner ? ' between you' : ''}. Mooi!` : `${evenings} of ${target} evenings${partner ? ' between you' : ''}.`}
-            </p>
-            <Week learners={learners} today={today} />
-          </div>
-          <div>
-            <h2>{together ? 'The two of you' : 'Your streak'}</h2>
-            <p>
-              {together && together.current > 0 && <>{plural(together.current, 'day')} in a row together. </>}
-              You: {plural(mineStreak.current, 'day')} in a row{mineStreak.frozenDays.length > 0 && `, ${plural(mineStreak.frozenDays.length, 'rest day')} covered`}.
-              {!mineStreak.practisedToday && mineStreak.current > 0 && ' Practise tonight to keep it.'}
-            </p>
-            <p className="muted">
-              {partner
-                ? `${partner.settings.displayName} ${partner.practisedDays.has(today) ? `practised today, ${partner.xpByDay[today] ?? 0} XP.` : 'has not practised yet today.'}`
-                : service.account
-                  ? 'Invite someone under Play together to build the street with a partner.'
-                  : 'Add your partner with Switch learner to build the street together.'}
-            </p>
-          </div>
-          <div>
-            <h2>Today</h2>
-            <p>
-              {minutesToday} of {length} minutes, {state.xpByDay[today] ?? 0} XP.
-            </p>
-            <ProgressBar value={minutesToday / length} label="Daily goal" />
+          <div className="card">
+            <EarsPicture />
+            <h2 lang="nl">Luister mee</h2>
+            <p>Hands full? Hear your words and a conversation while you cook, walk or travel. No reading, no pressing.</p>
+            <div className="row">
+              <button type="button" className="say" onClick={() => go({ name: 'listen' })}>
+                Start listening
+              </button>
+            </div>
           </div>
         </div>
         {service.account && <HomeScreenTip />}

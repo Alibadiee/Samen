@@ -14,6 +14,15 @@ export function StoryPicture({ story }: { story: Story }) {
   );
 }
 
+/** Someone with headphones on, out for a walk. */
+export function EarsPicture() {
+  return (
+    <div className="still">
+      <Stage place="bikes" cast={[{ name: 'Negar', x: 300, pose: 'rest', mood: 'happy', wear: 'headphones', look: 0 }]} label="" />
+    </div>
+  );
+}
+
 /** The little animated stories: pick one, watch it, answer a few questions. */
 export function Stories({ id }: { id?: string }) {
   const { go, profileId } = useApp();

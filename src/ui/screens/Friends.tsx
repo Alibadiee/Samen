@@ -1,7 +1,7 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import type { Game, GameMeta, Person } from '../../account/client';
 import { reach } from '../../account/street';
-import { COOP_INFO, COOP_MODES, makeCoopSet, scoreCoop, TOGETHER_ITEMS, togetherMode, type CoopAnswer, type CoopMode, type CoopProgress, type CoopSet } from '../../learn/coop';
+import { COOP_INFO, PICK_MODES, makeCoopSet, scoreCoop, TOGETHER_ITEMS, togetherMode, type CoopAnswer, type CoopMode, type CoopProgress, type CoopSet } from '../../learn/coop';
 import { XpBurst } from '../components/bits';
 import { useApp } from '../context';
 import { Portrait } from '../street/Portrait';
@@ -401,8 +401,8 @@ export function Friends({ join, play, evening }: { join?: string; play?: string;
         );
       })}
       <h2>Choose a game</h2>
-      <div className="grid">
-        {COOP_MODES.map((m) => (
+      <div className="grid picks">
+        {PICK_MODES.map((m) => (
           <button type="button" key={m} className="card option" aria-pressed={mode === m} onClick={() => setMode(m)}>
             <strong>{COOP_INFO[m].title}</strong>
             <div className="small muted">{COOP_INFO[m].blurb}</div>

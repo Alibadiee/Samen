@@ -1,7 +1,7 @@
 import { useEffect, useMemo, useRef, useState, type ReactNode } from 'react';
 import { lemmaLabel, rolePartner } from '../../content/spoken';
 import { checkAnswer, goodEnough, type CheckResult } from '../../learn/checker';
-import { compareCards, COOP_INFO, COOP_MODES, CoopChannel, makeCoopSet, scoreCoop, type CardItem, type CoopAnswer, type CoopItem, type CoopMeta, type CoopMode, type CoopProgress, type CoopSet } from '../../learn/coop';
+import { compareCards, COOP_INFO, PICK_MODES, CoopChannel, makeCoopSet, scoreCoop, type CardItem, type CoopAnswer, type CoopItem, type CoopMeta, type CoopMode, type CoopProgress, type CoopSet } from '../../learn/coop';
 import { reach } from '../../account/street';
 import { lexemeOf } from '../../learn/planner';
 import { Speak, XpBurst } from '../components/bits';
@@ -689,8 +689,8 @@ export function Coop({ join }: { join?: string }) {
           </button>
         </div>
       )}
-      <div className="grid">
-        {COOP_MODES.map((m) => (
+      <div className="grid picks">
+        {PICK_MODES.map((m) => (
           <button type="button" key={m} className="card option" aria-pressed={mode === m} onClick={() => setMode(m)}>
             <strong>{COOP_INFO[m].title}</strong>
             <div className="small muted">{COOP_INFO[m].blurb}</div>

@@ -10,22 +10,26 @@ import { produceAnswers } from './srs';
 export const COOP_MODES = ['flashcards', 'wordDuel', 'grammarRelay', 'spotTheError', 'coopQuiz', 'dictationSwap', 'roleplay'] as const;
 export type CoopMode = (typeof COOP_MODES)[number];
 
+/** The games to choose from. The others are left for games that are already open and for old results: they asked for the same
+ *  typing in another order, and seven choices made it hard to begin. */
+export const PICK_MODES: readonly CoopMode[] = ['flashcards', 'wordDuel', 'coopQuiz', 'roleplay'];
+
 /** Questions in the ten minutes for two at the end of an evening. */
 export const TOGETHER_ITEMS = 20;
-/** Another game each evening, the same one on both devices. Roleplay needs one device, and writing down sentences is only for who picks it. */
+/** Another game each evening, the same one on both devices. Roleplay needs one device, so it is only for who picks it. */
 export function togetherMode(day: string): CoopMode {
-  const modes = COOP_MODES.filter((m) => m !== 'roleplay' && m !== 'dictationSwap');
+  const modes = PICK_MODES.filter((m) => m !== 'roleplay');
   return modes[Math.floor(Date.parse(`${day}T00:00:00Z`) / 86_400_000) % modes.length]!;
 }
 
 export const COOP_INFO: Record<CoopMode, { title: string; blurb: string; team: boolean }> = {
-  flashcards: { title: 'Flashcards for two', blurb: 'The same cards for both. See which ones you both know, and which ones you can teach each other.', team: true },
-  wordDuel: { title: 'Word duel', blurb: 'English word, type the Dutch with de/het. Fastest right answer scores more.', team: false },
+  flashcards: { title: 'Flashcards for two', blurb: 'The same cards for both. See what you can teach each other.', team: true },
+  wordDuel: { title: 'Word duel', blurb: 'Type the Dutch word. The fastest right answer scores more.', team: false },
   grammarRelay: { title: 'Grammar relay', blurb: 'Take turns: each right answer passes the baton. One team score.', team: true },
   spotTheError: { title: 'Spot the error', blurb: 'Each sentence has one mistake. Find and fix it before your partner.', team: false },
-  coopQuiz: { title: 'Co-op quiz', blurb: 'Mixed questions. Team score, with a bonus when you both get it right.', team: true },
+  coopQuiz: { title: 'Co-op quiz', blurb: 'Mixed questions and one score for the team. A bonus when you are both right.', team: true },
   dictationSwap: { title: 'Dictation swap', blurb: 'Listen and type. On one laptop, read the sentence aloud for your partner.', team: true },
-  roleplay: { title: 'Roleplay together', blurb: 'One plays the shop assistant, doctor or neighbour from the unit; then swap.', team: true },
+  roleplay: { title: 'Roleplay together', blurb: 'One is the shop assistant, doctor or neighbour. Then you swap.', team: true },
 };
 
 export interface WordItem {
