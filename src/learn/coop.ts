@@ -91,7 +91,7 @@ const LATELY = 'n-';
 export const newSeed = (): string => `${LATELY}${crypto.randomUUID()}`;
 
 /** Draw from everything both have opened. Half comes from the last three units: that is what needs the practice. */
-function draw<T extends { u: Unit }>(all: readonly T[], upToUnit: number, seed: string, count: number): T[] {
+export function draw<T extends { u: Unit }>(all: readonly T[], upToUnit: number, seed: string, count: number): T[] {
   const mixed = seededShuffle(all, seed);
   if (!seed.startsWith(LATELY)) return mixed.slice(0, count);
   const late = mixed.filter((x) => x.u.number > upToUnit - 3).slice(0, Math.ceil(count / 2));
@@ -107,12 +107,17 @@ const KINDS: Record<Exclude<CoopMode, 'wordDuel' | 'roleplay' | 'flashcards'>, E
   coopQuiz: ['multipleChoice', 'listenChoose', 'translate', 'gapFill'],
   dictationSwap: ['dictation'],
 };
+export const QUIZ_KINDS = KINDS.coopQuiz;
 
 /**
  * Build the item set. Units are the ones both learners have opened (the lower of the two positions),
  * so neither meets material they haven't learnt.
  */
-export function makeCoopSet(mode: CoopMode, units: readonly Unit[], upToUnit: number, seed: string, count = 10): CoopSet {
+export function makeCoopSet(mode: CoopMode, units: readonly Unit[], upToUnit: number, seed: string, count = 10, /** Ids chosen beforehand (see gameItems.ts). */ chosen?: readonly string[]): CoopSet {
+  const byId = <T extends { id: string }>(all: readonly T[], drawn: () => T[]): T[] => {
+    const found = chosen?.flatMap((id) => all.find((x) => x.id === id) ?? []) ?? [];
+    return found.length ? found : drawn();
+  };
   const pool = units.filter((u) => u.number <= Math.max(1, upToUnit));
   if (mode === 'flashcards') {
     const card = (unit: string, lexeme: LexemeEntry): CardItem => ({ kind: 'card', id: `${unit}/${lexeme.id}`, lexeme });
@@ -121,8 +126,8 @@ export function makeCoopSet(mode: CoopMode, units: readonly Unit[], upToUnit: nu
     return { mode, seed, items: seededShuffle([...phrases, ...words], `${seed}m`) };
   }
   if (mode === 'wordDuel') {
-    const words = pool.flatMap((u) => u.lexicon.map((l) => ({ u, l })));
-    const items: WordItem[] = draw(words, upToUnit, seed, count).map(({ u, l }) => ({ kind: 'word', id: `${u.id}/${l.id}`, en: l.en, answers: produceAnswers(l), hint: HINTS[l.pos] ?? '' }));
+    const words = (chosen ? units : pool).flatMap((u) => u.lexicon.map((l) => ({ u, l, id: `${u.id}/${l.id}` })));
+    const items: WordItem[] = byId(words, () => draw(words, upToUnit, seed, count)).map(({ u, l }) => ({ kind: 'word', id: `${u.id}/${l.id}`, en: l.en, answers: produceAnswers(l), hint: HINTS[l.pos] ?? '' }));
     return { mode, seed, items };
   }
   if (mode === 'roleplay') {
@@ -130,8 +135,8 @@ export function makeCoopSet(mode: CoopMode, units: readonly Unit[], upToUnit: nu
     return { mode, seed, items: [], roleplay: { unitId: u.id, roleplay: u.roleplay } };
   }
   const kinds = KINDS[mode];
-  const all = pool.flatMap((u) => u.exercises.filter((e) => kinds.includes(e.kind)).map((exercise) => ({ u, exercise })));
-  const items: ExerciseItem[] = draw(all, upToUnit, seed, count).map(({ u, exercise }) => ({ kind: 'exercise', id: `${u.id}/${exercise.id}`, unitId: u.id, exercise }));
+  const all = (chosen ? units : pool).flatMap((u) => u.exercises.filter((e) => kinds.includes(e.kind)).map((exercise) => ({ u, exercise, id: `${u.id}/${exercise.id}` })));
+  const items: ExerciseItem[] = byId(all, () => draw(all, upToUnit, seed, count)).map(({ u, exercise }) => ({ kind: 'exercise', id: `${u.id}/${exercise.id}`, unitId: u.id, exercise }));
   return { mode, seed, items };
 }
 
@@ -216,6 +221,7 @@ export interface CoopMeta {
   seed: string;
   upToUnit: number;
   count: number;
+  items?: string[];
   hostProfileId: string;
   /** Shown on the partner's computer ("Ali started a game"). */
   hostName?: string;
