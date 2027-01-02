@@ -55,7 +55,7 @@ export function MissionCard({ st, dayStart, tomorrow = false }: { st: ProfileSta
         </div>
       </div>
     );
-  const m = missionFor(st, skipped);
+  const m = missionFor(st, skipped, Math.round(dayStart / 86_400_000) + (tomorrow ? 1 : 0));
   const finish = async (inEnglish: boolean) => {
     if (saving) return;
     setSaving(true);

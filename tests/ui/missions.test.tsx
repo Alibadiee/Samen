@@ -26,6 +26,7 @@ describe('missions', () => {
     expect(missionFor(st)).toBe(MISSIONS[0]);
     expect(missionFor(st, [MISSIONS[0]!.id])).toBe(MISSIONS[1]);
     expect(missionFor(st, MISSIONS.map((m) => m.id))).toBe(MISSIONS[0]);
+    expect([0, 2, 3, 11, 12].map((day) => MISSIONS.indexOf(missionFor(st, [], day)))).toEqual([0, 0, 1, 3, 0]);
     MISSIONS.forEach((m, i) => (st.exerciseLastWall[missionKey(m.id)] = 1000 - i));
     expect(missionFor(st)).toBe(MISSIONS.at(-1));
     expect(doneSince(st, 1000)).toBe(MISSIONS[0]);

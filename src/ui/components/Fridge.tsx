@@ -2,6 +2,8 @@ import { useMemo, useState } from 'react';
 import { NOTE_IDEAS } from '../../content/noteIdeas';
 import type { FridgeNote, ProfileState } from '../../core/fold';
 import { NOTE_MAX, unknownWords } from '../../learn/notes';
+import { proofread } from '../../learn/proofread';
+import { Marks } from './Marks';
 import { useApp } from '../context';
 import { Listen } from './bits';
 import { Dutch } from './Dutch';
@@ -28,6 +30,8 @@ export function Fridge({ st, partner, dayStart }: { st: ProfileState; partner: P
   const [saving, setSaving] = useState(false);
   // The word being typed is not finished yet.
   const unknown = useMemo(() => unknownWords(learning.units, text.replace(/[\p{L}'’-]+$/u, '')), [learning.units, text]);
+  // The same for a sentence: only what is finished is looked at.
+  const tip = useMemo(() => proofread(learning.units, text).find((e) => !e.maybe && (e.to < text.length - 1 || /[.!?]\s*$/.test(text))), [learning.units, text]);
   const name = partner.settings.displayName;
   const theirs = hanging(partner.note, now);
   const mine = hanging(st.note, now);
@@ -107,7 +111,11 @@ export function Fridge({ st, partner, dayStart }: { st: ProfileState; partner: P
             </p>
             <textarea id="note" lang="nl" rows={3} maxLength={NOTE_MAX} spellCheck={false} value={text} onChange={(e) => setText(e.target.value)} />
             <p className="small muted" role="status">
-              {unknown.length > 0 ? `Not in the course, so look once more: ${unknown.slice(0, 5).join(', ')}` : `One sentence is enough. Nobody marks it, and only ${name} can read it.`}
+              {tip ? (
+                <>
+                  <Marks text={tip.original} edits={[{ ...tip, from: 0, to: tip.original.length }]} /> {tip.explanation}
+                </>
+              ) : unknown.length > 0 ? `Not in the course, so look once more: ${unknown.slice(0, 5).join(', ')}` : `One sentence is enough. Nobody marks it, and only ${name} can read it.`}
             </p>
             <div className="row">
               <button type="submit" className="say" disabled={saving || !text.trim()}>

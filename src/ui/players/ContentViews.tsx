@@ -1,9 +1,7 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
-import type { Dialogue, GrammarPoint, Reading, Roleplay, WritingTask } from '../../content/schema';
+import type { Dialogue, GrammarPoint, Reading, Roleplay } from '../../content/schema';
 import { rolePartner } from '../../content/spoken';
-import type { RoleplayTurn, WritingEvaluation } from '../../adapters/llm';
-import { totalScore } from '../../adapters/llm';
-import { PASS_MARK, RUBRIC_CRITERIA } from '../../adapters/rubric';
+import type { RoleplayTurn } from '../../adapters/llm';
 import type { Place } from '../../content/stories';
 import { stageAt } from '../cast/act';
 import { useSpeaking } from '../cast/live';
@@ -25,7 +23,7 @@ export interface ContentOutcome {
 }
 
 /** A step that can be left in the middle: what was kept, and how to keep more. */
-interface Kept {
+export interface Kept {
   saved?: Inner;
   onKeep?: (inner: Inner) => void;
 }
@@ -397,93 +395,6 @@ export function ReadingView({ r, saved, onKeep, onDone }: { r: Reading; onDone: 
           <button type="button" className="primary" onClick={() => (onKeep?.({ questions: true, k: 0, right: 0 }), setStage('questions'))}>
             Answer questions
           </button>
-        }
-      />
-    </div>
-  );
-}
-
-export function WritingView({ w, level = 'A2', saved, onKeep, onDone }: { w: WritingTask; level?: string; onDone: (o: ContentOutcome) => void } & Kept) {
-  const { adapters, notice, showPersian } = useApp();
-  const [start] = useState(() => Date.now());
-  const [text, setText] = useState(typeof saved?.text === 'string' ? saved.text : '');
-  const [busy, setBusy] = useState(false);
-  const [ev, setEv] = useState<WritingEvaluation | null>(null);
-  const [showModel, setShowModel] = useState(false);
-  const words = text.trim() ? text.trim().split(/\s+/).length : 0;
-  const mark = async () => {
-    setBusy(true);
-    const r = await adapters.llm.evaluateWriting({ task: w, text, learner: { level, knownLemmas: [], showPersian } });
-    if (adapters.llm.name === 'offline') notice('Writing was checked offline. Add an Anthropic key in Settings for full marking.');
-    setEv(r);
-    setBusy(false);
-  };
-  return (
-    <div className="card play">
-      <div className="play-body stack">
-      <span className="badge accent">Writing, {w.register}</span>
-      <p className="big">{w.prompt}</p>
-      {w.promptNl && <p lang="nl">{w.promptNl}</p>}
-      <ul>
-        {w.contentPoints.map((c, i) => (
-          <li key={i}>{c}</li>
-        ))}
-      </ul>
-      <textarea lang="nl" aria-label="Your text" value={text} disabled={!!ev} onChange={(e) => (setText(e.target.value), onKeep?.({ text: e.target.value.slice(0, 6000) }))} spellCheck={false} />
-      <p className={`small ${words < w.minWords || words > w.maxWords ? 'muted' : ''}`}>
-        {words} words (aim for {w.minWords} to {w.maxWords})
-      </p>
-      {ev && (
-        <div className="stack">
-          <div className={`feedback ${totalScore(ev) >= PASS_MARK ? 'good' : 'warn'}`}>
-            <p>
-              <strong>{Math.round(totalScore(ev) * 20)}/20</strong> · about {ev.cefr}
-            </p>
-            <table className="small">
-              <tbody>
-                {RUBRIC_CRITERIA.map((c) => (
-                  <tr key={c}>
-                    <td>{c}</td>
-                    <td>{'●'.repeat(ev.scores[c])}{'○'.repeat(4 - ev.scores[c])}</td>
-                  </tr>
-                ))}
-              </tbody>
-            </table>
-            <p>{ev.summary}</p>
-            {ev.corrections.length > 0 && (
-              <ul>
-                {ev.corrections.map((c, i) => (
-                  <li key={i}>
-                    <s>{c.original}</s> → <strong>{c.corrected}</strong> <span className="muted">{c.explanation}</span>
-                  </li>
-                ))}
-              </ul>
-            )}
-            {ev.correctedText && ev.correctedText !== text && (
-              <details>
-                <summary>Corrected text</summary>
-                <p lang="nl" style={{ whiteSpace: 'pre-wrap' }}>{ev.correctedText}</p>
-              </details>
-            )}
-          </div>
-          <button type="button" className="chip" aria-pressed={showModel} onClick={() => setShowModel(!showModel)}>
-            Model answer
-          </button>
-          {showModel && <p lang="nl" className="card soft" style={{ whiteSpace: 'pre-wrap' }}>{w.modelAnswer}</p>}
-        </div>
-      )}
-      </div>
-      <Dock
-        actions={
-          ev ? (
-            <button type="button" className="primary" onClick={() => onDone({ score: totalScore(ev), durationMs: Date.now() - start, errorTags: ev.corrections.map((c) => c.tag) })}>
-              Continue
-            </button>
-          ) : (
-            <button type="button" className="primary" disabled={busy || words < 3} onClick={() => void mark()}>
-              {busy ? 'Marking…' : 'Mark my text'}
-            </button>
-          )
         }
       />
     </div>

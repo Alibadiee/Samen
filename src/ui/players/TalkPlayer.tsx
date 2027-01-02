@@ -5,6 +5,8 @@ import { beginning, closestSay, TALK_UNIT, turnScore, turnsLeft, understand, wit
 import type { Placed } from '../cast/act';
 import { mime, useSpeaking } from '../cast/live';
 import { Stage } from '../cast/Stage';
+import { Marks } from '../components/Marks';
+import { proofread } from '../../learn/proofread';
 import { Listen, ProgressBar } from '../components/bits';
 import { Dock } from '../components/Dock';
 import { Dutch } from '../components/Dutch';
@@ -160,6 +162,9 @@ export function TalkPlayer({ talk, inEvening = false, onSkip, onDone }: { talk: 
     </div>
   );
 
+  // What is heard has no capitals of its own, so only the grammar counts.
+  const slips = (text: string) => proofread(learning.units, text).filter((e) => e.tag !== 'spelling');
+
   if (end !== null)
     return (
       <>
@@ -181,7 +186,8 @@ export function TalkPlayer({ talk, inEvening = false, onSkip, onDone }: { talk: 
                     </span>
                     {!same(s.mine, s.better) && (
                       <span className="mine">
-                        You: <span lang="nl">{s.mine}</span>
+                        You: <Marks text={s.mine} edits={slips(s.mine)} />
+                        {slips(s.mine)[0] && <span className="small muted"> {slips(s.mine)[0]!.explanation}</span>}
                       </span>
                     )}
                     <Dutch className="example" text={s.better} />
