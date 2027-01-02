@@ -135,7 +135,7 @@ export function Words({ add, sentence }: { add?: string; sentence?: string }) {
       {adding && <AddWord word={add} sentence={sentence} met={(id) => !!state.reviewsByCard[`${id}:r`]?.length} />}
       <input type="text" aria-label="Search your words" placeholder="Search in Dutch or English" value={query} onChange={(e) => setQuery(e.target.value)} />
       <div className="row" role="group" aria-label="Show">
-        {FILTERS.map((f) => (
+        {FILTERS.filter((f) => f.id === filter || ['all', 'saved', 'own'].includes(f.id) || count(f.id) > 0).map((f) => (
           <button type="button" key={f.id} className="chip" aria-pressed={filter === f.id} onClick={() => setFilter(f.id)}>
             {f.label} {count(f.id)}
           </button>

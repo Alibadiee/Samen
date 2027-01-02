@@ -2,7 +2,9 @@
 import { cleanup, fireEvent, render } from '@testing-library/react';
 import { afterEach, describe, expect, it } from 'vitest';
 import { UNITS } from '../../src/content/load';
+import { TALKS } from '../../src/content/talks';
 import { Coach } from '../../src/ui/cast/Coach';
+import { lookOf } from '../../src/ui/cast/look';
 import { Pic } from '../../src/ui/components/Pic';
 import { countAnswer, inRow, isMilestone, restoreRow } from '../../src/ui/streak';
 
@@ -34,6 +36,14 @@ describe('the character who reacts', () => {
   it('has something to say for every task', () => {
     for (let i = 0; i < 60; i++) for (const tone of ['good', 'bad', 'warn'] as const) expect(render(<Coach tone={tone} seed={`x-${i}`} />).container.querySelector('strong')!.textContent).toBeTruthy();
   });
+});
+
+it('everyone has a skin, hair and clothes in a colour that exists', () => {
+  for (const name of [...TALKS.map((t) => t.who.name), ...Array.from({ length: 200 }, (_, i) => `Buur ${i}`)]) {
+    const { bg, skin, hair, top, legs, tall } = lookOf(name, 'female');
+    for (const c of [bg, skin, hair, top, legs]) expect(c, name).toMatch(/^#/);
+    expect(tall ?? 1).toBeGreaterThan(0.85);
+  }
 });
 
 describe('Pic', () => {

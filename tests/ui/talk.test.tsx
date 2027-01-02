@@ -67,7 +67,7 @@ describe('a conversation in your own words', () => {
       fireEvent.click(screen.getByText('Help me'));
       expect(screen.getByText('Begin with:')).toBeTruthy();
       fireEvent.click(screen.getByText('Show a whole sentence'));
-      fireEvent.click(screen.getByText('I said it'));
+      fireEvent.click(screen.getAllByText('I said it')[0]!);
       await pass();
     }
     fireEvent.click(screen.getByText('Finish'));

@@ -277,9 +277,14 @@ export function TalkPlayer({ talk, inEvening = false, onSkip, onDone }: { talk: 
                   )}
                   {help === 2 && (
                     <div className="hint">
-                      {turn.replies!.map((r) => withName(r.say[0]!, me ?? '')).map((s) => (
-                        <p key={s}>
+                      {turn.replies!.map((r) => [r, withName(r.say[0]!, me ?? '')] as const).map(([r, s]) => (
+                        <p key={s} className="say-one">
                           <Listen text={s} /> <Dutch text={s} />
+                          {turn.replies!.length > 1 && (
+                            <button type="button" onClick={() => accept(r.to, s, s, turnScore(2, misses))}>
+                              I said it
+                            </button>
+                          )}
                         </p>
                       ))}
                     </div>
@@ -294,9 +299,11 @@ export function TalkPlayer({ talk, inEvening = false, onSkip, onDone }: { talk: 
                   >
                     {adapters.stt.available() && <SpeechInput onResult={(r: SpeechResult) => answer(r.alternatives ?? [r.text])} />}
                     <input type="text" aria-label="Your answer" placeholder={adapters.stt.available() ? 'or type it' : 'Type your answer in Dutch'} lang="nl" autoComplete="off" spellCheck={false} value={text} onChange={(e) => setText(e.target.value)} />
-                    <button type="submit" disabled={!text.trim()}>
-                      Answer
-                    </button>
+                    {text.trim() && (
+                      <button type="submit" className="primary">
+                        Answer
+                      </button>
+                    )}
                   </form>
                 </div>
               )}
@@ -330,6 +337,8 @@ export function TalkPlayer({ talk, inEvening = false, onSkip, onDone }: { talk: 
               <button type="button" className="ghost" onClick={() => setHelp(2)}>
                 Show a whole sentence
               </button>
+            ) : turn.replies.length > 1 ? (
+              <span className="muted">Say one of them aloud.</span>
             ) : (
               <button type="button" onClick={() => accept(turn.replies![0]!.to, example, example, turnScore(2, misses))}>
                 I said it
