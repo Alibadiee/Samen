@@ -44,7 +44,7 @@ function ProfileSettings() {
         <input type="range" min={20} max={90} step={5} value={st.settings.dailyGoalMinutes} onChange={(e) => void change('dailyGoalMinutes', Number(e.target.value))} />
       </label>
       <label className="row">
-        <input type="checkbox" style={{ width: 'auto' }} checked={st.settings.showPersianNotes} onChange={(e) => void change('showPersianNotes', e.target.checked)} /> Show Persian notes (فارسی)
+        <input type="checkbox" checked={st.settings.showPersianNotes} onChange={(e) => void change('showPersianNotes', e.target.checked)} /> Show Persian notes (فارسی)
       </label>
       <label className="row">
         <input

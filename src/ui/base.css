@@ -837,3 +837,44 @@ td, th { padding: 0.4rem 0.5rem; border-bottom: 1px solid var(--line); text-alig
 .note-form { display: grid; gap: 0.5rem; }
 .note-form p { margin: 0; }
 .note-form textarea { min-height: 5.5rem; width: 100%; box-sizing: border-box; margin: 0; }
+
+.say-one { display: flex; align-items: center; gap: 0.6rem; }
+.say-one button:last-child { margin-left: auto; flex: none; }
+/* A long list on a phone: small pictures beside the titles. */
+@media (max-width: 560px) {
+  .story-list { gap: 0.6rem; margin-top: 0.8rem; }
+  .story-card { grid-template-columns: 8.5rem 1fr; align-content: center; column-gap: 0.9rem; padding: 0.5rem; border-radius: 16px; }
+  .story-card .still { grid-row: 1 / span 3; }
+  .story-card .stage { margin: 0; border-radius: 10px; }
+  .story-card strong { font-size: 1.1rem; align-self: end; }
+}
+
+label.row:has(> input[type='checkbox']) { flex-wrap: nowrap; gap: 0.7rem; }
+label.row > input[type='checkbox'] { flex: none; }
+/* The way on is in view when a lesson ends. */
+@media (max-width: 560px) {
+  .app:has(.finish.midway) .nav { display: none; }
+  .finish h1 { font-size: 1.9rem; margin-top: 0.6rem; }
+  .finish-art { margin-top: 0.6rem; }
+  .finish-facts { flex-wrap: nowrap; gap: 1rem; margin: 1rem 0; }
+  .finish-facts div { flex: 1; align-content: start; }
+  .finish-facts strong { font-size: 1.6rem; }
+  .finish-facts span { font-size: 0.82rem; line-height: 1.25; }
+  .finish .row.middle { flex-direction: column-reverse; align-items: stretch; gap: 0.6rem; }
+  .finish .row.middle .primary { order: 1; }
+}
+
+/* While the keyboard of a phone is open (keyboard.ts): the task, the field and the bar, and nothing else. */
+.typing .dock-place { bottom: var(--keyboard, 0px); }
+.typing .runner-top, .typing .runner-title, .typing .coach, .typing .nav, .typing .play-body .stage { display: none; }
+.typing .main > .runner { padding-top: 0.4rem; }
+.typing .play-body { padding: 0.4rem 0 1rem; animation: none; }
+.typing .play-body > * + *, .typing .play-body .stack > * + * { margin-top: 0.5rem; }
+.typing .play-body h2 { font-size: 1.05rem; }
+.typing .play-body :is(.big, .nl) { font-size: 1.15rem; }
+.typing .play-body input { scroll-margin-block: 3rem 11rem; }
+.typing .dock { padding: 0.5rem 0; gap: 0.4rem 1rem; }
+.typing .dock-title { font-size: 1.05rem; }
+.typing .dock-mark { width: 1.3rem; height: 1.3rem; }
+.typing .dock-said { padding-right: 0; flex-basis: 100%; }
+.typing .dock-actions .primary { padding-block: 0.55rem; }

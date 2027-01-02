@@ -52,12 +52,12 @@ export function lookOf(name: string, voice?: 'female' | 'male'): Look {
   const n = nameHash(name);
   return {
     bg: BG[n % 4]!,
-    skin: SKIN[(n >> 2) % 4]!,
-    hair: HAIR[(n >> 4) % 4]!,
+    skin: SKIN[(n >>> 2) % 4]!,
+    hair: HAIR[(n >>> 4) % 4]!,
     style: voice === 'male' ? 'short' : n % 2 ? 'bob' : 'long',
-    top: TOP[(n >> 6) % 4]!,
-    legs: LEGS[(n >> 8) % 4]!,
-    tall: 0.94 + ((n >> 10) % 4) * 0.04,
+    top: TOP[(n >>> 6) % 4]!,
+    legs: LEGS[(n >>> 8) % 4]!,
+    tall: 0.94 + ((n >>> 10) % 4) * 0.04,
   };
 }
 

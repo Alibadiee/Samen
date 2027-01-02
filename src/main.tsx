@@ -7,6 +7,7 @@ import { accountConfig, type AccountConfig } from './account/config';
 import type { ListableStorage } from './account/places';
 import { AccountRoot, rememberInvite, type AccountDeps } from './ui/AccountRoot';
 import { App, browserStorage } from './ui/App';
+import { makeRoomForKeyboard } from './ui/keyboard';
 import { SamenService } from './app/service';
 import { readConnectHash } from './sync/connect';
 import { acquireTabLock } from './app/tabLock';
@@ -19,6 +20,8 @@ import './ui/base.css';
 if (import.meta.env.PROD && 'serviceWorker' in navigator) {
   window.addEventListener('load', () => void navigator.serviceWorker.register('/sw.js').catch(() => {}));
 }
+
+makeRoomForKeyboard();
 
 // A connect link: take the invitation and remove it from the address bar and history at once.
 let invite = readConnectHash(location.hash);

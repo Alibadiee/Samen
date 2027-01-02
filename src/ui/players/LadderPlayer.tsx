@@ -35,6 +35,8 @@ export function LadderPlayer({ ladder, inEvening = false, onClose, onDone }: { l
   const [hint, setHint] = useState<string | null>(null);
   const [scores, setScores] = useState<number[]>([]);
   const [answered, setAnswered] = useState<{ ok: boolean } | null>(null);
+  /** The sentence has been heard to its end. */
+  const [said, setSaid] = useState(true);
   const over = at >= ladder.steps.length;
   const step = ladder.steps[Math.min(at, ladder.steps.length - 1)]!;
   const words = useMemo(() => tilesOf(step), [step]);
@@ -52,7 +54,9 @@ export function LadderPlayer({ ladder, inEvening = false, onClose, onDone }: { l
     setScores([...scores, score]);
     setAnswered({ ok: score > 0 });
     setHint(null);
-    void adapters.tts.speak(model).catch(() => {});
+    setSaid(false);
+    const done = () => setSaid(true);
+    void Promise.race([adapters.tts.speak(model), new Promise((r) => setTimeout(r, 7000))]).then(done, done);
   };
   const check = (given: string) => {
     const ok = free ? goodEnough(checkAnswer(given, answersOf(step), ladder.tags, 'tags')) : matchAnswer(given, answersOf(step)) !== 'wrong';
@@ -60,16 +64,18 @@ export function LadderPlayer({ ladder, inEvening = false, onClose, onDone }: { l
     if (tries) return settle(SCORE.shown);
     playSound('wrong');
     setTries(1);
+    let kept = 0;
     if (!free) {
       // What is right from the start stays; the rest goes back to the words.
       const laid = normalizeAnswer(given).split(' ');
-      setOrder((o) => o.slice(0, Math.max(...answersOf(step).map((a) => {
+      kept = Math.max(...answersOf(step).map((a) => {
         const k = normalizeAnswer(a).split(' ').findIndex((w, i) => w !== laid[i]);
         return k < 0 ? laid.length : k;
-      }))));
+      }));
+      setOrder((o) => o.slice(0, kept));
     }
     if (step.cue && matchAnswer(given, allAnswers(step)) !== 'wrong') return setHint(`Good Dutch, but now: ${step.cue.toLowerCase()}.`);
-    setHint(free ? retryHint(given, checkAnswer(given, answersOf(step), ladder.tags)) : 'The start that was right is still there. Where does the verb go?');
+    setHint(free ? retryHint(given, checkAnswer(given, answersOf(step), ladder.tags)) : kept ? 'The start that was right is still there. What comes next?' : 'It starts with another word. Which one?');
   };
   const lay = (i: number) => {
     const next = [...order, i];
@@ -124,7 +130,7 @@ export function LadderPlayer({ ladder, inEvening = false, onClose, onDone }: { l
                 <Listen text={plain(s.nl)} />
                 <span>
                   <Built nl={s.nl} />
-                  {over && <span className="muted small">{s.en}</span>}
+                  {(over || (answered && i === at)) && <span className="muted small">{s.en}</span>}
                 </span>
               </li>
             ))}
@@ -174,7 +180,7 @@ export function LadderPlayer({ ladder, inEvening = false, onClose, onDone }: { l
             }
           />
         ) : answered ? (
-          <Dock tone={answered.ok ? 'good' : 'bad'} title={answered.ok ? 'Goed zo!' : 'This is how it goes.'} coach={{ seed: ladder.id + at }} actions={<Continue key={at} auto={answered.ok && !step.rule} onPress={next} />}>
+          <Dock tone={answered.ok ? 'good' : 'bad'} title={answered.ok ? 'Goed zo!' : 'This is how it goes.'} coach={{ seed: ladder.id + at }} actions={<Continue key={at} auto={answered.ok && !step.rule} hold={!said} onPress={next} />}>
             {step.rule && <p>{step.rule}</p>}
           </Dock>
         ) : (

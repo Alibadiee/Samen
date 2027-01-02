@@ -42,10 +42,10 @@ export function Finish({ unitId, lessonId, score, xp, passedUnit, newlyLit = fal
   const next = currentLesson(learning.units, me);
   const testNext = !isTest && h.done >= h.lessons && !h.lantern;
   return (
-    <section className="finish">
+    <section className={`finish${onCarryOn ? ' midway' : ''}`}>
       <div className="finish-top">
         <h1>{title}</h1>
-        <p>{isTest ? (passed ? `You passed the test of unit ${h.number}.` : 'You need 70% to pass. Try again any time.') : half ? `Lesson complete, unit ${h.number}. From 70% on it is fully lit.` : `Lesson complete, unit ${h.number}.`}</p>
+        <p>{isTest ? (passed ? `You passed the test of unit ${h.number}.` : 'You need 70% to pass. Try again any time.') : half ? `Lesson complete, unit ${h.number}. At 70% it lights up fully.` : `Lesson complete, unit ${h.number}.`}</p>
       </div>
       <Scene
         width={1000}
