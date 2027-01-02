@@ -34,7 +34,6 @@ import { EarsPicture, StoryPicture } from './Stories';
 import { TalkPicture } from './Talks';
 import { savedLabel, statusLabel } from './SyncSettings';
 
-const NUMBER = ['No', 'One', 'Two', 'Three', 'Four', 'Five', 'Six', 'Seven'];
 const plural = (n: number, one: string) => `${n} ${one}${n === 1 ? '' : 's'}`;
 
 /** Tonight: one picture of where you are, one button to begin. */
@@ -79,13 +78,11 @@ export function Home() {
   const lesson = currentLesson(learning.units, state);
   const street = houses(learning.units, state, partner);
   const at = lesson ? lesson.unit.number - 1 : street.length - 1;
-  const house = street[at]!;
   const partnerAt = partner ? houses(learning.units, partner).findIndex((h) => h.current) : -1;
   // Five houses with the current one fourth, so there is always something finished and something to come.
   const from = Math.min(Math.max(0, at - 3), street.length - 5);
   const view = street.slice(from, from + 5);
-  const left = house.lessons - house.lit;
-  const headline = !lesson ? 'Every house on the street is lit' : house.lit === 0 ? `House ${house.number} is ready to build` : `${NUMBER[left] ?? left} ${left === 1 ? 'window' : 'windows'} left on this house`;
+  const nth = lesson ? lesson.unit.lessons.findIndex((l) => l.id === lesson.lesson.id) + 1 : 0;
 
   const mineStreak = profileStreak(state, today);
   const together = partner ? coupleStreak(state, partner, today) : null;
@@ -143,8 +140,8 @@ export function Home() {
         </Scene>
         <div className="hero-text">
           <h1 className="hello">Hoi {state.settings.displayName}!</h1>
-          <p className="headline">{fresh ? 'Your street starts here' : headline}</p>
-          <p>{fresh ? 'Each lesson lights a window. Seven lessons light a house, and 32 houses take you to B1.' : lesson ? `Unit ${lesson.unit.number}, ${lesson.unit.title}. Next up: ${lesson.lesson.title}.` : 'Reviews keep your Dutch strong from here.'}</p>
+          <p className="headline">{fresh ? 'Your first evening' : (lesson?.lesson.title ?? 'The whole course is done')}</p>
+          <p>{fresh ? 'Words, a lesson and some speaking. 32 units of seven lessons take you to B1, and each one is a house on your street.' : lesson ? `Lesson ${nth} of ${lesson.unit.lessons.length} in unit ${lesson.unit.number}, ${lesson.unit.title}.` : 'Reviews keep your Dutch strong from here.'}</p>
           <button type="button" className="primary big" onClick={begin}>
             {startLabel}
           </button>
@@ -271,8 +268,8 @@ export function Home() {
               {partner
                 ? `${partner.settings.displayName} ${partner.practisedDays.has(today) ? `practised today, ${partner.xpByDay[today] ?? 0} XP.` : 'has not practised yet today.'}`
                 : service.account
-                  ? 'Invite someone under Play together to build the street with a partner.'
-                  : 'Add your partner with Switch learner to build the street together.'}
+                  ? 'Invite someone under Play together to learn with a partner.'
+                  : 'Add your partner with Switch learner to learn together.'}
             </p>
           </div>
           <div>
@@ -309,7 +306,7 @@ export function Home() {
 
         <h2>A few minutes extra</h2>
         <div className="two-ways">
-          <div className="card">
+          <div className="card all-across">
             <EarsPicture />
             <h3>Hands free</h3>
             <p>
@@ -327,6 +324,7 @@ export function Home() {
                 More
               </button>
             </div>
+          </div>
           <div className="card">
             <TalkPicture talk={talk} />
             <h3>Just talk</h3>
@@ -405,7 +403,6 @@ export function Home() {
                 All of them
               </button>
             </div>
-          </div>
           </div>
         </div>
         {service.account && <HomeScreenTip />}

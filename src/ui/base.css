@@ -801,6 +801,11 @@ td, th { padding: 0.4rem 0.5rem; border-bottom: 1px solid var(--line); text-alig
   .two-ways .card > p span { display: none; }
   .two-ways .row { display: grid; gap: 0; }
   .two-ways .row button { width: 100%; padding-inline: 0.3rem; font-size: 0.97rem; }
+  /* The one with two ways to start: picture at the side, over the whole width. */
+  .two-ways .all-across { grid-column: 1 / -1; display: grid; grid-template-columns: 42% 1fr; column-gap: 0.9rem; align-items: center; }
+  .two-ways .all-across .still { grid-row: span 2; margin: 0; }
+  .two-ways .all-across > p { margin: 0; align-self: start; }
+  .two-ways .all-across .row { grid-column: 1 / -1; margin-top: 0.7rem; grid-template-columns: 1fr 1fr auto; gap: 0.6rem; }
   .two-ways .ladder-picture { font-size: 0.62rem; padding: 0.4rem; gap: 0.2rem; white-space: nowrap; }
 }
 

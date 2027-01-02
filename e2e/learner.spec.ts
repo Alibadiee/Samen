@@ -125,6 +125,7 @@ test('listening along: one press, then it goes on by itself', async ({ page }) =
     Object.defineProperty(window, 'speechSynthesis', { value: { getVoices: () => voices, speak, cancel: () => {}, addEventListener: () => {}, removeEventListener: () => {} } });
   });
   await addLearner(page, 'Ali');
+  await expect(page.locator('.two-ways > .card')).toHaveCount(6);
   // In the gym: one press, one word, and a way to stop.
   await page.getByRole('button', { name: 'Gym', exact: true }).click();
   await expect(page.locator('.drill-face strong')).toBeVisible();
