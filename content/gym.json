@@ -984,7 +984,7 @@
     "rule": "People stand, so Dutch says staan."
    },
    {
-    "en": "Is there still coffee?",
+    "en": "Is there any coffee left?",
     "nl": "*Is* er nog koffie?"
    },
    {
@@ -1078,7 +1078,7 @@
   ],
   "steps": [
    {
-    "en": "They repair the bridge.",
+    "en": "They are repairing the bridge.",
     "nl": "Ze *repareren* de brug.",
     "also": [
      "Zij repareren de brug"
@@ -1090,7 +1090,7 @@
     "rule": "Who does it doesn’t matter: worden plus gerepareerd."
    },
    {
-    "en": "The bridge was being repaired last year.",
+    "en": "The bridge was repaired last year.",
     "nl": "De brug *werd* vorig jaar *gerepareerd*.",
     "also": [
      "Vorig jaar werd de brug gerepareerd"
