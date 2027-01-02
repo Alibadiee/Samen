@@ -5,6 +5,7 @@ import { BLOCK_NAMES, blockEnds, blockOf, blocksOf, fits, grownTonight, itemsFor
 import { STEP_SECONDS } from '../../learn/lesson';
 import { MissionCard } from '../components/MissionCard';
 import { PHRASE_UNIT } from '../../content/phrases';
+import type { LexemeEntry } from '../../content/schema';
 import { CHAPTERS, type Chapter } from '../../content/book';
 import { chapterTonight, nextChapter } from '../../learn/chapters';
 import { earsById } from '../../learn/sounds';
@@ -12,7 +13,7 @@ import { LADDERS } from '../../content/gym';
 import { TALKS } from '../../content/talks';
 import { lemmaLabel } from '../../content/spoken';
 import { lexemeForCard, lexemeOf } from '../../learn/planner';
-import { alike, choiceFor } from '../../learn/forms';
+import { alike, choiceFor, mixUps } from '../../learn/forms';
 import { parseCardId } from '../../learn/srs';
 import { STRENGTH } from '../../learn/strength';
 import { Lemma } from '../components/Lemma';
@@ -292,7 +293,7 @@ export function EveningRunner() {
   };
 
   const label =
-    item.kind === 'deck' ? (item.words[0]!.startsWith(`w:${PHRASE_UNIT}:`) ? 'Phrases for real conversations' : '') : item.kind === 'recall' ? 'From an earlier evening' : item.kind === 'exercise' && item.fixes ? 'You missed this one earlier' : item.kind === 'exercise' && item.tag ? GRAMMAR_TAGS[item.tag] : item.kind === 'card' ? (item.again ? 'Once more' : 'Review') : kind === 'lesson' || kind === 'more' || kind === 'extra' ? 'A mix of what you know' : '';
+    item.kind === 'deck' && item.trouble ? 'Words that keep slipping away' : item.kind === 'deck' ? (item.words[0]!.startsWith(`w:${PHRASE_UNIT}:`) ? 'Phrases for real conversations' : '') : item.kind === 'recall' ? 'From an earlier evening' : item.kind === 'exercise' && item.fixes ? 'You missed this one earlier' : item.kind === 'exercise' && item.tag ? GRAMMAR_TAGS[item.tag] : item.kind === 'card' ? (item.again ? 'Once more' : 'Review') : kind === 'lesson' || kind === 'more' || kind === 'extra' ? 'A mix of what you know' : '';
   return (
     <section className="stack runner">
       {top}
@@ -406,8 +407,10 @@ function ItemView({ item, next, onMet }: { item: Item; next: Next; /** A new wor
     return (
       <Deck
         cards={cards}
-        badge={(l) => (l.pos === 'phrase' ? 'New phrase' : 'New word')}
+        badge={(l) => (item.trouble ? 'Look at this one again' : l.pos === 'phrase' ? 'New phrase' : 'New word')}
+        {...(item.trouble && { note: (l: LexemeEntry) => <MixUps l={l} /> })}
         onPassed={(id, again, ms) => {
+          if (item.trouble) return;
           onMet(id);
           // Meeting a word is its first review: it is asked again tomorrow, sooner when it had to be shown twice.
           saving.current = saving.current.then(() => learning.review(profileId, `${id}:r`, again ? 2 : 3, ms));
@@ -433,9 +436,28 @@ function ItemView({ item, next, onMet }: { item: Item; next: Next; /** A new wor
     void once(() => learning.review(profileId, cardId, rating, ms), () => next(g >= 3, { xp: g >= 3 ? XP.reviewCorrect : 0, ...(again && { again: { kind: 'card', cardId, again: true } }) }));
   };
   // A word that was just missed comes as the plain card, to be remembered without help.
-  const choice = item.kind === 'card' && item.again ? undefined : choiceFor(learning.units, cardId, found.lexeme, item.kind === 'card' ? (item.reviews ?? 0) : 0, adapters.tts.available({ text: lemmaLabel(found.lexeme) }));
+  const choice = item.kind === 'card' && (item.again || item.trouble) ? undefined : choiceFor(learning.units, cardId, found.lexeme, item.kind === 'card' ? (item.reviews ?? 0) : 0, adapters.tts.available({ text: lemmaLabel(found.lexeme) }));
   if (choice) return <ChoiceCard id={cardId.slice(0, -2)} lexeme={found.lexeme} choice={choice} onRated={onRated} />;
   return <WordCard id={cardId.slice(0, -2)} lexeme={found.lexeme} direction={ref.direction} onRated={onRated} />;
+}
+
+/** The words a trouble word is easily taken for, side by side with it. */
+function MixUps({ l }: { l: LexemeEntry }) {
+  const { learning, profileId } = useApp();
+  const st = useLive((s) => s.profileState(profileId), [profileId]);
+  const close = useMemo(() => (st ? mixUps(learning.units.flatMap((u) => u.lexicon.filter((x) => st.reviewsByCard[`w:${u.id}:${x.id}:r`]?.length)), l) : []), [st, learning, l]);
+  if (!close.length) return null;
+  return (
+    <p className="mix-ups">
+      Not the same as{' '}
+      {close.map((x, i) => (
+        <span key={x.id}>
+          {i > 0 && ' or '}
+          <strong lang="nl">{lemmaLabel(x)}</strong> ({x.en})
+        </span>
+      ))}
+    </p>
+  );
 }
 
 const PAUSES = ['Stand up and stretch.', 'Get a glass of water.', 'Look out of the window for a moment.', 'Tell each other one new word.'];

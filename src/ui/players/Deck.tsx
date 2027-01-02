@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState } from 'react';
+import { useEffect, useRef, useState, type ReactNode } from 'react';
 import type { LexemeEntry } from '../../content/schema';
 import { lemmaLabel } from '../../content/spoken';
 import { Dock } from '../components/Dock';
@@ -22,7 +22,7 @@ export interface DeckCard {
  * Flashcards to go through: the Dutch with its sound on the front, the meaning and examples on the back. One push or one
  * press takes you to the next card. "Show again" puts a card at the end of the pile.
  */
-export function Deck({ cards, badge, onPassed, onDone }: { cards: DeckCard[]; badge: (l: LexemeEntry) => string; /** Once for each card, when it leaves the pile. */ onPassed?: (id: string, again: boolean, ms: number) => void; onDone: () => void }) {
+export function Deck({ cards, badge, note, onPassed, onDone }: { cards: DeckCard[]; badge: (l: LexemeEntry) => string; /** Something more for the back of a card. */ note?: (l: LexemeEntry) => ReactNode; /** Once for each card, when it leaves the pile. */ onPassed?: (id: string, again: boolean, ms: number) => void; onDone: () => void }) {
   const { adapters } = useApp();
   const [pile, setPile] = useState(() => cards.map((_, i) => i));
   const [k, setK] = useState(0);
@@ -88,7 +88,12 @@ export function Deck({ cards, badge, onPassed, onDone }: { cards: DeckCard[]; ba
                 </p>
               </>
             }
-            back={<WordBack l={l} />}
+            back={
+              <>
+                <WordBack l={l} />
+                {note?.(l)}
+              </>
+            }
           />
         </div>
             </div>

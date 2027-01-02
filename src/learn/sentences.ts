@@ -23,14 +23,29 @@ function toSay(l: LexemeEntry, k: number): Exercise {
   return { ...base(l, k), kind: 'shadowing', skill: 'speaking', prompt: 'Say it after the voice.', text: nl, en, focus: '' };
 }
 
+function gapOf(l: LexemeEntry, k: number): Exercise | undefined {
+  const { nl, en } = examples(l)[k]!;
+  const gap = gapSentences(l).find((g) => g.nl === nl);
+  return gap && { ...base(l, k), kind: 'gapFill', skill: 'grammar', prompt: 'Which word is missing?', text: `${gap.before}___ (${l.lemma[0]}…)${gap.after}`, en, gaps: [[l.lemma]] };
+}
+
 /** To make: the word left out, or a short sentence to put in order. In a longer one more than one order would be right. */
 function toMake(l: LexemeEntry, k: number): Exercise | undefined {
   const { nl, en } = examples(l)[k]!;
-  const gap = gapSentences(l).find((g) => g.nl === nl);
-  if (gap && (k + l.id.length) % 2 === 0) return { ...base(l, k), kind: 'gapFill', skill: 'grammar', prompt: 'Which word is missing?', text: `${gap.before}___ (${l.lemma[0]}…)${gap.after}`, en, gaps: [[l.lemma]] };
+  const gap = (k + l.id.length) % 2 === 0 ? gapOf(l, k) : undefined;
+  if (gap) return gap;
   const tiles = nl.split(' ');
   if (tiles.length >= 4 && tiles.length <= 7 && !/[.!?].*[.!?]/.test(nl)) return { ...base(l, k), kind: 'wordOrder', skill: 'grammar', prompt: 'Put the words in the right order.', tiles, en, answers: [nl] };
   return undefined;
+}
+
+/** A sentence with this word left out, for a word that keeps slipping away. */
+export function sentenceWith(l: LexemeEntry): Exercise | undefined {
+  return examples(l)
+    .map((_, k) => k)
+    .reverse()
+    .map((k) => gapOf(l, k))
+    .find((e) => e);
 }
 
 const examples = (l: LexemeEntry) => [l.example, ...(l.more ?? [])];
