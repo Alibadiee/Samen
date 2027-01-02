@@ -19,7 +19,7 @@ Last updated: 2027-01-01 (all four milestones built; see [READINESS.md](READINES
 - 2027-01-01, memory (ADR 0017): reviews change form each time (`src/learn/forms.ts`), new words are matched with their meaning, and an evening can be ten minutes.
 - 2027-01-01, real Dutch (ADR 0018): listening along without hands (`src/learn/listen.ts`), and sixteen stories instead of eight.
 - 2027-01-01, together and polish (ADR 0019): Progress says what you can do now (`src/learn/canDo.ts`), a treat for the week and a question for each evening (`src/content/together.ts`), four games to choose from instead of seven.
-- 2027-01-01, the 24-hour upgrade (ADR 0020 to 0026): Just talk, a book of 20 chapters, the sentence gym, a quick starting check and hard sounds, words of your own, real spoken Dutch, and one small thing a day to do in Dutch outside.
+- 2027-01-01, the 24-hour upgrade (ADR 0020 to 0027): Just talk, a book of 20 chapters, the sentence gym, a quick starting check and hard sounds, words of your own, real spoken Dutch, one small thing a day to do in Dutch outside, and notes in Dutch for each other.
 - Waiting on Ali: create the Supabase project (docs/SUPABASE-SETUP.md) and choose hosting (docs/SETUP.md, Cloudflare Pages recommended).
 
 ## How to run
@@ -53,7 +53,7 @@ npm run docs:schemas     # regenerate docs/SCHEMAS.md after changing src/core/ev
 | `e2e/` | Playwright specs; `e2e/fixtures.ts` routes the Supabase URL to the harness so two browser contexts sync for real |
 
 ## Decisions
-`docs/adr/` 0001 to 0026. The ones to read first: event log (0002), sync without sign-in (0003, transport in 0008), adapters and
+`docs/adr/` 0001 to 0027. The ones to read first: event log (0002), sync without sign-in (0003, transport in 0008), adapters and
 model routing (0005), one tab and offline (0007).
 
 ## Things that are easy to get wrong

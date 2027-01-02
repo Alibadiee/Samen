@@ -807,3 +807,18 @@ td, th { padding: 0.4rem 0.5rem; border-bottom: 1px solid var(--line); text-alig
   .ride .time { grid-area: 1 / 2; }
 }
 @media (min-width: 561px) { .two-ways .card h3 { font-size: 1.4rem; } }
+
+/* The fridge door: two papers under a magnet. */
+.fridge { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 1.3rem 1.5rem 1.5rem; }
+.notes { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr)); gap: 1.4rem; align-items: start; }
+.note-paper { position: relative; background: #fff3b8; color: #14264d; padding: 1.7rem 1.2rem 1rem; border-radius: 3px 3px 14px 3px; box-shadow: 0 2px 8px rgb(20 38 77 / 0.16); transform: rotate(-0.7deg); }
+.note-paper.mine { background: #d9ecff; transform: rotate(0.6deg); }
+.note-paper::before { content: ''; position: absolute; top: -0.5rem; left: 50%; width: 1.3rem; height: 1.3rem; margin-left: -0.65rem; border-radius: 50%; background: var(--brick); box-shadow: 0 2px 3px rgb(20 38 77 / 0.3); }
+.note-paper p { margin: 0 0 0.6rem; }
+.note-text { font: 600 1.25rem/1.4 var(--display); white-space: pre-wrap; overflow-wrap: anywhere; }
+.note-paper button { background: rgb(255 255 255 / 0.75); color: #14264d; border-color: rgb(20 38 77 / 0.25); }
+.note-paper button.ghost { background: none; border-color: transparent; }
+.note-paper button[aria-pressed='true'] { color: #b8432f; opacity: 1; }
+.note-form { display: grid; gap: 0.5rem; }
+.note-form p { margin: 0; }
+.note-form textarea { min-height: 5.5rem; width: 100%; box-sizing: border-box; margin: 0; }
