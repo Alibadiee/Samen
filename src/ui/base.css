@@ -804,6 +804,7 @@ td, th { padding: 0.4rem 0.5rem; border-bottom: 1px solid var(--line); text-alig
 
 /* One small thing to do in Dutch outside. */
 .mission { display: grid; grid-template-columns: auto 1fr; gap: 1.2rem; align-items: start; }
+.finish .mission { text-align: left; }
 .mission h2, .mission p { margin: 0 0 0.5rem; }
 .mission ul { list-style: none; margin: 0 0 0.9rem; padding: 0; display: grid; gap: 0.4rem; }
 @media (max-width: 560px) {
@@ -878,3 +879,16 @@ label.row > input[type='checkbox'] { flex: none; }
 .typing .dock-mark { width: 1.3rem; height: 1.3rem; }
 .typing .dock-said { padding-right: 0; flex-basis: 100%; }
 .typing .dock-actions .primary { padding-block: 0.55rem; }
+
+/* A text of your own, with what to change in its place. */
+.marked { line-height: 1.9; }
+.marks { white-space: pre-wrap; }
+.marks s { color: var(--bad); text-decoration-thickness: 2px; }
+.marks ins { color: var(--good); font-weight: 650; text-decoration: none; }
+.marks mark { background: none; color: inherit; text-decoration: underline wavy var(--brick); }
+.edits { list-style: none; padding: 0; margin: 0.6rem 0; display: grid; gap: 0.5rem; }
+.edits .edit { margin-right: 1.2rem; display: inline-block; }
+.edits .small { display: block; color: var(--muted); }
+textarea[aria-label='Your text'] { field-sizing: content; min-height: 9rem; max-height: 26rem; }
+.in-text { border: 0; padding: 0; margin: 0; display: grid; gap: 0.6rem; }
+.in-text legend { font-weight: 650; padding: 0; margin-bottom: 0.5rem; }

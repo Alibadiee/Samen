@@ -12,9 +12,12 @@ export const missionsDone = (st: Done) => MISSIONS.filter((m) => st.exerciseLast
 /** The one that was done since this moment, if any. */
 export const doneSince = (st: Done, since: number): Mission | undefined => MISSIONS.find((m) => (st.exerciseLastWall[missionKey(m.id)] ?? 0) >= since);
 
-/** What to do next: in order, and after the last one the one done longest ago. A skipped one waits until the others are done. */
-export function missionFor(st: Done, skipped: readonly string[] = []): Mission {
+/**
+ * What to do on a day: in order, and after the last one the one done longest ago. A skipped one waits until the others are
+ * done. One that is left alone makes way after three days, and returns when three others have had their turn.
+ */
+export function missionFor(st: Done, skipped: readonly string[] = [], day = 0): Mission {
   const last = (m: Mission) => st.exerciseLastWall[missionKey(m.id)] ?? 0;
   const at = (m: Mission) => skipped.indexOf(m.id);
-  return [...MISSIONS].sort((a, b) => last(a) - last(b) || at(a) - at(b) || MISSIONS.indexOf(a) - MISSIONS.indexOf(b))[0]!;
+  return [...MISSIONS].sort((a, b) => last(a) - last(b) || at(a) - at(b) || MISSIONS.indexOf(a) - MISSIONS.indexOf(b))[Math.floor(day / 3) % 4]!;
 }

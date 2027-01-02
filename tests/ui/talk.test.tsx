@@ -3,6 +3,7 @@ import { act, cleanup, fireEvent, render, screen } from '@testing-library/react'
 import { OfflineLlm } from '../../src/adapters/llm';
 import { NoStt, type SpeakOptions, type SttAdapter, type TtsAdapter } from '../../src/adapters/speech';
 import type { Exercise } from '../../src/content/schema';
+import { UNITS } from '../../src/content/load';
 import { SORRY, TALKS } from '../../src/content/talks';
 import { foldProfile } from '../../src/core/fold';
 import { AppContext, type AppCtx } from '../../src/ui/context';
@@ -25,7 +26,7 @@ function setup(stt: SttAdapter = new NoStt()) {
     speak: (text: string, o: SpeakOptions = {}) => (said.push({ text, rate: o.rate }), Promise.resolve()),
     stop: () => {},
   };
-  const learning = { attempt: vi.fn(() => Promise.resolve()), awardXp: vi.fn(() => Promise.resolve()) };
+  const learning = { units: UNITS, attempt: vi.fn(() => Promise.resolve()), awardXp: vi.fn(() => Promise.resolve()) };
   const state = foldProfile('p1', []);
   state.settings.displayName = 'Negar';
   const service = { profileState: () => Promise.resolve(state), subscribe: () => () => {} } as unknown as SamenService;

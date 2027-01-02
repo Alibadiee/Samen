@@ -217,7 +217,7 @@ describe('lessons', () => {
         case 'writing': {
           const w = unit.writing.find((x) => x.id === step.id)!;
           fireEvent.change(screen.getByLabelText('Your text'), { target: { value: w.modelAnswer } });
-          fireEvent.click(screen.getByText('Mark my text'));
+          fireEvent.click(screen.getByText('Check my text'));
           fireEvent.click(await screen.findByText('Continue'));
           break;
         }

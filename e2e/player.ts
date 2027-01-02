@@ -38,7 +38,7 @@ export function doNext(page: Page, right: boolean, on?: string): Promise<string 
     if (rate) return press(rate, `${block}: shadowing`);
 
     const area = main.querySelector('textarea');
-    const mark = by('Mark my text');
+    const mark = by('Check my text', 'Mark my text');
     if (mark) return press(mark, `${block}: writing`);
     if (area && !area.value) return type(area, 'Hallo, ik ben Ali. Ik woon in Utrecht en ik leer elke avond Nederlands met mijn vrouw.'), `${block}: writing`;
     const send = by('Send');

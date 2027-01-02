@@ -16,6 +16,7 @@ import { alike, choiceFor } from '../../learn/forms';
 import { parseCardId } from '../../learn/srs';
 import { STRENGTH } from '../../learn/strength';
 import { Lemma } from '../components/Lemma';
+import { Listen } from '../components/bits';
 import { Pic } from '../components/Pic';
 import { Star } from '../components/Star';
 import { useApp } from '../context';
@@ -474,7 +475,7 @@ function Wrap({ e, onMore }: { e: Evening; onMore: () => void }) {
     return l ? [{ id, l, missed }] : [];
   });
   return (
-    <section className="finish">
+    <section className="finish midway">
       <div className="finish-top">
         <h1>That was your evening</h1>
         <p>{e.lessons.length ? `${plural(e.lessons.length, 'lesson')} finished. ` : ''}Tomorrow starts with the words you met tonight.</p>
@@ -548,7 +549,7 @@ function Wrap({ e, onMore }: { e: Evening; onMore: () => void }) {
                   <Star id={id} label={lemmaLabel(l)} />
                   <Pic l={l} />
                   <strong>
-                    <Lemma l={l} />
+                    <Listen text={lemmaLabel(l)} /> <Lemma l={l} />
                   </strong>
                   <span className="muted">{l.en}</span>
                   {missed && <span className="small">will come back soon</span>}
