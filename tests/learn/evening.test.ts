@@ -3,7 +3,7 @@ import { UNITS } from '../../src/content/load';
 import { foldProfile, type ProfileState } from '../../src/core/fold';
 import { weakTagScores } from '../../src/app/learning';
 import { PHRASES } from '../../src/content/phrases';
-import { fits, blockOf, blocksFor, CARD_SECONDS, itemsFor, mustLeave, newEvening, nextBlock, nextWork, workFor, practiceEnds, readEvening, resize, tenMore, tonightOf, type BlockKind, type Evening, type Item } from '../../src/learn/evening';
+import { fits, blockOf, blocksFor, CARD_SECONDS, isSpeaking, itemsFor, mustLeave, newEvening, nextBlock, nextWork, workFor, pickExercises, practiceEnds, readEvening, resize, tenMore, tonightOf, type BlockKind, type Evening, type Item } from '../../src/learn/evening';
 import { lessonSteps, partEnds, PART_STEPS, STEP_SECONDS } from '../../src/learn/lesson';
 import { lessonKey, lexemeForCard } from '../../src/learn/planner';
 
@@ -316,4 +316,12 @@ describe('what an evening chooses', () => {
     for (const u of UNITS) for (const l of [...u.lessons.map((x) => x.id), 'test']) done(`${u.id}/${l}`, T0 + u.number);
     expect(nextWork(UNITS, st)).toMatchObject({ again: true, unit: { id: 'u23' } });
   });
+});
+
+it('fills up with the nearest of the houses that were skipped, not with the first', () => {
+  const st = foldProfile('p', []);
+  st.placement = { startUnitId: 'u18', testedOutUnitIds: [] } as never;
+  const picked = pickExercises(UNITS, st, 0, isSpeaking, 12);
+  expect(picked[0]!.unitId).toBe('u18');
+  expect(picked.every((p) => p.unitId >= 'u15')).toBe(true);
 });

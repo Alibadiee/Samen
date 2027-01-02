@@ -97,6 +97,9 @@ export function answerLine(e: Exercise, answer?: string): SpokenLine | null {
 /** Everything `answerLine` can say without a learner, and the second example of a question about yourself. */
 export const answerLines = (u: Unit): SpokenLine[] => u.exercises.flatMap((e) => [answerLine(e), e.kind === 'speakAnswer' && e.answers[1] ? { text: e.answers[1] } : null]).filter((l) => l !== null);
 
+/** The good example of each writing task, to hear after writing your own. */
+export const modelLines = (u: Pick<Unit, 'writing'>): SpokenLine[] => u.writing.map((w) => ({ text: w.modelAnswer }));
+
 export function spokenLines(u: Unit): SpokenLine[] {
   const out = u.lexicon.flatMap(cardLines);
   for (const l of u.dialogue.lines) out.push({ text: l.nl, speaker: l.speaker, voice: u.dialogue.speakers.find((s) => s.name === l.speaker)?.voice });

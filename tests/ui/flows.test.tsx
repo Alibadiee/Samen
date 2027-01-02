@@ -197,7 +197,10 @@ describe('lessons', () => {
     const { service, learning } = await setup();
     const p = await service.createProfile('Ali', 'tulip');
     const steps = lessonSteps(unit, lessonId);
-    mount(ctxFor(service, learning, p), <LessonRunner unitId={unit.id} lessonId={lessonId} />);
+    const ctx = ctxFor(service, learning, p);
+    // Spoken at once, so a conversation does not take its time.
+    Object.assign(ctx.adapters.tts, { name: 'test', speak: async () => {} });
+    mount(ctx, <LessonRunner unitId={unit.id} lessonId={lessonId} />);
     for (let k = 0; k < steps.length; k++) {
       const step = steps[k]!;
       await screen.findByRole('progressbar');
@@ -223,15 +226,13 @@ describe('lessons', () => {
         }
         case 'roleplay': {
           fireEvent.click(screen.getByText('Start'));
-          for (let t = 0; t < 14 && !screen.queryByText('Finish'); t++) {
-            const input = (await screen.findByLabelText('Your reply')) as HTMLInputElement;
-            await waitFor(() => expect(input.disabled).toBe(false));
-            if (screen.queryByText('Finish')) break;
-            fireEvent.change(input, { target: { value: unit.roleplay.script[Math.min(t, unit.roleplay.script.length - 1)]!.expected[0] } });
-            fireEvent.click(screen.getByText('Send'));
-            await waitFor(() => expect(screen.queryByText('Finish') ?? (screen.getByLabelText('Your reply') as HTMLInputElement).value === '').toBeTruthy());
+          for (const line of unit.roleplay.script) {
+            const input = await screen.findByLabelText('Your answer');
+            fireEvent.change(input, { target: { value: line.expected[0] } });
+            fireEvent.click(screen.getByText('Answer'));
+            await waitFor(() => expect(input.isConnected).toBe(false));
           }
-          fireEvent.click(await screen.findByText('Finish'));
+          fireEvent.click(await screen.findByText('Continue'));
           break;
         }
         case 'exercise':

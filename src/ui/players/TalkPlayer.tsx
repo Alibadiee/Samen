@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState } from 'react';
 import type { SpeechResult } from '../../adapters/speech';
 import { sorryOf, type Talk, type Turn } from '../../content/talks';
-import { beginning, closestSay, TALK_UNIT, turnScore, turnsLeft, understand, withName, wordsOf, type Help } from '../../learn/talk';
+import { beginning, closestSay, TALK_UNIT, turnScore, turnsLeft, understand, withName, wordsOf, type Help, type Understood } from '../../learn/talk';
 import type { Placed } from '../cast/act';
 import { mime, useSpeaking } from '../cast/live';
 import { Stage } from '../cast/Stage';
@@ -27,13 +27,29 @@ export function talkCast(t: Talk, turn: Pick<Turn, 'pose' | 'mood' | 'hold'>, me
   return both ? [{ name: me, x: 220, pose: 'rest', mood: 'happy', look: 1 }, them] : [them];
 }
 
-interface Said {
+/** What a lesson adds to a conversation. */
+export interface RoleStep {
+  /** The other person's name on the screen, when it is not the one their voice goes by. */
+  label: string;
+  /** The same at the start of an English sentence. */
+  they: string;
+  intro: string;
+  goals: readonly string[];
+  hears: (turn: Turn, heard: readonly string[]) => Understood;
+  saved?: { id: string; said: Said[] };
+  onKeep: (at: { id: string; said: Said[] }) => void;
+  onDone: (o: { score: number; durationMs: number; errorTags: string[] }) => void;
+}
+
+export interface Said {
   asked: string;
   /** What the learner said, and how a Dutch person could say it. */
   mine: string;
   better: string;
   score: number;
 }
+
+const since = (t: number) => Date.now() - t;
 
 /** Whether the two are the same words, so there is nothing to show beside it. */
 const same = (a: string, b: string) => wordsOf(a).join(' ') === wordsOf(b).join(' ');
@@ -42,14 +58,17 @@ const same = (a: string, b: string) => wordsOf(a).join(' ') === wordsOf(b).join(
  * A conversation in the learner's own words, spoken or typed. What counts is being understood: then the other person
  * answers and it goes on, with a natural way to say the same thing shown beside it. Help comes in steps, and only when asked.
  */
-export function TalkPlayer({ talk, inEvening = false, onSkip, onDone }: { talk: Talk; inEvening?: boolean; onSkip: () => void; /** With the XP it earned, which the evening adds up itself. */ onDone: (xp: number) => void }) {
+export function TalkPlayer({ talk, inEvening = false, lesson, onSkip, onDone }: { talk: Talk; inEvening?: boolean; /** As a step of a lesson, which keeps the score and the place itself. */ lesson?: RoleStep; onSkip?: () => void; /** With the XP it earned, which the evening adds up itself. */ onDone?: (xp: number) => void }) {
   const { adapters, learning, profileId } = useApp();
   const tts = adapters.tts;
   const me = useLive((s) => s.profileState(profileId), [profileId])?.settings.displayName;
   const [start] = useState(() => Date.now());
-  const [id, setId] = useState<string | null>(null);
-  const [said, setSaid] = useState<Said[]>([]);
-  const [line, setLine] = useState('');
+  const them = lesson?.label ?? talk.who.name;
+  const they = lesson?.they ?? talk.who.name;
+  const kept = lesson?.saved && talk.turns[lesson.saved.id] ? lesson.saved : undefined;
+  const [id, setId] = useState<string | null>(kept?.id ?? null);
+  const [said, setSaid] = useState<Said[]>(kept?.said ?? []);
+  const [line, setLine] = useState(kept ? talk.turns[kept.id]!.nl : '');
   const [talking, setTalking] = useState(false);
   const [lost, setLost] = useState(false);
   const [misses, setMisses] = useState(0);
@@ -108,12 +127,15 @@ export function TalkPlayer({ talk, inEvening = false, onSkip, onDone }: { talk: 
 
   const accept = (to: string, mine: string, better: string, score: number) => {
     playSound('right');
-    setSaid((all) => [...all, { asked: turn!.nl, mine, better, score }]);
+    const all = [...said, { asked: turn!.nl, mine, better, score }];
+    setSaid(all);
+    if (!to) return void finish(all);
+    lesson?.onKeep({ id: to, said: all });
     goTo(to);
   };
   const answer = (heard: string[]) => {
     if (!turn?.replies || !heard.some((h) => h.trim())) return;
-    const u = understand(turn, heard);
+    const u = (lesson?.hears ?? understand)(turn, heard);
     if (u === 'again') {
       setText('');
       setLost(false);
@@ -137,11 +159,12 @@ export function TalkPlayer({ talk, inEvening = false, onSkip, onDone }: { talk: 
   }, [talking, id, help]);
 
   const paid = useRef(0);
-  const finish = async () => {
-    const score = said.reduce((n, s) => n + s.score, 0) / said.length;
+  const finish = async (all = said) => {
+    const score = all.reduce((n, s) => n + s.score, 0) / all.length;
     setEnd(score);
     playSound('done');
-    await learning.attempt(profileId, { unitId: TALK_UNIT, exercise: { id: talk.id, skill: 'speaking', tags: [] }, score, errorTags: [], durationMs: Date.now() - start, evaluator: 'rule' });
+    if (lesson) return;
+    await learning.attempt(profileId, { unitId: TALK_UNIT, exercise: { id: talk.id, skill: 'speaking', tags: [] }, score, errorTags: [], durationMs: since(start), evaluator: 'rule' });
     if (paid.current) return;
     paid.current = Math.max(4, Math.round(XP * score));
     if (!inEvening) await learning.awardXp(profileId, paid.current, 'Conversation');
@@ -153,7 +176,7 @@ export function TalkPlayer({ talk, inEvening = false, onSkip, onDone }: { talk: 
   };
 
   const left = id === null ? turnsLeft(talk, talk.start) : turnsLeft(talk, id);
-  const top = !inEvening && (
+  const top = !inEvening && !lesson && (
     <div className="runner-top">
       <button type="button" onClick={onSkip}>
         Stop
@@ -171,10 +194,10 @@ export function TalkPlayer({ talk, inEvening = false, onSkip, onDone }: { talk: 
         {top}
         <div className="card play">
           <div className="play-body stack talk">
-            <Stage place={talk.place} cast={talkCast(talk, { pose: 'wave' }, me)} voices={voices} label={`${talk.who.name} waves`} />
+            <Stage place={talk.place} cast={talkCast(talk, { pose: 'wave' }, me)} voices={voices} label={`${they} waves`} />
             <h1>{end >= 0.85 ? 'Goed gesproken!' : 'Je hebt het gedaan!'}</h1>
             <p className="muted">
-              {talk.who.name} understood you {said.length} times. Listen to how it can sound, and say it once more.
+              {they} understood you {said.length} times. Listen to how it can sound, and say it once more.
             </p>
             <ul className="recap">
               {said.map((s, i) => (
@@ -202,8 +225,8 @@ export function TalkPlayer({ talk, inEvening = false, onSkip, onDone }: { talk: 
                 <button type="button" className="ghost" onClick={again}>
                   Talk again
                 </button>
-                <button type="button" className="primary" autoFocus onClick={() => onDone(paid.current)}>
-                  {inEvening ? 'Carry on' : 'All talks'}
+                <button type="button" className="primary" autoFocus onClick={() => (lesson ? lesson.onDone({ score: end, durationMs: since(start), errorTags: said.flatMap((s) => slips(s.mine).map((e) => e.tag)) }) : onDone?.(paid.current))}>
+                  {lesson ? 'Continue' : inEvening ? 'Carry on' : 'All talks'}
                 </button>
               </>
             }
@@ -221,9 +244,13 @@ export function TalkPlayer({ talk, inEvening = false, onSkip, onDone }: { talk: 
       <div className="card play">
         <div className="play-body stack story talk">
           <div className="between">
-            <h1>
-              <Dutch text={talk.title} /> <span className="muted small">{talk.titleEn}</span>
-            </h1>
+            {lesson ? (
+              <span className="muted small">{turn ? `Line ${said.length + 1} of ${Object.keys(talk.turns).length}` : 'A conversation'}</span>
+            ) : (
+              <h1>
+                <Dutch text={talk.title} /> <span className="muted small">{talk.titleEn}</span>
+              </h1>
+            )}
             {turn && (
               <div className="row">
                 <button type="button" className="chip" disabled={talking} onClick={() => void speak([turn.nl], 0.7)}>
@@ -245,8 +272,22 @@ export function TalkPlayer({ talk, inEvening = false, onSkip, onDone }: { talk: 
             <div className="stack">
               <p className="story-intro">{talk.setting}</p>
               <p>
-                {talk.you === 'yourself' ? 'Be yourself' : `You are ${talk.you}`}. You talk with <strong>{talk.who.name}</strong>, {talk.who.role}. Answer in your own words, aloud or typed. Small mistakes don’t matter.
+                {lesson ? (
+                  lesson.intro
+                ) : (
+                  <>
+                    {talk.you === 'yourself' ? 'Be yourself' : `You are ${talk.you}`}. You talk with <strong>{talk.who.name}</strong>, {talk.who.role}.
+                  </>
+                )}{' '}
+                Answer in your own words, aloud or typed. Small mistakes don’t matter.
               </p>
+              {lesson && (
+                <ul className="goals">
+                  {lesson.goals.map((g) => (
+                    <li key={g}>{g}</li>
+                  ))}
+                </ul>
+              )}
             </div>
           ) : (
             <>
@@ -264,18 +305,18 @@ export function TalkPlayer({ talk, inEvening = false, onSkip, onDone }: { talk: 
               )}
               {hidden && !silent && !lost ? (
                 <div className="says">
-                  <span className="who">{talk.who.name}</span>
+                  <span className="who">{them}</span>
                   <p className="nl muted">{talking ? '…' : 'Did you get it?'}</p>
                 </div>
               ) : (
-                <Bubble key={line} text={line} speaker={talk.who.name} x={cast.at(-1)!.x} {...(english && line === turn.nl && { en: turn.en })} />
+                <Bubble key={line} text={line} speaker={them} x={cast.at(-1)!.x} {...(english && line === turn.nl && { en: turn.en })} />
               )}
               {mine && (
                 <div className="my-turn stack">
                   <p>
                     <strong>{turn.task}</strong>
                   </p>
-                  {lost && <p className="small">{talk.who.name} did not get that. Say it another way, or ask for help.</p>}
+                  {lost && <p className="small">{they} did not get that. Say it another way, or ask for help.</p>}
                   {help === 1 && (
                     <p className="hint">
                       Begin with: <strong lang="nl">{beginning(example)}</strong>
@@ -330,7 +371,7 @@ export function TalkPlayer({ talk, inEvening = false, onSkip, onDone }: { talk: 
                 </button>
               </>
             ) : talking ? (
-              <span className="muted">{talk.who.name} is speaking…</span>
+              <span className="muted">{they} is speaking…</span>
             ) : !turn.replies ? (
               <button type="button" className="primary" autoFocus onClick={() => void finish()}>
                 Finish
