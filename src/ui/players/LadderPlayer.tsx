@@ -2,6 +2,8 @@ import { useEffect, useMemo, useRef, useState } from 'react';
 import { allAnswers, answersOf, plain, tilesOf, type Ladder } from '../../content/gym';
 import { matchAnswer, normalizeAnswer } from '../../content/text';
 import type { GrammarTag } from '../../content/taxonomy';
+import { UNITS } from '../../content/load';
+import { orderRule } from '../../learn/orderRule';
 import { checkAnswer, goodEnough, retryHint } from '../../learn/checker';
 import { seededShuffle } from '../../learn/coop';
 import { GYM_UNIT } from '../../learn/gym';
@@ -75,7 +77,8 @@ export function LadderPlayer({ ladder, inEvening = false, onClose, onDone }: { l
       setOrder((o) => o.slice(0, kept));
     }
     if (step.cue && matchAnswer(given, allAnswers(step)) !== 'wrong') return setHint(`Good Dutch, but now: ${step.cue.toLowerCase()}.`);
-    setHint(free ? retryHint(given, checkAnswer(given, answersOf(step), ladder.tags)) : kept ? 'The start that was right is still there. What comes next?' : 'It starts with another word. Which one?');
+    const marked = checkAnswer(given, answersOf(step), ladder.tags);
+    setHint(free ? orderRule(given, marked.closest, UNITS)?.hint ?? retryHint(given, marked) : kept ? 'The start that was right is still there. What comes next?' : 'It starts with another word. Which one?');
   };
   const lay = (i: number) => {
     const next = [...order, i];
