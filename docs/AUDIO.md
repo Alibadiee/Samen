@@ -4,7 +4,7 @@ Samen plays recordings that ship with the app (`public/audio`), made once with E
 audio, with no key and no waiting. Lines without a recording, such as free conversation with Claude, use the voice chosen in
 Settings, or the best Dutch voice the browser has.
 
-Recorded (2027-01-02): everything the app says by itself, which is the whole course, the right answers after an exercise, the phrases, the stories, the talks, the
+Recorded (2027-01-02): everything the app says by itself, which is the whole course, the right answers after an exercise, the example answers of roleplays and writing tasks, the phrases, the stories, the talks, the
 book and the sentence gym. Units 1 to 4 are in `v4`, the rest in `turbo`. New text uses the browser voice until it is recorded. Microsoft Edge offers natural online voices; Chrome usually has only older ones.
 
 ## What it costs
