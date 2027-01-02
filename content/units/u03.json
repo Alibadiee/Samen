@@ -1287,12 +1287,13 @@
      "why": "The sentence needs the subject het."
     }
    ],
-   "fa": "در فارسی «نه و نیم» یعنی ۹:۳۰، اما در هلندی half negen یعنی ۸:۳۰."
+   "fa": "مهم: «نه و نیم» در هلندی half tien است، یعنی «نیم ساعت مانده به ده». پس half negen یعنی ۸:۳۰، نه ۹:۳۰."
   },
   {
    "id": "g-inversion",
    "tag": "inversion",
    "title": "Inversion after a time word",
+   "fa": "در فارسی «امروز من کار می‌کنم» درست است. در هلندی بعد از «امروز» اول فعل می‌آید و بعد فاعل: Vandaag werk ik.",
    "explanation": "A Dutch main clause keeps the verb in **second position**. Daily routines often start with a time expression, and then the subject has to move behind the verb.\n\n| 1 | 2 (verb) | subject | rest |\n| *Ik* | *ontbijt* | | *om acht uur.* |\n| *Om acht uur* | *ontbijt* | *ik.* | |\n| *Daarna* | *ga* | *ik* | *naar mijn werk.* |\n| *'s Avonds* | *koken* | *we* | *samen.* |\n\nThe whole time phrase counts as **one** position, even when it is long: *Elke dag na het werk ga ik fietsen.*\n\nTime words like *eerst, daarna, dan, vandaag, soms, meestal* very often open a sentence. Always check: what is my first block, and is the verb directly after it?\n\nWith *jij/je* behind the verb, the -t disappears: *Om hoe laat sta je op?*\n\nWhen time and place are both in the middle of a sentence, Dutch usually gives **time before place**: *Ik ga om acht uur naar mijn werk.*",
    "examples": [
     {
@@ -1334,6 +1335,7 @@
    "id": "g-separable",
    "tag": "separable",
    "title": "Separable verbs: a first look",
+   "fa": "بعضی فعل‌ها دو تکه دارند، کمی شبیه «بیدار شدن». در جمله تکه‌ها جدا می‌شوند: فعل در جای دوم و تکهٔ کوچک آخر جمله: Ik sta om zeven uur op.",
    "explanation": "Some verbs consist of a small word plus a verb: *op + staan = opstaan*, *af + wassen = afwassen*, *aan + kleden = aankleden*, *thuis + komen = thuiskomen*.\n\nIn a main clause in the present tense the two parts **separate**. The verb takes second position and the prefix goes to the **very end**:\n\n- *opstaan*: *Ik **sta** om zeven uur **op**.*\n- *thuiskomen*: *Hoe laat **kom** je **thuis**?*\n- *opruimen*: *Zaterdag **ruimen** we het huis **op**.*\n\nEverything else (time, object, place) goes between the two parts. This frame is very typical of Dutch.\n\nAfter another verb such as *willen, moeten, kunnen, gaan*, the separable verb stays **together** as an infinitive at the end: *Ik wil vroeg opstaan. Ali gaat nu afwassen.*\n\nIn the dictionary, look up the whole verb (*opstaan*). The stress falls on the prefix: *ÓPstaan, ÁFwassen*.\n\nNot every prefix separates: *beginnen, vertrekken, betalen* and *ontbijten* stay together: *Ik ontbijt om acht uur.*",
    "examples": [
     {

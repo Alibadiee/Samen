@@ -1166,12 +1166,13 @@
      "why": "The pronoun follows the conjugated verb."
     }
    ],
-   "fa": "Persian uses verbs like احساس کردن without a reflexive word, so me/zich is easy to forget."
+   "fa": "بعضی فعل‌ها یک me یا je یا zich لازم دارند که در فارسی ترجمه نمی‌شود: Ik voel me moe یعنی «احساس خستگی می‌کنم». فعل را همراه zich حفظ کنید."
   },
   {
    "id": "g-moeten",
    "tag": "modalInf",
    "title": "moeten and niet hoeven te",
+   "fa": "moeten یعنی «باید». «لازم نیست» را با niet hoeven te بگویید، نه با niet moeten: Je hoeft niet te komen یعنی «لازم نیست بیایی».",
    "explanation": "*Moeten* means *must* or *have to*. It works like the other modals: conjugated in position 2 (or first in a question), infinitive at the **end**: *U moet veel water drinken.* Forms: *ik moet, jij moet, u moet, hij moet, wij moeten*.\n\nThe opposite *do not have to* is usually not *niet moeten* but **niet hoeven te**: *U hoeft niet te komen.* With a noun and no article use *geen*: *U hoeft geen medicijnen te gebruiken.* Note that *hoeven* needs *te*, unlike *moeten*.\n\n*Niet mogen* means *must not*: *U mag niet werken met koorts.*\n\nDoctors often give advice with *u moet* or with a soft imperative: *Neem maar een paracetamol.*",
    "examples": [
     {

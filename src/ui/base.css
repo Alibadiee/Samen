@@ -168,6 +168,7 @@ input.answer.bad { border-color: var(--bad); background: var(--bad-soft); }
 .feedback.warn { background: var(--warn-soft); color: var(--text); }
 .feedback ul { margin: 0.3rem 0 0; padding-left: 1.2rem; }
 .persian { direction: rtl; text-align: right; font-family: Vazirmatn, Tahoma, var(--font); background: var(--surface-2); border-radius: 10px; padding: 0.4rem 0.7rem; margin-top: 0.5rem; font-size: 0.95rem; }
+.persian .word { white-space: nowrap; }
 .nl { font-size: 1.25rem; font-weight: 500; }
 .icon { width: 1.25rem; height: 1.25rem; vertical-align: -0.25rem; fill: currentcolor; }
 .gap { display: inline-block; min-width: 6rem; border-bottom: 2px dashed var(--accent); }
@@ -437,9 +438,6 @@ input.answer.bad { border-color: var(--bad); background: var(--bad-soft); }
 .line.now .bubble { box-shadow: 0 0 0 2px var(--accent-2); }
 .paper { background: var(--surface); border-radius: var(--radius); padding: 1rem 1.4rem; font-size: 1.15rem; line-height: 1.7; }
 .reread { padding-top: 1rem; }
-.mistakes { list-style: none; padding: 0; margin: 0; display: grid; gap: 0.8rem; }
-.mistakes li { display: grid; }
-.mistakes s { color: var(--bad); }
 .goals { list-style: none; padding: 0; margin: 0; display: grid; gap: 0.3rem; }
 .goals li { padding-left: 1.7rem; position: relative; }
 .goals li::before { content: ''; position: absolute; left: 0; top: 0.2rem; width: 0.8rem; height: 1rem; border: 2px solid var(--muted); border-radius: 2px; }
@@ -455,6 +453,16 @@ input.answer.bad { border-color: var(--bad); background: var(--bad-soft); }
 }
 .met-words .small { color: var(--brick); }
 .grammar table { width: auto; min-width: 60%; }
+.grammar-head { display: flex; justify-content: space-between; align-items: center; }
+.dots { display: flex; gap: 0.3rem; }
+.dots i { width: 0.5rem; height: 0.5rem; border-radius: 50%; background: var(--line); }
+.dots .on { background: var(--accent); }
+.grammar .part > h3 { color: var(--muted); font-size: 1rem; }
+.grammar p, .grammar li { line-height: 1.6; max-width: 60ch; }
+.examples { list-style: none; padding: 0; margin: 0; display: grid; gap: 0.9rem; }
+.examples li { display: flex; gap: 0.8rem; align-items: center; }
+.examples li > :first-child { flex: none; }
+.rule-again { border-top: 2px solid var(--line); padding-top: 1rem; margin-top: 1rem; }
 .rule th { text-align: left; color: var(--muted); font-size: 0.85rem; }
 .rule td, .rule th { padding: 0.5rem 1rem 0.5rem 0; border-bottom: 1px solid var(--line); }
 .start { display: grid; grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr)); gap: 1rem; }

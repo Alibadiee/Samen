@@ -1010,12 +1010,13 @@
      "why": "After a preposition, a person takes wie."
     }
    ],
-   "fa": "فارسی فقط «که» دارد. In Dutch choose die or dat from the gender of the noun."
+   "fa": "فارسی برای همه «که» دارد. در هلندی برای de-کلمه‌ها و جمع die و برای het-کلمه‌ها dat می‌آید، و فعل آخر می‌رود: de man die hier woont."
   },
   {
    "id": "g-erprep",
    "tag": "erPreposition",
    "title": "er + preposition: erop, ermee, er ... aan",
+   "fa": "برای چیزها «روی آن» نمی‌شود op het، می‌شود erop. «با آن» ermee و «دربارهٔ آن» erover است. برای آدم‌ها همان met hem و met haar.",
    "explanation": "Dutch does not normally say *op het* or *met het* about a thing. Instead it uses **er** + preposition: *op het* → **erop**, *met het* → **ermee**, *aan het* → **eraan**, *van het* → **ervan**, *in het* → **erin**, *tot* → **ertoe**, *met* → **mee**.\n\nIf other words stand between them, **er** comes early (right after the verb or the subject) and the preposition near the end: *Ik heb **er** veel last **van**.* *We wachten **er** al een week **op**.*\n\nWithin one short sentence they may stand together: *Kijk ernaar.*\n\nFor a question, use **waar** + preposition: *Waar wacht u **op**?* For a person, keep the preposition and a pronoun: *Ik wacht op **hem**.*\n\n**er** can also point forward to a clause: *Ik reken **erop** dat u morgen komt.* *Ik ben **er** niet tevreden **over**.*",
    "examples": [
     {

@@ -939,12 +939,13 @@
           "why": "After a fronted clause, the main verb comes first."
         }
       ],
-      "fa": "Persian «چون» keeps the verb at the end, like «omdat»."
+      "fa": "هر دو یعنی «چون». بعد از want جمله عادی می‌ماند: want ik ben ziek. بعد از omdat فعل مثل فارسی آخر می‌رود: omdat ik ziek ben."
     },
     {
       "id": "g-coordinators",
       "tag": "coordinators",
       "title": "en, maar, want, dus, of",
+   "fa": "en و، maar ولی، want چون، dus پس، of یا. بعد از این کلمه‌ها جای فعل معمولاً عوض نمی‌شود: …, maar ik kom morgen.",
       "explanation": "The five basic coordinators **en** (and), **maar** (but), **want** (for, because), **dus** (so) and **of** (or) join two main clauses. They stand in an extra position before the clause, so they do not count for verb-second: *Ik heb gebeld, maar niemand **nam** op.* Each half keeps its own normal order: subject, verb, rest. If the second half starts with something else than the subject, inversion applies there as usual: *maar **gisteren was** ik thuis*. Note the difference between *dus* and *daarom*. **Dus** as a conjunction is followed by subject then verb: *Het is kapot, dus ik bel.* (*dus bel ik* also exists.) **Daarom** is an adverb that fills position one, so the verb must come next: *Het is kapot, daarom **bel ik**.* With *en* and *maar* you may leave out a repeated subject: *Ik bel en vraag om een monteur.* Put a comma before *maar*, *want* and *dus*; before *en* and *of* you usually don't.",
       "examples": [
         {

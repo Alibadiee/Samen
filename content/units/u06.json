@@ -985,6 +985,7 @@
    "id": "g-possessive",
    "tag": "possessive",
    "title": "My, your, his, her, our",
+   "fa": "در فارسی مالک بعد از اسم می‌آید (برادرم)، در هلندی قبل از اسم: mijn broer. فارسی برای زن و مرد یک «او» دارد، هلندی دو تا: zijn برای مرد و haar برای زن.",
    "explanation": "A possessive stands before a noun and says whose it is: *mijn* (my), *jouw/je* (your), *uw* (your, formal), *zijn* (his), *haar* (her), *ons/onze* (our), *jullie/je* (your, plural), *hun* (their).\n\nUse *je* when nothing is stressed: *Hoe gaat het met je moeder?* Use *jouw* for contrast: *Is dit jouw jas of mijn jas?*\n\nOnly *our* changes with the noun. Use *ons* before a singular *het*-word (*ons huis, ons kind*) and *onze* before *de*-words and all plurals (*onze dochter, onze ouders, onze huizen*).\n\nWith a name, Dutch can add -s (*Negars broer, Mariekes hond*), but *van* is very common: *de broer van Negar*. Dutch has no suffix like Persian *-am/-at/-ash*; the possessive is a separate word in front.",
    "examples": [
     {
@@ -1038,6 +1039,7 @@
    "id": "g-nietgeen",
    "tag": "nietGeen",
    "title": "niet or geen?",
+   "fa": "اگر در جملهٔ مثبت een هست یا اسم حرف تعریف ندارد، منفی‌اش geen است: geen tijd (وقت ندارم). برای بقیه niet.",
    "explanation": "*Geen* means *not a / no*. Use it to negate a noun with *een* or with no article: *Ik heb een hond* becomes *Ik heb geen hond*. *Wij hebben kinderen* becomes *Wij hebben geen kinderen*.\n\nUse *niet* for everything else: verbs (*Ik rook niet*), adjectives (*Hij is niet streng*), places and nouns with *de, het* or a possessive (*Ik bel mijn broer niet*, *Dat is niet de buurman*).\n\nPosition: *niet* usually goes before the part it negates (before an adjective or a preposition group: *Ze woont niet in Utrecht*) but after a definite object (*Ik ken die man niet*). Never combine *niet een* when you mean *no*.",
    "examples": [
     {
@@ -1083,6 +1085,7 @@
    "id": "g-adj",
    "tag": "adjEnding",
    "title": "The -e on adjectives",
+   "fa": "در هلندی صفت قبل از اسم می‌آید و معمولاً e می‌گیرد: de grote tafel. فقط یک حالت e ندارد: het-کلمه همراه een، مثل een groot huis.",
    "explanation": "An adjective **after** the noun never gets an ending: *De hond is lief. Het kind is lief.*\n\nAn adjective **before** the noun usually gets -e: *de lieve hond, het lieve kind, een lieve hond, lieve kinderen, mijn lieve oma*.\n\nThere is one important exception: a singular *het*-word after *een*, *geen* or no article gets **no -e**: *een lief kind, een groot gezin, geen nieuw huis*. So the article of the noun matters.\n\nSpelling changes: a long vowel loses one letter (*groot, grote*), a short vowel doubles the consonant (*druk, drukke*), and f/s often become v/z (*lief, lieve; grijs, grijze*).",
    "examples": [
     {

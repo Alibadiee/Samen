@@ -13,6 +13,7 @@ import { Dutch, LocalWords } from '../components/Dutch';
 import { PersianNote, Speak } from '../components/bits';
 import { SpeechInput } from '../components/SpeechInput';
 import { useApp } from '../context';
+import { grammarParts, styled } from '../../learn/grammarParts';
 import type { Inner } from '../lessonPlace';
 import { Portrait } from '../street/Portrait';
 
@@ -218,12 +219,12 @@ export function DialogueView({ d, scene, saved, onKeep, onDone }: { d: Dialogue;
 
 /** Small markdown-light: *italic* Dutch examples and **bold**. */
 function Md({ text }: { text: string }) {
-  const parts = text.split(/(\*\*[^*]+\*\*|\*[^*]+\*)/g);
   return (
     <>
-      {parts.map((p, i) =>
-        p.startsWith('**') ? <strong key={i}>{p.slice(2, -2)}</strong> : p.startsWith('*') ? <em key={i} lang="nl">{p.slice(1, -1)}</em> : <span key={i}>{p}</span>,
-      )}
+      {styled(text).map((p, i) => {
+        const inner = p.strong ? <strong>{p.text}</strong> : p.text;
+        return p.nl ? <em key={i} lang="nl">{inner}</em> : <span key={i}>{inner}</span>;
+      })}
     </>
   );
 }
@@ -289,53 +290,140 @@ function MdBlock({ text }: { text: string }) {
   );
 }
 
+/** What the rule is, all of it: for looking it up again after a mistake. */
+export function GrammarRule({ g }: { g: GrammarPoint }) {
+  const box = useRef<HTMLElement>(null);
+  useEffect(() => box.current?.scrollIntoView?.({ behavior: 'smooth', block: 'start' }), []);
+  return (
+    <section className="grammar rule-again stack" ref={box} aria-label="The rule">
+      <h3>{g.title}</h3>
+      <PersianNote text={g.fa} shown />
+      <MdParts text={g.explanation} />
+      <GrammarExamples g={g} />
+    </section>
+  );
+}
+
+function GrammarExamples({ g }: { g: GrammarPoint }) {
+  return (
+    <ul className="examples">
+      {g.examples.map((x, i) => (
+        <li key={i}>
+          <Speak text={x.nl} label="" />
+          <div>
+            <strong>
+              <Dutch text={x.nl} />
+            </strong>
+            <div className="muted small">{x.en}</div>
+          </div>
+        </li>
+      ))}
+    </ul>
+  );
+}
+
+/** A mistake many people make: the learner picks the right one of the two first, then reads why. */
+function RightOne({ c, first, picked, onPick }: { c: GrammarPoint['commonErrors'][number]; /** The right one stands first. */ first: boolean; picked: string | null; onPick: (text: string) => void }) {
+  return (
+    <>
+      <h2>Which one is right?</h2>
+      <div className="options" lang="nl">
+        {(first ? [c.right, c.wrong] : [c.wrong, c.right]).map((text) => (
+          <button type="button" key={text} className={`option ${picked === null ? '' : text === c.right ? 'good' : picked === text ? 'bad' : ''}`} disabled={picked !== null} aria-pressed={picked === text} onClick={() => onPick(text)}>
+            {text}
+          </button>
+        ))}
+      </div>
+    </>
+  );
+}
+
+/** A grammar point, one idea at a time: the explanation in small parts, the examples to hear, then the usual mistakes as quick choices. */
 export function GrammarView({ g, onDone }: { g: GrammarPoint; onDone: () => void }) {
+  const parts = useMemo(() => grammarParts(g), [g]);
+  const [at, setAt] = useState(0);
+  const [picks, setPicks] = useState<Record<number, string>>({});
+  const body = useRef<HTMLDivElement>(null);
+  const pages = parts.length + 1 + g.commonErrors.length;
+  const k = at - parts.length - 1;
+  const mistake = k >= 0 ? g.commonErrors[k] : undefined;
+  const picked = picks[k] ?? null;
+  const go = (to: number) => {
+    setAt(to);
+    body.current?.scrollTo?.(0, 0);
+  };
+  const last = at === pages - 1;
+  const wait = mistake !== undefined && picked === null;
   return (
     <div className="card play">
-      <div className="play-body stack grammar">
-      <span className="badge accent">Grammar</span>
-      <h2>{g.title}</h2>
-      {g.explanation.split(/\n\n+/).map((para, i) => (
-        <MdBlock key={i} text={para} />
-      ))}
-      <h3>Examples</h3>
-      <table>
-        <tbody>
-          {g.examples.map((x, i) => (
-            <tr key={i}>
-              <td>
-                <strong>
-                  <Dutch text={x.nl} />
-                </strong>
-                <div className="muted small">{x.en}</div>
-              </td>
-              <td>
-                <Speak text={x.nl} label="" />
-              </td>
-            </tr>
-          ))}
-        </tbody>
-      </table>
-      <h3>Common mistakes</h3>
-      <ul className="mistakes">
-        {g.commonErrors.map((c, i) => (
-          <li key={i}>
-            <s lang="nl">{c.wrong}</s>
-            <strong lang="nl">{c.right}</strong>
-            <span className="muted small">{c.why}</span>
-          </li>
-        ))}
-      </ul>
-      <PersianNote text={g.fa} />
+      <div className="play-body stack grammar" ref={body}>
+        <div className="grammar-head">
+          <span className="badge accent">Grammar</span>
+          <span className="dots" role="img" aria-label={`Part ${at + 1} of ${pages}`}>
+            {Array.from({ length: pages }, (_, i) => (
+              <i key={i} className={i <= at ? 'on' : ''} />
+            ))}
+          </span>
+        </div>
+        <div key={at} className="stack part">
+          {mistake ? (
+            <RightOne
+              c={mistake}
+              first={(mistake.right.length + k) % 2 === 0}
+              picked={picked}
+              onPick={(text) => {
+                setPicks({ ...picks, [k]: text });
+                playSound(text === mistake.right ? 'right' : 'wrong');
+              }}
+            />
+          ) : at === parts.length ? (
+            <>
+              <h2>Listen and say them</h2>
+              <GrammarExamples g={g} />
+            </>
+          ) : (
+            <>
+              {at === 0 ? <h2>{g.title}</h2> : <h3>{g.title}</h3>}
+              {at === 0 && <PersianNote text={g.fa} shown />}
+              <MdParts text={parts[at]!} />
+            </>
+          )}
+        </div>
       </div>
       <Dock
+        {...(mistake && picked !== null && { tone: picked === mistake.right ? ('good' as const) : ('bad' as const), title: picked === mistake.right ? 'Goed zo!' : 'Not quite.' })}
         actions={
-          <button type="button" className="primary" onClick={onDone}>
-            Practise it
-          </button>
+          <>
+            {at === 0 ? (
+              <button type="button" className="ghost" onClick={onDone}>
+                I know this
+              </button>
+            ) : (
+              <button type="button" className="ghost" onClick={() => go(at - 1)}>
+                Back
+              </button>
+            )}
+            {!wait && (
+              <button key={at} type="button" className="primary" autoFocus onClick={() => (last ? onDone() : go(at + 1))}>
+                {last ? 'Practise it' : 'Next'}
+              </button>
+            )}
+          </>
         }
-      />
+      >
+        {mistake && picked !== null && <p>{mistake.why}</p>}
+      </Dock>
     </div>
+  );
+}
+
+function MdParts({ text }: { text: string }) {
+  return (
+    <>
+      {text.split(/\n\n+/).map((para, i) => (
+        <MdBlock key={i} text={para} />
+      ))}
+    </>
   );
 }
 

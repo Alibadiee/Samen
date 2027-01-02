@@ -1014,12 +1014,13 @@
           "why": "The particle stands before the final infinitive."
         }
       ],
-      "fa": "Persian uses حالا, دیگه and که to colour a sentence in a similar way: particles soften or emphasise without changing the meaning."
+      "fa": "مثل «دیگه»، «که» و «ها» در فارسی، لحن جمله را می‌سازند. hoor دلگرمی می‌دهد، eens خواهش را نرم می‌کند و toch یعنی «مگه نه؟» یا «با این حال»."
     },
     {
       "id": "g-passive-news",
       "tag": "passive",
       "title": "The passive in news texts: wordt, werd, is … gedaan",
+   "fa": "زبان خبر، مثل «دستگیر شد» و «ساخته می‌شود» در فارسی: wordt برای الان، werd برای گذشته و is … gedaan برای کاری که تمام شده.",
       "explanation": "News texts often say what happens, not who does it. The passive uses *worden* + past participle: *Er **worden** nieuwe leidingen **aangelegd**.* The doer, if mentioned, follows *door*: *De wijk wordt door de gemeente aardgasvrij gemaakt.*\n\n**Tenses:** present *wordt/worden*; simple past *werd/werden*; perfect **is/zijn** + participle, without *geworden*: *Het statiegeld **is ingevoerd**.* Past perfect: *was ingevoerd*. With a modal: *moet worden verminderd* or *moet verminderd worden*.\n\n*Er* often starts a passive sentence without a definite subject: *Er wordt veel over gepraat.* The thing that receives the action becomes the subject, and the verb agrees with it: *De dijk wordt verhoogd; de dijken worden verhoogd.*",
       "examples": [
         {

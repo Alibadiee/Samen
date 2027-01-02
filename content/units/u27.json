@@ -986,12 +986,13 @@
           "why": "The verb goes to the end of the relative clause."
         }
       ],
-      "fa": "Persian uses که for everything; Dutch must choose die or dat from the gender of the noun."
+      "fa": "فارسی همیشه «که» می‌گوید. در هلندی نگاه کنید کلمهٔ قبلی de است یا het: de vrouw die…، het huis dat…. فعل مثل فارسی آخر می‌آید."
     },
     {
       "id": "g-te",
       "tag": "teInfinitive",
       "title": "te plus infinitive",
+   "fa": "«سعی می‌کنم بخوابم»: در فارسی فعل دوم صرف می‌شود، در هلندی با te و شکل ساده آخر می‌آید: Ik probeer te slapen.",
       "explanation": "Many verbs and expressions are followed by **te** + infinitive at the end of the sentence: *Ik probeer de rekening **te betalen**.* Common ones: *proberen, vergeten, beloven, beginnen, hopen, besluiten, het is mogelijk om*.\n\nWith a separable verb, *te* goes **between** the prefix and the verb: *over**te**maken, op**te**zeggen*: *Vergeet niet het geld over te maken.*\n\n**hoeven** + *niet/geen* + *te* means \"not have to\": *U hoeft niets te betalen.* (The positive \"have to\" is *moeten*.)\n\nAlso *zonder… te* (without doing), *in plaats van… te* (instead of doing) and *om… te* (in order to): *Hij betaalde zonder te kijken.*\n\nAfter modal verbs (*kunnen, moeten, willen, mogen, zullen, gaan*) there is **no** *te*: *Ik moet de rekening betalen.*",
       "examples": [
         {

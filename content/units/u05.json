@@ -1055,6 +1055,7 @@
    "id": "g-modals",
    "tag": "modalInf",
    "title": "willen, kunnen, mogen + infinitive",
+   "fa": "در فارسی می‌گوییم «می‌خواهم بخرم» و هر دو فعل صرف می‌شود. در هلندی فقط فعل اول صرف می‌شود و دومی به شکل ساده آخر جمله می‌رود: Ik wil brood kopen.",
    "explanation": "Modal verbs say what you want (*willen*), can (*kunnen*) or are allowed to (*mogen*) do. The modal is the conjugated verb, so it takes position 2. The other verb stays an infinitive and goes to the **end** of the sentence: *Ik wil vanavond in een restaurant eten.* Everything else sits between the two verbs.\n\nSingular forms: *ik wil, kan, mag*; *jij wilt/wil, kunt/kan, mag*; *u wilt, kunt, mag*; *hij/zij wil, kan, mag* (no -t!). Plural: *wij willen, kunnen, mogen*.\n\nIn a yes/no question the modal comes first: *Kan ik hier pinnen?* After a question word it comes second: *Wat wilt u drinken?* When *jij* follows the verb, the -t disappears: *Wil je koffie?*, *Kun je dat herhalen?*\n\nIf the action is obvious, Dutch often drops the infinitive: *Ik wil graag een koffie.* *Mag ik de rekening?*",
    "examples": [
     {
@@ -1109,6 +1110,7 @@
    "id": "g-polite",
    "tag": "politeRegister",
    "title": "u or je: being polite",
+   "fa": "u همان «شما»ی محترمانه است و je همان «تو». فرق با فارسی: هلندی‌ها خیلی زودتر je می‌گویند. «می‌توانم … داشته باشم؟» می‌شود Mag ik …?",
    "explanation": "Dutch has an informal *je/jij* and a formal *u*. In a café or restaurant, staff usually say *u* to adults they do not know, although young, informal places often say *je*. You can safely answer with *u*. Use *je* with friends, family, colleagues and children.\n\n*U* takes the verb with -t: *u wilt, u kunt, u neemt, u heeft*. The -t stays when the verb comes first: *Wilt u koffie?* (but *Wil je koffie?*).\n\nMore polite than *Ik wil* is *Ik wil graag* or a question with *mag ik*: *Mag ik een koffie?* Add *alstublieft* (formal) or *alsjeblieft* (informal). Both mean *please* and also *here you are*. *Dank u wel* is the formal thank you; *dank je wel* the informal one. A bare command such as *Breng mij koffie* sounds rude.",
    "examples": [
     {

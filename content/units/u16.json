@@ -861,6 +861,7 @@
       "id": "g-passive",
       "tag": "passive",
       "title": "The passive with worden and zijn",
+   "fa": "worden همان «شدن» در «ساخته می‌شود» است: wordt gemaakt. وقتی کار تمام شده، zijn می‌آید: is gemaakt یعنی «ساخته شده است».",
       "explanation": "Official Dutch often leaves out who does something. Then the **passive** is used. For an action that is happening, use **worden + past participle**: *De aanvraag **wordt behandeld**.* (The application is being processed.) The thing that undergoes the action is the subject, so the verb agrees with it: *De gegevens **worden** gecontroleerd.* The conjugated form of *worden* is in second position and the participle goes to the **end**: *Uw paspoort **wordt** eerst door de ambtenaar **gecontroleerd**.* The doer, if mentioned, takes **door**. For the **result**, when the action is finished, use **zijn + participle**: *De brief **is verstuurd**.* (The letter has been sent.) Dutch does not add *geworden* here. Past of the ongoing passive: *werd / werden*: *De code werd gisteren verstuurd.* In a subordinate clause both verbs go to the end: *omdat uw aanvraag nog **wordt behandeld***. You will meet the passive in letters from the gemeente; in speech, *ze* is often more natural: *Ze sturen u een brief.*",
       "examples": [
         {
@@ -906,6 +907,7 @@
       "id": "g-te",
       "tag": "teInfinitive",
       "title": "te + infinitive",
+   "fa": "بعد از فعل‌هایی مثل proberen و vergeten قبل از فعل دوم te می‌آید: Ik probeer te bellen یعنی «سعی می‌کنم زنگ بزنم». بعد از kunnen و willen و moeten هیچ te نمی‌آید.",
       "explanation": "Many verbs take a second verb with **te**. The *te + infinitive* goes to the **end** of the sentence. Common ones: *proberen te* (try to), *vergeten te* (forget to), *beginnen te* (begin to), *beloven te* (promise to) and *hoeven … te* (need to). **Hoeven** is used with a negative word (*niet, geen, alleen maar*): *U **hoeft niet te** betalen.* This is the usual negative of *moeten*: *U moet komen* → *U hoeft niet te komen.* Separable verbs put **te between the two parts**, written as three words: *in te vullen, mee te nemen, door te geven*: *U vergeet uw paspoort mee te nemen.* Modal verbs (*kunnen, moeten, willen, mogen, zullen*) and *gaan* **never** take te: *Ik wil inloggen.* Polite official phrases: *U wordt verzocht te wachten.* *Vergeet niet uw formulier te ondertekenen.* Compare *om te*, which expresses purpose (*om in te loggen*).",
       "examples": [
         {
