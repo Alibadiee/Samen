@@ -1,5 +1,6 @@
 import { PHRASE_UNIT, PHRASES } from '../content/phrases';
 import type { Exercise, LexemeEntry, Roleplay, Unit } from '../content/schema';
+import { answerLine, lemmaLabel, type SpokenLine } from '../content/spoken';
 import type { Relay } from '../sync/relay';
 import { produceAnswers } from './srs';
 
@@ -16,6 +17,8 @@ export const PICK_MODES: readonly CoopMode[] = ['flashcards', 'wordDuel', 'coopQ
 
 /** Questions in the ten minutes for two at the end of an evening. */
 export const TOGETHER_ITEMS = 20;
+/** Questions in a game on one device. Where the players take turns, each gets a question of their own, so it takes more of them. */
+export const hereItems = (mode: CoopMode): number => (mode === 'flashcards' ? 10 : 16);
 /** Another game each evening, the same one on both devices. Roleplay needs one device, so it is only for who picks it. */
 export function togetherMode(day: string): CoopMode {
   const modes = PICK_MODES.filter((m) => m !== 'roleplay');
@@ -83,6 +86,21 @@ export function seededShuffle<T>(arr: readonly T[], seed: string): T[] {
   return out;
 }
 
+/** New games are about what was learned lately. A game that is already open has an older seed and keeps its questions. */
+const LATELY = 'n-';
+export const newSeed = (): string => `${LATELY}${crypto.randomUUID()}`;
+
+/** Draw from everything both have opened. Half comes from the last three units: that is what needs the practice. */
+function draw<T extends { u: Unit }>(all: readonly T[], upToUnit: number, seed: string, count: number): T[] {
+  const mixed = seededShuffle(all, seed);
+  if (!seed.startsWith(LATELY)) return mixed.slice(0, count);
+  const late = mixed.filter((x) => x.u.number > upToUnit - 3).slice(0, Math.ceil(count / 2));
+  return seededShuffle([...late, ...mixed.filter((x) => !late.includes(x)).slice(0, count - late.length)], `${seed}d`);
+}
+
+/** What kind of word is asked for, where that helps. */
+const HINTS: Partial<Record<LexemeEntry['pos'], string>> = { noun: 'with de or het', verb: 'the whole verb', phrase: 'a few words' };
+
 const KINDS: Record<Exclude<CoopMode, 'wordDuel' | 'roleplay' | 'flashcards'>, Exercise['kind'][]> = {
   grammarRelay: ['gapFill', 'conjugate', 'wordOrder', 'transform'],
   spotTheError: ['errorSpot'],
@@ -97,27 +115,23 @@ const KINDS: Record<Exclude<CoopMode, 'wordDuel' | 'roleplay' | 'flashcards'>, E
 export function makeCoopSet(mode: CoopMode, units: readonly Unit[], upToUnit: number, seed: string, count = 10): CoopSet {
   const pool = units.filter((u) => u.number <= Math.max(1, upToUnit));
   if (mode === 'flashcards') {
-    const card = (unit: string) => (lexeme: LexemeEntry): CardItem => ({ kind: 'card', id: `${unit}/${lexeme.id}`, lexeme });
-    const phrases = seededShuffle(PHRASES.map(card(PHRASE_UNIT)), `${seed}p`).slice(0, Math.round(count * 0.3));
-    const words = seededShuffle(pool.flatMap((u) => u.lexicon.map(card(u.id))), seed).slice(0, count - phrases.length);
+    const card = (unit: string, lexeme: LexemeEntry): CardItem => ({ kind: 'card', id: `${unit}/${lexeme.id}`, lexeme });
+    const phrases = seededShuffle(PHRASES, `${seed}p`).slice(0, Math.round(count * 0.3)).map((l) => card(PHRASE_UNIT, l));
+    const words = draw(pool.flatMap((u) => u.lexicon.map((l) => ({ u, l }))), upToUnit, seed, count - phrases.length).map(({ u, l }) => card(u.id, l));
     return { mode, seed, items: seededShuffle([...phrases, ...words], `${seed}m`) };
   }
   if (mode === 'wordDuel') {
     const words = pool.flatMap((u) => u.lexicon.map((l) => ({ u, l })));
-    const items: WordItem[] = seededShuffle(words, seed)
-      .slice(0, count)
-      .map(({ u, l }) => ({ kind: 'word', id: `${u.id}/${l.id}`, en: l.en, answers: produceAnswers(l), hint: l.pos === 'noun' ? 'noun: give de or het' : l.pos }));
+    const items: WordItem[] = draw(words, upToUnit, seed, count).map(({ u, l }) => ({ kind: 'word', id: `${u.id}/${l.id}`, en: l.en, answers: produceAnswers(l), hint: HINTS[l.pos] ?? '' }));
     return { mode, seed, items };
   }
   if (mode === 'roleplay') {
-    const u = seededShuffle(pool, seed)[0]!;
+    const u = draw(pool.map((u) => ({ u })), upToUnit, seed, 1)[0]!.u;
     return { mode, seed, items: [], roleplay: { unitId: u.id, roleplay: u.roleplay } };
   }
   const kinds = KINDS[mode];
   const all = pool.flatMap((u) => u.exercises.filter((e) => kinds.includes(e.kind)).map((exercise) => ({ u, exercise })));
-  const items: ExerciseItem[] = seededShuffle(all, seed)
-    .slice(0, count)
-    .map(({ u, exercise }) => ({ kind: 'exercise', id: `${u.id}/${exercise.id}`, unitId: u.id, exercise }));
+  const items: ExerciseItem[] = draw(all, upToUnit, seed, count).map(({ u, exercise }) => ({ kind: 'exercise', id: `${u.id}/${exercise.id}`, unitId: u.id, exercise }));
   return { mode, seed, items };
 }
 
@@ -156,6 +170,41 @@ export function compareCards(mine: readonly CoopAnswer[], partner: readonly Coop
   const both = mine.filter((a) => theirs.has(a.itemId));
   const of = (me: boolean, other: boolean) => both.filter((a) => a.correct === me && theirs.get(a.itemId) === other).map((a) => a.itemId);
   return { both: of(true, true), onlyMe: of(true, false), onlyPartner: of(false, true), neither: of(false, false) };
+}
+
+/** Something to look at again after a game: the right Dutch and what it means. */
+export interface Again {
+  id: string;
+  line: SpokenLine;
+  en: string;
+  /** For words: the star to keep it. */
+  star?: string;
+}
+
+/** What went wrong in a game, with the right answer. A score alone teaches nothing. */
+export function lookBack(set: Pick<CoopSet, 'items' | 'roleplay'>, answers: readonly CoopAnswer[]): Again[] {
+  const out: Again[] = [];
+  for (const { itemId: id, correct } of answers) {
+    if (correct) continue;
+    if (set.roleplay) {
+      const s = set.roleplay.roleplay.script[Number(id.split('-')[1])];
+      if (s) out.push({ id, line: { text: s.expected[0]! }, en: s.hintEn });
+      continue;
+    }
+    const item = set.items.find((i) => i.id === id);
+    if (!item) continue;
+    const star = `w:${id.replace('/', ':')}`;
+    if (item.kind === 'word') out.push({ id, line: { text: item.answers[0]! }, en: item.en, star });
+    else if (item.kind === 'card') out.push({ id, line: { text: lemmaLabel(item.lexeme) }, en: item.lexeme.en, star });
+    else {
+      const e = item.exercise;
+      const line =
+        answerLine(e) ??
+        (e.kind === 'listenChoose' || e.kind === 'dictation' ? { text: e.audioText } : e.kind === 'multipleChoice' ? { text: e.options[e.correct]! } : e.kind === 'conjugate' ? { text: `${e.subject} ${e.answers[0]!}` } : null);
+      if (line) out.push({ id, line, en: 'en' in e && e.en ? e.en : e.prompt });
+    }
+  }
+  return out;
 }
 
 // ---------- two laptops ----------

@@ -1,6 +1,6 @@
 import { UNITS } from '../../src/content/load';
 import { checkAnswer } from '../../src/learn/checker';
-import { compareCards, COOP_GAME_TTL_MS, COOP_MODES, COOP_OPEN_MS, CoopChannel, CoopNotFoundError, makeCoopSet, newCoopCode, PICK_MODES, pointsFor, scoreCoop, seededShuffle, togetherMode } from '../../src/learn/coop';
+import { compareCards, COOP_GAME_TTL_MS, COOP_MODES, COOP_OPEN_MS, CoopChannel, CoopNotFoundError, lookBack, makeCoopSet, newCoopCode, newSeed, PICK_MODES, pointsFor, scoreCoop, seededShuffle, togetherMode } from '../../src/learn/coop';
 import { FakeRelay } from '../../src/sync/fakeRelay';
 
 describe('co-op item sets', () => {
@@ -22,12 +22,31 @@ describe('co-op item sets', () => {
     expect(spot.items.every((i) => i.kind === 'exercise' && i.exercise.kind === 'errorSpot')).toBe(true);
   });
 
+  it('a new game asks for what was learned lately in at least half of the questions', () => {
+    for (const mode of ['wordDuel', 'flashcards', 'coopQuiz'] as const) {
+      const late = makeCoopSet(mode, UNITS, 12, 'n-x', 20).items.filter((i) => ['u10', 'u11', 'u12'].includes(i.id.slice(0, 3)));
+      expect(late.length).toBeGreaterThanOrEqual(mode === 'flashcards' ? 7 : 10);
+      expect(makeCoopSet(mode, UNITS, 1, 'n-x', 20).items).toHaveLength(20);
+    }
+    for (const seed of ['n-a', 'n-b', 'n-c']) expect(['u10', 'u11', 'u12']).toContain(makeCoopSet('roleplay', UNITS, 12, seed).roleplay!.unitId);
+  });
+
+  it('looking back gives the right answer and its meaning for everything that went wrong', () => {
+    for (const mode of COOP_MODES) {
+      const set = makeCoopSet(mode, UNITS, 32, newSeed(), 40);
+      const ids = set.roleplay ? set.roleplay.roleplay.script.map((_, i) => `1-${i}`) : set.items.map((i) => i.id);
+      const again = lookBack(set, ids.map((itemId, i) => ({ itemId, correct: i === 0, ms: 1 })));
+      expect(again).toHaveLength(ids.length - 1);
+      expect(again.every((x) => x.line.text && x.en)).toBe(true);
+    }
+  });
+
   it('word duel answers include the article and are checkable', () => {
     const set = makeCoopSet('wordDuel', UNITS, 5, 'w', 20);
     for (const item of set.items) {
       if (item.kind !== 'word') continue;
       expect(checkAnswer(item.answers[0]!, item.answers).verdict).toBe('correct');
-      if (item.hint.startsWith('noun')) expect(item.answers[0]).toMatch(/^(de|het) /);
+      if (item.hint === 'with de or het') expect(item.answers[0]).toMatch(/^(de|het) /);
     }
   });
 
