@@ -1536,7 +1536,7 @@
      "Behind the church",
      "At the square, next to the bakery"
     ],
-    "correct": 2
+    "correct": 2, "from": [9]
    },
    {
     "id": "q2",
@@ -1546,7 +1546,7 @@
      "Turn right",
      "Cross the street and turn left"
     ],
-    "correct": 2
+    "correct": 2, "from": [6]
    },
    {
     "id": "q3",
@@ -1556,7 +1556,7 @@
      "On the bridge",
      "Behind the church"
     ],
-    "correct": 2
+    "correct": 2, "from": [11]
    },
    {
     "id": "q4",
@@ -1566,7 +1566,7 @@
      "About ten minutes",
      "Half an hour"
     ],
-    "correct": 1
+    "correct": 1, "from": [13]
    }
   ]
  },
@@ -1585,7 +1585,7 @@
       "The ground floor",
       "The tenth"
      ],
-     "correct": 0
+     "correct": 0, "from": ["Het is op de tweede verdieping en er is geen lift."]
     },
     {
      "id": "q6",
@@ -1595,7 +1595,7 @@
       "A balcony and a shower",
       "A lift and a dishwasher"
      ],
-     "correct": 2
+     "correct": 2, "from": ["Het is op de tweede verdieping en er is geen lift.","Er is geen vaatwasser."]
     },
     {
      "id": "q7",
@@ -1605,7 +1605,7 @@
       "€ 1,520 a month",
       "€ 125 a month"
      ],
-     "correct": 0
+     "correct": 0, "from": ["De huur is 1.250 euro per maand, zonder gas, water en licht."]
     },
     {
      "id": "q8",
@@ -1615,7 +1615,7 @@
       "The station is around the corner.",
       "Pets are not allowed."
      ],
-     "correct": 2
+     "correct": 2, "from": ["Huisdieren zijn niet toegestaan."]
     }
    ],
    "glossary": [

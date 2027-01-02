@@ -1255,7 +1255,7 @@
      "In Iran",
      "In Groningen"
     ],
-    "correct": 1
+    "correct": 1, "from": [3]
    },
    {
     "id": "dq2",
@@ -1265,7 +1265,7 @@
      "Negar’s brother",
      "Marieke’s son"
     ],
-    "correct": 1
+    "correct": 1, "from": [7]
    },
    {
     "id": "dq3",
@@ -1275,7 +1275,7 @@
      "Four",
      "Two"
     ],
-    "correct": 1
+    "correct": 1, "from": [14]
    },
    {
     "id": "dq4",
@@ -1285,7 +1285,7 @@
      "Negar",
      "Marieke"
     ],
-    "correct": 0
+    "correct": 0, "from": [9]
    }
   ]
  },
@@ -1304,7 +1304,7 @@
       "Negar’s mother",
       "Negar’s father"
      ],
-     "correct": 2
+     "correct": 2, "from": ["Mijn vader heet Reza en hij is met pensioen."]
     },
     {
      "id": "r-email-q2",
@@ -1314,7 +1314,7 @@
       "With Negar",
       "With Negar’s parents"
      ],
-     "correct": 2
+     "correct": 2, "from": ["Mijn oma woont bij mijn ouders in huis."]
     },
     {
      "id": "r-email-q3",
@@ -1324,7 +1324,7 @@
       "Negar flies to Iran",
       "Her parents visit the Netherlands"
      ],
-     "correct": 2
+     "correct": 2, "from": ["In de zomer komen mijn ouders naar Nederland."]
     },
     {
      "id": "r-email-q4",
@@ -1334,7 +1334,7 @@
       "Negar’s brother is married.",
       "Negar’s sister has a daughter."
      ],
-     "correct": 2
+     "correct": 2, "from": ["Mijn zus is getrouwd en ze heeft een klein dochtertje."]
     }
    ],
    "glossary": [
@@ -1382,7 +1382,7 @@
       "At fourteen o’clock",
       "At five in the evening"
      ],
-     "correct": 0
+     "correct": 0, "from": ["Het feest is zaterdag 14 juni, vanaf drie uur 's middags, in mijn tuin."]
     },
     {
      "id": "r-invite-q2",
@@ -1392,7 +1392,7 @@
       "The dog does not like it",
       "The children are sleeping"
      ],
-     "correct": 1
+     "correct": 1, "from": ["Hij is oud en rustig, maar hij houdt niet van harde muziek. Daarom is er geen harde muziek."]
     },
     {
      "id": "r-invite-q3",
@@ -1402,7 +1402,7 @@
       "Money",
       "A big present"
      ],
-     "correct": 0
+     "correct": 0, "from": ["Een kleine plant of een lekker gerecht uit jouw land is genoeg."]
     }
    ],
    "glossary": [

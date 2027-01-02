@@ -172,6 +172,8 @@ export function validateUnit(raw: unknown, opts: ValidateOptions = {}): { unit: 
   for (const q of [...u.dialogue.questions, ...u.readings.flatMap((r) => r.questions)]) {
     if (q.correct >= q.options.length) err(`question ${q.id}`, 'correct index out of range');
   }
+  for (const q of u.dialogue.questions) if (q.from.some((i) => i >= u.dialogue.lines.length)) err(`question ${q.id}`, 'its answer is in a line that is not there');
+  for (const r of u.readings) for (const q of r.questions) for (const s of q.from) if (!r.text.includes(s)) err(`question ${q.id}`, `"${s}" is not in the text`);
   for (const w of u.writing) if (w.minWords >= w.maxWords) err(`writing ${w.id}`, 'minWords must be below maxWords');
 
   // Nouns of the same lemma must not disagree on article between units.
@@ -259,6 +261,7 @@ export function validateStories(raw: unknown, dictionary?: Set<string>): Content
       for (const tok of tokenize(l.nl)) if (dictionary && !dictionary.has(tok) && ![...speakers].some((n) => n.toLowerCase() === tok) && !/['-]/.test(tok)) issues.push(issue('warning', `${s.id} line ${i + 1}`, `"${tok}" is not in the OpenTaal word list (typo?)`));
     });
     for (const q of s.questions) if (q.correct >= q.options.length) issues.push(issue('error', `${s.id} ${q.id}`, 'correct is out of range'));
+    for (const q of s.questions) if (q.from.some((i) => i >= s.lines.length)) issues.push(issue('error', `${s.id} ${q.id}`, 'its answer is in a line that is not there'));
   }
   return issues;
 }

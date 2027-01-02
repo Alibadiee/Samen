@@ -1115,7 +1115,7 @@
           "A Friday meeting",
           "A day off on Friday"
         ],
-        "correct": 0
+        "correct": 0, "from": [3]
       },
       {
         "id": "dq2",
@@ -1125,7 +1125,7 @@
           "To report the result later",
           "To cancel a meeting"
         ],
-        "correct": 1
+        "correct": 1, "from": [9]
       },
       {
         "id": "dq3",
@@ -1135,7 +1135,7 @@
           "He speaks a bit fast",
           "He speaks English"
         ],
-        "correct": 1
+        "correct": 1, "from": [12]
       },
       {
         "id": "dq4",
@@ -1145,7 +1145,7 @@
           "A long report",
           "An invitation"
         ],
-        "correct": 0
+        "correct": 0, "from": [13]
       }
     ]
   },
@@ -1164,7 +1164,7 @@
             "Monday morning",
             "Every day at five"
           ],
-          "correct": 0
+          "correct": 0, "from": ["Vrijmibo: dit is de vrijdagmiddagborrel. Om vijf uur drinken we samen iets in de kantine."]
         },
         {
           "id": "rq2",
@@ -1174,7 +1174,7 @@
             "So it does not take long",
             "It is healthy"
           ],
-          "correct": 1
+          "correct": 1, "from": ["We staan daarbij, zodat het niet te lang duurt."]
         },
         {
           "id": "rq3",
@@ -1184,7 +1184,7 @@
             "Send a text",
             "Phone before nine"
           ],
-          "correct": 2
+          "correct": 2, "from": ["Ziekmelden: ben je ziek? Bel dan voor negen uur naar mevrouw De Vries."]
         },
         {
           "id": "rq4",
@@ -1194,7 +1194,7 @@
             "A holiday form",
             "A dictionary"
           ],
-          "correct": 0
+          "correct": 0, "from": ["In de bijlage vind je een lijst met afkortingen."]
         }
       ],
       "glossary": [

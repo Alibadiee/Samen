@@ -218,7 +218,7 @@ export function LessonRunner({ unitId, lessonId, evening }: { unitId: string; le
       {top}
       <div className="between runner-title">
         <h1>
-          {isTest ? 'Unit test' : lesson?.title} <span className="muted small">Unit {unit.number}</span>
+          {isTest ? 'Unit test' : lesson?.title} <span className="muted small unit-nr">Unit {unit.number}</span>
         </h1>
         {evening && steps.length > 1 && <span className="count small muted">{i >= steps.length ? 'One more try' : `${i + 1} of ${steps.length}`}</span>}
       </div>

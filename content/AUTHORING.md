@@ -26,6 +26,7 @@ GP, the gemeente, the supermarket and at work. No textbook stiltedness, no slang
 - `dialogue`: 14 to 24 lines, realistic, in the unit's scenario, 2 or 3 speakers, 3 to 5 comprehension questions.
 - `readings`: 1 or 2 authentic-style texts (email, WhatsApp message, notice from the gemeente, product page,
   news item, letter…). A1.2: 120 to 200 words. A2: 180 to 300. B1: 250 to 450. 3 to 5 questions each.
+- Every question has `from`: where its answer is. Line numbers (from 0) for a dialogue, the exact words for a reading.
 - `writing`: 1 or 2 tasks with content points and a model answer at the target level.
 - `roleplay`: 6 to 10 scripted turns plus goals.
 - `exercises`: 55 to 90 items. Use at least 11 kinds. Every exercise targets the unit's grammar or vocabulary,

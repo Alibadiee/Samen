@@ -1142,7 +1142,7 @@
           "He cannot pay the bill",
           "He wants to cancel"
         ],
-        "correct": 0
+        "correct": 0, "from": [1]
       },
       {
         "id": "dq2",
@@ -1152,7 +1152,7 @@
           "An error in the company's system",
           "A scammer"
         ],
-        "correct": 1
+        "correct": 1, "from": [6]
       },
       {
         "id": "dq3",
@@ -1162,7 +1162,7 @@
           "Nothing",
           "Pay again"
         ],
-        "correct": 1
+        "correct": 1, "from": [7,8]
       },
       {
         "id": "dq4",
@@ -1172,7 +1172,7 @@
           "Today",
           "Next month"
         ],
-        "correct": 0
+        "correct": 0, "from": [10]
       }
     ]
   },
@@ -1191,7 +1191,7 @@
             "A new subscription",
             "A refund"
           ],
-          "correct": 0
+          "correct": 0, "from": ["Volgens onze gegevens hebben wij het bedrag van 46,50 euro nog niet ontvangen."]
         },
         {
           "id": "rq2",
@@ -1201,7 +1201,7 @@
             "28 February",
             "The end of March"
           ],
-          "correct": 1
+          "correct": 1, "from": ["Wij vragen u vriendelijk het bedrag uiterlijk op 28 februari over te maken op het rekeningnummer dat onderaan deze brief staat."]
         },
         {
           "id": "rq3",
@@ -1211,7 +1211,7 @@
             "You do not need to do anything",
             "You must call"
           ],
-          "correct": 1
+          "correct": 1, "from": ["Heeft u inmiddels betaald? Dan hoeft u niets meer te doen."]
         },
         {
           "id": "rq4",
@@ -1221,7 +1221,7 @@
             "Send a letter",
             "Offer instalments"
           ],
-          "correct": 0
+          "correct": 0, "from": ["Wij vragen u nooit per sms of e-mail om uw pincode of wachtwoord."]
         }
       ],
       "glossary": [
@@ -1297,7 +1297,7 @@
             "Only workers",
             "Only people over 30"
           ],
-          "correct": 0
+          "correct": 0, "from": ["Iedereen die in Nederland woont, is verplicht een basisverzekering te hebben."]
         },
         {
           "id": "rr2",
@@ -1307,7 +1307,7 @@
             "31 December",
             "31 January"
           ],
-          "correct": 1
+          "correct": 1, "from": ["Wie wil overstappen, heeft daarvoor tot en met 31 december de tijd."]
         },
         {
           "id": "rr3",
@@ -1317,7 +1317,7 @@
             "You yourself",
             "Your doctor"
           ],
-          "correct": 0
+          "correct": 0, "from": ["U hoeft de oude verzekering niet zelf op te zeggen: de nieuwe verzekeraar regelt dat voor u."]
         },
         {
           "id": "rr4",
@@ -1327,7 +1327,7 @@
             "A higher premium",
             "Free dental care"
           ],
-          "correct": 0
+          "correct": 0, "from": ["U kunt kiezen voor een hoger eigen risico. Dan is de premie lager."]
         }
       ],
       "glossary": [

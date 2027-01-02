@@ -308,6 +308,7 @@ input.answer.bad { border-color: var(--bad); background: var(--bad-soft); }
 .runner > .step, .runner > .stack:not(.card), .runner > .stack:not(.card) > .step { flex: 1; display: flex; flex-direction: column; }
 .runner .count { white-space: nowrap; font-variant-numeric: tabular-nums; }
 .runner-title h1 { font-size: 1.1rem; }
+@media (max-width: 560px) { .runner-title { flex-wrap: nowrap; align-items: baseline; } .runner-title .count { flex: none; } .runner-title .unit-nr { display: none; } }
 .runner-title h1 .small { font-weight: 400; font-family: var(--font); }
 .play { flex: 1; display: flex; flex-direction: column; }
 .runner .card.play { background: none; border: 0; padding: 0; margin: 0; }
@@ -331,6 +332,10 @@ input.answer.bad { border-color: var(--bad); background: var(--bad-soft); }
 .dock-said { flex: 1 1 18rem; min-width: 0; max-height: 45vh; overflow-y: auto; }
 .dock-said p, .dock-said ul { margin: 0.25rem 0 0; }
 .dock-said ul { padding-left: 1.2rem; }
+.where-said { list-style: none; display: grid; gap: 0.5rem; }
+.dock-said .where-said { padding: 0; margin-top: 0.5rem; }
+.where-said li { display: flex; align-items: flex-start; gap: 0.6rem; font-size: 1.1rem; }
+.where-said .en { display: block; font-size: 0.95rem; color: var(--muted); }
 .dock-title { display: flex; align-items: center; gap: 0.6rem; font: 750 1.3rem var(--display); }
 .dock.good .dock-title { color: var(--good); }
 .dock.bad .dock-title { color: var(--bad); }
@@ -691,14 +696,15 @@ td, th { padding: 0.4rem 0.5rem; border-bottom: 1px solid var(--line); text-alig
 .drill-face .art.de { color: #8fb6ff; }
 .drill-face .art.het { color: #ffb27a; }
 .drill-en { font-size: clamp(1.4rem, 5vw, 2.4rem); color: #b9c8e6; }
-.drill-face .pic.l { width: min(46vw, 34vh); }
+.drill-face .pic.l { width: min(70vw, 42vh); }
 .drive .drill-face .pic.l { animation: none; }
 .drill-bar { display: flex; gap: 0.8rem; }
 .drill-bar button { min-width: 5rem; min-height: 5rem; border-radius: 22px; font-size: 1.6rem; }
 .drill .drill-main { flex: 1; background: #ffd766; border-color: #ffd766; color: #14264d; font-weight: 750; }
 @media (orientation: landscape) and (max-height: 560px) {
   .drill .drill-face { display: grid; grid-template-columns: auto minmax(0, 1fr); align-content: center; column-gap: 2rem; text-align: left; }
-  .drill-face > :first-child:not(strong) { grid-row: span 2; width: 50vh; }
+  .drill-face > :first-child:not(strong) { grid-row: span 2; }
+  .drill-face .pic.l { width: 56vh; }
   .drill-face strong { font-size: min(9vw, 21vh); }
   .drill-face strong.long { font-size: min(7vw, 15vh); }
   .drill-face strong.longer { font-size: min(5vw, 11vh); }

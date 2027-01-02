@@ -1276,7 +1276,7 @@
      "Take a Dutch exam",
      "Start a new job"
     ],
-    "correct": 1
+    "correct": 1, "from": [1]
    },
    {
     "id": "q2",
@@ -1286,7 +1286,7 @@
      "That he would buy a car",
      "That he would travel"
     ],
-    "correct": 0
+    "correct": 0, "from": [6,7]
    },
    {
     "id": "q3",
@@ -1296,7 +1296,7 @@
      "Driving lessons",
      "Voluntary work"
     ],
-    "correct": 1
+    "correct": 1, "from": [11]
    },
    {
     "id": "q4",
@@ -1306,7 +1306,7 @@
      "A trip",
      "A house"
     ],
-    "correct": 1
+    "correct": 1, "from": [13]
    }
   ]
  },
@@ -1325,7 +1325,7 @@
       "The courses are expensive",
       "They don't like sport"
      ],
-     "correct": 0
+     "correct": 0, "from": ["Maar na een paar weken zijn veel mensen alweer gestopt. Hoe komt dat?\n\nVaak is het doel te groot."]
     },
     {
      "id": "q2",
@@ -1335,7 +1335,7 @@
       "Ten minutes every evening",
       "One whole day a week"
      ],
-     "correct": 1
+     "correct": 1, "from": ["Beter is een klein plan dat je echt kunt uitvoeren, bijvoorbeeld: \"Ik ga elke avond tien minuten woorden oefenen.\""]
     },
     {
      "id": "q3",
@@ -1345,7 +1345,7 @@
       "Keeping it secret",
       "Buying things"
      ],
-     "correct": 0
+     "correct": 0, "from": ["Het helpt ook als je anderen over je plan vertelt."]
     },
     {
      "id": "q4",
@@ -1355,7 +1355,7 @@
       "To quit smoking",
       "To learn Dutch"
      ],
-     "correct": 0
+     "correct": 0, "from": ["\"Ik ga Perzisch leren koken,\" zegt ze lachend."]
     }
    ],
    "glossary": [

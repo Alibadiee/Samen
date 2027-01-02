@@ -1188,7 +1188,7 @@
           "Reading comprehension",
           "Gym"
         ],
-        "correct": 0
+        "correct": 0, "from": [2]
       },
       {
         "id": "dq2",
@@ -1198,7 +1198,7 @@
           "Read together and ask questions",
           "Hire a tutor"
         ],
-        "correct": 1
+        "correct": 1, "from": [6]
       },
       {
         "id": "dq3",
@@ -1208,7 +1208,7 @@
           "He gets extra homework",
           "He has longer breaks"
         ],
-        "correct": 0
+        "correct": 0, "from": [10]
       },
       {
         "id": "dq4",
@@ -1218,7 +1218,7 @@
           "In group eight",
           "In group six"
         ],
-        "correct": 1
+        "correct": 1, "from": [14]
       }
     ]
   },
@@ -1237,7 +1237,7 @@
             "Via a link in an email",
             "At the door"
           ],
-          "correct": 1
+          "correct": 1, "from": ["U wordt daarvoor per e-mail uitgenodigd. Via de link kunt u zelf een tijd kiezen."]
         },
         {
           "id": "rq2",
@@ -1247,7 +1247,7 @@
             "There is a school trip",
             "The library opens"
           ],
-          "correct": 0
+          "correct": 0, "from": ["Maandag 25 november is er een studiedag voor het team. De kinderen zijn die dag vrij."]
         },
         {
           "id": "rq3",
@@ -1257,7 +1257,7 @@
             "The child can still come",
             "They must pay later"
           ],
-          "correct": 1
+          "correct": 1, "from": ["Die bijdrage is vrijwillig: als u niet kunt betalen, mag uw kind natuurlijk gewoon mee."]
         },
         {
           "id": "rq4",
@@ -1267,7 +1267,7 @@
             "Parents to cook",
             "Parents to clean"
           ],
-          "correct": 0
+          "correct": 0, "from": ["Voor de bibliotheek op school zoeken we ouders die één ochtend per week willen helpen met voorlezen."]
         }
       ],
       "glossary": [
@@ -1339,7 +1339,7 @@
             "An eight",
             "A ten"
           ],
-          "correct": 1
+          "correct": 1, "from": ["Vooral zijn rekenen is dit jaar sterk verbeterd. Op de laatste toets had hij een acht."]
         },
         {
           "id": "rr2",
@@ -1349,7 +1349,7 @@
             "He does not always remember what the text says",
             "He reads too slowly to finish"
           ],
-          "correct": 1
+          "correct": 1, "from": ["Hij leest de woorden goed, maar hij onthoudt niet altijd wat er in de tekst staat."]
         },
         {
           "id": "rr3",
@@ -1359,7 +1359,7 @@
             "An hour",
             "Five minutes"
           ],
-          "correct": 0
+          "correct": 0, "from": ["Een kwartier is genoeg."]
         },
         {
           "id": "rr4",
@@ -1369,7 +1369,7 @@
             "Moving for five minutes",
             "Watching a film"
           ],
-          "correct": 1
+          "correct": 1, "from": ["Na de lunch mag hij vijf minuten bewegen, bijvoorbeeld door de schriften uit te delen."]
         }
       ],
       "glossary": [

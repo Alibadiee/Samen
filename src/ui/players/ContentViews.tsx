@@ -16,6 +16,7 @@ import { useApp } from '../context';
 import { grammarParts, styled } from '../../learn/grammarParts';
 import type { Inner } from '../lessonPlace';
 import { Portrait } from '../street/Portrait';
+import { WhereSaid, type SaidLine } from './WhereSaid';
 
 export interface ContentOutcome {
   score: number;
@@ -31,9 +32,11 @@ export interface Kept {
 const keptNumber = (v: unknown, max: number) => (typeof v === 'number' && Number.isInteger(v) && v >= 0 && v <= max ? v : 0);
 
 type Question = { id: string; question: string; options: string[]; correct: number };
+/** The lines of a conversation that answer a question, by their number. */
+export const linesOf = (lines: readonly SaidLine[], from: readonly number[]): SaidLine[] => from.map((i) => lines[i]!);
 
 /** Questions about a dialogue or reading, one at a time. */
-export function Questions({ questions, saved, onKeep, onDone }: { questions: Question[]; onDone: (score: number) => void } & Kept) {
+export function Questions<Q extends Question>({ questions, where, aloud = false, saved, onKeep, onDone }: { questions: Q[]; /** The words that answer it, shown after a mistake. */ where: (q: Q) => SaidLine[]; /** They were listened to, so they are heard again. */ aloud?: boolean; onDone: (score: number) => void } & Kept) {
   const [k, setK] = useState(() => keptNumber(saved?.k, questions.length - 1));
   const [right, setRight] = useState(() => keptNumber(saved?.right, keptNumber(saved?.k, questions.length - 1)));
   const [picked, setPicked] = useState<number | null>(null);
@@ -91,9 +94,12 @@ export function Questions({ questions, saved, onKeep, onDone }: { questions: Que
           }
         >
           {!ok && (
-            <p>
-              Answer: <strong>{q.options[q.correct]}</strong>
-            </p>
+            <>
+              <p>
+                Answer: <strong>{q.options[q.correct]}</strong>
+              </p>
+              <WhereSaid lines={where(q)} aloud={aloud} />
+            </>
           )}
         </Dock>
       )}
@@ -161,7 +167,7 @@ export function DialogueView({ d, scene, saved, onKeep, onDone }: { d: Dialogue;
   if (stage === 'questions')
     return (
       <div className="card play">
-        <Questions questions={d.questions} saved={saved} onKeep={onKeep} onDone={(s) => onDone({ score: s, durationMs: Date.now() - start, errorTags: [] })} />
+        <Questions questions={d.questions} where={(q) => linesOf(d.lines.map((l) => ({ ...l, voice: voiceOf(l.speaker) })), q.from)} aloud saved={saved} onKeep={onKeep} onDone={(s) => onDone({ score: s, durationMs: Date.now() - start, errorTags: [] })} />
       </div>
     );
   return (
@@ -449,7 +455,7 @@ export function ReadingView({ r, saved, onKeep, onDone }: { r: Reading; onDone: 
           <summary>Read the text again</summary>
           {text}
         </details>
-        <Questions questions={r.questions} saved={saved} onKeep={onKeep} onDone={(s) => onDone({ score: s, durationMs: Date.now() - start, errorTags: [] })} />
+        <Questions questions={r.questions} where={(q) => q.from.map((nl) => ({ nl }))} saved={saved} onKeep={onKeep} onDone={(s) => onDone({ score: s, durationMs: Date.now() - start, errorTags: [] })} />
       </div>
     );
   return (

@@ -1244,7 +1244,7 @@
           "There was snow",
           "A tree fell on the track"
         ],
-        "correct": 2
+        "correct": 2, "from": [5]
       },
       {
         "id": "dq2",
@@ -1254,7 +1254,7 @@
           "In Utrecht",
           "In Amersfoort"
         ],
-        "correct": 0
+        "correct": 0, "from": [9]
       },
       {
         "id": "dq3",
@@ -1264,7 +1264,7 @@
           "Only if he travels first class",
           "Yes, a supplement"
         ],
-        "correct": 0
+        "correct": 0, "from": [13]
       },
       {
         "id": "dq4",
@@ -1274,7 +1274,7 @@
           "Never",
           "With a delay of thirty minutes or more"
         ],
-        "correct": 2
+        "correct": 2, "from": [15]
       }
     ]
   },
@@ -1293,7 +1293,7 @@
             "By bus",
             "On foot"
           ],
-          "correct": 0
+          "correct": 0, "from": ["Ik ben op tijd van huis vertrokken en ik ben naar het station gefietst."]
         },
         {
           "id": "rq2",
@@ -1303,7 +1303,7 @@
             "Ali missed the connection",
             "Ali forgot the card"
           ],
-          "correct": 1
+          "correct": 1, "from": ["In Amersfoort heb ik mijn overstap gemist."]
         },
         {
           "id": "rq3",
@@ -1313,7 +1313,7 @@
             "The phone battery was empty",
             "There was no signal"
           ],
-          "correct": 1
+          "correct": 1, "from": ["Ik heb u niet gebeld, omdat mijn telefoon leeg was."]
         },
         {
           "id": "rq4",
@@ -1323,7 +1323,7 @@
             "To come earlier tomorrow",
             "To stay an hour longer"
           ],
-          "correct": 2
+          "correct": 2, "from": ["Ik blijf vanmiddag een uur langer, zodat mijn werk toch af is."]
         }
       ],
       "glossary": [
@@ -1399,7 +1399,7 @@
             "Only on the train",
             "Only when you change phones"
           ],
-          "correct": 0
+          "correct": 0, "from": ["In Nederland checkt u in aan het begin van uw reis en checkt u uit aan het einde."]
         },
         {
           "id": "oq2",
@@ -1409,7 +1409,7 @@
             "You may pay too much and can ask for it back",
             "You get a free journey"
           ],
-          "correct": 1
+          "correct": 1, "from": ["Bent u vergeten uit te checken? Dan betaalt u misschien te veel. U kunt dat geld later online terugvragen."]
         },
         {
           "id": "oq3",
@@ -1419,7 +1419,7 @@
             "Any card you have",
             "The same one you checked in with"
           ],
-          "correct": 2
+          "correct": 2, "from": ["Let op: gebruik bij het uitchecken dezelfde kaart als bij het inchecken."]
         },
         {
           "id": "oq4",
@@ -1429,7 +1429,7 @@
             "By checking in twice",
             "By buying at the machine"
           ],
-          "correct": 0
+          "correct": 0, "from": ["Reist u vaak buiten de spits? Met een abonnement krijgt u korting."]
         }
       ],
       "glossary": [

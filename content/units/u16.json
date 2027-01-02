@@ -1072,7 +1072,7 @@
           "To get a passport",
           "To pay tax"
         ],
-        "correct": 0
+        "correct": 0, "from": [1]
       },
       {
         "id": "dq2",
@@ -1082,7 +1082,7 @@
           "Five",
           "Fourteen"
         ],
-        "correct": 1
+        "correct": 1, "from": [6]
       },
       {
         "id": "dq3",
@@ -1092,7 +1092,7 @@
           "No",
           "Only to sign"
         ],
-        "correct": 1
+        "correct": 1, "from": [10]
       },
       {
         "id": "dq4",
@@ -1102,7 +1102,7 @@
           "She has not activated it yet",
           "Her passport is not valid"
         ],
-        "correct": 1
+        "correct": 1, "from": [13]
       }
     ]
   },
@@ -1121,7 +1121,7 @@
             "Someone from abroad staying more than four months",
             "Only people with a job"
           ],
-          "correct": 1
+          "correct": 1, "from": ["Komt u uit het buitenland en gaat u langer dan vier maanden in Nederland wonen? Dan moet u zich inschrijven bij de gemeente."]
         },
         {
           "id": "rq2",
@@ -1131,7 +1131,7 @@
             "A bank account",
             "A passport"
           ],
-          "correct": 0
+          "correct": 0, "from": ["Na de inschrijving krijgt u een burgerservicenummer (BSN)."]
         },
         {
           "id": "rq3",
@@ -1141,7 +1141,7 @@
             "By letter",
             "By email"
           ],
-          "correct": 1
+          "correct": 1, "from": ["Daarna wordt een brief met een activeringscode naar uw adres gestuurd."]
         },
         {
           "id": "rq4",
@@ -1151,7 +1151,7 @@
             "It can be done online",
             "It must be done within five weeks"
           ],
-          "correct": 1
+          "correct": 1, "from": ["Geef uw nieuwe adres dan binnen vijf dagen na de verhuizing door. Dat kan online."]
         }
       ],
       "glossary": [

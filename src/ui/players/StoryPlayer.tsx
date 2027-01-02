@@ -10,7 +10,7 @@ import { Dutch } from '../components/Dutch';
 import { useApp } from '../context';
 import { playSound } from '../sound';
 import { markWatched } from '../watched';
-import { Questions } from './ContentViews';
+import { linesOf, Questions } from './ContentViews';
 import { RolePart } from './RolePart';
 
 const XP = 5;
@@ -181,7 +181,7 @@ export function StoryPlayer({ story, onClose, onDone, doneLabel = 'All stories' 
       <section className="stack runner">
         {top}
         <div className="card play">
-          <Questions questions={story.questions} onDone={finish} />
+          <Questions questions={story.questions} where={(q) => linesOf(story.lines.map((l) => ({ nl: l.nl, en: l.en, speaker: l.speaker, voice: story.speakers.find((x) => x.name === l.speaker)?.voice })), q.from)} aloud onDone={finish} />
         </div>
       </section>
     );
