@@ -4,7 +4,7 @@ import { questionOf, treatOf } from '../../content/together';
 import { localDay } from '../../core/days';
 import { coupleStreak, profileStreak } from '../../core/fold';
 import { COOP_INFO } from '../../learn/coop';
-import { BACKLOG, LONG_FROM, newEvening, outline, QUICK_MINUTES, resize, tenMore, totalMinutes } from '../../learn/evening';
+import { LONG_FROM, newEvening, outline, QUICK_MINUTES, resize, roomForNew, tenMore, totalMinutes } from '../../learn/evening';
 import { currentLesson, decorations, houses, weekEvenings, weekGoal } from '../../learn/street';
 import { Listen } from '../components/bits';
 import { Fridge } from '../components/Fridge';
@@ -109,7 +109,7 @@ export function Home() {
   const talk = plan.talk ?? talkFor(state, level)!;
   const ride = [
     { title: 'Warm up', what: plan.reviews ? `${plural(plan.reviews, 'word')} to review` : 'Nothing to review yet', min: parts.warm },
-    { title: 'New words', what: plan.words || plan.phrases ? [plan.words && plural(plan.words, 'new word'), plan.phrases && plural(plan.phrases, 'phrase')].filter(Boolean).join(', ') : tonight.waiting > BACKLOG ? 'First the words that are waiting' : 'You had them all today', min: parts.words },
+    { title: 'New words', what: plan.words || plan.phrases ? [plan.words && plural(plan.words, 'new word'), plan.phrases && plural(plan.phrases, 'phrase')].filter(Boolean).join(', ') : roomForNew(tonight, length) < 1 ? 'First the words that are waiting' : 'You had them all today', min: parts.words },
     { title: 'Lesson', what: !work ? 'A mix of what you know' : work.lessonId === 'test' ? `Test of unit ${work.unit.number}` : work.lesson!.title, min: parts.lesson },
     { title: 'Speak', what: plan.talk ? `A conversation: ${plan.talk.titleEn.toLowerCase()}` : plan.role ? 'Act out a conversation' : 'Say it aloud', min: parts.speak },
     { title: 'Fix mistakes', what: plan.weak.length ? plan.weak.map((w) => GRAMMAR_TAGS[w]).join(', ') : 'What goes wrong tonight', min: parts.fix },

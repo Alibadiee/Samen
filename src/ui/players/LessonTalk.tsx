@@ -11,7 +11,7 @@ const end = (s: string) => `${s.replace(/\.$/, '')}.`;
 const part = (role: string) => end(/^(You|Yourself)\b/.test(role) ? role.replace(/^Yourself/, 'Be yourself') : `You are ${role.charAt(0).toLowerCase()}${role.slice(1)}`);
 
 /** The roleplay of a lesson without a key for Claude. */
-export function LessonTalk({ unit, saved, onKeep, onDone }: { unit: Unit; onDone: (o: ContentOutcome) => void } & Kept) {
+export function LessonTalk({ unit, saved, onKeep, onSkip, onDone }: { unit: Unit; /** In an evening, where it is not part of a lesson. */ onSkip?: () => void; onDone: (o: ContentOutcome) => void } & Kept) {
   const { learning } = useApp();
   const rp = unit.roleplay;
   const talk = useMemo(() => roleTalk(rp, placeOfUnit(unit.number), byPhone(unit.number)), [rp, unit.number]);
@@ -20,6 +20,7 @@ export function LessonTalk({ unit, saved, onKeep, onDone }: { unit: Unit; onDone
   return (
     <TalkPlayer
       talk={talk}
+      {...(onSkip && { onSkip })}
       lesson={{
         label: partnerLabel(rp),
         they: partnerInText(rp),

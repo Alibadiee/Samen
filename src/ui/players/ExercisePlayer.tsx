@@ -399,7 +399,7 @@ export function ExercisePlayer({ exercise: e, grammar, level = 'A2', test = fals
               <Dutch text={e.text} />
             </p>
             <p className="muted">{e.en}</p>
-            <p className="small">Focus: {e.focus}</p>
+            {e.focus && <p className="small">Focus: {e.focus}</p>}
             <Speak text={e.text} autoPlay={!test} />
             <SpeechInput expected={e.text} onResult={(r) => setSpeech(r)} />
             {speech && <PronunciationView result={speech} />}
@@ -425,7 +425,7 @@ export function ExercisePlayer({ exercise: e, grammar, level = 'A2', test = fals
         return (
           <div className="stack">
             <Speak text={e.pair[e.say]} autoPlay={!test} showTextOnFail={false} big label="Listen to one word" />
-            <p className="small">Focus: {e.focus}</p>
+            {e.focus && <p className="small">Focus: {e.focus}</p>}
             <div className="options">
               {e.pair.map((o, i) => (
                 <button type="button" key={i} disabled={disabled} className={`option ${judged ? (i === e.say ? 'good' : picked === i ? 'bad' : '') : ''}`} aria-pressed={picked === i} onClick={() => pick(i)}>
