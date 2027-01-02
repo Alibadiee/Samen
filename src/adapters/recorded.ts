@@ -66,6 +66,10 @@ export class RecordedTts implements TtsAdapter {
     return this.fallback.speak(text, opts);
   }
 
+  recorded(line: SpokenLine): boolean {
+    return this.ids.has(recordingId(line));
+  }
+
   async clip(line: SpokenLine): Promise<Blob | null> {
     const id = recordingId(line);
     return this.ids.has(id) ? this.load(id) : null;

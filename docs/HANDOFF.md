@@ -53,7 +53,7 @@ npm run docs:schemas     # regenerate docs/SCHEMAS.md after changing src/core/ev
 | `e2e/` | Playwright specs; `e2e/fixtures.ts` routes the Supabase URL to the harness so two browser contexts sync for real |
 
 ## Decisions
-`docs/adr/` 0001 to 0028. The ones to read first: event log (0002), sync without sign-in (0003, transport in 0008), adapters and
+`docs/adr/` 0001 to 0029. The ones to read first: event log (0002), sync without sign-in (0003, transport in 0008), adapters and
 model routing (0005), one tab and offline (0007).
 
 ## Things that are easy to get wrong

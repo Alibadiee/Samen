@@ -35,7 +35,7 @@ const GO_ON_MS = 1100;
  * The way on after an answer. With `auto` it presses itself after a moment; touching anything else or pressing another key
  * keeps the screen, so there is always time to look again.
  */
-export function Continue({ auto = false, onPress }: { auto?: boolean; onPress: () => void }) {
+export function Continue({ auto = false, hold: busy = false, onPress }: { auto?: boolean; /** Something is still being said. */ hold?: boolean; onPress: () => void }) {
   const [going, setGoing] = useState(() => auto && goesOn());
   const button = useRef<HTMLButtonElement>(null);
   const press = useRef(onPress);
@@ -43,7 +43,7 @@ export function Continue({ auto = false, onPress }: { auto?: boolean; onPress: (
     press.current = onPress;
   });
   useEffect(() => {
-    if (!going) return;
+    if (!going || busy) return;
     const t = setTimeout(() => press.current(), GO_ON_MS);
     const hold = (e: Event) => {
       if (e.target instanceof Node && button.current?.contains(e.target)) return;
@@ -56,9 +56,9 @@ export function Continue({ auto = false, onPress }: { auto?: boolean; onPress: (
       document.removeEventListener('pointerdown', hold, true);
       document.removeEventListener('keydown', hold, true);
     };
-  }, [going]);
+  }, [going, busy]);
   return (
-    <button ref={button} type="button" className={`primary${going ? ' going' : ''}`} autoFocus onClick={onPress}>
+    <button ref={button} type="button" className={`primary${going && !busy ? ' going' : ''}`} autoFocus onClick={onPress}>
       Continue
     </button>
   );

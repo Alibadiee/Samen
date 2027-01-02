@@ -72,6 +72,52 @@ describe('ExercisePlayer', () => {
     expect(done.mock.calls[0]![0]).toMatchObject({ correct: true, evaluator: 'self' });
   });
 
+  describe('the right sentence is heard', () => {
+    afterEach(() => vi.useRealTimers());
+    const show = (e: Exercise, recorded = true) => {
+      vi.useFakeTimers();
+      let end = () => {};
+      const speak = vi.fn<(text: string) => Promise<void>>(() => new Promise((r) => (end = r)));
+      const done = vi.fn();
+      wrap(<ExercisePlayer exercise={e} onDone={done} />, ctx({ adapters: { llm: new OfflineLlm(), stt: new NoStt(), tts: { name: 'webspeech', available: () => true, recorded: () => recorded, speak, stop: () => {} } } }));
+      return { speak, done, end: () => act(async () => end()) };
+    };
+    const pass = (ms: number) => act(() => vi.advanceTimersByTimeAsync(ms));
+
+    it('after a right answer, and the next task waits for it', async () => {
+      const e = first('wordOrder');
+      const { speak, done, end } = show(e);
+      answer(e, true);
+      await pass(4000);
+      expect(speak.mock.calls.map((c) => c[0])).toEqual([e.answers[0]]);
+      expect(done).not.toHaveBeenCalled();
+      await end();
+      await pass(2000);
+      expect(done).toHaveBeenCalledOnce();
+    });
+
+    it('not in the voice of the browser, unless asked', async () => {
+      const e = first('translate');
+      const { speak } = show(e, false);
+      answer(e, false);
+      await pass(2000);
+      expect(speak).not.toHaveBeenCalled();
+      fireEvent.click(screen.getByLabelText(`Listen: ${e.answers[0]}`));
+      expect(speak).toHaveBeenCalledOnce();
+    });
+
+    it('after listening, what was said is there to read, and a wrong answer hears it again', async () => {
+      const e = first('listenChoose');
+      const { speak } = show(e);
+      await pass(500);
+      answer(e, false);
+      expect(screen.getByRole('status').textContent).toContain(e.audioText);
+      expect(screen.queryByText('I was right')).toBeNull();
+      await pass(1000);
+      expect(speak.mock.calls.map((c) => c[0])).toEqual([e.audioText, e.audioText]);
+    });
+  });
+
   describe('going on by itself', () => {
     afterEach(() => vi.useRealTimers());
     const e = first('multipleChoice');

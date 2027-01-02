@@ -1,4 +1,4 @@
-import type { LexemeEntry, Unit } from './schema';
+import type { Exercise, LexemeEntry, Unit } from './schema';
 
 /** Which Dutch the app says aloud, and in whose voice. Shared by the app (playback) and scripts/record-course.ts (recording). */
 
@@ -65,6 +65,37 @@ export function rolePartner({ partnerRole }: Pick<Unit['roleplay'], 'partnerRole
 
 /** What a flashcard says: the word and its examples. */
 export const cardLines = (l: LexemeEntry): SpokenLine[] => [lemmaLabel(l), l.example.nl, ...(l.more ?? []).map((x) => x.nl)].map((text) => ({ text }));
+
+/** A hint such as "(leren)" stands in the text, but nobody says it. */
+export const withoutHints = (text: string) => text.replace(/\s*\([^)]*\)/g, '').trim();
+const MEN = ['Ali', 'Daan', 'Dokter Jansen'];
+
+/** The whole Dutch sentence that a right answer makes, as it is heard after answering. Null where there is none, or where it was the question. */
+export function answerLine(e: Exercise, answer?: string): SpokenLine | null {
+  switch (e.kind) {
+    case 'gapFill': {
+      let k = 0;
+      return { text: withoutHints(answer ?? e.text.replace(/___/g, () => e.gaps[k++]![0]!)) };
+    }
+    case 'conjugate':
+      return e.sentence?.split('___').length === 2 ? { text: withoutHints(e.sentence.replace('___', answer ?? e.answers[0]!)) } : null;
+    case 'dialogueComplete': {
+      const { speaker } = e.lines[e.gapIndex]!;
+      return { text: answer ?? e.answers[0]!, speaker, voice: MEN.includes(speaker) ? 'male' : 'female' };
+    }
+    case 'translate':
+    case 'transform':
+    case 'wordOrder':
+    case 'errorSpot':
+    case 'speakAnswer':
+      return { text: answer ?? e.answers[0]! };
+    default:
+      return null;
+  }
+}
+
+/** Everything `answerLine` can say without a learner, and the second example of a question about yourself. */
+export const answerLines = (u: Unit): SpokenLine[] => u.exercises.flatMap((e) => [answerLine(e), e.kind === 'speakAnswer' && e.answers[1] ? { text: e.answers[1] } : null]).filter((l) => l !== null);
 
 export function spokenLines(u: Unit): SpokenLine[] {
   const out = u.lexicon.flatMap(cardLines);
