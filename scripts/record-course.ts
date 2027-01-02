@@ -38,7 +38,7 @@ const value = (n: string) => (flag(n) ? args[args.indexOf(`--${n}`) + 1] : undef
 const LIMIT = 30;
 
 /** Brings the voices to the same loudness, in steps of 1.5 dB. Measured over about 100 recordings of each. */
-const LEVEL: Record<string, number> = { [VOICES.Arjen]: 1, [VOICES.Emma]: -4, [VOICES.Ido]: 1, [VOICES.Lotte]: 1, [VOICES.Marceles]: 5 };
+const LEVEL: Record<string, number> = { [VOICES.Arjen]: 1, [VOICES.Emma]: -4, [VOICES.Ido]: 1, [VOICES.Lotte]: 1, [VOICES.Marceles]: 5, [ENGLISH_VOICE]: 7 };
 
 interface Job {
   id: string;

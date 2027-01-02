@@ -5,7 +5,12 @@ audio, with no key and no waiting. Lines without a recording, such as free conve
 Settings, or the best Dutch voice the browser has.
 
 Recorded (2027-01-02): everything the app says by itself, which is the whole course, the right answers after an exercise, the example answers of roleplays and writing tasks, the phrases, the stories, the talks, the
-book and the sentence gym. Units 1 to 4 are in `v4`, the rest in `turbo`. New text uses the browser voice until it is recorded. Microsoft Edge offers natural online voices; Chrome usually has only older ones.
+book and the sentence gym. Units 1 to 4 are in `v4`, the rest in `turbo`. New text uses the browser voice until it is recorded.
+
+In English, for the gym and car modes (part `en-words`): the meaning of every word and phrase. Of `en-lines`, the English example sentences, the
+phrases and units 1 to 7 are done and part of unit 8; 949 are left, about 3,400 credits with `turbo`.
+
+Microsoft Edge offers natural online voices; Chrome usually has only older ones.
 
 ## What it costs
 Pay as you go, $5 minimum top-up, credits last 12 months, prices without tax (seen 2026-12-31). Once recorded, playing
