@@ -1,7 +1,9 @@
 import { describe, expect, it } from 'vitest';
+import { CHAPTERS } from '../../src/content/book';
 import { UNITS } from '../../src/content/load';
 import { foldProfile, type ProfileState } from '../../src/core/fold';
-import { aloud, beatsOf, GROUP, makeTape, trackMs, wordsToHear, type Track } from '../../src/learn/listen';
+import { chapterKey } from '../../src/learn/chapters';
+import { aloud, beatsOf, bookTape, GROUP, makeTape, trackMs, wordsToHear, type Track } from '../../src/learn/listen';
 import { cardStates } from '../../src/learn/srs';
 
 const NOW = Date.UTC(2027, 0, 20, 19);
@@ -41,13 +43,13 @@ describe('listening along', () => {
   it('what was met today comes first, and someone without words hears everyday phrases', () => {
     const st = learner(8);
     expect(wordsToHear(st, cardStates(st.reviewsByCard, 0.9, NOW), dayStart)[0]).toBe(`w:u01:${UNITS[0]!.lexicon[0]!.id}`);
-    expect(tapeOf(learner(0), 5).every((t) => t.kind === 'talk' || t.l.pos === 'phrase')).toBe(true);
+    expect(tapeOf(learner(0), 5).every((t) => t.kind !== 'word' || t.l.pos === 'phrase')).toBe(true);
   });
 
   it('without English nothing waits for it, and every line is there to repeat', () => {
     for (const t of tapeOf(learner(12), 10, false)) {
       const beats = beatsOf(t, false);
-      expect(t.kind === 'talk' || t.ask === 'nl').toBe(true);
+      expect(t.kind !== 'word' || t.ask === 'nl').toBe(true);
       expect(beats.some((b) => 'say' in b && b.say === 'en')).toBe(false);
       expect(beats.some((b) => 'pause' in b && b.why === 'repeat')).toBe(true);
     }
@@ -55,6 +57,29 @@ describe('listening along', () => {
 
   it('a beginner hears only the easiest stories', () => {
     for (const seed of ['a', 'b', 'c']) for (const t of tapeOf(learner(5), 20, true, seed)) if (t.kind === 'talk' && t.story) expect(t.story.level).toBe('A1.2');
+  });
+
+  it('chapters that were read come back, and no others', () => {
+    const st = learner(12);
+    const read = CHAPTERS.slice(0, 4);
+    for (const c of read) st.exerciseLastWall[chapterKey(c.id)] = NOW - DAY;
+    const heard = tapeOf(st, 20).flatMap((t) => (t.kind === 'chapter' ? [t.chapter] : []));
+    expect(heard.length).toBeGreaterThan(0);
+    expect(heard.every((c) => read.includes(c))).toBe(true);
+    expect(tapeOf(learner(12), 20).some((t) => t.kind === 'chapter')).toBe(false);
+  });
+
+  it('the book goes in the order of the story and ends with the chapter read last', () => {
+    const st = learner(0);
+    expect(bookTape(st, 10, true)).toEqual([]);
+    for (const c of CHAPTERS) st.exerciseLastWall[chapterKey(c.id)] = NOW - DAY;
+    for (const english of [true, false]) {
+      const tape = bookTape(st, 10, english);
+      const at = tape.map((t) => (t.kind === 'chapter' ? CHAPTERS.indexOf(t.chapter) : -1));
+      expect(at).toEqual(at.map((_, i) => CHAPTERS.length - at.length + i));
+      expect(ms(tape, english) / 60_000).toBeGreaterThanOrEqual(10);
+      expect(ms(tape, english) / 60_000).toBeLessThan(14);
+    }
   });
 
   it('English is read without brackets and slashes', () => {

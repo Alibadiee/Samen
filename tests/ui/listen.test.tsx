@@ -3,9 +3,11 @@ import { act, cleanup, fireEvent, render, screen } from '@testing-library/react'
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 import { SpeechError, type TtsAdapter } from '../../src/adapters/speech';
 import type { SamenService } from '../../src/app/service';
+import { CHAPTERS, type Chapter } from '../../src/content/book';
 import { UNITS } from '../../src/content/load';
 import { PHRASES } from '../../src/content/phrases';
 import { foldProfile } from '../../src/core/fold';
+import { chapterKey } from '../../src/learn/chapters';
 import { AppContext, type AppCtx } from '../../src/ui/context';
 import { ListenAlong } from '../../src/ui/screens/ListenAlong';
 import { ServiceContext } from '../../src/ui/useService';
@@ -18,7 +20,7 @@ afterEach(() => {
 const pass = (ms: number) => act(() => vi.advanceTimersByTimeAsync(ms));
 
 /** A voice that takes one second for a line. */
-async function show(fail = false) {
+async function show(fail = false, read: string[] = []) {
   const said: string[] = [];
   const tts: TtsAdapter = {
     name: 'webspeech',
@@ -28,7 +30,7 @@ async function show(fail = false) {
   };
   const listened = vi.fn(() => Promise.resolve());
   const go = vi.fn();
-  const tonight = async () => ({ st: foldProfile('p', []), cards: new Map(), dayStart: Date.now() });
+  const tonight = async () => ({ st: { ...foldProfile('p', []), exerciseLastWall: Object.fromEntries(read.map((id) => [chapterKey(id), 1])) }, cards: new Map(), dayStart: Date.now() });
   const ctx = { adapters: { tts }, learning: { units: UNITS, tonight, listened }, profileId: 'p', showPersian: true, go } as unknown as AppCtx;
   const view = render(
     <ServiceContext.Provider value={{ subscribe: () => () => {} } as unknown as SamenService}>
@@ -80,6 +82,18 @@ describe('Luister mee', () => {
     fireEvent.click(screen.getByText('Stop'));
     expect(go).toHaveBeenCalledWith({ name: 'home' });
     expect(listened).not.toHaveBeenCalled();
+  });
+
+  it('reads the book again as far as it was read', async () => {
+    const [c, d] = CHAPTERS as [Chapter, Chapter];
+    const { said } = await show(false, [c.id, d.id]);
+    fireEvent.click(screen.getByText('The book'));
+    fireEvent.click(screen.getByText('Start listening'));
+    await pass(5000);
+    expect(screen.getByText(c.title)).toBeTruthy();
+    await pass(5 * 60_000);
+    expect(said).toEqual([...c.text, ...d.text].flat().map((s) => s.nl));
+    expect(screen.getByText('Goed geluisterd!')).toBeTruthy();
   });
 
   it('without a Dutch voice it says so and stops', async () => {

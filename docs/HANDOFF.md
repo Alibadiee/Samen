@@ -53,7 +53,7 @@ npm run docs:schemas     # regenerate docs/SCHEMAS.md after changing src/core/ev
 | `e2e/` | Playwright specs; `e2e/fixtures.ts` routes the Supabase URL to the harness so two browser contexts sync for real |
 
 ## Decisions
-`docs/adr/` 0001 to 0027. The ones to read first: event log (0002), sync without sign-in (0003, transport in 0008), adapters and
+`docs/adr/` 0001 to 0028. The ones to read first: event log (0002), sync without sign-in (0003, transport in 0008), adapters and
 model routing (0005), one tab and offline (0007).
 
 ## Things that are easy to get wrong
@@ -72,6 +72,7 @@ model routing (0005), one tab and offline (0007).
 - The book: `content/book.json`, one chapter an evening in the second half of a long one (`src/learn/chapters.ts`). Every word must have a meaning, from the course or from the chapter's own list; `tests/content/book.test.ts` checks that. Read chapters are attempts on `book/<id>`.
 - The sentence gym: `content/gym.json`, ladders of six steps, one an evening in the "fix" block (`src/learn/gym.ts`). Stars mark the verbs; `also` holds other good answers; a `cue` ("Start with …", "Use …") narrows what counts. Done ladders are attempts on `gym/<id>`.
 - For the ears: hard sounds (`content/sounds.json`) and real spoken Dutch (`content/real.json`) by turns, one a long evening at the start of Speak (`src/learn/sounds.ts`), the sounds made only of words that are recorded (tested). Done ones are attempts on `sounds/<id>`.
+- Listening with the screen off: `PocketPlayer.tsx` joins the recordings and silences into one MP3 (`src/adapters/joinMp3.ts`), because a locked phone stops a page that starts clips one by one. It needs every recording to be 64 kbit/s, mono, 44.1 kHz (tested).
 - Starting point: quick check, full test or your own choice, all saved as `placementTaken` (`src/learn/placement.ts`, `placedAt`).
 - Words of their own: event `ownWord`, cards `w:u99:<id>` (`src/learn/ownWords.ts`). They and starred words come first among the new words of an evening (`wanted` in `src/learn/evening.ts`).
 - The evening's clock is tested with `e2e/evenings.spec.ts` (two evenings; `NIGHTS=14` before a release).

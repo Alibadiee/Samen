@@ -52,6 +52,13 @@ export function BookScreen({ id }: { id?: string }) {
       ) : (
         <p className="big">You read the whole book. Read a chapter again any time.</p>
       )}
+      {read > 0 && (
+        <div>
+          <button type="button" className="say" onClick={() => go({ name: 'listen', book: true })}>
+            Hear the chapters you read again
+          </button>
+        </div>
+      )}
       <ol className="chapters">
         {CHAPTERS.map((c, i) => {
           const done = st.exerciseLastWall[chapterKey(c.id)] !== undefined;
