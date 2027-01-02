@@ -40,6 +40,7 @@ interface Words {
   adj: Map<string, string>;
   spelled: Set<string>;
   plural: Set<string>;
+  nouns: Set<string>;
   /** speelde: speelden. */
   past: Map<string, string>;
   /** invullen: in + vullen; and its joined forms opsta, opstaat: sta + op. */
@@ -65,7 +66,7 @@ const cache = new WeakMap<object, Words>();
 function wordsOf(units: readonly Unit[]): Words {
   const kept = cache.get(units);
   if (kept) return kept;
-  const w: Words = { finite: new Map(), closing: new Set(), moved: new Set(), article: new Map(), adj: new Map(), plural: new Set(), past: new Map([['was', 'waren'], ['had', 'hadden'], ['kon', 'konden'], ['zou', 'zouden'], ['moest', 'moesten'], ['mocht', 'mochten'], ['ging', 'gingen'], ['kwam', 'kwamen']]), split: new Map(), spelled: new Set([...CORE_WORDS, ...Object.keys(CORE_GLOSSES)]) };
+  const w: Words = { finite: new Map(), closing: new Set(), moved: new Set(), article: new Map(), adj: new Map(), plural: new Set(), nouns: new Set(), past: new Map([['was', 'waren'], ['had', 'hadden'], ['kon', 'konden'], ['zou', 'zouden'], ['moest', 'moesten'], ['mocht', 'mochten'], ['ging', 'gingen'], ['kwam', 'kwamen']]), split: new Map(), spelled: new Set([...CORE_WORDS, ...Object.keys(CORE_GLOSSES)]) };
   const finite = (form: string, v?: Verb) => w.finite.set(form, [...(w.finite.get(form) ?? []), ...(v ? [v] : [])]);
   const verb = (v: Verb) => new Set([v.ik, v.hij, v.pl]).forEach((f) => finite(f, v));
   Object.values(IRREGULAR).forEach(verb);
@@ -84,6 +85,7 @@ function wordsOf(units: readonly Unit[]): Words {
   for (const l of lexicon as LexemeEntry[]) {
     const lemma = l.lemma.toLowerCase();
     for (const s of [lemma, l.plural, l.verb?.participle, l.verb?.present3, l.verb?.pastSg, l.verb?.pastPl]) s?.toLowerCase().split(' ').forEach((x) => w.spelled.add(x));
+    if (l.pos === 'noun') for (const x of [lemma, l.plural?.toLowerCase()]) if (x && !x.includes(' ')) w.nouns.add(x);
     if (l.pos === 'noun' && l.article && !lemma.includes(' ')) {
       const a = w.article.get(lemma);
       const own = l.article === 'de' || l.article === 'het' ? l.article : undefined;
@@ -123,6 +125,12 @@ function wordsOf(units: readonly Unit[]): Words {
   return w;
 }
 
+/** What the order of a sentence hangs on: which words can be the verb, which can close a sentence, and which are nouns. */
+export function verbForms(units: readonly Unit[]) {
+  const w = wordsOf(units);
+  return { finite: w.finite, closing: w.closing, nouns: w.nouns };
+}
+
 interface Token {
   /** In lower case. */
   t: string;
@@ -153,7 +161,7 @@ const set = (s: string) => new Set(s.split(' '));
 const SUBJECT = set('ik jij je hij zij ze wij we jullie u');
 const CONJ = set('omdat dat als terwijl hoewel zodat wanneer nadat voordat toen doordat zodra');
 const JOIN = set('en maar want dus of om dan');
-const WHEN = set('vandaag morgen gisteren nu dan daarna eerst soms meestal vaak altijd vanavond vanmorgen vanochtend vanmiddag overmorgen straks later daarom misschien vroeger bovendien eigenlijk natuurlijk normaal maandag dinsdag woensdag donderdag vrijdag zaterdag zondag hier daar helaas gelukkig');
+export const WHEN = set('vandaag morgen gisteren nu dan daarna eerst soms meestal vaak altijd vanavond vanmorgen vanochtend vanmiddag overmorgen straks later daarom misschien vroeger bovendien eigenlijk natuurlijk normaal maandag dinsdag woensdag donderdag vrijdag zaterdag zondag hier daar helaas gelukkig');
 const THING = new Set([...SUBJECT, 'het', 'dit', 'er']);
 const LEAD = set('in op om na elke iedere volgende volgend vorige vorig deze tijdens sinds bij met');
 const DAYS = set('maandag dinsdag woensdag donderdag vrijdag zaterdag zondag januari februari maart april juni juli augustus september oktober november december');
