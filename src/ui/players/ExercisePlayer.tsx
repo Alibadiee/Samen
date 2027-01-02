@@ -3,6 +3,7 @@ import type { SpeechResult } from '../../adapters/speech';
 import type { Exercise, GrammarPoint } from '../../content/schema';
 import type { GrammarTag } from '../../content/taxonomy';
 import { checkAnswer, goodEnough, retryHint, type CheckIssue, type Testing } from '../../learn/checker';
+import { verbRule } from '../../learn/verbRule';
 import { answerLine, withoutHints, type SpokenLine } from '../../content/spoken';
 import { playSound, soundsOn } from '../sound';
 import { sameMeaning, wordsOf } from '../../learn/talk';
@@ -96,8 +97,11 @@ export function ExercisePlayer({ exercise: e, grammar, level = 'A2', test = fals
     const given = answerOf();
     if (typed && !j.correct && !test && !oneTry && !last && !tried) {
       const model = e.kind === 'gapFill' ? [j.closest!] : 'answers' in e ? e.answers : [];
-      return setTried({ hint: retryHint(given, checkAnswer(given, model, e.tags)) });
+      return setTried({ hint: verbRule(e, typedForm())?.hint ?? retryHint(given, checkAnswer(given, model, e.tags)) });
     }
+    // For a verb form the rule itself says more than a comparison of two words, and it is filed under the right subject.
+    const rule = typed && !j.correct ? verbRule(e, typedForm()) : null;
+    if (rule) j = { ...j, issues: [{ kind: 'form', tags: e.tags, message: rule.why }] };
     if (tried && j.correct) j = { ...j, score: Math.min(j.score, SECOND_TRY_SCORE), title: j.title ?? 'Right, on the second try' };
     const outcome: ExerciseOutcome = { score: j.score, correct: j.correct, errorTags: j.correct ? [] : [...new Set(j.issues.flatMap((i) => i.tags.slice(0, 2)))], evaluator: j.evaluator, durationMs: elapsed(started.current), answer: j.closest };
     if (test) report(outcome);
@@ -109,6 +113,7 @@ export function ExercisePlayer({ exercise: e, grammar, level = 'A2', test = fals
     }
   };
 
+  const typedForm = () => (e.kind === 'gapFill' ? (gaps[0] ?? '') : text);
   const answerOf = (): string => {
     switch (e.kind) {
       case 'gapFill': {
@@ -188,6 +193,8 @@ export function ExercisePlayer({ exercise: e, grammar, level = 'A2', test = fals
   };
 
   const askHint = async () => {
+    const rule = verbRule(e, '');
+    if (rule) return setHint(rule.hint);
     setHint('…');
     const accepted = 'answers' in e ? e.answers : e.kind === 'gapFill' ? e.gaps.map((g) => g[0]!) : [];
     setHint(await adapters.llm.hint({ prompt: e.prompt, given: answerOf(), accepted, tags: e.tags, grammar }));
@@ -263,7 +270,7 @@ export function ExercisePlayer({ exercise: e, grammar, level = 'A2', test = fals
                       type="text"
                       aria-label={`Gap ${i + 1}`}
                       className={inputClass}
-                      style={{ display: 'inline-block', width: `${Math.max(6, (e.gaps[i]![0]!.length + 3))}ch`, margin: '0 0.25rem' }}
+                      style={{ display: 'inline-block', width: `calc(${Math.max(5, e.gaps[i]![0]!.length + 1, (gaps[i] ?? '').length + 1)}ch + 2.2rem)`, maxWidth: '100%', margin: '0 0.25rem' }}
                       value={gaps[i]}
                       disabled={disabled}
                       autoFocus={i === 0}

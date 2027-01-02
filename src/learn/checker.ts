@@ -64,7 +64,7 @@ const NEGATION = new Set(['niet', 'geen']);
 const COMPARE = new Set(['als', 'dan']);
 const PRONOUNS = new Set([...SUBJECT_PRONOUNS, ...OBJECT_PRONOUNS]);
 const PARTICLES = new Set(['even', 'maar', 'toch', 'wel', 'hoor', 'eens', 'nou', 'gewoon', 'ook', 'al']);
-const SEPARABLE_PREFIXES = ['terug', 'samen', 'mee', 'op', 'aan', 'af', 'uit', 'in', 'om', 'over', 'door', 'na', 'toe', 'weg', 'bij', 'thuis', 'binnen', 'buiten', 'voor', 'vast', 'los', 'neer', 'langs', 'tegen', 'schoon', 'klaar'];
+export const SEPARABLE_PREFIXES = ['terug', 'samen', 'mee', 'op', 'aan', 'af', 'uit', 'in', 'om', 'over', 'door', 'na', 'toe', 'weg', 'bij', 'thuis', 'binnen', 'buiten', 'voor', 'vast', 'los', 'neer', 'langs', 'tegen', 'schoon', 'klaar'];
 const NUMBERS = new Set(['een', 'twee', 'drie', 'vier', 'vijf', 'zes', 'zeven', 'acht', 'negen', 'tien', 'elf', 'twaalf', 'half', 'kwart', 'uur', 'euro', 'cent', 'kilo', 'gram', 'liter', 'meter']);
 
 const WORD_ORDER_TAGS: GrammarTag[] = [
@@ -146,6 +146,18 @@ function looksParticiple(w: string): boolean {
   const p = hasPrefix(w, SEPARABLE_PREFIXES);
   const core = p && w.slice(p.length).startsWith('ge') ? w.slice(p.length) : w;
   return /^ge.{2,}(d|t|en)$/.test(core) || /^(be|ver|her|ont|er)[a-z]{2,}(d|t)$/.test(w);
+}
+
+/** A long vowel before a consonant that closes the word: woon, maakt. */
+const LONG_IN_CLOSED = /(aa|ee|oo|uu)[bcdfghjklmnpqrstvwxz]+$/;
+
+/** Who gets which ending. The regular pattern is named where the word follows it. */
+function presentMessage(wrong: string, right: string): string {
+  const bare = wrong === `${right}t` || (wrong.endsWith('en') && !/(t|en)$/.test(right));
+  if (/en$/.test(right) && right.length > 3) return `With wij, jullie and zij (they) the verb ends in -en: "${right}".`;
+  if (right === `${wrong}t` || (wrong.endsWith('en') && /[^aeiou]t$/.test(right) && !MODALS.has(right) && !HEBBEN_AUX.has(right))) return `With jij, u, hij and zij (she) the verb gets a -t: "${right}".`;
+  if (bare && !MODALS.has(right) && !HEBBEN_AUX.has(right)) return `With ik there is only the stem, without -t or -en: "${right}".`;
+  return `Verb form: "${right}" agrees with the subject.`;
 }
 
 /** Classify one wrong word against the expected word. */
@@ -242,6 +254,12 @@ function classifyPair(wrong: string, right: string, ctx: Ctx): { tags: GrammarTa
   if ((SUBJECT_PRONOUNS.has(wrong) || OBJECT_PRONOUNS.has(wrong)) && (SUBJECT_PRONOUNS.has(right) || OBJECT_PRONOUNS.has(right))) {
     return t(['pronouns'], `Pronoun: "${right}", not "${wrong}".`);
   }
+  // Only the -t is missing or too many: the present, unless a helper verb asks for a participle.
+  const helped = ctx.right.some((w) => HEBBEN_AUX.has(w) || ZIJN_AUX.has(w) || WORDEN.has(w));
+  const finite = SUBJECT_PRONOUNS.has(ctx.prev ?? '') || (['presentTense', 'separable', 'inversion', 'v2', 'questions'] as const).some((x) => ctx.has(x));
+  if (finite && !helped && !nominal && !ctx.has('participle') && !ctx.has('comparative') && wrong.length > 2 && !NEGATION.has(right) && !PREPOSITIONS.has(right) && (right === `${wrong}t` || wrong === `${right}t`)) {
+    return t(['presentTense'], presentMessage(wrong, right));
+  }
   if ((wrong === 'meer' || wrong === 'meest' || right === 'meer' || right === 'meest' || /(er|st|ste)$/.test(right) || /(er|st|ste)$/.test(wrong)) && stem(stripLast(wrong, ['ste', 'st', 'er', 'r'])) === stem(stripLast(right, ['ste', 'st', 'er', 'r'])) && wrong !== right && (ctx.has('comparative') || /(st|ste)$/.test(right) || /er$/.test(right))) {
     if (!looksParticiple(right) && !MODALS.has(right)) return t(['comparative'], `Comparative/superlative form: "${right}".`);
   }
@@ -274,8 +292,11 @@ function classifyPair(wrong: string, right: string, ctx: Ctx): { tags: GrammarTa
   // Verb agreement and present tense.
   if (sameStem && (MODALS.has(right) || /(t|en)$/.test(right) || /(t|en)$/.test(wrong))) {
     if (ctx.has('modalInf') && MODALS.has(right)) return t(['modalInf', 'presentTense'], `"${right}" agrees with the subject.`);
-    return t(['presentTense'], `Verb form: "${right}" agrees with the subject.`);
+    return t(['presentTense'], presentMessage(wrong, right));
   }
+  // One of the two spelling rules that come up with every verb and plural.
+  if (/[zv]$/.test(wrong) && right === wrong.slice(0, -1) + (wrong.endsWith('z') ? 's' : 'f')) return t(['spelling'], `A Dutch word never ends in z or v: "${right}".`);
+  if (LONG_IN_CLOSED.test(right) && right.replace(/(aa|ee|oo|uu)/, (m) => m[0]!) === wrong) return t(['spelling'], `The long sound takes two letters here: "${right}". With one letter it is short.`);
   if (levenshtein(wrong, right) <= Math.max(1, Math.floor(right.length / 4))) return t(['spelling'], `Spelling: "${right}".`);
   return t(['wordChoice'], `"${right}" instead of "${wrong}".`);
 }
