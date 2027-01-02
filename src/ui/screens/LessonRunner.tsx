@@ -9,6 +9,7 @@ import { useApp } from '../context';
 import { Dock } from '../components/Dock';
 import { byPhone, placeOfUnit } from '../cast/places';
 import { DialogueView, GrammarView, ReadingView, RoleplayView, type ContentOutcome } from '../players/ContentViews';
+import { LessonTalk } from '../players/LessonTalk';
 import { WritingView } from '../players/WritingView';
 import { openLesson, savePlace, type Inner } from '../lessonPlace';
 import { playSound } from '../sound';
@@ -227,7 +228,8 @@ export function LessonRunner({ unitId, lessonId, evening }: { unitId: string; le
         {step.kind === 'grammar' && <GrammarView g={unit.grammar.find((g) => g.id === step.id)!} onDone={() => claim() && void advance(null)} />}
         {step.kind === 'reading' && <ReadingView r={unit.readings.find((r) => r.id === step.id)!} saved={inner} onKeep={keepInner} onDone={(o) => void onContent(step, 'reading', [], o)} />}
         {step.kind === 'writing' && writingTask && <WritingView w={writingTask} level={unit.level} saved={inner} onKeep={keepInner} onDone={(o) => void onContent(step, 'writing', writingTask.targetTags, o)} />}
-        {step.kind === 'roleplay' && <RoleplayView rp={unit.roleplay} level={unit.level} saved={inner} onKeep={keepInner} me={me?.settings.displayName} onDone={(o) => void onContent(step, 'speaking', [], o)} />}
+        {step.kind === 'roleplay' && adapters.llm.name === 'offline' && <LessonTalk unit={unit} saved={inner} onKeep={keepInner} onDone={(o) => void onContent(step, 'speaking', [], o)} />}
+        {step.kind === 'roleplay' && adapters.llm.name !== 'offline' && <RoleplayView rp={unit.roleplay} level={unit.level} saved={inner} onKeep={keepInner} me={me?.settings.displayName} onDone={(o) => void onContent(step, 'speaking', [], o)} />}
       </div>
     </section>
   );

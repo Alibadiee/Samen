@@ -111,12 +111,12 @@ export const talkKey = (id: string) => `${TALK_UNIT}/${id}`;
 
 const LEVELS = ['A1.2', 'A2.1', 'A2.2', 'B1'] as const;
 
-/** The talk for tonight: of the learner's level or below, one never done first, then the one done longest ago. */
+/** The talk for tonight: one never done first, of the learner's own level and then below it, then the one done longest ago. */
 export function talkFor(st: Pick<ProfileState, 'exerciseLastWall'>, level: Talk['level'], before = Infinity, talks: readonly Talk[] = TALKS): Talk | undefined {
   const last = (t: Talk) => st.exerciseLastWall[talkKey(t.id)] ?? 0;
   return talks
     .filter((t) => LEVELS.indexOf(t.level) <= LEVELS.indexOf(level) && last(t) < before)
-    .sort((a, b) => last(a) - last(b) || LEVELS.indexOf(a.level) - LEVELS.indexOf(b.level))[0];
+    .sort((a, b) => last(a) - last(b) || LEVELS.indexOf(b.level) - LEVELS.indexOf(a.level))[0];
 }
 
 const SMALL_WORDS = new Set('ik jij je jou jouw u uw hij zij ze we wij mij me mijn de het een er dat dit die is ben bent zijn was in op aan van met voor te en of ja nee dan maar ook wel nog even graag'.split(' '));

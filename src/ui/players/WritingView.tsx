@@ -5,6 +5,7 @@ import { PASS_MARK, RUBRIC_CRITERIA } from '../../adapters/rubric';
 import type { WritingTask } from '../../content/schema';
 import { proofread, type Edit } from '../../learn/proofread';
 import { writingScore } from '../../learn/writing';
+import { Listen } from '../components/bits';
 import { Dock } from '../components/Dock';
 import { EditList, Marks } from '../components/Marks';
 import { useApp } from '../context';
@@ -101,6 +102,7 @@ export function WritingView({ w, level = 'A2', saved, onKeep, onDone }: { w: Wri
             </fieldset>
             <div className="card soft">
               <h3>One way to write it</h3>
+              <Listen text={w.modelAnswer} />
               <p className="small muted">Is there a sentence you would like to use yourself?</p>
               <p lang="nl" style={{ whiteSpace: 'pre-wrap' }}>
                 {w.modelAnswer}

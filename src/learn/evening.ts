@@ -251,7 +251,7 @@ function leftOver(units: readonly Unit[], st: ProfileState): Set<string> {
 
 /**
  * Exercises from the units reached, not answered since `since`. First what finished lessons left out and what was done
- * longest ago, in turn, then the ones of lessons still to come.
+ * longest ago, in turn, then the ones of lessons still to come and of units that were skipped, the latest unit first.
  */
 export function pickExercises(units: readonly Unit[], st: ProfileState, since: number, want: (e: Exercise) => boolean, max: number): Picked[] {
   const last = (p: Picked) => st.exerciseLastWall[`${p.unitId}/${p.exercise.id}`] ?? Infinity;
@@ -267,7 +267,10 @@ export function pickExercises(units: readonly Unit[], st: ProfileState, since: n
   const rest = all.filter((p) => !isLeft(p));
   const done = rest.filter((p) => last(p) !== Infinity);
   const turns = Array.from({ length: Math.max(fresh.length, done.length) }, (_, i) => [fresh[i], done[i]]).flat().filter((p): p is Picked => !!p);
-  return [...turns, ...rest.filter((p) => last(p) === Infinity)].slice(0, max);
+  // Of houses that were skipped at the start, the nearest first: the first ones are far too easy by then.
+  const number = new Map(units.map((u) => [u.id, u.number]));
+  const never = rest.filter((p) => last(p) === Infinity).sort((a, b) => number.get(b.unitId)! - number.get(a.unitId)!);
+  return [...turns, ...never].slice(0, max);
 }
 
 export const isSpeaking = (e: Exercise) => e.kind === 'shadowing' || e.kind === 'speakAnswer' || (e.kind === 'dialogueComplete' && e.skill === 'speaking');

@@ -40,7 +40,8 @@ describe('the hard sounds', () => {
       expect(earsFor(st, 'A2.1', day * 1000)).toBeUndefined();
       expect(earsById(x.id)).toBe(x);
     }
-    expect(seen.slice(0, 4)).toEqual([SOUNDS[0]!.id, REAL[0]!.id, SOUNDS[1]!.id, REAL[1]!.id]);
+    const own = REAL.filter((r) => r.level === 'A2.1');
+    expect(seen.slice(0, 4)).toEqual([SOUNDS[0]!.id, own[0]!.id, SOUNDS[1]!.id, own[1]!.id]);
     expect(seen).toHaveLength(SOUNDS.length + REAL.filter((r) => r.level <= 'A2.1').length);
     // The rest waits for its level.
     expect(earsFor(st, 'A2.2')!.id).toBe(REAL.find((r) => r.level === 'A2.2')!.id);

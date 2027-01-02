@@ -189,7 +189,7 @@ export function proofread(units: readonly Unit[], text: string, register: 'forma
     s.forEach((k, i) => {
       const prev = s[i - 1];
       const next = s[i + 1];
-      const opens = i === 0 || /,/.test(k.gap) || JOIN.has(prev!.t);
+      const opens = i === 0 || /,/.test(k.gap) || JOIN.has(prev!.t) || (i === 1 && /^(ja|nee|hoi|hallo)$/.test(prev!.t));
 
       // ik werkt, hij werken, wij woont
       if (/^(ik|hij|jij|wij|we|jullie)$/.test(k.t) && close(next) && (opens || CONJ.has(prev!.t))) {

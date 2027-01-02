@@ -15,7 +15,7 @@ export function earsFor(st: Pick<ProfileState, 'exerciseLastWall'>, level: strin
   const last = (x: { id: string }) => st.exerciseLastWall[soundKey(x.id)];
   if ([...SOUNDS, ...REAL].some((x) => (last(x) ?? 0) >= before)) return undefined;
   const sound = SOUNDS.find((x) => last(x) === undefined);
-  const real = REAL.find((x) => last(x) === undefined && LEVELS.indexOf(x.level) <= LEVELS.indexOf(level));
+  const real = [...REAL].sort((a, b) => LEVELS.indexOf(b.level) - LEVELS.indexOf(a.level)).find((x) => last(x) === undefined && LEVELS.indexOf(x.level) <= LEVELS.indexOf(level));
   const done = (xs: { id: string }[]) => xs.filter((x) => last(x) !== undefined).length;
   return sound && (!real || done(SOUNDS) <= done(REAL)) ? sound : real;
 }
