@@ -142,6 +142,25 @@ describe('Web Speech', () => {
     expect(r.text).toBe('ik woon in delft');
     expect(new WebSpeechStt(undefined).available()).toBe(false);
   });
+
+  it('tells the words so far, and takes them when the browser stops without a final answer', async () => {
+    const part = (text: string, isFinal: boolean) => Object.assign([{ transcript: text, confidence: 0.9 }], { isFinal });
+    const rec = { lang: '', interimResults: false, maxAlternatives: 1, start: () => {}, stop: () => rec.onend!(), onresult: null as ((e: { results: ArrayLike<ArrayLike<{ transcript: string; confidence: number }> & { isFinal?: boolean }> }) => void) | null, onerror: null as ((e: { error: string }) => void) | null, onend: null as (() => void) | null };
+    const stt = new WebSpeechStt(() => rec);
+    const words: string[] = [];
+    let finish = () => {};
+    const result = stt.listen({ onWords: (t) => words.push(t), onStart: (f) => (finish = f) });
+    rec.onresult!({ results: [part('ik', false)] });
+    rec.onresult!({ results: [part('ik woon', true), part('in Delft', false)] });
+    finish();
+    expect(words).toEqual(['ik', 'ik woon in Delft']);
+    expect((await result).text).toBe('ik woon in Delft');
+
+    const stop = new AbortController();
+    const dropped = stt.listen({ signal: stop.signal });
+    stop.abort();
+    await expect(dropped).rejects.toMatchObject({ reason: 'stopped' });
+  });
 });
 
 describe('registry', () => {

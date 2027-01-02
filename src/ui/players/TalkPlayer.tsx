@@ -122,6 +122,7 @@ export function TalkPlayer({ talk, inEvening = false, lesson, onSkip, onDone }: 
     setMisses(0);
     setHelp(0);
     setText('');
+    setTyping(false);
     void speak([talk.turns[to]!.nl]);
   };
 
@@ -152,8 +153,13 @@ export function TalkPlayer({ talk, inEvening = false, lesson, onSkip, onDone }: 
   };
   const example = withName(turn?.replies?.[0]?.say[0] ?? '', me ?? '');
 
-  // On a small screen the answer comes into view by itself, without opening the keyboard.
-  const answerBox = useRef<HTMLFormElement>(null);
+  /** They answer aloud: then the microphone opens by itself on every turn, as in a real conversation. */
+  const [aloud, setAloud] = useState(false);
+  const [typing, setTyping] = useState(false);
+  const [hearing, setHearing] = useState(false);
+
+  // On a small screen the task comes into view by itself.
+  const answerBox = useRef<HTMLDivElement>(null);
   useEffect(() => {
     if (!talking && id) answerBox.current?.scrollIntoView?.({ block: 'nearest', behavior: 'smooth' });
   }, [talking, id, help]);
@@ -312,7 +318,7 @@ export function TalkPlayer({ talk, inEvening = false, lesson, onSkip, onDone }: 
                 <Bubble key={line} text={line} speaker={them} x={cast.at(-1)!.x} {...(english && line === turn.nl && { en: turn.en })} />
               )}
               {mine && (
-                <div className="my-turn stack">
+                <div className="my-turn stack" ref={answerBox}>
                   <p>
                     <strong>{turn.task}</strong>
                   </p>
@@ -336,28 +342,48 @@ export function TalkPlayer({ talk, inEvening = false, lesson, onSkip, onDone }: 
                       ))}
                     </div>
                   )}
-                  <form
-                    ref={answerBox}
-                    className="talk-input"
-                    onSubmit={(e) => {
-                      e.preventDefault();
-                      answer([text]);
-                    }}
-                  >
-                    {adapters.stt.available() && <SpeechInput onResult={(r: SpeechResult) => answer(r.alternatives ?? [r.text])} />}
-                    <input type="text" aria-label="Your answer" placeholder={adapters.stt.available() ? 'or type it' : 'Type your answer in Dutch'} lang="nl" autoComplete="off" spellCheck={false} value={text} onChange={(e) => setText(e.target.value)} />
-                    {text.trim() && (
-                      <button type="submit" className="primary">
-                        Answer
-                      </button>
-                    )}
-                  </form>
                 </div>
               )}
             </>
           )}
         </div>
         <Dock
+          input={
+            mine && (
+              <form
+                className="talk-input"
+                onSubmit={(e) => {
+                  e.preventDefault();
+                  setAloud(false);
+                  answer([text]);
+                }}
+              >
+                {adapters.stt.available() && (
+                  <SpeechInput
+                    key={`${id}-${misses}`}
+                    auto={aloud}
+                    off={typing}
+                    onWords={(t) => {
+                      setAloud(true);
+                      setTyping(false);
+                      setHearing(true);
+                      setText(t);
+                    }}
+                    onResult={(r: SpeechResult) => {
+                      setHearing(false);
+                      answer(r.alternatives ?? [r.text]);
+                    }}
+                  />
+                )}
+                <input type="text" aria-label="Your answer" placeholder={adapters.stt.available() ? 'or type it' : 'Type your answer in Dutch'} lang="nl" autoComplete="off" spellCheck={false} value={text} onFocus={() => (setTyping(true), setHearing(false))} onChange={(e) => (setHearing(false), setText(e.target.value))} />
+                {text.trim() && !hearing && (
+                  <button type="submit" className="primary">
+                    Answer
+                  </button>
+                )}
+              </form>
+            )
+          }
           actions={
             !turn ? (
               <>

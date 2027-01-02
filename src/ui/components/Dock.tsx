@@ -3,7 +3,7 @@ import { Coach } from '../cast/Coach';
 import { goesOn } from '../goOn';
 
 /** The bar at the bottom of a task: always the same place for the answer, the marking and the way on. */
-export function Dock({ tone, title, actions, children, coach }: { tone?: 'good' | 'bad' | 'warn'; title?: string; actions: ReactNode; children?: ReactNode; /** Someone reacts to the answer. */ coach?: { seed: string; row?: number } }) {
+export function Dock({ tone, title, actions, children, coach, input }: { /** The way to answer, where that is the same for every question: always in sight. */ input?: ReactNode; tone?: 'good' | 'bad' | 'warn'; title?: string; actions: ReactNode; children?: ReactNode; /** Someone reacts to the answer. */ coach?: { seed: string; row?: number } }) {
   return (
     <div className="dock-place">
       {tone && coach && <Coach tone={tone} {...coach} />}
@@ -22,6 +22,7 @@ export function Dock({ tone, title, actions, children, coach }: { tone?: 'good' 
             {children}
           </div>
         )}
+        {input && <div className="dock-input">{input}</div>}
         <div className="dock-actions">{actions}</div>
       </div>
     </div>
