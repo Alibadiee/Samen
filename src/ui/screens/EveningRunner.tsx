@@ -37,6 +37,7 @@ import { usePracticeTime } from '../usePracticeTime';
 import { StoryPlayer } from '../players/StoryPlayer';
 import { nextStory } from '../watched';
 import { useLive } from '../useService';
+import { LessonTalk } from '../players/LessonTalk';
 import { LessonRunner } from './LessonRunner';
 import { PlayAfter } from './PlayAfter';
 
@@ -363,6 +364,21 @@ function ItemView({ item, next, onMet }: { item: Item; next: Next; /** A new wor
               if (o) await learning.attempt(profileId, { unitId: unit.id, exercise: { id: roleId(unit), skill: 'speaking', tags: [] }, score: o.score, errorTags: [], durationMs: o.durationMs, evaluator: 'self' });
             },
             () => (o ? next(o.score >= 0.5, { xp: 4 }) : next(false, { uncounted: true })),
+          )
+        }
+      />
+    );
+  }
+  if (item.kind === 'play') {
+    const unit = learning.unit(item.unitId);
+    return (
+      <LessonTalk
+        unit={unit}
+        onSkip={() => void next(false, { uncounted: true })}
+        onDone={(o) =>
+          void once(
+            () => learning.attempt(profileId, { unitId: unit.id, exercise: { id: unit.roleplay.id, skill: 'speaking', tags: [] }, score: o.score, errorTags: [], durationMs: o.durationMs, evaluator: 'rule' }),
+            () => next(true, { xp: 4 }),
           )
         }
       />

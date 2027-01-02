@@ -10,7 +10,8 @@ import { TALKS, type Talk } from '../content/talks';
 import { ladderFor } from './gym';
 import { OWN_UNIT, ownId } from './ownWords';
 import { earsFor } from './sounds';
-import { TALK_UNIT, talkFor } from './talk';
+import { ownSentences } from './sentences';
+import { LEVELS, TALK_UNIT, talkFor } from './talk';
 
 /**
  * One evening, from the first word to the last. The learner picks how long it lasts; each block ends at a time on that
@@ -388,8 +389,20 @@ export interface Tonight {
 /** De or het and spelling come with the words. Slips there are shown where they happen and get no drills of their own. */
 const SMALL = new Set<string>(['article', 'spelling']);
 
-/** With more words than this still waiting, no new ones are added: after a break the evenings catch up first. */
-export const BACKLOG = 20;
+/**
+ * How much of tonight's new words there is room for. All of them while the words that are waiting fit in the warm up, half
+ * up to one and a half times as many, and none above that: after a break the evenings catch up first. A fixed number stopped the new words
+ * for weeks at a time in a long evening that had room for both.
+ */
+export function roomForNew(t: Pick<Tonight, 'waiting' | 'st'>, minutes: number): 0 | 0.5 | 1 {
+  const warm = (blocksFor(minutes).find((b) => b.kind === 'warm')!.minutes * 60) / reviewSeconds(t.st);
+  return t.waiting <= warm ? 1 : t.waiting <= 1.5 * warm ? 0.5 : 0;
+}
+/** The new words and phrases of tonight, as far as there is room. */
+export function freshFor(t: Pick<Tonight, 'waiting' | 'st' | 'fresh' | 'phrases'>, minutes: number): Pick<Tonight, 'fresh' | 'phrases'> {
+  const room = roomForNew(t, minutes);
+  return room === 1 ? { fresh: t.fresh, phrases: t.phrases } : { fresh: room ? t.fresh.slice(0, Math.max(0, t.fresh.length - WORD_GROUP)) : [], phrases: [] };
+}
 
 export function tonightOf(units: readonly Unit[], st: ProfileState, now: number, dayStart: number, weakScores: Readonly<Record<string, number>>): Tonight {
   const cards = cardStates(st.reviewsByCard, st.settings.targetRetention, now);
@@ -439,6 +452,8 @@ export type Item =
   | { kind: 'recall'; word: string }
   | { kind: 'exercise'; unitId: string; exercise: Exercise; /** The mistake of tonight this puts right. */ fixes?: string; tag?: GrammarTag }
   | { kind: 'role'; unitId: string }
+  /** The roleplay of a lesson done some time ago, once more. */
+  | { kind: 'play'; unitId: string }
   /** A conversation with one of the characters, in your own words. */
   | { kind: 'talk'; talkId: string }
   /** One sentence built up step by step. */
@@ -450,7 +465,7 @@ export type Item =
 export const CARD_SECONDS = 20;
 
 /** Usual time for one task, for planning only. */
-export const itemSeconds = (i: Item, review = 12) => (i.kind === 'card' ? review : i.kind === 'deck' ? CARD_SECONDS * i.words.length : i.kind === 'recall' ? 10 : i.kind === 'match' ? 30 : i.kind === 'gym' ? 150 : i.kind === 'sound' ? 90 : i.kind === 'role' || i.kind === 'talk' ? 200 : 35);
+export const itemSeconds = (i: Item, review = 12) => (i.kind === 'card' ? review : i.kind === 'deck' ? CARD_SECONDS * i.words.length : i.kind === 'recall' ? 10 : i.kind === 'match' ? 30 : i.kind === 'gym' ? 150 : i.kind === 'sound' ? 90 : i.kind === 'role' || i.kind === 'play' || i.kind === 'talk' ? 200 : 35);
 
 /** Whether a long task can still be finished in the evening: a conversation or a ladder is not begun in the last minutes. */
 export const fits = (i: Item, e: Evening) => itemSeconds(i) <= 60 || e.ms + itemSeconds(i) * 1000 <= practiceEnds(e);
@@ -459,23 +474,44 @@ export const fits = (i: Item, e: Evening) => itemSeconds(i) <= 60 || e.ms + item
 export const roleId = (unit: Unit) => `${unit.dialogue.id}-role`;
 
 /** The conversation to act out: one that was heard in its lesson, the newest not yet acted, else the one acted longest ago. */
-function roleFor(t: Tonight): Unit | undefined {
+function roleFor(t: Tonight, before: number): Unit | undefined {
   const at = (u: Unit, id: string) => t.st.exerciseLastWall[`${u.id}/${id}`];
   return opened(t.units, t.st)
-    .filter((u) => at(u, u.dialogue.id) !== undefined && (at(u, roleId(u)) ?? 0) < t.dayStart)
+    .filter((u) => at(u, u.dialogue.id) !== undefined && (at(u, roleId(u)) ?? 0) < before)
     .sort((a, b) => (at(a, roleId(a)) ?? 0) - (at(b, roleId(b)) ?? 0) || b.number - a.number)[0];
 }
 
-/** One conversation an evening: in your own words, or a part you know from a lesson, whichever was longest ago. */
+/** A conversation rests this long before the same one comes again. */
+const TALK_REST = 14 * DAY;
+const playId = (u: Unit) => `${u.id}/${u.roleplay.id}`;
+
+/** The roleplay that was done longest ago, when that is two weeks. */
+function playFor(t: Tonight): Unit | undefined {
+  const at = (u: Unit) => t.st.exerciseLastWall[playId(u)];
+  return t.units.filter((u) => (at(u) ?? Infinity) < t.dayStart - TALK_REST).sort((a, b) => at(a)! - at(b)!)[0];
+}
+
+/** One conversation an evening: in your own words, a part you know from a lesson, or its roleplay, whichever was longest ago. */
 function conversationFor(t: Tonight): Item | undefined {
-  const role = roleFor(t);
-  const talk = talkFor(t.st, opened(t.units, t.st).at(-1)?.level ?? 'A1.2', t.dayStart);
+  const level = (opened(t.units, t.st).at(-1)?.level ?? 'A1.2') as Talk['level'];
+  const above = LEVELS[LEVELS.indexOf(level) + 1];
+  // When all of this level were had lately, a new one of the next level is better than the same one again.
+  const talk = talkFor(t.st, level, t.dayStart - TALK_REST) ?? (above && talkFor(t.st, above, 1));
+  const role = roleFor(t, t.dayStart - TALK_REST);
+  const play = playFor(t);
   const last = (want: (id: string) => boolean) => Math.max(0, ...Object.entries(t.st.exerciseLastWall).flatMap(([id, at]) => (want(id) ? [at] : [])));
   const talked = last((id) => id.startsWith(`${TALK_UNIT}/`));
   const acted = last((id) => id.endsWith('-role'));
+  // The one of a lesson counts too: after that there is room for something else.
+  const plays = new Set(t.units.map(playId));
+  const played = last((id) => plays.has(id));
   if (Math.max(talked, acted) >= t.dayStart) return undefined;
-  if (talk && (!role || talked <= acted)) return { kind: 'talk', talkId: talk.id };
-  return role && { kind: 'role', unitId: role.id };
+  const turns: { at: number; item: Item }[] = [
+    ...(talk ? [{ at: talked, item: { kind: 'talk', talkId: talk.id } as Item }] : []),
+    ...(role ? [{ at: acted, item: { kind: 'role', unitId: role.id } as Item }] : []),
+    ...(play && played < t.dayStart ? [{ at: played, item: { kind: 'play', unitId: play.id } as Item }] : []),
+  ];
+  return turns.sort((a, b) => a.at - b.at)[0]?.item;
 }
 
 /** Five words, the phrases of tonight, the other words, and then the words of earlier evenings from English to Dutch. */
@@ -489,6 +525,16 @@ export function learnItems(t: Pick<Tonight, 'fresh' | 'phrases' | 'recall'>): It
 /** What a block has to do. More than fits: the clock ends the block. Lessons, the break and the look back have no list. */
 export function itemsFor(kind: BlockKind, t: Tonight, e: Pick<Evening, 'misses'> & { minutes?: number }): Item[] {
   const cardItem = (cardId: string): Item => ({ kind: 'card', cardId, reviews: t.st.reviewsByCard[cardId]?.length ?? 0 });
+  const minutes = e.minutes ?? LONG_FROM;
+  const asItem = (p: Picked): Item => ({ kind: 'exercise', ...p });
+  /** Exercises of the course that had a week's rest, in turn with sentences of the learner's own words; then whatever is left. */
+  const mixed = (want: (x: Exercise) => boolean, own: Picked[], max: number): Item[] => {
+    const all = pickExercises(t.units, t.st, t.dayStart, want, 400);
+    const late = (p: Picked) => (t.st.exerciseLastWall[`${p.unitId}/${p.exercise.id}`] ?? 0) >= t.dayStart - 6 * DAY;
+    const rested = all.filter((p) => !late(p)).slice(0, max);
+    const turns = Array.from({ length: Math.max(rested.length, own.length) }, (_, i) => [rested[i], own[i]]).flat().filter((p): p is Picked => !!p);
+    return [...turns, ...all.filter(late)].slice(0, max).map(asItem);
+  };
   switch (kind) {
     case 'warm': {
       const grammar = grammarDue(t.st, t.now)
@@ -502,17 +548,19 @@ export function itemsFor(kind: BlockKind, t: Tonight, e: Pick<Evening, 'misses'>
       });
       return [...out, ...grammar];
     }
-    case 'words':
-      return t.waiting > BACKLOG ? t.due.map(cardItem) : [...learnItems(t), ...t.due.map(cardItem)];
+    case 'words': {
+      const room = roomForNew(t, minutes);
+      return room === 0 ? t.due.map(cardItem) : [...learnItems({ ...t, ...freshFor(t, minutes) }), ...t.due.map(cardItem)];
+    }
     case 'speak': {
       const first = conversationFor(t);
       const sound = (e.minutes ?? LONG_FROM) >= LONG_FROM ? earsFor(t.st, opened(t.units, t.st).at(-1)?.level ?? 'A1.2', t.dayStart) : undefined;
       const of = (want: (x: Exercise) => boolean, max: number) => pickExercises(t.units, t.st, t.dayStart, want, max).map((p): Item => ({ kind: 'exercise', ...p }));
-      return [...(sound ? [{ kind: 'sound', soundId: sound.id } as Item] : []), ...(first ? [first] : []), ...of(isSpeaking, 12), ...of(isListening, 12)];
+      return [...(sound ? [{ kind: 'sound', soundId: sound.id } as Item] : []), ...(first ? [first] : []), ...mixed(isSpeaking, ownSentences(t, 'say', 8), 14), ...of(isListening, 12)];
     }
     case 'fix': {
       const fixes = fixesFor(t.units, t.st, e.misses, t.dayStart).map((p): Item => ({ kind: 'exercise', ...p }));
-      const ladder = (e.minutes ?? LONG_FROM) >= QUICK_BELOW ? ladderFor(t.st, opened(t.units, t.st).at(-1)?.level ?? 'A1.2', t.weak, t.dayStart) : undefined;
+      const ladder = (e.minutes ?? LONG_FROM) >= QUICK_BELOW ? ladderFor(t.st, opened(t.units, t.st).at(-1)?.level ?? 'A1.2', t.weak, t.dayStart, 10) : undefined;
       const gym: Item[] = ladder ? [{ kind: 'gym', ladderId: ladder.id }] : [];
       // First in a long evening, while there is time for it. A short one has two minutes here: those are for tonight's mistakes.
       return [
@@ -524,7 +572,7 @@ export function itemsFor(kind: BlockKind, t: Tonight, e: Pick<Evening, 'misses'>
     case 'more':
     case 'extra':
       // Between two units: what was practised longest ago.
-      return pickExercises(t.units, t.st, t.dayStart, (x) => x.kind !== 'shadowing', 40).map((p): Item => ({ kind: 'exercise', ...p }));
+      return mixed((x) => x.kind !== 'shadowing', ownSentences(t, 'make', 20), 40);
     default:
       return [];
   }
@@ -559,11 +607,11 @@ export function outline(t: Tonight, minutes: number): Outline {
   return {
     minutes,
     reviews: t.due.length,
-    words: t.waiting > BACKLOG ? 0 : t.fresh.length,
-    phrases: t.waiting > BACKLOG ? 0 : t.phrases.length,
+    words: freshFor(t, minutes).fresh.length,
+    phrases: freshFor(t, minutes).phrases.length,
     weak: t.weak,
     work: workFor(t, 0),
-    role: first?.kind === 'role',
+    role: first?.kind === 'role' || first?.kind === 'play',
     talk: first?.kind === 'talk' ? TALKS.find((x) => x.id === first.talkId) : undefined,
     parts: { warm, words, speak, fix, lesson: quick ? 0 : minutes - warm - words - speak - fix },
   };

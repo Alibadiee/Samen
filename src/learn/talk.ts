@@ -109,7 +109,7 @@ export function turnsLeft(t: Talk, from: string): number {
 export const TALK_UNIT = 'talk';
 export const talkKey = (id: string) => `${TALK_UNIT}/${id}`;
 
-const LEVELS = ['A1.2', 'A2.1', 'A2.2', 'B1'] as const;
+export const LEVELS = ['A1.2', 'A2.1', 'A2.2', 'B1'] as const;
 
 /** The talk for tonight: one never done first, of the learner's own level and then below it, then the one done longest ago. */
 export function talkFor(st: Pick<ProfileState, 'exerciseLastWall'>, level: Talk['level'], before = Infinity, talks: readonly Talk[] = TALKS): Talk | undefined {

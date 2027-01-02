@@ -3,7 +3,7 @@ import { UNITS } from '../../src/content/load';
 import { foldProfile, type ProfileState } from '../../src/core/fold';
 import { weakTagScores } from '../../src/app/learning';
 import { PHRASES } from '../../src/content/phrases';
-import { fits, blockOf, blocksFor, CARD_SECONDS, isSpeaking, itemsFor, mustLeave, newEvening, nextBlock, nextWork, workFor, pickExercises, practiceEnds, readEvening, resize, tenMore, tonightOf, type BlockKind, type Evening, type Item } from '../../src/learn/evening';
+import { fits, freshFor, roomForNew, blockOf, blocksFor, CARD_SECONDS, isSpeaking, itemsFor, mustLeave, newEvening, nextBlock, nextWork, workFor, pickExercises, practiceEnds, readEvening, resize, tenMore, tonightOf, type BlockKind, type Evening, type Item } from '../../src/learn/evening';
 import { lessonSteps, partEnds, PART_STEPS, STEP_SECONDS } from '../../src/learn/lesson';
 import { lessonKey, lexemeForCard } from '../../src/learn/planner';
 
@@ -170,6 +170,9 @@ function simulate(nights: number, minutes: number, skip: (day: number) => boolea
             spend(200);
             const u = UNITS.find((x) => x.id === it.unitId)!;
             attempt(`${u.id}/${u.dialogue.id}-role`, [], true);
+          } else if (it.kind === 'play') {
+            spend(200);
+            attempt(`${it.unitId}/${UNITS.find((x) => x.id === it.unitId)!.roleplay.id}`, [], true);
           } else if (it.kind === 'talk') {
             spend(200);
             attempt(`talk/${it.talkId}`, [], true);
@@ -272,6 +275,37 @@ describe('what an evening chooses', () => {
     st.exerciseLastWall[`talk/${TALKS[1]!.id}`] = T0;
     expect(first().kind).toBe('exercise');
   });
+
+  it('the same conversation rests for two weeks; a roleplay of a lesson comes back after that', () => {
+    const st = foldProfile('p', []);
+    const first = () => itemsFor('speak', at(st), { misses: [], minutes: 30 })[0]!;
+    const a1 = TALKS.filter((t) => t.level === 'A1.2');
+    for (const t of a1) st.exerciseLastWall[`talk/${t.id}`] = T0 - 3 * DAY;
+    // Every easy one was had this week: a new one of the next level, not the same again.
+    expect(TALKS.find((t) => t.id === (first() as { talkId: string }).talkId)!.level).toBe('A2.1');
+    st.exerciseLastWall[`u01/${UNITS[0]!.roleplay.id}`] = T0 - 10 * DAY;
+    expect(first().kind).toBe('talk');
+    st.exerciseLastWall[`u01/${UNITS[0]!.roleplay.id}`] = T0 - 15 * DAY;
+    expect(first()).toEqual({ kind: 'play', unitId: 'u01' });
+  });
+
+  it('there is room for new words while the waiting ones fit in the warm up', () => {
+    const st = foldProfile('p', []);
+    const t = at(st);
+    expect(roomForNew({ st, waiting: 35 }, 60)).toBe(1);
+    expect(roomForNew({ st, waiting: 55 }, 60)).toBe(0.5);
+    expect(roomForNew({ st, waiting: 90 }, 60)).toBe(0);
+    expect(roomForNew({ st, waiting: 55 }, 20)).toBe(0);
+    expect(freshFor({ ...t, waiting: 55 }, 60)).toEqual({ fresh: t.fresh.slice(0, 5), phrases: [] });
+    // Left after those five and opened again: that was all for tonight.
+    expect(freshFor({ ...t, waiting: 55, fresh: t.fresh.slice(5) }, 60).fresh).toEqual([]);
+  });
+
+  it('months of evenings keep bringing new words and hardly repeat what there is to say', () => {
+    const { st, log } = simulate(60, 60);
+    for (let n = 0; n < 60; n += 10) expect(log.slice(n, n + 10).reduce((k, r) => k + r.words, 0), `from night ${n + 1}`).toBeGreaterThanOrEqual(35);
+    expect(Object.keys(st.exerciseLastWall).filter((id) => id.includes('/zin-')).length).toBeGreaterThan(300);
+  }, 120_000);
 
   it('de/het, spelling and dictation get no practice of their own', () => {
     const st = foldProfile('p', []);
