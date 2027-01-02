@@ -5,6 +5,7 @@ import type { GrammarTag } from '../../content/taxonomy';
 import { UNITS } from '../../content/load';
 import { checkAnswer, goodEnough, retryHint, type CheckIssue, type Testing } from '../../learn/checker';
 import { orderRule } from '../../learn/orderRule';
+import { wordRule } from '../../learn/wordRule';
 import { verbRule } from '../../learn/verbRule';
 import { answerLine, withoutHints, type SpokenLine } from '../../content/spoken';
 import { playSound, soundsOn } from '../sound';
@@ -108,6 +109,7 @@ export function ExercisePlayer({ exercise: e, grammar, level = 'A2', test = fals
     // The words are right and only the order is not: say which words, and file it under the rule that was broken.
     if (moved) j = { ...j, issues: [{ kind: 'wordOrder', tags: [...new Set([...moved.tags, ...j.issues.flatMap((i) => i.tags).filter((t) => e.tags.includes(t))])], message: moved.why }] };
     if (tried && j.correct) j = { ...j, score: Math.min(j.score, SECOND_TRY_SCORE), title: j.title ?? 'Right, on the second try' };
+    if (typed && !rule && !moved && j.evaluator === 'rule' && j.closest) j = { ...j, issues: j.issues.map((i) => wordRule(i, j.closest!, UNITS)) };
     const outcome: ExerciseOutcome = { score: j.score, correct: j.correct, errorTags: j.correct ? [] : [...new Set(j.issues.flatMap((i) => i.tags.slice(0, 2)))], evaluator: j.evaluator, durationMs: elapsed(started.current), answer: j.closest };
     if (test) report(outcome);
     else {
