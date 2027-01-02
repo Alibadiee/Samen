@@ -68,8 +68,18 @@ export interface ProfileState {
   starred: Record<string, number>;
   /** Words the learner brought in, by id. */
   ownWords: Record<string, Omit<PayloadOf<'ownWord'>, 'on'>>;
+  /** Their note on the fridge, for the partner to read. */
+  note?: FridgeNote;
+  /** The partner's note they gave a heart. */
+  likedNote?: string;
   eventCount: number;
   lastHlc: string | undefined;
+}
+
+export interface FridgeNote {
+  id: string;
+  text: string;
+  wall: number;
 }
 
 /** Reading explanations and moving between tasks, at most this much per lesson: a screen left open is not practice. */
@@ -215,6 +225,13 @@ export function foldProfile(profileId: string, allEvents: SamenEvent[], upToHlc?
         else delete state.ownWords[word.id];
         break;
       }
+      case 'note':
+        if (e.payload.text) state.note = { id: e.id, text: e.payload.text, wall };
+        else delete state.note;
+        break;
+      case 'noteLiked':
+        state.likedNote = e.payload.noteId;
+        break;
       default:
         break;
     }

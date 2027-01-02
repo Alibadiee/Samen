@@ -1,9 +1,9 @@
 import type { Unit } from '../content/schema';
-import { foldProfile, type ProfileState } from '../core/fold';
+import { foldProfile, type FridgeNote, type ProfileState } from '../core/fold';
 import { lessonKey } from '../learn/planner';
 import { PASS_SCORE } from '../learn/readiness';
 
-/** What a partner may see: the shared street, streaks and XP. No answers, mistakes, scores or reports. */
+/** What a partner may see: the shared street, streaks and XP. No answers, mistakes, scores or reports. Their note on the fridge is written to be read. */
 export interface StreetCard {
   v: 1;
   name: string;
@@ -16,6 +16,9 @@ export interface StreetCard {
   days: string[];
   xpByDay: Record<string, number>;
   xpTotal: number;
+  /** What they wrote for the partner, and the partner's note they liked. */
+  note?: FridgeNote;
+  likedNote?: string;
 }
 
 /** Days are kept long enough for any streak shown; daily XP only for the last month. */
@@ -38,6 +41,8 @@ export function streetCard(st: ProfileState): StreetCard {
     days: [...st.practisedDays].sort().slice(-DAYS_KEPT),
     xpByDay: Object.fromEntries(Object.entries(st.xpByDay).sort(([a], [b]) => (a < b ? -1 : 1)).slice(-XP_DAYS_KEPT)),
     xpTotal: st.xpTotal,
+    ...(st.note && { note: st.note }),
+    ...(st.likedNote && { likedNote: st.likedNote }),
   };
 }
 
@@ -55,6 +60,8 @@ export function cardState(profileId: string, card: StreetCard): ProfileState {
     practisedDays: new Set(card.days),
     xpByDay: card.xpByDay,
     xpTotal: card.xpTotal,
+    ...(card.note && { note: card.note }),
+    ...(card.likedNote && { likedNote: card.likedNote }),
   };
 }
 

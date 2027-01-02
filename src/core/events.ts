@@ -126,6 +126,11 @@ export const OwnWordPayload = z.object({
   on: z.boolean(),
 });
 
+/** A few sentences for the partner, on the fridge: the newest one hangs there, an empty one takes it off (added later). */
+export const NotePayload = z.object({ text: z.string().max(280) });
+/** A heart on the partner's note. */
+export const NoteLikedPayload = z.object({ noteId: z.string().min(1).max(80) });
+
 export const RolledBackPayload = z.object({
   /** Events of this profile after this stamp and before the rollback itself are ignored. */
   toHlc: z.string().regex(/^\d{15}:\d{5}:.+$/),
@@ -155,6 +160,8 @@ export const EventSchema = z.discriminatedUnion('type', [
   z.object({ ...envelope, type: z.literal('coopResult'), payload: CoopResultPayload }),
   z.object({ ...envelope, type: z.literal('starred'), payload: StarredPayload }),
   z.object({ ...envelope, type: z.literal('ownWord'), payload: OwnWordPayload }),
+  z.object({ ...envelope, type: z.literal('note'), payload: NotePayload }),
+  z.object({ ...envelope, type: z.literal('noteLiked'), payload: NoteLikedPayload }),
   z.object({ ...envelope, type: z.literal('rolledBack'), payload: RolledBackPayload }),
 ]);
 

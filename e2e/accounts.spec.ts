@@ -151,6 +151,20 @@ test('invite by link, share the street, and play without codes, live and later',
   await expect(a.page.getByText(/Your partner · in Samen now/)).toBeVisible({ timeout: 15_000 });
   await expect(a.page.getByText('In Samen now: you, Negar')).toBeVisible();
   await shot(a.page, 'friends');
+
+  // A note on the fridge reaches her home page, and her heart comes back.
+  await a.page.getByRole('button', { name: 'Tonight' }).click();
+  await a.page.getByLabel('Leave Negar a note in Dutch').fill('Zullen we zaterdag fietsen?');
+  await a.page.getByRole('button', { name: 'Hang it up' }).click();
+  await expect(a.page.getByText('You, today.')).toBeVisible();
+  await n.page.getByRole('button', { name: 'Tonight' }).click();
+  await expect(n.page.getByText('Ali, today')).toBeVisible({ timeout: 25_000 });
+  await n.page.getByRole('button', { name: 'Like it' }).click();
+  await shot(n.page, 'fridge-phone');
+  await expect(a.page.getByText('Negar likes it.', { exact: false })).toBeVisible({ timeout: 25_000 });
+  await shot(a.page, 'fridge');
+  await a.page.getByRole('button', { name: 'Play together' }).click();
+
   await a.page.getByRole('button', { name: 'Play with Negar now' }).click();
   await expect(a.page.getByText(/sees your game when they open Samen/)).toBeVisible();
   // The invitation also reaches her outside the play screen.

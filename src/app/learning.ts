@@ -117,6 +117,17 @@ export class Learning {
     await this.service.store.record((f) => [f.create(profileId, 'starred', { item, on })]);
   }
 
+  /** Hang a note on the fridge for the partner, or take it off with an empty one. */
+  async pinNote(profileId: string, text: string): Promise<void> {
+    await this.service.store.record((f) => [f.create(profileId, 'note', { text: text.trim() })]);
+    this.service.nudge(true);
+  }
+
+  async likeNote(profileId: string, noteId: string): Promise<void> {
+    await this.service.store.record((f) => [f.create(profileId, 'noteLiked', { noteId })]);
+    this.service.nudge(true);
+  }
+
   /** Put in a word from outside the course. */
   async addWord(profileId: string, w: Omit<OwnWord, 'id'>): Promise<string> {
     const id = crypto.randomUUID().slice(0, 13);
