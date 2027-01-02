@@ -3,7 +3,8 @@ import type { SpeechResult } from '../../adapters/speech';
 import type { Exercise, GrammarPoint } from '../../content/schema';
 import type { GrammarTag } from '../../content/taxonomy';
 import { checkAnswer, goodEnough, retryHint, type CheckIssue, type Testing } from '../../learn/checker';
-import { playSound } from '../sound';
+import { answerLine, withoutHints, type SpokenLine } from '../../content/spoken';
+import { playSound, soundsOn } from '../sound';
 import { sameMeaning, wordsOf } from '../../learn/talk';
 import { countAnswer, inRow, restoreRow } from '../streak';
 import { diffWords } from '../../learn/diff';
@@ -208,6 +209,29 @@ export function ExercisePlayer({ exercise: e, grammar, level = 'A2', test = fals
   };
 
   const disabled = judged !== null;
+
+  // The right sentence is heard as soon as it is known. That is when it sticks.
+  const heardAlready: SpokenLine | null = e.kind === 'listenChoose' || e.kind === 'dictation' ? { text: e.audioText } : e.kind === 'minimalPair' ? { text: e.pair[e.say] } : null;
+  const line: SpokenLine | null = !judged || judged.compare || test ? null : heardAlready ?? answerLine(e, judged.closest);
+  const sayIt = !!line && !oneTry && !(heardAlready && judged!.correct) && soundsOn() && !!adapters.tts.recorded?.(line);
+  const [said, setSaid] = useState(false);
+  useEffect(() => {
+    if (!sayIt) return;
+    let on = true;
+    const t = setTimeout(() => {
+      const done = () => on && setSaid(true);
+      void adapters.tts.speak(line!.text, { voice: line!.voice, speaker: line!.speaker }).then(done, done);
+    }, 450);
+    // Some browsers never say that a line has ended.
+    const late = setTimeout(() => setSaid(true), 9000);
+    return () => {
+      on = false;
+      clearTimeout(t);
+      clearTimeout(late);
+      adapters.tts.stop();
+    };
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [sayIt]);
   const onKey = (ev: React.KeyboardEvent) => {
     if (ev.key === 'Enter' && !ev.shiftKey) {
       ev.preventDefault();
@@ -316,7 +340,6 @@ export function ExercisePlayer({ exercise: e, grammar, level = 'A2', test = fals
             </p>
             <p className="small muted">Tap the wrong word if you like, then write the corrected sentence.</p>
             <TypedInput value={text} setValue={setText} className={inputClass} disabled={disabled} onKey={onKey} label="Corrected sentence" />
-            {judged && <p className="small">{e.why}</p>}
           </div>
         );
       case 'multipleChoice':
@@ -466,13 +489,16 @@ export function ExercisePlayer({ exercise: e, grammar, level = 'A2', test = fals
   })();
 
   // Typed sentences are compared word by word; choices and single words show the answer only.
-  const diff = judged && (!judged.correct || judged.issues.length > 0) && judged.closest && typed && answerOf().trim() ? diffWords(answerOf(), judged.closest) : null;
+  const diff = judged && (!judged.correct || judged.issues.length > 0) && judged.closest && typed && answerOf().trim() ? diffWords(withoutHints(answerOf()), withoutHints(judged.closest)) : null;
   // Nothing in common: marking every word says nothing.
   const showDiff = diff && diff.given.length > 1 && diff.given.some((w) => !w.changed);
 
   // The marked words already show what is missing or extra, and an answer that is mostly different needs the model, not a list.
   const wrongWords = diff?.model.filter((w) => w.changed).length ?? 0;
-  const issues = !judged || oneTap ? [] : diff && wrongWords > Math.max(2, diff.model.length / 2) ? [] : showDiff ? judged.issues.filter((x) => !/ is (missing|not needed)\.$/.test(x.message)) : judged.issues;
+  const issues = !judged || oneTap ? [] : diff && wrongWords > Math.max(2, diff.model.length / 2) ? [] : judged.issues.filter((x) => !diff || !/^"[^"]*" (is (missing|not needed)|instead of "[^"]*")\.$/.test(x.message));
+
+  /** What was said, now that it gives nothing away. */
+  const listened = e.kind === 'listenChoose' ? heardAlready : null;
 
   return (
     <div className="card play" onKeyDown={e.kind === 'wordOrder' || e.kind === 'multipleChoice' ? onKey : undefined}>
@@ -512,7 +538,7 @@ export function ExercisePlayer({ exercise: e, grammar, level = 'A2', test = fals
           title={judged.title ?? (judged.correct ? (judged.score < 1 ? 'Almost!' : 'Goed zo!') : 'Not quite.')}
           actions={
             <>
-              {!judged.correct && (
+              {!judged.correct && !oneTap && (
                 <button type="button" className="ghost" onClick={() => setJudged({ ...judged, correct: true, score: 1, issues: [], evaluator: 'self', note: 'Marked right by you.', ...(judged.rowBefore !== undefined && { row: restoreRow(judged.rowBefore) }) })}>
                   I was right
                 </button>
@@ -522,7 +548,7 @@ export function ExercisePlayer({ exercise: e, grammar, level = 'A2', test = fals
                   {asking ? 'Asking Claude…' : 'Ask Claude to mark it'}
                 </button>
               )}
-              <Continue auto={judged.correct && judged.score === 1 && judged.evaluator !== 'self' && !judged.note} onPress={cont} />
+              <Continue auto={judged.correct && judged.score === 1 && judged.evaluator !== 'self' && !judged.note} hold={sayIt && !said} onPress={cont} />
             </>
           }
         >
@@ -534,10 +560,15 @@ export function ExercisePlayer({ exercise: e, grammar, level = 'A2', test = fals
           )}
           {(!judged.correct || judged.issues.length > 0) && judged.closest && (
             <p className="diff">
-              Answer: <strong>{showDiff ? <Marked words={diff.model} as="model" /> : judged.closest}</strong>
+              {line && !heardAlready && <Listen {...line} />} Answer: <strong>{showDiff ? <Marked words={diff.model} as="model" /> : withoutHints(judged.closest)}</strong>
             </p>
           )}
-          <IssueList issues={issues} />
+          {e.kind === 'errorSpot' ? !judged.correct && <p>{e.why}</p> : <IssueList issues={issues} />}
+          {listened && (
+            <p>
+              <Listen {...listened} /> <Dutch text={listened.text} />
+            </p>
+          )}
         </Dock>
       ) : (
         e.kind !== 'shadowing' && (test || !oneTap) && (

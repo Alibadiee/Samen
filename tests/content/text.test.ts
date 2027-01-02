@@ -1,3 +1,5 @@
+import { UNITS } from '../../src/content/load';
+import { answerLine, answerLines } from '../../src/content/spoken';
 import { matchAnswer, normalizeAnswer, tokenize } from '../../src/content/text';
 
 describe('answer matching', () => {
@@ -26,5 +28,18 @@ describe('answer matching', () => {
 
   it('tokenizes Dutch words with apostrophes', () => {
     expect(tokenize("Hij pakt z'n tas en auto's.")).toEqual(['hij', 'pakt', "z'n", 'tas', 'en', "auto's"]);
+  });
+});
+
+describe('the sentence of a right answer', () => {
+  it('is whole, without gaps or hints for the learner', () => {
+    const lines = UNITS.flatMap(answerLines);
+    expect(lines.length).toBeGreaterThan(1500);
+    expect(lines.filter((l) => !l.text || /_|[()…/]/.test(l.text)).map((l) => l.text)).toEqual([]);
+  });
+
+  it('a question about two words is not one sentence', () => {
+    const e = UNITS.flatMap((u) => u.exercises).find((x) => x.kind === 'conjugate' && x.sentence?.split('___').length === 3)!;
+    expect(answerLine(e)).toBeNull();
   });
 });

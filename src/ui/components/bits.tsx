@@ -28,11 +28,11 @@ export function XpBurst({ amount, onDone }: { amount: number; onDone: () => void
 export const CardVoice = createContext<'female' | 'male' | undefined>(undefined);
 
 /** A small round button that says a line, for places with several of them. */
-export function Listen({ text }: { text: string }) {
+export function Listen({ text, voice: own, speaker }: { text: string; voice?: 'female' | 'male'; speaker?: string }) {
   const { adapters } = useApp();
   const voice = useContext(CardVoice);
   return (
-    <button type="button" className="listen" aria-label={`Listen: ${text}`} onClick={() => void adapters.tts.speak(text, { voice }).catch(() => {})}>
+    <button type="button" className="listen" aria-label={`Listen: ${text}`} onClick={() => void adapters.tts.speak(text, { voice: own ?? voice, speaker }).catch(() => {})}>
       <SoundIcon />
     </button>
   );

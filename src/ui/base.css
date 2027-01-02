@@ -493,6 +493,11 @@ input.answer.bad { border-color: var(--bad); background: var(--bad-soft); }
 .match { display: grid; grid-template-columns: 1fr 1fr; gap: 0.8rem; }
 .match-col { display: grid; gap: 0.6rem; grid-auto-rows: 1fr; }
 .match .option { min-height: 3.4rem; text-align: center; }
+@media (max-width: 560px) {
+  .match { gap: 0.6rem; }
+  .match-col { gap: 0.5rem; }
+  .match .option { min-height: 3rem; padding: 0.4rem 0.5rem; }
+}
 .match .gone { opacity: 0; transition: opacity 0.35s 0.15s; }
 .match .bad { animation: shake 0.3s; }
 @keyframes shake { 25% { transform: translateX(-5px); } 75% { transform: translateX(5px); } }
@@ -607,10 +612,19 @@ td, th { padding: 0.4rem 0.5rem; border-bottom: 1px solid var(--line); text-alig
 @keyframes spark { from { opacity: 1; transform: translateY(-2rem) scaleY(0.4); } to { opacity: 0; transform: translateY(-8rem); } }
 .flyover { position: fixed; top: 16vh; left: -9rem; width: 8rem; animation: flyover 1.2s linear; }
 @keyframes flyover { to { transform: translate(calc(100vw + 18rem), -8vh); } }
+/* Beside the answers where there is room, never on them. */
+@media (min-width: 1100px) {
+  .coach { right: -14rem; width: 12rem; flex-direction: column; align-items: center; }
+  .coach .teacher-says { margin: 0; }
+  .coach .teacher-says::after { right: 50%; bottom: -8px; border-width: 0 2px 2px 0; transform: translateX(50%) rotate(45deg); }
+}
+/* On a phone they stand in the bar itself, next to the marking. */
 @media (max-width: 700px) {
-  .coach { gap: 0.6rem; }
-  .coach-who { width: 6.6rem; }
-  .coach .teacher-says { margin-top: 0; padding: 0.35rem 0.7rem; }
+  .coach { z-index: 2; bottom: calc(5.1rem + env(safe-area-inset-bottom)); }
+  .coach-who { width: 5rem; }
+  .coach:not(.party) .teacher-says { display: none; }
+  .coach.party .teacher-says { margin-top: -1.5rem; padding: 0.35rem 0.7rem; }
+  .coach + .dock:not(.warn) .dock-said { padding-right: 5.5rem; }
 }
 /* No room between the answers and the bar. */
 @media (max-height: 560px) { .coach { display: none; } }

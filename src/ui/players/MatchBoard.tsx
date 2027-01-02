@@ -2,7 +2,6 @@ import { useEffect, useRef, useState } from 'react';
 import type { LexemeEntry } from '../../content/schema';
 import { lemmaLabel } from '../../content/spoken';
 import { seededShuffle } from '../../learn/coop';
-import { Dock } from '../components/Dock';
 import { Lemma } from '../components/Lemma';
 import { Pic } from '../components/Pic';
 import { useApp } from '../context';
@@ -68,12 +67,12 @@ export function MatchBoard({ title, words, onPair, onDone }: { title: string; wo
     <div className="card play">
       <div className="play-body stack">
         <h2>{title}</h2>
+        <p className="small muted">Pick a Dutch word, then its meaning.</p>
         <div className="match">
           {column('nl')}
           {column('en')}
         </div>
       </div>
-      <Dock actions={<span className="small muted">Pick a Dutch word, then its meaning.</span>} />
     </div>
   );
 }
