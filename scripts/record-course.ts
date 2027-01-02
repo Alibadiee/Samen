@@ -5,7 +5,7 @@
  *   npm run audio:record -- --dry-run            what is still to be made, and what it costs (no key needed)
  *   npm run audio:record -- --samples            the same lines in the most used Dutch voices, in both models (audio-samples/)
  *   npm run audio:record -- --max-dollars 5      record until this much is spent, from the first unit on
- *   npm run audio:record -- --parts u01,u02      only these units (also: phrases, stories, roles, models)
+ *   npm run audio:record -- --parts u01,u02      only these units (also: phrases, stories, roles, models, en-words, en-lines)
  *   npm run audio:record                         record everything that is missing, then drop recordings no longer used
  *
  * Add `--model turbo` for the cheaper model. The key comes from ELEVENLABS_API_KEY. Leave it unset when a network secret
@@ -16,7 +16,7 @@ import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { PHRASES } from '../src/content/phrases';
 import type { Unit } from '../src/content/schema';
-import { answerLines, cardLines, castVoice, modelLines, recordingId, spokenLines, VOICES, type SpokenLine } from '../src/content/spoken';
+import { aloud, answerLines, cardLines, castVoice, DRILL_CUES, englishLine, ENGLISH_VOICE, modelLines, recordingId, spokenLines, VOICES, type SpokenLine } from '../src/content/spoken';
 import { STORIES, storyLines } from '../src/content/stories';
 import { TALKS, talkLines } from '../src/content/talks';
 import { CHAPTERS, chapterLines } from '../src/content/book';
@@ -51,7 +51,7 @@ interface Job {
 /** The everyday phrases, the stories and then unit by unit, so a small budget makes the first lessons complete. */
 function collect(units: Unit[]): Job[] {
   const jobs = new Map<string, Job>();
-  const parts: [string, SpokenLine[]][] = [['phrases', PHRASES.flatMap(cardLines)], ['stories', STORIES.flatMap(storyLines)], ['together', togetherLines()], ['talks', TALKS.flatMap(talkLines)], ['book', CHAPTERS.flatMap(chapterLines)], ['gym', LADDERS.flatMap(ladderLines)], ['real', REAL.flatMap(realLines)], ['answers', units.flatMap(answerLines)], ['roles', units.flatMap(roleLines)], ['models', units.flatMap(modelLines)], ...units.map((u): [string, SpokenLine[]] => [u.id, spokenLines(u)])];
+  const parts: [string, SpokenLine[]][] = [['phrases', PHRASES.flatMap(cardLines)], ['stories', STORIES.flatMap(storyLines)], ['together', togetherLines()], ['talks', TALKS.flatMap(talkLines)], ['book', CHAPTERS.flatMap(chapterLines)], ['gym', LADDERS.flatMap(ladderLines)], ['real', REAL.flatMap(realLines)], ['answers', units.flatMap(answerLines)], ['roles', units.flatMap(roleLines)], ['models', units.flatMap(modelLines)], ['en-words', [...Object.values(DRILL_CUES), ...[...PHRASES, ...units.flatMap((u) => u.lexicon)].map((l) => aloud(l.en))].map(englishLine)], ['en-lines', [...units.slice(0, 2).flatMap((u) => u.lexicon), ...PHRASES, ...units.slice(2).flatMap((u) => u.lexicon)].map((l) => englishLine(aloud(l.example.en)))], ...units.map((u): [string, SpokenLine[]] => [u.id, spokenLines(u)])];
   for (const [part, lines] of parts)
     for (const l of lines) {
       const id = recordingId(l);
@@ -122,7 +122,7 @@ async function main() {
     Array.from({ length: 3 }, async () => {
       for (let j = todo.shift(); j && !failure; j = todo.shift()) {
         try {
-          const audio = gainMp3(await eleven.synthesize(j.text, j.voice, model), LEVEL[j.voice] ?? 0);
+          const audio = gainMp3(await eleven.synthesize(j.text, j.voice, model, j.voice === ENGLISH_VOICE ? 'en' : 'nl'), LEVEL[j.voice] ?? 0);
           mkdirSync(dirname(fileOf(j.id)), { recursive: true });
           // Written under another name first, so a stopped run never leaves half a recording.
           writeFileSync(`${fileOf(j.id)}.part`, audio);

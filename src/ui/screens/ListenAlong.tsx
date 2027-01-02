@@ -1,11 +1,12 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { BOOK } from '../../content/book';
-import { canSayEnglish, sayEnglish } from '../../adapters/english';
+import { canSayEnglish, sayMeaning } from '../../adapters/english';
 import { beatsOf, bookTape, chaptersRead, LISTEN_MINUTES, makeTape, trackMs, type Beat, type Track } from '../../learn/listen';
 import { ProgressBar } from '../components/bits';
 import { Lemma } from '../components/Lemma';
 import { Pic } from '../components/Pic';
 import { useApp } from '../context';
+import { DrillPlayer, type DrillMode } from '../players/DrillPlayer';
 import { HearNow, type Said } from '../players/HearNow';
 import { PocketAudio, PocketPlayer } from '../players/PocketPlayer';
 import { playSound } from '../sound';
@@ -19,7 +20,9 @@ const wait = (ms: number, signal: AbortSignal) =>
   });
 
 /** Luister mee: words and conversations for the ears, without reading or pressing anything. */
-export function ListenAlong({ onlyBook = false }: { onlyBook?: boolean }) {
+export function ListenAlong({ onlyBook = false, mode }: { onlyBook?: boolean; /** Straight to the gym or the car. */ mode?: DrillMode }) {
+  const [drill, setDrill] = useState<DrillMode | null>(mode ?? null);
+  const [lastDrill, setLastDrill] = useState<DrillMode | null>(null);
   const { adapters, learning, profileId, go } = useApp();
   const tts = adapters.tts;
   const tonight = useLive(() => learning.tonight(profileId), [profileId]);
@@ -107,7 +110,7 @@ export function ListenAlong({ onlyBook = false }: { onlyBook?: boolean }) {
         if ('say' in b) setSaid(b);
         if ('shows' in b) setAnswered(true);
         if ('pause' in b) await wait(slow ? b.pause * 1.25 : b.pause, signal);
-        else if (b.say === 'en') await sayEnglish(b.text, signal);
+        else if (b.say === 'en') await sayMeaning(tts, b.text, signal);
         else {
           try {
             // Some browsers never say that a line has ended.
@@ -128,8 +131,16 @@ export function ListenAlong({ onlyBook = false }: { onlyBook?: boolean }) {
     finish(tracks, tracks.length);
   };
 
+  const startDrill = (m: DrillMode) => {
+    PocketAudio.arm(tts);
+    setOver(null);
+    setLastDrill(m);
+    setDrill(m);
+  };
+
   const begin = () => {
     if (!tonight) return;
+    setLastDrill(null);
     setProblem(null);
     setOver(null);
     total.current = 0;
@@ -194,6 +205,21 @@ export function ListenAlong({ onlyBook = false }: { onlyBook?: boolean }) {
   const read = chaptersRead(tonight.st).length;
   const withEnglish = english && !pocket;
 
+  if (drill)
+    return (
+      <DrillPlayer
+        mode={drill}
+        tonight={tonight}
+        onEnd={(ms, words) => {
+          setDrill(null);
+          setLastDrill(drill);
+          if (ms < 30_000) return go({ name: 'home' });
+          playSound('done');
+          setOver({ minutes: Math.max(1, Math.round(ms / 60_000)), words });
+        }}
+      />
+    );
+
   if (over)
     return (
       <section className="finish">
@@ -207,8 +233,8 @@ export function ListenAlong({ onlyBook = false }: { onlyBook?: boolean }) {
           <button type="button" className="primary big" autoFocus onClick={() => go({ name: 'home' })}>
             Done
           </button>
-          <button type="button" className="big" onClick={begin}>
-            {minutes} more minutes
+          <button type="button" className="big" onClick={() => (lastDrill ? startDrill(lastDrill) : begin())}>
+            {lastDrill ? 'Go on' : `${minutes} more minutes`}
           </button>
         </div>
         {over.words.length > 0 && (
@@ -229,10 +255,28 @@ export function ListenAlong({ onlyBook = false }: { onlyBook?: boolean }) {
   if (!tape)
     return (
       <section className="stack listen-along">
-        <h1>
-          <span lang="nl">Luister mee</span>
-        </h1>
-        <p className="lead">Dutch for your ears, while you cook, walk or sit on the train. Press start once and put your phone down.</p>
+        <h1>Hands free</h1>
+        {!onlyBook && (
+          <>
+            <p className="lead">One press, and Samen does the rest. It says every word, its meaning and a sentence, waits for you to say it, and repeats until you stop it.</p>
+            <div className="start">
+              <button type="button" className="way mode" onClick={() => startDrill('gym')}>
+                <GymIcon />
+                <strong>Gym</strong>
+                <span>Four words at a time, in three rounds. A big picture to glance at between sets.</span>
+              </button>
+              <button type="button" className="way mode" onClick={() => startDrill('drive')}>
+                <CarIcon />
+                <strong>Driving</strong>
+                <span>All by ear, with a conversation in between. Start it before you drive off; you never need to look.</span>
+              </button>
+            </div>
+            <h2>
+              Cooking, walking, on the train: <span lang="nl">Luister mee</span>
+            </h2>
+            <p>For as many minutes as you choose, with whole conversations to follow.</p>
+          </>
+        )}
         {read > 0 && (
           <div className="row" role="group" aria-label="What to listen to">
             <button type="button" className="chip" aria-pressed={!book} onClick={() => setBook(false)}>
@@ -342,3 +386,16 @@ export function ListenAlong({ onlyBook = false }: { onlyBook?: boolean }) {
     </section>
   );
 }
+
+export const GymIcon = () => (
+  <svg viewBox="0 0 48 32" aria-hidden="true" className="mode-icon">
+    <path d="M4 12v8M10 6v20M10 16h28M38 6v20M44 12v8" />
+  </svg>
+);
+export const CarIcon = () => (
+  <svg viewBox="0 0 48 32" aria-hidden="true" className="mode-icon">
+    <path d="M5 23v-6l5-2 5-8h17l6 8 5 2v6h-4M12 23h21M10 15h28" />
+    <circle cx="12" cy="24" r="3.5" />
+    <circle cx="36" cy="24" r="3.5" />
+  </svg>
+);

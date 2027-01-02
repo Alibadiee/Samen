@@ -34,12 +34,12 @@ import { Words } from './screens/Words';
 import { withMouths } from './cast/live';
 import { ServiceContext, useLive } from './useService';
 
-const NAV: { route: Route; label: string; /** On a phone, where five have to fit. */ short?: string }[] = [
-  { route: { name: 'home' }, label: 'Tonight' },
-  { route: { name: 'units' }, label: 'Our street', short: 'Street' },
-  { route: { name: 'words' }, label: 'Words' },
-  { route: { name: 'coop' }, label: 'Play together', short: 'Play' },
-  { route: { name: 'report' }, label: 'Progress' },
+const NAV: { route: Route; label: string; /** On a phone, where five have to fit. */ short?: string; /** Its picture, drawn in lines on 24 by 24. */ icon: string }[] = [
+  { route: { name: 'home' }, label: 'Tonight', icon: 'M20 14.5A8.5 8.5 0 0 1 9.5 4 8.5 8.5 0 1 0 20 14.5ZM16 4v4M14 6h4' },
+  { route: { name: 'units' }, label: 'Lessons', icon: 'M4 21V10l5-5 5 5v11M14 12l3-3 3 3v9M2 21h20M8 21v-5h2v5M8 12h2' },
+  { route: { name: 'words' }, label: 'Words', icon: 'M8 3h11a1 1 0 0 1 1 1v13M4 7h11a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V8a1 1 0 0 1 1-1ZM7 17l2.5-6 2.5 6M8 15h3' },
+  { route: { name: 'coop' }, label: 'Play together', short: 'Together', icon: 'M9 11a3.5 3.5 0 1 0 0-7 3.5 3.5 0 0 0 0 7ZM2.5 20a6.5 6.5 0 0 1 13 0M16 4.5a3.5 3.5 0 0 1 0 6.4M18 14a6.5 6.5 0 0 1 3.5 6' },
+  { route: { name: 'report' }, label: 'Progress', icon: 'M4 20V13M10 20V9M16 20V5M22 20H2' },
 ];
 
 /** Screens reached from the nav stay highlighted while you are inside them. */
@@ -102,7 +102,7 @@ function Screen({ route, signedIn }: { route: Route; signedIn: boolean }) {
     case 'sounds':
       return <Sounds key={route.id} id={route.id} />;
     case 'listen':
-      return <ListenAlong key={String(!!route.book)} onlyBook={route.book} />;
+      return <ListenAlong key={`${!!route.book}${route.mode ?? ''}`} onlyBook={route.book} mode={route.mode} />;
     case 'settings':
       return <Settings />;
   }
@@ -174,6 +174,9 @@ export function Shell({ service, profileId, storage, welcome, onSwitch, onSignIn
           <div className="tabs">
             {NAV.map((n) => (
               <button key={n.route.name} type="button" aria-label={n.label} aria-current={section === n.route.name ? 'page' : undefined} onClick={() => go(n.route)}>
+                <svg viewBox="0 0 24 24" aria-hidden="true" className="tab-icon">
+                  <path d={n.icon} />
+                </svg>
                 <span className={n.short ? 'long' : undefined}>{n.label}</span>
                 {n.short && <span className="short">{n.short}</span>}
               </button>

@@ -51,11 +51,11 @@ export class ElevenLabs {
     }
   }
 
-  async synthesize(text: string, voiceId: string, model: Model = 'v4'): Promise<Buffer> {
+  async synthesize(text: string, voiceId: string, model: Model = 'v4', language: 'nl' | 'en' = 'nl'): Promise<Buffer> {
     const res = await this.call(`/text-to-speech/${encodeURIComponent(voiceId)}?output_format=mp3_44100_64`, {
       text,
       model_id: MODELS[model].id,
-      language_code: 'nl',
+      language_code: language,
     });
     const audio = Buffer.from(await res.arrayBuffer());
     if (audio.length < 500) throw new Error(`ElevenLabs returned an empty recording for "${text.slice(0, 60)}"`);

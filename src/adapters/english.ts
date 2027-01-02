@@ -1,5 +1,8 @@
 /** The English side of listening along, in the device's own English voice. The Dutch voices are in speech.ts. */
 
+import { englishLine } from '../content/spoken';
+import type { TtsAdapter } from './speech';
+
 const synth = () => (typeof speechSynthesis === 'undefined' ? undefined : speechSynthesis);
 
 function englishVoice(): SpeechSynthesisVoice | undefined {
@@ -9,6 +12,16 @@ function englishVoice(): SpeechSynthesisVoice | undefined {
 }
 
 export const canSayEnglish = () => !!englishVoice();
+
+/** Says a line in English: the recording where there is one, otherwise the device. */
+export async function sayMeaning(tts: TtsAdapter, text: string, signal: AbortSignal): Promise<void> {
+  const line = englishLine(text);
+  if (!tts.recorded?.(line)) return sayEnglish(text, signal);
+  const stop = () => tts.stop();
+  signal.addEventListener('abort', stop, { once: true });
+  await tts.speak(text, line).catch(() => undefined);
+  signal.removeEventListener('abort', stop);
+}
 
 /** Says a line in English. Never fails: without a voice, or when stopped, it is simply over. */
 export function sayEnglish(text: string, signal: AbortSignal): Promise<void> {

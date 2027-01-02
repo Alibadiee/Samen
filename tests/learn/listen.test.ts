@@ -3,7 +3,8 @@ import { CHAPTERS } from '../../src/content/book';
 import { UNITS } from '../../src/content/load';
 import { foldProfile, type ProfileState } from '../../src/core/fold';
 import { chapterKey } from '../../src/learn/chapters';
-import { aloud, beatsOf, bookTape, GROUP, makeTape, trackMs, wordsToHear, type Track } from '../../src/learn/listen';
+import { aloud, lemmaLabel } from '../../src/content/spoken';
+import { beatsOf, bookTape, DRILL, drillTape, GROUP, makeTape, trackMs, wordsToHear, type Track } from '../../src/learn/listen';
 import { cardStates } from '../../src/learn/srs';
 
 const NOW = Date.UTC(2027, 0, 20, 19);
@@ -82,7 +83,43 @@ describe('listening along', () => {
     }
   });
 
+  describe('a drill for the gym and the car', () => {
+    const drill = (words: number, nth: number, talk = false) => {
+      const st = learner(words);
+      return drillTape({ units: UNITS, st, cards: cardStates(st.reviewsByCard, st.settings.targetRetention, NOW), dayStart, seed: 'a', nth, talk });
+    };
+    const ids = (tape: Track[], round: string) => tape.flatMap((t) => (t.kind === 'word' && t.round === round ? [t.id] : []));
+
+    it('takes four words through three rounds, and brings the last four back', () => {
+      const first = drill(12, 0);
+      expect(first).toHaveLength(3 * DRILL);
+      for (const r of ['say', 'line']) expect(ids(first, r).sort()).toEqual(ids(first, 'word').sort());
+      const second = drill(12, 1);
+      expect(ids(second, 'say').slice(DRILL).sort()).toEqual(ids(first, 'word').sort());
+      expect(ids(second, 'word').some((id) => ids(first, 'word').includes(id))).toBe(false);
+    });
+
+    it('never ends, also for someone who has met no words, and has a picture for most', () => {
+      for (const words of [0, 12]) for (const nth of [0, 3, 500]) expect(drill(words, nth).length).toBeGreaterThanOrEqual(3);
+      const pics = drill(0, 0).filter((t) => t.kind === 'word' && t.round === 'word' && t.l.pos !== 'phrase');
+      expect(pics).toHaveLength(DRILL - 1);
+    });
+
+    it('says everything that is on the screen, and adds a conversation in the car', () => {
+      const tape = drill(12, 0, true);
+      expect(tape.at(-1)!.kind).toBe('talk');
+      for (const t of tape) {
+        if (t.kind !== 'word') continue;
+        const said = beatsOf(t, true).flatMap((b) => ('say' in b ? [b.text] : []));
+        const text = t.round === 'line' ? t.l.example : { nl: lemmaLabel(t.l), en: t.l.en };
+        expect(said).toContain(aloud(text.en));
+        expect(said.filter((s) => s === text.nl).length).toBeGreaterThanOrEqual(2);
+      }
+    });
+  });
+
   it('English is read without brackets and slashes', () => {
     expect(aloud('(male) neighbour; man')).toBe('male neighbour, man');
+    expect(aloud('to deal, to cope + met')).toBe('to deal, to cope');
   });
 });

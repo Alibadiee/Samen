@@ -11,7 +11,7 @@ test('listening with the screen off is one long recording that plays, pauses and
   });
   const now = () => page.evaluate(() => { const { currentTime, duration, paused } = (window as unknown as { pocket: HTMLAudioElement }).pocket; return { currentTime, duration, paused }; });
   await addLearner(page, 'Negar');
-  await page.getByRole('button', { name: 'Start listening' }).click();
+  await page.getByRole('button', { name: 'More', exact: true }).click();
   await page.getByRole('button', { name: '5 min', exact: true }).click();
   await page.getByRole('button', { name: 'Screen off' }).click();
   await page.getByRole('button', { name: 'Start listening' }).click();

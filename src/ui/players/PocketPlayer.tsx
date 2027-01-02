@@ -1,6 +1,7 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
+import type { TtsAdapter } from '../../adapters/speech';
 import { framesOf, silence } from '../../adapters/joinMp3';
-import { beatsOf, cueAt, type Beat, type Cue, type Track } from '../../learn/listen';
+import { beatsOf, cueAt, type Cue, type Track } from '../../learn/listen';
 import { ProgressBar } from '../components/bits';
 import { useApp } from '../context';
 import { HearNow, type Said } from './HearNow';
@@ -15,6 +16,16 @@ export class PocketAudio {
   private readonly el = new Audio(URL.createObjectURL(asFile([silence(100).bytes])));
   constructor() {
     void this.el.play().catch(() => {});
+  }
+  /** Made by a press on another screen, for the one that it opens. */
+  private static ready: PocketAudio | null = null;
+  static arm(tts: TtsAdapter) {
+    if (tts.clip) PocketAudio.ready = new PocketAudio();
+  }
+  static take() {
+    const a = PocketAudio.ready ?? new PocketAudio();
+    PocketAudio.ready = null;
+    return a;
   }
   get now() {
     return this.el.currentTime;
@@ -57,15 +68,15 @@ export class PocketAudio {
 
 const SLOW = 0.8;
 
-interface Tape {
+export interface Tape {
   file: Blob;
   cues: Cue[];
   seconds: number;
 }
 
 /** The whole tape as one recording. Lines without a recording are left out; null when nothing could be fetched. */
-async function record(tape: Track[], clip: (line: Extract<Beat, { say: unknown }>) => Promise<Blob | null>, signal: AbortSignal): Promise<Tape | null> {
-  const beats = tape.flatMap((t, track) => beatsOf(t, false).map((beat) => ({ track, beat })));
+export async function record(tape: Track[], clip: (line: Said) => Promise<Blob | null>, signal: AbortSignal, english: (t: Track) => boolean = () => false): Promise<Tape | null> {
+  const beats = tape.flatMap((t, track) => beatsOf(t, english(t)).map((beat) => ({ track, beat })));
   const sound: ({ bytes: Uint8Array<ArrayBuffer>; seconds: number } | null)[] = Array.from({ length: beats.length }, () => null);
   let next = 0;
   await Promise.all(

@@ -104,7 +104,7 @@ export function Finish({ unitId, lessonId, score, xp, passedUnit, newlyLit = fal
         {!onCarryOn && (
           <>
             <button type="button" className="big" onClick={() => go({ name: 'units' })}>
-              See our street
+              See the lessons
             </button>
             <button type="button" className="ghost" onClick={() => go({ name: 'home' })}>
               Done for tonight

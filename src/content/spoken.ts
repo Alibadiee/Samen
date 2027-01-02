@@ -23,8 +23,19 @@ export const VOICES = {
   Marceles: 'fzC7H9Y1bPn3gzVLtghe',
 };
 
+/** Who says the English while the hands are busy: Sarah, a British voice from the same library. */
+export const ENGLISH_VOICE = '5TRppDPuxBF23owe37hG';
+const ENGLISH = 'English';
+/** An English line, to be heard instead of read. */
+export const englishLine = (text: string): SpokenLine => ({ text, speaker: ENGLISH });
+
+/** English as it is said: "(male) neighbour; man" has no brackets or semicolons aloud, and "to deal + met" no grammar. */
+export const aloud = (en: string) => en.replace(/\s*\+ .*$/, '').replace(/[()“”]/g, '').replace(/\s*[;/]\s*/g, ', ').trim();
+/** Said before a round of a drill, so nobody has to look. */
+export const DRILL_CUES = { say: 'Now you. Say it in Dutch.', line: 'Now in a sentence.', again: 'These once more.' };
+
 /** The main characters keep one voice through the whole course. */
-const CAST: Record<string, string> = { Negar: VOICES.Melanie, Marieke: VOICES.Emma, Ali: VOICES.Thomas, Daan: VOICES.Ido };
+const CAST: Record<string, string> = { Negar: VOICES.Melanie, Marieke: VOICES.Emma, Ali: VOICES.Thomas, Daan: VOICES.Ido, [ENGLISH]: ENGLISH_VOICE };
 /** Everyone else in a conversation, in voices that no main character has. */
 const GUESTS = { female: [VOICES.Lotte], male: [VOICES.Arjen, VOICES.Marceles] };
 

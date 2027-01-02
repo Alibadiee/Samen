@@ -53,9 +53,12 @@ export function Street() {
 
   return (
     <section className="stack wide">
-      <h1>Our street</h1>
+      <h1>Lessons</h1>
       <p className="lead">
-        {finished ? `${plural(finished, 'house')} of ${mine.length} finished.` : `${mine.length} houses to build together.`} Each lesson lights a window (70% or more lights it fully), the seventh opens the door, and the unit test lights the lantern in the gable.
+        The whole course, from your first hello to B1. Each house is a unit of seven lessons and a test. Press a house to see its lessons.
+      </p>
+      <p className="small muted">
+        {finished ? `${plural(finished, 'house')} of ${mine.length} finished. ` : ''}A lesson lights a window (fully from 70%), the seventh opens the door, and the test lights the lantern in the gable.
         {partner && ' Flower boxes appear when you have both finished a house.'}
       </p>
       {places.map((p) => {
