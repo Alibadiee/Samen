@@ -3,7 +3,7 @@ import { UNITS } from '../../src/content/load';
 import { PHRASE_UNIT, PHRASES } from '../../src/content/phrases';
 import { foldProfile } from '../../src/core/fold';
 import { grownTonight } from '../../src/learn/evening';
-import { alike, choiceFor, gapSentences } from '../../src/learn/forms';
+import { alike, choiceFor, gapSentences, mixUps } from '../../src/learn/forms';
 
 const words = UNITS.flatMap((u) => u.lexicon.map((l) => ({ u, l })));
 const word = (id: string) => words.find(({ l }) => l.id === id)!;
@@ -59,4 +59,12 @@ describe('words that got stronger', () => {
     st.reviewsByCard['w:u01:l-baan:r'] = [log(0)];
     expect(grownTonight({ st, now, dayStart })).toEqual([{ id: 'w:u01:l-naam', to: 'known' }]);
   });
+});
+
+it('words that are easily taken for each other', () => {
+  const all = UNITS.flatMap((u) => u.lexicon);
+  const of = (lemma: string) => mixUps(all, all.find((l) => l.lemma === lemma)!).map((l) => l.lemma);
+  expect(of('kopen')).toContain('koken');
+  expect(of('naam')).not.toContain('naam');
+  for (const l of all) expect(mixUps(all, l).length).toBeLessThanOrEqual(2);
 });

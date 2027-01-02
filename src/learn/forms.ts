@@ -1,5 +1,6 @@
 import { PHRASE_UNIT, PHRASES } from '../content/phrases';
 import type { LexemeEntry, Unit } from '../content/schema';
+import { levenshtein } from './checker';
 import { seededShuffle } from './coop';
 import { parseCardId } from './srs';
 
@@ -39,6 +40,19 @@ export function alike(a: LexemeEntry, b: LexemeEntry): boolean {
   const of = meanings(a);
   // The note can be what tells two words apart: a male and a female neighbour.
   return meanings(b).some((m) => of.some((x) => x.of === m.of && (!x.note || !m.note || x.note === m.note)));
+}
+
+/** Words the learner has met that look or sound almost the same: kopen, koken and lopen. Two at most. */
+export function mixUps(met: readonly LexemeEntry[], l: LexemeEntry): LexemeEntry[] {
+  const size = l.lemma.length;
+  if (size < 4 || l.lemma.includes(' ')) return [];
+  return met
+    .filter((x) => x.lemma !== l.lemma && x.lemma.length >= 4 && Math.abs(x.lemma.length - size) <= 2 && !x.lemma.includes(' '))
+    .map((x) => ({ x, d: levenshtein(x.lemma.toLowerCase(), l.lemma.toLowerCase()) }))
+    .filter(({ d }) => d <= (size >= 8 ? 2 : 1))
+    .sort((a, b) => a.d - b.d || (a.x.id < b.x.id ? -1 : 1))
+    .slice(0, 2)
+    .map(({ x }) => x);
 }
 
 const WORD = /[\p{L}\p{N}'’-]/u;

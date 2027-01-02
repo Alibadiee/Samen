@@ -151,7 +151,9 @@ function simulate(nights: number, minutes: number, skip: (day: number) => boolea
         const items: Item[] = itemsFor(kind, tonight(), e);
         for (const it of items) {
           if (mustLeave(e, 'task')) break;
-          if (it.kind === 'card') {
+          if (it.kind === 'deck' && it.trouble) {
+            spend(CARD_SECONDS * it.words.length);
+          } else if (it.kind === 'card') {
             spend(11);
             review(it.cardId, random() < 0.88);
           } else if (it.kind === 'deck') {
@@ -287,6 +289,26 @@ describe('what an evening chooses', () => {
     expect(first().kind).toBe('talk');
     st.exerciseLastWall[`u01/${UNITS[0]!.roleplay.id}`] = T0 - 15 * DAY;
     expect(first()).toEqual({ kind: 'play', unitId: 'u01' });
+  });
+
+  it('a word forgotten six times gets help in the evening, a few at a time, until it is known again', () => {
+    const st = foldProfile('p', []);
+    const words = UNITS[0]!.lexicon.filter((l) => l.pos === 'noun').slice(0, 5).map((l) => `w:u01:${l.id}`);
+    for (const id of words) st.reviewsByCard[`${id}:r`] = [{ rating: 3, wall: T0 - 23 * DAY, durationMs: 1, eventId: `${id}-` }, ...[20, 17, 14, 11, 8, 5].flatMap((ago) => [3, 1].map((rating, i) => ({ rating: rating as 1 | 3, wall: T0 - (ago + 1 - i) * DAY, durationMs: 1, eventId: `${id}${ago}${i}` })))];
+    const t = at(st);
+    expect(t.slipping).toHaveLength(5);
+    expect(t.due.filter((c) => c.endsWith(':r'))).toEqual([]);
+    const items = itemsFor('words', t, { misses: [], minutes: 60 });
+    expect(items[0]).toEqual({ kind: 'deck', words: t.slipping.slice(0, 3), trouble: true });
+    expect(items.slice(1, 4).map((i) => i.kind)).toContain('exercise');
+    // Some minutes and the new words later they are asked, without anything to choose from.
+    const asked = items.flatMap((i, k) => (i.kind === 'card' && i.trouble ? [k] : []));
+    expect(asked).toHaveLength(3);
+    expect(asked[0]!).toBeGreaterThan(items.findIndex((i) => i.kind === 'deck' && !i.trouble));
+    expect(itemsFor('words', t, { misses: [], minutes: 10 })[0]).toMatchObject({ words: [t.slipping[0]] });
+    // Asked tonight: it has had its turn.
+    st.reviewsByCard[`${t.slipping[0]}:r`]!.push({ rating: 1, wall: T0 - 60_000, durationMs: 1, eventId: 'z' });
+    expect(at(st).slipping).not.toContain(t.slipping[0]);
   });
 
   it('there is room for new words while the waiting ones fit in the warm up', () => {

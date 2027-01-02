@@ -27,7 +27,14 @@ interface Row {
   r?: CardState;
   p?: CardState;
   strength: Strength;
+  /** When it was first met. */
+  met: number;
+  /** From a house the starting check skipped, because the learner could do that already. */
+  skipped?: boolean;
 }
+
+/** Rows on the screen at first, and with each "Show more". */
+const PAGE = 60;
 
 type Filter = Strength | 'all' | 'saved' | 'phrases' | 'own';
 const FILTERS: { id: Filter; label: string }[] = [
@@ -58,6 +65,7 @@ export function Words({ add, sentence }: { add?: string; sentence?: string }) {
   const [adding, setAdding] = useState(add !== undefined);
   const [query, setQuery] = useState('');
   const [open, setOpen] = useState<string | null>(null);
+  const [most, setMost] = useState(PAGE);
   const [game, setGame] = useState<LexemeEntry[] | null>(null);
   const state = useLive((s) => s.profileState(profileId), [profileId]);
   const { rows, phrases, saved, own } = useMemo<Record<'rows' | 'phrases' | 'saved' | 'own', Row[]>>(() => {
@@ -69,13 +77,18 @@ export function Words({ add, sentence }: { add?: string; sentence?: string }) {
       startUnitId: state.placement?.startUnitId ?? state.settings.startUnitId ?? 'u01',
       testedOutUnitIds: state.placement?.testedOutUnitIds ?? [],
     });
+    const tested = new Set(state.placement?.testedOutUnitIds ?? []);
     const row = (key: string, unit: number, l: LexemeEntry): Row => {
       const r = cards.get(`${key}:r`);
       const p = cards.get(`${key}:p`);
-      return { key, unit, l, r, p, strength: strengthOf(r, p) };
+      const met = Math.min(Infinity, ...(state.reviewsByCard[`${key}:r`] ?? []).map((x) => x.wall));
+      return { key, unit, l, r, p, strength: strengthOf(r, p), met, skipped: tested.has(key.split(':')[1]!) };
     };
     return {
-      rows: units.flatMap((u) => u.lexicon.map((l) => row(`w:${u.id}:${l.id}`, u.number, l))),
+      // The words you have met come first, the latest on top. Then those of the house you are in, and the skipped ones last.
+      rows: units
+        .flatMap((u) => u.lexicon.map((l) => row(`w:${u.id}:${l.id}`, u.number, l)))
+        .sort((a, b) => (a.met !== b.met ? (a.met === Infinity ? 1 : b.met === Infinity ? -1 : b.met - a.met) : Number(a.skipped) - Number(b.skipped))),
       phrases: PHRASES.map((l) => row(`w:${PHRASE_UNIT}:${l.id}`, 0, l)),
       own: Object.keys(state.ownWords)
         .reverse()
@@ -101,6 +114,7 @@ export function Words({ add, sentence }: { add?: string; sentence?: string }) {
   // A search from "All" also looks through the phrases.
   const shown = (filter === 'all' && q ? [...rows, ...own, ...phrases] : of(filter)).filter((r) => (!q || stripAccents(`${lemmaLabel(r.l)} ${r.l.en}`.toLowerCase()).includes(q)));
   const met = rows.filter((r) => r.strength !== 'new');
+  const skipped = rows.filter((r) => r.strength === 'new' && r.skipped).length;
   const gameWords = () => seededShuffle(met.length >= 10 ? met : rows, crypto.randomUUID()).slice(0, 15).map((r) => r.l);
 
   return (
@@ -128,6 +142,7 @@ export function Words({ add, sentence }: { add?: string; sentence?: string }) {
       </div>
       <p className="lead">
         You have met {met.length} of the {rows.length} words in the houses you have reached.
+        {skipped > 0 && ` ${skipped} of the others are from houses you skipped.`}
       </p>
       <div className="meter" role="img" aria-label={(['strong', 'known', 'learning', 'trouble', 'new'] as const).map((s) => `${STRENGTH[s]}: ${count(s)}`).join(', ')}>
         {(['strong', 'known', 'learning', 'trouble', 'new'] as const).map((s) => count(s) > 0 && <span key={s} className={s} style={{ flexGrow: count(s) }} />)}
@@ -136,7 +151,7 @@ export function Words({ add, sentence }: { add?: string; sentence?: string }) {
       <input type="text" aria-label="Search your words" placeholder="Search in Dutch or English" value={query} onChange={(e) => setQuery(e.target.value)} />
       <div className="row" role="group" aria-label="Show">
         {FILTERS.filter((f) => f.id === filter || ['all', 'saved', 'own'].includes(f.id) || count(f.id) > 0).map((f) => (
-          <button type="button" key={f.id} className="chip" aria-pressed={filter === f.id} onClick={() => setFilter(f.id)}>
+          <button type="button" key={f.id} className="chip" aria-pressed={filter === f.id} onClick={() => (setFilter(f.id), setMost(PAGE))}>
             {f.label} {count(f.id)}
           </button>
         ))}
@@ -145,7 +160,7 @@ export function Words({ add, sentence }: { add?: string; sentence?: string }) {
         <p className="muted">{filter === 'saved' ? 'Nothing saved yet. Tap the star on a card, or tap a word in a text and then the star.' : filter === 'own' ? 'None yet. Press “Add a word” when you hear or read a new one.' : 'No words here.'}</p>
       ) : (
         <ul className="words">
-          {shown.map((r) => (
+          {shown.slice(0, most).map((r) => (
             <li key={r.key}>
               <Star id={r.key} label={lemmaLabel(r.l)} />
               <button type="button" className="word-row" aria-expanded={open === r.key} onClick={() => setOpen(open === r.key ? null : r.key)}>
@@ -192,6 +207,11 @@ export function Words({ add, sentence }: { add?: string; sentence?: string }) {
             </li>
           ))}
         </ul>
+      )}
+      {shown.length > most && (
+        <button type="button" onClick={() => setMost(most + 2 * PAGE)}>
+          Show more ({shown.length - most} left)
+        </button>
       )}
     </section>
   );

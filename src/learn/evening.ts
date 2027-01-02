@@ -10,7 +10,7 @@ import { TALKS, type Talk } from '../content/talks';
 import { ladderFor } from './gym';
 import { OWN_UNIT, ownId } from './ownWords';
 import { earsFor } from './sounds';
-import { ownSentences } from './sentences';
+import { ownSentences, sentenceWith } from './sentences';
 import { LEVELS, TALK_UNIT, talkFor } from './talk';
 
 /**
@@ -376,6 +376,8 @@ export interface Tonight {
   /** Those that were waiting before tonight. */
   waiting: number;
   leeches: string[];
+  /** Trouble words whose time has come, as card ids without a direction, the weakest first. */
+  slipping: string[];
   /** New words for tonight, as card ids without a direction. */
   fresh: string[];
   /** New everyday phrases for tonight. */
@@ -430,6 +432,7 @@ export function tonightOf(units: readonly Unit[], st: ProfileState, now: number,
     due,
     waiting: due.filter((id) => (cards.get(id)!.card.last_review?.getTime() ?? 0) < dayStart).length,
     leeches: all.filter((c) => c.isLeech).map((c) => c.cardId).sort(),
+    slipping: [...new Set(all.filter((c) => c.isLeech && c.isDue && (c.card.last_review?.getTime() ?? 0) < dayStart).sort((a, b) => a.retrievability - b.retrievability || (a.cardId < b.cardId ? -1 : 1)).map((c) => without(c.cardId)))],
     fresh: [...asked, ...newWords(units, st, cards, NEW_WORDS_PER_DAY + asked.length).filter((id) => !asked.includes(id))].slice(0, room),
     phrases: PHRASES.map(phraseId).filter((id) => !cards.has(`${id}:r`)).slice(0, Math.max(0, NEW_PHRASES_PER_DAY - phrasesToday)),
     recall: toRecall(st, dayStart).slice(0, NEW_WORDS_PER_DAY + NEW_PHRASES_PER_DAY),
@@ -443,9 +446,9 @@ export function tonightOf(units: readonly Unit[], st: ProfileState, now: number,
 
 export type Item =
   /** `reviews`: how often it was asked before, which decides how it is asked now. */
-  | { kind: 'card'; cardId: string; again?: boolean; reviews?: number }
+  | { kind: 'card'; cardId: string; again?: boolean; reviews?: number; /** Asked without choices: it is a trouble word. */ trouble?: boolean }
   /** New words or phrases as flashcards, passed one after another. */
-  | { kind: 'deck'; words: string[] }
+  | { kind: 'deck'; words: string[]; /** Words that keep slipping away, to look at again. Nothing is learned new here. */ trouble?: boolean }
   /** The new words of a deck once more, to put with their meaning. */
   | { kind: 'match'; words: string[] }
   /** A word met before, from English to Dutch for the first time. */
@@ -522,6 +525,24 @@ export function learnItems(t: Pick<Tonight, 'fresh' | 'phrases' | 'recall'>): It
   return [...decks.flatMap((words): Item[] => (words === t.phrases || words.length < 3 ? [{ kind: 'deck', words }] : [{ kind: 'deck', words }, { kind: 'match', words }])), ...t.recall.map((word): Item => ({ kind: 'recall', word }))];
 }
 
+/**
+ * Words forgotten six times leave the normal reviews. Without a place of their own they were only seen again by who pressed
+ * "Practise trouble words". A few each evening: look at them well, use them in a sentence, and say them some minutes later.
+ */
+function rescue(t: Pick<Tonight, 'slipping' | 'leeches' | 'units'>, minutes: number): { look: Item[]; ask: Item[] } {
+  const words = t.slipping.slice(0, minutes >= LONG_FROM ? 3 : minutes < QUICK_BELOW ? 1 : 2);
+  if (!words.length) return { look: [], ask: [] };
+  const sentences = words.flatMap((id): Item[] => {
+    const found = lexemeOf(t.units, id);
+    const exercise = found?.unit && sentenceWith(found.lexeme);
+    return exercise ? [{ kind: 'exercise', unitId: found.unit!.id, exercise }] : [];
+  });
+  return {
+    look: [{ kind: 'deck', words, trouble: true }, ...sentences],
+    ask: words.flatMap((id) => ['r', 'p'].map((d) => `${id}:${d}`).filter((c) => t.leeches.includes(c)).map((cardId): Item => ({ kind: 'card', cardId, trouble: true }))),
+  };
+}
+
 /** What a block has to do. More than fits: the clock ends the block. Lessons, the break and the look back have no list. */
 export function itemsFor(kind: BlockKind, t: Tonight, e: Pick<Evening, 'misses'> & { minutes?: number }): Item[] {
   const cardItem = (cardId: string): Item => ({ kind: 'card', cardId, reviews: t.st.reviewsByCard[cardId]?.length ?? 0 });
@@ -550,7 +571,8 @@ export function itemsFor(kind: BlockKind, t: Tonight, e: Pick<Evening, 'misses'>
     }
     case 'words': {
       const room = roomForNew(t, minutes);
-      return room === 0 ? t.due.map(cardItem) : [...learnItems({ ...t, ...freshFor(t, minutes) }), ...t.due.map(cardItem)];
+      const { look, ask } = rescue(t, minutes);
+      return [...look, ...(room === 0 ? t.due.slice(0, 5).map(cardItem) : learnItems({ ...t, ...freshFor(t, minutes) })), ...ask, ...(room === 0 ? t.due.slice(5) : t.due).map(cardItem)];
     }
     case 'speak': {
       const first = conversationFor(t);

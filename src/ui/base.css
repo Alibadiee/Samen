@@ -893,6 +893,9 @@ textarea[aria-label='Your text'] { field-sizing: content; min-height: 9rem; max-
 .in-text { border: 0; padding: 0; margin: 0; display: grid; gap: 0.6rem; }
 .in-text legend { font-weight: 650; padding: 0; margin-bottom: 0.5rem; }
 
+/* A word that is easily taken for another one */
+.mix-ups { margin: 0.6rem 0 0; padding: 0.6rem 0.9rem; border-radius: 12px; background: var(--surface-2); text-align: left; }
+
 /* Games for two */
 .finish > .row { justify-content: center; }
 .whose { margin: 0; justify-self: center; padding: 0.3rem 1rem; border-radius: 99px; font: 700 1.05rem/1.4 var(--display); text-align: center; width: fit-content; }
