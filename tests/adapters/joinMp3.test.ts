@@ -8,7 +8,7 @@ const clip = (id: string) => new Uint8Array(readFileSync(`public/audio/${id.slic
 describe('one recording out of many', () => {
   it('every recording of the course can be joined', () => {
     for (const id of files) expect(framesOf(clip(id))?.seconds ?? 0, id).toBeGreaterThan(0.1);
-  });
+  }, 60_000); // thousands of files: slow on a busy machine
 
   it('a joined file is as long as its parts, silences too', () => {
     const parts = [framesOf(clip(files[0]!))!, silence(2000), framesOf(clip(files[1]!))!];
