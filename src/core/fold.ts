@@ -1,4 +1,4 @@
-import { computeStreak, localDay, type StreakResult } from './days';
+import { computeStreak, dayOf, type StreakResult } from './days';
 import {
   SETTING_FIELDS,
   type ConflictField,
@@ -153,7 +153,7 @@ export function foldProfile(profileId: string, allEvents: SamenEvent[], upToHlc?
   const sinceLesson: Record<string, number> = {};
   for (const e of events) {
     const wall = decodeHlc(e.hlc).wall;
-    const day = localDay(wall, e.tz);
+    const day = dayOf(wall, e.tz);
     if (PRACTICE_TYPES.has(e.type)) state.practisedDays.add(day);
     switch (e.type) {
       case 'xpAwarded':
@@ -268,10 +268,4 @@ export function profileStreak(state: ProfileState, today: string): StreakResult 
 export function coupleStreak(a: ProfileState, b: ProfileState, today: string): StreakResult {
   const both = new Set([...a.practisedDays].filter((d) => b.practisedDays.has(d)));
   return computeStreak(both, today);
-}
-
-/** All profile ids that have been created in this event log. */
-export function listProfiles(events: SamenEvent[]): { profileId: string; displayName: string }[] {
-  const ids = [...new Set(events.filter((e) => e.type === 'profileCreated').map((e) => e.profileId))];
-  return ids.map((id) => ({ profileId: id, displayName: foldProfile(id, events).settings.displayName }));
 }

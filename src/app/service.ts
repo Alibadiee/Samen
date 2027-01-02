@@ -3,7 +3,7 @@ import type { AccountHub } from '../account/hub';
 import { createBackup, previewImport, readBackup, type ImportPreview } from '../core/backup';
 import type { ConflictField, SettingField, SamenEvent } from '../core/events';
 import { SettingValueSchemas } from '../core/events';
-import { foldProfile, listProfiles, type ProfileState } from '../core/fold';
+import { foldProfile, type ProfileState } from '../core/fold';
 import { uuidv7 } from '../core/ids';
 import { LocalStore } from '../store/localStore';
 import { SyncEngine, type SyncReport } from '../sync/engine';
@@ -245,11 +245,20 @@ export class SamenService {
   }
 
   async profiles() {
-    return listProfiles(await this.store.allEvents());
+    const all = await this.store.allEvents();
+    const ids = [...new Set(all.filter((e) => e.type === 'profileCreated').map((e) => e.profileId))];
+    return Promise.all(ids.map(async (profileId) => ({ profileId, displayName: (await this.profileState(profileId)).settings.displayName })));
   }
 
+  private folded = new WeakMap<object, ProfileState>();
+
   async profileState(profileId: string): Promise<ProfileState> {
-    const st = foldProfile(profileId, await this.store.eventsForProfile(profileId));
+    const events = await this.store.eventsForProfile(profileId);
+    // The same list gives the same state: every screen that is open asks for it after every answer.
+    const known = this.folded.get(events);
+    if (known) return known;
+    const st = foldProfile(profileId, events);
+    this.folded.set(events, st);
     rememberOwn(st.ownWords);
     return st;
   }

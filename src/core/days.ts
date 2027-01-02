@@ -3,6 +3,15 @@ export function localDay(wallMs: number, tzMinutes: number): string {
   return new Date(wallMs + tzMinutes * 60_000).toISOString().slice(0, 10);
 }
 
+const days = new Map<number, string>();
+/** The same, for a long list of events: each day is written out once. */
+export function dayOf(wallMs: number, tzMinutes: number): string {
+  const n = Math.floor((wallMs + tzMinutes * 60_000) / 86_400_000);
+  let day = days.get(n);
+  if (!day) days.set(n, (day = localDay(wallMs, tzMinutes)));
+  return day;
+}
+
 export function addDays(day: string, n: number): string {
   const d = new Date(`${day}T00:00:00Z`);
   d.setUTCDate(d.getUTCDate() + n);

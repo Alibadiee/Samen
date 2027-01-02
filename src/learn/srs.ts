@@ -70,6 +70,22 @@ export function replayCard(scheduler: FSRS, reviews: readonly ReviewLog[]): Card
   return card;
 }
 
+/** The last replay of each card with what went into it: after an answer one review is added, not all of them done again. */
+const replays = new Map<string, { walls: number[]; ratings: number[]; card: Card }>();
+function replay(scheduler: FSRS, retention: number, cardId: string, reviews: readonly ReviewLog[]): Card {
+  if (reviews.some((r, i) => i > 0 && reviews[i - 1]!.wall >= r.wall)) return replayCard(scheduler, reviews);
+  const key = `${retention}|${cardId}|${reviews[0]!.wall}`;
+  let known = replays.get(key);
+  if (!known || known.walls.length > reviews.length || known.walls.some((w, i) => w !== reviews[i]!.wall || known!.ratings[i] !== reviews[i]!.rating)) known = { walls: [], ratings: [], card: replayCard(scheduler, []) };
+  let { card } = known;
+  const at = known.walls.length;
+  if (at === reviews.length) return card;
+  if (at === 0) card = replayCard(scheduler, reviews);
+  else for (const r of reviews.slice(at)) card = scheduler.next(card, new Date(r.wall), r.rating as Grade).card;
+  replays.set(key, { walls: reviews.map((r) => r.wall), ratings: reviews.map((r) => r.rating), card });
+  return card;
+}
+
 export function cardStates(
   reviewsByCard: Record<string, ReviewLog[]>,
   targetRetention: number,
@@ -79,8 +95,8 @@ export function cardStates(
   const out = new Map<string, CardState>();
   for (const [cardId, reviews] of Object.entries(reviewsByCard)) {
     if (reviews.length === 0) continue;
-    const card = replayCard(scheduler, reviews);
-    const last = [...reviews].sort((a, b) => a.wall - b.wall).at(-1);
+    const card = replay(scheduler, targetRetention, cardId, reviews);
+    const last = reviews.reduce((a, b) => (b.wall >= a.wall ? b : a));
     out.set(cardId, {
       cardId,
       card,
@@ -88,7 +104,7 @@ export function cardStates(
       isDue: card.due.getTime() <= now,
       isLeech: card.lapses >= LEECH_LAPSES && card.stability < LEECH_RECOVERED_DAYS,
       reviews: reviews.length,
-      lastRating: last?.rating as Grade | undefined,
+      lastRating: last.rating as Grade,
     });
   }
   return out;

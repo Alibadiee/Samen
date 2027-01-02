@@ -1,3 +1,4 @@
+import Dexie from 'dexie';
 import type { Person } from '../account/client';
 import { HlcClock } from '../core/hlc';
 import { EventFactory } from '../core/factory';
@@ -41,6 +42,9 @@ const DEFAULTS: Omit<MetaShape, 'deviceId' | 'clock'> = {
   people: [],
 };
 
+/** Whether everything from `from` on comes after what stands before it. */
+const inOrder = (all: readonly SamenEvent[], from: number) => all.every((e, i) => i < Math.max(1, from) || all[i - 1]!.hlc < e.hlc);
+
 export class ReadOnlyError extends Error {}
 
 /**
@@ -52,6 +56,8 @@ export class LocalStore {
   private clock!: HlcClock;
   private lastSeq!: Record<string, number>;
   private listeners = new Set<() => void>();
+  /** The events of each profile in order, read from disk once. Replaced, never changed, so a fold of a list stays right. */
+  private lists = new Map<string, SamenEvent[] | Promise<SamenEvent[]>>();
   private writeChain: Promise<unknown> = Promise.resolve();
 
   private constructor(
@@ -77,8 +83,10 @@ export class LocalStore {
     this.clock = new HlcClock(deviceId, this.now, clockStr ?? undefined);
     this.lastSeq = (await this.getMeta('lastSeq')) ?? {};
     // Repair: if the app crashed after writing events but before saving lastSeq, trust the events.
-    const mine = await this.db.events.filter((e) => e.deviceId === deviceId).toArray();
-    for (const e of mine) {
+    // The seq and the clock of a device only go up, so its last event of each profile says enough.
+    for (const profileId of (await this.db.events.orderBy('profileId').uniqueKeys()) as string[]) {
+      const e = await this.db.events.where('[profileId+deviceId+seq]').between([profileId, deviceId, Dexie.minKey], [profileId, deviceId, Dexie.maxKey]).last();
+      if (!e) continue;
       this.lastSeq[e.profileId] = Math.max(this.lastSeq[e.profileId] ?? 0, e.seq);
       this.clock.receive(e.hlc);
     }
@@ -136,6 +144,7 @@ export class LocalStore {
         await this.db.meta.put({ key: 'lastSeq', value: { ...this.lastSeq } });
         await this.db.meta.put({ key: 'clock', value: this.clock.current() });
       });
+      this.remember(events);
       this.emit();
       return events;
     });
@@ -155,6 +164,8 @@ export class LocalStore {
           await this.db.events.bulkPut(toPut);
           await this.db.meta.put({ key: 'clock', value: this.clock.current() });
         });
+        if (report.collisions.length) this.lists.clear();
+        else this.remember(report.added);
         this.emit();
       }
       return report;
@@ -176,16 +187,48 @@ export class LocalStore {
         await this.db.meta.put({ key: 'clock', value: this.clock.current() });
         await this.db.meta.put({ key: 'remoteCursor', value: {} });
       });
+      this.lists.clear();
       this.emit();
     });
   }
 
   async allEvents(): Promise<SamenEvent[]> {
-    return sortEvents(await this.db.events.toArray());
+    const ids = (await this.db.events.orderBy('profileId').uniqueKeys()) as string[];
+    const lists = await Promise.all(ids.map((id) => this.eventsForProfile(id)));
+    return lists.length === 1 ? lists[0]! : sortEvents(lists.flat());
+  }
+
+  /** Put what was just written in the lists, without reading them again. */
+  private remember(added: readonly SamenEvent[]) {
+    for (const profileId of new Set(added.map((e) => e.profileId))) {
+      const list = this.lists.get(profileId);
+      if (!Array.isArray(list)) {
+        this.lists.delete(profileId);
+        continue;
+      }
+      const all = [...list, ...added.filter((e) => e.profileId === profileId)];
+      this.lists.set(profileId, inOrder(all, list.length) ? all : sortEvents(all));
+    }
   }
 
   async eventsForProfile(profileId: string): Promise<SamenEvent[]> {
-    return sortEvents(await this.db.events.where('profileId').equals(profileId).toArray());
+    // A read that comes after a write sees it, also when that write is still on its way.
+    await this.writeChain;
+    const kept = this.lists.get(profileId);
+    if (kept) return kept;
+    // Two that ask at the same time read once. A write that comes in between takes the promise away, and then this list is not kept.
+    const reading = this.db.events
+      .where('profileId')
+      .equals(profileId)
+      .toArray()
+      .then((all) => {
+        const sorted = sortEvents(all);
+        if (this.lists.get(profileId) === reading) this.lists.set(profileId, sorted);
+        return sorted;
+      });
+    reading.catch(() => this.lists.delete(profileId));
+    this.lists.set(profileId, reading);
+    return reading;
   }
 
   async ownEventsAfter(profileId: string, seqExclusive: number): Promise<SamenEvent[]> {

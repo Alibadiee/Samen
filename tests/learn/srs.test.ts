@@ -91,3 +91,13 @@ describe('grading', () => {
     expect(gradeFromResult('correct', 0, 'p')).toBe(Rating.Good);
   });
 });
+
+it('a card built up one review at a time is the card replayed at once', () => {
+  const walls = [0, 600_000, 2 * 86_400_000, 9 * 86_400_000, 9 * 86_400_000 + 1000, 30 * 86_400_000].map((x) => 1_800_000_000_000 + x);
+  const logs = walls.map((wall, i) => ({ wall, rating: ([3, 3, 4, 1, 3, 2] as const)[i]!, durationMs: 1000, eventId: `e${i}` }));
+  for (let n = 1; n <= logs.length; n++) expect(cardStates({ x: logs.slice(0, n) }, 0.9, walls[5]!).get('x')!.card).toEqual(replayCard(makeScheduler(0.9), logs.slice(0, n)));
+  // Another history of the same card, and one review less.
+  const other = logs.map((l, i) => (i === 2 ? { ...l, rating: 1 as const } : l));
+  expect(cardStates({ x: other }, 0.9, walls[5]!).get('x')!.card).toEqual(replayCard(makeScheduler(0.9), other));
+  expect(cardStates({ x: logs.slice(0, 2) }, 0.9, walls[5]!).get('x')!.card).toEqual(replayCard(makeScheduler(0.9), logs.slice(0, 2)));
+});
