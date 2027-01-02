@@ -15,6 +15,9 @@ export async function loadRecordings(fetchFn: Fetch = (...a) => fetch(...a)): Pr
   }
 }
 
+/** A recording that takes longer than this on a weak connection is said by the device's voice instead. */
+export const SLOW_MS = 5000;
+
 const urlOf = (id: string) => `/audio/${id.slice(0, 2)}/${id}.mp3`;
 
 /** Plays the course's own recordings; anything without one goes to the fallback voice. */
@@ -54,12 +57,20 @@ export class RecordedTts implements TtsAdapter {
     }
   }
 
+  /** The late recording is still kept for next time. Without another voice, waiting is better than silence. */
+  private async inTime(load: Promise<Blob | null>): Promise<Blob | null> {
+    if (!this.fallback.available()) return load;
+    let timer: ReturnType<typeof setTimeout> | undefined;
+    const late = new Promise<null>((done) => (timer = setTimeout(() => done(null), SLOW_MS)));
+    return Promise.race([load, late]).finally(() => clearTimeout(timer));
+  }
+
   async speak(text: string, opts: SpeakOptions = {}): Promise<void> {
     this.stop();
     const turn = this.turn;
     const rate = opts.rate ?? 1;
     const id = recordingId({ ...opts, text });
-    const blob = this.ids.has(id) ? await this.load(id) : null;
+    const blob = this.ids.has(id) ? await this.inTime(this.load(id)) : null;
     // Another line was started, or playback was stopped, while this one was loading.
     if (turn !== this.turn) return;
     if (blob) return this.player.play(blob, rate, soundOf(text, opts));

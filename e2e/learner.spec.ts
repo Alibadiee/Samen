@@ -98,8 +98,6 @@ test('backup: download on one computer, restore on a fresh one', async ({ page, 
 test('works offline after the first visit (installable app with an offline cache)', async ({ page, context }) => {
   await addLearner(page, 'Ali');
   await page.evaluate(() => navigator.serviceWorker.ready.then(() => undefined));
-  await page.reload();
-  await expect(page.getByRole('heading', { name: 'Hoi Ali!' })).toBeVisible();
   await context.setOffline(true);
   await page.reload();
   await expect(page.getByRole('heading', { name: 'Hoi Ali!' })).toBeVisible();

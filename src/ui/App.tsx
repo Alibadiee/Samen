@@ -7,6 +7,7 @@ import { Learning } from '../app/learning';
 import type { SamenService } from '../app/service';
 import { UNITS } from '../content/load';
 import { Notice } from './components/bits';
+import { Mishap } from './components/Mishap';
 import { GameInvite } from './components/GameInvite';
 import { AppContext, type AppCtx, type Route } from './context';
 import { readRoute, writeRoute } from './history';
@@ -200,7 +201,9 @@ export function Shell({ service, profileId, storage, welcome, onSwitch, onSignIn
             <Notice key={t} text={t} onClose={() => setNotes((n) => n.filter((x) => x !== t))} />
           ))}
           {signedIn && route.name !== 'home' && route.name !== 'coop' && <GameInvite />}
-          <Screen route={route} signedIn={signedIn} />
+          <Mishap at={route} onHome={() => (route.name === 'home' ? location.reload() : go({ name: 'home' }))}>
+            <Screen route={route} signedIn={signedIn} />
+          </Mishap>
         </main>
       </div>
     </AppContext.Provider>

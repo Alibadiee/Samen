@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState, type ReactNode } from 'react';
 import type { LexemeEntry } from '../../content/schema';
-import { lemmaLabel } from '../../content/spoken';
+import { cardLines, lemmaLabel } from '../../content/spoken';
 import { Dock } from '../components/Dock';
 import { Dutch } from '../components/Dutch';
 import { Lemma } from '../components/Lemma';
@@ -30,6 +30,10 @@ export function Deck({ cards, badge, note, onPassed, onDone }: { cards: DeckCard
   const [since, setSince] = useState(() => Date.now());
   const moved = useRef(-1);
   useEffect(() => fetchPics(cards.map((c) => c.lexeme)), [cards]);
+  const { tts } = adapters;
+  const [lines] = useState(() => cards.flatMap((c) => cardLines(c.lexeme)));
+  // The voices of the whole pile at once, so a lost connection half way is not heard.
+  useEffect(() => void tts.prepare?.(lines), [tts, lines]);
   const at = pile[k];
   const card = at === undefined ? undefined : cards[at]!;
 
