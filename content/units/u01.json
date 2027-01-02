@@ -1367,7 +1367,7 @@
      "At number fourteen",
      "At number twelve"
     ],
-    "correct": 1
+    "correct": 1, "from": [0]
    },
    {
     "id": "q2",
@@ -1377,7 +1377,7 @@
      "Since last week",
      "Since May"
     ],
-    "correct": 2
+    "correct": 2, "from": [6]
    },
    {
     "id": "q3",
@@ -1387,7 +1387,7 @@
      "To speak English",
      "To speak slowly"
     ],
-    "correct": 2
+    "correct": 2, "from": [8]
    },
    {
     "id": "q4",
@@ -1397,7 +1397,7 @@
      "Bank employee",
      "Teacher"
     ],
-    "correct": 0
+    "correct": 0, "from": [12]
    }
   ]
  },
@@ -1416,7 +1416,7 @@
       "Thirty years",
       "Since May"
      ],
-     "correct": 1
+     "correct": 1, "from": ["Ik woon hier al dertig jaar."]
     },
     {
      "id": "q6",
@@ -1426,7 +1426,7 @@
       "A neighbour",
       "Her husband"
      ],
-     "correct": 0
+     "correct": 0, "from": ["Ik heb een hond. Hij heet Bram en hij is heel lief."]
     },
     {
      "id": "q7",
@@ -1436,7 +1436,7 @@
       "Coffee with neighbours at Marieke's",
       "A walk in the park"
      ],
-     "correct": 1
+     "correct": 1, "from": ["Op zaterdagmiddag drinken we koffie met een paar buren.","De koffie is om drie uur, bij mij thuis."]
     },
     {
      "id": "q8",
@@ -1446,7 +1446,7 @@
       "Ring her bell or send a message",
       "Wait until Saturday only"
      ],
-     "correct": 1
+     "correct": 1, "from": ["Bel gerust aan of stuur een berichtje."]
     }
    ],
    "glossary": [

@@ -1279,7 +1279,7 @@
           "It is too big",
           "She does not like the colour"
         ],
-        "correct": 1
+        "correct": 1, "from": [1]
       },
       {
         "id": "dq2",
@@ -1289,7 +1289,7 @@
           "The shop is closing",
           "There is no smaller size left"
         ],
-        "correct": 2
+        "correct": 2, "from": [6]
       },
       {
         "id": "dq3",
@@ -1299,7 +1299,7 @@
           "The blue one",
           "The red one"
         ],
-        "correct": 2
+        "correct": 2, "from": [15]
       },
       {
         "id": "dq4",
@@ -1309,7 +1309,7 @@
           "Within a month without the receipt",
           "Within fourteen days with the receipt"
         ],
-        "correct": 2
+        "correct": 2, "from": [14]
       }
     ]
   },
@@ -1328,7 +1328,7 @@
             "One week",
             "Fourteen days"
           ],
-          "correct": 0
+          "correct": 0, "from": ["U kunt uw bestelling binnen dertig dagen terugsturen."]
         },
         {
           "id": "rq2",
@@ -1338,7 +1338,7 @@
             "Any condition",
             "Washed and ironed"
           ],
-          "correct": 0
+          "correct": 0, "from": ["Let op: de kleding moet schoon en ongedragen zijn, met het kaartje er nog aan."]
         },
         {
           "id": "rq3",
@@ -1348,7 +1348,7 @@
             "Order a new coat first and then send back the old one",
             "Send a photo"
           ],
-          "correct": 1
+          "correct": 1, "from": ["Dan bestelt u het beste eerst een nieuwe jas en stuurt u de oude terug."]
         },
         {
           "id": "rq4",
@@ -1358,7 +1358,7 @@
             "Throw it away",
             "Go to the collection point without a form"
           ],
-          "correct": 0
+          "correct": 0, "from": ["Is uw jas kapot?","Stuur ons een foto van het probleem, dan zoeken wij de beste oplossing."]
         }
       ],
       "glossary": [
@@ -1434,7 +1434,7 @@
             "It is the wrong colour",
             "There is a small hole in the sleeve"
           ],
-          "correct": 2
+          "correct": 2, "from": ["Thuis zag ik helaas een klein gat in de linkermouw."]
         },
         {
           "id": "mq2",
@@ -1444,7 +1444,7 @@
             "Forty percent",
             "Thirty percent"
           ],
-          "correct": 1
+          "correct": 1, "from": ["De korting was veertig procent, dus ik kon het niet laten."]
         },
         {
           "id": "mq3",
@@ -1454,7 +1454,7 @@
             "To come to the shop on Saturday",
             "To bake an apple tart"
           ],
-          "correct": 1
+          "correct": 1, "from": ["Ga je zaterdag met me mee naar de winkel?"]
         }
       ],
       "glossary": [

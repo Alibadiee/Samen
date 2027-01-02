@@ -1101,7 +1101,7 @@
           "The machine never arrived",
           "He paid too much"
         ],
-        "correct": 0
+        "correct": 0, "from": [5]
       },
       {
         "id": "dq2",
@@ -1111,7 +1111,7 @@
           "He doesn’t dare switch it on",
           "The mechanic took it"
         ],
-        "correct": 1
+        "correct": 1, "from": [7]
       },
       {
         "id": "dq3",
@@ -1121,7 +1121,7 @@
           "Saturday",
           "Monday"
         ],
-        "correct": 1
+        "correct": 1, "from": [12]
       },
       {
         "id": "dq4",
@@ -1131,7 +1131,7 @@
           "A discount of 25 euros",
           "His money back"
         ],
-        "correct": 1
+        "correct": 1, "from": [14]
       }
     ]
   },
@@ -1150,7 +1150,7 @@
             "A table and four chairs",
             "A sofa"
           ],
-          "correct": 1
+          "correct": 1, "from": ["Op 3 november heb ik bij uw webwinkel een eettafel en vier stoelen besteld."]
         },
         {
           "id": "rq2",
@@ -1160,7 +1160,7 @@
             "It is the wrong colour",
             "It is missing"
           ],
-          "correct": 0
+          "correct": 0, "from": ["Toen de meubels eindelijk kwamen, was één stoel beschadigd: er zit een lange kras op de rugleuning en een poot is los."]
         },
         {
           "id": "rq3",
@@ -1170,7 +1170,7 @@
             "Replacement of the chair within fourteen days",
             "A new table"
           ],
-          "correct": 1
+          "correct": 1, "from": ["Ik wil graag dat u de stoel binnen veertien dagen vervangt."]
         },
         {
           "id": "rq4",
@@ -1180,7 +1180,7 @@
             "Because the chair was expensive",
             "Because of the delivery costs"
           ],
-          "correct": 0
+          "correct": 0, "from": ["Ook vraag ik een vergoeding voor de late bezorging, want ik heb twee vrije dagen verloren."]
         }
       ],
       "glossary": [

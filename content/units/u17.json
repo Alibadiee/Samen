@@ -1343,7 +1343,7 @@
      "On a farm in a village in Friesland",
      "At her grandma's house"
     ],
-    "correct": 1
+    "correct": 1, "from": [2]
    },
    {
     "id": "q2",
@@ -1353,7 +1353,7 @@
      "She went swimming",
      "She read a book"
     ],
-    "correct": 0
+    "correct": 0, "from": [4]
    },
    {
     "id": "q3",
@@ -1363,7 +1363,7 @@
      "On the ditch",
      "In a tree"
     ],
-    "correct": 0
+    "correct": 0, "from": [13]
    },
    {
     "id": "q4",
@@ -1373,7 +1373,7 @@
      "Shy",
      "Strict"
     ],
-    "correct": 1
+    "correct": 1, "from": [14]
    }
   ]
  },
@@ -1392,7 +1392,7 @@
       "Five",
       "Two"
      ],
-     "correct": 1
+     "correct": 1, "from": ["Wij waren thuis met vijf kinderen."]
     },
     {
      "id": "q2",
@@ -1402,7 +1402,7 @@
       "She had swimming lessons",
       "She played marbles at school"
      ],
-     "correct": 0
+     "correct": 0, "from": ["Op woensdagmiddag ging ik altijd naar mijn oma."]
     },
     {
      "id": "q3",
@@ -1412,7 +1412,7 @@
       "No, but people helped each other",
       "No, people did not know each other"
      ],
-     "correct": 1
+     "correct": 1, "from": ["Nee, dat niet.","Maar de mensen in het dorp kenden elkaar en hielpen elkaar."]
     },
     {
      "id": "q4",
@@ -1422,7 +1422,7 @@
       "When dinner was ready",
       "When the phone rang"
      ],
-     "correct": 1
+     "correct": 1, "from": ["We kwamen pas thuis als het eten klaar was."]
     }
    ],
    "glossary": [

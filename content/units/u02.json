@@ -1439,7 +1439,7 @@
      "Young cheese",
      "Apples"
     ],
-    "correct": 1
+    "correct": 1, "from": [1]
    },
    {
     "id": "q2",
@@ -1449,7 +1449,7 @@
      "€ 9,75",
      "€ 2,05"
     ],
-    "correct": 0
+    "correct": 0, "from": [8]
    },
    {
     "id": "q3",
@@ -1459,7 +1459,7 @@
      "He does not pay",
      "By card"
     ],
-    "correct": 2
+    "correct": 2, "from": [11]
    },
    {
     "id": "q4",
@@ -1469,7 +1469,7 @@
      "Fish",
      "Apples"
     ],
-    "correct": 2
+    "correct": 2, "from": [15]
    }
   ]
  },
@@ -1488,7 +1488,7 @@
       "€ 1,59",
       "€ 2,49"
      ],
-     "correct": 2
+     "correct": 2, "from": ["Een zak appels (1,5 kilo): van 3,29 nu voor 2,49 euro."]
     },
     {
      "id": "q6",
@@ -1498,7 +1498,7 @@
       "Ten",
       "Two"
      ],
-     "correct": 2
+     "correct": 2, "from": ["Melk: twee pakken voor 2 euro."]
     },
     {
      "id": "q7",
@@ -1508,7 +1508,7 @@
       "You pay 25 cents",
       "You get a free bag"
      ],
-     "correct": 0
+     "correct": 0, "from": ["Voor flessen en blikjes betaalt u statiegeld. U krijgt dat geld terug als u ze weer inlevert."]
     },
     {
      "id": "q8",
@@ -1518,7 +1518,7 @@
       "From 12 to 6",
       "From 8 to 9"
      ],
-     "correct": 1
+     "correct": 1, "from": ["Op zondag zijn we open van twaalf tot zes uur."]
     }
    ],
    "glossary": [

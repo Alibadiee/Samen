@@ -1342,7 +1342,7 @@
      "Since yesterday",
      "A month"
     ],
-    "correct": 0
+    "correct": 0, "from": [3]
    },
    {
     "id": "dq2",
@@ -1352,7 +1352,7 @@
      "At night",
      "When climbing stairs"
     ],
-    "correct": 2
+    "correct": 2, "from": [9]
    },
    {
     "id": "dq3",
@@ -1362,7 +1362,7 @@
      "An allergy",
      "Probably the flu"
     ],
-    "correct": 2
+    "correct": 2, "from": [13]
    },
    {
     "id": "dq4",
@@ -1372,7 +1372,7 @@
      "Go to the hospital",
      "Take antibiotics"
     ],
-    "correct": 0
+    "correct": 0, "from": [15]
    }
   ]
  },
@@ -1391,7 +1391,7 @@
       "Yes, always",
       "No, it usually passes by itself"
      ],
-     "correct": 2
+     "correct": 2, "from": ["Verkoudheid en griep gaan meestal vanzelf over. U hoeft dan niet naar de huisarts."]
     },
     {
      "id": "r-site-q2",
@@ -1401,7 +1401,7 @@
       "Immediately",
       "After three days"
      ],
-     "correct": 0
+     "correct": 0, "from": ["Bel ons wel als:","• u langer dan drie weken hoest;"]
     },
     {
      "id": "r-site-q3",
@@ -1411,7 +1411,7 @@
       "Call the huisartsenpost",
       "Send an email"
      ],
-     "correct": 1
+     "correct": 1, "from": ["Is het dringend en kunt u niet wachten? Bel dan de huisartsenpost."]
     },
     {
      "id": "r-site-q4",
@@ -1421,7 +1421,7 @@
       "A photo",
       "A referral"
      ],
-     "correct": 0
+     "correct": 0, "from": ["Neem altijd uw identiteitsbewijs mee en een lijst met de medicijnen die u gebruikt."]
     }
    ],
    "glossary": [
@@ -1489,7 +1489,7 @@
       "To ask for holiday",
       "To report that she is ill"
      ],
-     "correct": 2
+     "correct": 2, "from": ["Ik wil me even ziek melden."]
     },
     {
      "id": "r-sick-q2",
@@ -1499,7 +1499,7 @@
       "Go to the office",
       "Sleep"
      ],
-     "correct": 1
+     "correct": 1, "from": ["Ik mag deze week niet naar kantoor komen."]
     },
     {
      "id": "r-sick-q3",
@@ -1509,7 +1509,7 @@
       "Bring her medicine",
       "Run Wednesday’s meeting"
      ],
-     "correct": 2
+     "correct": 2, "from": ["Kun jij de vergadering van woensdag voor mij doen?"]
     }
    ],
    "glossary": [

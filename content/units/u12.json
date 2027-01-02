@@ -1313,7 +1313,7 @@
           "A party",
           "An exam"
         ],
-        "correct": 0
+        "correct": 0, "from": [4]
       },
       {
         "id": "dq2",
@@ -1323,7 +1323,7 @@
           "Tuesday",
           "Friday"
         ],
-        "correct": 2
+        "correct": 2, "from": [6]
       },
       {
         "id": "dq3",
@@ -1333,7 +1333,7 @@
           "To get a new job",
           "To work from home"
         ],
-        "correct": 0
+        "correct": 0, "from": [11]
       },
       {
         "id": "dq4",
@@ -1343,7 +1343,7 @@
           "The municipality",
           "Ali"
         ],
-        "correct": 0
+        "correct": 0, "from": [14]
       }
     ]
   },
@@ -1362,7 +1362,7 @@
             "Saturday mornings",
             "Tuesday evenings"
           ],
-          "correct": 2
+          "correct": 2, "from": ["Wanneer: elke dinsdag van 19.00 tot 21.30 uur, zestien weken lang."]
         },
         {
           "id": "rq2",
@@ -1372,7 +1372,7 @@
             "You get the diploma",
             "You are invited to take a short test"
           ],
-          "correct": 2
+          "correct": 2, "from": ["U krijgt daarna een uitnodiging om een korte test te doen."]
         },
         {
           "id": "rq3",
@@ -1382,7 +1382,7 @@
             "Your laptop",
             "Your payslip"
           ],
-          "correct": 1
+          "correct": 1, "from": ["Neem op de eerste avond uw laptop mee."]
         },
         {
           "id": "rq4",
@@ -1392,7 +1392,7 @@
             "Nothing",
             "Email the teacher"
           ],
-          "correct": 2
+          "correct": 2, "from": ["Kunt u een keer niet komen? Geef dat dan per mail door aan uw docent."]
         }
       ],
       "glossary": [
@@ -1456,7 +1456,7 @@
             "Daan has a one-day training",
             "Daan is ill"
           ],
-          "correct": 1
+          "correct": 1, "from": ["Morgen ben ik er niet, omdat ik een opleiding van een dag volg."]
         },
         {
           "id": "mq2",
@@ -1466,7 +1466,7 @@
             "The phone",
             "The projector"
           ],
-          "correct": 2
+          "correct": 2, "from": ["Vergeet niet om de beamer aan te zetten, want die doet er soms lang over."]
         },
         {
           "id": "mq3",
@@ -1476,7 +1476,7 @@
             "Cancels the meeting",
             "Sends the report"
           ],
-          "correct": 0
+          "correct": 0, "from": ["Als de klant belt, schrijf je zijn vraag op."]
         },
         {
           "id": "mq4",
@@ -1486,7 +1486,7 @@
             "Before handing it in on Friday",
             "Tomorrow at ten"
           ],
-          "correct": 1
+          "correct": 1, "from": ["Ik moet het vrijdag inleveren en ik wil het eerst rustig lezen."]
         }
       ],
       "glossary": [

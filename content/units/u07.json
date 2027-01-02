@@ -1286,7 +1286,7 @@
      "He wants to cancel",
      "He has toothache"
     ],
-    "correct": 0
+    "correct": 0, "from": [3]
    },
    {
     "id": "dq2",
@@ -1296,7 +1296,7 @@
      "Ali has to work",
      "Negar is ill"
     ],
-    "correct": 1
+    "correct": 1, "from": [10]
    },
    {
     "id": "dq3",
@@ -1306,7 +1306,7 @@
      "Thursday at 4:15",
      "Tuesday at 9:30"
     ],
-    "correct": 0
+    "correct": 0, "from": [11]
    },
    {
     "id": "dq4",
@@ -1316,7 +1316,7 @@
      "One hour",
      "24 hours"
     ],
-    "correct": 2
+    "correct": 2, "from": [17]
    }
   ]
  },
@@ -1335,7 +1335,7 @@
       "16.15",
       "15.40"
      ],
-     "correct": 2
+     "correct": 2, "from": ["Tijd: 15.45 uur (kwart voor vier)","Wilt u vijf minuten voor uw afspraak komen?"]
     },
     {
      "id": "r-email-q2",
@@ -1345,7 +1345,7 @@
       "Your ID and health insurance card",
       "Your diary"
      ],
-     "correct": 1
+     "correct": 1, "from": ["Neemt u uw identiteitsbewijs en uw zorgpas mee."]
     },
     {
      "id": "r-email-q3",
@@ -1355,7 +1355,7 @@
       "Between 8:30 and 12:00",
       "Only after 12:00"
      ],
-     "correct": 1
+     "correct": 1, "from": ["Bel ons tussen half negen en twaalf uur."]
     },
     {
      "id": "r-email-q4",
@@ -1365,7 +1365,7 @@
       "You pay for the treatment",
       "Nothing"
      ],
-     "correct": 1
+     "correct": 1, "from": ["Zegt u te laat af? Dan moet u de behandeling toch betalen."]
     }
    ],
    "glossary": [
@@ -1437,7 +1437,7 @@
       "He has a meeting",
       "He is at the dentist"
      ],
-     "correct": 1
+     "correct": 1, "from": ["Ali: Ik kan vrijdag niet. Ik heb om twee uur een gesprek met mevrouw De Vries en ik weet niet hoe lang dat gaat duren."]
     },
     {
      "id": "r-app-q2",
@@ -1447,7 +1447,7 @@
       "Saturday 11:15",
       "Friday 14:30"
      ],
-     "correct": 1
+     "correct": 1, "from": ["Negar: Om elf uur is bezet. Kwart over elf kan wel."]
     },
     {
      "id": "r-app-q3",
@@ -1457,7 +1457,7 @@
       "At 3:00",
       "At 2:00"
      ],
-     "correct": 1
+     "correct": 1, "from": ["Ik ga om drie uur van mijn werk weg."]
     }
    ],
    "glossary": [

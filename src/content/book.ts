@@ -16,7 +16,7 @@ export const Chapter = z.strictObject({
   text: z.array(z.array(z.strictObject({ nl: Text, en: Text })).min(1)).min(2),
   /** Words as they stand in this chapter. They come before the course words, whose meaning may be another one. */
   words: z.array(z.strictObject({ nl: z.string(), en: z.string() })),
-  questions: z.array(z.strictObject({ id: z.string(), question: z.string(), options: z.array(z.string()).length(3), correct: z.number().int().min(0).max(2) })).min(2),
+  questions: z.array(z.strictObject({ id: z.string(), question: z.string(), options: z.array(z.string()).length(3), correct: z.number().int().min(0).max(2), /** The sentences that say it. */ from: z.array(z.number().int().min(0)).min(1).max(4) })).min(2),
 });
 export const Book = z.array(Chapter).min(1);
 export type Chapter = z.infer<typeof Chapter>;

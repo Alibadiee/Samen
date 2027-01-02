@@ -124,6 +124,9 @@ const Question = z.object({
   options: z.array(z.string().min(1)).min(2).max(4),
   correct: z.number().int().min(0),
 });
+/** Where the answer stands: lines by number, or the words of a text. It comes back after a wrong answer. */
+const Heard = Question.extend({ from: z.array(z.number().int().min(0)).min(1).max(4) });
+const Read = Question.extend({ from: z.array(z.string().min(1)).min(1).max(3) });
 
 export const Dialogue = z.object({
   id: LocalId,
@@ -131,7 +134,7 @@ export const Dialogue = z.object({
   setting: En,
   speakers: z.array(z.object({ name: z.string(), role: z.string(), voice: z.enum(['female', 'male']) })).min(2).max(3),
   lines: z.array(z.object({ speaker: z.string(), nl: Nl, en: En })).min(8).max(30),
-  questions: z.array(Question).min(3).max(6),
+  questions: z.array(Heard).min(3).max(6),
 });
 
 export const Reading = z.object({
@@ -140,7 +143,7 @@ export const Reading = z.object({
   /** Real-life text type: notice, email, message, article, form, advert, letter, menu… */
   genre: z.string(),
   text: z.string().min(150).max(3500),
-  questions: z.array(Question).min(3).max(6),
+  questions: z.array(Read).min(3).max(6),
   glossary: z.array(z.object({ nl: z.string(), en: z.string() })).max(15),
 });
 

@@ -1176,7 +1176,7 @@
      "A leak in the bathroom",
      "A lost key"
     ],
-    "correct": 1
+    "correct": 1, "from": [1]
    },
    {
     "id": "q2",
@@ -1186,7 +1186,7 @@
      "Since last night",
      "Since this morning"
     ],
-    "correct": 1
+    "correct": 1, "from": [7]
    },
    {
     "id": "q3",
@@ -1196,7 +1196,7 @@
      "Under the shower",
      "On the roof"
     ],
-    "correct": 0
+    "correct": 0, "from": [10]
    },
    {
     "id": "q4",
@@ -1206,7 +1206,7 @@
      "The housing association",
      "The plumber"
     ],
-    "correct": 1
+    "correct": 1, "from": [14]
    }
   ]
  },
@@ -1225,7 +1225,7 @@
       "The shower, tap and drain",
       "Only the heating"
      ],
-     "correct": 1
+     "correct": 1, "from": ["Een loodgieter die voor ons werkt, controleert bij elke woning de douche, de kraan en de afvoer."]
     },
     {
      "id": "q2",
@@ -1235,7 +1235,7 @@
       "To reduce damp and mould",
       "Because tenants asked for new doors"
      ],
-     "correct": 1
+     "correct": 1, "from": ["Veel huurders hebben last van vocht en schimmel, en met de nieuwe ventilatie wordt dat minder."]
     },
     {
      "id": "q3",
@@ -1245,7 +1245,7 @@
       "Leave the key with a neighbour",
       "Do nothing"
      ],
-     "correct": 0
+     "correct": 0, "from": ["Kunt u dan niet? Bel ons dan voor 1 februari om een andere dag te kiezen."]
     },
     {
      "id": "q4",
@@ -1255,7 +1255,7 @@
       "It is off the whole week",
       "It becomes cold"
      ],
-     "correct": 0
+     "correct": 0, "from": ["Het water gaat die dag ongeveer twee uur uit."]
     }
    ],
    "glossary": [

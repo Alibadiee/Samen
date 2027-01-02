@@ -1259,7 +1259,7 @@
           "Cleaned the house",
           "Went to a birthday"
         ],
-        "correct": 0
+        "correct": 0, "from": [2]
       },
       {
         "id": "dq2",
@@ -1269,7 +1269,7 @@
           "Negar",
           "Ali"
         ],
-        "correct": 2
+        "correct": 2, "from": [11]
       },
       {
         "id": "dq3",
@@ -1279,7 +1279,7 @@
           "A book",
           "A tart she had baked"
         ],
-        "correct": 2
+        "correct": 2, "from": [11]
       },
       {
         "id": "dq4",
@@ -1289,7 +1289,7 @@
           "Snowy",
           "Rainy"
         ],
-        "correct": 2
+        "correct": 2, "from": [17]
       }
     ]
   },
@@ -1308,7 +1308,7 @@
             "In the garden",
             "In the kitchen"
           ],
-          "correct": 1
+          "correct": 1, "from": ["Na het eten hebben we in de tuin koffie gedronken."]
         },
         {
           "id": "rq2",
@@ -1318,7 +1318,7 @@
             "He baked the tart",
             "He helped and did the washing-up"
           ],
-          "correct": 2
+          "correct": 2, "from": ["Ali heeft de hele avond in de keuken geholpen. Hij heeft zelfs de afwas gedaan!"]
         },
         {
           "id": "rq3",
@@ -1328,7 +1328,7 @@
             "Read a book",
             "Watched a film"
           ],
-          "correct": 1
+          "correct": 1, "from": ["'s Avonds heb ik een boek gelezen."]
         },
         {
           "id": "rq4",
@@ -1338,7 +1338,7 @@
             "A recipe",
             "A scarf"
           ],
-          "correct": 2
+          "correct": 2, "from": ["Heb je je sjaal al gevonden? Ik heb hem niet gezien."]
         }
       ],
       "glossary": [

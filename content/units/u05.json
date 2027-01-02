@@ -1285,7 +1285,7 @@
      "Inside by the window",
      "On the terrace"
     ],
-    "correct": 2
+    "correct": 2, "from": [0]
    },
    {
     "id": "dq2",
@@ -1295,7 +1295,7 @@
      "Juice",
      "Coffee with milk"
     ],
-    "correct": 0
+    "correct": 0, "from": [3]
    },
    {
     "id": "dq3",
@@ -1305,7 +1305,7 @@
      "Cheese",
      "Meat"
     ],
-    "correct": 2
+    "correct": 2, "from": [11]
    },
    {
     "id": "dq4",
@@ -1315,7 +1315,7 @@
      "Together, by card",
      "Separately, by card"
     ],
-    "correct": 1
+    "correct": 1, "from": [17]
    }
   ]
  },
@@ -1334,7 +1334,7 @@
       "On Monday",
       "On Sunday"
      ],
-     "correct": 1
+     "correct": 1, "from": ["Op maandag zijn wij dicht."]
     },
     {
      "id": "r-menu-q2",
@@ -1344,7 +1344,7 @@
       "Tap water",
       "Bread"
      ],
-     "correct": 1
+     "correct": 1, "from": ["Kraanwater is gratis."]
     },
     {
      "id": "r-menu-q3",
@@ -1354,7 +1354,7 @@
       "Only by card",
       "Only in cash"
      ],
-     "correct": 1
+     "correct": 1, "from": ["U kunt bij ons alleen pinnen, niet contant betalen."]
     },
     {
      "id": "r-menu-q4",
@@ -1364,7 +1364,7 @@
       "For six people or more",
       "Every evening"
      ],
-     "correct": 1
+     "correct": 1, "from": ["Wilt u met zes mensen of meer eten? Dan moet u een tafel reserveren."]
     }
    ],
    "glossary": [
@@ -1416,7 +1416,7 @@
       "She is moving",
       "She has a new job"
      ],
-     "correct": 0
+     "correct": 0, "from": ["Zaterdag ben ik jarig!"]
     },
     {
      "id": "r-app-q2",
@@ -1426,7 +1426,7 @@
       "8:00",
       "6:30"
      ],
-     "correct": 2
+     "correct": 2, "from": ["Ik heb een tafel gereserveerd om half zeven."]
     },
     {
      "id": "r-app-q3",
@@ -1436,7 +1436,7 @@
       "Everyone pays separately",
       "Marieke"
      ],
-     "correct": 2
+     "correct": 2, "from": ["Ik betaal het eten."]
     }
    ],
    "glossary": [

@@ -82,7 +82,12 @@ describe('a little story', () => {
     expect(screen.getByText(/no Dutch voice/)).toBeTruthy();
     await pass(90_000);
     fireEvent.click(screen.getByText('Answer questions'));
-    for (const q of story.questions) {
+    // A wrong answer brings back the line that had the right one, in writing and aloud.
+    const [asked, ...others] = story.questions;
+    fireEvent.click(screen.getAllByRole('radio')[(asked!.correct + 1) % asked!.options.length]!);
+    expect(screen.getByLabelText('You heard it here').textContent).toContain(story.lines[asked!.from[0]!]!.en);
+    fireEvent.click(screen.getByText('Continue'));
+    for (const q of others) {
       fireEvent.click(screen.getByRole('radio', { name: q.options[q.correct]! }));
       fireEvent.click(screen.getByText('Continue'));
     }

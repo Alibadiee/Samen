@@ -1131,7 +1131,7 @@
           "Stand in the garden",
           "Bring a full meal"
         ],
-        "correct": 0
+        "correct": 0, "from": [3]
       },
       {
         "id": "dq2",
@@ -1141,7 +1141,7 @@
           "The price of cake",
           "The music"
         ],
-        "correct": 0
+        "correct": 0, "from": [6]
       },
       {
         "id": "dq3",
@@ -1151,7 +1151,7 @@
           "Homemade soup",
           "Old bikes only"
         ],
-        "correct": 0
+        "correct": 0, "from": [11]
       },
       {
         "id": "dq4",
@@ -1161,7 +1161,7 @@
           "Two minutes of silence",
           "A parade"
         ],
-        "correct": 1
+        "correct": 1, "from": [13]
       }
     ]
   },
@@ -1180,7 +1180,7 @@
             "The party is cancelled",
             "The party is a week later"
           ],
-          "correct": 0
+          "correct": 0, "from": ["Op 27 april is de koning jarig en dat viert het hele land. Valt die dag op een zondag, dan is het feest een dag eerder."]
         },
         {
           "id": "rq2",
@@ -1190,7 +1190,7 @@
             "You cannot get through with it",
             "Bikes are sold there"
           ],
-          "correct": 1
+          "correct": 1, "from": ["Neem de fiets niet mee naar het centrum, want daar kom je er niet mee door."]
         },
         {
           "id": "rq3",
@@ -1200,7 +1200,7 @@
             "Go to a festival",
             "Sing songs"
           ],
-          "correct": 0
+          "correct": 0, "from": ["Om acht uur 's avonds is het twee minuten stil."]
         },
         {
           "id": "rq4",
@@ -1210,7 +1210,7 @@
             "A flower",
             "Money"
           ],
-          "correct": 0
+          "correct": 0, "from": ["Volwassenen trekken vaak lootjes: iedereen koopt een cadeau voor één persoon en schrijft daar een gedicht bij."]
         }
       ],
       "glossary": [
@@ -1286,7 +1286,7 @@
             "By dropping in unannounced",
             "Only at weekends"
           ],
-          "correct": 0
+          "correct": 0, "from": ["Hier maak je een afspraak, soms drie weken van tevoren."]
         },
         {
           "id": "rr2",
@@ -1296,7 +1296,7 @@
             "As an attempt to help",
             "As a joke"
           ],
-          "correct": 1
+          "correct": 1, "from": ["Later merkte ik dat ze me juist wilde helpen."]
         },
         {
           "id": "rr3",
@@ -1306,7 +1306,7 @@
             "The rain",
             "Cycling"
           ],
-          "correct": 0
+          "correct": 0, "from": ["Voor de lunch een boterham met kaas, elke dag weer! Daar ben ik nog niet aan gewend."]
         },
         {
           "id": "rr4",
@@ -1316,7 +1316,7 @@
             "She teaches Persian",
             "She gives presentations"
           ],
-          "correct": 0
+          "correct": 0, "from": ["Nu kook ik daar één keer per maand Perzisch eten en ik heb er vrienden door gekregen."]
         }
       ],
       "glossary": [

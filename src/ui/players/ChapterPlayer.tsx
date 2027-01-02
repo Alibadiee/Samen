@@ -10,7 +10,7 @@ import { SpeechInput } from '../components/SpeechInput';
 import { useApp } from '../context';
 import { playSound } from '../sound';
 import { useAwake } from '../useAwake';
-import { Questions } from './ContentViews';
+import { linesOf, Questions } from './ContentViews';
 import { wait } from './StoryPlayer';
 
 const XP = 10;
@@ -129,7 +129,7 @@ export function ChapterPlayer({ chapter: c, inEvening = false, onClose, onDone }
             <summary>Read the chapter again</summary>
             {text}
           </details>
-          <Questions questions={c.questions} onDone={(s) => void finish(s)} />
+          <Questions questions={c.questions} where={(q) => linesOf(c.text.flat().map((s) => ({ ...s, ...NARRATOR })), q.from)} aloud onDone={(s) => void finish(s)} />
         </div>
       </>
     );

@@ -1157,7 +1157,7 @@
      "She was dismissed",
      "She wants a higher salary"
     ],
-    "correct": 0
+    "correct": 0, "from": [1]
    },
    {
     "id": "q2",
@@ -1167,7 +1167,7 @@
      "Through an employment agency",
      "Through a newspaper advert"
     ],
-    "correct": 1
+    "correct": 1, "from": [6]
    },
    {
     "id": "q3",
@@ -1177,7 +1177,7 @@
      "Two years’ experience and computer skills",
      "Full-time availability only"
     ],
-    "correct": 1
+    "correct": 1, "from": [9]
    },
    {
     "id": "q4",
@@ -1187,7 +1187,7 @@
      "To call the employer",
      "To write the letter for her"
     ],
-    "correct": 0
+    "correct": 0, "from": [12]
    }
   ]
  },
@@ -1206,7 +1206,7 @@
       "Visiting clients at home",
       "Teaching a language course"
      ],
-     "correct": 0
+     "correct": 0, "from": ["Als planner maak je elke week het rooster voor onze verzorgenden."]
     },
     {
      "id": "q2",
@@ -1216,7 +1216,7 @@
       "One year",
       "Permanent"
      ],
-     "correct": 1
+     "correct": 1, "from": ["Een contract voor een jaar, met een proeftijd van twee maanden."]
     },
     {
      "id": "q3",
@@ -1226,7 +1226,7 @@
       "A car",
       "A bonus"
      ],
-     "correct": 0
+     "correct": 0, "from": ["We bieden ook een gratis taalcursus aan."]
     },
     {
      "id": "q4",
@@ -1236,7 +1236,7 @@
       "Only your diploma",
       "A video"
      ],
-     "correct": 0
+     "correct": 0, "from": ["Stuur je cv en een korte sollicitatiebrief vóór 15 maart naar mevrouw K. Smit via het formulier op onze website."]
     },
     {
      "id": "q5",
@@ -1246,7 +1246,7 @@
       "Before 15 March",
       "In May"
      ],
-     "correct": 0
+     "correct": 0, "from": ["De eerste gesprekken zijn in de week van 22 maart."]
     }
    ],
    "glossary": [
@@ -1310,7 +1310,7 @@
       "Care worker",
       "Teacher"
      ],
-     "correct": 0
+     "correct": 0, "from": ["Naar aanleiding van uw vacature op de website van Zorgthuis Utrecht solliciteer ik naar de functie van planner."]
     },
     {
      "id": "q2",
@@ -1320,7 +1320,7 @@
       "Visit clients",
       "Write letters in Persian"
      ],
-     "correct": 0
+     "correct": 0, "from": ["Toen een collega lang ziek was, heb ik ook het rooster moeten maken."]
     },
     {
      "id": "q3",
@@ -1330,7 +1330,7 @@
       "15 March",
       "Immediately"
      ],
-     "correct": 0
+     "correct": 0, "from": ["Ik ben vanaf 1 mei beschikbaar en ik kan 28 tot 32 uur per week werken."]
     },
     {
      "id": "q4",
@@ -1340,7 +1340,7 @@
       "It is perfect",
       "She does not speak it at work"
      ],
-     "correct": 0
+     "correct": 0, "from": ["Mijn Nederlands wordt steeds beter."]
     }
    ],
    "glossary": [

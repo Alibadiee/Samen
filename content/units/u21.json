@@ -1149,7 +1149,7 @@
      "The buses are on strike",
      "The station is closed for a week"
     ],
-    "correct": 0
+    "correct": 0, "from": [2]
    },
    {
     "id": "q2",
@@ -1159,7 +1159,7 @@
      "They run as usual",
      "They run only until twelve"
     ],
-    "correct": 1
+    "correct": 1, "from": [8]
    },
    {
     "id": "q3",
@@ -1169,7 +1169,7 @@
      "Ask whether he may work from home",
      "Stay in bed"
     ],
-    "correct": 1
+    "correct": 1, "from": [13]
    },
    {
     "id": "q4",
@@ -1179,7 +1179,7 @@
      "Marieke often jokes",
      "The radio was broken"
     ],
-    "correct": 0
+    "correct": 0, "from": [11]
    }
   ]
  },
@@ -1198,7 +1198,7 @@
       "The trains are too old",
       "They want to work on Saturday"
      ],
-     "correct": 0
+     "correct": 0, "from": ["Het personeel van de spoorwegen staakt, omdat het meer salaris en minder werkdruk wil."]
     },
     {
      "id": "q2",
@@ -1208,7 +1208,7 @@
       "Whether trains will be on time after twelve",
       "Who organised the strike"
      ],
-     "correct": 1
+     "correct": 1, "from": ["Volgens een woordvoerder is het nog niet duidelijk of de treinen na twaalf uur weer op tijd rijden."]
     },
     {
      "id": "q3",
@@ -1218,7 +1218,7 @@
       "Take the car",
       "Travel after six"
      ],
-     "correct": 0
+     "correct": 0, "from": ["Zij adviseert inwoners om thuis te werken als dat mogelijk is."]
     },
     {
      "id": "q4",
@@ -1228,7 +1228,7 @@
       "Whether the bus runs",
       "When the storm comes"
      ],
-     "correct": 0
+     "correct": 0, "from": ["„Ik vraag me alleen af waarom ze niet op zaterdag staken”, vertelt hij."]
     }
    ],
    "glossary": [

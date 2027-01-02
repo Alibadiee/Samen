@@ -1243,7 +1243,7 @@
           "He had restarted the router by unplugging it",
           "He had bought a new cable"
         ],
-        "correct": 2
+        "correct": 2, "from": [5]
       },
       {
         "id": "qd2",
@@ -1254,7 +1254,7 @@
           "The wifi password is wrong",
           "No signal is coming into the router"
         ],
-        "correct": 3
+        "correct": 3, "from": [8]
       },
       {
         "id": "qd3",
@@ -1265,7 +1265,7 @@
           "The fault is outside the house",
           "There is an outage in the whole city"
         ],
-        "correct": 2
+        "correct": 2, "from": [12]
       },
       {
         "id": "qd4",
@@ -1276,7 +1276,7 @@
           "If the technician is late",
           "Never"
         ],
-        "correct": 0
+        "correct": 0, "from": [16]
       }
     ]
   },
@@ -1296,7 +1296,7 @@
             "Nobody, the technician can get in",
             "Someone who has the customer number"
           ],
-          "correct": 0
+          "correct": 0, "from": ["Er moet iemand van achttien jaar of ouder aanwezig zijn."]
         },
         {
           "id": "qa2",
@@ -1307,7 +1307,7 @@
             "He gets compensation",
             "The technician comes anyway"
           ],
-          "correct": 1
+          "correct": 1, "from": ["Doe dat wel voor woensdag 18.00 uur. Als u later annuleert of niet thuis bent, betaalt u 30 euro."]
         },
         {
           "id": "qa3",
@@ -1318,7 +1318,7 @@
             "Call before Wednesday",
             "Fill in a form"
           ],
-          "correct": 0
+          "correct": 0, "from": ["Duurt een storing langer dan twaalf uur, dan ontvangt u een vergoeding. U hoeft daarvoor niets te doen."]
         },
         {
           "id": "qa4",
@@ -1329,7 +1329,7 @@
             "On Thursdays",
             "At lunchtime"
           ],
-          "correct": 1
+          "correct": 1, "from": ["De wachttijd is 's ochtends meestal het kortst."]
         }
       ],
       "glossary": [
@@ -1386,7 +1386,7 @@
             "The parcel had been returned",
             "The delivery person had rung but nobody had opened the door"
           ],
-          "correct": 3
+          "correct": 3, "from": ["In de app stond dat de bezorger om half drie had aangebeld en dat niemand had opengedaan."]
         },
         {
           "id": "qb2",
@@ -1397,7 +1397,7 @@
             "Her doorbell is broken",
             "She had already received the parcel"
           ],
-          "correct": 1
+          "correct": 1, "from": ["Maar ik was de hele middag thuis!"]
         },
         {
           "id": "qb3",
@@ -1408,7 +1408,7 @@
             "She is going on holiday",
             "The shop will charge her"
           ],
-          "correct": 0
+          "correct": 0, "from": ["Als ik die vrijdag niet heb, kan ik niet werken."]
         }
       ],
       "glossary": [

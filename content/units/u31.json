@@ -1152,7 +1152,7 @@
           "Her boiler is fairly new and a heat pump is expensive",
           "She already has a heat pump"
         ],
-        "correct": 2
+        "correct": 2, "from": [2,4]
       },
       {
         "id": "qd2",
@@ -1163,7 +1163,7 @@
           "They moved house",
           "They had the roof insulated"
         ],
-        "correct": 3
+        "correct": 3, "from": [7]
       },
       {
         "id": "qd3",
@@ -1174,7 +1174,7 @@
           "It stayed the same",
           "He does not know yet"
         ],
-        "correct": 1
+        "correct": 1, "from": [9]
       },
       {
         "id": "qd4",
@@ -1185,7 +1185,7 @@
           "A residents' evening",
           "A course"
         ],
-        "correct": 2
+        "correct": 2, "from": [11]
       }
     ]
   },
@@ -1205,7 +1205,7 @@
             "With hot water from outside the neighbourhood",
             "With electric heaters"
           ],
-          "correct": 2
+          "correct": 2, "from": ["Dan worden er nieuwe leidingen aangelegd voor een warmtenet: huizen worden verwarmd met warm water dat van buiten de wijk komt."]
         },
         {
           "id": "qa2",
@@ -1216,7 +1216,7 @@
             "The new stove",
             "The pipes"
           ],
-          "correct": 1
+          "correct": 1, "from": ["Huurders betalen niets extra, want de woningcorporatie regelt de verbouwing."]
         },
         {
           "id": "qa3",
@@ -1227,7 +1227,7 @@
             "Most residents are against it",
             "Kitchens often get damaged"
           ],
-          "correct": 1
+          "correct": 1, "from": ["Uit onderzoek blijkt dat de maandelijkse rekening niet altijd daalt."]
         },
         {
           "id": "qa4",
@@ -1238,7 +1238,7 @@
             "A free meal",
             "A solar panel"
           ],
-          "correct": 1
+          "correct": 1, "from": ["Daar staat ook een voorbeeld van een elektrisch fornuis."]
         }
       ],
       "glossary": [
@@ -1307,7 +1307,7 @@
             "There is nothing wrong with the system",
             "Cans should be banned"
           ],
-          "correct": 0
+          "correct": 0, "from": ["Kortom: het systeem is nog niet perfect, maar afschaffen lijkt mij geen goed idee."]
         },
         {
           "id": "qb2",
@@ -1318,7 +1318,7 @@
             "There is more litter",
             "There are hardly any cans or bottles left"
           ],
-          "correct": 3
+          "correct": 3, "from": ["Vroeger lag het park bij ons vol met blikjes en flesjes. Nu zie je er bijna geen meer, omdat mensen ze mee terugnemen."]
         },
         {
           "id": "qb3",
@@ -1329,7 +1329,7 @@
             "Fines for people who litter",
             "More places to return them, for example at stations"
           ],
-          "correct": 3
+          "correct": 3, "from": ["Er zouden meer inleverpunten moeten komen, bijvoorbeeld op stations."]
         }
       ],
       "glossary": [

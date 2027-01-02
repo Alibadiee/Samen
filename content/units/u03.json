@@ -1491,7 +1491,7 @@
      "7:00",
      "7:30"
     ],
-    "correct": 0
+    "correct": 0, "from": [1]
    },
    {
     "id": "q2",
@@ -1501,7 +1501,7 @@
      "7:30",
      "7:00"
     ],
-    "correct": 1
+    "correct": 1, "from": [4]
    },
    {
     "id": "q3",
@@ -1511,7 +1511,7 @@
      "7:45",
      "8:15"
     ],
-    "correct": 2
+    "correct": 2, "from": [7]
    },
    {
     "id": "q4",
@@ -1521,7 +1521,7 @@
      "Ali",
      "Daan"
     ],
-    "correct": 1
+    "correct": 1, "from": [11]
    },
    {
     "id": "q5",
@@ -1531,7 +1531,7 @@
      "7:00",
      "9:30"
     ],
-    "correct": 0
+    "correct": 0, "from": [13,14]
    }
   ]
  },
@@ -1550,7 +1550,7 @@
       "He gets dressed",
       "He has breakfast"
      ],
-     "correct": 0
+     "correct": 0, "from": ["Eerst neem ik een douche en daarna kleed ik me aan."]
     },
     {
      "id": "q7",
@@ -1560,7 +1560,7 @@
       "7:50",
       "8:00"
      ],
-     "correct": 0
+     "correct": 0, "from": ["De trein vertrekt om tien over acht."]
     },
     {
      "id": "q8",
@@ -1570,7 +1570,7 @@
       "Tuesday and Thursday",
       "Monday and Wednesday"
      ],
-     "correct": 1
+     "correct": 1, "from": ["Op dinsdag en donderdag hebben we Nederlandse les, van acht tot half tien."]
     },
     {
      "id": "q9",
@@ -1580,7 +1580,7 @@
       "He walks for a quarter of an hour",
       "He calls his uncle"
      ],
-     "correct": 1
+     "correct": 1, "from": ["Dan lunch ik met mijn collega's en wandelen we een kwartier."]
     }
    ],
    "glossary": [

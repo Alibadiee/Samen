@@ -1157,7 +1157,7 @@
           "Build more shops",
           "Make buses free"
         ],
-        "correct": 0
+        "correct": 0, "from": [0]
       },
       {
         "id": "dq2",
@@ -1167,7 +1167,7 @@
           "Business owners may lose customers",
           "He sells cars"
         ],
-        "correct": 1
+        "correct": 1, "from": [3]
       },
       {
         "id": "dq3",
@@ -1177,7 +1177,7 @@
           "He agrees with Negar",
           "He has no opinion"
         ],
-        "correct": 1
+        "correct": 1, "from": [9]
       },
       {
         "id": "dq4",
@@ -1187,7 +1187,7 @@
           "A ban only at night",
           "Free parking"
         ],
-        "correct": 0
+        "correct": 0, "from": [12]
       }
     ]
   },
@@ -1206,7 +1206,7 @@
             "Against the plan",
             "Undecided"
           ],
-          "correct": 0
+          "correct": 0, "from": ["Ik ben een groot voorstander van dat plan."]
         },
         {
           "id": "rq2",
@@ -1216,7 +1216,7 @@
             "They drop strongly",
             "Nothing"
           ],
-          "correct": 1
+          "correct": 1, "from": ["Uit onderzoek in andere steden blijkt dat de uitstoot sterk afneemt als er minder verkeer is."]
         },
         {
           "id": "rq3",
@@ -1226,7 +1226,7 @@
             "She understands it, but it is not always true",
             "It is nonsense"
           ],
-          "correct": 1
+          "correct": 1, "from": ["Die zorg begrijp ik. Toch is het niet altijd waar."]
         },
         {
           "id": "rq4",
@@ -1236,7 +1236,7 @@
             "More bike shops",
             "Cheaper terraces"
           ],
-          "correct": 0
+          "correct": 0, "from": ["Er moeten kleine bussen rijden en bij de parkeergarages aan de rand van het centrum moeten liften zijn."]
         }
       ],
       "glossary": [
@@ -1316,7 +1316,7 @@
             "A bus driver",
             "A member of the council"
           ],
-          "correct": 0
+          "correct": 0, "from": ["Ik heb al twintig jaar een winkel in huishoudelijke spullen aan de Lange Straat."]
         },
         {
           "id": "rr2",
@@ -1326,7 +1326,7 @@
             "They often buy large, heavy things",
             "They have no bikes"
           ],
-          "correct": 1
+          "correct": 1, "from": ["Mijn klanten kopen vaak grote en zware dingen, bijvoorbeeld een stofzuiger of een set pannen. Die nemen ze niet mee op de fiets."]
         },
         {
           "id": "rr3",
@@ -1336,7 +1336,7 @@
             "Cars allowed early in the day and after five",
             "A car park inside the shop"
           ],
-          "correct": 1
+          "correct": 1, "from": ["Laat auto's tot elf uur 's ochtends en na vijf uur 's middags toe, en geef oudere mensen een speciale vergunning."]
         },
         {
           "id": "rr4",
@@ -1346,7 +1346,7 @@
             "The newspaper is too expensive",
             "Customers are rude"
           ],
-          "correct": 0
+          "correct": 0, "from": ["Tot nu toe heeft niemand ons iets gevraagd."]
         }
       ],
       "glossary": [

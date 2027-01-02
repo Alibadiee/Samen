@@ -1082,7 +1082,7 @@
      "Nursing",
      "Dutch"
     ],
-    "correct": 0
+    "correct": 0, "from": [1]
    },
    {
     "id": "q2",
@@ -1092,7 +1092,7 @@
      "Being late",
      "Not liking teamwork"
     ],
-    "correct": 0
+    "correct": 0, "from": [7]
    },
    {
     "id": "q3",
@@ -1102,7 +1102,7 @@
      "Call her manager",
      "Change the schedule"
     ],
-    "correct": 0
+    "correct": 0, "from": [9]
    },
    {
     "id": "q4",
@@ -1112,7 +1112,7 @@
      "From the first week",
      "Never"
     ],
-    "correct": 0
+    "correct": 0, "from": [14]
    }
   ]
  },
@@ -1131,7 +1131,7 @@
       "There were no other candidates",
       "You know someone there"
      ],
-     "correct": 0
+     "correct": 0, "from": ["Je brief en je cv hebben een goede indruk gemaakt."]
     },
     {
      "id": "q2",
@@ -1141,7 +1141,7 @@
       "A diploma",
       "A number"
      ],
-     "correct": 0
+     "correct": 0, "from": ["Geef bij elk sterk punt een voorbeeld."]
     },
     {
      "id": "q3",
@@ -1151,7 +1151,7 @@
       "A working week",
       "Training"
      ],
-     "correct": 0
+     "correct": 0, "from": ["Vraag in het eerste gesprek niet meteen naar je vakantiedagen."]
     },
     {
      "id": "q4",
@@ -1161,7 +1161,7 @@
       "Visit the office",
       "Nothing"
      ],
-     "correct": 0
+     "correct": 0, "from": ["Heb je na een week nog niets gehoord? Dan mag je gerust bellen of een korte e-mail sturen."]
     },
     {
      "id": "q5",
@@ -1171,7 +1171,7 @@
       "Stop applying",
       "Complain"
      ],
-     "correct": 0
+     "correct": 0, "from": ["En als je wordt afgewezen? Vraag dan om feedback."]
     }
    ],
    "glossary": [
@@ -1219,7 +1219,7 @@
       "Negar is rejected",
       "There will be a second interview"
      ],
-     "correct": 0
+     "correct": 0, "from": ["Na overleg met het team willen we je graag de functie van planner aanbieden."]
     },
     {
      "id": "q2",
@@ -1229,7 +1229,7 @@
       "36",
       "32"
      ],
-     "correct": 0
+     "correct": 0, "from": ["Je begint op maandag 3 mei en je werkt 28 uur per week."]
     },
     {
      "id": "q3",
@@ -1239,7 +1239,7 @@
       "Karin Smit",
       "Daan"
      ],
-     "correct": 0
+     "correct": 0, "from": ["De eerste twee weken word je ingewerkt door je nieuwe collega Fatima."]
     },
     {
      "id": "q4",
@@ -1249,7 +1249,7 @@
       "Send her diploma",
       "Start working"
      ],
-     "correct": 0
+     "correct": 0, "from": ["Zou je ons vóór vrijdag kunnen laten weten of je het aanbod accepteert?"]
     }
    ],
    "glossary": [

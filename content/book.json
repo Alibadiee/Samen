@@ -144,7 +144,7 @@
      "A new red bike",
      "A bike for Ali"
     ],
-    "correct": 0
+    "correct": 0, "from": [5,6]
    },
    {
     "id": "de-markt-q2",
@@ -154,7 +154,7 @@
      "€40",
      "€400"
     ],
-    "correct": 1
+    "correct": 1, "from": [10]
    },
    {
     "id": "de-markt-q3",
@@ -164,7 +164,7 @@
      "The bell",
      "Something inside the bike"
     ],
-    "correct": 2
+    "correct": 2, "from": [18]
    }
   ]
  },
@@ -346,7 +346,7 @@
      "The tube under the saddle",
      "The bell"
     ],
-    "correct": 1
+    "correct": 1, "from": [5,6,7]
    },
    {
     "id": "de-brief-q2",
@@ -356,7 +356,7 @@
      "Money",
      "A photo"
     ],
-    "correct": 0
+    "correct": 0, "from": [11]
    },
    {
     "id": "de-brief-q3",
@@ -366,7 +366,7 @@
      "It is wet",
      "The handwriting is small and strange"
     ],
-    "correct": 2
+    "correct": 2, "from": [18]
    }
   ]
  },
@@ -537,7 +537,7 @@
      "Marieke",
      "Willem"
     ],
-    "correct": 2
+    "correct": 2, "from": [14]
    },
    {
     "id": "marieke-leest-q2",
@@ -547,7 +547,7 @@
      "On the bridge",
      "At the market"
     ],
-    "correct": 1
+    "correct": 1, "from": [11]
    },
    {
     "id": "marieke-leest-q3",
@@ -557,7 +557,7 @@
      "Johanna lives next door",
      "The letter is from last year"
     ],
-    "correct": 0
+    "correct": 0, "from": [19]
    }
   ]
  },
@@ -714,7 +714,7 @@
      "In a café near a bridge",
      "At home"
     ],
-    "correct": 1
+    "correct": 1, "from": [3]
    },
    {
     "id": "de-brug-q2",
@@ -724,7 +724,7 @@
      "It has no saddle",
      "It is very fast"
     ],
-    "correct": 0
+    "correct": 0, "from": [16]
    },
    {
     "id": "de-brug-q3",
@@ -734,7 +734,7 @@
      "The café",
      "A girl with the same bike"
     ],
-    "correct": 2
+    "correct": 2, "from": [14,16]
    }
   ]
  },
@@ -898,7 +898,7 @@
      "Johanna Smit",
      "Johanna Bakker"
     ],
-    "correct": 1
+    "correct": 1, "from": [2]
    },
    {
     "id": "de-foto-q2",
@@ -908,7 +908,7 @@
      "He sold phones",
      "He had the café"
     ],
-    "correct": 0
+    "correct": 0, "from": [7]
    },
    {
     "id": "de-foto-q3",
@@ -918,7 +918,7 @@
      "Go home",
      "Find Johanna"
     ],
-    "correct": 2
+    "correct": 2, "from": [15]
    }
   ]
  },
@@ -1082,7 +1082,7 @@
      "It is scary for her",
      "She never does it"
     ],
-    "correct": 1
+    "correct": 1, "from": [4]
    },
    {
     "id": "bellen-q2",
@@ -1092,7 +1092,7 @@
      "Ali takes the phone",
      "She asks him to speak more slowly"
     ],
-    "correct": 2
+    "correct": 2, "from": [13]
    },
    {
     "id": "bellen-q3",
@@ -1102,7 +1102,7 @@
      "Thursday at two",
      "Tuesday at twelve"
     ],
-    "correct": 0
+    "correct": 0, "from": [18]
    }
   ]
  },
@@ -1279,7 +1279,7 @@
      "Newspapers from 1974",
      "A book about Texel"
     ],
-    "correct": 1
+    "correct": 1, "from": [1]
    },
    {
     "id": "het-archief-q2",
@@ -1289,7 +1289,7 @@
      "It burned down",
      "The family moved to Texel"
     ],
-    "correct": 2
+    "correct": 2, "from": [10,11]
    },
    {
     "id": "het-archief-q3",
@@ -1299,7 +1299,7 @@
      "Johanna waited on the bridge",
      "Willem went to Texel"
     ],
-    "correct": 0
+    "correct": 0, "from": [13,14]
    }
   ]
  },
@@ -1495,7 +1495,7 @@
      "It is small and has the number 27",
      "It opens the bike lock"
     ],
-    "correct": 1
+    "correct": 1, "from": [5,6]
    },
    {
     "id": "nummer-27-q2",
@@ -1505,7 +1505,7 @@
      "A suitcase",
      "A locker at a station"
     ],
-    "correct": 2
+    "correct": 2, "from": [12]
    },
    {
     "id": "nummer-27-q3",
@@ -1515,7 +1515,7 @@
      "In Den Helder",
      "On Texel"
     ],
-    "correct": 0
+    "correct": 0, "from": [17]
    }
   ]
  },
@@ -1726,7 +1726,7 @@
      "A seagull takes them",
      "He gives them to Negar"
     ],
-    "correct": 1
+    "correct": 1, "from": [5]
    },
    {
     "id": "de-boot-q2",
@@ -1736,7 +1736,7 @@
      "On foot",
      "By bike"
     ],
-    "correct": 2
+    "correct": 2, "from": [8]
    },
    {
     "id": "de-boot-q3",
@@ -1746,7 +1746,7 @@
      "Johanna’s house",
      "A bike shop"
     ],
-    "correct": 0
+    "correct": 0, "from": [12]
    }
   ]
  },
@@ -1927,7 +1927,7 @@
      "Johanna’s daughter",
      "A customer"
     ],
-    "correct": 1
+    "correct": 1, "from": [4]
    },
    {
     "id": "de-bakkerij-q2",
@@ -1937,7 +1937,7 @@
      "He married someone else",
      "She thinks he left without a word"
     ],
-    "correct": 2
+    "correct": 2, "from": [15,16]
    },
    {
     "id": "de-bakkerij-q3",
@@ -1947,7 +1947,7 @@
      "She knows Willem",
      "Eva told her"
     ],
-    "correct": 0
+    "correct": 0, "from": [17]
    }
   ]
  },
@@ -2172,7 +2172,7 @@
      "She took it to Texel",
      "She sold it before they moved"
     ],
-    "correct": 2
+    "correct": 2, "from": [7]
    },
    {
     "id": "johanna-q2",
@@ -2182,7 +2182,7 @@
      "She throws it away",
      "She laughs"
     ],
-    "correct": 0
+    "correct": 0, "from": [11,12,13]
    },
    {
     "id": "johanna-q3",
@@ -2192,7 +2192,7 @@
      "Kees",
      "Her father"
     ],
-    "correct": 1
+    "correct": 1, "from": [19]
    }
   ]
  },
@@ -2407,7 +2407,7 @@
      "He repaired bikes",
      "He sold newspapers"
     ],
-    "correct": 1
+    "correct": 1, "from": [0]
    },
    {
     "id": "vroeger-q2",
@@ -2417,7 +2417,7 @@
      "The bakery was too small",
      "Johanna was ill"
     ],
-    "correct": 0
+    "correct": 0, "from": [8]
    },
    {
     "id": "vroeger-q3",
@@ -2427,7 +2427,7 @@
      "That the bike was stolen",
      "That there was something under the saddle"
     ],
-    "correct": 2
+    "correct": 2, "from": [15]
    }
   ]
  },
@@ -2630,7 +2630,7 @@
      "That she wants to call him",
      "That she forgot him"
     ],
-    "correct": 0
+    "correct": 0, "from": [2]
    },
    {
     "id": "het-antwoord-q2",
@@ -2640,7 +2640,7 @@
      "Late in the evening",
      "A week later"
     ],
-    "correct": 1
+    "correct": 1, "from": [11]
    },
    {
     "id": "het-antwoord-q3",
@@ -2650,7 +2650,7 @@
      "To come to Utrecht",
      "To look for Willem de Boer"
     ],
-    "correct": 2
+    "correct": 2, "from": [18]
    }
   ]
  },
@@ -2847,7 +2847,7 @@
      "Too many men have that name",
      "Johanna forgot his name"
     ],
-    "correct": 1
+    "correct": 1, "from": [0,1,2]
    },
    {
     "id": "tweeduizend-q2",
@@ -2857,7 +2857,7 @@
      "The police",
      "Daan’s uncle"
     ],
-    "correct": 2
+    "correct": 2, "from": [11]
    },
    {
     "id": "tweeduizend-q3",
@@ -2867,7 +2867,7 @@
      "Only old trains",
      "Old letters"
     ],
-    "correct": 0
+    "correct": 0, "from": [12]
    }
   ]
  },
@@ -3082,7 +3082,7 @@
      "Nobody had the key",
      "It was too old"
     ],
-    "correct": 1
+    "correct": 1, "from": [3]
    },
    {
     "id": "de-koffer-q2",
@@ -3092,7 +3092,7 @@
      "To Texel",
      "To Amersfoort"
     ],
-    "correct": 0
+    "correct": 0, "from": [10]
    },
    {
     "id": "de-koffer-q3",
@@ -3102,7 +3102,7 @@
      "The bell",
      "A card with the address of a bike shop"
     ],
-    "correct": 2
+    "correct": 2, "from": [16]
    }
   ]
  },
@@ -3331,7 +3331,7 @@
      "Willem’s grandson",
      "Johanna’s grandson"
     ],
-    "correct": 1
+    "correct": 1, "from": [6]
    },
    {
     "id": "amersfoort-q2",
@@ -3341,7 +3341,7 @@
      "He sells electric bikes",
      "He sells old bikes at the market"
     ],
-    "correct": 2
+    "correct": 2, "from": [11]
    },
    {
     "id": "amersfoort-q3",
@@ -3351,7 +3351,7 @@
      "Bas has the letter",
      "The bike was stolen"
     ],
-    "correct": 0
+    "correct": 0, "from": [16,17,18]
    }
   ]
  },
@@ -3614,7 +3614,7 @@
      "That her answer was no",
      "That Kees had forgotten"
     ],
-    "correct": 1
+    "correct": 1, "from": [11]
    },
    {
     "id": "willem-q2",
@@ -3624,7 +3624,7 @@
      "It was broken",
      "He needed the money"
     ],
-    "correct": 0
+    "correct": 0, "from": [15]
    },
    {
     "id": "willem-q3",
@@ -3634,7 +3634,7 @@
      "At the market",
      "With Johanna on Texel"
     ],
-    "correct": 2
+    "correct": 2, "from": [4]
    }
   ]
  },
@@ -3860,7 +3860,7 @@
      "He buys a new bike",
      "He writes another letter"
     ],
-    "correct": 0
+    "correct": 0, "from": [1]
    },
    {
     "id": "drie-uur-q2",
@@ -3870,7 +3870,7 @@
      "That she is fifty-two years late",
      "That the bridge is too old"
     ],
-    "correct": 1
+    "correct": 1, "from": [12]
    },
    {
     "id": "drie-uur-q3",
@@ -3880,7 +3880,7 @@
      "Cooking",
      "Watching and pretending to drink coffee"
     ],
-    "correct": 2
+    "correct": 2, "from": [4]
    }
   ]
  },
@@ -4133,7 +4133,7 @@
      "The old tickets could still be used",
      "A photo of Paris"
     ],
-    "correct": 1
+    "correct": 1, "from": [2,3]
    },
    {
     "id": "parijs-q2",
@@ -4143,7 +4143,7 @@
      "He ran to the train",
      "He is angry"
     ],
-    "correct": 0
+    "correct": 0, "from": [9]
    },
    {
     "id": "parijs-q3",
@@ -4153,7 +4153,7 @@
      "That he must come too",
      "That it is good the way it went"
     ],
-    "correct": 2
+    "correct": 2, "from": [14]
    }
   ]
  },
@@ -4498,7 +4498,7 @@
      "Come to Paris!",
      "We are lost."
     ],
-    "correct": 0
+    "correct": 0, "from": [1]
    },
    {
     "id": "het-verhaal-q2",
@@ -4508,7 +4508,7 @@
      "She spoke Dutch for twenty minutes without notes",
      "She stood on a chair"
     ],
-    "correct": 1
+    "correct": 1, "from": [11]
    },
    {
     "id": "het-verhaal-q3",
@@ -4518,7 +4518,7 @@
      "The colour",
      "The bell from Willem’s suitcase"
     ],
-    "correct": 2
+    "correct": 2, "from": [15]
    }
   ]
  }

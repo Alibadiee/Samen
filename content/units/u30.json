@@ -1232,7 +1232,7 @@
           "He had locked them in the car",
           "He thought Negar had hers"
         ],
-        "correct": 3
+        "correct": 3, "from": [6]
       },
       {
         "id": "qd2",
@@ -1243,7 +1243,7 @@
           "He called a locksmith",
           "He woke Marieke"
         ],
-        "correct": 0
+        "correct": 0, "from": [11]
       },
       {
         "id": "qd3",
@@ -1254,7 +1254,7 @@
           "Daan",
           "Ali"
         ],
-        "correct": 0
+        "correct": 0, "from": [13]
       },
       {
         "id": "qd4",
@@ -1265,7 +1265,7 @@
           "On the kitchen table",
           "At Daan's"
         ],
-        "correct": 0
+        "correct": 0, "from": [17]
       }
     ]
   },
@@ -1285,7 +1285,7 @@
             "A lift with a colleague",
             "Nothing"
           ],
-          "correct": 1
+          "correct": 1, "from": ["Ik had alles goed voorbereid: mijn kleren lagen klaar, mijn papieren zaten in een map en ik had de trein van acht uur uitgezocht."]
         },
         {
           "id": "qa2",
@@ -1296,7 +1296,7 @@
             "The writer had no ticket",
             "The station was closed"
           ],
-          "correct": 1
+          "correct": 1, "from": ["Om zeven uur werd ik wakker en zag ik dat het had gesneeuwd. Op het station hoorde ik dat mijn trein niet reed."]
         },
         {
           "id": "qa3",
@@ -1307,7 +1307,7 @@
             "A taxi driver",
             "An old friend"
           ],
-          "correct": 1
+          "correct": 1, "from": ["De deur ging open en daar kwam de directeur binnen. Het was de vrouw van de auto!"]
         },
         {
           "id": "qa4",
@@ -1318,7 +1318,7 @@
             "Answered questions",
             "Listened to her tip"
           ],
-          "correct": 1
+          "correct": 1, "from": ["Ik had haar niet eens naar haar naam gevraagd."]
         }
       ],
       "glossary": [

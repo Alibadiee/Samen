@@ -1213,7 +1213,7 @@
           "Listening",
           "Writing"
         ],
-        "correct": 1
+        "correct": 1, "from": [2]
       },
       {
         "id": "qd2",
@@ -1224,7 +1224,7 @@
           "Take a private teacher",
           "Record yourself and listen back"
         ],
-        "correct": 3
+        "correct": 3, "from": [5]
       },
       {
         "id": "qd3",
@@ -1235,7 +1235,7 @@
           "She used the wrong salutation",
           "She ran out of time"
         ],
-        "correct": 1
+        "correct": 1, "from": [8]
       },
       {
         "id": "qd4",
@@ -1246,7 +1246,7 @@
           "You only retake that part",
           "You get a lower certificate"
         ],
-        "correct": 2
+        "correct": 2, "from": [13]
       }
     ]
   },
@@ -1266,7 +1266,7 @@
             "They want to start giving lessons",
             "More and more participants are coming"
           ],
-          "correct": 3
+          "correct": 3, "from": ["Omdat er steeds meer deelnemers komen, zoeken we nieuwe vrijwilligers."]
         },
         {
           "id": "qa2",
@@ -1277,7 +1277,7 @@
             "Being available every week",
             "Being a native speaker"
           ],
-          "correct": 1
+          "correct": 1, "from": ["– U doet mee aan een korte training van één avond. Deze training is verplicht."]
         },
         {
           "id": "qa3",
@@ -1288,7 +1288,7 @@
             "A free language course",
             "A job at the centre"
           ],
-          "correct": 1
+          "correct": 1, "from": ["U krijgt geen salaris, maar wel een vergoeding voor uw reiskosten."]
         },
         {
           "id": "qa4",
@@ -1299,7 +1299,7 @@
             "Only on Monday afternoon",
             "You cannot phone"
           ],
-          "correct": 2
+          "correct": 2, "from": ["Bellen kan ook, maar alleen op maandagmiddag."]
         },
         {
           "id": "qa5",
@@ -1310,7 +1310,7 @@
             "To recruit volunteers",
             "To offer paid work"
           ],
-          "correct": 2
+          "correct": 2, "from": ["Buurthuis De Linde zoekt vrijwilligers voor het taalcafé"]
         }
       ],
       "glossary": [
@@ -1359,7 +1359,7 @@
             "People concentrate less well",
             "Travel takes longer"
           ],
-          "correct": 1
+          "correct": 1, "from": ["Nieuwe collega's leren het werk minder snel en sommige mensen voelen zich thuis alleen."]
         },
         {
           "id": "qb2",
@@ -1370,7 +1370,7 @@
             "Managers",
             "People who have worked there less than three months"
           ],
-          "correct": 3
+          "correct": 3, "from": ["Wie minder dan drie maanden in dienst is, werkt de eerste periode vier dagen op kantoor."]
         },
         {
           "id": "qb3",
@@ -1381,7 +1381,7 @@
             "Coffee at the office",
             "The team meeting"
           ],
-          "correct": 0
+          "correct": 0, "from": ["Een computerscherm moet u echter zelf betalen."]
         },
         {
           "id": "qb4",
@@ -1392,7 +1392,7 @@
             "Discuss it with your manager before 15 March",
             "Nothing"
           ],
-          "correct": 2
+          "correct": 2, "from": ["Kunt u door persoonlijke omstandigheden niet twee dagen naar kantoor komen? Bespreek dat dan vóór 15 maart met uw leidinggevende."]
         },
         {
           "id": "qb5",
@@ -1403,7 +1403,7 @@
             "The arrangements will be reviewed",
             "The payment will double"
           ],
-          "correct": 2
+          "correct": 2, "from": ["Na een half jaar bekijken we of de nieuwe afspraken goed werken."]
         }
       ],
       "glossary": [

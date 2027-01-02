@@ -1194,7 +1194,7 @@
      "Twice a day",
      "Three times a day"
     ],
-    "correct": 2
+    "correct": 2, "from": [6]
    },
    {
     "id": "q2",
@@ -1204,7 +1204,7 @@
      "Finish all of it",
      "Take it only with food"
     ],
-    "correct": 1
+    "correct": 1, "from": [8]
    },
    {
     "id": "q3",
@@ -1214,7 +1214,7 @@
      "If she feels nauseous once",
      "If she takes paracetamol"
     ],
-    "correct": 0
+    "correct": 0, "from": [13]
    },
    {
     "id": "q4",
@@ -1224,7 +1224,7 @@
      "Sleeping pills",
      "Nothing at all"
     ],
-    "correct": 0
+    "correct": 0, "from": [16]
    }
   ]
  },
@@ -1243,7 +1243,7 @@
       "No, she can eat a light breakfast",
       "Only no coffee"
      ],
-     "correct": 1
+     "correct": 1, "from": ["U hoeft niet nuchter te zijn. Eet gewoon een licht ontbijt."]
     },
     {
      "id": "q2",
@@ -1253,7 +1253,7 @@
       "At the pharmacy",
       "At the GP"
      ],
-     "correct": 0
+     "correct": 0, "from": ["Meld u een kwartier van tevoren bij de balie op de tweede verdieping."]
     },
     {
      "id": "q3",
@@ -1263,7 +1263,7 @@
       "24 hours",
       "Twenty minutes"
      ],
-     "correct": 1
+     "correct": 1, "from": ["De eerste 24 uur mag de wond niet nat worden."]
     },
     {
      "id": "q4",
@@ -1273,7 +1273,7 @@
       "If the wound turns red or swells",
       "After twenty minutes"
      ],
-     "correct": 1
+     "correct": 1, "from": ["Bel ons zodra de wond rood of dik wordt, of als u koorts krijgt."]
     }
    ],
    "glossary": [
