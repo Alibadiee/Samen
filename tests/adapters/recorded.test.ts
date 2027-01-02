@@ -1,4 +1,4 @@
-import { loadRecordings, RecordedTts } from '../../src/adapters/recorded';
+import { loadRecordings, RecordedTts, SLOW_MS } from '../../src/adapters/recorded';
 import { SilentTts, voiceScore, type AudioPlayer } from '../../src/adapters/speech';
 import { UNITS } from '../../src/content/load';
 import { castVoice, recordingId, rolePartner, spokenLines, VOICES } from '../../src/content/spoken';
@@ -34,6 +34,19 @@ describe('recorded course audio', () => {
     const off = setup([id], () => Promise.reject(new TypeError('offline')));
     await off.tts.speak('Hoi!');
     expect(off.fallback.spoken).toEqual(['Hoi!']);
+  });
+
+  it('does not wait for ever on a weak connection', async () => {
+    vi.useFakeTimers();
+    const { tts, fallback } = setup([recordingId({ text: 'Hoi!' })], () => new Promise(() => {}));
+    fallback.available = () => true;
+    const said = tts.speak('Hoi!');
+    await vi.advanceTimersByTimeAsync(SLOW_MS - 1);
+    expect(fallback.spoken).toEqual([]);
+    await vi.advanceTimersByTimeAsync(1);
+    await said;
+    expect(fallback.spoken).toEqual(['Hoi!']);
+    vi.useRealTimers();
   });
 
   it('says it can speak an unrecorded line only when the other voice can', () => {
