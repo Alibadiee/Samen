@@ -1,8 +1,10 @@
+import { CHAPTERS, NARRATOR, type Chapter } from '../content/book';
 import { PHRASE_UNIT, PHRASES } from '../content/phrases';
 import type { Dialogue, LexemeEntry, Unit } from '../content/schema';
 import { lemmaLabel } from '../content/spoken';
 import { STORIES, type Story } from '../content/stories';
 import type { ProfileState } from '../core/fold';
+import { chapterKey } from './chapters';
 import { opened } from './evening';
 import { seededShuffle } from './coop';
 import { lexemeOf } from './planner';
@@ -15,7 +17,9 @@ import type { CardState } from './srs';
  */
 export type Track =
   | { kind: 'word'; id: string; l: LexemeEntry; /** Which side is said first. */ ask: 'nl' | 'en' }
-  | { kind: 'talk'; talk: Dialogue; /** Where it is acted out. */ story?: Story; unit?: number };
+  | { kind: 'talk'; talk: Dialogue; /** Where it is acted out. */ story?: Story; unit?: number }
+  /** A chapter of the book that was read before. */
+  | { kind: 'chapter'; chapter: Chapter };
 
 /** One moment: something that is said, or a silence. */
 export type Beat =
@@ -51,6 +55,13 @@ export function beatsOf(t: Track, english: boolean): Beat[] {
       { pause: repeatMs(t.l.example.nl), why: 'repeat' },
     ];
   }
+  if (t.kind === 'chapter')
+    // Once through: whoever hears this has read it already.
+    return [
+      ...(english ? [{ say: 'en' as const, text: `Chapter ${CHAPTERS.indexOf(t.chapter) + 1}. ${aloud(t.chapter.titleEn)}` }, { pause: 500 }] : []),
+      ...t.chapter.text.flat().flatMap((s, line): Beat[] => [{ say: 'nl', text: s.nl, ...NARRATOR, line }, { pause: 400 }, ...(english ? [{ say: 'en' as const, text: aloud(s.en), line, shows: 'answer' as const }, { pause: 400 }] : [])]),
+      { pause: 1200 },
+    ];
   const voiceOf = Object.fromEntries(t.talk.speakers.map((s) => [s.name, s.voice]));
   const lines = t.talk.lines.map((l, line) => ({ say: 'nl' as const, text: l.nl, speaker: l.speaker, voice: voiceOf[l.speaker], line }));
   return [
@@ -64,6 +75,14 @@ export function beatsOf(t: Track, english: boolean): Beat[] {
 }
 
 export const trackMs = (t: Track, english: boolean) => beatsOf(t, english).reduce((ms, b) => ms + ('pause' in b ? b.pause : sayMs(b.text)), 0);
+
+/** What is heard at every moment of one long recording. */
+export interface Cue {
+  from: number;
+  track: number;
+  beat: Beat;
+}
+export const cueAt = (cues: readonly Cue[], seconds: number) => Math.max(0, cues.findLastIndex((c) => c.from <= seconds + 0.01));
 
 /** Words worth hearing, the shakiest first: trouble words, what was met today, then whatever is closest to being forgotten. */
 export function wordsToHear(st: ProfileState, cards: ReadonlyMap<string, CardState>, dayStart: number): string[] {
@@ -80,7 +99,7 @@ export function wordsToHear(st: ProfileState, cards: ReadonlyMap<string, CardSta
     .map(([id]) => id.slice(0, -2));
 }
 
-/** Conversations the learner can follow: of the units that are open, and the stories, turn by turn. */
+/** What the learner can follow: stories, chapters already read, and conversations of the units that are open, turn by turn. */
 function talks(units: readonly Unit[], st: ProfileState, seed: string): Track[] {
   const open = opened(units, st);
   const ours = seededShuffle(open.slice(-8), `${seed}u`).map((u): Track => ({ kind: 'talk', talk: u.dialogue, unit: u.number }));
@@ -88,7 +107,23 @@ function talks(units: readonly Unit[], st: ProfileState, seed: string): Track[] 
   const upTo = open.at(-1)?.number ?? 1;
   const fits = STORIES.filter((s) => s.level === 'A1.2' || (s.level === 'A2.1' && upTo > 4) || upTo > 8);
   const stories = seededShuffle(fits, `${seed}s`).map((s): Track => ({ kind: 'talk', talk: s, story: s }));
-  return Array.from({ length: Math.max(ours.length, stories.length) }, (_, i) => [stories[i], ours[i]]).flat().filter((t) => t !== undefined);
+  const read = seededShuffle(chaptersRead(st), `${seed}c`).map((chapter): Track => ({ kind: 'chapter', chapter }));
+  return Array.from({ length: Math.max(ours.length, stories.length, read.length) }, (_, i) => [stories[i], read[i], ours[i]]).flat().filter((t) => t !== undefined);
+}
+
+export const chaptersRead = (st: Pick<ProfileState, 'exerciseLastWall'>): Chapter[] => CHAPTERS.filter((c) => st.exerciseLastWall[chapterKey(c.id)] !== undefined);
+
+/** The book as far as it was read: the last chapters that fit in this many minutes, in the order of the story. */
+export function bookTape(st: Pick<ProfileState, 'exerciseLastWall'>, minutes: number, english: boolean): Track[] {
+  const tape: Track[] = [];
+  let ms = 0;
+  for (const chapter of chaptersRead(st).reverse()) {
+    if (ms >= minutes * 60_000) break;
+    const t: Track = { kind: 'chapter', chapter };
+    tape.unshift(t);
+    ms += trackMs(t, english);
+  }
+  return tape;
 }
 
 /**

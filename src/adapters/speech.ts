@@ -33,6 +33,8 @@ export interface TtsAdapter {
   genders?(): VoiceGender[];
   /** Fetch recordings ahead of time so they play at once and work offline. */
   prepare?(lines: { text: string; voice?: VoiceGender; speaker?: string }[]): Promise<void>;
+  /** The recording of a line itself, where there is one. */
+  clip?(line: { text: string; voice?: VoiceGender; speaker?: string }): Promise<Blob | null>;
 }
 
 export interface WordScore {

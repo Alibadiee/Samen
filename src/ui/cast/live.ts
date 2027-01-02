@@ -50,6 +50,7 @@ export function withMouths(tts: TtsAdapter): TtsAdapter {
     ...(tts.recordedVoice && { recordedVoice: (text: string) => tts.recordedVoice!(text) }),
     ...(tts.genders && { genders: () => tts.genders!() }),
     ...(tts.prepare && { prepare: (lines: Parameters<NonNullable<TtsAdapter['prepare']>>[0]) => tts.prepare!(lines) }),
+    ...(tts.clip && { clip: (line: Parameters<NonNullable<TtsAdapter['clip']>>[0]) => tts.clip!(line) }),
   };
 }
 

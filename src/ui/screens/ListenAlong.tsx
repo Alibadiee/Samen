@@ -1,19 +1,16 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
+import { BOOK } from '../../content/book';
 import { canSayEnglish, sayEnglish } from '../../adapters/english';
-import { beatsOf, LISTEN_MINUTES, makeTape, trackMs, type Beat, type Track } from '../../learn/listen';
-import { stageAt } from '../cast/act';
-import { useSpeaking } from '../cast/live';
-import { byPhone, placeOfUnit } from '../cast/places';
-import { Stage } from '../cast/Stage';
+import { beatsOf, bookTape, chaptersRead, LISTEN_MINUTES, makeTape, trackMs, type Beat, type Track } from '../../learn/listen';
 import { ProgressBar } from '../components/bits';
 import { Lemma } from '../components/Lemma';
 import { Pic } from '../components/Pic';
-import { Star } from '../components/Star';
 import { useApp } from '../context';
+import { HearNow, type Said } from '../players/HearNow';
+import { PocketAudio, PocketPlayer } from '../players/PocketPlayer';
 import { playSound } from '../sound';
 import { useAwake } from '../useAwake';
 import { useLive } from '../useService';
-import { lemmaLabel } from '../../content/spoken';
 
 const wait = (ms: number, signal: AbortSignal) =>
   new Promise<void>((resolve) => {
@@ -21,67 +18,17 @@ const wait = (ms: number, signal: AbortSignal) =>
     signal.addEventListener('abort', () => (clearTimeout(t), resolve()), { once: true });
   });
 
-type Said = Extract<Beat, { say: unknown }>;
-
-/** What someone hears now, large enough to read from across the kitchen. */
-function Now({ track, beat, said, answered }: { track: Track; beat: Beat | undefined; /** The last thing that was said: it stays on the screen in the silence after it. */ said: Said | undefined; answered: boolean }) {
-  const speaking = useSpeaking();
-  const line = said?.line;
-  const cast = useMemo(() => {
-    if (track.kind !== 'talk') return [];
-    if (track.story) return stageAt(track.story, line ?? -1);
-    const { speakers, lines } = track.talk;
-    const spots = speakers.length === 2 ? [180, 460] : [120, 320, 520];
-    return stageAt({ start: Object.fromEntries(speakers.map((s, i) => [s.name, { x: spots[i]!, ...(byPhone(track.unit!) && { hold: 'phone' as const }) }])), lines }, line ?? -1);
-  }, [track, line]);
-
-  if (track.kind === 'talk') {
-    const l = line === undefined ? undefined : track.talk.lines[line];
-    return (
-      <div className="stack hear-talk">
-        <h2 lang="nl">{track.talk.title}</h2>
-        <Stage place={track.story?.place ?? placeOfUnit(track.unit!)} rain={track.story?.rain} cast={cast} voices={Object.fromEntries(track.talk.speakers.map((s) => [s.name, s.voice]))} line={speaking} label={track.talk.setting} />
-        {l ? (
-          <div className="hear-line">
-            <p className="nl" lang="nl">
-              {l.nl}
-            </p>
-            <p className="muted">{said?.say === 'en' ? l.en : '\u00a0'}</p>
-          </div>
-        ) : (
-          <p className="muted hear-line">{track.talk.setting}</p>
-        )}
-      </div>
-    );
-  }
-  const { l, ask } = track;
-  const why = beat && 'pause' in beat ? beat.why : undefined;
-  const nl = ask === 'nl' || answered;
-  const en = ask === 'en' || answered;
-  return (
-    <div className="stack hear-word">
-      <span className="hear-pic">{en && <Pic l={l} size="l" />}</span>
-      <p className={`headword${lemmaLabel(l).length > 18 ? ' long' : ''}`}>{nl ? <Lemma l={l} /> : l.en}</p>
-      <p className="big">{nl && en ? l.en : '\u00a0'}</p>
-      <p className="nl" lang="nl">
-        {ask === 'nl' && answered ? l.example.nl : '\u00a0'}
-      </p>
-      <p className="hear-cue" role="status">
-        {why === 'repeat' ? 'Say it after me' : why === 'think' ? (ask === 'en' ? 'Say it in Dutch' : 'What does it mean?') : '\u00a0'}
-      </p>
-      <Star id={track.id} label={lemmaLabel(l)} />
-    </div>
-  );
-}
-
 /** Luister mee: words and conversations for the ears, without reading or pressing anything. */
-export function ListenAlong() {
+export function ListenAlong({ onlyBook = false }: { onlyBook?: boolean }) {
   const { adapters, learning, profileId, go } = useApp();
   const tts = adapters.tts;
   const tonight = useLive(() => learning.tonight(profileId), [profileId]);
   const [minutes, setMinutes] = useState(10);
   const [english, setEnglish] = useState(true);
   const [slow, setSlow] = useState(false);
+  const [book, setBook] = useState(onlyBook);
+  const [pocket, setPocket] = useState(false);
+  const [audio, setAudio] = useState<PocketAudio | null>(null);
   const [tape, setTape] = useState<Track[] | null>(null);
   const [at, setAt] = useState(0);
   const [beat, setBeat] = useState<Beat>();
@@ -136,6 +83,7 @@ export function ListenAlong() {
   const finish = (tracks: Track[], upTo: number) => {
     halt();
     setPlaying(false);
+    setAudio(null);
     pay(true);
     const words = [...new Map(tracks.slice(0, upTo).flatMap((t) => (t.kind === 'word' ? [[t.id, t] as const] : []))).values()];
     if (total.current < 30_000) return go({ name: 'home' });
@@ -185,10 +133,12 @@ export function ListenAlong() {
     setProblem(null);
     setOver(null);
     total.current = 0;
-    both.current = english && canSayEnglish();
-    const made = makeTape({ units: learning.units, st: tonight.st, cards: tonight.cards, dayStart: tonight.dayStart, minutes, english: both.current, seed: String(Date.now()) });
+    // The English is the device's own voice, which a locked phone does not let speak.
+    both.current = english && !pocket && canSayEnglish();
+    const made = book ? bookTape(tonight.st, minutes, both.current) : makeTape({ units: learning.units, st: tonight.st, cards: tonight.cards, dayStart: tonight.dayStart, minutes, english: both.current, seed: String(Date.now()) });
     setTape(made);
-    void play(made, 0);
+    if (pocket) setAudio(new PocketAudio());
+    else void play(made, 0);
   };
   const pause = () => {
     halt();
@@ -201,7 +151,7 @@ export function ListenAlong() {
     void play(tape, Math.max(0, at + d));
   };
 
-  const on = tape !== null && !over;
+  const on = tape !== null && !over && !audio;
   const keys = useRef({ toggle, move });
   useEffect(() => {
     keys.current = { toggle, move };
@@ -241,6 +191,8 @@ export function ListenAlong() {
 
   const sums = useMemo(() => (tape ?? []).map((t) => trackMs(t, english)), [tape, english]);
   if (!tonight) return <p>Loading…</p>;
+  const read = chaptersRead(tonight.st).length;
+  const withEnglish = english && !pocket;
 
   if (over)
     return (
@@ -281,20 +233,36 @@ export function ListenAlong() {
           <span lang="nl">Luister mee</span>
         </h1>
         <p className="lead">Dutch for your ears, while you cook, walk or sit on the train. Press start once and put your phone down.</p>
-        <ol className="ride">
-          <li>
-            <strong>Your own words</strong>
-            <span>With a moment to think, and one to say them aloud</span>
-          </li>
-          <li>
-            <strong>A conversation</strong>
-            <span>First in Dutch, then line by line{english && ' with the English'}</span>
-          </li>
-          <li>
-            <strong>The words once more</strong>
-            <span>{english ? 'Now from English to Dutch' : 'And new ones'}</span>
-          </li>
-        </ol>
+        {read > 0 && (
+          <div className="row" role="group" aria-label="What to listen to">
+            <button type="button" className="chip" aria-pressed={!book} onClick={() => setBook(false)}>
+              A bit of everything
+            </button>
+            <button type="button" className="chip" aria-pressed={book} onClick={() => setBook(true)}>
+              The book
+            </button>
+          </div>
+        )}
+        {book ? (
+          <p>
+            The story of <span lang="nl">{BOOK.title}</span> once more, {read === 1 ? 'the chapter' : `the last of the ${read} chapters`} you have read. You know what happens, so your ears can do the work.
+          </p>
+        ) : (
+          <ol className="ride">
+            <li>
+              <strong>Your own words</strong>
+              <span>With a moment to think, and one to say them aloud</span>
+            </li>
+            <li>
+              <strong>{read ? 'A conversation, or a chapter you have read' : 'A conversation'}</strong>
+              <span>First in Dutch, then line by line{withEnglish && ' with the English'}</span>
+            </li>
+            <li>
+              <strong>The words once more</strong>
+              <span>{withEnglish ? 'Now from English to Dutch' : 'And new ones'}</span>
+            </li>
+          </ol>
+        )}
         <div className="row" role="group" aria-label="How long">
           {LISTEN_MINUTES.map((m) => (
             <button key={m} type="button" className="chip" aria-pressed={minutes === m} onClick={() => setMinutes(m)}>
@@ -303,20 +271,39 @@ export function ListenAlong() {
           ))}
         </div>
         <div className="row" role="group" aria-label="What you hear">
-          <button type="button" className="chip" aria-pressed={english} onClick={() => setEnglish(!english)}>
+          <button type="button" className="chip" aria-pressed={withEnglish} disabled={pocket} onClick={() => setEnglish(!english)}>
             English too
           </button>
           <button type="button" className="chip" aria-pressed={slow} onClick={() => setSlow(!slow)}>
             Slow
           </button>
+          {tts.clip && (
+            <button type="button" className="chip" aria-pressed={pocket} onClick={() => setPocket(!pocket)}>
+              Screen off
+            </button>
+          )}
         </div>
         <div>
           <button type="button" className="primary big" onClick={begin}>
             Start listening
           </button>
         </div>
-        <p className="small muted">Samen keeps your screen on while it talks, because a locked phone goes silent.</p>
+        <p className="small muted">{pocket ? 'It plays on when you lock your phone. All in Dutch, because the English voice stops with the screen.' : 'Samen keeps your screen on while it talks, because a locked phone goes silent.'}</p>
       </section>
+    );
+
+  if (audio)
+    return (
+      <PocketPlayer
+        audio={audio}
+        tape={tape}
+        slow={slow}
+        title={book ? BOOK.title : 'Luister mee'}
+        onEnd={(ms, upTo) => {
+          total.current = ms;
+          finish(tape, upTo);
+        }}
+      />
     );
 
   const all = sums.reduce((a, b) => a + b, 0) || 1;
@@ -332,7 +319,7 @@ export function ListenAlong() {
       </div>
       <div className="card play">
         <div className="play-body hear">
-          <Now key={at} track={tape[at]!} beat={beat} said={said} answered={answered} />
+          <HearNow key={at} track={tape[at]!} beat={beat} said={said} answered={answered} />
         </div>
         {english && !canSayEnglish() && <p className="small muted">This device has no English voice, so the meanings are only on the screen.</p>}
         {problem && (

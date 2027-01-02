@@ -661,6 +661,7 @@ td, th { padding: 0.4rem 0.5rem; border-bottom: 1px solid var(--line); text-alig
 .hear-talk .stage { height: 42vh; max-height: 26rem; aspect-ratio: auto; }
 @media (max-width: 560px) { .hear-talk .stage { height: auto; aspect-ratio: 16 / 10; } }
 .hear-buttons { position: sticky; bottom: 0; background: var(--bg); display: flex; justify-content: center; align-items: center; gap: 1rem; padding: 1rem 0 calc(1.5rem + env(safe-area-inset-bottom)); }
+.pocket-note { text-align: center; }
 .hear-buttons button { min-width: 4.5rem; min-height: 4.5rem; border-radius: 999px; font-size: 1.5rem; }
 .hear-buttons .primary { min-width: 9rem; }
 

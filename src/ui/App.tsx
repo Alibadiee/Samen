@@ -102,7 +102,7 @@ function Screen({ route, signedIn }: { route: Route; signedIn: boolean }) {
     case 'sounds':
       return <Sounds key={route.id} id={route.id} />;
     case 'listen':
-      return <ListenAlong />;
+      return <ListenAlong key={String(!!route.book)} onlyBook={route.book} />;
     case 'settings':
       return <Settings />;
   }
