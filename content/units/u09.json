@@ -1079,12 +1079,13 @@
           "why": "werken takes hebben."
         }
       ],
-      "fa": "Persian also forms its present perfect with a participle + auxiliary (کرده‌ام), but Dutch splits the two parts: auxiliary second, participle last."
+      "fa": "مثل «خورده‌ام» از دو تکه ساخته می‌شود، ولی تکه‌ها از هم جدا می‌شوند: heb در جای دوم و gegeten آخر جمله. برای «دیروز خوردم» هم همین شکل را می‌گویند."
     },
     {
       "id": "g-participle",
       "tag": "participle",
       "title": "Making the past participle",
+   "fa": "اول فعل ge می‌آید و آخرش t یا d: werken، gewerkt. فعل‌هایی که با be، ver، ont شروع می‌شوند ge نمی‌گیرند. فعل‌های بی‌قاعده را مثل لغت حفظ کنید.",
       "explanation": "Regular verbs make the participle with *ge-* + stem + *-t* or *-d*. Take the infinitive minus *-en* to find the sound before the ending. If that letter is one of the consonants in *'t kofschip* (t, k, f, s, ch, p), add *-t*: *werken → gewerkt, koken → gekookt*. Otherwise add *-d*: *spelen → gespeeld, wandelen → gewandeld*. Look at the infinitive, not the spelling of the stem: *leven → geleefd*, *verhuizen → verhuisd*.\n\nA participle never ends in a double letter: *praten → gepraat*, not *gepraatt*.\n\nSeparable verbs put *ge* in the middle: *opruimen → opgeruimd, schoonmaken → schoongemaakt, uitslapen → uitgeslapen*. Verbs that start with *be-, ge-, her-, ont-, ver-* get no *ge-*: *bezoeken → bezocht, vertellen → verteld, ontmoeten → ontmoet*.\n\nMany common verbs are irregular and often end in *-en*: *lezen → gelezen, slapen → geslapen, kijken → gekeken, eten → gegeten, drinken → gedronken, zien → gezien, doen → gedaan, kopen → gekocht*. Learn these as fixed forms.",
       "examples": [
         {

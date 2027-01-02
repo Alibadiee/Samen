@@ -1028,12 +1028,13 @@
      "why": "In a subordinate clause the verb goes to the end."
     }
    ],
-   "fa": "فارسی برای هر سه «وقتی» می‌گوید. Ask yourself: one time in the past? Then toen."
+   "fa": "فارسی برای هر سه «وقتی» می‌گوید. یک بار در گذشته: toen. هر بار، یا در آینده: als. در سؤال «کِی؟»: wanneer."
   },
   {
    "id": "g-sub",
    "tag": "subordinators",
    "title": "voordat, nadat, zodra, totdat, sinds, terwijl",
+   "fa": "voordat قبل از اینکه، nadat بعد از اینکه، zodra به محض اینکه، totdat تا وقتی که، sinds از وقتی که، terwijl در حالی که. بعد از همهٔ این‌ها فعل آخر می‌آید، مثل فارسی.",
    "explanation": "These words start a subordinate clause, so the conjugated verb goes to the end: *voordat u **begint***, *zodra de uitslag er **is***.\n\n- **voordat** = before: *Was uw handen voordat u de zalf smeert.*\n- **nadat** = after. It often takes the perfect or past perfect: *Nadat ik had gegeten, nam ik de tablet.*\n- **zodra** = as soon as\n- **totdat** = until\n- **sinds** = since (from that moment): *Sinds ik dit slik, slaap ik beter.* Dutch uses the **present** here, where English says *have been*.\n- **terwijl** = while\n\nDo not confuse the conjunctions with the prepositions **voor** and **na**, which take a noun: *na **het eten***, *voor **de operatie***, but *nadat **ik heb gegeten***.\n\nWith a separable verb, the two parts join at the end: *voordat u de tablet **inneemt**.*",
    "examples": [
     {

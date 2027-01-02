@@ -992,12 +992,13 @@
      "why": "Change the pronoun to your own point of view and put the verb at the end."
     }
    ],
-   "fa": "Persian also reports speech with که, but in Dutch the verb of the dat-clause must go to the end."
+   "fa": "مثل «گفت که…». بعد از dat فعل آخر جمله می‌رود: Hij zegt dat hij ziek is. یادتان باشد «من» به «او» تبدیل شود."
   },
   {
    "id": "g-of",
    "tag": "subordinators",
    "title": "Indirect questions with of and question words",
+   "fa": "of اینجا یعنی «آیا» یا «که … یا نه»: Ik weet niet of hij komt یعنی «نمی‌دانم می‌آید یا نه». فعل آخر می‌آید و dat لازم نیست.",
    "explanation": "A question inside another sentence is a subordinate clause, so the verb goes to the end and there is no inversion.\n\n**Yes/no questions** get *of* (‘whether’): *Rijdt de trein?* → *Ik weet niet **of** de trein **rijdt**.* English ‘if’ in this sense is *of*, never *als*. *Als* means ‘if’ for a condition: *Als de trein niet rijdt, werk ik thuis.*\n\n**Questions with a question word** keep that word as the link, without *of*: *Waarom staken ze?* → *Weet jij **waarom** ze **staken**?* The same goes for *wat, wie, waar, wanneer, hoe, hoeveel, welke*.\n\nUseful openings: *Ik vraag me af of …*, *Weet u of …?*, *Kunt u mij vertellen wanneer …?*, *Hij vroeg of …*\n\nA separable verb is written as one word at the end: *Ze vraagt of de trein **uitvalt**.*",
    "examples": [
     {

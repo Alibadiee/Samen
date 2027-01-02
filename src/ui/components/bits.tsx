@@ -96,20 +96,23 @@ export function Speak({ big = false, text, voice, speaker, label = 'Listen', aut
   );
 }
 
-export function PersianNote({ text, shown = false }: { text?: string; /** Open from the start. */ shown?: boolean }) {
+export function PersianNote({ text, shown = false }: { text?: string; /** Always there, without a button. */ shown?: boolean }) {
   const { showPersian } = useApp();
-  const [open, setOpen] = useState(shown);
+  const [open, setOpen] = useState(false);
   if (!text || !showPersian) return null;
+  const note = (
+    <div className="persian" lang="fa">
+      {/* Dutch words inside keep their own direction, and short ones stay on one line. */}
+      {text.split(/([A-Za-zÀ-ÿ’'][A-Za-zÀ-ÿ’' ,?-]*[A-Za-zÀ-ÿ?])/).map((t, i) => (i % 2 ? <bdi key={i} lang="nl" className={t.length < 22 ? 'word' : undefined}>{t}</bdi> : t))}
+    </div>
+  );
+  if (shown) return note;
   return (
     <div>
       <button type="button" className="chip" aria-expanded={open} onClick={() => setOpen(!open)}>
         فارسی note
       </button>
-      {open && (
-        <div className="persian" lang="fa">
-          {text}
-        </div>
-      )}
+      {open && note}
     </div>
   );
 }

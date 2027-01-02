@@ -1074,12 +1074,13 @@
           "why": "missen has a direct object and takes hebben."
         }
       ],
-      "fa": "Persian uses one auxiliary for this; Dutch chooses between hebben and zijn verb by verb. Learn the auxiliary together with the participle."
+      "fa": "فارسی برای همهٔ فعل‌ها یک شکل دارد (رفته‌ام، خورده‌ام). هلندی برای رفتن از جایی به جایی و تغییر حالت zijn می‌خواهد: Ik ben gegaan، ولی Ik heb gegeten."
     },
     {
       "id": "g-irregular",
       "tag": "participle",
       "title": "Irregular participles",
+   "fa": "این فعل‌ها قاعده ندارند، مثل «دیدن» و «بین» در فارسی. همراه heb یا ben حفظشان کنید: ik heb gezien، ik ben gekomen.",
       "explanation": "Many of the most common verbs are **strong**: the vowel often changes and the participle ends in *-en*, not in *-t* or *-d*. There is no rule that predicts every form, but there are families that sound alike:\n\n- ij → e: *blijven → gebleven, rijden → gereden, kijken → gekeken*\n- ie → o: *vliegen → gevlogen, verliezen → verloren*\n- i → o or u: *beginnen → begonnen, vinden → gevonden*\n- same vowel: *komen → gekomen, lopen → gelopen, vallen → gevallen*\n\nA few are fully irregular: *zijn → geweest, gaan → gegaan, doen → gedaan, brengen → gebracht, kopen → gekocht*.\n\nThe rules for prefixes still apply. Separable verbs put *ge* in the middle: *aankomen → aangekomen, uitvallen → uitgevallen*. Verbs with *be-, ver-, ont-, ge-* get no extra *ge*: *vertrekken → vertrokken, vergeten → vergeten, gebeuren → gebeurd, beginnen → begonnen*. Learn each verb as a set of three: *komen, kwam, is gekomen*.",
       "examples": [
         {

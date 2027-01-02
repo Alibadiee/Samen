@@ -1109,7 +1109,7 @@
           "why": "Adjectives ending in r take -der."
         }
       ],
-      "fa": "Persian -تر and -ترین work like Dutch -er and -st, so the idea is familiar. \"than\" (از) is dan."
+      "fa": "er همان «تر» و st همان «ترین» است: warm، warmer، warmst. «از» در مقایسه می‌شود dan: warmer dan gisteren یعنی «گرم‌تر از دیروز»."
     },
     {
       "id": "g-demadj",
@@ -1159,7 +1159,7 @@
           "why": "No -e when the adjective comes after the verb."
         }
       ],
-      "fa": "Persian has no gender and no adjective ending, so first check de/het, then add -e."
+      "fa": "فارسی فقط «این» و «آن» دارد. در هلندی برای de-کلمه‌ها deze و die و برای het-کلمه‌ها dit و dat. پس اول ببینید کلمه de است یا het."
     }
   ],
   "dialogue": {

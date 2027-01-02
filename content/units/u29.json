@@ -1085,7 +1085,7 @@
           "why": "For something that did not happen in the past, use the past perfect in both parts."
         }
       ],
-      "fa": "Persian \"اگر\" also starts a condition. The difference: when the als-part comes first, Dutch then needs the verb immediately after the comma."
+      "fa": "als مثل «اگر» است. وقتی جمله با als شروع می‌شود، بعد از ویرگول بلافاصله فعل می‌آید: Als het regent, blijf ik thuis. فارسی این جابه‌جایی را ندارد."
     },
     {
       "id": "g-pluperfect",
@@ -1122,7 +1122,7 @@
           "why": "The participle goes to the end of the clause."
         }
       ],
-      "fa": "It works like the Persian ماضی بعید (زنگ زده بودم)."
+      "fa": "همان «زنگ زده بودم» و «رفته بودم» است: had gebeld، was gegaan. هر فعلی که با ben می‌آمد، اینجا was می‌گیرد و هر فعلی که با heb می‌آمد، had."
     }
   ],
   "dialogue": {

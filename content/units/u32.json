@@ -1065,12 +1065,13 @@
           "why": "After want the word order stays that of a main clause."
         }
       ],
-      "fa": "Persian puts the verb last in both kinds of clause. In Dutch only the subordinate clause does that."
+      "fa": "خلاصهٔ کل دوره: در جملهٔ اصلی فعل جای دوم است؛ بعد از کلمه‌هایی مثل omdat و dat و als، مثل فارسی، آخر می‌رود."
     },
     {
       "id": "g-formeel",
       "tag": "discourse",
       "title": "Formal writing: structure and linking words",
+   "fa": "در نوشتهٔ رسمی اول موضوع، بعد دلیل و آخر درخواست را بنویسید. کلمه‌هایی مثل ten eerste (اولاً)، daarnaast (علاوه بر این) و daarom (به همین دلیل) بخش‌ها را به هم وصل می‌کنند.",
       "explanation": "An exam e-mail to an organisation has a fixed shape.\n\n**Aanhef:** *Geachte heer, mevrouw,* or *Geachte mevrouw De Vries,*. **Opening:** say why you write: *Naar aanleiding van uw advertentie … / Ik schrijf u omdat …* **Middle:** one point per paragraph; answer every content point in the task. **Closing:** *Ik hoor graag van u. / Alvast bedankt.* then *Met vriendelijke groet,* and your name.\n\nUse **u** and *uw* throughout; do not mix with *je*. Ask politely with *zou*: *Zou u mij kunnen laten weten …?*\n\n**Linking words** make your text clear: reason *omdat, want, namelijk, daarom*; contrast *maar, echter, hoewel*; addition *ook, bovendien, tevens*; example *bijvoorbeeld*; order *ten eerste, daarna, ten slotte*.\n\nNote: *namelijk* stands in the middle of a main clause, and *echter* usually does too: *Ik kan **echter** niet komen.*",
       "examples": [
         {

@@ -1105,12 +1105,13 @@
      "why": "With we the plural is zullen."
     }
    ],
-   "fa": "فارسی «خواهم» دارد، اما زبان روزمره اغلب زمان حال را می‌گوید؛ Dutch does the same. Keep zal for promises and offers."
+   "fa": "در فارسی روزمره هم برای آینده زمان حال می‌گوییم: «فردا می‌آیم»، Ik kom morgen. برای برنامه gaan و برای قول دادن و پیشنهاد zullen بگویید."
   },
   {
    "id": "g-dat",
    "tag": "subordinators",
    "title": "dat-clauses: Ik hoop dat…, Ik denk dat…",
+   "fa": "dat همان «که» در «فکر می‌کنم که…» است. در فارسی می‌شود نگفتش، در هلندی معمولاً لازم است. بعد از آن فعل آخر می‌آید: Ik denk dat hij komt.",
    "explanation": "After verbs like *hopen, denken, weten, verwachten, beloven, vinden* and expressions like *ik ben bang* you can add a clause with **dat** (*that*). In English you may drop *that*; in Dutch you normally keep it.\n\nThe clause is subordinate, so **all verbs go to the end**: *Ik hoop **dat** ik het examen **haal**.* With gaan, zullen or a modal, both verbs are at the end, the conjugated one usually first: *Ik denk dat ik **ga verhuizen**.* *Ik beloof dat ik **zal komen**.*\n\nIn the perfect both orders are fine: *dat hij **is geslaagd*** or *dat hij **geslaagd is***.\n\nA separable verb stays together: *Ik denk dat ik **me aanmeld**.*\n\nWhen the dat-clause comes first, the main clause starts with its verb: *Dat hij komt, **weet** ik zeker.*\n\nTo hope or plan to do something yourself you can also use **te**: *Ik hoop snel werk **te** vinden.*",
    "examples": [
     {

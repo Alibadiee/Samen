@@ -1074,12 +1074,13 @@
           "why": "Separable verbs stay together at the end of a subordinate clause, and the main clause then starts with its verb."
         }
       ],
-      "fa": "Persian uses ماضی ساده for the main line and ماضی بعید for the earlier past, very similar to Dutch."
+      "fa": "خیلی شبیه فارسی: ماجرای اصلی با گذشتهٔ ساده (kwam، zag) و آنچه پیش‌تر افتاده با «رفته بود» (was gegaan) گفته می‌شود."
     },
     {
       "id": "g-volgwoorden",
       "tag": "discourse",
       "title": "Linking a story: toen, nadat, voordat, zodra, daarna",
+   "fa": "toen وقتی که یا بعد، nadat بعد از اینکه، voordat قبل از اینکه، zodra به محض اینکه، daarna بعد از آن. بعد از daarna اول فعل می‌آید: Daarna ging ik.",
       "explanation": "Story words come in two groups, and they change the word order differently.\n\n**Conjunctions** start a subordinate clause, so the verb goes to the end: *toen* (when, once in the past), *nadat* (after), *voordat* (before), *zodra* (as soon as), *terwijl* (while). *Terwijl ik **zocht**, belde Ali de slotenmaker.* With *nadat*, the first action usually has the past perfect: *Nadat we **hadden** gegeten, gingen we.*\n\n**Adverbs** take position 1 and are followed directly by the verb (inversion): *daarna, toen (then), opeens, vervolgens, uiteindelijk, gelukkig*. *Daarna **ging** de telefoon.*\n\nNotice that *toen* is both: *Toen ik thuiskwam, …* (conjunction, verb at the end) and *Toen ging ik naar huis.* (adverb, verb second).",
       "examples": [
         {

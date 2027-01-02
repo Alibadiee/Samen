@@ -212,7 +212,7 @@ describe('lessons', () => {
           pickAll(unit.readings.find((r) => r.id === step.id)!.questions);
           break;
         case 'grammar': {
-          const btn = screen.getByText('Practise it');
+          const btn = screen.getByText('I know this');
           fireEvent.click(btn);
           fireEvent.click(btn);
           break;

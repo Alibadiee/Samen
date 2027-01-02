@@ -1298,6 +1298,7 @@
    "id": "g-er",
    "tag": "erUses",
    "title": "er is and er zijn",
+   "fa": "«هست» و «وجود دارد» در هلندی با er گفته می‌شود: یکی باشد er is، چند تا باشد er zijn. کلمهٔ er را نمی‌شود انداخت.",
    "explanation": "To say that something exists or is somewhere, Dutch uses **er is** (one thing) and **er zijn** (more than one): *Er is een balkon. Er zijn twee slaapkamers.*\n\n*Er* here is an empty \"holder\": it takes first position so that the new information can come later. It is used with **new, indefinite** things: *een, twee, veel, geen* or no article. With *de, het* or *mijn* you do not use it: *Het balkon is klein.*\n\nIn questions the verb comes first: *Is er een supermarkt in de buurt? Zijn er winkels?*\n\nIf you start with a place, *er* usually stays after the verb: *In de buurt is er een park.* It can also be left out after a place: *In de tuin staat een tafel.*\n\nDutch often replaces *is/zijn* with a position verb: *Er **staat** een bank* (upright), *Er **ligt** een boek* (flat), *Er **hangt** een lamp* (hanging).\n\nNote: in Persian you simply say *هست* at the end; in Dutch you need both *er* and the verb, early in the sentence.",
    "examples": [
     {
@@ -1343,6 +1344,7 @@
    "id": "g-prep",
    "tag": "prepositions",
    "title": "Prepositions of place",
+   "fa": "op یعنی روی، in یعنی توی، onder یعنی زیر، naast یعنی کنار، tussen یعنی بین. مثل فارسی قبل از اسم می‌آیند، ولی «ـِ» ندارند: naast de bank یعنی «کنارِ مبل».",
    "explanation": "The most useful prepositions for places:\n\n- *in* (in), *op* (on), *onder* (under), *boven* (above)\n- *naast* (next to), *tussen* (between), *tegenover* (opposite)\n- *voor* (in front of), *achter* (behind)\n- *aan* (on the side of, hanging on): *aan de muur, aan het plein*\n- *bij* (at, near): *bij de bakker, bij het stoplicht*\n\nMovement: *naar* (to), *uit* (out of), *over* (across, over), *langs* (past, along), *door* (through).\n\n*Op de hoek* (on the corner), *om de hoek* (around the corner), *in de buurt* (nearby), *aan de rechterkant* (on the right-hand side).\n\nPrepositions rarely translate one to one, so learn them in fixed phrases. Dutch says *op school, op het werk, in het park, aan tafel*.\n\nLonger route: *naar de bank toe*, and *tot aan het kruispunt* (as far as the junction).",
    "examples": [
     {
@@ -1384,6 +1386,7 @@
    "id": "g-imp",
    "tag": "imperative",
    "title": "Giving instructions: the imperative",
+   "fa": "برای دستور دادن فقط ریشهٔ فعل را بگویید، بدون فاعل: Zet het hier (بگذارش اینجا). با even یا maar لحن دوستانه‌تر می‌شود.",
    "explanation": "To give directions or instructions, use the **stem** of the verb in first position, without a subject: *Loop rechtdoor. Wacht hier. Ga naar links.*\n\nSeparable verbs split, with the prefix at the end: *Sla rechts af* comes from *rechts afslaan*; *Steek de straat over* comes from *oversteken*.\n\nThe imperative of *zijn* is *wees*: *Wees voorzichtig.*\n\nPlain imperatives are normal for directions, but for requests they can sound direct. Make them friendlier with small words such as *maar* and *even*: *Kom maar binnen. Wacht even.*\n\nWith strangers you can also use the polite form with *u*: *U loopt rechtdoor* or *Gaat u maar rechtdoor.*\n\nA very common alternative for directions is a normal statement: *Je gaat bij het stoplicht linksaf.* Note the inversion after a time or order word: *Dan ga je rechts.*",
    "examples": [
     {

@@ -26,7 +26,7 @@ describe('a hard sound', () => {
         <EarsPlayer lesson={s} onClose={vi.fn()} onDone={onDone} />
       </AppContext.Provider>,
     );
-    expect(screen.getByText(s.fa)).toBeTruthy();
+    expect(document.querySelector('.persian')?.textContent).toBe(s.fa);
     fireEvent.click(screen.getByText('Start'));
     for (let i = 0; i < 8; i++) {
       const group = s.groups.findIndex((g) => g.words.some((w) => bare(w) === said.at(-1)));

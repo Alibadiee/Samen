@@ -959,7 +959,7 @@
           "why": "Dutch has no helper \"do\" in questions."
         }
       ],
-      "fa": "Persian keeps statement word order in questions; Dutch moves the verb."
+      "fa": "در فارسی با لحن سؤال می‌کنیم و جای کلمه‌ها عوض نمی‌شود. در هلندی فعل جلو می‌آید: Kom je morgen? و با کلمهٔ پرسشی: Waar woon je?"
     },
     {
       "id": "g-indirect",
@@ -1005,7 +1005,7 @@
           "why": "Subject first, and the separable verb joins up at the end."
         }
       ],
-      "fa": "Like Persian, the verb comes last in the embedded part."
+      "fa": "«می‌دانید ایستگاه کجاست؟» در بخش دوم مثل فارسی فعل آخر می‌آید: Weet u waar het station is?"
     }
   ],
   "dialogue": {

@@ -996,12 +996,13 @@
           "why": "zodat also sends the verb to the end."
         }
       ],
-      "fa": "Persian اگرچه is often followed by ولی. In Dutch never add maar after a hoewel clause."
+      "fa": "hoewel یعنی «با اینکه». در فارسی بعدش «ولی» می‌آوریم، در هلندی بعد از hoewel هیچ‌وقت maar نمی‌آید. zodat یعنی «طوری که»، tenzij یعنی «مگر اینکه»."
     },
     {
       "id": "g-discourse",
       "tag": "discourse",
       "title": "Linking ideas in an argument",
+   "fa": "daarom برای همین، toch با این حال، bovendien علاوه بر این، echter اما. وقتی جمله با یکی مثل daarom شروع شود، اول فعل می‌آید و بعد فاعل: Daarom ga ik.",
       "explanation": "Good arguments need signposts. Dutch has two kinds, and they build the sentence differently.\n\n**Linking adverbs** such as *bovendien* (moreover), *daarom* (that is why), *toch* (still) and *kortom* (in short) are part of the sentence. At the start they fill position 1, so the verb follows at once and the subject comes after it: *Bovendien **is** het duur.* They can also stand after the verb: *Het is bovendien duur.*\n\n**Coordinating conjunctions** such as *maar*, *want* and *dus* stand before position 1 and do not count: *maar het **is** duur.*\n\n*echter* (however) is formal and usually comes after the verb: *Het plan is echter duur.* *daarentegen* contrasts two things: *Ik daarentegen werk graag thuis.*\n\nA simple structure for an opinion: *Volgens mij…* (opinion), *Ten eerste… Bovendien…* (reasons), *Aan de andere kant…* (the other side), *Toch vind ik…* and *Kortom…* (conclusion). Note *Volgens mij **is** dat…*: *volgens mij* also fills position 1.",
       "examples": [
         {

@@ -1128,6 +1128,7 @@
    "id": "g-regular",
    "tag": "imperfect",
    "title": "The simple past: regular verbs",
+   "fa": "گذشتهٔ ساده با te یا de ساخته می‌شود: werkte، belde. برای جمع یک n اضافه کنید: werkten. همان قاعدهٔ t و d که در gewerkt و gebeld دیدید.",
    "explanation": "Dutch uses the simple past (*imperfectum*) to describe how things were: habits, situations and background. Regular verbs add **-te/-ten** or **-de/-den** to the stem. The stem is the *ik* form: *ik werk*, *ik woon*.\n\nUse **-te(n)** when the last letter of the verb minus *-en* is one of **t, k, f, s, ch, p** (the consonants in *'t kofschip*): *werken → werkte, werkten*; *fietsen → fietste*. Otherwise use **-de(n)**: *wonen → woonde*, *spelen → speelde*.\n\nBe careful with *v* and *z*: *leven → ik leefde*, *reizen → ik reisde*. The spelling changes to *f/s*, but the original letter decides the ending, so it is *-de*.\n\nThere is one form for all singular subjects (*ik, je, hij speelde*) and one for plural (*we, jullie, ze speelden*). In a main clause the past verb is still in position two: *Vroeger **speelde** ik buiten.*",
    "examples": [
     {
@@ -1217,7 +1218,7 @@
      "why": "One moment or period in the past takes toen, not als."
     }
    ],
-   "fa": "فارسی هم «گذشتهٔ استمراری» دارد (می‌رفتم). In Dutch the simple past often does the job of Persian می‌...‌م for past habits."
+   "fa": "این شکل‌ها را مثل «رفت» و «دید» حفظ کنید: ging، zag. گذشتهٔ ساده بیشتر برای تعریف کردن ماجرا و عادت‌های گذشته است، مثل «می‌رفتم»."
   }
  ],
  "dialogue": {

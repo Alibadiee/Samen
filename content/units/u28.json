@@ -970,12 +970,13 @@
           "why": "met becomes mee after waar."
         }
       ],
-      "fa": "Persian uses که plus a preposition with a pronoun (که با آن); Dutch joins it into one word: waarmee."
+      "fa": "«صندلی‌ای که رویش نشسته‌ام»: هلندی «که» و «روی» را یکی می‌کند: de stoel waarop ik zit. برای آدم‌ها با wie هم می‌شود: de man met wie ik praat."
     },
     {
       "id": "g-erprep",
       "tag": "erPreposition",
       "title": "er + preposition",
+   "fa": "برای چیزها «به آن» و «از آن» با er ساخته می‌شود: eraan، ervan. اگر جلوتر خودِ موضوع می‌آید، er جای آن را نگه می‌دارد: Ik denk eraan dat…",
       "explanation": "When a preposition refers back to a thing or an idea, do not use *het* or *dat* after it. Use **er** + preposition: *Ik wen aan het weer.* → *Ik wen **eraan**.*\n\nWhen there is an object, an adverb or *niet*, er and the preposition split: *Ik verbaas me **er** soms **over**.* *We hebben **er** gisteren lang **over** gesproken.*\n\nWith **daar** you stress the thing: *Daar ben ik het niet mee eens.* With **waar** you ask: *Waar denk je aan?*\n\ner + preposition can also announce a whole clause that follows: *Ik ben **er**aan gewend **dat** iedereen op tijd is.* *Ik verheug me **erop** (om) je te zien.*\n\nAgain, *met* becomes *mee* (*ermee*) and *tot* becomes *toe* (*ertoe*). For people use a pronoun: *Ik denk aan haar.*",
       "examples": [
         {

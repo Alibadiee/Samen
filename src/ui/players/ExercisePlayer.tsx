@@ -14,6 +14,7 @@ import { Portrait } from '../street/Portrait';
 import { IssueList, Listen, PersianNote, Speak } from '../components/bits';
 import { PronunciationView, SpeechInput } from '../components/SpeechInput';
 import { useApp } from '../context';
+import { GrammarRule } from './ContentViews';
 
 export interface ExerciseOutcome {
   score: number;
@@ -71,6 +72,7 @@ export function ExercisePlayer({ exercise: e, grammar, level = 'A2', test = fals
   const [tried, setTried] = useState<{ hint: string } | null>(null);
   const [hint, setHint] = useState<string | null>(null);
   const [asking, setAsking] = useState(false);
+  const [rule, setRule] = useState(false);
   const [text, setText] = useState(e.kind === 'errorSpot' ? e.sentence : '');
   const [gaps, setGaps] = useState<string[]>(e.kind === 'gapFill' ? e.gaps.map(() => '') : []);
   const [order, setOrder] = useState<number[]>([]);
@@ -497,6 +499,13 @@ export function ExercisePlayer({ exercise: e, grammar, level = 'A2', test = fals
   const wrongWords = diff?.model.filter((w) => w.changed).length ?? 0;
   const issues = !judged || oneTap ? [] : diff && wrongWords > Math.max(2, diff.model.length / 2) ? [] : judged.issues.filter((x) => !diff || !/^"[^"]*" (is (missing|not needed)|instead of "[^"]*")\.$/.test(x.message));
 
+  /** The way back to the explanation, for who made a mistake. */
+  const seeRule = grammar && !test && !oneTry && !rule && (
+    <button type="button" className="chip" onClick={() => setRule(true)}>
+      See the rule
+    </button>
+  );
+
   /** What was said, now that it gives nothing away. */
   const listened = e.kind === 'listenChoose' ? heardAlready : null;
 
@@ -507,6 +516,7 @@ export function ExercisePlayer({ exercise: e, grammar, level = 'A2', test = fals
         {body}
         {!test && <PersianNote text={e.fa} />}
         {hint && !judged && <p className="feedback warn">{hint}</p>}
+        {rule && grammar && <GrammarRule g={grammar} />}
       </div>
       {judged?.compare ? (
         <Dock
@@ -564,6 +574,7 @@ export function ExercisePlayer({ exercise: e, grammar, level = 'A2', test = fals
             </p>
           )}
           {e.kind === 'errorSpot' ? !judged.correct && <p>{e.why}</p> : <IssueList issues={issues} />}
+          {!judged.correct && seeRule}
           {listened && (
             <p>
               <Listen {...listened} /> <Dutch text={listened.text} />
@@ -596,6 +607,7 @@ export function ExercisePlayer({ exercise: e, grammar, level = 'A2', test = fals
             }
           >
             {tried && <p>{tried.hint}</p>}
+            {tried && seeRule}
           </Dock>
         )
       )}
