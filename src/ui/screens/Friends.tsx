@@ -1,7 +1,8 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import type { Game, GameMeta, Person } from '../../account/client';
+import { planGame, setOf } from '../../learn/gameItems';
 import { reach } from '../../account/street';
-import { COOP_INFO, hereItems, newSeed, PICK_MODES, makeCoopSet, scoreCoop, TOGETHER_ITEMS, togetherMode, type CoopAnswer, type CoopMode, type CoopProgress, type CoopSet } from '../../learn/coop';
+import { COOP_INFO, hereItems, PICK_MODES, scoreCoop, TOGETHER_ITEMS, togetherMode, type CoopAnswer, type CoopMode, type CoopProgress, type CoopSet } from '../../learn/coop';
 import { XpBurst } from '../components/bits';
 import { useApp } from '../context';
 import { Portrait } from '../street/Portrait';
@@ -224,7 +225,7 @@ export function Friends({ join, play, evening }: { join?: string; play?: string;
         if (waiting) return waiting;
         const friend = known.find((p) => p.id === play);
         if (!friend) throw new Error('That friend is not in your list any more.');
-        return hub.client.startGame(friend.id, { v: 1, mode, seed: newSeed(), upToUnit: Math.min(reach(st, learning.units), friend.unit), count: TOGETHER_ITEMS });
+        return hub.client.startGame(friend.id, { v: 1, ...planGame(mode, learning.units, [st], Math.min(reach(st, learning.units), friend.unit), TOGETHER_ITEMS) });
       })
       .then(open, (e: Error) => setError(e.message));
     // eslint-disable-next-line react-hooks/exhaustive-deps
@@ -249,12 +250,12 @@ export function Friends({ join, play, evening }: { join?: string; play?: string;
 
   if (!st) return null;
   const me: Player = { profileId, name: st.settings.displayName };
-  const newMeta = (friend: Person, mode: CoopMode, count = ITEMS): GameMeta => ({ v: 1, mode, seed: newSeed(), upToUnit: Math.min(reach(st, learning.units), friend.unit), count });
+  const newMeta = (friend: Person, mode: CoopMode, count = ITEMS): GameMeta => ({ v: 1, ...planGame(mode, learning.units, [st], Math.min(reach(st, learning.units), friend.unit), count) });
 
   const startHere = (friend: Person, mode: CoopMode) => {
     const meta = newMeta(friend, mode, hereItems(mode));
     setXp(null);
-    setStage({ name: 'here', friend, meta, set: makeCoopSet(mode, learning.units, meta.upToUnit, meta.seed, meta.count) });
+    setStage({ name: 'here', friend, meta, set: setOf(learning.units, meta) });
   };
 
   if (stage.name === 'results') {
@@ -269,7 +270,7 @@ export function Friends({ join, play, evening }: { join?: string; play?: string;
 
   const startSolo = () => {
     setXp(null);
-    setStage({ name: 'solo', set: makeCoopSet(mode, learning.units, reach(st, learning.units), newSeed(), ITEMS) });
+    setStage({ name: 'solo', set: setOf(learning.units, planGame(mode, learning.units, [st], reach(st, learning.units), ITEMS)) });
   };
 
   if (stage.name === 'solo') {
@@ -323,7 +324,7 @@ export function Friends({ join, play, evening }: { join?: string; play?: string;
           later={<>{g.friendName} has 48 hours from the start to finish. You both get the result and the XP then.</>}
           onFinish={(mine, theirs) => {
             if (!theirs?.done) return back();
-            setStage({ name: 'results', set: makeCoopSet(g.meta.mode, learning.units, g.meta.upToUnit, g.meta.seed, g.meta.count), here: false, players: [me, { profileId: g.friendProfileId, name: g.friendName }], answers: [mine, theirs.answers] });
+            setStage({ name: 'results', set: setOf(learning.units, g.meta), here: false, players: [me, { profileId: g.friendProfileId, name: g.friendName }], answers: [mine, theirs.answers] });
             // If this fails now, the next sync collects it.
             hub
               .checkGame(g.id)

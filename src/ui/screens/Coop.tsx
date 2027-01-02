@@ -1,7 +1,8 @@
 import { useEffect, useMemo, useRef, useState, type ReactNode } from 'react';
 import { lemmaLabel, rolePartner } from '../../content/spoken';
 import { checkAnswer, goodEnough, type CheckResult } from '../../learn/checker';
-import { compareCards, COOP_INFO, PICK_MODES, CoopChannel, hereItems, lookBack, makeCoopSet, newSeed, scoreCoop, type Again, type CardItem, type CoopAnswer, type CoopItem, type CoopMeta, type CoopMode, type CoopProgress, type CoopSet } from '../../learn/coop';
+import { compareCards, COOP_INFO, PICK_MODES, CoopChannel, hereItems, lookBack, scoreCoop, type Again, type CardItem, type CoopAnswer, type CoopItem, type CoopMeta, type CoopMode, type CoopProgress, type CoopSet } from '../../learn/coop';
+import { planGame, setOf } from '../../learn/gameItems';
 import { reach } from '../../account/street';
 import { lexemeOf } from '../../learn/planner';
 import { Listen, Speak, XpBurst } from '../components/bits';
@@ -95,6 +96,13 @@ function ItemPlayer({ item, next = 'Continue', onAnswer }: { item: CoopItem; /**
     answered.current = true;
     onAnswer(correct, took.current || Date.now() - start.current);
   };
+  // Nobody stays stuck: the first letter comes by itself, and later the next one. Who knows it at once scores more.
+  const [waited, setWaited] = useState(0);
+  useEffect(() => {
+    if (res || item.kind !== 'word') return;
+    const t = setTimeout(() => setWaited(waited + 1), 8000);
+    return () => clearTimeout(t);
+  }, [waited, res, item.kind]);
   if (item.kind === 'card') return <CardPlayer item={item} onAnswer={send} />;
   if (item.kind === 'exercise') return <ExercisePlayer exercise={item.exercise} oneTry next={next} onDone={(o) => onAnswer(o.correct, o.durationMs)} />;
   const check = () => {
@@ -107,12 +115,14 @@ function ItemPlayer({ item, next = 'Continue', onAnswer }: { item: CoopItem; /**
     if (soundsOn() && adapters.tts.recorded?.(line)) setTimeout(() => void adapters.tts.speak(line.text).catch(() => {}), 450);
   };
   const ok = !!res && goodEnough(res);
+  const word = item.answers[0]!.replace(/^(de|het) /, '');
+  const clue = waited ? `It starts with ${word.slice(0, Math.min(waited, 3))}… and has ${word.replace(/ /g, '').length} letters.` : item.hint;
   return (
     <div className="card play">
       <div className="play-body stack word">
         <h2>What is this in Dutch?</h2>
         <p className="big">{item.en}</p>
-        {item.hint && <p className="small muted">{item.hint}</p>}
+        <p className="small muted clue">{clue}</p>
         <input
           type="text"
           className={`answer ${res ? (ok ? 'good' : 'bad') : ''}`}
@@ -580,7 +590,7 @@ function RoleplayTogether({ set, players, onFinish }: OneDeviceProps) {
 
 /** A game on two devices, whichever way it travels. */
 export interface PlayChannel {
-  meta: Pick<CoopMeta, 'mode' | 'seed' | 'upToUnit' | 'count'> & { code?: string };
+  meta: Pick<CoopMeta, 'mode' | 'seed' | 'upToUnit' | 'count' | 'items'> & { code?: string };
   publish(p: Omit<CoopProgress, 'v'>): Promise<void>;
   progress(): Promise<Record<string, CoopProgress>>;
 }
@@ -588,7 +598,7 @@ export interface PlayChannel {
 interface TwoLaptopsProps {
   channel: PlayChannel;
   me: Player;
-  units: Parameters<typeof makeCoopSet>[1];
+  units: Parameters<typeof setOf>[0];
   /** Answers given before, when carrying on with a game. */
   initial?: CoopAnswer[];
   /** Shown while the other person has not joined. */
@@ -600,7 +610,7 @@ interface TwoLaptopsProps {
 
 /** Two devices: both play the same items and see each other's progress. */
 export function TwoLaptops({ channel, me, units, initial = [], invited, later, onFinish }: TwoLaptopsProps) {
-  const set = useMemo(() => makeCoopSet(channel.meta.mode, units, channel.meta.upToUnit, channel.meta.seed, channel.meta.count), [channel, units]);
+  const set = useMemo(() => setOf(units, channel.meta), [channel, units]);
   const [k, setK] = useState(initial.length);
   const [mine, setMine] = useState<CoopAnswer[]>(initial);
   const first = useRef(initial);
@@ -757,7 +767,7 @@ export function Coop({ join }: { join?: string }) {
   const startLocal = (partner: Player) => {
     const up = Math.min(reach(data.states[profileId]!, learning.units), reach(data.states[partner.profileId]!, learning.units));
     setPlayers([me, partner]);
-    setSet(makeCoopSet(mode, learning.units, up, newSeed(), hereItems(mode)));
+    setSet(setOf(learning.units, planGame(mode, learning.units, [data.states[profileId]!, data.states[partner.profileId]!], up, hereItems(mode))));
     setXp(null);
     setStage('play');
   };
@@ -800,7 +810,7 @@ export function Coop({ join }: { join?: string }) {
             const ps = [me, { profileId: partner?.profileId ?? 'unknown', name: partner?.displayName ?? 'Partner' }];
             // A game nobody joined is removed at once; a played game stays until the next sweep so the partner can read the result.
             if (!partner && channel.meta.hostProfileId === profileId) void channel.cleanUp().catch(() => {});
-            if (partner) void finish(makeCoopSet(channel.meta.mode, learning.units, channel.meta.upToUnit, channel.meta.seed, channel.meta.count), ps, [mine, partner.answers], channel.meta.code, false);
+            if (partner) void finish(setOf(learning.units, channel.meta), ps, [mine, partner.answers], channel.meta.code, false);
             else setStage('pick');
           }}
         />
@@ -859,7 +869,7 @@ export function Coop({ join }: { join?: string }) {
                   try {
                     const relay = await service.coopRelay();
                     const up = reach(data.states[profileId]!, learning.units);
-                    const ch = await CoopChannel.host(relay!, { mode, seed: newSeed(), upToUnit: up, count: 10, hostProfileId: profileId, hostName: me.name });
+                    const ch = await CoopChannel.host(relay!, { ...planGame(mode, learning.units, [data.states[profileId]!], up, 10), hostProfileId: profileId, hostName: me.name });
                     setChannel(ch);
                     setStage('remote');
                   } catch (e) {

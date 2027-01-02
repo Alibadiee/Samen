@@ -49,6 +49,7 @@ export interface GameMeta {
   seed: string;
   upToUnit: number;
   count: number;
+  items?: string[];
 }
 
 export interface GameSide {

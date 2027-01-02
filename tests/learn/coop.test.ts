@@ -1,6 +1,8 @@
 import { UNITS } from '../../src/content/load';
 import { checkAnswer } from '../../src/learn/checker';
 import { compareCards, COOP_GAME_TTL_MS, COOP_MODES, COOP_OPEN_MS, CoopChannel, CoopNotFoundError, lookBack, makeCoopSet, newCoopCode, newSeed, PICK_MODES, pointsFor, scoreCoop, seededShuffle, togetherMode } from '../../src/learn/coop';
+import { foldProfile } from '../../src/core/fold';
+import { planGame, setOf } from '../../src/learn/gameItems';
 import { FakeRelay } from '../../src/sync/fakeRelay';
 
 describe('co-op item sets', () => {
@@ -29,6 +31,29 @@ describe('co-op item sets', () => {
       expect(makeCoopSet(mode, UNITS, 1, 'n-x', 20).items).toHaveLength(20);
     }
     for (const seed of ['n-a', 'n-b', 'n-c']) expect(['u10', 'u11', 'u12']).toContain(makeCoopSet('roleplay', UNITS, 12, seed).roleplay!.unitId);
+  });
+
+  it('a duel asks what was learned, and for beginners the first words of the unit', () => {
+    const st = foldProfile('p', []);
+    const first = UNITS[0]!.lexicon.filter((l) => l.pos !== 'phrase').slice(0, 16).map((l) => `u01/${l.id}`);
+    expect(new Set(planGame('wordDuel', UNITS, [st], 1, 16).items)).toEqual(new Set(first));
+    for (const l of UNITS[2]!.lexicon) st.reviewsByCard[`w:u03:${l.id}:r`] = [{ rating: 3, wall: 1, durationMs: 1, eventId: l.id }];
+    const plan = planGame('wordDuel', UNITS, [st], 5, 16);
+    expect(plan.items!.every((id) => id.startsWith('u03/'))).toBe(true);
+    // The other device builds the same game from the plan, whatever its version draws by itself.
+    expect(setOf(UNITS, JSON.parse(JSON.stringify({ ...plan, seed: 'other' }))).items.map((i) => i.id)).toEqual(plan.items);
+    // Both have to know it when both are on this device.
+    expect(planGame('wordDuel', UNITS, [st, foldProfile('q', [])], 5, 16).items!.every((id) => id.startsWith('u05/'))).toBe(true);
+  });
+
+  it('a quiz asks the lessons that were done, and the plan stays small enough to send', () => {
+    const st = foldProfile('p', []);
+    for (const l of UNITS[0]!.lessons) st.lessons[`u01/${l.id}`] = { unitId: 'u01', bestScore: 1, completions: 1, lastWall: 1, lit: true };
+    const plan = planGame('coopQuiz', UNITS, [st], 2, 20);
+    expect(plan.items).toHaveLength(20);
+    expect(plan.items!.every((id) => id.startsWith('u01/'))).toBe(true);
+    expect(JSON.stringify(plan).length).toBeLessThan(1500);
+    expect(setOf(UNITS, plan).items).toHaveLength(20);
   });
 
   it('looking back gives the right answer and its meaning for everything that went wrong', () => {
