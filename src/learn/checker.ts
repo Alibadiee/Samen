@@ -649,7 +649,22 @@ export function retryHint(given: string, r: CheckResult): string {
   const off = minus(g, want);
   const missing = minus(want, g);
   if (!off.length && !missing.length) return 'All the words are right. The order is not there yet.';
-  if (!off.length) return missing.length === 1 ? 'One word is missing.' : `${missing.length} words are missing.`;
+  const shown = (w: string) => r.closest.replace(/[.,?!]/g, '').split(/\s+/).find((x) => x.toLowerCase() === w) ?? w;
+  if (!off.length) {
+    const i = want.findIndex((w, k) => w !== g[k]);
+    const n = missing.length;
+    if (i === g.length) return `Right so far. ${n === 1 ? 'One more word' : `${n} more words`}.`;
+    const after = i === 0 ? 'at the start' : `after “${shown(want[i - 1]!)}”`;
+    return n === 1 ? `One word is missing ${after}.` : `${n} words are missing, the first one ${after}.`;
+  }
+  if (off.length === 1 && missing.length === 1) {
+    const [w, m] = [off[0]!, missing[0]!];
+    const closed = (x: string) => PRONOUNS.has(x) || POSSESSIVES.has(x) || PREPOSITIONS.has(x) || ARTICLES.has(x) || DEMONSTRATIVES.has(x);
+    if (!(closed(w) && closed(m)) && levenshtein(w, m) <= Math.max(1, Math.floor(m.length / 4))) {
+      const d = m.length - w.length;
+      return `“${w}” is almost right: ${d === 1 ? 'one letter is missing' : d === -1 ? 'there is one letter too many' : 'look at the letters again'}.`;
+    }
+  }
   const look = off.slice(0, 3).map((w) => `“${w}”`).join(', ');
   return missing.length ? `Look again at ${look}.` : `${look} ${off.length === 1 ? 'does' : 'do'} not belong here.`;
 }

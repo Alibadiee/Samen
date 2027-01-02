@@ -41,6 +41,8 @@ interface Words {
   spelled: Set<string>;
   plural: Set<string>;
   nouns: Set<string>;
+  /** As `article`, with the words that can be a verb too: het werk. */
+  gender: Map<string, 'de' | 'het'>;
   /** speelde: speelden. */
   past: Map<string, string>;
   /** invullen: in + vullen; and its joined forms opsta, opstaat: sta + op. */
@@ -62,11 +64,17 @@ const WORD = /'s(?![\p{L}])|[\p{L}\d]+(?:['’-][\p{L}\d]+)*/gu;
 /** The fields of a unit that hold right Dutch. */
 const DUTCH = new Set(['nl', 'answers', 'modelAnswer', 'bodyNl', 'partner', 'expected', 'audioText', 'promptNl']);
 
+/** Nouns that every learner starts with, so that they are in no unit's list. */
+const CORE_NOUNS = [
+  ...'auto boer boot brief broer computer dag dokter familie fout groente hand hulp kamer koffie maand maandag man moeder muziek persoon school stad stap straat tekst thee tijd vader vrouw website week zorg'.split(' ').map((w) => [w, 'de'] as const),
+  ...'boek brood centrum gras huis internet jaar kind land meisje nummer probleem uur water werk woord'.split(' ').map((w) => [w, 'het'] as const),
+];
+
 const cache = new WeakMap<object, Words>();
 function wordsOf(units: readonly Unit[]): Words {
   const kept = cache.get(units);
   if (kept) return kept;
-  const w: Words = { finite: new Map(), closing: new Set(), moved: new Set(), article: new Map(), adj: new Map(), plural: new Set(), nouns: new Set(), past: new Map([['was', 'waren'], ['had', 'hadden'], ['kon', 'konden'], ['zou', 'zouden'], ['moest', 'moesten'], ['mocht', 'mochten'], ['ging', 'gingen'], ['kwam', 'kwamen']]), split: new Map(), spelled: new Set([...CORE_WORDS, ...Object.keys(CORE_GLOSSES)]) };
+  const w: Words = { finite: new Map(), closing: new Set(), moved: new Set(), article: new Map(), adj: new Map(), plural: new Set(), nouns: new Set(), gender: new Map(), past: new Map([['was', 'waren'], ['had', 'hadden'], ['kon', 'konden'], ['zou', 'zouden'], ['moest', 'moesten'], ['mocht', 'mochten'], ['ging', 'gingen'], ['kwam', 'kwamen']]), split: new Map(), spelled: new Set([...CORE_WORDS, ...Object.keys(CORE_GLOSSES)]) };
   const finite = (form: string, v?: Verb) => w.finite.set(form, [...(w.finite.get(form) ?? []), ...(v ? [v] : [])]);
   const verb = (v: Verb) => new Set([v.ik, v.hij, v.pl]).forEach((f) => finite(f, v));
   Object.values(IRREGULAR).forEach(verb);
@@ -117,6 +125,7 @@ function wordsOf(units: readonly Unit[]): Words {
   both.forEach((x) => w.article.delete(x));
   w.moved.delete('afgelopen');
   for (const x of ['gegaan', 'gekomen', 'gebleven', 'geweest', 'geworden', 'gevallen', 'vertrokken', 'aangekomen']) w.moved.add(x);
+  w.gender = new Map([...CORE_NOUNS, ...w.article]);
   for (const f of w.finite.keys()) {
     w.article.delete(f);
     w.spelled.add(f);
@@ -125,10 +134,10 @@ function wordsOf(units: readonly Unit[]): Words {
   return w;
 }
 
-/** What the order of a sentence hangs on: which words can be the verb, which can close a sentence, and which are nouns. */
+/** What an explanation needs to know of the words: which can be the verb, which can close a sentence, de or het, and so on. */
 export function verbForms(units: readonly Unit[]) {
   const w = wordsOf(units);
-  return { finite: w.finite, closing: w.closing, nouns: w.nouns };
+  return { finite: w.finite, closing: w.closing, nouns: w.nouns, gender: w.gender, plural: w.plural, adj: w.adj, spelled: w.spelled };
 }
 
 interface Token {
