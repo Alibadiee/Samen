@@ -20,7 +20,7 @@ export type Route =
   | { name: 'book'; /** The chapter to read; without it, the whole book. */ id?: string }
   | { name: 'gym'; /** The ladder to do; without it, all of them. */ id?: string }
   | { name: 'sounds'; /** The sound to do; without it, all of them. */ id?: string }
-  | { name: 'listen'; /** Only the chapters that were read. */ book?: boolean }
+  | { name: 'listen'; /** Starts this at once. */ mode?: 'gym' | 'drive'; /** Only the chapters that were read. */ book?: boolean }
   | { name: 'settings' };
 
 export interface AppCtx {

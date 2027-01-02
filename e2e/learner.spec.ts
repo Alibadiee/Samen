@@ -7,7 +7,7 @@ test('first run: add a learner, visit every section, and come back after a reloa
   await addLearner(page, 'Ali');
   await expect(page.getByText('Find my house')).toBeVisible();
   const sections: [string, RegExp][] = [
-    ['Our street', /Meeting people/],
+    ['Lessons', /Meeting people/],
     ['Words', /words in the houses/],
     ['Play together', /One laptop/],
     ['Progress', /B1/],
@@ -125,7 +125,11 @@ test('listening along: one press, then it goes on by itself', async ({ page }) =
     Object.defineProperty(window, 'speechSynthesis', { value: { getVoices: () => voices, speak, cancel: () => {}, addEventListener: () => {}, removeEventListener: () => {} } });
   });
   await addLearner(page, 'Ali');
-  await page.getByRole('button', { name: 'Start listening' }).click();
+  // In the gym: one press, one word, and a way to stop.
+  await page.getByRole('button', { name: 'Gym', exact: true }).click();
+  await expect(page.locator('.drill-face strong')).toBeVisible();
+  await page.getByRole('button', { name: 'Stop' }).click();
+  await page.getByRole('button', { name: 'More', exact: true }).click();
   await page.getByRole('button', { name: '5 min' }).click();
   await page.getByRole('button', { name: 'Start listening' }).click();
   const word = (await page.locator('.hear .headword').textContent())!;

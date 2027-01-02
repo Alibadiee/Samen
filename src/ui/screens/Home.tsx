@@ -29,6 +29,7 @@ import { nextStory } from '../watched';
 import { ChapterPicture } from './BookScreen';
 import { LadderPicture } from './Gym';
 import { MouthPicture } from './Sounds';
+import { PocketAudio } from '../players/PocketPlayer';
 import { EarsPicture, StoryPicture } from './Stories';
 import { TalkPicture } from './Talks';
 import { savedLabel, statusLabel } from './SyncSettings';
@@ -38,7 +39,7 @@ const plural = (n: number, one: string) => `${n} ${one}${n === 1 ? '' : 's'}`;
 
 /** Tonight: one picture of where you are, one button to begin. */
 export function Home() {
-  const { learning, profileId, go, service, onSignIn } = useApp();
+  const { adapters, learning, profileId, go, service, onSignIn } = useApp();
   const [now] = useState(() => new Date());
   const [story] = useState(() => nextStory(profileId));
   const tz = -now.getTimezoneOffset();
@@ -309,6 +310,24 @@ export function Home() {
         <h2>A few minutes extra</h2>
         <div className="two-ways">
           <div className="card">
+            <EarsPicture />
+            <h3>Hands free</h3>
+            <p>
+              <strong>In the gym, in the car</strong>
+              <span>. It says your words, waits for you and repeats. No reading, no pressing.</span>
+            </p>
+            <div className="row">
+              <button type="button" className="say" onClick={() => (PocketAudio.arm(adapters.tts), go({ name: 'listen', mode: 'gym' }))}>
+                Gym
+              </button>
+              <button type="button" className="say" onClick={() => (PocketAudio.arm(adapters.tts), go({ name: 'listen', mode: 'drive' }))}>
+                Driving
+              </button>
+              <button type="button" className="ghost" onClick={() => go({ name: 'listen' })}>
+                More
+              </button>
+            </div>
+          <div className="card">
             <TalkPicture talk={talk} />
             <h3>Just talk</h3>
             <p>
@@ -387,18 +406,6 @@ export function Home() {
               </button>
             </div>
           </div>
-          <div className="card">
-            <EarsPicture />
-            <h3 lang="nl">Luister mee</h3>
-            <p>
-              <strong>Hands full?</strong>
-              <span> Hear your words and a conversation while you cook, walk or travel. No reading, no pressing.</span>
-            </p>
-            <div className="row">
-              <button type="button" className="say" onClick={() => go({ name: 'listen' })}>
-                Start listening
-              </button>
-            </div>
           </div>
         </div>
         {service.account && <HomeScreenTip />}

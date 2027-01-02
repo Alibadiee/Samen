@@ -84,6 +84,24 @@ describe('Luister mee', () => {
     expect(listened).not.toHaveBeenCalled();
   });
 
+  it('in the gym one press starts it, it goes on until it is stopped, and a press anywhere pauses it', async () => {
+    const { said, listened } = await show();
+    fireEvent.click(screen.getByText('Gym'));
+    await pass(20 * 60_000);
+    expect(said.length).toBeGreaterThan(100);
+    expect(listened).toHaveBeenCalled();
+    fireEvent.click(screen.getAllByLabelText('Pause')[0]!);
+    const n = said.length;
+    await pass(60_000);
+    expect(said).toHaveLength(n);
+    fireEvent.click(screen.getByText('Play'));
+    await pass(10_000);
+    expect(said.length).toBeGreaterThan(n);
+    fireEvent.click(screen.getByText('Stop'));
+    expect(screen.getByText('Goed geluisterd!')).toBeTruthy();
+    expect(screen.getByText('Go on')).toBeTruthy();
+  });
+
   it('reads the book again as far as it was read', async () => {
     const [c, d] = CHAPTERS as [Chapter, Chapter];
     const { said } = await show(false, [c.id, d.id]);

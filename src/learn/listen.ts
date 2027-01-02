@@ -1,7 +1,7 @@
 import { CHAPTERS, NARRATOR, type Chapter } from '../content/book';
 import { PHRASE_UNIT, PHRASES } from '../content/phrases';
 import type { Dialogue, LexemeEntry, Unit } from '../content/schema';
-import { lemmaLabel } from '../content/spoken';
+import { aloud, DRILL_CUES, lemmaLabel } from '../content/spoken';
 import { STORIES, type Story } from '../content/stories';
 import type { ProfileState } from '../core/fold';
 import { chapterKey } from './chapters';
@@ -16,10 +16,16 @@ import type { CardState } from './srs';
  * In between is a conversation: first as it is, then line by line with the English.
  */
 export type Track =
-  | { kind: 'word'; id: string; l: LexemeEntry; /** Which side is said first. */ ask: 'nl' | 'en' }
+  | { kind: 'word'; id: string; l: LexemeEntry; /** Which side is said first. */ ask: 'nl' | 'en'; /** In a drill: the round. */ round?: Round; /** What is said before the first word of a round. */ cue?: string }
   | { kind: 'talk'; talk: Dialogue; /** Where it is acted out. */ story?: Story; unit?: number }
   /** A chapter of the book that was read before. */
   | { kind: 'chapter'; chapter: Chapter };
+
+/**
+ * A drill is for busy hands and eyes, in the gym or the car. Everything is said aloud and said again: first the word, then
+ * the learner says it from the English, then it comes in a sentence.
+ */
+export type Round = 'word' | 'say' | 'line';
 
 /** One moment: something that is said, or a silence. */
 export type Beat =
@@ -36,10 +42,19 @@ export const repeatMs = (text: string) => 1200 + text.length * 90;
 /** A rough time for a line, at a calm speed. */
 const sayMs = (text: string) => 400 + text.length * 75;
 
-/** English as it is said: "(male) neighbour; man" has no brackets or semicolons aloud. */
-export const aloud = (en: string) => en.replace(/[()“”]/g, '').replace(/\s*[;/]\s*/g, ', ').trim();
+
+function drillBeats(t: Extract<Track, { kind: 'word' }>, english: boolean): Beat[] {
+  const word = lemmaLabel(t.l);
+  const nl = (text: string): Beat[] => [{ say: 'nl', text, shows: 'answer' }, { pause: repeatMs(text), why: 'repeat' }];
+  const en = (text: string, ms: number): Beat[] => (english ? [{ say: 'en', text: aloud(text), shows: 'answer' }, { pause: ms }] : []);
+  const cue: Beat[] = t.cue && english ? [{ say: 'en', text: t.cue }, { pause: 700 }] : [];
+  if (t.round === 'say' && english) return [...cue, { say: 'en', text: aloud(t.l.en) }, { pause: repeatMs(word) + 1200, why: 'think' }, ...nl(word), { say: 'nl', text: word, shows: 'answer' }, { pause: 900 }];
+  const text = t.round === 'line' ? t.l.example.nl : word;
+  return [...cue, { say: 'nl', text }, { pause: 800 }, ...en(t.round === 'line' ? t.l.example.en : t.l.en, 500), ...nl(text), ...nl(text)];
+}
 
 export function beatsOf(t: Track, english: boolean): Beat[] {
+  if (t.kind === 'word' && t.round) return drillBeats(t, english);
   if (t.kind === 'word') {
     const nl = lemmaLabel(t.l);
     const en = aloud(t.l.en);
@@ -157,4 +172,41 @@ export function makeTape(p: { units: readonly Unit[]; st: ProfileState; cards: R
     if (p.english) for (const t of seededShuffle(group, `${p.seed}${g}b`)) add({ ...t, ask: 'en' } as Track);
   }
   return tape;
+}
+
+/** Words in one drill: few enough to hold on to without looking. */
+export const DRILL = 4;
+
+/**
+ * The next few minutes of a drill: four words in three rounds, then the four before them once more from the English. In the
+ * car a conversation follows, to rest from repeating. It starts over after the last word, so it never ends by itself.
+ */
+export function drillTape(p: { units: readonly Unit[]; st: ProfileState; cards: ReadonlyMap<string, CardState>; dayStart: number; seed: string; /** Which four: 0 is the first. */ nth: number; talk: boolean; /** Whether it can be heard. */ has?: (l: LexemeEntry) => boolean }): Track[] {
+  const known = wordsToHear(p.st, p.cards, p.dayStart);
+  const met = new Set(known);
+  // Who has met few words hears the ones that come next in the course.
+  const here = opened(p.units, p.st).at(-1) ?? p.units[0]!;
+  const soon = known.length < 5 * DRILL ? here.lexicon.map((l) => `w:${here.id}:${l.id}`).filter((id) => !met.has(id)) : [];
+  const all = [...known, ...soon, ...PHRASES.map((l) => `w:${PHRASE_UNIT}:${l.id}`).filter((id) => !met.has(id))].flatMap((id) => {
+    const l = lexemeOf(p.units, id)?.lexeme;
+    return l && (p.has?.(l) ?? true) ? [{ kind: 'word' as const, id, l }] : [];
+  });
+  // One whole phrase with three words: words are shorter to say, and most of them have a picture.
+  const words = all.filter((w) => w.l.pos !== 'phrase');
+  const phrases = all.filter((w) => w.l.pos === 'phrase');
+  const pool = Array.from({ length: Math.ceil(Math.max(words.length / (DRILL - 1), phrases.length)) }, (_, i) => [...words.slice(i * (DRILL - 1), (i + 1) * (DRILL - 1)), ...phrases.slice(i, i + 1)]).flat();
+  if (!pool.length) return [];
+  const sets = Math.ceil(pool.length / DRILL);
+  const set = (n: number) => pool.slice((n % sets) * DRILL, (n % sets) * DRILL + DRILL);
+  const round = (words: typeof pool, r: Round, cue?: string): Track[] =>
+    seededShuffle(words, `${p.seed}${p.nth}${r}${cue ?? ''}`).map((w, i) => ({ ...w, ask: r === 'say' ? 'en' : 'nl', round: r, ...(i === 0 && cue && { cue }) }));
+  const now = set(p.nth);
+  const conversations = p.talk ? talks(p.units, p.st, p.seed).filter((t) => t.kind === 'talk') : [];
+  return [
+    ...round(now, 'word'),
+    ...round(now, 'say', DRILL_CUES.say),
+    ...round(now, 'line', DRILL_CUES.line),
+    ...(p.nth > 0 && sets > 1 ? round(set(p.nth - 1), 'say', DRILL_CUES.again) : []),
+    ...(conversations.length ? [conversations[p.nth % conversations.length]!] : []),
+  ];
 }

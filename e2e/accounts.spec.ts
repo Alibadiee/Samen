@@ -224,7 +224,7 @@ test('back, reload and the phone all keep your place, without a code', async ({ 
   await expect(a.page.getByRole('heading', { name: 'Hoi Ali!' })).toBeVisible();
 
   // Stop in the middle of the questions about the first conversation.
-  await a.page.getByRole('button', { name: 'Our street' }).click();
+  await a.page.getByRole('button', { name: 'Lessons' }).click();
   await a.page.getByRole('button', { name: /New neighbours/ }).click();
   await a.page.getByRole('button', { name: 'Show the text' }).click();
   await a.page.getByRole('button', { name: 'Answer questions' }).click();
