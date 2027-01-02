@@ -54,19 +54,30 @@ export interface SpeechResult {
   pronunciation: { accuracy: number; fluency: number | undefined; completeness: number; words: WordScore[]; source: 'azure' | 'wordMatch' } | undefined;
 }
 
+export interface ListenOptions {
+  expected?: string;
+  maxMs?: number;
+  /** The words so far, while someone is still speaking. */
+  onWords?: (text: string) => void;
+  /** Gives the way to say "that was it", for who does not want to wait for the silence. */
+  onStart?: (finish: () => void) => void;
+  /** Stops listening and drops what was heard. */
+  signal?: AbortSignal;
+}
+
 export interface SttAdapter {
   readonly name: 'webspeech' | 'azure' | 'openai' | 'none';
   available(): boolean;
   /** Recorded audio (16 kHz mono WAV from the app's recorder). Not used by Web Speech, which listens live. */
   transcribe?(audio: Blob, opts?: { expected?: string }): Promise<SpeechResult>;
   /** Live recognition from the microphone (Web Speech only). */
-  listen?(opts?: { expected?: string; maxMs?: number }): Promise<SpeechResult>;
+  listen?(opts?: ListenOptions): Promise<SpeechResult>;
 }
 
 export class SpeechError extends Error {
   constructor(
     message: string,
-    readonly reason: 'auth' | 'network' | 'unsupported' | 'noSpeech' | 'limit',
+    readonly reason: 'auth' | 'network' | 'unsupported' | 'noSpeech' | 'limit' | 'stopped',
   ) {
     super(message);
   }
@@ -326,7 +337,8 @@ interface RecognitionLike {
   maxAlternatives: number;
   start(): void;
   stop(): void;
-  onresult: ((e: { results: ArrayLike<ArrayLike<{ transcript: string; confidence: number }>> }) => void) | null;
+  abort?(): void;
+  onresult: ((e: { results: ArrayLike<ArrayLike<{ transcript: string; confidence: number }> & { isFinal?: boolean }> }) => void) | null;
   onerror: ((e: { error: string }) => void) | null;
   onend: (() => void) | null;
 }
@@ -339,34 +351,54 @@ export class WebSpeechStt implements SttAdapter {
     return Boolean(this.make);
   }
 
-  listen(opts: { expected?: string; maxMs?: number } = {}): Promise<SpeechResult> {
+  listen(opts: ListenOptions = {}): Promise<SpeechResult> {
     if (!this.make) return Promise.reject(new SpeechError('This browser has no speech recognition. Use Chrome or Edge, or add a speech key.', 'unsupported'));
     const rec = this.make();
     rec.lang = 'nl-NL';
-    rec.interimResults = false;
+    rec.interimResults = true;
     rec.maxAlternatives = 3;
     return new Promise((resolve, reject) => {
       let done = false;
+      /** The latest guess. Some browsers stop without ever calling it final. */
+      let heard: { transcript: string }[] = [];
       const timer = setTimeout(() => rec.stop(), opts.maxMs ?? 15_000);
-      rec.onresult = (e) => {
+      const over = (end: () => void) => {
+        if (done) return;
         done = true;
         clearTimeout(timer);
-        const alts = Array.from(e.results[0] ?? []);
-        const alternatives = alts.map((a) => a.transcript);
-        // With an expected sentence, take the alternative closest to it (recognisers often hear learners "almost right").
-        const best = opts.expected ? alts.sort((a, b) => wordMatch(opts.expected!, b.transcript).accuracy - wordMatch(opts.expected!, a.transcript).accuracy)[0] : alts[0];
-        const text = best?.transcript ?? '';
-        resolve({ text, alternatives, pronunciation: opts.expected ? wordMatch(opts.expected, text) : undefined });
+        opts.signal?.removeEventListener('abort', cancel);
+        end();
+      };
+      const take = () =>
+        over(() => {
+          const alternatives = heard.map((a) => a.transcript);
+          // With an expected sentence, take the alternative closest to it (recognisers often hear learners "almost right").
+          const best = opts.expected ? [...heard].sort((a, b) => wordMatch(opts.expected!, b.transcript).accuracy - wordMatch(opts.expected!, a.transcript).accuracy)[0] : heard[0];
+          const text = best?.transcript ?? '';
+          resolve({ text, alternatives, pronunciation: opts.expected ? wordMatch(opts.expected, text) : undefined });
+        });
+      const silence = () => over(() => reject(new SpeechError('I heard nothing. Try once more.', 'noSpeech')));
+      const cancel = () => {
+        over(() => reject(new SpeechError('Stopped.', 'stopped')));
+        if (rec.abort) rec.abort();
+        else rec.stop();
+      };
+      rec.onresult = (e) => {
+        const parts = Array.from(e.results);
+        const final = parts.every((r) => r.isFinal !== false);
+        // One sentence can come in pieces; the other guesses are only for a sentence in one piece.
+        heard = parts.length === 1 ? Array.from(parts[0]!) : [{ transcript: parts.map((r) => r[0]?.transcript ?? '').join(' ').replace(/\s+/g, ' ').trim() }];
+        if (final) take();
+        else if (!done && heard[0]?.transcript) opts.onWords?.(heard[0].transcript.trim());
       };
       rec.onerror = (e) => {
-        clearTimeout(timer);
-        done = true;
-        reject(new SpeechError(e.error === 'no-speech' ? 'No speech heard.' : e.error === 'not-allowed' ? 'Microphone access was blocked.' : `Recognition failed: ${e.error}`, e.error === 'no-speech' ? 'noSpeech' : 'unsupported'));
+        if (e.error === 'no-speech') return heard.length ? take() : silence();
+        over(() => reject(new SpeechError(e.error === 'not-allowed' ? 'Microphone access was blocked. Allow it in the address bar of the browser, or type.' : `Recognition failed: ${e.error}`, 'unsupported')));
       };
-      rec.onend = () => {
-        clearTimeout(timer);
-        if (!done) reject(new SpeechError('No speech heard.', 'noSpeech'));
-      };
+      rec.onend = () => (heard.length ? take() : silence());
+      if (opts.signal?.aborted) return cancel();
+      opts.signal?.addEventListener('abort', cancel, { once: true });
+      opts.onStart?.(() => rec.stop());
       rec.start();
     });
   }

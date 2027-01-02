@@ -1,7 +1,7 @@
 // @vitest-environment jsdom
 import { act, cleanup, fireEvent, render, screen } from '@testing-library/react';
 import { OfflineLlm } from '../../src/adapters/llm';
-import { NoStt, type SpeakOptions, type SttAdapter, type TtsAdapter } from '../../src/adapters/speech';
+import { NoStt, type ListenOptions, type SpeakOptions, type SttAdapter, type TtsAdapter } from '../../src/adapters/speech';
 import type { Exercise } from '../../src/content/schema';
 import { UNITS } from '../../src/content/load';
 import { SORRY, TALKS } from '../../src/content/talks';
@@ -91,6 +91,51 @@ describe('a conversation in your own words', () => {
     await pass();
     expect(said.at(-1)!.text).not.toBe(cafe.turns[cafe.start]!.nl);
     expect(screen.getByText('een thee')).toBeTruthy();
+  });
+});
+
+describe('the microphone in a conversation', () => {
+  /** A recogniser that a test speaks into. */
+  const mic = () => {
+    const open: { opts: ListenOptions; say: (text: string) => void; finished: boolean }[] = [];
+    const stt: SttAdapter = {
+      name: 'webspeech',
+      available: () => true,
+      listen: (opts = {}) =>
+        new Promise((resolve, reject) => {
+          const one = { opts, say: (text: string) => resolve({ text, alternatives: [text], pronunciation: undefined }), finished: false };
+          opts.onStart?.(() => (one.finished = true));
+          opts.signal?.addEventListener('abort', () => reject(new Error('stopped')));
+          open.push(one);
+        }),
+    };
+    return { open, stt };
+  };
+
+  it('shows the words, can be told to stop, and opens by itself on the next turn', async () => {
+    const { open, stt } = mic();
+    const { show } = setup(stt);
+    show(<TalkPlayer talk={cafe} onSkip={vi.fn()} onDone={vi.fn()} />);
+    await pass();
+    fireEvent.click(screen.getByText('Start'));
+    await pass();
+    expect(open).toHaveLength(0);
+    fireEvent.click(screen.getByText('Say it'));
+    act(() => open[0]!.opts.onWords!('ik wil'));
+    expect(screen.getByLabelText<HTMLInputElement>('Your answer').value).toBe('ik wil');
+    expect(screen.queryByText('Answer')).toBeNull();
+    fireEvent.click(screen.getByText('Listening…'));
+    expect(open[0]!.finished).toBe(true);
+    open[0]!.say('ik wil koffie');
+    await pass();
+    expect(open).toHaveLength(2);
+    // Who starts to type is not listened to any more, and the next turn waits for the button again.
+    fireEvent.focus(screen.getByLabelText('Your answer'));
+    await pass(10);
+    expect(open[1]!.opts.signal!.aborted).toBe(true);
+    await answer('nee, zwart graag');
+    expect(open).toHaveLength(2);
+    expect(screen.getByText('Say it')).toBeTruthy();
   });
 });
 

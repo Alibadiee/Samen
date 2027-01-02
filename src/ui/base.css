@@ -334,6 +334,12 @@ input.answer.bad { border-color: var(--bad); background: var(--bad-soft); }
 .dock-mark { width: 1.7rem; height: 1.7rem; flex: none; }
 .dock-mark circle { fill: currentcolor; }
 .dock-mark path { fill: none; stroke: var(--surface); stroke-width: 2.6; stroke-linecap: round; stroke-linejoin: round; }
+.dock-input { flex: 1 1 22rem; min-width: 0; }
+.dock-input + .dock-actions { flex-grow: 0; margin-left: auto; }
+.live .say { display: inline-flex; align-items: center; gap: 0.45rem; }
+.live .say .icon { vertical-align: 0; }
+.live .say.on { background: var(--bad); border-color: var(--bad); }
+.live .recdot { background: currentcolor; }
 .dock-actions { flex: 1 0 auto; display: flex; justify-content: flex-end; align-items: center; gap: 0.6rem; }
 .dock-said + .dock-actions { flex-grow: 0; margin-left: auto; }
 .dock-actions .primary { min-width: 9rem; padding: 0.75rem 1.5rem; }
@@ -696,12 +702,12 @@ td, th { padding: 0.4rem 0.5rem; border-bottom: 1px solid var(--line); text-alig
 .talk .stage { height: 32vh; width: auto; max-width: 100%; margin-inline: auto; }
 .talk .i-said .better { display: flex; flex-wrap: wrap; align-items: center; gap: 0.1rem 0.5rem; }
 .hint p { display: flex; align-items: center; gap: 0.5rem; }
-.my-turn { padding-top: 0.3rem; }
+.my-turn { padding-top: 0.3rem; scroll-margin-bottom: 11rem; }
 .my-turn p { margin: 0; }
 .hint { padding: 0.6rem 0.9rem; border-radius: 14px; background: color-mix(in srgb, var(--lamp) 22%, var(--surface)); }
 .hint p + p { margin-top: 0.35rem; }
-.talk-input { scroll-margin-bottom: 7rem; display: flex; flex-wrap: wrap; gap: 0.6rem; align-items: center; }
-.talk-input input { flex: 1 1 12rem; min-width: 0; width: auto; }
+.talk-input { display: flex; flex-wrap: wrap; gap: 0.6rem; align-items: center; }
+.talk-input input { flex: 1 1 8rem; min-width: 0; width: auto; }
 .recap { list-style: none; margin: 0; padding: 0; display: grid; gap: 0.9rem; }
 .recap li { display: flex; gap: 0.7rem; align-items: flex-start; }
 .recap li > span { display: grid; }

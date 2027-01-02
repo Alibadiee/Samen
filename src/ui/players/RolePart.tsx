@@ -135,10 +135,10 @@ export function RolePart({ d, onDone }: { d: Dialogue; /** Null when it was skip
             );
           })}
         </div>
-        {isMine && !over && !open && adapters.stt.available() && <SpeechInput expected={line!.nl} onResult={(r) => (setHeard(r), setOpen(true))} />}
         {heard && <PronunciationView result={heard} />}
       </div>
       <Dock
+        input={isMine && !over && !open && adapters.stt.available() && <SpeechInput expected={line!.nl} onResult={(r) => (setHeard(r), setOpen(true))} />}
         actions={
           over ? (
             <button type="button" className="primary" autoFocus onClick={() => onDone({ score, durationMs: Date.now() - start })}>
