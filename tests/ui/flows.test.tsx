@@ -444,26 +444,31 @@ describe('co-op', () => {
     fireEvent.click(await screen.findByText('Word duel'));
     fireEvent.click(screen.getByText('Play with Negar'));
     let turns = 0;
+    const words: string[] = [];
     for (let guard = 0; guard < 100 && !screen.queryByText('Done'); guard++) {
-      const ready = screen.queryByText(/is ready$/);
-      if (ready) fireEvent.click(ready);
       // Ali answers right, Negar types nonsense, so Ali wins.
-      const turnOf = screen.queryByText(/· Word duel/)?.textContent ?? '';
+      const turnOf = document.querySelector('.whose')?.textContent ?? '';
       const input = screen.queryByLabelText('Dutch') as HTMLInputElement | null;
       if (input && !input.disabled) {
-        const hint = screen.getByText(/Dutch for/).parentElement!;
+        const hint = screen.getByText('What is this in Dutch?').parentElement!;
         const en = within(hint).getByText((_, el) => el?.className === 'big').textContent!;
         const word = UNITS.flatMap((u) => u.lexicon).find((l) => l.en === en)!;
         const right = turnOf.startsWith('Ali');
         fireEvent.change(input, { target: { value: right ? (word.article ? `${word.article} ${word.lemma}` : word.lemma) : 'qqq' } });
         fireEvent.click(screen.getByText('Check'));
-        fireEvent.click(screen.getByText('Continue'));
+        // Negar sits beside Ali and sees this answer, so the next word is another one.
+        fireEvent.click(screen.getByText(/^(Ali’s turn|Negar’s turn|See the result)$/, { selector: 'button' }));
+        words.push(en);
         turns++;
       }
       await new Promise((r) => setTimeout(r, 0));
     }
-    expect(turns).toBeGreaterThanOrEqual(10);
+    expect(turns).toBe(16);
+    expect(new Set(words).size).toBeGreaterThan(14);
     expect(await screen.findByText('Ali wins!')).toBeTruthy();
+    // What went wrong comes back with the right answer, for the one who missed it.
+    expect(screen.queryByText('Say these once more, Ali')).toBeNull();
+    expect(screen.getByText('Say these once more, Negar').nextElementSibling!.children).toHaveLength(8);
     await waitFor(async () => {
       expect((await service.profileState(ali)).coopResults).toHaveLength(1);
       expect((await service.profileState(negar)).coopResults).toHaveLength(1);
@@ -489,6 +494,33 @@ describe('co-op', () => {
     expect(await listed('Ali can explain these to Negar')).toBe(5);
     expect(await listed('Negar can explain these to Ali')).toBe(4);
     expect(await listed('You both know these')).toBe(1);
+    await waitFor(async () => expect((await service.profileState(negar)).coopResults).toHaveLength(1));
+  });
+
+  it('roleplay for two on one device: both play both parts, and lines that needed help come back', async () => {
+    const { service, learning } = await setup();
+    const ali = await service.createProfile('Ali', 'tulip');
+    const negar = await service.createProfile('Negar', 'tulip');
+    mount(ctxFor(service, learning, ali), <Coop />);
+    fireEvent.click(await screen.findByText('Roleplay together'));
+    fireEvent.click(screen.getByText('Play with Negar'));
+    const click = (t: RegExp) => fireEvent.click(screen.getByText(t, { selector: 'button' }));
+    const round = (who: string, other: string, help: boolean) => {
+      click(/^Begin$/);
+      expect(screen.getByText(`${who} answers aloud`)).toBeTruthy();
+      expect(screen.getByText(`${other} reads aloud`)).toBeTruthy();
+      for (let k = 0; k < 20; k++) {
+        click(help && k === 0 ? /^Help me$/ : /^I said it$/);
+        if (!screen.queryByText('Next line')) break;
+        click(/^Next line$/);
+      }
+    };
+    round('Ali', 'Negar', false);
+    click(/^Swap parts$/);
+    round('Negar', 'Ali', true);
+    click(/^Finish$/);
+    expect(await screen.findByText('You both played both parts!')).toBeTruthy();
+    expect(screen.getByText('Say these once more, Negar').nextElementSibling!.children).toHaveLength(1);
     await waitFor(async () => expect((await service.profileState(negar)).coopResults).toHaveLength(1));
   });
 

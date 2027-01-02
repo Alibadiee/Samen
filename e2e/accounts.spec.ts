@@ -190,7 +190,7 @@ test('invite by link, share the street, and play without codes, live and later',
   await a.page.getByRole('button', { name: 'Done for now' }).click();
   await expect(a.page.getByText(/waiting for Negar to play/)).toBeVisible();
   await playAll(n.page);
-  await expect(n.page.getByText(/Ali: \d+ points|Negar: \d+ points/).first()).toBeVisible({ timeout: 15_000 });
+  await expect(n.page.getByText(/\d+ of \d+ (known|right)/).first()).toBeVisible({ timeout: 15_000 });
   await expect(a.page.getByRole('heading', { name: 'Last games' })).toBeVisible({ timeout: 15_000 });
   // Alone, the same games work without anyone else.
   await a.page.getByRole('button', { name: 'Play alone' }).click();

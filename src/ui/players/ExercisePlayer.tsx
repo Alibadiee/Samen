@@ -63,7 +63,7 @@ function judgeTyped(given: string, answers: string[], tags: GrammarTag[], testin
  * Plays one exercise of any kind. In test mode (placement, unit test) there is no feedback and no hint:
  * the answer is marked and passed on at once. Otherwise a wrong typed answer gets a hint and one more try first.
  */
-export function ExercisePlayer({ exercise: e, grammar, level = 'A2', test = false, oneTry = false, onDone }: { exercise: Exercise; /** The unit's level, for marking by Claude. */ level?: string; grammar?: GrammarPoint; test?: boolean; /** In a game: the first answer counts. */ oneTry?: boolean; onDone: (o: ExerciseOutcome) => void }) {
+export function ExercisePlayer({ exercise: e, grammar, level = 'A2', test = false, oneTry = false, next, onDone }: { exercise: Exercise; /** The unit's level, for marking by Claude. */ level?: string; grammar?: GrammarPoint; test?: boolean; /** In a game: the first answer counts. */ oneTry?: boolean; /** Another name for "Continue". */ next?: string; onDone: (o: ExerciseOutcome) => void }) {
   const { adapters, notice } = useApp();
   const [startedAt] = useState(() => Date.now());
   const started = useRef(startedAt);
@@ -548,7 +548,7 @@ export function ExercisePlayer({ exercise: e, grammar, level = 'A2', test = fals
                   {asking ? 'Asking Claude…' : 'Ask Claude to mark it'}
                 </button>
               )}
-              <Continue auto={judged.correct && judged.score === 1 && judged.evaluator !== 'self' && !judged.note} hold={sayIt && !said} onPress={cont} />
+              <Continue auto={judged.correct && judged.score === 1 && judged.evaluator !== 'self' && !judged.note} hold={sayIt && !said} label={next} onPress={cont} />
             </>
           }
         >

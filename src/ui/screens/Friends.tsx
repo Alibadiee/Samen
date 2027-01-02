@@ -1,7 +1,7 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import type { Game, GameMeta, Person } from '../../account/client';
 import { reach } from '../../account/street';
-import { COOP_INFO, PICK_MODES, makeCoopSet, scoreCoop, TOGETHER_ITEMS, togetherMode, type CoopAnswer, type CoopMode, type CoopProgress, type CoopSet } from '../../learn/coop';
+import { COOP_INFO, hereItems, newSeed, PICK_MODES, makeCoopSet, scoreCoop, TOGETHER_ITEMS, togetherMode, type CoopAnswer, type CoopMode, type CoopProgress, type CoopSet } from '../../learn/coop';
 import { XpBurst } from '../components/bits';
 import { useApp } from '../context';
 import { Portrait } from '../street/Portrait';
@@ -179,9 +179,9 @@ type Stage =
   | { name: 'pick' }
   | { name: 'apart'; game: Game; initial: CoopAnswer[] }
   | { name: 'solo'; set: CoopSet }
-  | { name: 'soloResults'; answers: CoopAnswer[] }
+  | { name: 'soloResults'; set: CoopSet; answers: CoopAnswer[] }
   | { name: 'here'; friend: Person; set: CoopSet; meta: GameMeta }
-  | { name: 'results'; mode: CoopMode; players: Player[]; answers: CoopAnswer[][] };
+  | { name: 'results'; set: CoopSet; friend?: Person; here: boolean; players: Player[]; answers: CoopAnswer[][] };
 
 /** Play together, signed in: tap a friend and a game. The other person can join now or finish later. */
 export function Friends({ join, play, evening }: { join?: string; play?: string; evening?: boolean }) {
@@ -224,7 +224,7 @@ export function Friends({ join, play, evening }: { join?: string; play?: string;
         if (waiting) return waiting;
         const friend = known.find((p) => p.id === play);
         if (!friend) throw new Error('That friend is not in your list any more.');
-        return hub.client.startGame(friend.id, { v: 1, mode, seed: crypto.randomUUID(), upToUnit: Math.min(reach(st, learning.units), friend.unit), count: TOGETHER_ITEMS });
+        return hub.client.startGame(friend.id, { v: 1, mode, seed: newSeed(), upToUnit: Math.min(reach(st, learning.units), friend.unit), count: TOGETHER_ITEMS });
       })
       .then(open, (e: Error) => setError(e.message));
     // eslint-disable-next-line react-hooks/exhaustive-deps
@@ -249,20 +249,27 @@ export function Friends({ join, play, evening }: { join?: string; play?: string;
 
   if (!st) return null;
   const me: Player = { profileId, name: st.settings.displayName };
-  const newMeta = (friend: Person): GameMeta => ({ v: 1, mode, seed: crypto.randomUUID(), upToUnit: Math.min(reach(st, learning.units), friend.unit), count: ITEMS });
+  const newMeta = (friend: Person, mode: CoopMode, count = ITEMS): GameMeta => ({ v: 1, mode, seed: newSeed(), upToUnit: Math.min(reach(st, learning.units), friend.unit), count });
+
+  const startHere = (friend: Person, mode: CoopMode) => {
+    const meta = newMeta(friend, mode, hereItems(mode));
+    setXp(null);
+    setStage({ name: 'here', friend, meta, set: makeCoopSet(mode, learning.units, meta.upToUnit, meta.seed, meta.count) });
+  };
 
   if (stage.name === 'results') {
+    const again = () => startHere(stage.friend!, stage.set.mode);
     return (
       <section>
         {xp !== null && <XpBurst amount={xp} onDone={() => setXp(null)} />}
-        <Results mode={stage.mode} players={stage.players} answers={stage.answers} onDone={back} />
+        <Results set={stage.set} players={stage.players} answers={stage.answers} here={stage.here} {...(stage.friend && { onAgain: again })} onDone={back} />
       </section>
     );
   }
 
   const startSolo = () => {
     setXp(null);
-    setStage({ name: 'solo', set: makeCoopSet(mode, learning.units, reach(st, learning.units), crypto.randomUUID(), ITEMS) });
+    setStage({ name: 'solo', set: makeCoopSet(mode, learning.units, reach(st, learning.units), newSeed(), ITEMS) });
   };
 
   if (stage.name === 'solo') {
@@ -279,7 +286,7 @@ export function Friends({ join, play, evening }: { join?: string; play?: string;
           set={set}
           me={me}
           onFinish={(answers) => {
-            setStage({ name: 'soloResults', answers });
+            setStage({ name: 'soloResults', set, answers });
             const right = answers.filter((a) => a.correct).length;
             if (right > 0) learning.soloResult(profileId, set.mode, right).then(setXp, (e: Error) => notice(e.message));
           }}
@@ -292,7 +299,7 @@ export function Friends({ join, play, evening }: { join?: string; play?: string;
     return (
       <section>
         {xp !== null && <XpBurst amount={xp} onDone={() => setXp(null)} />}
-        <SoloResults me={me} answers={stage.answers} onAgain={startSolo} onDone={back} />
+        <SoloResults set={stage.set} me={me} answers={stage.answers} onAgain={startSolo} onDone={back} />
       </section>
     );
   }
@@ -316,7 +323,7 @@ export function Friends({ join, play, evening }: { join?: string; play?: string;
           later={<>{g.friendName} has 48 hours from the start to finish. You both get the result and the XP then.</>}
           onFinish={(mine, theirs) => {
             if (!theirs?.done) return back();
-            setStage({ name: 'results', mode: g.meta.mode, players: [me, { profileId: g.friendProfileId, name: g.friendName }], answers: [mine, theirs.answers] });
+            setStage({ name: 'results', set: makeCoopSet(g.meta.mode, learning.units, g.meta.upToUnit, g.meta.seed, g.meta.count), here: false, players: [me, { profileId: g.friendProfileId, name: g.friendName }], answers: [mine, theirs.answers] });
             // If this fails now, the next sync collects it.
             hub
               .checkGame(g.id)
@@ -342,7 +349,7 @@ export function Friends({ join, play, evening }: { join?: string; play?: string;
           set={set}
           players={players}
           onFinish={(answers) => {
-            setStage({ name: 'results', mode: set.mode, players, answers });
+            setStage({ name: 'results', set, friend, here: true, players, answers });
             const [mine = [], theirs = []] = answers;
             hub.client
               .startGame(friend.id, meta, { answers: mine, done: true }, { answers: theirs, done: true })
@@ -361,14 +368,10 @@ export function Friends({ join, play, evening }: { join?: string; play?: string;
   const start = async (friend: Person) => {
     setError(null);
     try {
-      open(await hub.client.startGame(friend.id, newMeta(friend)));
+      open(await hub.client.startGame(friend.id, newMeta(friend, mode)));
     } catch (e) {
       setError((e as Error).message);
     }
-  };
-  const startHere = (friend: Person) => {
-    const meta = newMeta(friend);
-    setStage({ name: 'here', friend, meta, set: makeCoopSet(mode, learning.units, meta.upToUnit, meta.seed, meta.count) });
   };
   const finished = games.filter((g) => g.mine?.done && g.theirs?.done);
   const unfinished = games.filter((g) => !(g.mine?.done && g.theirs?.done));
@@ -430,7 +433,7 @@ export function Friends({ join, play, evening }: { join?: string; play?: string;
       ) : (
         <ul className="friends">
           {[...people].sort((x, y) => Number(y.online) - Number(x.online)).map((p) => (
-            <PersonCard key={p.id} p={p} hasPartner={hasPartner} canPlayApart={mode !== 'roleplay'} onPlay={() => void start(p)} onPlayHere={() => startHere(p)} onChanged={refresh} />
+            <PersonCard key={p.id} p={p} hasPartner={hasPartner} canPlayApart={mode !== 'roleplay'} onPlay={() => void start(p)} onPlayHere={() => startHere(p, mode)} onChanged={refresh} />
           ))}
         </ul>
       )}

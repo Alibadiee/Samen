@@ -94,7 +94,7 @@ async function nearTheEnd(page: Page) {
 }
 
 // Only the headings of the game's last screens: exercises can hold words like "wonen" too.
-const RESULT = /wins!$|^A draw!$|^Team score/;
+const RESULT = /wins!$|^A draw!$|^Together: \d+ points/;
 const OVER = new RegExp(`${RESULT.source}|^Your half is done$`);
 
 test('two devices finish an evening together with ten minutes for two', async ({ browser }) => {

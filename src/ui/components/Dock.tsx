@@ -35,7 +35,7 @@ const GO_ON_MS = 1100;
  * The way on after an answer. With `auto` it presses itself after a moment; touching anything else or pressing another key
  * keeps the screen, so there is always time to look again.
  */
-export function Continue({ auto = false, hold: busy = false, onPress }: { auto?: boolean; /** Something is still being said. */ hold?: boolean; onPress: () => void }) {
+export function Continue({ auto = false, hold: busy = false, label = 'Continue', onPress }: { auto?: boolean; label?: string; /** Something is still being said. */ hold?: boolean; onPress: () => void }) {
   const [going, setGoing] = useState(() => auto && goesOn());
   const button = useRef<HTMLButtonElement>(null);
   const press = useRef(onPress);
@@ -59,7 +59,7 @@ export function Continue({ auto = false, hold: busy = false, onPress }: { auto?:
   }, [going, busy]);
   return (
     <button ref={button} type="button" className={`primary${going && !busy ? ' going' : ''}`} autoFocus onClick={onPress}>
-      Continue
+      {label}
     </button>
   );
 }
