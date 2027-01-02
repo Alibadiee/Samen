@@ -70,4 +70,30 @@ describe('LocalStore', () => {
     await s.record((f) => [f.create(uuidv7(), 'profileCreated', created)]);
     expect(n).toBe(1);
   });
+
+  it('the list in memory is what is on disk, after writing, syncing out of order and replacing', async () => {
+    const p = uuidv7();
+    const [a, b] = [await LocalStore.open(`ls-${Math.random()}`), await LocalStore.open(`ls-${Math.random()}`)];
+    const onDisk = async (s: LocalStore) => (await s.db.events.where('profileId').equals(p).toArray()).sort((x, y) => (x.hlc < y.hlc ? -1 : 1));
+    const same = async (s: LocalStore) => expect(await s.eventsForProfile(p)).toEqual(await onDisk(s));
+    const xp = (s: LocalStore) => s.record((f) => [f.create(p, 'xpAwarded', { amount: 1, reason: 'r' })]);
+    await a.record((f) => [f.create(p, 'profileCreated', created)]);
+    await same(a);
+    const first = await a.eventsForProfile(p);
+    expect(await a.eventsForProfile(p)).toBe(first);
+    const early = await xp(b);
+    await new Promise((r) => setTimeout(r, 2));
+    await xp(a);
+    expect(first).toHaveLength(1);
+    await same(a);
+    await a.ingest(early);
+    await same(a);
+    // Reading and writing at once.
+    await Promise.all([a.eventsForProfile(p), xp(a), a.eventsForProfile(p), xp(a)]);
+    await same(a);
+    const writing = xp(a);
+    expect((await a.eventsForProfile(p)).at(-1)).toEqual((await writing)[0]);
+    await a.replaceAll(early);
+    await same(a);
+  });
 });
